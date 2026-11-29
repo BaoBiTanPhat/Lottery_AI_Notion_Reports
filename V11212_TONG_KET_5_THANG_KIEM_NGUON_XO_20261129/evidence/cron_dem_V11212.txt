@@ -1,0 +1,8 @@
+# Đếm crontab root trên VPS 29/11 ~11:55 (chỉ đọc). Không chép dòng lệnh thô (kho công khai — không ghi chi tiết hạ tầng).
+tổng dòng lệnh thật (bỏ dòng chú thích): 73
+mang tên lane / shadow / selector / screen / whatif / materialize / slice / scoreboard / champion / chase / rescue / perpos / progress /
+pnl_forward / nghiemthu / deherd / lab_ : 54   (theo TÊN — phải soi người đọc từng lệnh trước khi dừng, RM-20 · RM-09)
+còn lại (lõi, canh gác và 1 dòng ngoài dự án): 19
+nhóm theo script (số dòng): _v10879_nghiemthu_lane 14 · _v10979_early_block 4 · _v10872_deherd_selector 4 · _v10789_selector_shadow 4 ·
+_v10737_output_final_lab_shadow 4 · _v10834_lock_freeze 3 · _v10832_total_v3_cond_lane 3 · _v10822_total_v2_lane 3 ·
+_v10658_slice_recommendation 3 · _mb_advanced_lane_daily.sh 2 · và 28 script 1 dòng (shadow · selector · screen · whatif · guard · audit …)

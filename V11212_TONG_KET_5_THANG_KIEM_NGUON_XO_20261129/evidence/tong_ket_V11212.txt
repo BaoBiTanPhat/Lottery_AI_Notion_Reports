@@ -1,0 +1,177 @@
+# _v11212_tong_ket.py — chạy TRÊN VPS (DB mode=ro); dòng cuối = sha256 tệp đã chạy
+55da82ec6efbf046aaef52e139a6b96d0a637d2d99ff591f01253c9d06f7cbae  _v11212_tong_ket.py
+TỔNG KẾT V11212 — DB /root/Lottery_AI_Test/data/lottery_ai.db (mode=ro) · kết quả xổ tới 2026-11-28 · chạy 2026-11-29 11:46:20 (VN)
+  số khoá /choi bị LOẠI vì khoá sau giờ xổ: {'MN': 1, 'MT': 5, 'MB': 9} (tổng 15)
+
+[1] LƯỢT GỌI MODEL AI (có số, trước hạn §55, không shadow) — theo giai đoạn
+  A · 01/08→13/09 · đội hình lớn: 44 ngày · 1021 lượt · 23.2 lượt/ngày (3 miền) · claude-sonnet-4-6 131, gemini-2.5-flash 131, claude-opus-4-6 131, gemini-2.5-pro 131, gpt-5.4 128, gpt-oss-120b 127, glm-5.1 123, deepseek-reasoner 118, gpt-5-mini 1
+  B · 14/09→10/11 · roster QD-080: 58 ngày · 689 lượt · 11.9 lượt/ngày (3 miền) · claude-opus-4-6 174, gemini-2.5-flash 173, gpt-oss-120b 172, glm-5.1 112, claude-sonnet-4-6 58
+  C · 11/11→24/11 · Anthropic hết tiền: 14 ngày · 111 lượt · 7.9 lượt/ngày (3 miền) · gemini-2.5-flash 42, gpt-oss-120b 41, glm-5.1 26, claude-opus-4-6 1, claude-sonnet-4-6 1
+  D · 25/11→nay · sau khi owner nạp: 4 ngày · 41 lượt · 10.2 lượt/ngày (3 miền) · gemini-2.5-flash 12, claude-opus-4-6 11, gpt-oss-120b 9, glm-5.1 6, claude-sonnet-4-6 3
+  thước tốn tiền (KỂ CẢ shadow · 3 miền · trước hạn §55): model AI khác nhau mỗi ngày-miền | số DÒNG trả lời có số
+    A: 53.0 model AI/ngày · 53.0 dòng/ngày (44 ngày)
+    B: 11.9 model AI/ngày · 11.9 dòng/ngày (58 ngày)
+    C: 7.9 model AI/ngày · 7.9 dòng/ngày (14 ngày)
+    D: 10.2 model AI/ngày · 10.2 dòng/ngày (4 ngày)
+  đối chiếu thước 27/11 (A, CHỈ MN, KỂ CẢ shadow): 18.6 model AI/ngày
+  đối chiếu thước 27/11 (C, CHỈ MN, KỂ CẢ shadow): 2.1 model AI/ngày
+
+[2] CÁC NGÀY SAU KHI OWNER NẠP TIỀN (25/11 ~13:12) — 2026-11-25 → 2026-11-28
+  | ngày | miền | đài | /du-doan BT | lô 2 số | /choi (số khoá) | khuyến nghị chốt trước xổ | AI có số |
+  | 25/11 | MB | 1 | 12 ✗ -1.4tr | 12·49 ×0 -2.7tr | 12 ×0 -1.4tr | không có (trước V11210) | 2: claude-opus-4-6, gemini-2.5-flash |
+  | 25/11 | MN | 3 | 12 ×1 +2.2tr | 12·85 ×2 +4.4tr | 12 ×1 +2.2tr | không có (trước V11210) | 1: gemini-2.5-flash |
+  | 25/11 | MT | 2 | 27 ×1 +3.1tr | 27·93 ×1 +1.3tr | 14·27 ×1 +1.3tr | không có (trước V11210) | 2: claude-opus-4-6, gemini-2.5-flash |
+  | 26/11 | MB | 1 | 48 ×1 +3.5tr | 48·80 ×1 +2.2tr | 48·60 ×1 +2.2tr | không có (trước V11210) | 4: claude-opus-4-6, gemini-2.5-flash, glm-5.1, gpt-oss-120b |
+  | 26/11 | MN | 3 | 92 ✗ -2.7tr | 92·32 ×0 -5.4tr | 92 ×0 -2.7tr | không có (trước V11210) | 4: claude-opus-4-6, claude-sonnet-4-6, gemini-2.5-flash, gpt-oss-120b |
+  | 26/11 | MT | 3 | 80 ×2 +7.1tr | 80·16 ×2 +4.4tr | 93·80 ×3 +9.3tr | không có (trước V11210) | 4: claude-opus-4-6, gemini-2.5-flash, glm-5.1, gpt-oss-120b |
+  | 27/11 | MB | 1 | 28 ✗ -1.4tr | 28·68 ×0 -2.7tr | 84·95 ×1 +2.2tr | không có (trước V11210) | 4: claude-opus-4-6, gemini-2.5-flash, glm-5.1, gpt-oss-120b |
+  | 27/11 | MN | 3 | 17 ✗ -2.7tr | 17·05 ×0 -5.4tr | 17 ×0 -2.7tr | không có (trước V11210) | 4: claude-opus-4-6, claude-sonnet-4-6, gemini-2.5-flash, gpt-oss-120b |
+  | 27/11 | MT | 2 | 98 ✗ -1.8tr | 98·42 ×0 -3.6tr | 89·98 ×2 +6.2tr | không có (trước V11210) | 4: claude-opus-4-6, gemini-2.5-flash, glm-5.1, gpt-oss-120b |
+  | 28/11 | MB | 1 | 43 ✗ -1.4tr | 43·27 ×0 -2.7tr | 43 ×0 -1.4tr | CÂN NHẮC · Nửa (25 điểm) | 4: claude-opus-4-6, gemini-2.5-flash, glm-5.1, gpt-oss-120b |
+  | 28/11 | MN | 4 | 79 ✗ -3.6tr | 79·56 ×0 -7.2tr | — | NGHỈ · Nghỉ Thứ 7 (lock tuần) | 4: claude-opus-4-6, claude-sonnet-4-6, gemini-2.5-flash, gpt-oss-120b |
+  | 28/11 | MT | 3 | 75 ×1 +2.2tr | 75·92 ×2 +4.4tr | 98·75 ×1 -0.5tr | CHƠI · Full (50 điểm/số/đài) | 4: claude-opus-4-6, gemini-2.5-flash, glm-5.1, gpt-oss-120b |
+  tổng 50 điểm/số/đài (thước):
+    BT   MB: thật -0.5tr · ngẫu nhiên kỳ vọng -0.1tr · ±1 độ lệch chuẩn 5.1tr · z -0.08
+    BT   MN: thật -6.8tr · ngẫu nhiên kỳ vọng -0.2tr · ±1 độ lệch chuẩn 7.5tr · z -0.88
+    BT   MT: thật +10.6tr · ngẫu nhiên kỳ vọng -0.2tr · ±1 độ lệch chuẩn 6.5tr · z +1.65
+    CHOI MB: thật +1.7tr · ngẫu nhiên kỳ vọng -0.2tr · ±1 độ lệch chuẩn 6.2tr · z +0.30
+    CHOI MN: thật -3.2tr · ngẫu nhiên kỳ vọng -0.2tr · ±1 độ lệch chuẩn 6.2tr · z -0.49
+    CHOI MT: thật +16.3tr · ngẫu nhiên kỳ vọng -0.4tr · ±1 độ lệch chuẩn 9.2tr · z +1.81
+    LO2  MB: thật -5.9tr · ngẫu nhiên kỳ vọng -0.2tr · ±1 độ lệch chuẩn 7.1tr · z -0.80
+    LO2  MN: thật -13.6tr · ngẫu nhiên kỳ vọng -0.5tr · ±1 độ lệch chuẩn 10.5tr · z -1.25
+    LO2  MT: thật +6.5tr · ngẫu nhiên kỳ vọng -0.4tr · ±1 độ lệch chuẩn 9.2tr · z +0.75
+  từng model — số #1 có về trong ngày-miền (n = số ngày-miền có số trước hạn):
+    AI     claude-opus-4-6        3/11 trúng · nền ngẫu nhiên 3.7 · z -0.45
+    AI     claude-sonnet-4-6      1/3 trúng · nền ngẫu nhiên 1.2 · z -0.27
+    AI     gemini-2.5-flash       5/12 trúng · nền ngẫu nhiên 4.2 · z +0.52
+    AI     glm-5.1                3/6 trúng · nền ngẫu nhiên 1.9 · z +0.94
+    AI     gpt-oss-120b           4/9 trúng · nền ngẫu nhiên 3.2 · z +0.59
+    GỘP_ML combo-no-token         4/12 trúng · nền ngẫu nhiên 4.2 · z -0.09
+    GỘP_ML smart-ensemble         2/12 trúng · nền ngẫu nhiên 4.2 · z -1.30
+    GỘP_ML smart-ml               5/12 trúng · nền ngẫu nhiên 4.2 · z +0.52
+    LAI    combo-super            3/12 trúng · nền ngẫu nhiên 4.2 · z -0.70
+    ML     lstm                   4/12 trúng · nền ngẫu nhiên 4.2 · z -0.09
+    ML     meta-learning          5/12 trúng · nền ngẫu nhiên 4.2 · z +0.52
+    ML     random-forest          4/12 trúng · nền ngẫu nhiên 4.2 · z -0.09
+    ML     xgboost                4/12 trúng · nền ngẫu nhiên 4.2 · z -0.09
+  ⇒ 4 ngày. RM-04: n nhỏ là «CHƯA ĐƯỢC PHÉP KẾT LUẬN» — thấy +5 điểm bạch thủ cần ~590–775 ngày MỖI miền (đúc kết 27/11).
+
+[3] LỜI/LỖ THEO THÁNG — thước 50 điểm/số/đài, luôn đánh đủ · 2026-07-01 → 2026-11-28
+  sản phẩm: BT = bạch thủ /du-doan · LO2 = lô 2 số /du-doan · CHOI = số khoá /choi (MN 1 số, MT/MB 1–2 số)
+
+  ── BT ──
+  | miền | tháng | ngày | vòng quay | THẬT | ngẫu nhiên kỳ vọng | ±1 độ lệch chuẩn | z | ngày có trúng | ngày lỗ trọn |
+  | MN | 2026-07 | 31 | 87tr | -4.0tr | -1.7tr | 20.4tr | -0.11 | 11 | 20 |
+  | MN | 2026-08 | 31 | 88tr | -24.5tr | -1.8tr | 20.5tr | -1.11 | 13 | 18 |
+  | MN | 2026-09 | 30 | 85tr | +13.4tr | -1.7tr | 20.1tr | +0.75 | 15 | 15 |
+  | MN | 2026-10 | 31 | 88tr | +0.0tr | -1.8tr | 20.5tr | +0.09 | 16 | 15 |
+  | MN | 2026-11 | 28 | 79tr | -10.6tr | -1.6tr | 19.4tr | -0.46 | 11 | 17 |
+  | MN | TỔNG | 151 | 428tr | -25.7tr | -8.6tr | 45.1tr | -0.38 | 66 | 85 |
+  | MT | 2026-07 | 31 | 68tr | -23.4tr | -1.4tr | 17.9tr | -1.23 | 8 | 23 |
+  | MT | 2026-08 | 31 | 68tr | +0.2tr | -1.4tr | 18.0tr | +0.09 | 11 | 20 |
+  | MT | 2026-09 | 30 | 65tr | -40.3tr | -1.3tr | 17.6tr | -2.22 | 5 | 25 |
+  | MT | 2026-10 | 31 | 68tr | +5.1tr | -1.4tr | 18.0tr | +0.36 | 12 | 19 |
+  | MT | 2026-11 | 28 | 61tr | +2.5tr | -1.2tr | 17.1tr | +0.22 | 11 | 17 |
+  | MT | TỔNG | 151 | 330tr | -55.9tr | -6.6tr | 39.6tr | -1.24 | 47 | 104 |
+  | MB | 2026-07 | 31 | 42tr | -12.4tr | -0.8tr | 14.1tr | -0.82 | 5 | 26 |
+  | MB | 2026-08 | 31 | 42tr | -7.5tr | -0.8tr | 14.1tr | -0.48 | 7 | 24 |
+  | MB | 2026-09 | 30 | 40tr | +8.5tr | -0.8tr | 13.9tr | +0.67 | 8 | 22 |
+  | MB | 2026-10 | 31 | 42tr | +31.6tr | -0.8tr | 14.1tr | +2.30 | 15 | 16 |
+  | MB | 2026-11 | 28 | 38tr | -3.5tr | -0.8tr | 13.4tr | -0.20 | 6 | 22 |
+  | MB | TỔNG | 151 | 204tr | +16.6tr | -4.1tr | 31.1tr | +0.67 | 41 | 110 |
+  | 3 miền | 2026-07 | 93 | 197tr | -39.9tr | -3.9tr | 30.6tr | -1.17 | 24 | 69 |
+  | 3 miền | 2026-08 | 93 | 198tr | -31.9tr | -4.0tr | 30.7tr | -0.91 | 31 | 62 |
+  | 3 miền | 2026-09 | 90 | 190tr | -18.4tr | -3.8tr | 30.0tr | -0.49 | 28 | 62 |
+  | 3 miền | 2026-10 | 93 | 198tr | +36.8tr | -4.0tr | 30.7tr | +1.33 | 43 | 50 |
+  | 3 miền | 2026-11 | 84 | 178tr | -11.6tr | -3.6tr | 29.1tr | -0.28 | 28 | 56 |
+  | 3 miền | TỔNG | 453 | 962tr | -65.0tr | -19.2tr | 67.6tr | -0.68 | 154 | 299 |
+
+  ── LO2 ──
+  | miền | tháng | ngày | vòng quay | THẬT | ngẫu nhiên kỳ vọng | ±1 độ lệch chuẩn | z | ngày có trúng | ngày lỗ trọn |
+  | MN | 2026-07 | 31 | 175tr | -27.6tr | -3.5tr | 28.7tr | -0.84 | 15 | 16 |
+  | MN | 2026-08 | 31 | 176tr | -58.8tr | -3.5tr | 28.8tr | -1.92 | 22 | 9 |
+  | MN | 2026-09 | 30 | 169tr | +21.9tr | -3.4tr | 28.2tr | +0.90 | 22 | 8 |
+  | MN | 2026-10 | 31 | 176tr | +29.4tr | -3.5tr | 28.8tr | +1.14 | 24 | 7 |
+  | MN | 2026-11 | 28 | 158tr | +3.3tr | -3.2tr | 27.3tr | +0.24 | 22 | 6 |
+  | MN | TỔNG | 151 | 855tr | -31.8tr | -17.1tr | 63.4tr | -0.23 | 105 | 46 |
+  | MT | 2026-07 | 31 | 135tr | -27.2tr | -2.7tr | 25.2tr | -0.97 | 16 | 15 |
+  | MT | 2026-08 | 31 | 137tr | -9.4tr | -2.7tr | 25.4tr | -0.26 | 17 | 14 |
+  | MT | 2026-09 | 30 | 130tr | -16.9tr | -2.6tr | 24.7tr | -0.58 | 16 | 14 |
+  | MT | 2026-10 | 31 | 137tr | +15.1tr | -2.7tr | 25.4tr | +0.70 | 21 | 10 |
+  | MT | 2026-11 | 28 | 122tr | -9.7tr | -2.4tr | 24.0tr | -0.30 | 16 | 12 |
+  | MT | TỔNG | 151 | 661tr | -48.1tr | -13.2tr | 55.8tr | -0.63 | 86 | 65 |
+  | MB | 2026-07 | 31 | 84tr | -24.9tr | -1.7tr | 19.8tr | -1.17 | 10 | 21 |
+  | MB | 2026-08 | 31 | 84tr | -24.9tr | -1.7tr | 19.8tr | -1.17 | 10 | 21 |
+  | MB | 2026-09 | 30 | 81tr | +21.9tr | -1.6tr | 19.5tr | +1.20 | 15 | 15 |
+  | MB | 2026-10 | 31 | 84tr | +19.2tr | -1.7tr | 19.8tr | +1.05 | 19 | 12 |
+  | MB | 2026-11 | 28 | 76tr | -21.7tr | -1.5tr | 18.9tr | -1.07 | 8 | 20 |
+  | MB | TỔNG | 151 | 408tr | -30.4tr | -8.2tr | 43.8tr | -0.51 | 62 | 89 |
+  | 3 miền | 2026-07 | 93 | 393tr | -79.7tr | -7.9tr | 43.0tr | -1.67 | 41 | 52 |
+  | 3 miền | 2026-08 | 93 | 397tr | -93.1tr | -7.9tr | 43.2tr | -1.97 | 49 | 44 |
+  | 3 miền | 2026-09 | 90 | 380tr | +26.9tr | -7.6tr | 42.3tr | +0.82 | 53 | 37 |
+  | 3 miền | 2026-10 | 93 | 397tr | +63.7tr | -7.9tr | 43.2tr | +1.66 | 64 | 29 |
+  | 3 miền | 2026-11 | 84 | 356tr | -28.1tr | -7.1tr | 41.0tr | -0.51 | 46 | 38 |
+  | 3 miền | TỔNG | 453 | 1,923tr | -110.3tr | -38.5tr | 95.1tr | -0.76 | 253 | 200 |
+
+  ── CHOI ──
+  | miền | tháng | ngày | vòng quay | THẬT | ngẫu nhiên kỳ vọng | ±1 độ lệch chuẩn | z | ngày có trúng | ngày lỗ trọn |
+  | MN | 2026-07 | 24 | 68tr | +1.1tr | -1.4tr | 17.9tr | +0.14 | 10 | 14 |
+  | MN | 2026-08 | 26 | 70tr | -16.3tr | -1.4tr | 18.3tr | -0.82 | 11 | 15 |
+  | MN | 2026-09 | 26 | 70tr | +13.1tr | -1.4tr | 18.3tr | +0.79 | 12 | 14 |
+  | MN | 2026-10 | 26 | 70tr | -1.6tr | -1.4tr | 18.3tr | -0.01 | 12 | 14 |
+  | MN | 2026-11 | 24 | 65tr | -6.0tr | -1.3tr | 17.6tr | -0.27 | 9 | 15 |
+  | MN | TỔNG | 126 | 343tr | -9.7tr | -6.9tr | 40.4tr | -0.07 | 54 | 72 |
+  | MT | 2026-07 | 27 | 115tr | +22.0tr | -2.3tr | 23.3tr | +1.04 | 19 | 8 |
+  | MT | 2026-08 | 22 | 87tr | -13.8tr | -1.7tr | 20.3tr | -0.59 | 11 | 11 |
+  | MT | 2026-09 | 26 | 112tr | +10.9tr | -2.2tr | 22.9tr | +0.57 | 18 | 8 |
+  | MT | 2026-10 | 31 | 103tr | +44.4tr | -2.1tr | 22.0tr | +2.11 | 17 | 14 |
+  | MT | 2026-11 | 28 | 120tr | -2.1tr | -2.4tr | 23.7tr | +0.01 | 15 | 13 |
+  | MT | TỔNG | 134 | 536tr | +61.4tr | -10.7tr | 50.3tr | +1.43 | 80 | 54 |
+  | MB | 2026-07 | 22 | 57tr | -2.8tr | -1.1tr | 16.3tr | -0.10 | 8 | 14 |
+  | MB | 2026-08 | 22 | 59tr | -25.1tr | -1.2tr | 16.7tr | -1.43 | 6 | 16 |
+  | MB | 2026-09 | 29 | 70tr | -11.4tr | -1.4tr | 18.2tr | -0.55 | 10 | 19 |
+  | MB | 2026-10 | 29 | 77tr | +25.9tr | -1.5tr | 19.0tr | +1.44 | 18 | 11 |
+  | MB | 2026-11 | 28 | 65tr | -10.9tr | -1.3tr | 17.5tr | -0.55 | 10 | 18 |
+  | MB | TỔNG | 130 | 328tr | -24.2tr | -6.6tr | 39.3tr | -0.45 | 52 | 78 |
+  | 3 miền | 2026-07 | 73 | 239tr | +20.3tr | -4.8tr | 33.6tr | +0.75 | 37 | 36 |
+  | 3 miền | 2026-08 | 70 | 217tr | -55.2tr | -4.3tr | 32.0tr | -1.59 | 28 | 42 |
+  | 3 miền | 2026-09 | 81 | 252tr | +12.6tr | -5.0tr | 34.5tr | +0.51 | 40 | 41 |
+  | 3 miền | 2026-10 | 86 | 250tr | +68.8tr | -5.0tr | 34.4tr | +2.15 | 47 | 39 |
+  | 3 miền | 2026-11 | 80 | 249tr | -19.0tr | -5.0tr | 34.3tr | -0.41 | 34 | 46 |
+  | 3 miền | TỔNG | 390 | 1,207tr | +27.4tr | -24.1tr | 75.5tr | +0.68 | 186 | 204 |
+
+[4] TÁI LẬP bảng đúc kết 27/11 (`_v11206`, cùng thước) — phải ra đúng số đã công bố
+  MN 01/08→26/11: BT -15.4tr (đúc kết -15.4tr) · lô +8.4tr (đúc kết +8.4tr) ⇒ KHỚP
+  MT 01/08→25/11: BT -40.0tr (đúc kết -40.0tr) · lô -26.1tr (đúc kết -26.1tr) ⇒ KHỚP
+  MB 01/08→25/11: BT +28.2tr (đúc kết +28.2tr) · lô -2.3tr (đúc kết -2.3tr) ⇒ KHỚP
+
+[5] PHÂN BỐ NGÀY — vì sao cảm giác «lỗ nặng, lỗ nhẹ, lời rất ít»
+  BT   MN: 151 ngày · lỗ 85 ngày (trung bình -2.82tr) · lời 66 ngày (trung bình +3.24tr) · ngày lỗ nhất -3.60tr · ngày lời nhất +12.00tr
+  BT   MT: 151 ngày · lỗ 104 ngày (trung bình -2.16tr) · lời 47 ngày (trung bình +3.60tr) · ngày lỗ nhất -2.70tr · ngày lời nhất +8.00tr
+  BT   MB: 151 ngày · lỗ 110 ngày (trung bình -1.35tr) · lời 41 ngày (trung bình +4.03tr) · ngày lỗ nhất -1.35tr · ngày lời nhất +8.45tr
+  LO2  MN: 151 ngày · lỗ 105 ngày (trung bình -2.92tr) · lời 46 ngày (trung bình +5.98tr) · ngày lỗ nhất -7.20tr · ngày lời nhất +14.20tr
+  LO2  MT: 151 ngày · lỗ 92 ngày (trung bình -3.16tr) · lời 59 ngày (trung bình +4.11tr) · ngày lỗ nhất -5.40tr · ngày lời nhất +16.00tr
+  LO2  MB: 151 ngày · lỗ 89 ngày (trung bình -2.70tr) · lời 62 ngày (trung bình +3.39tr) · ngày lỗ nhất -2.70tr · ngày lời nhất +12.00tr
+  CHOI MN: 126 ngày · lỗ 73 ngày (trung bình -2.67tr) · lời 53 ngày (trung bình +3.49tr) · ngày lỗ nhất -2.70tr · ngày lời nhất +12.00tr
+  CHOI MT: 134 ngày · lỗ 71 ngày (trung bình -2.87tr) · lời 63 ngày (trung bình +4.21tr) · ngày lỗ nhất -5.40tr · ngày lời nhất +14.20tr
+  CHOI MB: 130 ngày · lỗ 78 ngày (trung bình -2.49tr) · lời 52 ngày (trung bình +3.27tr) · ngày lỗ nhất -2.70tr · ngày lời nhất +12.00tr
+  BT  : 8/15 miền-tháng ÂM
+  LO2 : 9/15 miền-tháng ÂM
+  CHOI: 9/15 miền-tháng ÂM
+
+[6] /choi: số HIỂN THỊ (trong cửa sổ chọn) vs THẬT (ngoài cửa sổ) — 2026-07-01 → 2026-11-28
+  | miền | ngày | phương pháp khác nhau | hiển thị: lời/lỗ trung bình mỗi ngày | thật: lời/lỗ trung bình mỗi ngày | thật ±1 SE |
+  | MN | 126 | 2 | +0.09tr | -0.08tr | ±0.32tr |
+  | MT | 134 | 14 | +0.78tr | +0.46tr | ±0.38tr |
+  | MB | 130 | 12 | +0.75tr | -0.19tr | ±0.30tr |
+  | 3 miền | 390 | — | +0.55tr | +0.07tr | ±0.19tr |
+  ⇒ «hiển thị» là lời của phương pháp ĐÃ được chọn vì nó lời nhất trong chính cửa sổ đó ⇒ luôn đẹp; «thật» là ngày kế tiếp.
+
+[7] NẾU ĐÁNH TIẾP như 2026-07-01 → 2026-11-28 (151 ngày lịch) — tính dưới giả định ngẫu nhiên (đã kiểm ở `_v11212_kiem_nguon_xo.py`)
+  | cách đánh | vòng quay/tháng | kỳ vọng/tháng | 1 tháng: P(lời) | 6 tháng: kỳ vọng · P(lời) | 12 tháng | 36 tháng |
+  | số khoá /choi, luôn đánh đủ | 240tr | -4.8tr | 44% | -28.8tr · 36% | -57.6tr · 31% | -172.7tr · 20% |
+  | bạch thủ /du-doan | 191tr | -3.8tr | 45% | -22.9tr · 38% | -45.9tr · 33% | -137.6tr · 22% |
+  | lô 2 số /du-doan | 382tr | -7.6tr | 43% | -45.9tr · 33% | -91.7tr · 27% | -275.1tr · 14% |
+  ⇒ ngắn hạn thắng/thua là MAY RỦI (P(lời) một tháng gần 50%); càng đánh lâu, phần thiệt 2% càng chắc chắn.
+
+TONG_KET_V11212=XONG
