@@ -2,7 +2,7 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-11-29 23:09:03 (giờ VN) · **494 thư mục báo cáo**
+**Sinh lúc:** 2026-11-29 23:12:38 (giờ VN) · **494 thư mục báo cáo**
 
 **Mới nhất: `V11217`** — G2A PHAN QUYET CUOI DUNG LICH · 2026-11-29
 

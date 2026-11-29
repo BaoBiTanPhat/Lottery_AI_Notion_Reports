@@ -20,6 +20,8 @@
   chưa sạch.
 - **Kết quả ngày 29/11** (anh hỏi lúc ~18:53): cả 3 miền trượt bạch thủ + song thủ official; số khoá `/choi` MB 55 về 1 nháy.
 
+> **ĐÍNH CHÍNH (29/11 ~23:20):** lượt 2 CHƯA đẩy — mới gắn **17/22** ghi chú rút lại trong **15/18** báo cáo cũ. 5 ghi chú trong 3 tệp (payload V10803 · REPORT + CONVERSATION_CONTEXT V11009) bị cổng cửa sổ chọn chặn vì chữ CŨ của chính các tệp đó; việc nới miễn trừ của cổng để owner quyết (kho riêng FU-480). Lời rút lại RL-058 và RL-063 vẫn đầy đủ ở `evidence/rut_lai_RL054_RL065_V11217.md`.
+
 ## 2. Owner yêu cầu gì (nguyên văn)
 
 Prompt chính của bản này là lời duyệt 12:06; các câu còn lại anh nói trực tiếp trong phiên (đủ, theo `PRJ-INTERACTION-LEDGER-001`).
@@ -121,6 +123,8 @@ Một ngày như vậy nằm trong dao động ngẫu nhiên — đúng với k�
 | 9 | 23:01 | commit `0ce2678` | đẩy lên GitHub |
 | 10 | 23:0x | 22 ghi chú rút lại trong 18 báo cáo công khai cũ (mỗi tệp qua cổng rút lại trên bản tạm trước khi ghi) + báo cáo này | mục 6 |
 
+> **ĐÍNH CHÍNH (29/11 ~23:20):** lượt 2 CHƯA đẩy — mới gắn **17/22** ghi chú rút lại trong **15/18** báo cáo cũ. 5 ghi chú trong 3 tệp (payload V10803 · REPORT + CONVERSATION_CONTEXT V11009) bị cổng cửa sổ chọn chặn vì chữ CŨ của chính các tệp đó; việc nới miễn trừ của cổng để owner quyết (kho riêng FU-480). Lời rút lại RL-058 và RL-063 vẫn đầy đủ ở `evidence/rut_lai_RL054_RL065_V11217.md`.
+
 **Kiểm sau cài (đầu ra thật):** `_v10647` bản đã deploy 13 phép · 13 OK · `_v10900` 26 phép, lệch 1 = C25 (có từ lượt 18:05, trước khi cài) ·
 service không restart (PID 1516954 trước = sau, `/api/health` 200) · mốc ghi cuối của 15 log đã ghi để sáng/chiều 30/11 kiểm không có dòng mới (FU-469).
 
@@ -168,6 +172,8 @@ cài; lượt 2 (3 agent) bắt 37 chỗ — chủ yếu RL-059: số đo tiến
 | đối chiếu MÁY câu trích (`_v11217_kiem_trich.py`) | kho riêng 170/170 · báo cáo này: ở `CONVERSATION_CONTEXT` mục 4 |
 | quét lộ thông tin (IP · đường dẫn máy chủ · ssh · bảng quản trị máy chủ · email · khoá) | 0 chỗ (ở `CONVERSATION_CONTEXT` mục 4) |
 | cổng báo cáo `_v10921` ① toàn dải · ② V11217 | chạy SAU khi đẩy — kết quả ở `CONVERSATION_CONTEXT` mục 4 |
+
+> **ĐÍNH CHÍNH (29/11 ~23:20):** lượt 2 CHƯA đẩy — mới gắn **17/22** ghi chú rút lại trong **15/18** báo cáo cũ. 5 ghi chú trong 3 tệp (payload V10803 · REPORT + CONVERSATION_CONTEXT V11009) bị cổng cửa sổ chọn chặn vì chữ CŨ của chính các tệp đó; việc nới miễn trừ của cổng để owner quyết (kho riêng FU-480). Lời rút lại RL-058 và RL-063 vẫn đầy đủ ở `evidence/rut_lai_RL054_RL065_V11217.md`.
 
 ## 7. Vướng vấp
 

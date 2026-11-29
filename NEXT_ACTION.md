@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-11-29 23:09:03 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-11-29 23:12:38 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -23,6 +23,7 @@
 | `FU-131` | `DPLX-131` | Khối «Trải nghiệm hôm nay» /du-doan-test — GIỮ MỞ `BLOCKED` (agent tự  | **03/12** | `BLOCKED` |
 | `FU-473` | `BC0512-1` | Rút lại các tuyên bố hiệu quả HYBRID/ADAPTIVE đo sau giờ xổ hoặc trong | **05/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-466` | `BC0512` | Rút lại «P&L theo khuyến nghị `/choi`» từ 28/06 — số SẠCH «luôn đánh đ | **05/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-480` | `QD0612` | 5 ghi chú rút lại CHƯA gắn được vào 3 báo cáo công khai cũ — cổng cửa  | **06/12** | `OWNER_DECISION_NEEDED` |
 | `FU-273` | `KS0612` | Ba nơi CÒN CHẠY vẫn đọc bảng lane đã nghỉ — nơi 1 (`_v10737`) ĐÃ DỪNG  | **06/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-475` | `DD0612` | G4 + G2b — bổ sung từ G2a (V11217): danh sách nhãn/rút lại trong mã-gi | **06/12** | `OWNER_DECISION_NEEDED` |
 | `FU-474` | `SC1512` | Lỗi có sẵn lộ ra khi soát G3b (không do G3b) — combo-super NameError | **15/12** | `MEASURED_BUT_NOT_FIXED` |

@@ -55,6 +55,8 @@ này chỉ ghi nhận. Giờ hai dòng cuối trong sổ tương tác ghi nhầm
 | cổng commit kho công khai (cổng cửa sổ chọn `_v11088` quét CẢ tệp cũ bị chèn) | CHẶN lần 1: 6 chỗ là chữ CŨ trong 3 tệp (V10803 payload dòng 9 — đúng câu đã rút RL-058, ghi chú rút lại ngay dưới; V11009 REPORT + CC — câu đếm số chỗ mã tham chiếu một bảng dữ liệu, không phải tuyên bố hiệu quả) ⇒ KHÔNG bỏ qua cổng: đẩy hai lượt — lượt 1 = báo cáo này + 15 tệp cũ (17 ghi chú); lượt 2 = 3 tệp còn lại (5 ghi chú) sau khi sửa miễn trừ trong sổ cổng (`docs/SO_CUA_SO_CHON.json`) và thử chặn lại cổng |
 | `_v10921_report_gate.py` ① toàn dải · ② V11217 | chạy sau khi đẩy — dòng ngay dưới |
 
+> **ĐÍNH CHÍNH (29/11 ~23:20):** lượt 2 CHƯA đẩy — mới gắn **17/22** ghi chú rút lại trong **15/18** báo cáo cũ. 5 ghi chú trong 3 tệp (payload V10803 · REPORT + CONVERSATION_CONTEXT V11009) bị cổng cửa sổ chọn chặn vì chữ CŨ của chính các tệp đó; việc nới miễn trừ của cổng để owner quyết (kho riêng FU-480). Lời rút lại RL-058 và RL-063 vẫn đầy đủ ở `evidence/rut_lai_RL054_RL065_V11217.md`.
+
 ## 5. Vấp ở đâu
 
 - Lời rút lại viết lượt đầu sai nhiều chỗ (ghép nhầm lane nội bộ / hiển thị; rút nhầm câu đúng; dẫn sai mốc QD-013; ghi «đã dừng» trước khi cài) — 3 lượt
