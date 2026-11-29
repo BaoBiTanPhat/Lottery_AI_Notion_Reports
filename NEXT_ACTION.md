@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-11-29 14:05:12 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-11-29 15:24:44 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -13,14 +13,16 @@
 | `FU-462` | `DD2711` | Dọn dẹp cuốn chiếu — Đợt 1 đã chạy sống 28/11 (kiểm trong ngày 18/18); | **30/11** | `AWAITING_OWNER_OK` |
 | `FU-185` | `DD0809` | Tinh gọn lane hết hạn — `.sh` lane MB: owner duyệt 1D, làm thứ Hai 30/ | **30/11** | `READY_NOT_DEPLOYED` |
 | `FU-456` | `DOLX-456` | Nhãn `DO_TIEN` của luật — ĐÃ SỬA, đã đo lại; chờ lần đào 30/11 ghi nhậ | **30/11** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-469` | `DD0112` | G2 soát XONG (V11216) — nhóm A 15 script / 23 dòng dừng tối nay 29/11  | **01/12** | `READY_NOT_DEPLOYED` |
 | `FU-472` | `KS0112` | `experimental_preview_shadow` bị ghi lại sau giờ xổ — 4 bộ theo dõi đa | **01/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-469` | `DD0112` | G2 dừng bộ máy thử nghiệm chạy bằng cron + G6 lệnh tổng kết tháng/kiểm | **01/12** | `READY_NOT_DEPLOYED` |
-| `FU-470` | `DO0312` | G3b «chỉ model miễn phí» — thiết kế + 2 phản biện XONG (V11215); chạy  | **03/12** | `READY_TO_BUILD_MEASUREMENT_ONLY` |
-| `FU-471` | `QD0312-1` | Theo dõi TRÊN GIẤY `MT_HYBRID_V1` 143 ngày MT (không đặt tiền) — owner | **03/12** | `OWNER_DECISION_NEEDED` |
+| `FU-476` | `KS0312` | Không thấy job sao lưu DB tự động (đọc crontab + scheduler + /www/serv | **03/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-471` | `QD0312-1` | Theo dõi giấy `MT_HYBRID_V1` — khuyến nghị KHÔNG (V11216, bằng chứng m | **03/12** | `OWNER_DECISION_NEEDED` |
+| `FU-470` | `DO0312` | G3b chạy khô dời SAU G4 (V11216) — bề mặt người đọc gọn hơn sau khi dừ | **03/12** | `READY_TO_BUILD_MEASUREMENT_ONLY` |
 | `FU-468` | `UI0312` | `/choi` trung thực — demo mục 3 trả lời Câu 1 bằng số tính lại (V11214 | **03/12** | `AWAITING_OWNER_OK` |
 | `FU-131` | `DPLX-131` | Khối «Trải nghiệm hôm nay» /du-doan-test — GIỮ MỞ `BLOCKED` (agent tự  | **03/12** | `BLOCKED` |
 | `FU-473` | `BC0512-1` | Rút lại các tuyên bố hiệu quả HYBRID/ADAPTIVE đo sau giờ xổ hoặc trong | **05/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-466` | `BC0512` | Rút lại «P&L theo khuyến nghị `/choi`» từ 28/06 — số SẠCH «luôn đánh đ | **05/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-475` | `DD0612` | G4 + G2b — dừng nhóm B (12 script cron) + 17 job thử nghiệm trong serv | **06/12** | `OWNER_DECISION_NEEDED` |
 | `FU-474` | `SC1512` | Lỗi có sẵn lộ ra khi soát G3b (không do G3b) — combo-super NameError | **15/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-154` | `TDLX-154` | V88 6 tab mới (Phase Checkpoints trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` | **15/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-155` | `TDLX-155` | V89 6 tab (Phase Findings trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` (agent | **15/12** | `MEASURED_ROOT_CAUSE` |
@@ -40,7 +42,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11215` — G3B THIET KE CHI MIEN PHI VA BAY CHI PHI (2026-11-29)
+**Báo cáo mới nhất:** `V11216` — TONG HOP 29 11 DE XUAT CUOI G2 SOAT (2026-11-29)
 
 ---
 
