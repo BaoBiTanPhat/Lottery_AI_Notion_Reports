@@ -29,6 +29,9 @@ ML vs AI theo ngày (BT-hit, MB 10 ngày): AI áp đảo 2 ngày gần nhất (1
 - `SEL_BASE_V1` = replica vote official (thước trung thực) · `SEL_DEDUP_V1` (K10) = 8 model khối ML đếm như MỘT phiếu · `SEL_RECENCY_V1` (K13) = trọng số BT-rate 7d×60% + 30d×40%.
 - Causal (rate as-of từng ngày, loại `late=1`), cron chốt TRƯỚC giờ quay 15:56/16:56/17:56 + settle 21:30.
 - **Backfill 60 ngày = 531 rows settled:** MB 18% / 20% / **22%** (official thật 15%) · MT 33% / **37%** / **37%** (off 30%) · MN 45% / 45% / **47%** (recency P&L +2.3M — dương duy nhất). Sanity 08/07: SEL_DEDUP MB chọn **77✓** trong khi base 44✗ — đúng kỳ vọng chặn pile-on ML.
+
+> ⚠ **RÚT LẠI — RL-062 (29/11/2026, V11217):** khuôn «MN 45% / 45% / 47%» và kết luận K13 recency (MN/MT) là «lớp lấy được tín hiệu tốt» — SAI: số giữa của MN là official, K10 MN thật 23/60 = 38,3%; số backfill K13 đúng (bộ chọn duy nhất dương tiền ở MN: BASE −2,6 · K10 −27,1 · K13 +2,3tr) nhưng nằm TRONG cửa sổ chọn và chỉ so với official — «37%>30%» (MT) chỉ hơn nền +2,3 điểm % (z +0,37), ra ngoài cửa sổ K13 MT còn 30,8% (nền 35,5%) ⇒ kết luận không đứng. Đo tiến 09/07→28/11: `KHONG_CO_NGUONG` · quyết định đã dựa vào: không có — shadow K10/K13 được owner ký 13:0x ngày 09/07 trước khi backfill chạy (deploy 14:30–14:33); không đổi official · tái lập: kho riêng `docs/g2_20261129/dot2b/scripts/pb_v10789.py`.
+
 - Panel 🗳️ SELECTOR SHADOW tại `/monitoring` (60s) — cột FORWARD từ 09/07 là thước quyết; sau 14 ngày selector nào thắng base + official thật → trình owner đổi bộ chọn official.
 
 ### 2c. K12 — Caption "Số này ở đâu ra?" trên /choi
@@ -45,6 +48,9 @@ Sandbox test trên DB thật PASS (selector materialize+settle 9 rows đúng; pr
 
 1. **"ML trượt mà AI toàn win?"** — Đúng, đo được: MB 2 ngày AI 17/17 và 14/17 BT-hit vs ML 2/8, 1/8. Official trượt vì doctrine chỉ nghe 4 model ML.
 2. **"Cần 1 lớp lấy được tín hiệu tốt"** — Lớp đó là **K11a (MB, LIVE tối nay)** — đã chứng minh bắt đúng 62✓/77✓ hai ngày anh bực — và **K13 recency (MN/MT, shadow 14 ngày)**: backfill cho thấy nó là selector duy nhất dương tiền tại MN và +7pp tại MT.
+
+> ⚠ **RÚT LẠI — RL-062 (29/11/2026, V11217):** khuôn «MN 45% / 45% / 47%» và kết luận K13 recency (MN/MT) là «lớp lấy được tín hiệu tốt» — SAI: số giữa của MN là official, K10 MN thật 23/60 = 38,3%; số backfill K13 đúng (bộ chọn duy nhất dương tiền ở MN: BASE −2,6 · K10 −27,1 · K13 +2,3tr) nhưng nằm TRONG cửa sổ chọn và chỉ so với official — «37%>30%» (MT) chỉ hơn nền +2,3 điểm % (z +0,37), ra ngoài cửa sổ K13 MT còn 30,8% (nền 35,5%) ⇒ kết luận không đứng. Đo tiến 09/07→28/11: `KHONG_CO_NGUONG` · quyết định đã dựa vào: không có — shadow K10/K13 được owner ký 13:0x ngày 09/07 trước khi backfill chạy (deploy 14:30–14:33); không đổi official · tái lập: kho riêng `docs/g2_20261129/dot2b/scripts/pb_v10789.py`.
+
 3. **"Cohere không giúp thì tháo"** — Đã tháo. 247 mẫu 0 lần giúp.
 
 ## 5. Việc chờ + mốc verify

@@ -7,6 +7,9 @@
 - Kỳ vọng đúng: M2s BT 30-48%/miền — đa số ngày vẫn trượt BT; giá trị = chênh +9→+11.5pp vs bundle cũ cộng dồn.
 
 **2. "Thử hết chưa?" — quét thêm 7 biến thể (khung leak-safe 165d):**
+
+> ⚠ **RÚT LẠI — RL-064 (29/11/2026, V11217):** backtest 165 ngày M2s COVERAGE-RULES «leak-safe … thắng bundle +5.7→+11.6pp BT» (và «60d gần +10/+8.3/+15pp») — SAI: backtest dựng bằng union MRE SAU giờ xổ (V10874 đo «Union hậu-xổ thổi phồng ~+12pp»), nên mọi số backtest trong khung này (kể cả các biến thể V10823/V10824) không dùng làm căn cứ. Lane trước giờ xổ 21/07→28/11 (n 381): M2s − M0 bạch thủ −0,26pp (KTC95 −6,3…+5,8) ⇒ phán quyết `KHONG_DAT` · quyết định đã dựa vào: chọn M2s làm phương pháp lane — luồng số CHƠI mỗi ngày của owner — cùng shadow TOTAL-V2 để đo tiến; không đổi writer official; owner còn đặt tiền thật tới 01/08 (V10945) nhưng trong kho không có bằng chứng owner đã đặt theo lane · tái lập: kho riêng `docs/g2_20261129/dot2b/scripts/pq_v10821.py` · `pb_v10821.py`.
+
 - VA main-weight · VC WR-rules · VD multi-rule · VE dual-gate · VF main-gate · VH hedge · W3 bộ-3.
 - BT-gộp FULL/60d: M2s 40.0/38.9 — VC 41.0/40.6, VE 41.0/39.4 (nhỉnh ≤1.7pp = trong nhiễu), VH làm sập any MB, W3 tăng any nhưng 1.5× vốn.
 - KẾT LUẬN: không ai thắng M2s bền → GIỮ M2s cho 10 ngày đo; VC re-check sau 28/07 bằng forward.

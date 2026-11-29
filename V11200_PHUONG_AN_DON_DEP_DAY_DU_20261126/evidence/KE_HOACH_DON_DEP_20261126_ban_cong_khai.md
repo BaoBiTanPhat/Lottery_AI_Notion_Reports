@@ -18,6 +18,9 @@
 **A2. Sửa khuyến nghị 1A của bản tổng hợp (6 phép đo tháng 7):** KHÔNG dừng ngay. Agent đã chạy `compute_view()` của cả 6 (kết
 nối chỉ đọc): có so sánh trông hơn official chưa được đo đúng — TOTAL-v2 MT đo tiến `m1` bạch thủ 38,6% vs official 29,8%
 (n 114); bộ chọn K10/K13 MB cộng phiếu thô 31% vs official 24%. Cùng chiều với FU-400 (luật thô hơn trọng số, z −1,80) và V10917
+
+> ⚠ **RÚT LẠI — RL-054 (29/11/2026, V11217):** «bộ chọn K10/K13 MB cộng phiếu thô 31% vs official 24%» — SAI: 31% là `SEL_BASE_V1` (bản sao phiếu official) cột FORWARD 45/144, không phải K10/K13; 24% là official cột d60 gộp cả 10/05→07/07. Cùng ngày đo tiến 09/07→28/11 (lọc hạn §55): official MB 28,0% · K10 28,0% · K13 27,3% (nền 23,7%) · quyết định đã dựa vào: chuyển 1A sang Đợt 2 «đo lại cho đúng» — vẫn hợp lệ; Đợt 2b đo xong: `KHONG_CO_NGUONG` · tái lập: kho riêng `docs/g2_20261129/dot2b/scripts/pb_v10789.py` (báo cáo `V11217_*` mục 5).
+
 (lớp ghi đè lỗ). ⇒ Chuyển 1A sang Đợt 2: **đo lại cho đúng** (nền ngày, tách cửa sổ, McNemar ghép cặp, ngưỡng khai trước) rồi
 mới quyết dừng hay trình owner đưa vào. Chúng không gọi API model nên chạy tiếp không tốn tiền.
 

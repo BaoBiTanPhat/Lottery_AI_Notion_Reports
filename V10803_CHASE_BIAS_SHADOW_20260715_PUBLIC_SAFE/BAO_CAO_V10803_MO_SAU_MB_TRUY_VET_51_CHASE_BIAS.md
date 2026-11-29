@@ -27,6 +27,8 @@ Chuỗi sự kiện thật (từ DB + trace):
 
 ## 3. Bias THẬT phát hiện: pool ĐUỔI SỐ VỪA NỔ HÔM TRƯỚC (chase)
 
+> ⚠ **RÚT LẠI — RL-058 (29/11/2026, V11217):** «Bias THẬT … pool đuổi số vừa nổ hôm trước» — SAI: số 90 ngày (MB BT đuổi 10/67 vs không đuổi 5/23) đúng nhưng chưa từng có ý nghĩa (z −0,66; nhánh không đuổi n 23) và không lặp lại khi đo tiến 16/07→28/11 (gộp đuổi 35,2% vs không đuổi 35,9%, −0,7pp, z −0,17) ⇒ chỉ là nghi vấn, KHÔNG PHẢI «bias thật». Phán quyết cuối `CHUA_DUOC_PHEP_KET_LUAN` · quyết định đã dựa vào: chỉ việc dựng phép đo chase-bias; bộ chọn official chưa từng đổi · tái lập: kho riêng `docs/g2_20261129/dot2b/scripts/pq_v10803.py` · `pb_v10803.py`.
+
 Đúng trực giác "tương tự giống mấy khi quá" của owner — nhưng bản chất khác cái anh nghĩ:
 
 - 14/07 pool đuổi 51 (vừa nổ MN 13/07) → trượt. **15/07 pool lại đuổi 64** (vừa nổ MN+MB 14/07, 14 phiếu) → trượt tiếp. Cùng MỘT thói quen lặp lại.

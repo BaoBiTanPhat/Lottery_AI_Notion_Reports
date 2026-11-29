@@ -9,6 +9,9 @@
 
 **Câu 2 — ĐƯỢC, lane đã live:**
 - Lane `TOTAL_V2_RULES_V1` 3 miền chạy phương pháp M2s coverage-rules (backtest 165d thắng bundle +5.7→+11.6pp BT), ghi số TRƯỚC giờ xổ: MN 15:47 · MT 16:56 · MB 17:56.
+
+> ⚠ **RÚT LẠI — RL-064 (29/11/2026, V11217):** backtest 165 ngày M2s COVERAGE-RULES «leak-safe … thắng bundle +5.7→+11.6pp BT» (và «60d gần +10/+8.3/+15pp») — SAI: backtest dựng bằng union MRE SAU giờ xổ (V10874 đo «Union hậu-xổ thổi phồng ~+12pp»), nên mọi số backtest trong khung này (kể cả các biến thể V10823/V10824) không dùng làm căn cứ. Lane trước giờ xổ 21/07→28/11 (n 381): M2s − M0 bạch thủ −0,26pp (KTC95 −6,3…+5,8) ⇒ phán quyết `KHONG_DAT` · quyết định đã dựa vào: chọn M2s làm phương pháp lane — luồng số CHƠI mỗi ngày của owner — cùng shadow TOTAL-V2 để đo tiến; không đổi writer official; owner còn đặt tiền thật tới 01/08 (V10945) nhưng trong kho không có bằng chứng owner đã đặt theo lane · tái lập: kho riêng `docs/g2_20261129/dot2b/scripts/pq_v10821.py` · `pb_v10821.py`.
+
 - Danh sách rules tính LIVE (rules active + KQ đài nguồn đã quay) — không nhìn trộm tương lai; hệ lane tự chấm điểm mỗi tối.
 - /choi + official MIỄN NHIỄM: method mới cần ≥24-30 ngày mới được vào khóa tuần → 10 ngày tới thuần song song.
 - **Anh lấy số chơi:** /monitoring panel 🧮 → khối 🚏 (vàng): "hôm nay BT=xx bộ2=[..] lúc HH:MM" + lịch sử ✓/✗.

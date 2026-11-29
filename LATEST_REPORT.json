@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-11-29 15:24:44",
- "tong_thu_muc": 493,
- "latest_version": "V11216",
+ "_sinh_luc_vn": "2026-11-29 23:09:03",
+ "tong_thu_muc": 494,
+ "latest_version": "V11217",
  "latest": {
-  "version": "V11216",
+  "version": "V11217",
   "ngay": "2026-11-29",
-  "chu_de": "TONG HOP 29 11 DE XUAT CUOI G2 SOAT",
-  "thu_muc": "V11216_TONG_HOP_29_11_DE_XUAT_CUOI_G2_SOAT_20261129",
+  "chu_de": "G2A PHAN QUYET CUOI DUNG LICH",
+  "thu_muc": "V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129",
   "bao_cao": [
-   "V11216_TONG_HOP_29_11_DE_XUAT_CUOI_G2_SOAT_20261129/REPORT_V11216.md"
+   "V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129/REPORT_V11217.md"
   ],
   "ngu_canh": [
-   "V11216_TONG_HOP_29_11_DE_XUAT_CUOI_G2_SOAT_20261129/CONVERSATION_CONTEXT_V11216_20261129.md"
+   "V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129/CONVERSATION_CONTEXT_V11217_20261129.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11217",
+   "ngay": "2026-11-29",
+   "chu_de": "G2A PHAN QUYET CUOI DUNG LICH",
+   "thu_muc": "V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129",
+   "bao_cao": [
+    "V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129/REPORT_V11217.md"
+   ],
+   "ngu_canh": [
+    "V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129/CONVERSATION_CONTEXT_V11217_20261129.md"
+   ]
+  },
   {
    "version": "V11216",
    "ngay": "2026-11-29",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11202_BAO_MAT_MAY_CHU_20261127/CONVERSATION_CONTEXT_V11202_20261127.md"
-   ]
-  },
-  {
-   "version": "V11201",
-   "ngay": "2026-11-27",
-   "chu_de": "KIEM BU TOI 26 11",
-   "thu_muc": "V11201_KIEM_BU_TOI_26_11_20261127",
-   "bao_cao": [
-    "V11201_KIEM_BU_TOI_26_11_20261127/REPORT_V11201.md"
-   ],
-   "ngu_canh": [
-    "V11201_KIEM_BU_TOI_26_11_20261127/CONVERSATION_CONTEXT_V11201_20261127.md"
    ]
   }
  ]

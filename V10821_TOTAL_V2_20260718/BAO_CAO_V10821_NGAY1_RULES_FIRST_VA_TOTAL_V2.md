@@ -45,6 +45,8 @@ Root cause (đọc code `generate_final_bundle`, main.py): điểm = WR × stren
 
 ## PHẦN 2 — BACKTEST TẦNG TỔNG HỢP (165 NGÀY, 20/12/2025 → 17/07/2026)
 
+> ⚠ **RÚT LẠI — RL-064 (29/11/2026, V11217):** backtest 165 ngày M2s COVERAGE-RULES «leak-safe … thắng bundle +5.7→+11.6pp BT» (và «60d gần +10/+8.3/+15pp») — SAI: backtest dựng bằng union MRE SAU giờ xổ (V10874 đo «Union hậu-xổ thổi phồng ~+12pp»), nên mọi số backtest trong khung này (kể cả các biến thể V10823/V10824) không dùng làm căn cứ. Lane trước giờ xổ 21/07→28/11 (n 381): M2s − M0 bạch thủ −0,26pp (KTC95 −6,3…+5,8) ⇒ phán quyết `KHONG_DAT` · quyết định đã dựa vào: chọn M2s làm phương pháp lane — luồng số CHƠI mỗi ngày của owner — cùng shadow TOTAL-V2 để đo tiến; không đổi writer official; owner còn đặt tiền thật tới 01/08 (V10945) nhưng trong kho không có bằng chứng owner đã đặt theo lane · tái lập: kho riêng `docs/g2_20261129/dot2b/scripts/pq_v10821.py` · `pb_v10821.py`.
+
 ### 2.1 Leak-check trước khi tin số
 - `mined_rules` có 11 rule nguồn ngày-D nhưng toàn cặp hợp lệ (MT←MN, MB←MN, MB←MT — nguồn quay TRƯỚC freeze miền đích). Đo thực tế trên `mined_rule_effectiveness`: **0.0% tails từ nguồn leak, cả 3 miền** → backtest M2s dùng đúng dữ liệu as-of.
 

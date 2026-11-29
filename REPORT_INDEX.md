@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-11-29 15:24:44 (giờ VN) · **493 thư mục báo cáo**
+**Sinh lúc:** 2026-11-29 23:09:03 (giờ VN) · **494 thư mục báo cáo**
 
-**Mới nhất: `V11216`** — TONG HOP 29 11 DE XUAT CUOI G2 SOAT · 2026-11-29
+**Mới nhất: `V11217`** — G2A PHAN QUYET CUOI DUNG LICH · 2026-11-29
 
-- [REPORT_V11216.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11216_TONG_HOP_29_11_DE_XUAT_CUOI_G2_SOAT_20261129/REPORT_V11216.md)
-- [CONVERSATION_CONTEXT_V11216_20261129.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11216_TONG_HOP_29_11_DE_XUAT_CUOI_G2_SOAT_20261129/CONVERSATION_CONTEXT_V11216_20261129.md)
+- [REPORT_V11217.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129/REPORT_V11217.md)
+- [CONVERSATION_CONTEXT_V11217_20261129.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129/CONVERSATION_CONTEXT_V11217_20261129.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11217` | 2026-11-29 | G2A PHAN QUYET CUOI DUNG LICH | [REPORT_V11217.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129/REPORT_V11217.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129/CONVERSATION_CONTEXT_V11217_20261129.md) | ✓ |
 | `V11216` | 2026-11-29 | TONG HOP 29 11 DE XUAT CUOI G2 SOAT | [REPORT_V11216.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11216_TONG_HOP_29_11_DE_XUAT_CUOI_G2_SOAT_20261129/REPORT_V11216.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11216_TONG_HOP_29_11_DE_XUAT_CUOI_G2_SOAT_20261129/CONVERSATION_CONTEXT_V11216_20261129.md) | ✓ |
 | `V11215` | 2026-11-29 | G3B THIET KE CHI MIEN PHI VA BAY CHI PHI | [REPORT_V11215.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11215_G3B_THIET_KE_CHI_MIEN_PHI_VA_BAY_CHI_PHI_20261129/REPORT_V11215.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11215_G3B_THIET_KE_CHI_MIEN_PHI_VA_BAY_CHI_PHI_20261129/CONVERSATION_CONTEXT_V11215_20261129.md) | ✓ |
 | `V11214` | 2026-11-29 | TINH LAI 180 CACH MT HYBRID MAY RUI | [REPORT_V11214.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11214_TINH_LAI_180_CACH_MT_HYBRID_MAY_RUI_20261129/REPORT_V11214.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11214_TINH_LAI_180_CACH_MT_HYBRID_MAY_RUI_20261129/CONVERSATION_CONTEXT_V11214_20261129.md) | ✓ |

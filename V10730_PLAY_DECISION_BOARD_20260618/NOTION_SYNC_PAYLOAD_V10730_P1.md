@@ -58,6 +58,9 @@ Owner phản biện đúng: "trần" sai từ — tín hiệu **CÓ**, nằm ở
 - **Bằng chứng:** 2-số coverage 30d MB 41.9% / MN 58.1% / MT 58.1% (vs 1-số 22.6/45.2/32.3). "Trần thật" (cả 2 trượt) MN/MT chỉ ~32-42% ngày.
 - **Đo EV** bằng đúng mô hình owner (cost 18k/điểm, payout 98k/điểm/nháy, per-đài): `ev_song_thu_shadow` + `/api/admin/ev-song-thu` + panel /monitoring.
 - **Kết quả 90d (nuanced):** MN T2/T3→1 số (phụ −EV), T5-CN→song thủ; MT T2 phụ +151% / T6T7→1 số; MB T3→1 số (+109%), CN→song thủ +318%, T5/T7 song thủ.
+
+> ⚠ **RÚT LẠI — RL-065 (29/11/2026, V11217):** «MT T2 phụ +151% … CN→song thủ» và cả bảng khuyến cáo 1 số / song thủ theo miền×thứ — số trong mẫu, n ~13/thứ (mục gốc ghi «directional»). Đo tiến 19/06→28/11: ngày luật khuyến song thủ (luật dự báo ROI đuôi TB +37,3%) số phụ thực tế −12,6% (z −1,07); ngày không khuyến +11,1% (z +1,42); hiệu −23,7 điểm (z −1,75) — ngược chiều luật · quyết định đã dựa vào: BẢNG NÊN CHƠI (panel admin, dựng để owner chọn số chơi) hiện «SONG THỦ a–b» theo luật này từ 18/06; owner đặt tiền thật tới 01/08 (V10945); kho chỉ ghi owner đánh bạch thủ (V10938, 01/08) và lời owner 05/07 chê song thủ MN tốn vốn (V10777) — không có bằng chứng owner đã đánh song thủ theo board; từ 01/08 dừng tiền thật (QD-013) · tái lập: kho riêng `docs/g2_20261129/dot2b/scripts/pb_v10730.py` (mục [5]).
+
 - **Caveat:** payout 1-ăn-98 hơi rộng + n~13/thứ → directional. SHADOW (output_eligible=0), chưa đụng ví/official.
 - **An toàn:** 4 bảng official hash IDENTICAL; health 200; ev 401; private push 73101a9.
 
@@ -76,6 +79,9 @@ Owner: trộn-2-đầu +tiền nhưng không bền → GO dựng tracker. Verify
 - **Trộn-2-đầu KHÔNG bền** (56d chẻ cửa sổ 14d): ngày lỗ > ngày lãi cả 3 miền; dấu đảo +/−/+/−; MN +tiền chủ yếu do ADAPTIVE leakage ảo + cửa sổ may; MB cả 56d thực ra −1.85M.
 - Dựng `pnl_forward_track_shadow` + `/api/admin/pnl-forward-track` + panel + **cron 22:30**. 6 chiến lược, 50 điểm, giá lô đúng, cờ leakage + max chuỗi lỗ.
 - **Readout 22d:** EV-gate +30M / max chuỗi lỗ 3 / sạch = **tốt nhất**; Song-thủ-LANE +50.3M nhưng **leakage ảo + forward −3.7M**; 1 số −17.9M; Best-flow max chuỗi lỗ 12.
+
+> ⚠ **RÚT LẠI — RL-060 (29/11/2026, V11217):** «EV-gate +30M / max chuỗi lỗ 3 / sạch = tốt nhất» — SAI: 22 ngày trong cửa sổ chọn; bản «sạch» dùng bundle dựng bù; chuỗi lỗ 3 là do ngày nghỉ (P(H0 ≤ 3) = 0,27). Đo tiến 19/06→28/11 (489 miền-ngày): EV-gate −136,2tr (ROI −11,5%, z −1,51); cỡ công bố ROI +18,6% bị bác (−12,4% ở bản bỏ bundle dựng bù, z −4,9). Phán quyết cuối `KHONG_CO_NGUONG` · quyết định đã dựa vào: chỉ next_action «EV-gate hiện tốt nhất» — không thấy quyết định nào dẫn số này; owner còn đặt tiền thật tới 01/08 (V10945), dừng từ 01/08 (QD-013) · tái lập: kho riêng `docs/g2_20261129/dot2b/scripts/pq_v10730.py` · `pb_v10730.py`.
+
 - Khuyến nghị: **KHÔNG đổi board theo trộn-2-đầu**; theo dõi cột forward 2-3 tuần.
 - An toàn: 4 bảng official hash IDENTICAL; health 200; pnl 401; SHADOW; private push d0f018b.
 

@@ -7,6 +7,9 @@
 ## Bối cảnh liền trước
 
 - V10821 (19:39): Total-V2 shadow live — backtest 165d M2s thắng bundle +5.7→+11.6pp BT.
+
+> ⚠ **RÚT LẠI — RL-064 (29/11/2026, V11217):** backtest 165 ngày M2s COVERAGE-RULES «leak-safe … thắng bundle +5.7→+11.6pp BT» (và «60d gần +10/+8.3/+15pp») — SAI: backtest dựng bằng union MRE SAU giờ xổ (V10874 đo «Union hậu-xổ thổi phồng ~+12pp»), nên mọi số backtest trong khung này (kể cả các biến thể V10823/V10824) không dùng làm căn cứ. Lane trước giờ xổ 21/07→28/11 (n 381): M2s − M0 bạch thủ −0,26pp (KTC95 −6,3…+5,8) ⇒ phán quyết `KHONG_DAT` · quyết định đã dựa vào: chọn M2s làm phương pháp lane — luồng số CHƠI mỗi ngày của owner — cùng shadow TOTAL-V2 để đo tiến; không đổi writer official; owner còn đặt tiền thật tới 01/08 (V10945) nhưng trong kho không có bằng chứng owner đã đặt theo lane · tái lập: kho riêng `docs/g2_20261129/dot2b/scripts/pq_v10821.py` · `pb_v10821.py`.
+
 - V10822 (21:00): lane `TOTAL_V2_RULES_V1` live (ghi số trước giờ xổ) + vá cron shadow 19:14→20:50.
 - V10822b (21:44): backup hoàn chỉnh + rollback script + ngày-0 18/07 ghi vào lane: MN [31,38]✗ · MT [41,46] 46✓phụ · MB [93,86] 86✓phụ.
 - Owner nhìn thấy panel hiển thị 93 ✗ (lose) và hỏi 4 ý: verify kỹ chưa / trung thực không / làm nổi bật / thử hết phương pháp chưa + lệnh đặt tên panel.
