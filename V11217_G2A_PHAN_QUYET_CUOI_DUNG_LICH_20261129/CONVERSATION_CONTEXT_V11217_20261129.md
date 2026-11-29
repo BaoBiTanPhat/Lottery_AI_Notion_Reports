@@ -13,6 +13,8 @@
 | 29/11 ~19:23 | *«Một số tiêu chí, cơ chế, học tập retrain mà anh không thể nhớ nổi nữa em cần tìm hiểu thêm , đọc thêm tài liệu notion liên quan , làm sao để rà soát lại toàn bộ từng ngóc nghách , không bỏ sót điểm nào để tổng kết toàn bộ , toàn lực hơn , cấm làm bừa làm cẩu thả nha em . hệ thống đã quá cũ kỹ rất rất nhiều thông tin cần xem xét đó em .»* | YÊU_CẦU |
 | 29/11 ~19:28 | *«Còn nữa em sao em lại cứ thụ động vậy em? các luận điệm , các yêu cầu điều chỉnh code fix , test , thử nghiệm, các kế hoạch, lịch mà trước đây anh và em cùng nhau nghiên cứu và xử lý ở từng giai đoạn thực nghiện , chạy thử landtesst cấc thứ nữa em sao em lại bỏ qua chỗ này?»* | YÊU_CẦU + CHIA_SẺ |
 
+> **ĐÍNH CHÍNH GIỜ (30/11 ~04:00):** giờ máy lúc anh gửi (bản chép phiên Claude Code): «Trong suốt quá trình…» 19:18:11 · «Một số tiêu chí…» 19:22:46 · «Còn nữa em sao em lại cứ thụ động…» **19:31:49** (bảng trên ghi ~19:15 / ~19:23 / ~19:28 — dòng ~19:28 sai, em suy từ giờ lệnh chứ không đọc timestamp) · «Câu 1: …» 12:39:17. Sổ tương tác đã thêm dòng đính chính.
+
 Ba yêu cầu 19:15 · 19:23 · 19:28 (tổng kết TOÀN BỘ từ lúc cài đặt + đề xuất hệ thống cuối) là việc riêng — bản **V11218**, báo cáo công khai riêng; bản
 này chỉ ghi nhận. Giờ hai dòng cuối trong sổ tương tác ghi nhầm «~19:30» / «~19:40»; có dòng đính chính ngay dưới (sổ chỉ thêm). Bốn câu anh quyết
 (V11216 mục 4.3) vẫn chờ.
