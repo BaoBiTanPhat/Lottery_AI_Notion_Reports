@@ -33,7 +33,13 @@ Không có lời owner nào khác sau 19:31:49 tới lúc viết bài. Giờ đ�
 
 ## 4. Cổng báo cáo
 
-(điền sau khi đẩy — dòng ngay dưới)
+| cổng (sau khi đẩy, 30/11 04:17) | kết quả |
+|---|---|
+| `_v10921_report_gate.py V11218` (②) | ĐẠT — đủ 9 phần, đã commit, evidence 3 tệp |
+| `_v10921_report_gate.py` toàn dải (①) | thoát 1: 39/294 bản thiếu hoặc chưa đủ — đều là nợ CŨ (vd V11124–V11130, V11039B); V11210 → V11218 đều ĐẠT |
+| `_v11085` · `_v11088` `--tep` (5 tệp mới) | SẠCH (bản thiết kế: 1 chỗ cổng cửa sổ chọn bắt nhầm tên biến — thêm chú thích «việc TẮT, không phải số đo», không đụng cổng) |
+| đối chiếu MÁY câu trích (`--rong`) | bài này 21/21 · bài chính 59/59 |
+| quét lộ | 0 (bản lọc bỏ 54 hàng bảng + 55 dòng về vận hành / an toàn máy chủ) |
 
 ## 5. Vấp ở đâu
 
