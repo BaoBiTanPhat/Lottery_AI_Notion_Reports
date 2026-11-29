@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-11-29 12:57:20",
- "tong_thu_muc": 490,
- "latest_version": "V11213",
+ "_sinh_luc_vn": "2026-11-29 13:39:26",
+ "tong_thu_muc": 491,
+ "latest_version": "V11214",
  "latest": {
-  "version": "V11213",
+  "version": "V11214",
   "ngay": "2026-11-29",
-  "chu_de": "GOI GON G1 DONG HAN CONG K4",
-  "thu_muc": "V11213_GOI_GON_G1_DONG_HAN_CONG_K4_20261129",
+  "chu_de": "TINH LAI 180 CACH MT HYBRID MAY RUI",
+  "thu_muc": "V11214_TINH_LAI_180_CACH_MT_HYBRID_MAY_RUI_20261129",
   "bao_cao": [
-   "V11213_GOI_GON_G1_DONG_HAN_CONG_K4_20261129/REPORT_V11213.md"
+   "V11214_TINH_LAI_180_CACH_MT_HYBRID_MAY_RUI_20261129/REPORT_V11214.md"
   ],
   "ngu_canh": [
-   "V11213_GOI_GON_G1_DONG_HAN_CONG_K4_20261129/CONVERSATION_CONTEXT_V11213_20261129.md"
+   "V11214_TINH_LAI_180_CACH_MT_HYBRID_MAY_RUI_20261129/CONVERSATION_CONTEXT_V11214_20261129.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11214",
+   "ngay": "2026-11-29",
+   "chu_de": "TINH LAI 180 CACH MT HYBRID MAY RUI",
+   "thu_muc": "V11214_TINH_LAI_180_CACH_MT_HYBRID_MAY_RUI_20261129",
+   "bao_cao": [
+    "V11214_TINH_LAI_180_CACH_MT_HYBRID_MAY_RUI_20261129/REPORT_V11214.md"
+   ],
+   "ngu_canh": [
+    "V11214_TINH_LAI_180_CACH_MT_HYBRID_MAY_RUI_20261129/CONVERSATION_CONTEXT_V11214_20261129.md"
+   ]
+  },
   {
    "version": "V11213",
    "ngay": "2026-11-29",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11199_VA_GOC_PRINT_CHET_SAU_1920_20261126/CONVERSATION_CONTEXT_V11199_20261126.md"
-   ]
-  },
-  {
-   "version": "V11198",
-   "ngay": "2026-11-26",
-   "chu_de": "DON DEP DOT0B SAO LUU NGOAI VPS",
-   "thu_muc": "V11198_DON_DEP_DOT0B_SAO_LUU_NGOAI_VPS_20261126",
-   "bao_cao": [
-    "V11198_DON_DEP_DOT0B_SAO_LUU_NGOAI_VPS_20261126/REPORT_V11198.md"
-   ],
-   "ngu_canh": [
-    "V11198_DON_DEP_DOT0B_SAO_LUU_NGOAI_VPS_20261126/CONVERSATION_CONTEXT_V11198_20261126.md"
    ]
   }
  ]

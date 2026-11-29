@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-11-29 12:57:20 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-11-29 13:39:26 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -13,10 +13,13 @@
 | `FU-462` | `DD2711` | Dọn dẹp cuốn chiếu — Đợt 1 đã chạy sống 28/11 (kiểm trong ngày 18/18); | **30/11** | `AWAITING_OWNER_OK` |
 | `FU-185` | `DD0809` | Tinh gọn lane hết hạn — `.sh` lane MB: owner duyệt 1D, làm thứ Hai 30/ | **30/11** | `READY_NOT_DEPLOYED` |
 | `FU-456` | `DOLX-456` | Nhãn `DO_TIEN` của luật — ĐÃ SỬA, đã đo lại; chờ lần đào 30/11 ghi nhậ | **30/11** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-472` | `KS0112` | `experimental_preview_shadow` bị ghi lại sau giờ xổ — 4 bộ theo dõi đa | **01/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-469` | `DD0112` | G2 dừng bộ máy thử nghiệm chạy bằng cron + G6 lệnh tổng kết tháng/kiểm | **01/12** | `READY_NOT_DEPLOYED` |
-| `FU-468` | `UI0312` | `/choi` trung thực — demo v2: nhãn giữ + dòng «không phải tín hiệu lợi | **03/12** | `AWAITING_OWNER_OK` |
+| `FU-471` | `QD0312-1` | Theo dõi TRÊN GIẤY `MT_HYBRID_V1` 143 ngày MT (không đặt tiền) — owner | **03/12** | `OWNER_DECISION_NEEDED` |
+| `FU-468` | `UI0312` | `/choi` trung thực — demo mục 3 trả lời Câu 1 bằng số tính lại (V11214 | **03/12** | `AWAITING_OWNER_OK` |
 | `FU-470` | `DO0312` | G3b chạy khô «chỉ model miễn phí» trên bản sao (0 lượt gọi API) rồi tr | **03/12** | `READY_TO_BUILD_MEASUREMENT_ONLY` |
 | `FU-131` | `DPLX-131` | Khối «Trải nghiệm hôm nay» /du-doan-test — GIỮ MỞ `BLOCKED` (agent tự  | **03/12** | `BLOCKED` |
+| `FU-473` | `BC0512-1` | Rút lại các tuyên bố hiệu quả HYBRID/ADAPTIVE đo sau giờ xổ hoặc trong | **05/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-466` | `BC0512` | Rút lại «P&L theo khuyến nghị `/choi`» từ 28/06 — số SẠCH «luôn đánh đ | **05/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-154` | `TDLX-154` | V88 6 tab mới (Phase Checkpoints trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` | **15/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-155` | `TDLX-155` | V89 6 tab (Phase Findings trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` (agent | **15/12** | `MEASURED_ROOT_CAUSE` |
@@ -36,7 +39,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11213` — GOI GON G1 DONG HAN CONG K4 (2026-11-29)
+**Báo cáo mới nhất:** `V11214` — TINH LAI 180 CACH MT HYBRID MAY RUI (2026-11-29)
 
 ---
 

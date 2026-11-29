@@ -1,0 +1,106 @@
+# _v11214_so_sanh_phuong_phap.py — chạy TRÊN VPS (DB mode=ro) 29/11 13:28:58; hai dòng đầu = sha256 (16 ký tự) của _v11214_so_sanh_phuong_phap.py và _v11212_tong_ket.py đã chạy
+7f5fe3422513ac7b
+6181f996e4d00ac0
+13:28:58
+SO SÁNH PHƯƠNG PHÁP V11214 — 2026-07-01 → 2026-11-28 · DB mode=ro · chạy 2026-11-29 13:28:59
+  chuỗi (miền × kiểu × nguồn): 252 · đủ ≥ 60 ngày: 180 · lane 39 tên · model 16 tên
+
+[A] XẾP HẠNG LỜI/LỖ THẬT (thước 50 điểm/số/đài, luôn đánh đủ) — 15 cao nhất · 5 thấp nhất
+  | hạng | miền | kiểu | nguồn | ngày | vòng quay | THẬT | ngẫu nhiên kỳ vọng | z |
+  | 1 | MT | ST | lane:MT_ADAPTIVE_EXPLOIT_V1 | 117 | 384tr | +130.2tr | -7.7tr | +3.24 |
+  | 2 | MT | BT | lane:MT_HYBRID_V1 | 150 | 328tr | +112.5tr | -6.6tr | +3.01 |
+  | 3 | MT | ST | lane:MT_HYBRID_V1 | 150 | 328tr | +112.5tr | -6.6tr | +3.01 |
+  | 4 | MT | BT | lane:MT_ADAPTIVE_EXPLOIT_V1 | 117 | 253tr | +99.9tr | -5.1tr | +3.03 |
+  | 5 | MT | ST | model:glm-5.1 | 110 | 486tr | +92.2tr | -9.7tr | +2.13 |
+  | 6 | MN | ST | model:random-forest | 151 | 855tr | +85.8tr | -17.1tr | +1.62 |
+  | 7 | MN | ST | model:claude-sonnet-4-6 | 125 | 706tr | +73.5tr | -14.1tr | +1.52 |
+  | 8 | MN | BT | model:claude-opus-4-6 | 137 | 388tr | +67.8tr | -7.8tr | +1.76 |
+  | 9 | MN | ST | model:lstm | 151 | 855tr | +66.2tr | -17.1tr | +1.31 |
+  | 10 | MT | ST | model:deepseek-reasoner | 66 | 292tr | +66.1tr | -5.8tr | +1.94 |
+  | 11 | MT | ST | model:claude-opus-4-6 | 131 | 578tr | +64.1tr | -11.6tr | +1.44 |
+  | 12 | MT | ST | choi_khoa | 134 | 536tr | +61.4tr | -10.7tr | +1.43 |
+  | 13 | MT | ST | lane:MT_DEHERD_V1 | 123 | 538tr | +49.8tr | -10.8tr | +1.20 |
+  | 14 | MT | BT | model:lstm | 151 | 330tr | +42.1tr | -6.6tr | +1.23 |
+  | 15 | MN | ST | model:claude-opus-4-6 | 135 | 765tr | +38.6tr | -15.3tr | +0.90 |
+  | 176 | MN | ST | model:gpt-oss-120b | 113 | 639tr | -80.4tr | -12.8tr | -1.23 |
+  | 177 | MB | ST | model:xgboost | 151 | 408tr | -89.2tr | -8.2tr | -1.85 |
+  | 178 | MN | ST | model:gemini-2.5-flash | 151 | 855tr | -100.4tr | -17.1tr | -1.30 |
+  | 179 | MT | BT | model:meta-learning | 151 | 330tr | -119.6tr | -6.6tr | -2.85 |
+  | 180 | MT | ST | model:meta-learning | 151 | 661tr | -160.8tr | -13.2tr | -2.65 |
+  180 chuỗi · z > +1,96: 5 (nếu ngẫu nhiên kỳ vọng ~4.5) · z < −1,96: 3 · z lớn nhất +3.24 · số chuỗi lời (THẬT > 0): 80/180
+
+[B] «LỜI NHẤT» KHI KHÔNG AI BIẾT GÌ — số ngày t chấm với kết quả ngày t+s, s = 1…60 (CHỈ tương lai), cùng 180 chuỗi
+  THẬT: z lớn nhất +3.24 · lời lớn nhất +130.2tr (MT ST lane:MT_ADAPTIVE_EXPLOIT_V1)
+  LỆCH (không ai biết gì): z lớn nhất trung vị +2.60 · khoảng 5%–95% [+1.82, +3.32] · lời lớn nhất trung vị +93.4tr · [+59.5tr, +148.7tr]
+  ⇒ phương pháp lời nhất THẬT đứng ở phân vị 85% của «may mắn nhất» khi lệch ngày (z) · 88% (tiền)
+
+[B2] LỜI ĐỀU CẢ HAI NỬA — thật: MT BT lane:MT_ADAPTIVE_EXPLOIT_V1 có min(z nửa đầu, z nửa sau) = +2.15
+  khi không ai biết gì: 50/60 lần lệch tương lai hợp lệ · trung vị +1.30 · lớn nhất +2.21 · số lần ≥ thật: 1/50 ⇒ p ≈ 0.04 (các lần lệch chồng lấn nhau ⇒ p chỉ là ước lượng thô)
+
+[C] «CHỌN PHƯƠNG PHÁP ĐANG LỜI NHẤT RỒI ĐÁNH TUẦN SAU» — từng miền × kiểu, đổi mỗi thứ Hai, ngày đánh NGOÀI cửa sổ chọn
+  | cửa sổ chọn | kiểu | miền | ngày đánh | số lần đổi phương pháp | THẬT | ngẫu nhiên kỳ vọng | ±1 độ lệch chuẩn | z |
+  | 30 ngày | ST | MN | 116 | 9 | +50.4tr | -13.1tr | 55.5tr | +1.14 |
+  | 30 ngày | ST | MT | 111 | 9 | +8.1tr | -8.7tr | 45.4tr | +0.37 |
+  | 30 ngày | ST | MB | 116 | 11 | -4.0tr | -6.2tr | 38.1tr | +0.06 |
+  | 30 ngày | BT | MN | 114 | 11 | -8.6tr | -6.4tr | 39.1tr | -0.06 |
+  | 30 ngày | BT | MT | 107 | 10 | +30.6tr | -4.7tr | 33.4tr | +1.06 |
+  | 30 ngày | BT | MB | 109 | 12 | -5.0tr | -2.9tr | 26.4tr | -0.08 |
+  | 30 ngày | GỘP | 3 miền × 2 kiểu | 673 | — | +71.5tr | -42.0tr | 99.7tr | +1.14 |
+  | 60 ngày | ST | MN | 90 | 3 | +73.7tr | -10.2tr | 49.0tr | +1.71 |
+  | 60 ngày | ST | MT | 75 | 5 | -20.2tr | -5.6tr | 36.3tr | -0.40 |
+  | 60 ngày | ST | MB | 89 | 8 | -34.0tr | -4.7tr | 33.3tr | -0.88 |
+  | 60 ngày | BT | MN | 76 | 6 | -4.4tr | -4.3tr | 32.0tr | -0.00 |
+  | 60 ngày | BT | MT | 77 | 8 | -16.4tr | -3.4tr | 28.3tr | -0.46 |
+  | 60 ngày | BT | MB | 74 | 10 | -16.6tr | -2.0tr | 21.8tr | -0.67 |
+  | 60 ngày | GỘP | 3 miền × 2 kiểu | 481 | — | -17.9tr | -30.1tr | 84.4tr | +0.15 |
+  | 90 ngày | ST | MN | 55 | 2 | +12.0tr | -6.2tr | 38.3tr | +0.48 |
+  | 90 ngày | ST | MT | 52 | 3 | +11.8tr | -4.0tr | 30.6tr | +0.52 |
+  | 90 ngày | ST | MB | 53 | 6 | -4.0tr | -2.7tr | 25.3tr | -0.05 |
+  | 90 ngày | BT | MN | 44 | 4 | +3.2tr | -2.5tr | 24.3tr | +0.23 |
+  | 90 ngày | BT | MT | 55 | 5 | -11.9tr | -2.4tr | 23.9tr | -0.40 |
+  | 90 ngày | BT | MB | 39 | 5 | +20.9tr | -1.1tr | 15.8tr | +1.38 |
+  | 90 ngày | GỘP | 3 miền × 2 kiểu | 298 | — | +31.9tr | -18.9tr | 66.7tr | +0.76 |
+
+[D] HAI NỬA — 10 chuỗi lời nhất nửa đầu (2026-07-01 → trước 2026-09-15) ⇒ nửa sau
+  | miền | kiểu | nguồn | nửa đầu THẬT (z) | nửa sau THẬT (z) |
+  | MN | ST | model:smart-ensemble | +94.1tr (+2.28) | -67.1tr (-1.31) |
+  | MT | ST | lane:MT_ADAPTIVE_EXPLOIT_V1 | +87.4tr (+2.66) | +42.8tr (+1.84) |
+  | MT | ST | model:gpt-oss-120b | +69.9tr (+2.53) | -48.9tr (-1.14) |
+  | MN | BT | model:smart-ensemble | +69.1tr (+2.30) | -31.1tr (-0.85) |
+  | MT | BT | lane:MT_ADAPTIVE_EXPLOIT_V1 | +54.6tr (+2.15) | +45.3tr (+2.15) |
+  | MT | ST | model:claude-opus-4-6 | +51.2tr (+1.49) | +12.9tr (+0.51) |
+  | MT | BT | lane:MT_HYBRID_V1 | +50.9tr (+1.94) | +61.6tr (+2.32) |
+  | MT | ST | lane:MT_HYBRID_V1 | +50.9tr (+1.94) | +61.6tr (+2.32) |
+  | MN | BT | model:claude-opus-4-6 | +49.5tr (+1.68) | +18.3tr (+0.76) |
+  | MN | ST | model:lstm | +45.1tr (+1.19) | +21.1tr (+0.66) |
+  10 chuỗi đó: nửa đầu +622.7tr (z +6.16) ⇒ nửa sau +116.5tr (kỳ vọng -47.2tr, z +1.55)
+  tương quan thứ hạng (Spearman) z nửa đầu × nửa sau, 156 chuỗi: -0.013 (không đoán trước được ⇒ ≈ 0; sai số ≈ ±0.08)
+
+[E] PHƯƠNG PHÁP /choi ĐANG KHOÁ (phương án B) — đứng riêng, đánh đủ mọi ngày có số
+  MT ST lane:MT_HYBRID_V1: 150 ngày · THẬT +112.5tr (kỳ vọng -6.6tr, z +3.01) · nửa đầu +50.9tr (z +1.94) · nửa sau +61.6tr (z +2.32)
+  MT ST lane:MT_ADAPTIVE_BUDGET_SELECTOR_V1: 151 ngày · THẬT +0.9tr (kỳ vọng -13.2tr, z +0.25) · nửa đầu -19.4tr (z -0.32) · nửa sau +20.3tr (z +0.68)
+  MB ST lane:MB_SCREEN_ADAPTIVE_V1: 121 ngày · THẬT +23.2tr (kỳ vọng -6.1tr, z +0.77) · nửa đầu -49.4tr (z -1.95) · nửa sau +72.5tr (z +2.60)
+  MB BT lane:MB_SCREEN_ADAPTIVE_V1: 121 ngày · THẬT +3.2tr (kỳ vọng -3.3tr, z +0.23) · nửa đầu -32.7tr (z -1.83) · nửa sau +36.0tr (z +1.73)
+  MT ST choi_khoa: 134 ngày · THẬT +61.4tr (kỳ vọng -10.7tr, z +1.43) · nửa đầu +28.2tr (z +0.97) · nửa sau +33.2tr (z +1.06)
+  MB ST choi_khoa: 130 ngày · THẬT -24.2tr (kỳ vọng -6.6tr, z -0.45) · nửa đầu -26.9tr (z -0.92) · nửa sau +2.6tr (z +0.21)
+  MT ST official: 151 ngày · THẬT -48.1tr (kỳ vọng -13.2tr, z -0.63) · nửa đầu -34.1tr (z -0.69) · nửa sau -14.0tr (z -0.19)
+  MB ST official: 151 ngày · THẬT -30.4tr (kỳ vọng -8.2tr, z -0.51) · nửa đầu -48.4tr (z -1.43) · nửa sau +18.0tr (z +0.71)
+  MN BT official: 151 ngày · THẬT -25.7tr (kỳ vọng -8.6tr, z -0.38) · nửa đầu -28.9tr (z -0.77) · nửa sau +3.2tr (z +0.23)
+
+[F] KHỐI CHƯA AI NHÌN — 2026-05-07 → 2026-06-30, cùng mã lane (kiểm ngoài cửa sổ chính)
+  MT BT lane:MT_HYBRID_V1: 53 ngày · THẬT +5.5tr (kỳ vọng -2.3tr, z +0.33)
+  MT ST lane:MT_HYBRID_V1: 53 ngày · THẬT +5.5tr (kỳ vọng -2.3tr, z +0.33)
+  MT BT lane:MT_ADAPTIVE_EXPLOIT_V1: 53 ngày · THẬT +5.5tr (kỳ vọng -2.3tr, z +0.33)
+  MT ST lane:MT_ADAPTIVE_EXPLOIT_V1: 53 ngày · THẬT -18.4tr (kỳ vọng -4.7tr, z -0.41)
+  MT BT official (đối chứng): 55 ngày · THẬT -32.4tr (kỳ vọng -2.4tr, z -1.25)
+
+[G] MÔ PHỎNG H0 — 4000 lần, hạt giống 11214, 180 chuỗi (≥ 60 ngày)
+  (a) z lớn nhất thật +3.24 — mô phỏng: trung vị +2.80 · 95% +3.68 ⇒ p = 0.179
+  (b) lời đều hai nửa thật +2.15 (MT BT lane:MT_ADAPTIVE_EXPLOIT_V1) — mô phỏng: trung vị +1.54 · 95% +2.19 ⇒ p = 0.062
+  (chỉ có ý nghĩa khi p < 0,05 SAU khi đã tính việc soi toàn bộ chuỗi — đây đúng là p đó)
+
+SO_SANH_V11214=XONG
+
+real	0m36.958s
+user	0m34.661s
+sys	0m1.761s
