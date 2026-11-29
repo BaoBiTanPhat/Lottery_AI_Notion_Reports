@@ -1,0 +1,53 @@
+# V11213 — bằng chứng (chạy lại 2026-11-29 12:52:20)
+
+## cổng thử nghiệm K4 — --thu-chan
+  ✓ sạch — không tệp mới: CHO QUA
+  ✓ tệp shadow mới chưa khai: CHẶN
+  ✓ khai đủ + owner duyệt: CHO QUA
+  ✓ cần > 120 ngày, không owner: CHẶN
+  ✓ khai sai n cần: CHẶN
+  ✓ thêm model vào registry không duyệt: CHẶN
+  ✓ tệp phân tích thường (không dáng thử nghiệm): CHO QUA
+  ✓ chính tệp cổng (tên có `_cong_`): CHO QUA
+  ✓ K4: thử nghiệm nhỏ từ 29/11, không owner: CHẶN
+  ✓ K4: thử nghiệm nhỏ từ 29/11, có owner QD: CHO QUA
+  ✓ K4: owner_duyet không phải mã QD: CHẶN
+THU_CHAN_V11208=DAT (11 ca)
+exit 0
+
+## cổng thử nghiệm — trạng thái sạch (không tệp mới đang stage)
+  [cổng] THU_NGHIEM_V11208=SACH — 0 tệp mới đang stage soát
+exit 0
+
+## thử trên git thật lúc 12:1x (nguyên văn đã ghi trong phiên)
+[1] sạch: [cổng] THU_NGHIEM_V11208=SACH — 0 tệp mới đang stage soát
+[2] tệp shadow mới chưa khai: ✗ K1 TRƯỢT: web/backend/_v11213_x_shadow.py trông như thử nghiệm mới nhưng chưa khai trong docs/DANG_KY_THU_NGHIEM.json · CHAN · exit 1
+[3] khai đủ, n 15 ngày, bắt đầu 30/11, KHÔNG owner: ✗ K4 TRƯỢT: TN-THU bắt đầu 2026-11-30 — từ 2026-11-29 mục tiêu «nâng tỉ lệ trúng» ĐÓNG HẲN (QD-085): mọi thử nghiệm mới phải có owner_duyet mã QD · CHAN · exit 1
+[4] khôi phục: SACH · sổ đăng ký = bản sao lưu (cmp)
+
+## sáu mặt
+============================================================================================
+  ✓ SÁU MẶT ĐỒNG BỘ · MỌI .mdc ĐỀU ĐƯỢC TỰ NẠP · KHÔNG CÒN FILE CHẾT
+============================================================================================
+  ✓ Không mục nào biến mất · không điều mới nào thiếu mặt.
+CLAUDE.md:1
+.AGENT.md:1
+.cursorrules:1
+.Antigravityrules.md:1
+AGENTS.md:1
+GEMINI.md:1
+
+## sổ quyết định
+  QD-084             🟢 khớp 1/1             (1) không chuyển sang Hermes để mong dự đoán t
+  QD-085             🟢 khớp 1/1             Duyệt gói GỌN trình 29/11 (V11212, FU-464) the
+  ✓ KHÔNG CÓ QUYẾT ĐỊNH NÀO BỊ TRÔI
+## crontab — chạy khô công cụ (không cài)
+  dừng _v10644_shadow_scoreboard.py: 1 dòng
+  dừng _mb_advanced_lane_daily.sh: 2 dòng
+  thêm G6: tổng kết tháng (20:30 ngày 1) · kiểm nguồn năm (20:40 ngày 01/01)
+  dòng đang chạy: 73 → 72
+CHAY_KHO_V11213_CRONTAB — thêm --ghi để cài
+exit 0
+TU_CHOI: ['_v10900_consistency_guard.py'] thuộc danh sách GIỮ (guard / chốt / official)
+exit 2
+crontab md5 (không đổi): 2c6d55d7

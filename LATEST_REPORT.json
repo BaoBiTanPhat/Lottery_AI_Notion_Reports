@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-11-29 11:58:54",
- "tong_thu_muc": 489,
- "latest_version": "V11212",
+ "_sinh_luc_vn": "2026-11-29 12:57:20",
+ "tong_thu_muc": 490,
+ "latest_version": "V11213",
  "latest": {
-  "version": "V11212",
+  "version": "V11213",
   "ngay": "2026-11-29",
-  "chu_de": "TONG KET 5 THANG KIEM NGUON XO",
-  "thu_muc": "V11212_TONG_KET_5_THANG_KIEM_NGUON_XO_20261129",
+  "chu_de": "GOI GON G1 DONG HAN CONG K4",
+  "thu_muc": "V11213_GOI_GON_G1_DONG_HAN_CONG_K4_20261129",
   "bao_cao": [
-   "V11212_TONG_KET_5_THANG_KIEM_NGUON_XO_20261129/REPORT_V11212.md"
+   "V11213_GOI_GON_G1_DONG_HAN_CONG_K4_20261129/REPORT_V11213.md"
   ],
   "ngu_canh": [
-   "V11212_TONG_KET_5_THANG_KIEM_NGUON_XO_20261129/CONVERSATION_CONTEXT_V11212_20261129.md"
+   "V11213_GOI_GON_G1_DONG_HAN_CONG_K4_20261129/CONVERSATION_CONTEXT_V11213_20261129.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11213",
+   "ngay": "2026-11-29",
+   "chu_de": "GOI GON G1 DONG HAN CONG K4",
+   "thu_muc": "V11213_GOI_GON_G1_DONG_HAN_CONG_K4_20261129",
+   "bao_cao": [
+    "V11213_GOI_GON_G1_DONG_HAN_CONG_K4_20261129/REPORT_V11213.md"
+   ],
+   "ngu_canh": [
+    "V11213_GOI_GON_G1_DONG_HAN_CONG_K4_20261129/CONVERSATION_CONTEXT_V11213_20261129.md"
+   ]
+  },
   {
    "version": "V11212",
    "ngay": "2026-11-29",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11198_DON_DEP_DOT0B_SAO_LUU_NGOAI_VPS_20261126/CONVERSATION_CONTEXT_V11198_20261126.md"
-   ]
-  },
-  {
-   "version": "V11197",
-   "ngay": "2026-11-26",
-   "chu_de": "DON DEP DOT2A DONG 5 PHEP DO",
-   "thu_muc": "V11197_DON_DEP_DOT2A_DONG_5_PHEP_DO_20261126",
-   "bao_cao": [
-    "V11197_DON_DEP_DOT2A_DONG_5_PHEP_DO_20261126/REPORT_V11197.md"
-   ],
-   "ngu_canh": [
-    "V11197_DON_DEP_DOT2A_DONG_5_PHEP_DO_20261126/CONVERSATION_CONTEXT_V11197_20261126.md"
    ]
   }
  ]
