@@ -1,0 +1,20 @@
+# V11215 — phép kiểm QD-061[3] có gọi API không? Chạy nhánh THẬT của _v11059_lane_ab_3tang.py (--region MN --date 2026-11-29)
+# trên máy dev, trong lớp vỏ CHẶN mọi kết nối mạng (vá socket.connect / connect_ex / create_connection / getaddrinfo, đếm mỗi lần gọi).
+    MN [T-B] deepseek-reasoner      SKIP_KHONG_CO_CONTROL
+    MN [T-B] gemini-2.5-flash       FAIL_API                   BT ctrl=23 · {'error': 'Google GenAI package not installed. Run: pip install google-genai'}
+    MN [T-B] gemini-2.5-pro         SKIP_KHONG_CO_CONTROL
+    MN [T-B] claude-opus-4-6        FAIL_API                   BT ctrl=73 · {'error': 'Anthropic package not installed. Run: pip install anthropic'}
+    MN [T-B] claude-sonnet-4-6      FAIL_API                   BT ctrl=15 · {'error': 'Anthropic package not installed. Run: pip install anthropic'}
+  ghi 0 cặp · băm 4 bảng khoá: ✓ NGUYÊN VẸN
+EXIT 0 · số lần cố ra mạng: 0 · []
+
+# Chạy khô (--dry-run) cùng ngày: claude-sonnet-4-6 ra DRY_OK ⇒ nhánh thật đi tới bước gọi provider.
+# Kết luận: các lần kiểm sổ trước KHÔNG tốn tiền (máy dev chưa cài SDK) — nhưng máy có SDK sẽ gọi API trả phí mỗi lần kiểm sổ.
+# Vá: chay_lenh QD-061[3] => ["web/backend/_v11059_lane_ab_3tang.py", "--report"] (giữ chay_lenh_cu).
+
+# --report sau vá (chỉ đọc):
+  cặp đã chấm: 470/470  ·  cặp BẤT ĐỒNG: 141
+  T-B thắng riêng 75  ·  CONTROL thắng riêng 66
+  z (chưa hiệu chỉnh VIF) = +0.76
+exit 0
+# _v10920_decision_ledger.py: QD-061 🟢 khớp 4/4 · KHÔNG CÓ QUYẾT ĐỊNH NÀO BỊ TRÔI
