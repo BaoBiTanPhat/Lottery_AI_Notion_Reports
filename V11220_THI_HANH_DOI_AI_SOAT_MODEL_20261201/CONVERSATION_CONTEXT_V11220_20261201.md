@@ -73,3 +73,15 @@ Model lớn hơn không đoán xổ số giỏi hơn — số đo 45 ngày cùng
 |---|---|
 | `_v10921_report_gate.py` ② V11220 | **ĐẠT** — đủ 9 phần, đã commit, evidence 10 tệp |
 | `_v10921_report_gate.py` ① toàn dải (chạy TRƯỚC ②) | thoát 1: 39/296 bản thiếu hoặc chưa đủ — đúng 39 nợ CŨ như lượt V11218/V11219 (22 bản thiếu hẳn = danh sách FU-444, owner đã ký «không bù» qua QD-086 C10; miễn trừ ở cổng nằm trong gói công cụ C8, chưa làm); V11220 ĐẠT |
+
+## 9. Bản tin tháng G6 — lượt đầu 01/12 20:30 (đọc 20:36)
+
+Chạy đúng giờ, `TONG_KET_V11212=XONG`; tái lập bảng đúc kết 27/11: KHỚP cả ba miền. Khoảng 01/07 → 01/12 (154 ngày), thước 50 điểm/số/đài, tính theo nháy (PRJ-SELECTION-WINDOW-001: một khoảng cố định từ đầu tháng 7 tới hôm nay, KHÔNG phải cửa sổ chọn — không có tuyên bố lợi thế nào):
+
+| cách đánh (3 miền) | vòng quay | thật | kỳ vọng ngẫu nhiên | ±1 độ lệch | z |
+|---|---|---|---|---|---|
+| bạch thủ /du-doan | 980 tr | −73,6 tr | −19,6 tr | 68,3 tr | −0,79 |
+| lô 2 số /du-doan | 1.960 tr | −132,5 tr | −39,2 tr | 96,0 tr | −0,97 |
+| số khoá /choi, luôn đánh đủ | 1.236 tr | +8,4 tr | −24,7 tr | 76,4 tr | +0,43 |
+
+Tháng 11: bạch thủ −14,4 · lô 2 số −38,6 · /choi −29,0 triệu. Cả ba cách đều trong dao động may rủi quanh mức thiệt 2%. Số bạch thủ miền Nam và song thủ miền Trung / miền Bắc khớp phép tính độc lập của agent (01/07 → 30/11 cộng ngày 01/12).

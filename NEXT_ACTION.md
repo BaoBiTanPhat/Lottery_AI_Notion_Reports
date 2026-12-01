@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-01 19:54:46 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-01 20:38:35 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -22,9 +22,9 @@
 | `FU-480` | `QD0612` | 5 ghi chú rút lại chưa gắn — owner duyệt (a) miễn trừ hẹp (QD-086 C8); | **06/12** | `OWNER_LOCK` |
 | `FU-482` | `TK0612` | 17 đề xuất rút lại MỚI (N1–N17) từ tổng kết V11218 — ghi sổ `SO_RUT_LA | **06/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-273` | `KS0612` | Ba nơi CÒN CHẠY vẫn đọc bảng lane đã nghỉ — nơi 1 (`_v10737`) ĐÃ DỪNG  | **06/12** | `MEASURED_ROOT_CAUSE` |
+| `FU-477` | `KS0712` | G6 lượt đầu (01/12 20:30) ĐÃ ĐỌC — `TONG_KET_V11212=XONG`, tái lập đúc | **07/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-270` | `SC0712-2` | Bộ chấm lane test đứng từ 03/08 — owner: đóng khi lane dừng (QD-086 C1 | **07/12** | `OWNER_LOCK` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
-| `FU-477` | `KS0712` | Kết quả G6 (tổng kết tháng 20:30 ngày 1) chưa có người đọc — làm cùng  | **07/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-474` | `SC1512` | Lỗi có sẵn lộ ra khi soát G3b (không do G3b) — combo-super NameError | **15/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-154` | `TDLX-154` | V88 6 tab mới (Phase Checkpoints trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` | **15/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-155` | `TDLX-155` | V89 6 tab (Phase Findings trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` (agent | **15/12** | `MEASURED_ROOT_CAUSE` |

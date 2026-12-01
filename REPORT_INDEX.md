@@ -2,7 +2,7 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-01 19:54:46 (giờ VN) · **497 thư mục báo cáo**
+**Sinh lúc:** 2026-12-01 20:38:35 (giờ VN) · **497 thư mục báo cáo**
 
 **Mới nhất: `V11220`** — THI HANH DOI AI SOAT MODEL · 2026-12-01
 
