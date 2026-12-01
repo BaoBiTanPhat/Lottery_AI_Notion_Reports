@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-01 13:51:50",
- "tong_thu_muc": 496,
- "latest_version": "V11219",
+ "_sinh_luc_vn": "2026-12-01 19:52:59",
+ "tong_thu_muc": 497,
+ "latest_version": "V11220",
  "latest": {
-  "version": "V11219",
+  "version": "V11220",
   "ngay": "2026-12-01",
-  "chu_de": "QUYET DINH OWNER TO HOP NO TOKEN",
-  "thu_muc": "V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201",
+  "chu_de": "THI HANH DOI AI SOAT MODEL",
+  "thu_muc": "V11220_THI_HANH_DOI_AI_SOAT_MODEL_20261201",
   "bao_cao": [
-   "V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201/REPORT_V11219.md"
+   "V11220_THI_HANH_DOI_AI_SOAT_MODEL_20261201/REPORT_V11220.md"
   ],
   "ngu_canh": [
-   "V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201/CONVERSATION_CONTEXT_V11219_20261201.md"
+   "V11220_THI_HANH_DOI_AI_SOAT_MODEL_20261201/CONVERSATION_CONTEXT_V11220_20261201.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11220",
+   "ngay": "2026-12-01",
+   "chu_de": "THI HANH DOI AI SOAT MODEL",
+   "thu_muc": "V11220_THI_HANH_DOI_AI_SOAT_MODEL_20261201",
+   "bao_cao": [
+    "V11220_THI_HANH_DOI_AI_SOAT_MODEL_20261201/REPORT_V11220.md"
+   ],
+   "ngu_canh": [
+    "V11220_THI_HANH_DOI_AI_SOAT_MODEL_20261201/CONVERSATION_CONTEXT_V11220_20261201.md"
+   ]
+  },
   {
    "version": "V11219",
    "ngay": "2026-12-01",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11206_DAO_SAU_MN_BON_THANG_20261127/CONVERSATION_CONTEXT_V11206_20261127.md"
-   ]
-  },
-  {
-   "version": "V11205",
-   "ngay": "2026-11-27",
-   "chu_de": "CAU B FU345 FU459",
-   "thu_muc": "V11205_CAU_B_FU345_FU459_20261127",
-   "bao_cao": [
-    "V11205_CAU_B_FU345_FU459_20261127/REPORT_V11205.md"
-   ],
-   "ngu_canh": [
-    "V11205_CAU_B_FU345_FU459_20261127/CONVERSATION_CONTEXT_V11205_20261127.md"
    ]
   }
  ]

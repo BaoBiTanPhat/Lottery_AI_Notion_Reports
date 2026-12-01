@@ -2,26 +2,26 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-01 13:51:50 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-01 19:52:59 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
 | `FU-472` | `KS0112` | `experimental_preview_shadow` bị ghi lại sau giờ xổ — 4 bộ theo dõi đa | **01/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-483` | `SC0212` | combo-super gọi được model OpenRouter — ĐÃ CÀI 01/12 (V11220); kiểm số | **02/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-484` | `QD0212` | Cổng phiếu MB ĐÃ TẮT 01/12 (QD-087 Câu B, V11220) — kiểm bundle MB 02/ | **02/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-487` | `SC0212-1` | Báo động đỏ giả 05:05 ĐÃ SỬA (MN 5 → 6, V11220) — kiểm lượt 05:05 + 06 | **02/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-475` | `DD0312` | G4 — thi hành SỚM theo QD-088: sớm nhất 07:30 sáng hôm sau ngày owner  | **03/12** | `AWAITING_OWNER_OK` |
+| `FU-468` | `UI0312-1` | `/choi` = số official cố định (QD-086 C1) + tiền theo nháy (C3) — 4 ản | **03/12** | `AWAITING_OWNER_OK` |
 | `FU-470` | `DO0312` | G3b chạy khô dời SAU G4 (V11216) — bề mặt người đọc gọn hơn sau khi dừ | **03/12** | `READY_TO_BUILD_MEASUREMENT_ONLY` |
 | `FU-131` | `DPLX-131` | Khối «Trải nghiệm hôm nay» /du-doan-test — GIỮ MỞ `BLOCKED` (agent tự  | **03/12** | `BLOCKED` |
 | `FU-473` | `BC0512-1` | Rút lại các tuyên bố hiệu quả HYBRID/ADAPTIVE đo sau giờ xổ hoặc trong | **05/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-466` | `BC0512` | Rút lại «P&L theo khuyến nghị `/choi`» từ 28/06 — số SẠCH «luôn đánh đ | **05/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-481` | `QD0612-1` | Bộ câu tổng kết V11218 — owner ĐÃ trả lời nhóm A + hướng Câu 14 (QD-08 | **06/12** | `OWNER_DECISION_NEEDED` |
+| `FU-481` | `QD0612-1` | Câu còn chờ owner — thêm Câu C (model AI giữ/đổi) + Câu D (gói «sửa ch | **06/12** | `OWNER_DECISION_NEEDED` |
 | `FU-480` | `QD0612` | 5 ghi chú rút lại chưa gắn — owner duyệt (a) miễn trừ hẹp (QD-086 C8); | **06/12** | `OWNER_LOCK` |
 | `FU-482` | `TK0612` | 17 đề xuất rút lại MỚI (N1–N17) từ tổng kết V11218 — ghi sổ `SO_RUT_LA | **06/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-273` | `KS0612` | Ba nơi CÒN CHẠY vẫn đọc bảng lane đã nghỉ — nơi 1 (`_v10737`) ĐÃ DỪNG  | **06/12** | `MEASURED_ROOT_CAUSE` |
-| `FU-483` | `SC0712` | combo-super không gọi được model qua OpenRouter (`ensemble_voting._get | **07/12** | `MEASURED_ROOT_CAUSE` |
-| `FU-484` | `QD0712` | Tắt cổng phiếu bạch thủ 30 ngày ở MB (owner duyệt QD-087 Câu B) | **07/12** | `OWNER_LOCK` |
-| `FU-487` | `SC0712-1` | Báo động đỏ giả 05:05 mỗi sáng — `_v10647_system_health.py:48` `PREDIC | **07/12** | `MEASURED_ROOT_CAUSE` |
-| `FU-468` | `UI0712` | `/choi` = số official cố định — owner chọn A (QD-086 C1, 01/12 10:02:0 | **07/12** | `OWNER_LOCK` |
-| `FU-475` | `DD0712` | G4 — owner duyệt Câu 1 = A (QD-086); chờ owner duyệt 4 ảnh demo (C4) + | **07/12** | `AWAITING_OWNER_OK` |
 | `FU-270` | `SC0712-2` | Bộ chấm lane test đứng từ 03/08 — owner: đóng khi lane dừng (QD-086 C1 | **07/12** | `OWNER_LOCK` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
 | `FU-477` | `KS0712` | Kết quả G6 (tổng kết tháng 20:30 ngày 1) chưa có người đọc — làm cùng  | **07/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -50,7 +50,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11219` — QUYET DINH OWNER TO HOP NO TOKEN (2026-12-01)
+**Báo cáo mới nhất:** `V11220` — THI HANH DOI AI SOAT MODEL (2026-12-01)
 
 ---
 

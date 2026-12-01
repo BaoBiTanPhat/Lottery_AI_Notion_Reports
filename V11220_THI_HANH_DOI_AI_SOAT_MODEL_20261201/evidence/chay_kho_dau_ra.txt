@@ -1,0 +1,64 @@
+[1] dựng hai bản sao (cu = mã đang chạy · moi = mã V11220) + DB chép
+    <các tệp dữ liệu đã chép vào bản sao>
+    2.4G	<tệp tạm>
+    KHONG_CO_ENV
+[2] đè tệp mới vào moi/ (bỏ CR) · sha · py_compile
+    _v11185_roster_goi_token.py    sha dcd25647bb132d6f ✓
+    combo_super.py                 sha 2da2b7b705c71f18 ✓
+    ensemble_voting.py             sha e97be574726f5f85 ✓
+    main.py                        sha 8aae333fc459986e ✓
+    _v10647_system_health.py       sha 7922ea42a4183d53 ✓
+    _v11210_kiem_fu465a.py         sha 0887bbf38643db19 ✓
+    _v11220_phat_lai_nhieu.py      sha 6eb801ffd34d1254 ✓
+    cu/ = kho thật cho cả 6 tệp ✓
+[3] phát lại generate_final_bundle 2026-11-25 → 2026-12-01 × MN/MT/MB ở cu/ rồi moi/
+    cu: 21 miền-ngày · NAP_TU: main=<tệp tạm> · DB=<tệp tạm>
+    moi: 21 miền-ngày · NAP_TU: main=<tệp tạm> · DB=<tệp tạm>
+    ngày       miền | CŨ: BT  lô2        phiếu | MỚI: BT  lô2        phiếu | model bỏ phiếu thêm(+)/bớt(−)
+    2026-11-25   MB |  12 ["12", "23"]   7 |  12 ["12", "23"]   9 |  
+    2026-11-25   MN |  12 ["12", "85"]   8 |  12 ["12", "85"]   8 |  
+    2026-11-25   MT |  27 ["27", "89"]   9 |  27 ["27", "89"]   9 |  
+    2026-11-26   MB |  80 ["80", "32"]   8 |  80 ["80", "32"]  10 |  
+    2026-11-26   MN |  92 ["92", "32"]  11 |  92 ["92", "32"]  10 |  
+    2026-11-26   MT |  80 ["80", "22"]  11 |  80 ["80", "22"]  10 |  
+    2026-11-27   MB |  28 ["28", "68"]   8 |  28 ["28", "68"]  10 |  
+    2026-11-27   MN |  17 ["17", "05"]  11 |  17 ["17", "05"]  10 |  
+    2026-11-27   MT |  98 ["98", "42"]  11 |  98 ["98", "42"]  10 |  
+    2026-11-28   MB |  27 ["27", "43"]   8 |  27 ["27", "43"]  10 |  
+    2026-11-28   MN |  79 ["79", "17"]  11 |  79 ["79", "17"]  10 |  
+    2026-11-28   MT |  75 ["75", "92"]  11 |  75 ["75", "92"]  10 |  
+    2026-11-29   MB |  48 ["48", "60"]   8 |  48 ["48", "60"]  10 |  
+    2026-11-29   MN |  47 ["47", "46"]  11 |  47 ["47", "46"]  10 |  
+    2026-11-29   MT |  27 ["27", "10"]  11 |  27 ["27", "10"]  10 |  
+    2026-11-30   MB |  93 ["93", "16"]   8 |  93 ["93", "16"]  10 |  
+    2026-11-30   MN |  83 ["83", "54"]  11 |  83 ["83", "54"]  10 |  
+    2026-11-30   MT |  02 ["02", "98"]  11 |  02 ["02", "98"]  10 |  
+    2026-12-01   MB |  93 ["93", "52"]   8 |  93 ["93", "52"]  10 |  
+    2026-12-01   MN |  46 ["46", "21"]  11 |  46 ["46", "21"]  10 |  
+    2026-12-01   MT |  60 ["60", "93"]  10 |  60 ["60", "93"]   9 |  
+    ⇒ 0/21 miền-ngày đổi số official nếu mã mới đã chạy (đọc: hệ quả của bỏ 2 model + tắt cổng MB, KHÔNG phải tốt/xấu — RM-04)
+[4] moi/: tự kiểm roster · _v11210 --db (K1–K8) · cổng combo-super từng miền (chỉ chấm, không gọi model)
+    TỰ KIỂM _v11185_roster_goi_token: 35/35
+      DAT   R_fail_closed KHONG fallback ve 8 model                    
+      DAT   R_qua_tran => fail-closed (KHONG im lang cat)              chinh sach cho mien MB co 5 mode
+    ✓ K1 MN: 10 model · thừa [] · thiếu []
+      ✓ K1 MT: 10 model · thừa [] · thiếu []
+      ✓ K1 MB: 10 model · thừa [] · thiếu []
+      ✓ K2: toàn cục 12 · còn model chết: [] · TOKEN_MODELS 8
+      ✓ K3: cửa mở ⇒ 12 (không lọc) · cờ bật cửa đóng ⇒ 10 (lọc)
+      ✓ K4: roster MN hỏng ⇒ 12 (không lọc) · miền lạ ⇒ None
+      ✓ K5: {'MN': 10, 'MT': 10, 'MB': 10, None: 12, 'XX': 12}
+      ✓ K6: 10/10 ⇒ COMPLETE (trước 10/15 ⇒ INCOMPLETE)
+         MN: 79 ngày, 842 dòng qua lọc cũ · 842 dòng qua lọc roster-đúng-ngày
+         MT: 79 ngày, 856 dòng qua lọc cũ · 856 dòng qua lọc roster-đúng-ngày
+         MB: 79 ngày, 854 dòng qua lọc cũ · 854 dòng qua lọc roster-đúng-ngày
+      ✓ K7: miền-ngày lệch: KHÔNG CÓ
+      ✓ K8: AI 3 ['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'] (đội AI ['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b']) · ML 4
+    KIEM_FU465A_V11210=DAT (10/10)
+    pool combo-super ['gemini-2.5-flash', 'claude-opus-4-6', 'gpt-oss-120b'] · khoá OpenRouter đọc được (bản sao, từ DB chép): True
+    MN: AI được phép ['gemini-2.5-flash', 'claude-opus-4-6', 'gpt-oss-120b'] · top-3 theo WR 7 ngày hôm nay ['meta-learning', 'lstm', 'gemini-2.5-flash']
+    MT: AI được phép ['gemini-2.5-flash', 'claude-opus-4-6', 'gpt-oss-120b'] · top-3 theo WR 7 ngày hôm nay ['random-forest', 'lstm', 'xgboost']
+    MB: AI được phép ['gemini-2.5-flash', 'claude-opus-4-6', 'gpt-oss-120b'] · top-3 theo WR 7 ngày hôm nay ['gpt-oss-120b', 'gemini-2.5-flash', 'meta-learning']
+[5] xoá bản sao: DA_XOA
+CHAY_KHO_V11220=DAT
+KQ_CHAY_KHO={"gio_bat_dau": "2026-12-01T19:02:51+07:00", "sha_moi": {"_v11185_roster_goi_token.py": "dcd25647bb132d6f", "combo_super.py": "2da2b7b705c71f18", "ensemble_voting.py": "e97be574726f5f85", "main.py": "8aae333fc459986e", "_v10647_system_health.py": "7922ea42a4183d53", "_v11210_kiem_fu465a.py": "0887bbf38643db19", "_v11220_phat_lai_nhieu.py": "6eb801ffd34d1254"}, "sha_cu": {"_v11185_roster_goi_token.py": "a6553626a8f7870b", "combo_super.py": "4a31e1c3c129222f", "ensemble_voting.py": "f0615a33d4660ea0", "main.py": "462baad1097f2c4e", "_v10647_system_health.py": "99970b31a5d1906a", "_v11210_kiem_fu465a.py": "9945f3888715a1ec"}, "phat_lai": {"mien_ngay": 21, "doi_so": []}, "roster_tu_kiem": "TỰ KIỂM _v11185_roster_goi_token: 35/35\n  DAT   R_fail_closed KHONG fallback ve 8 model                    \n  DAT   R_qua_tran => fail-closed (KHONG im lang cat)              chinh sach cho mien MB co 5 mode", "kiem_fu465a": "KIEM_FU465A_V11210=DAT (10/10)", "combo": {"pool": ["gemini-2.5-flash", "claude-opus-4-6", "gpt-oss-120b"], "khoa_openrouter": true, "MN": {"ai_duoc_phep": ["gemini-2.5-flash", "claude-opus-4-6", "gpt-oss-120b"], "top3_hom_nay": ["meta-learning", "lstm", "gemini-2.5-flash"], "wr": {"meta-learning": 59.9, "lstm": 40.1, "gemini-2.5-flash": 36.8, "xgboost": 35.8, "random-forest": 31.7, "gpt-oss-120b": 29.1, "claude-opus-4-6": 28.8}}, "MT": {"ai_duoc_phep": ["gemini-2.5-flash", "claude-opus-4-6", "gpt-oss-120b"], "top3_hom_nay": ["random-forest", "lstm", "xgboost"], "wr": {"random-forest": 54.6, "lstm": 49.5, "xgboost": 45.2, "gpt-oss-120b": 39.4, "claude-opus-4-6": 34.5, "meta-learning": 32.5, "gemini-2.5-flash": 25.3}}, "MB": {"ai_duoc_phep": ["gemini-2.5-flash", "claude-opus-4-6", "gpt-oss-120b"], "top3_hom_nay": ["gpt-oss-120b", "gemini-2.5-flash", "meta-learning"], "wr": {"gpt-oss-120b": 36.6, "gemini-2.5-flash": 32.5, "meta-learning": 24.2, "xgboost": 19.9, "claude-opus-4-6": 17.4, "lstm": 16.9, "random-forest": 1.1}}}, "gio_xong": "2026-12-01T19:03:50+07:00"}
