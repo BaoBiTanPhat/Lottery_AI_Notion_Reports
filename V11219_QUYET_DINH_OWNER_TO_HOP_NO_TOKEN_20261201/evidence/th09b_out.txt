@@ -1,0 +1,44 @@
+
+MN: 211 ngày · lượt trong top-3 theo loại {'model': 380, 'lane': 204, 'selector': 42, 'official': 7} · ngày có ≥ 1 lane/choi trong top-3: 106/211
+     50 ngày  lane:MN_DEHERD_V1  (lane)
+     49 ngày  model:claude-opus-4-6  (model)
+     45 ngày  model:claude-sonnet-4-6  (model)
+     42 ngày  model:combo-super  (model)
+     36 ngày  model:combo-no-token  (model)
+     35 ngày  lane:MN_ADAPTIVE_BUDGET_SELECTOR_V1  (lane)
+     35 ngày  model:smart-ensemble  (model)
+     35 ngày  model:xgboost  (model)
+     28 ngày  model:gemini-2.5-flash  (model)
+     28 ngày  lane:MN_ADAPTIVE_EXPLOIT_V1  (lane)
+     28 ngày  model:random-forest  (model)
+     28 ngày  lane:MN_TOTAL_V2_RULES_V1  (lane)
+
+MT: 211 ngày · lượt trong top-3 theo loại {'model': 449, 'lane': 181, 'lane_v2': 1, 'selector': 2} · ngày có ≥ 1 lane/choi trong top-3: 115/211
+     72 ngày  model:combo-no-token  (model)
+     64 ngày  model:combo-super  (model)
+     55 ngày  lane:MT_HYBRID_V1  (lane)
+     50 ngày  model:lstm  (model)
+     49 ngày  model:deepseek-reasoner  (model)
+     44 ngày  model:gemini-2.5-pro  (model)
+     42 ngày  model:random-forest  (model)
+     25 ngày  lane:MT_AI_CHAIN_PRESERVATION_V1  (lane)
+     24 ngày  lane:MT_PRIOR_REGION_CONTEXT_SAFE_V1  (lane)
+     22 ngày  model:smart-ensemble  (model)
+     22 ngày  lane:MT_ADAPTIVE_EXPLOIT_V1  (lane)
+     21 ngày  model:meta-learning  (model)
+
+MB: 211 ngày · lượt trong top-3 theo loại {'model': 356, 'lane': 226, 'selector': 35, 'official': 16} · ngày có ≥ 1 lane/choi trong top-3: 108/211
+     49 ngày  model:lstm  (model)
+     49 ngày  model:smart-ml  (model)
+     41 ngày  lane:MB_PRIOR_REGION_CONTEXT_SAFE_V1  (lane)
+     37 ngày  model:gemini-2.5-flash  (model)
+     34 ngày  model:deepseek-reasoner  (model)
+     33 ngày  lane:MB_HYBRID_V1  (lane)
+     28 ngày  model:gpt-5.4  (model)
+     28 ngày  model:combo-super  (model)
+     26 ngày  lane:MB_NO_TOKEN_HERD_REDUCTION_V1  (lane)
+     24 ngày  lane:MB_ADAPTIVE_EXPLOIT_V1  (lane)
+     23 ngày  model:meta-learning  (model)
+     21 ngày  model:gpt-5-mini  (model)
+
+TH09B=XONG

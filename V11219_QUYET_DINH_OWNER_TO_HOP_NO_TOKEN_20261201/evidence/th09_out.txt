@@ -1,0 +1,67 @@
+TH09 — chạy như thật · dump 2026-12-01 10:10:02 +0700 (sha256 5bf91b2e064c0aee) · đánh giá 2026-05-04 → 2026-11-30 · 31 tuần · W0 = 4 tuần lịch sử ⇒ chọn như thật từ thứ Hai 2026-06-01
+
+[0] TỰ KIỂM — tái lập số đã báo sáng nay (th02)
+  BT·L30·k3·vượt nền (chọn SAU khi nhìn 7 tháng)             n  633 · trúng  38.1% / nền  34.0% (z +2.22) · tiền  +117.8tr (ngẫu nhiên kỳ vọng  -26.8tr ± 79.9) · z tiền +1.81
+  official BT                                                n  632 · trúng  33.1% / nền  34.0% (z -0.49) · tiền  -135.6tr (ngẫu nhiên kỳ vọng  -26.8tr ± 79.8) · z tiền -1.36
+  ✓ khớp th02: +117,8tr (kỳ vọng −26,8tr) · official −135,6tr
+  ✓ 64 biến thể chấm từng ngày: 40512 lượt ngày-miền
+
+[A] CHẠY LẠI NHƯ THẬT — mỗi thứ Hai chỉ dùng các tuần ĐÃ XONG để chọn biến thể (từ 2026-06-01 tới 2026-11-30)
+  official BT (cùng khoảng)                                  n  549 · trúng  33.9% / nền  34.0% (z -0.06) · tiền   -96.0tr (ngẫu nhiên kỳ vọng  -23.3tr ± 74.4) · z tiền -0.98
+  BT·L30·k3·vượt nền — chọn SAU KHI nhìn (cùng khoảng)       n  549 · trúng  37.9% / nền  34.0% (z +1.96) · tiền  +109.8tr (ngẫu nhiên kỳ vọng  -23.3tr ± 74.4) · z tiền +1.79
+  BT · chọn theo tiền · cộng dồn · chung 3 miền              n  549 · trúng  37.3% / nền  34.0% (z +1.68) · tiền   +80.5tr (ngẫu nhiên kỳ vọng  -23.3tr ± 74.4) · z tiền +1.39 · đổi biến thể 1 lần · 2 biến thể khác nhau
+  BT · chọn theo tiền · cộng dồn · riêng từng miền           n  549 · trúng  38.4% / nền  34.0% (z +2.23) · tiền  +119.7tr (ngẫu nhiên kỳ vọng  -23.3tr ± 74.4) · z tiền +1.92 · đổi biến thể 8 lần · 8 biến thể khác nhau
+  BT · chọn theo tiền · 8 tuần · chung 3 miền                n  549 · trúng  37.0% / nền  34.0% (z +1.50) · tiền   +60.9tr (ngẫu nhiên kỳ vọng  -23.3tr ± 74.4) · z tiền +1.13 · đổi biến thể 11 lần · 9 biến thể khác nhau
+  BT · chọn theo tiền · 8 tuần · riêng từng miền             n  549 · trúng  36.4% / nền  34.0% (z +1.22) · tiền   +70.7tr (ngẫu nhiên kỳ vọng  -23.3tr ± 74.4) · z tiền +1.26 · đổi biến thể 32 lần · 27 biến thể khác nhau
+  BT · chọn theo z trúng · cộng dồn · chung 3 miền           n  549 · trúng  37.3% / nền  34.0% (z +1.68) · tiền   +80.5tr (ngẫu nhiên kỳ vọng  -23.3tr ± 74.4) · z tiền +1.39 · đổi biến thể 1 lần · 2 biến thể khác nhau
+  BT · chọn theo z trúng · cộng dồn · riêng từng miền        n  549 · trúng  37.3% / nền  34.0% (z +1.68) · tiền   +65.8tr (ngẫu nhiên kỳ vọng  -23.3tr ± 74.4) · z tiền +1.20 · đổi biến thể 13 lần · 10 biến thể khác nhau
+  BT · chọn theo z trúng · 8 tuần · chung 3 miền             n  549 · trúng  35.3% / nền  34.0% (z +0.67) · tiền    +7.0tr (ngẫu nhiên kỳ vọng  -23.3tr ± 74.4) · z tiền +0.41 · đổi biến thể 13 lần · 13 biến thể khác nhau
+  BT · chọn theo z trúng · 8 tuần · riêng từng miền          n  549 · trúng  36.8% / nền  34.0% (z +1.41) · tiền   +85.3tr (ngẫu nhiên kỳ vọng  -23.3tr ± 74.4) · z tiền +1.46 · đổi biến thể 36 lần · 28 biến thể khác nhau
+  official ST (cùng khoảng)                                  n  549 · trúng  56.1% / nền  55.9% (z +0.12) · tiền   -84.1tr (ngẫu nhiên kỳ vọng  -46.6tr ± 104.7) · z tiền -0.36
+  ST · chọn theo tiền · cộng dồn · chung 3 miền              n  549 · trúng  58.3% / nền  54.6% (z +1.78) · tiền  +127.3tr (ngẫu nhiên kỳ vọng  -45.2tr ± 103.1) · z tiền +1.67 · đổi biến thể 2 lần · 3 biến thể khác nhau
+  ST · chọn theo tiền · cộng dồn · riêng từng miền           n  549 · trúng  57.4% / nền  55.7% (z +0.81) · tiền   +38.9tr (ngẫu nhiên kỳ vọng  -46.5tr ± 104.6) · z tiền +0.82 · đổi biến thể 21 lần · 17 biến thể khác nhau
+  ST · chọn theo tiền · 8 tuần · chung 3 miền                n  549 · trúng  57.2% / nền  54.6% (z +1.25) · tiền   +53.8tr (ngẫu nhiên kỳ vọng  -45.2tr ± 103.1) · z tiền +0.96 · đổi biến thể 7 lần · 7 biến thể khác nhau
+  ST · chọn theo tiền · 8 tuần · riêng từng miền             n  549 · trúng  59.2% / nền  55.2% (z +1.94) · tiền   +61.9tr (ngẫu nhiên kỳ vọng  -45.9tr ± 103.9) · z tiền +1.04 · đổi biến thể 31 lần · 27 biến thể khác nhau
+  ST · chọn theo z trúng · cộng dồn · chung 3 miền           n  549 · trúng  55.4% / nền  54.6% (z +0.40) · tiền  -118.1tr (ngẫu nhiên kỳ vọng  -45.1tr ± 103.0) · z tiền -0.71 · đổi biến thể 9 lần · 7 biến thể khác nhau
+  ST · chọn theo z trúng · cộng dồn · riêng từng miền        n  549 · trúng  58.3% / nền  54.0% (z +2.10) · tiền  +179.3tr (ngẫu nhiên kỳ vọng  -44.5tr ± 102.4) · z tiền +2.19 · đổi biến thể 17 lần · 13 biến thể khác nhau
+  ST · chọn theo z trúng · 8 tuần · chung 3 miền             n  549 · trúng  55.9% / nền  55.0% (z +0.45) · tiền  -107.2tr (ngẫu nhiên kỳ vọng  -45.6tr ± 103.5) · z tiền -0.60 · đổi biến thể 12 lần · 10 biến thể khác nhau
+  ST · chọn theo z trúng · 8 tuần · riêng từng miền          n  549 · trúng  57.9% / nền  54.8% (z +1.53) · tiền  +137.0tr (ngẫu nhiên kỳ vọng  -45.4tr ± 103.3) · z tiền +1.76 · đổi biến thể 36 lần · 28 biến thể khác nhau
+
+[B] CHỌN Ở NỬA ĐẦU (2026-05-04 → trước 2026-08-17), CHƠI Ở NỬA SAU (2026-08-17 → 2026-11-30)
+  BT: tương quan thứ hạng 32 biến thể giữa hai nửa — tiền vượt kỳ vọng ρ -0.113 · z trúng ρ -0.350
+     nửa đầu tốt nhất theo tiền BT·30·3·nen — NỬA ĐẦU        n  315 · trúng  38.7% / nền  33.8% (z +1.87) · tiền   +81.5tr (ngẫu nhiên kỳ vọng  -13.4tr ± 56.4) · z tiền +1.68
+       ⇒ chơi tiếp NỬA SAU                                   n  318 · trúng  37.4% / nền  34.1% (z +1.28) · tiền   +36.4tr (ngẫu nhiên kỳ vọng  -13.5tr ± 56.6) · z tiền +0.88
+     nửa đầu tốt nhất theo z BT·30·3·nen — NỬA ĐẦU           n  315 · trúng  38.7% / nền  33.8% (z +1.87) · tiền   +81.5tr (ngẫu nhiên kỳ vọng  -13.4tr ± 56.4) · z tiền +1.68
+       ⇒ chơi tiếp NỬA SAU                                   n  318 · trúng  37.4% / nền  34.1% (z +1.28) · tiền   +36.4tr (ngẫu nhiên kỳ vọng  -13.5tr ± 56.6) · z tiền +0.88
+     official BT NỬA SAU                                     n  318 · trúng  35.8% / nền  34.1% (z +0.67) · tiền   -22.4tr (ngẫu nhiên kỳ vọng  -13.5tr ± 56.6) · z tiền -0.16
+   top-5 nửa đầu theo tiền ⇒ nửa sau: BT·30·3·nen +95→+50tr · BT·30·1·nen +65→+16tr · BT·30·5·nen +61→+1tr · BT·14·1·tien +51→+16tr · BT·60·3·nen +51→+65tr
+     BT·L30·k3·vượt nền NỬA ĐẦU                              n  315 · trúng  38.7% / nền  33.8% (z +1.87) · tiền   +81.5tr (ngẫu nhiên kỳ vọng  -13.4tr ± 56.4) · z tiền +1.68
+     BT·L30·k3·vượt nền NỬA SAU                              n  318 · trúng  37.4% / nền  34.1% (z +1.28) · tiền   +36.4tr (ngẫu nhiên kỳ vọng  -13.5tr ± 56.6) · z tiền +0.88
+  ST: tương quan thứ hạng 32 biến thể giữa hai nửa — tiền vượt kỳ vọng ρ -0.077 · z trúng ρ -0.079
+     nửa đầu tốt nhất theo tiền ST·30·5·nen — NỬA ĐẦU        n  315 · trúng  56.8% / nền  55.6% (z +0.44) · tiền   +94.3tr (ngẫu nhiên kỳ vọng  -26.7tr ± 79.3) · z tiền +1.53
+       ⇒ chơi tiếp NỬA SAU                                   n  318 · trúng  61.3% / nền  56.0% (z +1.97) · tiền   +63.0tr (ngẫu nhiên kỳ vọng  -27.0tr ± 79.7) · z tiền +1.13
+     nửa đầu tốt nhất theo z ST·14·3·nen — NỬA ĐẦU           n  315 · trúng  58.4% / nền  55.6% (z +1.02) · tiền   -57.6tr (ngẫu nhiên kỳ vọng  -26.7tr ± 79.3) · z tiền -0.39
+       ⇒ chơi tiếp NỬA SAU                                   n  318 · trúng  56.9% / nền  56.0% (z +0.35) · tiền   -44.8tr (ngẫu nhiên kỳ vọng  -27.0tr ± 79.7) · z tiền -0.22
+     official ST NỬA SAU                                     n  318 · trúng  60.1% / nền  56.0% (z +1.51) · tiền    -0.7tr (ngẫu nhiên kỳ vọng  -27.0tr ± 79.7) · z tiền +0.33
+   top-5 nửa đầu theo tiền ⇒ nửa sau: ST·30·5·nen +121→+90tr · ST·60·3·nen +87→-62tr · ST·90·5·nen +82→+70tr · ST·30·5·tien +67→+70tr · ST·60·3·tien +67→-28tr
+
+[C] GIẢI PHẪU +117,8 TRIỆU (BT·L30·k3·vượt nền, 04/05 → 30/11)
+    miền MN                                                  n  211 · trúng  49.8% / nền  42.9% (z +2.03) · tiền   +59.9tr (ngẫu nhiên kỳ vọng  -11.9tr ± 53.3) · z tiền +1.35
+    miền MT                                                  n  211 · trúng  43.1% / nền  35.3% (z +2.41) · tiền  +102.7tr (ngẫu nhiên kỳ vọng   -9.2tr ± 46.8) · z tiền +2.39
+    miền MB                                                  n  211 · trúng  21.3% / nền  23.7% (z -0.83) · tiền   -44.8tr (ngẫu nhiên kỳ vọng   -5.7tr ± 36.8) · z tiền -1.06
+  theo tháng (tiền thật · kỳ vọng ngẫu nhiên): 05/2026 +8.0 (-3.6) · 06/2026 +50.2 (-3.8) · 07/2026 -0.7 (-3.9) · 08/2026 +2.5 (-4.0) · 09/2026 +15.9 (-3.8) · 10/2026 +66.2 (-4.0) · 11/2026 -24.2 (-3.8)
+  633 ngày-miền: 241 ngày lời · 392 ngày lỗ · tổng +117.8tr
+   bỏ  1 ngày-miền lời đậm nhất ⇒ còn  +105.0tr
+   bỏ  3 ngày-miền lời đậm nhất ⇒ còn   +80.0tr
+   bỏ  5 ngày-miền lời đậm nhất ⇒ còn   +56.0tr
+   bỏ 10 ngày-miền lời đậm nhất ⇒ còn   +10.2tr
+   bỏ 20 ngày-miền lời đậm nhất ⇒ còn   -66.2tr
+   10 ngày-miền lời đậm nhất: 05-04 MT 3 nháy +12.9tr · 09-15 MT 3 nháy +12.9tr · 06-28 MN 3 nháy +12.0tr · 07-23 MN 3 nháy +12.0tr · 06-07 MT 3 nháy +12.0tr · 09-27 MT 3 nháy +12.0tr · 07-09 MB 2 nháy +8.4tr · 09-30 MB 2 nháy +8.4tr · 10-15 MB 2 nháy +8.4tr · 11-10 MB 2 nháy +8.4tr
+
+[D] DẢI TIỀN CỦA CHỌN BẠCH THỦ NGẪU NHIÊN — 20000 lần mô phỏng, ĐÚNG ngày-miền của BT·L30·k3 (kết quả xổ thật, thước thật)
+  chọn ngẫu nhiên: trung vị -24.2tr · 50% nằm trong [-83.0; +29.6] · 90% nằm trong [-156.6; +108.0]tr
+  ⇒ +117,8tr: 4.4% số lần chọn NGẪU NHIÊN cũng lời ≥ chừng đó (một cách chọn định trước; với 64 cách thử rồi lấy cách đẹp nhất: p 0,27–0,39 — th02)
+  ⇒ official −135,6tr: 8.8% số lần chọn ngẫu nhiên lỗ ≤ chừng đó
+  bỏ 5 ngày lời đậm nhất: chọn ngẫu nhiên còn trung vị -91.4tr (90%: -220.6; +41.8) · BT·L30·k3 còn +56.0tr
+
+TH09=XONG 1.8s · th09_ket_qua.json · th09_chuoi_ngay.json

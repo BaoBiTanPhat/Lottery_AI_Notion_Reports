@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-11-30 04:18:03 (giờ VN) · **495 thư mục báo cáo**
+**Sinh lúc:** 2026-12-01 13:51:50 (giờ VN) · **496 thư mục báo cáo**
 
-**Mới nhất: `V11218`** — TONG KET TOAN BO HE THONG · 2026-11-30
+**Mới nhất: `V11219`** — QUYET DINH OWNER TO HOP NO TOKEN · 2026-12-01
 
-- [REPORT_V11218.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11218_TONG_KET_TOAN_BO_HE_THONG_20261130/REPORT_V11218.md)
-- [CONVERSATION_CONTEXT_V11218_20261130.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11218_TONG_KET_TOAN_BO_HE_THONG_20261130/CONVERSATION_CONTEXT_V11218_20261130.md)
+- [REPORT_V11219.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201/REPORT_V11219.md)
+- [CONVERSATION_CONTEXT_V11219_20261201.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201/CONVERSATION_CONTEXT_V11219_20261201.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11219` | 2026-12-01 | QUYET DINH OWNER TO HOP NO TOKEN | [REPORT_V11219.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201/REPORT_V11219.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201/CONVERSATION_CONTEXT_V11219_20261201.md) | ✓ |
 | `V11218` | 2026-11-30 | TONG KET TOAN BO HE THONG | [REPORT_V11218.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11218_TONG_KET_TOAN_BO_HE_THONG_20261130/REPORT_V11218.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11218_TONG_KET_TOAN_BO_HE_THONG_20261130/CONVERSATION_CONTEXT_V11218_20261130.md) | ✓ |
 | `V11217` | 2026-11-29 | G2A PHAN QUYET CUOI DUNG LICH | [REPORT_V11217.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129/REPORT_V11217.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129/CONVERSATION_CONTEXT_V11217_20261129.md) | ✓ |
 | `V11216` | 2026-11-29 | TONG HOP 29 11 DE XUAT CUOI G2 SOAT | [REPORT_V11216.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11216_TONG_HOP_29_11_DE_XUAT_CUOI_G2_SOAT_20261129/REPORT_V11216.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11216_TONG_HOP_29_11_DE_XUAT_CUOI_G2_SOAT_20261129/CONVERSATION_CONTEXT_V11216_20261129.md) | ✓ |

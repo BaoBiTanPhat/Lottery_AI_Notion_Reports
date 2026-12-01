@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-11-30 04:18:03",
- "tong_thu_muc": 495,
- "latest_version": "V11218",
+ "_sinh_luc_vn": "2026-12-01 13:51:50",
+ "tong_thu_muc": 496,
+ "latest_version": "V11219",
  "latest": {
-  "version": "V11218",
-  "ngay": "2026-11-30",
-  "chu_de": "TONG KET TOAN BO HE THONG",
-  "thu_muc": "V11218_TONG_KET_TOAN_BO_HE_THONG_20261130",
+  "version": "V11219",
+  "ngay": "2026-12-01",
+  "chu_de": "QUYET DINH OWNER TO HOP NO TOKEN",
+  "thu_muc": "V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201",
   "bao_cao": [
-   "V11218_TONG_KET_TOAN_BO_HE_THONG_20261130/REPORT_V11218.md"
+   "V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201/REPORT_V11219.md"
   ],
   "ngu_canh": [
-   "V11218_TONG_KET_TOAN_BO_HE_THONG_20261130/CONVERSATION_CONTEXT_V11218_20261130.md"
+   "V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201/CONVERSATION_CONTEXT_V11219_20261201.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11219",
+   "ngay": "2026-12-01",
+   "chu_de": "QUYET DINH OWNER TO HOP NO TOKEN",
+   "thu_muc": "V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201",
+   "bao_cao": [
+    "V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201/REPORT_V11219.md"
+   ],
+   "ngu_canh": [
+    "V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201/CONVERSATION_CONTEXT_V11219_20261201.md"
+   ]
+  },
   {
    "version": "V11218",
    "ngay": "2026-11-30",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11205_CAU_B_FU345_FU459_20261127/CONVERSATION_CONTEXT_V11205_20261127.md"
-   ]
-  },
-  {
-   "version": "V11204",
-   "ngay": "2026-11-27",
-   "chu_de": "DON DEP DOT1",
-   "thu_muc": "V11204_DON_DEP_DOT1_20261127",
-   "bao_cao": [
-    "V11204_DON_DEP_DOT1_20261127/REPORT_V11204.md"
-   ],
-   "ngu_canh": [
-    "V11204_DON_DEP_DOT1_20261127/CONVERSATION_CONTEXT_V11204_20261127.md"
    ]
   }
  ]

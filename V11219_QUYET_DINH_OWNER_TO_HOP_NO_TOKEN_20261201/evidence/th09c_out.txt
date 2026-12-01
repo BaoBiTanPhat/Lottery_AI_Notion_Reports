@@ -1,0 +1,15 @@
+TH09C — ngoài mẫu TRƯỚC: 2026-03-02 → 2026-05-03 · 9 tuần · ngày đánh giá MN/MT/MB 63/63/63
+  MN: số cách có bạch thủ mỗi ngày — min 7 · trung vị 16 · max 20
+  MT: số cách có bạch thủ mỗi ngày — min 0 · trung vị 16 · max 20
+  MB: số cách có bạch thủ mỗi ngày — min 1 · trung vị 16 · max 20
+
+  BT·L30·k3·vượt nền — NGOÀI MẪU (gộp 3 miền)                n  159 · trúng  35.2% / nền  34.1% (z +0.31) · tiền   +22.0tr (ngẫu nhiên kỳ vọng   -6.7tr ± 39.9) · z tiền +0.72
+     miền MN                                                 n   56 · trúng  51.8% / nền  43.4% (z +1.28) · tiền   +27.8tr (ngẫu nhiên kỳ vọng   -3.2tr ± 27.4) · z tiền +1.13
+     miền MT                                                 n   47 · trúng  42.6% / nền  35.3% (z +1.05) · tiền   +25.7tr (ngẫu nhiên kỳ vọng   -2.0tr ± 22.0) · z tiền +1.26
+     miền MB                                                 n   56 · trúng  12.5% / nền  23.8% (z -1.99) · tiền   -31.5tr (ngẫu nhiên kỳ vọng   -1.5tr ± 19.0) · z tiền -1.58
+  official BT — cùng khoảng                                  n  100 · trúng  40.0% / nền  34.5% (z +1.19) · tiền   +16.6tr (ngẫu nhiên kỳ vọng   -4.3tr ± 31.9) · z tiền +0.65
+
+  32 biến thể BT ngoài mẫu: 23/32 có tiền vượt kỳ vọng dương · BT·L30·k3·vượt nền đứng hạng 12/32 theo tiền
+  chọn số ngẫu nhiên cùng ngày: trung vị -7.4tr · 90% trong [-71.1; +61.2]tr ⇒ 25.0% số lần ngẫu nhiên ≥ BT·L30·k3
+
+TH09C=XONG
