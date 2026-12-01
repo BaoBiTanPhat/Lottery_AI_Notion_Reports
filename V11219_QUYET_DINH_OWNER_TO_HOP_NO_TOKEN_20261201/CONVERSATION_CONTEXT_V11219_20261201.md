@@ -42,7 +42,8 @@ nghi" lúc 13:23:59 = Câu A + Câu B trong tin agent 10:44 + kế hoạch gói 
 | `_v11088` cổng cửa sổ chọn (cùng 4 tệp) | lần đầu bắt 3 chỗ trong `evidence/soat_no_token_20261201.md` (tiêu chí mã «bạch thủ 30 ngày» · cột tham khảo một cửa sổ · bảng mô tả script) ⇒ thêm 3 ghi chú nói rõ loại số, KHÔNG sửa cổng ⇒ SẠCH |
 | đối chiếu MÁY câu trích (`_v11217_kiem_trich.py --rong`) | 4/4 câu «» khớp cùng một tệp nguồn · lời owner trong *"…"* đối chiếu với sổ quyết định + sổ tương tác: 0 mảnh thiếu |
 | quét lộ (địa chỉ máy chủ · đường dẫn máy · lệnh đăng nhập máy chủ · khoá · việc vận hành / an toàn máy chủ) | bằng chứng: bỏ 2 dòng chỉ-kho-riêng; quét lại 0 |
-| `_v10921_report_gate.py` ① toàn dải · ② V11219 | ghi sau khi đẩy |
+| `_v10921_report_gate.py` ② V11219 (sau khi đẩy `c9ad894`) | ĐẠT — đủ 9 phần, đã commit, evidence 8 tệp |
+| `_v10921_report_gate.py` ① toàn dải | thoát 1: 39/295 bản thiếu hoặc chưa đủ — đúng 39 nợ CŨ như lượt V11218 (22 bản thiếu hẳn = danh sách FU-444, owner đã ký «không bù» qua QD-086 C10; miễn trừ ở cổng nằm trong gói công cụ C8, chưa làm); V11219 ĐẠT |
 
 ## 5. Vấp ở đâu
 
