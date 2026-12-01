@@ -66,3 +66,10 @@ không phải quyết định.
 ## 7. Câu phải nhớ
 
 Model lớn hơn không đoán xổ số giỏi hơn — số đo 45 ngày cùng ngày nói vậy; thứ đáng tiền là hệ chạy đều và làm đúng điều nó nói.
+
+## 8. Cổng báo cáo sau khi đẩy (`a06c1b7`)
+
+| cổng | kết quả |
+|---|---|
+| `_v10921_report_gate.py` ② V11220 | **ĐẠT** — đủ 9 phần, đã commit, evidence 10 tệp |
+| `_v10921_report_gate.py` ① toàn dải (chạy TRƯỚC ②) | thoát 1: 39/296 bản thiếu hoặc chưa đủ — đúng 39 nợ CŨ như lượt V11218/V11219 (22 bản thiếu hẳn = danh sách FU-444, owner đã ký «không bù» qua QD-086 C10; miễn trừ ở cổng nằm trong gói công cụ C8, chưa làm); V11220 ĐẠT |
