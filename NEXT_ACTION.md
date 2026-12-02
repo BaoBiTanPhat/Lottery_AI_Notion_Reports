@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 10:56:45 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 11:22:31 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -54,7 +54,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11224` — THIEU SOT DANG DO TRONG NGAY (2026-12-02)
+**Báo cáo mới nhất:** `V11225` — FU496 PHIA MAY CHU (2026-12-02)
 
 ---
 

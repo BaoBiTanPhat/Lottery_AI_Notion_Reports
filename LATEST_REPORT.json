@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-02 10:56:45",
- "tong_thu_muc": 501,
- "latest_version": "V11224",
+ "_sinh_luc_vn": "2026-12-02 11:22:31",
+ "tong_thu_muc": 502,
+ "latest_version": "V11225",
  "latest": {
-  "version": "V11224",
+  "version": "V11225",
   "ngay": "2026-12-02",
-  "chu_de": "THIEU SOT DANG DO TRONG NGAY",
-  "thu_muc": "V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202",
+  "chu_de": "FU496 PHIA MAY CHU",
+  "thu_muc": "V11225_FU496_PHIA_MAY_CHU_20261202",
   "bao_cao": [
-   "V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202/REPORT_V11224.md"
+   "V11225_FU496_PHIA_MAY_CHU_20261202/REPORT_V11225.md"
   ],
   "ngu_canh": [
-   "V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202/CONVERSATION_CONTEXT_V11224_20261202.md"
+   "V11225_FU496_PHIA_MAY_CHU_20261202/CONVERSATION_CONTEXT_V11225_20261202.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11225",
+   "ngay": "2026-12-02",
+   "chu_de": "FU496 PHIA MAY CHU",
+   "thu_muc": "V11225_FU496_PHIA_MAY_CHU_20261202",
+   "bao_cao": [
+    "V11225_FU496_PHIA_MAY_CHU_20261202/REPORT_V11225.md"
+   ],
+   "ngu_canh": [
+    "V11225_FU496_PHIA_MAY_CHU_20261202/CONVERSATION_CONTEXT_V11225_20261202.md"
+   ]
+  },
   {
    "version": "V11224",
    "ngay": "2026-12-02",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11211_KIEM_TRONG_NGAY_SAU_RESTART_V11210_20261128/CONVERSATION_CONTEXT_V11211_20261128.md"
-   ]
-  },
-  {
-   "version": "V11210",
-   "ngay": "2026-11-28",
-   "chu_de": "RESTART GOP CO CHET MAU SO ROSTER",
-   "thu_muc": "V11210_RESTART_GOP_CO_CHET_MAU_SO_ROSTER_20261128",
-   "bao_cao": [
-    "V11210_RESTART_GOP_CO_CHET_MAU_SO_ROSTER_20261128/REPORT_V11210.md"
-   ],
-   "ngu_canh": [
-    "V11210_RESTART_GOP_CO_CHET_MAU_SO_ROSTER_20261128/CONVERSATION_CONTEXT_V11210_20261128.md"
    ]
   }
  ]

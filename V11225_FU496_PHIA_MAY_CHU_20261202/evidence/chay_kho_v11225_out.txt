@@ -1,0 +1,7 @@
+K0 ✓ sha 2 tệp khớp
+K1 ✓ biên dịch + số job cu (24, True) · moi (24, True)
+K2 ✓ «Model tốt nhất» cu claude-sonnet-4-6 (trong đội: False) · moi combo-super
+K3 ✓ huy hiệu ngoài đội cu {} · moi {}
+K4 ✓ cảnh báo hôm nay cu {'so_canh_bao': 0, 'loai': [], 'ai_count': {}} · moi {'so_canh_bao': 1, 'loai': ['ml_ai_divergence'], 'ai_count': {}} (đội AI ['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'])
+K5 ✓ tư vấn top cu {'MN': ['claude-sonnet-4-6', 'claude-opus-4-6', 'gemini-2.5-flash'], 'MT': ['glm-5.1', 'claude-opus-4-6', 'gemini-2.5-flash'], 'MB': ['gemini-2.5-flash', 'glm-5.1', 'claude-opus-4-6']} · moi {'MN': ['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'], 'MT': ['claude-opus-4-6', 'gpt-oss-120b', 'gemini-2.5-flash'], 'MB': ['gemini-2.5-flash', 'gpt-oss-120b', 'claude-opus-4-6']} · mặc định cu {'MN': 'gemini-2.5-flash', 'MT': 'gemini-2.5-flash', 'MB': 'gpt-oss-120b'} · moi {'MN': 'gemini-2.5-flash', 'MT': 'gemini-2.5-flash', 'MB': 'gpt-oss-120b'}
+CHAY_KHO_V11225=DAT
