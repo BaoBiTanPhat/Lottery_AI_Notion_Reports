@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 13:52:32 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 13:55:52 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -30,7 +30,6 @@
 | `FU-250` | `KS0912-1` | Soát nốt cổng còn thoát 0 khi trượt — GIỮ — agent làm (rà mục quá hạn  | **09/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-255` | `DD0912-2` | Bảng cảnh báo system_alerts — phần máy ĐÃ CHẠY SỐNG 28/11; giao diện c | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-261` | `QD0912` | "Xong" phải bằng "bất động" — chờ owner quyết sau 08/08 — GIỮ — chờ ow | **09/12** | `OWNER_DECISION_NEEDED` |
-| `FU-266` | `DD0912` | Google Drive đẻ desktop.ini vào .git/refs làm git fetch chết — GIỮ — a | **09/12** | `MEASURED_ROOT_CAUSE_FOUND` |
 | `FU-289` | `DD0912-1` | 56 mục treo không ghi hạn — GIỮ — agent làm (rà mục quá hạn ngày 02/12 | **09/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-299` | `SC0912-1` | MB thiếu MN(D) ở tầng ML — GIỮ — chờ owner (rà mục quá hạn ngày 02/12) | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-301` | `SC0912-2` | Chuẩn hoá múi giờ toàn hệ — GIỮ — chờ owner (rà mục quá hạn ngày 02/12 | **09/12** | `OWNER_DECISION_NEEDED` |
@@ -75,7 +74,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11240` — RA SOAT 26 QUYET DINH (2026-12-02)
+**Báo cáo mới nhất:** `V11241` — FU266 CONG BAO CAO DO TEP LA GIT REFS (2026-12-02)
 
 ---
 

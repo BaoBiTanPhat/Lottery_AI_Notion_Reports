@@ -1,0 +1,7 @@
+R1 kho sạch ⇒ tệp lạ [] (mong []) ✓
+  R2 thêm desktop.ini ⇒ tệp lạ ['.git/refs/desktop.ini'] (mong 1) ✓
+  R3 hai kho thật ⇒ tệp lạ không
+  ✓ THU_CHAN_REFS=DAT
+T1 kho giả: thoát 0 ⇒ DAT
+T2 nối dây: hàm thật thoát 0 (mong 0) · hàm giả có tệp lạ thoát 1 (mong 1) ⇒ DAT
+THU_CHAN_V11241=DAT
