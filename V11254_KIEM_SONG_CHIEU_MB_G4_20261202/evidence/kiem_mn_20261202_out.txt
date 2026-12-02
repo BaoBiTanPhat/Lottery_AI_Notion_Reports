@@ -1,0 +1,37 @@
+=== KIỂM SỐNG MN 2026-12-02 ===
+[1] _v11221_kiem_song_doi_ai (thoát 0)
+    === KIỂM SỐNG đội AI mới · MN 2026-12-02 ===
+    K1 claude-opus-4-6   : 1 dòng · hợp lệ trước 15:45: 1 · auto_daily 05:16:00 ["23", "80"]
+    K1 gemini-2.5-flash  : 1 dòng · hợp lệ trước 15:45: 1 · auto_daily 05:16:01 ["52", "93"]
+    K1 gpt-oss-120b      : 1 dòng · hợp lệ trước 15:45: 1 · auto_daily 05:16:01 ["93", "52"]
+    K2 combo-super: 1 dòng hợp lệ · 05:16:22 ["49", "46"]
+    K3 bundle BT 94 · lo2 ["94", "59"] · tạo 2026-12-02 05:16:22 · output_eligible_row_count 10 · tính phiếu 10 · loại []
+    K4 journal 05:00–06:30: COMBO_ROSTER_GATE 1 · «No API key for» 0 · TIMEOUT combo 0
+         :01 <may chu> lottery:   [COMBO_ROSTER_GATE] MN roster=token_call_roster/2026.12.01-1 pool_goc=3 -> duoc_phep=['gemini-2.5-flash', 'claude-opus-4-6', 'gpt-oss-120b'] loai_ngoai_roster=[]
+    K5 system_health bundle_MN (lượt 05:xx): DA_GHI_DE — ảnh chụp 2026-12-02 15:05 · OK · BT=94 @ 2026-12-02 05:16 — không phải lượt 05:xx hôm nay
+    KIEM_SONG_MN_V11221=DAT_K1_K4 (K5 không còn đọc được: ảnh chụp đã bị lượt sau ghi đè)
+[2] _v11222_kiem_song_cau_d (thoát 0)
+    == MN 2026-12-02 (dòng tạo sau 2026-12-02 09:31:03)
+       A {'model': 'meta-learning', 'trang_thai': 'CHUA_CO_DONG_SAU_MOC', 'created_at': '2026-12-02T05:00:14.777816+07:00'}
+       A {'model': 'xgboost', 'trang_thai': 'CHUA_CO_DONG_SAU_MOC', 'created_at': '2026-12-02T05:00:15.213758+07:00'}
+       A {'model': 'random-forest', 'trang_thai': 'CHUA_CO_DONG_SAU_MOC', 'created_at': '2026-12-02T05:00:15.747291+07:00'}
+       B {'trang_thai': 'CHUA_CO_DONG_SAU_MOC', 'created_at': '2026-12-02T05:16:22.268960+07:00', 'luot_ai_nhat_ky': {}, 'luot_du': {}}
+       C {'luot_sau_moc': 0, 'prompt': [], 'dat': False}
+       D {'bundle': {'id': 1358, 'bach_thu': '94', 'lo2': '["94", "59"]', 'created_at': '2026-12-02 05:16:22', 'updated_at': '2026-12-02 15:40:00'}, 'roster_co_so': 10, 'dat': True}
+       E {'hom_nay': ['46', '50'], 'hom_qua': ['46', '64'], 'ngay': ['2026-12-02', '2026-12-01'], 'trung_so_1': True, 'hom_nay_sau_moc': False}
+    KIEM_SONG_CAU_D_V11222=CHUA_CO_DONG (0/0 phép đạt)
+[3] K8 (máy chủ) (thoát 0)
+    K8={"mien": "MN", "ngay": "2026-12-02", "so_dang_ky": ["claude-opus-4-6", "combo-no-token", "combo-super", "gemini-2.5-flash", "gpt-oss-120b", "lstm", "meta-learning", "random-forest", "smart-ensemble", "smart-ml", "xgboost"], "co_dong": ["claude-opus-4-6", "combo-no-token", "combo-super", "gemini-2.5-flash", "gpt-oss-120b", "lstm", "meta-learning", "random-forest", "smart-ensemble", "smart-ml", "xgboost"], "theo_run_source": {"claude-opus-4-6": {"auto_daily": 1}, "combo-no-token": {"auto_daily": 1}, "combo-super": {"auto_daily": 1}, "gemini-2.5-flash": {"auto_daily": 1}, "gpt-oss-120b": {"auto_daily": 1}, "lstm": {"auto_daily": 1}, "meta-learning": {"auto_daily": 1}, "random-forest": {"auto_daily": 1}, "smart-ensemble": {"auto_daily": 1}, "smart-ml": {"auto_daily": 1}, "xgboost": {"auto_daily": 1}}, "ngoai_tap": [], "thieu_dong": [], "da_chay_nhom_sau": true, "K8": true}
+[4] nhật ký 05:00–05:45: MINED→P1 BRIDGE = 1 (phải 0 sau Câu D-1) · Combo Super boost = 1 · CHỐT GẤP = 0
+    05:00    [SCHEDULER] 🔥 Convergent tails: ['04', '85', '95', '71', '46', '59', '12', '39']
+    05:00    [SCHEDULER] 🔥 Convergent tails: ['04', '85', '95', '71', '46', '59', '12', '39']
+    05:00    [SCHEDULER] 🔥 Convergent tails: ['04', '85', '95', '71', '46', '59', '12', '39']
+    05:00    [SCHEDULER] 🔥 Convergent tails: ['95', '71', '46', '59']
+    05:00    [SCHEDULER] 🔥 Convergent tails: ['95', '71', '46', '59']
+    05:00    [SCHEDULER] 🔥 Convergent tails: ['95', '71', '46', '59']
+    05:00    [SCHEDULER] 🔥 Convergent tails: ['04', '85', '59', '12', '29']
+    05:00    [SCHEDULER] 🔥 Convergent tails: ['04', '85', '59', '12', '29']
+    05:00    [SCHEDULER] 🔥 Convergent tails: ['04', '85', '59', '12', '29']
+    05:16    📌 [V6.0] Combo Super [soft] boost: ['46(+0.1000)']
+    05:16    🔥 Convergent tails: ['95', '71', '46', '59']
+    05:16    🔥 V9.1 MINED→P1 BRIDGE: ['46'] (from 5 mined rules) → added to P1 pool

@@ -1,0 +1,29 @@
+=== KIỂM SỐNG MB 2026-12-02 ===
+[1] _v11221_kiem_song_doi_ai (thoát 0)
+    === KIỂM SỐNG đội AI mới · MB 2026-12-02 ===
+    K1 claude-opus-4-6   : 1 dòng · hợp lệ trước 17:58: 1 · ai_chain 17:32:06 ["29", "75"]
+    K1 gemini-2.5-flash  : 1 dòng · hợp lệ trước 17:58: 1 · ai_chain 17:32:07 ["39", "04"]
+    K1 gpt-oss-120b      : 1 dòng · hợp lệ trước 17:58: 1 · ai_chain 17:32:07 ["39", "59"]
+    K2 combo-super: 1 dòng hợp lệ · 17:32:07 ["92", "24"]
+    K3 bundle BT 39 · lo2 ["39", "74"] · tạo 2026-12-02 17:32:07 · output_eligible_row_count 10 · tính phiếu 10 · loại []
+    K4 journal 17:20–18:15: COMBO_ROSTER_GATE 1 · «No API key for» 0 · TIMEOUT combo 0
+         :07 <may chu> lottery:   [COMBO_ROSTER_GATE] MB roster=token_call_roster/2026.12.01-1 pool_goc=3 -> duoc_phep=['gemini-2.5-flash', 'claude-opus-4-6', 'gpt-oss-120b'] loai_ngoai_roster=[]
+    KIEM_SONG_MB_V11221=DAT
+[2] _v11222_kiem_song_cau_d (thoát 0)
+    == MB 2026-12-02 (dòng tạo sau 2026-12-02 09:31:03)
+       A {'model': 'meta-learning', 'id': 37638, 'created_at': '2026-12-02T17:31:06.634111+07:00', 'n_duoi': 5, 'lech_max': 0.0, 'dat': True}
+       A {'model': 'xgboost', 'id': 37640, 'created_at': '2026-12-02T17:31:06.942349+07:00', 'n_duoi': 5, 'lech_max': 0.0, 'dat': True}
+       A {'model': 'random-forest', 'id': 37641, 'created_at': '2026-12-02T17:31:07.456678+07:00', 'n_duoi': 5, 'lech_max': 0.0, 'dat': True}
+       B {'id': 37645, 'created_at': '2026-12-02T17:32:07.602707+07:00', 'che_do': 'GOP_TRA_LOI_CHINH_THUC', 'nguon': {'gpt-oss-120b': 37644, 'gemini-2.5-flash': 37643, 'lstm': 37639}, 'nguon_sai': [], 'dat': True, 'luot_ai_nhat_ky': {'gemini-2.5-flash': 1, 'gpt-oss-120b': 1, 'claude-opus-4-6': 1}, 'luot_du': {}}
+       C {'luot_sau_moc': 3, 'prompt': ["('PB-20.2', 'SP-4.5', 'RR-16.6')"], 'dat': True}
+       D {'bundle': {'id': 1362, 'bach_thu': '39', 'lo2': '["39", "74"]', 'created_at': '2026-12-02 17:32:07', 'updated_at': '2026-12-02 17:55:00'}, 'roster_co_so': 10, 'dat': True}
+       E {'hom_nay': ['24', '95'], 'hom_qua': ['52', '41'], 'ngay': ['2026-12-02', '2026-12-01'], 'trung_so_1': False, 'hom_nay_sau_moc': True}
+    KIEM_SONG_CAU_D_V11222=DAT (6/6 phép đạt)
+[3] K8 (máy chủ) (thoát 0)
+    K8={"mien": "MB", "ngay": "2026-12-02", "so_dang_ky": ["claude-opus-4-6", "combo-no-token", "combo-super", "gemini-2.5-flash", "gpt-oss-120b", "lstm", "meta-learning", "random-forest", "smart-ensemble", "smart-ml", "xgboost"], "co_dong": ["claude-opus-4-6", "combo-no-token", "combo-super", "gemini-2.5-flash", "gpt-oss-120b", "lstm", "meta-learning", "random-forest", "smart-ensemble", "smart-ml", "xgboost"], "theo_run_source": {"claude-opus-4-6": {"ai_chain": 1}, "combo-no-token": {"rerun_post_mt": 1}, "combo-super": {"ai_chain": 1}, "gemini-2.5-flash": {"ai_chain": 1}, "gpt-oss-120b": {"ai_chain": 1}, "lstm": {"rerun_post_mt": 1}, "meta-learning": {"rerun_post_mt": 1}, "random-forest": {"rerun_post_mt": 1}, "smart-ensemble": {"rerun_post_mt": 1}, "smart-ml": {"rerun_post_mt": 1}, "xgboost": {"rerun_post_mt": 1}}, "ngoai_tap": [], "thieu_dong": [], "da_chay_nhom_sau": true, "K8": true}
+[4] nhật ký 17:15–18:00: MINED→P1 BRIDGE = 0 (phải 0 sau Câu D-1) · Combo Super boost = 1 · CHỐT GẤP = 0
+    17:31    [SCHEDULER] 🔥 Convergent tails: ['85', '71', '59', '12', '04', '29']
+    17:31    [SCHEDULER] 🔥 Convergent tails: ['85', '71', '59', '12', '04', '29']
+    17:31    [SCHEDULER] 🔥 Convergent tails: ['85', '71', '59', '12', '04', '29']
+    17:32    📌 [V6.0] Combo Super [soft] boost: ['59(+0.1134)']
+    17:32    🔥 Convergent tails: ['85', '71', '59', '12', '04', '29']

@@ -1,0 +1,50 @@
+=== G4 HÔM SAU · 2026-12-02 · giờ cài 2026-12-02 07:22:30 · chạy lúc 18:11:02 ===
+[1] _v11221_kiem_g4 (thoát 0)
+    K1 nhóm B còn chạy (kể cả trong .sh): không còn dòng nào
+    K2 _v10979: 4 dòng chạy, thiếu --no-lane 0 · script GIỮ thiếu dòng chạy: không
+    K3 scheduler đang phục vụ: cờ False = True · chỗ bọc = 17 (mong 17)
+    K4 system.weight_optimizer_enabled = '0' (mong '0')
+    KIEM_G4_V11221=DAT
+[2] kiem_ngay_cuoi --vps (thoát 0)
+    KHỚP  sectionModelProgress           nhãn 2026-11-29 · bảng 2026-11-29 (model_progress:updated_at=2026-11-29)
+    KHỚP  sectionShadowScoreboard        nhãn 2026-12-01 · bảng 2026-12-01 (shadow_scoreboard:last_date=2026-12-01)
+    KHỚP  sectionSliceReco               nhãn 2026-11-29 · bảng 2026-11-29 (slice_recommendation:date=2026-11-29)
+    KHỚP  sectionShadowComparison        nhãn 2026-12-01 · bảng 2026-12-01 (shadow_daily_comparison:date=2026-12-01)
+    32 nhãn · lệch 0
+    KIEM_NGAY_CUOI_V11221=KHOP
+[3] log của script nhóm B: 14 tệp (từ 35 dòng cron nhắc tên nhóm B)
+    ✓ 2026-12-01 21:00 v10829_rule_cond.log ← ['_v10829_rule_cond_shadow']
+    ✓ 2026-12-01 17:41 v10832_cond_lane.log ← ['_v10832_total_v3_cond_lane']
+    ✓ 2026-12-01 21:15 v10872_deherd.log ← ['_v10872_deherd_selector']
+    ✓ 2026-12-02 06:15 v10879_nghiemthu.log ← ['_v10879_nghiemthu_lane']
+    ✓ 2026-12-02 06:25 champion_recommend.log ← ['_v10725_champion_selector']
+    ✓ 2026-12-01 17:43 mb_advanced_lane.log ← ['_mb_advanced_lane_daily.sh']
+    ✓ 2026-12-01 18:10 mb_perpos_cron.log ← ['_mb_perpos_daily.sh']
+    ✓ 2026-12-01 16:48 mt_advanced_lane.log ← ['_mt_advanced_lane_daily.sh']
+    ✓ 2026-12-01 19:00 postdraw_settle.log ← ['_v10677_postdraw_settle']
+    ✓ 2026-12-01 09:10 shadow_scoreboard.log ← ['_v10644_shadow_scoreboard']
+    ✓ 2026-07-31 16:48 v10679_lane.log ← ['_v10679_full_pool_d_w06_lane']
+    ✓ 2026-07-31 16:48 v10680_lane_topk.log ← ['_v10680_topk_strength_lane']
+    ✓ 2026-12-01 17:44 v10703_screen.log ← ['_v10703_output_total_screen']
+    ✓ 2026-12-01 17:40 v10822_total_v2_lane.log ← ['_v10822_total_v2_lane']
+[4] bảng thử — dòng tạo sau 2026-12-02 07:22:30:
+    ✓ du_doan_test_bundles: 0 dòng
+    ✓ experimental_preview_shadow: 0 dòng
+[5] bundle 02/12 — tạo trước hạn:
+    ✓ MN: tạo 05:16:22 (hạn 15:45) · BT 94 · lô2 ["94", "59"] · model_count 10 · ACTIVE
+    ✓ MT: tạo 16:35:40 (hạn 16:58) · BT 70 · lô2 ["70", "15"] · model_count 10 · ACTIVE
+    ✓ MB: tạo 17:32:07 (hạn 17:58) · BT 39 · lô2 ["39", "74"] · model_count 10 · ACTIVE
+[6] /choi khoá ngày (money_board_daily_lock) = số official:
+    ✓ MN: khoá ['94'] · MN_BT1_OFFICIAL_V1 · 15:43:01 — official ['94']
+    ✓ MT: khoá ['70', '15'] · MT_ST_OFFICIAL_V1 · 16:56:01 — official ['70', '15']
+    ✓ MB: khoá ['39', '74'] · MB_ST_OFFICIAL_V1 · 17:56:01 — official ['39', '74']
+[7] _v10900 hôm nay: 26 phép · lượt ['2026-12-02T18:05'] · không OK: [] · hôm qua không OK: []
+    C25 (FU-401): OK · 0
+[8] _v10920_decision_ledger (local) (thoát 0)
+      ✓ KHÔNG CÓ QUYẾT ĐỊNH NÀO BỊ TRÔI
+      ⚪ 7 quyết định ĐÃ BỊ THAY — phép vẫn chạy để tra, không tính TRÔI: QD-021 · OD-20260801-D · QD-014 · QD-027 · QD-029 · QD-049 · QD-065
+      ⛔ 1 PHÉP KHÔNG KẾT LUẬN ĐƯỢC — lệch, nhưng đo trên DB local đã cũ (RM-01). ĐỒNG BỘ rồi chạy lại; cấm đọc thành TRÔI.
+    ============================================================================================
+    
+    đã sinh bản đọc cho người: docs\OWNER_DECISION_LEDGER.md  (kiểm tươi 2026-12-02 18:14:03)
+KQ_FU475: k1=DAT k2=DAT k3=DAT k4=DAT k5=DAT k6=DAT k7=DAT k8=DAT

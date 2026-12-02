@@ -2,13 +2,15 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 17:36:24 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 18:23:47 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-484` | `QD0212` | Cổng phiếu MB ĐÃ TẮT 01/12 (QD-087 Câu B, V11220) — kiểm bundle MB 02/ | **02/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-512` | `TK0312-2` | Sáu mặt quy tắc + PLAYBOOK ghi bộ tự kiểm `_v10900` «24 phép» — máy ch | **03/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-506` | `SC0312` | Trọng số thống kê rò giữa các miền — Câu D-4 ĐÃ CÀI 09:31 02/12 (V1122 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-401` | `KS0312-3` | C25 hết canh nhầm lane (không còn dòng shadow) — tiền đề chú thích đã  | **03/12** | `READY_NOT_DEPLOYED` |
 | `FU-485` | `SC0312-2` | smart-ensemble so nhãn sai — Câu D-3 ĐÃ CÀI 09:31 02/12 (V11222) — GIỮ | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-486` | `TD0312` | LSTM rò đáp án — Câu D-3 ĐÃ CÀI 09:31 02/12 (V11222), LSTM học lại CHỈ | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-489` | `SC0312-3` | meta / xgboost / random-forest hết lệch đặc trưng — Câu D-3 ĐÃ CÀI 09: | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
@@ -16,9 +18,6 @@
 | `FU-491` | `SC0312-4` | combo-super ép chèn số «luật đào» — GỠ ở Câu D-1 (V11222, gộp FU-492)  | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-492` | `SC0312-5` | combo-super chỉ gộp câu trả lời chính thức — Câu D-1 ĐÃ CÀI 09:31 02/1 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-445` | `KS0312-2` | DEGRADED_BODY_OVER_HTTP CHƯA XÁC MINH — GIỮ — chờ owner (rà mục quá hạ | **03/12** | `OWNER_DECISION_NEEDED` |
-| `FU-349` | `KS0312-1` | Claude Code KHÔNG chạy hook đầu phiên — ĐÃ CẮM hook SessionStart (V112 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-506` | `SC0312` | Trọng số thống kê rò giữa các miền — Câu D-4 ĐÃ CÀI 09:31 02/12 (V1122 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-475` | `DD0312` | G4 ĐÃ CÀI 02/12 (V11221) — kiểm hôm sau: chuỗi MT/MB 02/12 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-468` | `UI0312-1` | `/choi` = số chính thức cố định + tiền theo nháy — ĐÃ CÀI 02/12 (V1122 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-131` | `DPLX-131` | Khối «Trải nghiệm hôm nay» /du-doan-test — GIỮ MỞ `BLOCKED` (agent tự  | **03/12** | `BLOCKED` |
 | `FU-504` | `TD0512` | gpt-oss-120b trả rỗng 4/24 lượt trong 7 ngày (25/11 cả 3 miền | **05/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -26,7 +25,6 @@
 | `FU-507` | `QD0612-2` | Khung đầu /monitoring: chuỗi trượt bạch thủ ≥ 5 ngày (§36G) báo ĐỎ + « | **06/12** | `OWNER_DECISION_NEEDED` |
 | `FU-481` | `QD0612-1` | Bộ câu tổng kết — Câu C (giữ) | **06/12** | `OWNER_DECISION_NEEDED` |
 | `FU-454` | `KS0712-1` | Cổng tự kiểm đỏ 16 tuần + MB_WATCHDOG báo giả — MB_WATCHDOG — GIỮ — th | **07/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-270` | `SC0712-2` | Bộ chấm lane test đứng từ 03/08 — owner: đóng khi lane dừng (QD-086 C1 | **07/12** | `OWNER_LOCK` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
 | `FU-511` | `QD0912-2` | Bốn tệp công khai cũ chưa gắn rút lại vì cổng chặn dòng cũ — owner chọ | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-441` | `KS0912-2` | Hook Cursor chưa có ở Claude Code — ĐÃ NỐI 3 cổng commit (V11249); còn | **09/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -34,7 +32,6 @@
 | `FU-383` | `HT0912` | LX — P2: NGƯỢC MỘT QUYẾT ĐỊNH OWNER ĐÃ KÝ — GIỮ — chờ owner (rà mục kh | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-390` | `TD0912` | rà theo NHÃN — owner ký Q4c 13:58: CẤM đóng hàng loạt — GIỮ — chờ owne | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-399` | `UI0912-2` | Việc UI owner nêu 09/08 — RƠI MẤT HẲN, không có mục theo dõi nào — GIỮ | **09/12** | `OWNER_DECISION_NEEDED` |
-| `FU-401` | `KS0912-4` | C25 canh NHẦM LANE — trace PB-18.0 gần như chỉ có ở SHADOW — GIỮ — age | **09/12** | `DEFER` |
 | `FU-461` | `HT0912-1` | Gỡ câu dạy anti-trap ở lần đổi prompt kế tiếp, có đo đối chứng — GIỮ — | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-497` | `UI0912-3` | /review (/filter): «Tỷ lệ trúng 76,6%» — GIỮ — chờ owner (rà mục không | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-509` | `QD0912-1` | Owner xác nhận bảng rà 26 quyết định tới hạn (A đóng | **09/12** | `OWNER_DECISION_NEEDED` |
@@ -92,7 +89,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11253` — FU302 PNL TRACKER TIEN THAT RL091 (2026-12-02)
+**Báo cáo mới nhất:** `V11254` — KIEM SONG CHIEU MB G4 (2026-12-02)
 
 ---
 

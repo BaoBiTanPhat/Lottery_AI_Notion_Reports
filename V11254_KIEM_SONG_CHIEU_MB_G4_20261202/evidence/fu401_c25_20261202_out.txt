@@ -1,0 +1,39 @@
+C25 soát — hôm qua 2026-12-01 · hôm nay 2026-12-02 · dòng có reasoning_json: 28
+  theo ngày × run_source: số dòng · số dòng ĐỦ 3 trường
+    2026-12-01  ai_chain                  9 · đủ 3: 1
+    2026-12-01  auto_daily                7 · đủ 3: 1
+    2026-12-01  rerun_post_mt             1 · đủ 3: 0
+    2026-12-02  ai_chain                  4 · đủ 3: 1
+    2026-12-02  auto_daily                6 · đủ 3: 1
+    2026-12-02  rerun_post_mn             1 · đủ 3: 0
+  từng dòng (ngày · model · miền · run_source · đủ 3 · prompt · giờ tạo):
+    2026-12-01 claude-opus-4-6        MB ai_chain           —                17:31:34
+    2026-12-01 combo-no-token         MB rerun_post_mt      —                17:30:39
+    2026-12-01 combo-super            MB ai_chain           —                17:34:02
+    2026-12-01 gemini-2.5-flash       MB ai_chain           —                17:31:34
+    2026-12-01 glm-5.1                MB ai_chain           —                17:33:27
+    2026-12-01 gpt-oss-120b           MB ai_chain           ĐỦ               17:31:34
+    2026-12-01 claude-opus-4-6        MN auto_daily         —                05:16:01
+    2026-12-01 claude-sonnet-4-6      MN auto_daily         —                05:16:14
+    2026-12-01 combo-no-token         MN auto_daily         —                05:00:09
+    2026-12-01 combo-super            MN auto_daily         —                05:17:18
+    2026-12-01 gemini-2.5-flash       MN auto_daily         —                05:16:01
+    2026-12-01 gpt-oss-120b           MN auto_daily         ĐỦ               05:16:02
+    2026-12-01 claude-opus-4-6        MT ai_chain           —                16:39:32
+    2026-12-01 combo-no-token         MT auto_daily         —                05:00:05
+    2026-12-01 combo-super            MT ai_chain           —                16:42:08
+    2026-12-01 gemini-2.5-flash       MT ai_chain           —                16:39:32
+    2026-12-01 glm-5.1                MT ai_chain           —                16:42:06
+    2026-12-02 combo-no-token         MB rerun_post_mn      —                16:34:44
+    2026-12-02 claude-opus-4-6        MN auto_daily         —                05:16:00
+    2026-12-02 combo-no-token         MN auto_daily         —                05:00:16
+    2026-12-02 combo-super            MN auto_daily         —                05:16:22
+    2026-12-02 gemini-2.5-flash       MN auto_daily         —                05:16:01
+    2026-12-02 gpt-oss-120b           MN auto_daily         ĐỦ               05:16:01
+    2026-12-02 claude-opus-4-6        MT ai_chain           —                16:35:39
+    2026-12-02 combo-no-token         MT auto_daily         —                05:00:10
+    2026-12-02 combo-super            MT ai_chain           —                16:35:40
+    2026-12-02 gemini-2.5-flash       MT ai_chain           —                16:35:39
+    2026-12-02 gpt-oss-120b           MT ai_chain           ĐỦ               16:35:40
+  C25 nếu chạy bây giờ: cặp hôm qua ĐỦ ∩ hôm nay đã chạy − hôm nay ĐỦ = 0 []
+KQ_FU401: hq_du=2 hn_du=2 hn_da_chay=11 mat=0

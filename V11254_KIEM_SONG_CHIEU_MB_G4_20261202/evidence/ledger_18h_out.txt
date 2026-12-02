@@ -1,0 +1,14 @@
+# _v10920_decision_ledger.py — lượt 02/12 18:1x (bản đầy đủ: chạy lại lệnh); trích dòng ⛔ + tổng
+2:  ⛔ DỮ LIỆU LOCAL KHÔNG DÙNG ĐỂ KẾT LUẬN ĐƯỢC (RM-01)
+19:  QD-021             ⚪ ĐÃ BỊ THAY bởi QD-066 14 mục cùng đáo hạn 08/08 được GIÃN thành lịch
+33:  OD-20260801-D      ⚪ ĐÃ BỊ THAY bởi QD-041 Đóng băng đường ra số từ 01/08 đến 08/08 — khô
+53:  QD-014             ⚪ ĐÃ BỊ THAY bởi QD-041 Đóng băng đường ra số công bố tới hết 2026-08-
+73:  QD-027             ⚪ ĐÃ BỊ THAY bởi QD-066 VIỆC 1 (FU-269) — bỏ phần số của lane `{MIỀN}_
+77:  QD-029             ⚪ ĐÃ BỊ THAY bởi QD-041 VƯỚNG MẮC 2 — MỞ đóng băng. Được sửa và deploy
+115:  QD-049             ⚪ ĐÃ BỊ THAY bởi QD-086 Owner chon PHUONG AN A (ky 00:33 09/08): GIU c
+129:  QD-056             ⛔ KHÔNG KẾT LUẬN ĐƯỢC 1/4 (1) Ghi §62 (bi danh A60) vao DU SAU MAT gover
+130:      ⛔ Bo do D-2 chay duoc va cho verdict, READ-ONLY khong  → exit 1: \u2717 RM-01: d\u1eef li\u1ec7u c\u0169 h\u01a1n 6 g
+149:  QD-065             ⚪ ĐÃ BỊ THAY bởi QD-066 Dung phep do FU-400 (McNemar ghep cap, 437 mie
+200:  ✓ KHÔNG CÓ QUYẾT ĐỊNH NÀO BỊ TRÔI
+201:  ⚪ 7 quyết định ĐÃ BỊ THAY — phép vẫn chạy để tra, không tính TRÔI: QD-021 · OD-20260801-D · QD-014 · QD-027 · QD-029 · QD-049 · QD-065
+202:  ⛔ 1 PHÉP KHÔNG KẾT LUẬN ĐƯỢC — lệch, nhưng đo trên DB local đã cũ (RM-01). ĐỒNG BỘ rồi chạy lại; cấm đọc thành TRÔI.

@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-02 17:36:24",
- "tong_thu_muc": 528,
- "latest_version": "V11253",
+ "_sinh_luc_vn": "2026-12-02 18:23:47",
+ "tong_thu_muc": 529,
+ "latest_version": "V11254",
  "latest": {
-  "version": "V11253",
+  "version": "V11254",
   "ngay": "2026-12-02",
-  "chu_de": "FU302 PNL TRACKER TIEN THAT RL091",
-  "thu_muc": "V11253_FU302_PNL_TRACKER_TIEN_THAT_RL091_20261202",
+  "chu_de": "KIEM SONG CHIEU MB G4",
+  "thu_muc": "V11254_KIEM_SONG_CHIEU_MB_G4_20261202",
   "bao_cao": [
-   "V11253_FU302_PNL_TRACKER_TIEN_THAT_RL091_20261202/REPORT_V11253.md"
+   "V11254_KIEM_SONG_CHIEU_MB_G4_20261202/REPORT_V11254.md"
   ],
   "ngu_canh": [
-   "V11253_FU302_PNL_TRACKER_TIEN_THAT_RL091_20261202/CONVERSATION_CONTEXT_V11253_20261202.md"
+   "V11254_KIEM_SONG_CHIEU_MB_G4_20261202/CONVERSATION_CONTEXT_V11254_20261202.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11254",
+   "ngay": "2026-12-02",
+   "chu_de": "KIEM SONG CHIEU MB G4",
+   "thu_muc": "V11254_KIEM_SONG_CHIEU_MB_G4_20261202",
+   "bao_cao": [
+    "V11254_KIEM_SONG_CHIEU_MB_G4_20261202/REPORT_V11254.md"
+   ],
+   "ngu_canh": [
+    "V11254_KIEM_SONG_CHIEU_MB_G4_20261202/CONVERSATION_CONTEXT_V11254_20261202.md"
+   ]
+  },
   {
    "version": "V11253",
    "ngay": "2026-12-02",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11240_RA_SOAT_26_QUYET_DINH_20261202/CONVERSATION_CONTEXT_V11240_20261202.md"
-   ]
-  },
-  {
-   "version": "V11239",
-   "ngay": "2026-12-02",
-   "chu_de": "FU308 CO CHE BA MIEN",
-   "thu_muc": "V11239_FU308_CO_CHE_BA_MIEN_20261202",
-   "bao_cao": [
-    "V11239_FU308_CO_CHE_BA_MIEN_20261202/REPORT_V11239.md"
-   ],
-   "ngu_canh": [
-    "V11239_FU308_CO_CHE_BA_MIEN_20261202/CONVERSATION_CONTEXT_V11239_20261202.md"
    ]
   }
  ]
