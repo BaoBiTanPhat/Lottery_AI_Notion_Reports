@@ -1,0 +1,21 @@
+E6 ✓ sha khớp True · biên dịch + số job cu (24, True) · moi (24, True)
+E1 ✓ phép cổng (hơn bừa / z / cổng / hoà vốn) GIỐNG HỆT cũ ở 3 cửa sổ × 3 miền
+E2 ✓ nền ngẫu nhiên theo nháy ≈ 18 (MN/MT) · 27 (MB)
+E3 ✓ hệ nháy ≥ hệ ≥1 nháy · còn thiếu mới = hoà vốn − hệ nháy
+     30d MB: hệ ≥1 nháy 23.33% · hệ nháy 26.67 · bừa nháy 27.0 · hoà vốn 27.55 · còn thiếu cũ 4.22 → mới 0.88 · cổng False
+     30d MN: hệ ≥1 nháy 12.77% · hệ nháy 13.83 · bừa nháy 18.0 · hoà vốn 18.37 · còn thiếu cũ 5.6 → mới 4.54 · cổng False
+     30d MT: hệ ≥1 nháy 18.06% · hệ nháy 18.06 · bừa nháy 18.0 · hoà vốn 18.37 · còn thiếu cũ 0.31 → mới 0.31 · cổng False
+     90d MB: hệ ≥1 nháy 33.33% · hệ nháy 36.67 · bừa nháy 27.0 · hoà vốn 27.55 · còn thiếu cũ -5.78 → mới -9.12 · cổng True
+     90d MN: hệ ≥1 nháy 16.96% · hệ nháy 18.02 · bừa nháy 18.0 · hoà vốn 18.37 · còn thiếu cũ 1.41 → mới 0.35 · cổng False
+     90d MT: hệ ≥1 nháy 15.07% · hệ nháy 15.53 · bừa nháy 18.0 · hoà vốn 18.37 · còn thiếu cũ 3.3 → mới 2.84 · cổng False
+     180d MB: hệ ≥1 nháy 26.11% · hệ nháy 28.33 · bừa nháy 27.0 · hoà vốn 27.55 · còn thiếu cũ 1.44 → mới -0.78 · cổng False
+     180d MN: hệ ≥1 nháy 16.25% · hệ nháy 17.31 · bừa nháy 18.0 · hoà vốn 18.37 · còn thiếu cũ 2.11 → mới 1.05 · cổng False
+     180d MT: hệ ≥1 nháy 14.19% · hệ nháy 14.87 · bừa nháy 18.0 · hoà vốn 18.37 · còn thiếu cũ 4.18 → mới 3.49 · cổng False
+E4 ✓ ghép lane: kết luận / tỉ lệ / z GIỐNG HỆT cũ · thu theo nháy ≥ cũ (5 cách)
+     OFFICIAL: 814 suất · ≥1 nháy 18.06% · nháy/100 19.04 · hoà vốn 19.76 · thu 14406000 → 15190000 · lãi -1353000 → -569000 · không đạt ngưỡng
+     NGHIEM_THU: 814 suất · ≥1 nháy 18.92% · nháy/100 19.9 · hoà vốn 19.76 · thu 15092000 → 15876000 · lãi -667000 → 117000 · không đạt ngưỡng
+     HOP_HAI_SO: 1222 suất · ≥1 nháy 18.33% · nháy/100 19.39 · hoà vốn 19.83 · thu 21952000 → 23226000 · lãi -1790000 → -516000 · không đạt ngưỡng
+     CHI_KHI_KHOP: 406 suất · ≥1 nháy 18.97% · nháy/100 19.7 · hoà vốn 19.54 · thu 7546000 → 7840000 · lãi -230000 → 64000 · không đạt ngưỡng
+     UU_TIEN_NHIEU_MODEL: 814 suất · ≥1 nháy 18.18% · nháy/100 18.92 · hoà vốn 19.76 · thu 14504000 → 15092000 · lãi -1255000 → -667000 · không đạt ngưỡng
+E5 ✓ ghi bảng trên bản sao: {"cot": ["id", "date", "region", "cua_so_ngay", "dai_dat", "dai_trung", "he_pct", "bua_pct", "loi_the_pp", "z", "hoa_von_pct", "con_thieu_pp", "cong_mo", "ngay_con_can", "output_eligible", "diagnostic_only", "owner_approved", "shadow_only", "created_at", "he_nhay_pct", "bua_nhay_pct", "cach_tinh"], "truoc": 363, "cu_giu_nguyen": 363, "dong_moi": [{"date": "2026-12-02", "region": "MB", "cach_tinh": "NHAY_V11229", "he_nhay_pct": 36.67, "bua_nhay_pct": 27.0}, {"date": "2026-12-02", "region": "MN", 
+CHAY_KHO_V11229=DAT
