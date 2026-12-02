@@ -1,0 +1,11 @@
+  ✓ khớp      : python web/backend/_v11235_cai.py --cai
+  ✓ khớp      : python web/backend/_v11222_cai_cau_d.py
+  ✓ khớp      : python web/backend/_v11231_cai.py --cai
+  ✓ khớp      : python web/backend/_v11221_cai.py
+  ✓ không khớp: python web/backend/_v11242_ghi_tai_lieu.py --ghi
+  ✓ không khớp: python web/backend/_v11244_rut_lai.py --ghi
+  ✓ không khớp: python docs/phien_20261202/v11235/tao_cai_v11235.py
+  ✓ không khớp: git commit -F m.txt
+  ✓ giờ giả 16:00 ⇒ permission=deny (mong deny)
+  ✓ giờ giả 20:00 ⇒ permission=ask (mong không deny)
+THU_MATCHER_V11249=DAT

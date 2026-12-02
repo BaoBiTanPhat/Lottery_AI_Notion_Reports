@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 15:16:19 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 15:20:26 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -28,6 +28,7 @@
 | `FU-454` | `KS0712-1` | Cổng tự kiểm đỏ 16 tuần + MB_WATCHDOG báo giả — MB_WATCHDOG — GIỮ — th | **07/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-270` | `SC0712-2` | Bộ chấm lane test đứng từ 03/08 — owner: đóng khi lane dừng (QD-086 C1 | **07/12** | `OWNER_LOCK` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
+| `FU-441` | `KS0912-2` | Hook Cursor chưa có ở Claude Code — ĐÃ NỐI 3 cổng commit (V11249); còn | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-511` | `QD0912-2` | Ba tệp công khai cũ chưa gắn rút lại vì cổng chặn dòng cũ (V10954 | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-300` | `RM0912` | Kiến trúc luật đào 3 bước (Câu 14b) — thêm bản đồ dây chuyền sau Câu D | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-383` | `HT0912` | LX — P2: NGƯỢC MỘT QUYẾT ĐỊNH OWNER ĐÃ KÝ — GIỮ — chờ owner (rà mục kh | **09/12** | `OWNER_DECISION_NEEDED` |
@@ -50,7 +51,6 @@
 | `FU-337` | `SC0912-3` | A3 + A4 — hai việc chờ hết đóng băng — GIỮ — chờ owner (rà mục quá hạn | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-375` | `BC0912-1` | TÁM COMMIT 25/07 KHÔNG CÓ BÁO CÁO CÔNG KHAI — GIỮ — chờ owner (rà mục  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-409` | `DD0912-3` | 48 bản vá cũ — HOÃN sau 21/08 *(owner ký 19:18 ngày 18/08)* — GIỮ — ch | **09/12** | `OWNER_DECISION_NEEDED` |
-| `FU-441` | `KS0912-2` | BỐN HOOK CURSOR ĐÃ CHẾT 9 NGÀY VỚI PHIÊN CLAUDE CODE — GIỮ — agent làm | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-443` | `SC0912-4` | KHOÁ TẦNG prepend() — tầng SỚM, bắt đúng ca 25/08 — GIỮ — chờ owner (r | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-449` | `KS0912-3` | / FU-450 (CẬP NHẬT 06/09 — SOI TỔNG LỰC + DỌN DẸP V11166) — GIỮ — chờ  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-462` | `DD0912-4` | Dọn dẹp cuốn chiếu — Đợt 1 đã chạy sống 28/11 (kiểm trong ngày 18/18); | **09/12** | `OWNER_DECISION_NEEDED` |
@@ -94,7 +94,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11248` — FU289 CONG FU KHONG HAN (2026-12-02)
+**Báo cáo mới nhất:** `V11249` — FU441 HOOK CLAUDE DU CONG (2026-12-02)
 
 ---
 
