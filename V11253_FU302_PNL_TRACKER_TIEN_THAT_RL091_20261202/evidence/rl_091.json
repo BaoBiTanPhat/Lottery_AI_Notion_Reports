@@ -1,0 +1,14 @@
+{
+ "id": "RL-091",
+ "ngay_rut": "2026-12-02",
+ "cho_goc": "CHANGELOG.md § V11009 «Khác» · docs/CURRENT_TRUTH_SSOT.md § V11009 «Khác» · docs/FOLLOW_UP_TRACKER.md FU-302 (V11008, ô «phải làm») · kho công khai V10980 REPORT §3.9 (tiền thật) · V11009_PL19b REPORT §3.7 Q11 + hàng FU-302",
+ "nguyen_van_cau_sai": "«P&L 100% mô phỏng: money_board_log 114/114 shadow_only=1 · pnl_forward_track_shadow 1.242/1.242 · pnl_daily_summary không có cột cờ» · «money_board_lock 18 dòng · money_board_daily_lock 84 · pnl_daily_bets 28 — đều là sổ đo» · «Ký hiệu P&L_mô_phỏng cho mọi con số hiện có»",
+ "dieu_dung": "pnl_daily_bets / pnl_daily_settlements / pnl_daily_summary là sổ cược THẬT nhập tay trên /pnl-tracker (28 lệnh MN/MT 07/05 → 20/05/2026 + lệnh vốn 10/05; 27/28 ghi sau giờ xổ ⇒ OWNER_SAID); chỉ route admin POST /api/admin/pnl/bets ghi. «Mô phỏng» chỉ đúng cho money_board_log và pnl_forward_track_shadow.",
+ "phep_do_tai_lap": "docs/phien_20261202/kiem_chieu/fu302_pnl_tracker.py (+ _out.txt) · docs/tong_ket_20261129/tien/tien.md A1–A7 · web/backend/pnl_router.py:379",
+ "quyet_dinh_da_dua_tren_so_sai": "FU-302 «đổi mọi P&L thành P&L_mô_phỏng / gắn nhãn không phải tiền thật» — BỎ, không làm.",
+ "dau_hieu": [
+  "P&L 100% mô phỏng",
+  "`pnl_daily_bets` 28 — đều là sổ đo"
+ ],
+ "bao_cao": "V11253_* REPORT mục 3"
+}

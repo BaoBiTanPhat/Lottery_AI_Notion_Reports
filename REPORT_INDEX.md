@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-02 17:14:51 (giờ VN) · **527 thư mục báo cáo**
+**Sinh lúc:** 2026-12-02 17:36:24 (giờ VN) · **528 thư mục báo cáo**
 
-**Mới nhất: `V11252`** — FU402 MT CHOT SAT HAN DONG · 2026-12-02
+**Mới nhất: `V11253`** — FU302 PNL TRACKER TIEN THAT RL091 · 2026-12-02
 
-- [REPORT_V11252.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11252_FU402_MT_CHOT_SAT_HAN_DONG_20261202/REPORT_V11252.md)
-- [CONVERSATION_CONTEXT_V11252_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11252_FU402_MT_CHOT_SAT_HAN_DONG_20261202/CONVERSATION_CONTEXT_V11252_20261202.md)
+- [REPORT_V11253.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11253_FU302_PNL_TRACKER_TIEN_THAT_RL091_20261202/REPORT_V11253.md)
+- [CONVERSATION_CONTEXT_V11253_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11253_FU302_PNL_TRACKER_TIEN_THAT_RL091_20261202/CONVERSATION_CONTEXT_V11253_20261202.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11253` | 2026-12-02 | FU302 PNL TRACKER TIEN THAT RL091 | [REPORT_V11253.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11253_FU302_PNL_TRACKER_TIEN_THAT_RL091_20261202/REPORT_V11253.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11253_FU302_PNL_TRACKER_TIEN_THAT_RL091_20261202/CONVERSATION_CONTEXT_V11253_20261202.md) | ✓ |
 | `V11252` | 2026-12-02 | FU402 MT CHOT SAT HAN DONG | [REPORT_V11252.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11252_FU402_MT_CHOT_SAT_HAN_DONG_20261202/REPORT_V11252.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11252_FU402_MT_CHOT_SAT_HAN_DONG_20261202/CONVERSATION_CONTEXT_V11252_20261202.md) | ✓ |
 | `V11251` | 2026-12-02 | FU482 RUT LAI DOT F | [REPORT_V11251.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11251_FU482_RUT_LAI_DOT_F_20261202/REPORT_V11251.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11251_FU482_RUT_LAI_DOT_F_20261202/CONVERSATION_CONTEXT_V11251_20261202.md) | ✓ |
 | `V11250` | 2026-12-02 | FU482 RUT LAI DOT E | [REPORT_V11250.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11250_FU482_RUT_LAI_DOT_E_20261202/REPORT_V11250.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11250_FU482_RUT_LAI_DOT_E_20261202/CONVERSATION_CONTEXT_V11250_20261202.md) | ✓ |

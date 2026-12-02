@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 17:14:51 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 17:36:24 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -46,7 +46,6 @@
 | `FU-261` | `QD0912` | "Xong" phải bằng "bất động" — chờ owner quyết sau 08/08 — GIỮ — chờ ow | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-299` | `SC0912-1` | MB thiếu MN(D) ở tầng ML — GIỮ — chờ owner (rà mục quá hạn ngày 02/12) | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-301` | `SC0912-2` | Chuẩn hoá múi giờ toàn hệ — GIỮ — chờ owner (rà mục quá hạn ngày 02/12 | **09/12** | `OWNER_DECISION_NEEDED` |
-| `FU-302` | `TK0912` | Ký hiệu P&L_mô_phỏng — GIỮ — agent làm (rà mục quá hạn ngày 02/12) | **09/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-337` | `SC0912-3` | A3 + A4 — hai việc chờ hết đóng băng — GIỮ — chờ owner (rà mục quá hạn | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-375` | `BC0912-1` | TÁM COMMIT 25/07 KHÔNG CÓ BÁO CÁO CÔNG KHAI — GIỮ — chờ owner (rà mục  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-409` | `DD0912-3` | 48 bản vá cũ — HOÃN sau 21/08 *(owner ký 19:18 ngày 18/08)* — GIỮ — ch | **09/12** | `OWNER_DECISION_NEEDED` |
@@ -93,7 +92,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11252` — FU402 MT CHOT SAT HAN DONG (2026-12-02)
+**Báo cáo mới nhất:** `V11253` — FU302 PNL TRACKER TIEN THAT RL091 (2026-12-02)
 
 ---
 

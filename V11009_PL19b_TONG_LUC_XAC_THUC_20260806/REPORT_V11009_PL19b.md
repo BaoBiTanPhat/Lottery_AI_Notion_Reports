@@ -137,6 +137,8 @@ z=+1,86.
 
 ### 3.7 Q11 — P&L 100% mô phỏng · `VERIFIED_TEST`
 
+> ⚠ **RÚT LẠI — RL-091 (02/12/2026, V11253 · FU-302):** «P&L 100% mô phỏng» · «`pnl_daily_bets` 28 — đều là sổ đo» — SAI: `pnl_daily_bets` · `pnl_daily_settlements` · `pnl_daily_summary` là sổ cược THẬT nhập tay trên `/pnl-tracker` — 28 lệnh MN/MT 07/05 → 20/05/2026 + lệnh vốn 10/05 (27/28 lệnh ghi SAU giờ xổ ⇒ tầng OWNER_SAID, máy không chứng minh được giờ chọn số); chỉ ghi qua route admin `POST /api/admin/pnl/bets` (`pnl_router.py:379`), không job nào ghi. «Mô phỏng» chỉ đúng cho `money_board_log` và `pnl_forward_track_shadow` (cờ shadow). Đo lại: `docs/phien_20261202/kiem_chieu/fu302_pnl_tracker.py` (+ `_out.txt`) · `docs/tong_ket_20261129/tien/tien.md` mục A1–A7 · CHANGELOG V11190 «Ví P&L chỉ có lượt chơi thật 07/05→20/05». Quyết định đã dựa vào: FU-302 «đổi mọi P&L thành `P&L_mô_phỏng` / gắn nhãn không phải tiền thật» — BỎ, không làm (sẽ dán nhãn sai lên tiền thật). Chi tiết: sổ rút lại (kho riêng) RL-091.
+
 | bảng | dòng | cờ |
 |---|---|---|
 | `money_board_log` | 114 | `shadow_only=1` **114/114** · `output_eligible=0` **114/114** |
@@ -236,6 +238,8 @@ Chỉ thêm tài liệu và mục theo dõi.
 | **FU-301** | Chuẩn hoá múi giờ: **536 chỗ** dùng `now`/`localtime`. Một hàm `gio_vn()` duy nhất + kiểm thử hồi quy 3 ca (UTC · +07:00 · naive) vào bộ tự kiểm 18:05 | 13/08 |
 | **FU-302** | Ký hiệu **`P&L_mô_phỏng`** cho mọi con số hiện có. `pnl_daily_summary` **không có cột cờ** ⇒ thêm cờ hoặc `RETIRED` (gộp FU-254) | 13/08 |
 | **Q8** | **CẤM viết §24 chống bầy đàn** trước khi có phép so khoá cùng một tập model AI cố định trước/sau 29/03 | — |
+
+> ⚠ **RÚT LẠI — RL-091 (02/12/2026, V11253 · FU-302):** «P&L 100% mô phỏng» · «`pnl_daily_bets` 28 — đều là sổ đo» — SAI: `pnl_daily_bets` · `pnl_daily_settlements` · `pnl_daily_summary` là sổ cược THẬT nhập tay trên `/pnl-tracker` — 28 lệnh MN/MT 07/05 → 20/05/2026 + lệnh vốn 10/05 (27/28 lệnh ghi SAU giờ xổ ⇒ tầng OWNER_SAID, máy không chứng minh được giờ chọn số); chỉ ghi qua route admin `POST /api/admin/pnl/bets` (`pnl_router.py:379`), không job nào ghi. «Mô phỏng» chỉ đúng cho `money_board_log` và `pnl_forward_track_shadow` (cờ shadow). Đo lại: `docs/phien_20261202/kiem_chieu/fu302_pnl_tracker.py` (+ `_out.txt`) · `docs/tong_ket_20261129/tien/tien.md` mục A1–A7 · CHANGELOG V11190 «Ví P&L chỉ có lượt chơi thật 07/05→20/05». Quyết định đã dựa vào: FU-302 «đổi mọi P&L thành `P&L_mô_phỏng` / gắn nhãn không phải tiền thật» — BỎ, không làm (sẽ dán nhãn sai lên tiền thật). Chi tiết: sổ rút lại (kho riêng) RL-091.
 
 **Ba con số cần nhớ:** `mined_rules` vào ML = **0**, vào prompt = **31** · §5g thưởng ô
 z=**−2,51** · đo tiến có **1 ngày**, không phải 15 mẫu.

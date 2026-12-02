@@ -1,0 +1,6 @@
+pnl_capital_events: 2 lệnh · 2026-05-10T01:38 initial · 2026-05-10T01:38 topup
+pnl_daily_bets: 28 lệnh · 14 ngày 2026-05-07 → 2026-05-20 · miền ['MN', 'MT'] · điểm/số [50] · số/lệnh [1]
+   giờ nhập so với giờ xổ: TRƯỚC xổ 1 · SAU xổ 27 (trong đó nhập NGÀY SAU 17)
+pnl_daily_settlements: 76 dòng · 2026-05-07 → 2026-05-20
+pnl_daily_summary: 14 ngày · 2026-05-07 → 2026-05-20
+KQ_FU302: lenh_von=2 lenh_danh=28 ngay=14 nhap_sau_xo=27 nhap_truoc_xo=1
