@@ -2,13 +2,19 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 13:55:52 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 14:06:49 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
 | `FU-484` | `QD0212` | Cổng phiếu MB ĐÃ TẮT 01/12 (QD-087 Câu B, V11220) — kiểm bundle MB 02/ | **02/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-485` | `SC0312-2` | smart-ensemble so nhãn sai — Câu D-3 ĐÃ CÀI 09:31 02/12 (V11222) — GIỮ | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-486` | `TD0312` | LSTM rò đáp án — Câu D-3 ĐÃ CÀI 09:31 02/12 (V11222), LSTM học lại CHỈ | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-489` | `SC0312-3` | meta / xgboost / random-forest hết lệch đặc trưng — Câu D-3 ĐÃ CÀI 09: | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-490` | `HT0312` | Prompt AI gỡ Knowledge Base cũ + mục RULE TAILS + ngưỡng tự mâu thuẫn  | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-491` | `SC0312-4` | combo-super ép chèn số «luật đào» — GỠ ở Câu D-1 (V11222, gộp FU-492)  | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-492` | `SC0312-5` | combo-super chỉ gộp câu trả lời chính thức — Câu D-1 ĐÃ CÀI 09:31 02/1 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-445` | `KS0312-2` | DEGRADED_BODY_OVER_HTTP CHƯA XÁC MINH — GIỮ — chờ owner (rà mục quá hạ | **03/12** | `OWNER_DECISION_NEEDED` |
 | `FU-349` | `KS0312-1` | Claude Code KHÔNG chạy hook đầu phiên — ĐÃ CẮM hook SessionStart (V112 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-506` | `SC0312` | Trọng số thống kê rò giữa các miền — Câu D-4 ĐÃ CÀI 09:31 02/12 (V1122 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
@@ -23,6 +29,17 @@
 | `FU-454` | `KS0712-1` | Cổng tự kiểm đỏ 16 tuần + MB_WATCHDOG báo giả — MB_WATCHDOG — GIỮ — th | **07/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-270` | `SC0712-2` | Bộ chấm lane test đứng từ 03/08 — owner: đóng khi lane dừng (QD-086 C1 | **07/12** | `OWNER_LOCK` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
+| `FU-289` | `DD0912-1` | Mục treo không ghi hạn — phần RÀ XONG (V11242: 34 → 0); còn cổng chặn  | **09/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-300` | `RM0912` | RM-LX — GIỮ — chờ owner (rà mục không hạn ngày 02/12) | **09/12** | `OWNER_DECISION_NEEDED` |
+| `FU-383` | `HT0912` | LX — P2: NGƯỢC MỘT QUYẾT ĐỊNH OWNER ĐÃ KÝ — GIỮ — chờ owner (rà mục kh | **09/12** | `OWNER_DECISION_NEEDED` |
+| `FU-390` | `TD0912` | rà theo NHÃN — owner ký Q4c 13:58: CẤM đóng hàng loạt — GIỮ — chờ owne | **09/12** | `OWNER_DECISION_NEEDED` |
+| `FU-393` | `DB0912` | 25 tệp drift KHÔNG phải drift — là MỘT lần thêm roster claude-opus-4-6 | **09/12** | `OWNER_DECISION_NEEDED` |
+| `FU-397b` | `CG0912` | CHẶN NHÌN TRƯỚC 21/08 — và phát hiện CHỐT GẤP đi vòng qua trần chống b | **09/12** | `CODE_PUSHED` |
+| `FU-399` | `UI0912-2` | Việc UI owner nêu 09/08 — RƠI MẤT HẲN, không có mục theo dõi nào — GIỮ | **09/12** | `OWNER_DECISION_NEEDED` |
+| `FU-401` | `KS0912-4` | C25 canh NHẦM LANE — trace PB-18.0 gần như chỉ có ở SHADOW — GIỮ — age | **09/12** | `DEFER` |
+| `FU-402` | `SC0912-5` | MT CHỐT CÁCH HẠN 1 PHÚT — bộ lấy mẫu khoá DB TẠM DỪNG (đủ mẫu) — GIỮ — | **09/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-461` | `HT0912-1` | Gỡ câu dạy anti-trap ở lần đổi prompt kế tiếp, có đo đối chứng — GIỮ — | **09/12** | `OWNER_DECISION_NEEDED` |
+| `FU-497` | `UI0912-3` | /review (/filter): «Tỷ lệ trúng 76,6%» — GIỮ — chờ owner (rà mục không | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-509` | `QD0912-1` | Owner xác nhận bảng rà 26 quyết định tới hạn (A đóng | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-508` | `BC0912-2` | Rút lại tuyên bố lợi thế lane AE / HYBRID tháng 6–11 (đo trong cửa sổ  | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-188` | `BC0912` | Tồn đọng báo cáo A55 — GIỮ — chờ owner (rà mục quá hạn ngày 02/12) | **09/12** | `OWNER_DECISION_NEEDED` |
@@ -30,7 +47,6 @@
 | `FU-250` | `KS0912-1` | Soát nốt cổng còn thoát 0 khi trượt — GIỮ — agent làm (rà mục quá hạn  | **09/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-255` | `DD0912-2` | Bảng cảnh báo system_alerts — phần máy ĐÃ CHẠY SỐNG 28/11; giao diện c | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-261` | `QD0912` | "Xong" phải bằng "bất động" — chờ owner quyết sau 08/08 — GIỮ — chờ ow | **09/12** | `OWNER_DECISION_NEEDED` |
-| `FU-289` | `DD0912-1` | 56 mục treo không ghi hạn — GIỮ — agent làm (rà mục quá hạn ngày 02/12 | **09/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-299` | `SC0912-1` | MB thiếu MN(D) ở tầng ML — GIỮ — chờ owner (rà mục quá hạn ngày 02/12) | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-301` | `SC0912-2` | Chuẩn hoá múi giờ toàn hệ — GIỮ — chờ owner (rà mục quá hạn ngày 02/12 | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-302` | `TK0912` | Ký hiệu P&L_mô_phỏng — GIỮ — agent làm (rà mục quá hạn ngày 02/12) | **09/12** | `MEASURED_ROOT_CAUSE` |
@@ -46,6 +62,11 @@
 | `FU-498` | `SC1012` | Cổng lợi thế + bảng ghép lane còn dùng phép RL-053 — ĐÃ SỬA so theo NH | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-387` | `SC1312-4` | CƠ CHẾ RELOAD CỦA API DEPLOY CHƯA BAO GIỜ ĐẤU NỐI — GIỮ — agent làm (r | **13/12** | `MEASURED_ROOT_CAUSE` |
+| `FU-413` | `DD1312-1` | Hai bản sao roster NGOÀI phạm vi FU-380 — cùng kiểu trôi — GIỮ — agent | **13/12** | `MEASURED_ROOT_CAUSE` |
+| `FU-414` | `TD1312` | model_latency_cost_audit_daily chết 107 ngày nhưng còn 2 điểm ĐỌC SỐNG | **13/12** | `MEASURED_ROOT_CAUSE` |
+| `FU-488` | `DD1312-2` | Cấu hình chết mt_rerun_post_mn_boost — chỉ là nhãn metadata trong bund | **13/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-494` | `DD1312-3` | Bảy lỗi nhỏ miền/thứ/đài — (3) ĐÃ ĐO + ĐÃ RÚT LẠI (RL-071 — GIỮ — agen | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-257` | `SC1312` | Cohere chết 25 ngày mà health vẫn khai đang chạy — GIỮ — agent làm (rà | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-267` | `SC1312-1` | Cổng 80 chỉ chuyển hướng /, đường dẫn sâu vẫn 404 — GIỮ — agent làm (r | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-324` | `KS1312` | MỞ LẠI — dọn lối ghi không đóng tay, THIẾT KẾ ĐÚNG — GIỮ — agent làm ( | **13/12** | `MEASURED_ROOT_CAUSE` |
@@ -59,6 +80,7 @@
 | `FU-155` | `TDLX-155` | V89 6 tab (Phase Findings trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` (agent | **15/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-292` | `KS1708` | Cảnh gác tên đài lạ — GIỮ MỞ `MEASURED_BUT_NOT_FIXED` (đối chiếu FU-45 | **15/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-318` | `KS0811` | M-C canh trôi đặc trưng (PSI) — GIỮ MỞ `READY_NOT_DEPLOYED` (đối chiếu | **15/12** | `READY_NOT_DEPLOYED` |
+| `FU-478` | `SC1612` | final_bundles.created_at là giờ tạo LẦN ĐẦU — thước _v11212.bundle() ( | **16/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-294` | `KS1612` | ĐỔI THỂ THỨC: quét theo THỰC THỂ, không theo từ khoá — GIỮ — agent làm | **16/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-296` | `KS1612-1` | Cổng chặn luật cứng trỏ vào lớp chết — GIỮ — agent làm (rà mục quá hạn | **16/12** | `MEASURED_ROOT_CAUSE` |
 
@@ -74,7 +96,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11241` — FU266 CONG BAO CAO DO TEP LA GIT REFS (2026-12-02)
+**Báo cáo mới nhất:** `V11242` — FU289 RA SOAT 34 MUC KHONG HAN (2026-12-02)
 
 ---
 
