@@ -1,0 +1,9 @@
+tệp: artifacts\live_sync\20260531_212842\from_vps\prediction_trace.jsonl
+byte: 11734186 (thiết kế 11734186) · khớp: True
+sha256: eb2292cc396ca589fdbf9f24efe90944ee98e988b00d1a6cac6a52cf83257b3e · 16 ký tự đầu khớp `eb2292cc396ca589`: True
+lượt (dòng JSON): 2880 (thiết kế 2880) · dòng hỏng: 0 · khớp: True
+model khác nhau: 27 (thiết kế 27) · khớp: True
+ngày: 2026-04-03 → 2026-05-31 (45 ngày)
+khoá hay gặp: timestamp, model, distribution, region, date, prompt_version, prompt_layers, context_pack_chars, rules_injected, rules_count, convergence_flag, degraded_flag
+SHA256_DAY_DU=eb2292cc396ca589fdbf9f24efe90944ee98e988b00d1a6cac6a52cf83257b3e
+KIEM_TRACE=KHOP

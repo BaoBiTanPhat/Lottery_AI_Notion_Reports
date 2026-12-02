@@ -1,0 +1,5 @@
+Thử chế độ chỉ-đọc (02/12/2026 21:53, trên TỆP NHÁP trong thư mục tạm của phiên — không đụng bản lưu):
+Set-ItemProperty IsReadOnly=$true ; Remove-Item (không -Force) ⇒ BI_CHAN: IOException
+bỏ chỉ-đọc rồi xoá tệp nháp ⇒ DON_TEP_NHAP=XONG
+Ba tệp trong thư mục lưu trữ cố định trace_20260403_20260531 (prediction_trace.jsonl · SHA256SUMS.txt · DOC_TRUOC.md): IsReadOnly=True
+THU_CHI_DOC=DAT
