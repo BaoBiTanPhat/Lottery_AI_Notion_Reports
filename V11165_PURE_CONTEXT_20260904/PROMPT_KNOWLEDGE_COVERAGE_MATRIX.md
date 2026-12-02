@@ -168,6 +168,8 @@ Cộng thêm **Phase 15** (`:2472–2526`) — **không guard** — bơm WR 7 ng
 | 34 | ai_context_shadow_contract | 4 khối shadow đã DONE | 🟡 5 mục `OWNER_LOCK` treo **5 tháng** | BAN_DO đề xuất **BỎ** Block 1+2 | `CHỜ_OWNER` |
 | 35 | `PHASE_FIRST_JSON_CONTRACT` | khối đã bỏ 25/06 | 🟢 đúng — `PHASE_FIRST_CONTRACT_MODELS = set()` ⇒ `:6762` **không bao giờ chạy** | — | `EXPECTED_BEHAVIOR` — ghi vào sổ |
 
+> ⚠ **RÚT LẠI — RL-083 (02/12/2026, V11245 · FU-482 N4):** «combo-no-token · MT · 21,56% so với bừa 16,49% · +5,07pp · z = 2,81» (V10947, 01/08) KHÔNG tái lập: 16,49% là nền của MỘT đài, nền thật của MT theo miền-ngày ≈ 35,1%. Đo lại cùng cửa sổ 08/02 → 31/07 (dữ liệu từ 15/02) bằng thước chuẩn: 158 ngày · 41,8% vs nền 35,1% · +6,70 điểm · z +1,78 (p một phía 0,046) — đo TRONG chính cửa sổ V10947 dùng để chọn nhánh tốt nhất trong nhiều nhánh (báo cáo gốc tự ghi: Bonferroni ⇒ ngưỡng z ≈ 3,25) ⇒ chưa phải lợi thế đã chứng minh. Mọi «lợi thế ở MT» khác của mục này (cả họ no-token · chia đôi «nửa đầu +9,57pp z 3,74» · «Hệ TỪNG có lợi thế thật ở MT») tính trên cùng nền 16,49% — rút theo. Số «+3,01pp, z +0,57» của bản rút lại V11101 (DAO_SAU_LICH_SU §A3) dùng bộ lọc không ghi rõ — cũng không tái lập được. Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/mts_02_combo_no_token_mt.py` (+ `mts_02_out.txt`). Quyết định đã dựa vào: không quyết định nào bị đảo chiều (V10952 một ngày sau đã chặn bật lại); số chỉ bị trích lại. Chi tiết: sổ rút lại (kho riêng) RL-083.
+
 ---
 
 ## 3 · MA TRẬN ĐẦY ĐỦ MƯỜI CỘT

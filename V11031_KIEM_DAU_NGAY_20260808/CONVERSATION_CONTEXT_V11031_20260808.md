@@ -20,6 +20,8 @@ Agent con báo: *"context pack vỡ ở chế độ bóng, 908 lượt, official
 hai chi tiết quan trọng nhất**, và chính hai chi tiết đó mới trả lời được câu *"vì sao 67 ngày
 không ai thấy"*:
 
+> ⚠ **RÚT LẠI — RL-084 (02/12/2026, V11245 · FU-482 N6):** «LỖI CÂM 67 NGÀY» · «Từ 02/06/2026 tới 08/08/2026 05:41» (V11031 / V11032, 08/08) — SAI ĐẦU: «02/06» là đầu tệp trace máy chủ (trace bắt đầu 01/06), không phải đầu lỗi. Trace cũ tháng 4–5 có 481 lượt gói ngữ cảnh đúng 64 ký tự (chuỗi lỗi «too many values to unpack (expected 10)») từ 26/04 16:49, toàn ở lượt bóng ⇒ lỗi kéo dài ≈ 104 ngày (26/04 → 08/08), ≥ 1.389 lượt (481 + 908). Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/trace_cu_04_05_va_token_thang_5.md` mục 4 + D6 · `tc45_03_out.json` (`ctx_64`: n 481, 2026-04-26 16:49:22 → 2026-05-31 17:52:28). Quyết định đã dựa vào: các phép so model bóng 26/04 → 08/08 (PHASE-FIRST, cắt model 05/07, «gpt-5.5 shadow mạnh nhất») — chưa được phép kết luận (một phần lượt bóng chạy với gói ngữ cảnh hỏng). Chi tiết: sổ rút lại (kho riêng) RL-084.
+
 | chi tiết agent con bỏ sót | vì sao nó quan trọng |
 |---|---|
 | Chuỗi báo lỗi dài **đúng 64 ký tự**, cổng canh là `len(...) > 50` | **64 > 50 nên LỌT**. Cổng dựng ra để bắt "không có ngữ cảnh" bị đánh bại bởi chính chuỗi báo lỗi |
@@ -65,6 +67,8 @@ tới **08/08 05:41 sáng nay**.
 21/08 — chính owner ký hôm qua vì prompt đã chồng **sáu lần** trong bảy ngày. Vá là phá cửa sổ
 đo. Lỗi đã sống **67 ngày**, thêm 13 ngày không đổi bản chất; **mất 14 ngày đo thì không mua lại
 được**. Đây là **chữ ký của owner, không phải việc agent tự chọn**.
+
+> ⚠ **RÚT LẠI — RL-084 (02/12/2026, V11245 · FU-482 N6):** «LỖI CÂM 67 NGÀY» · «Từ 02/06/2026 tới 08/08/2026 05:41» (V11031 / V11032, 08/08) — SAI ĐẦU: «02/06» là đầu tệp trace máy chủ (trace bắt đầu 01/06), không phải đầu lỗi. Trace cũ tháng 4–5 có 481 lượt gói ngữ cảnh đúng 64 ký tự (chuỗi lỗi «too many values to unpack (expected 10)») từ 26/04 16:49, toàn ở lượt bóng ⇒ lỗi kéo dài ≈ 104 ngày (26/04 → 08/08), ≥ 1.389 lượt (481 + 908). Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/trace_cu_04_05_va_token_thang_5.md` mục 4 + D6 · `tc45_03_out.json` (`ctx_64`: n 481, 2026-04-26 16:49:22 → 2026-05-31 17:52:28). Quyết định đã dựa vào: các phép so model bóng 26/04 → 08/08 (PHASE-FIRST, cắt model 05/07, «gpt-5.5 shadow mạnh nhất») — chưa được phép kết luận (một phần lượt bóng chạy với gói ngữ cảnh hỏng). Chi tiết: sổ rút lại (kho riêng) RL-084.
 
 **2. Cổng đóng băng đang KHÔNG bảo vệ gì cả.** `_v11028_cong_dong_bang.py` **không có trong
 `.cursor/hooks.json`** — chỉ chạy khi gọi tay. Cổng chạy tay là cổng không tồn tại.

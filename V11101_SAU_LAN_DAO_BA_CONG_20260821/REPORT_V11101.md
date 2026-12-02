@@ -118,6 +118,8 @@ Và sức mạnh mẫu cho biết vì sao mãi không xong: chứng minh **+5pp*
 Đây là phần owner bảo *«trong lịch sử, history, báo cáo, changelog còn rất nhiều thông tin quý
 giá»* — đúng, và nó không dễ nghe:
 
+> ⚠ **RÚT LẠI — RL-083 (02/12/2026, V11245 · FU-482 N4):** «combo-no-token · MT · 21,56% so với bừa 16,49% · +5,07pp · z = 2,81» (V10947, 01/08) KHÔNG tái lập: 16,49% là nền của MỘT đài, nền thật của MT theo miền-ngày ≈ 35,1%. Đo lại cùng cửa sổ 08/02 → 31/07 (dữ liệu từ 15/02) bằng thước chuẩn: 158 ngày · 41,8% vs nền 35,1% · +6,70 điểm · z +1,78 (p một phía 0,046) — đo TRONG chính cửa sổ V10947 dùng để chọn nhánh tốt nhất trong nhiều nhánh (báo cáo gốc tự ghi: Bonferroni ⇒ ngưỡng z ≈ 3,25) ⇒ chưa phải lợi thế đã chứng minh. Mọi «lợi thế ở MT» khác của mục này (cả họ no-token · chia đôi «nửa đầu +9,57pp z 3,74» · «Hệ TỪNG có lợi thế thật ở MT») tính trên cùng nền 16,49% — rút theo. Số «+3,01pp, z +0,57» của bản rút lại V11101 (DAO_SAU_LICH_SU §A3) dùng bộ lọc không ghi rõ — cũng không tái lập được. Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/mts_02_combo_no_token_mt.py` (+ `mts_02_out.txt`). Quyết định đã dựa vào: không quyết định nào bị đảo chiều (V10952 một ngày sau đã chặn bật lại); số chỉ bị trích lại. Chi tiết: sổ rút lại (kho riêng) RL-083.
+
 | model/miền | khen bằng gì | TRƯỚC khi khen | SAU khi khen |
 |---|---|---|---|
 | `combo-no-token`/MT | V10947 *«+5,07pp z=2,81»* | +3,01 (z+0,57) | **+0,65 (z+0,06)** |
@@ -190,6 +192,8 @@ này**, không đoán.
 | **nguyên văn câu sai** | *«`combo-no-token`/MT +5,07pp, z = 2,81»* |
 | **điều đúng** | Nền dùng để tính là **16,49%**; nền thật của MT là **35,12%**. Tính lại: **+3,01pp, z = +0,57** — **không hơn nền**. Sau ngày khen: **+0,65pp, z = +0,06** |
 | **đã dựa vào đâu** | Đây là **một trong bốn con số** đưa `combo-no-token` vào nhóm được tin; model này về sau **vẫn nằm trong danh sách cứng** của `main.py` cho tới khi `FU-380` gỡ ra hôm nay |
+
+> ⚠ **RÚT LẠI — RL-083 (02/12/2026, V11245 · FU-482 N4):** «combo-no-token · MT · 21,56% so với bừa 16,49% · +5,07pp · z = 2,81» (V10947, 01/08) KHÔNG tái lập: 16,49% là nền của MỘT đài, nền thật của MT theo miền-ngày ≈ 35,1%. Đo lại cùng cửa sổ 08/02 → 31/07 (dữ liệu từ 15/02) bằng thước chuẩn: 158 ngày · 41,8% vs nền 35,1% · +6,70 điểm · z +1,78 (p một phía 0,046) — đo TRONG chính cửa sổ V10947 dùng để chọn nhánh tốt nhất trong nhiều nhánh (báo cáo gốc tự ghi: Bonferroni ⇒ ngưỡng z ≈ 3,25) ⇒ chưa phải lợi thế đã chứng minh. Mọi «lợi thế ở MT» khác của mục này (cả họ no-token · chia đôi «nửa đầu +9,57pp z 3,74» · «Hệ TỪNG có lợi thế thật ở MT») tính trên cùng nền 16,49% — rút theo. Số «+3,01pp, z +0,57» của bản rút lại V11101 (DAO_SAU_LICH_SU §A3) dùng bộ lọc không ghi rõ — cũng không tái lập được. Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/mts_02_combo_no_token_mt.py` (+ `mts_02_out.txt`). Quyết định đã dựa vào: không quyết định nào bị đảo chiều (V10952 một ngày sau đã chặn bật lại); số chỉ bị trích lại. Chi tiết: sổ rút lại (kho riêng) RL-083.
 
 ---
 

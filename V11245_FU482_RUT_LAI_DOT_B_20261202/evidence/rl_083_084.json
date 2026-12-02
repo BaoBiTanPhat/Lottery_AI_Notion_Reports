@@ -1,0 +1,43 @@
+[
+ {
+  "id": "RL-083",
+  "ngay_rut": "2026-12-02",
+  "cho_goc": "CHANGELOG.md § V10947 (câu dẫn + bảng «cả họ no-token» + bảng chia đôi) · docs/CURRENT_TRUTH_SSOT.md hàng «Chỗ vượt ngưỡng» (và hai hàng chia đôi / đọc ra ngay dưới) · docs/DAO_SAU_LICH_SU_20260821.md (hàng combo-no-token + §A3 số V11101) · kho công khai V10947_LUONG_NAO_DE_CHOI_20260801/REPORT_V10947.md · V11101_SAU_LAN_DAO_BA_CONG_20260821/REPORT_V11101.md (bảng + mục rút lại #2) · V11165_PURE_CONTEXT_20260904/PROMPT_KNOWLEDGE_COVERAGE_MATRIX.md (dòng «🟢 đã rút đúng chỗ» — sai: chỗ gốc chưa có ghi chú) — KHÔNG sửa: mã `_v10947_governance.py` · `_v10947_kiem_chia_doi.py` (bằng chứng lịch sử). Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md",
+  "nguyen_van_cau_sai": "«combo-no-token · MT · 21,56% so với bừa 16,49% · +5,07pp · z = 2,81» · «nửa đầu (08/02–06/05) 26,07% · +9,57pp · 3,74» · «Hệ TỪNG có lợi thế thật ở MT (z 3,74)» · bản rút lại V11101 «+3,01pp, z = +0,57»",
+  "dieu_dung": "16,49% là nền MỘT đài; nền thật MT theo miền-ngày ≈ 35,1%. Thước chuẩn cùng cửa sổ 08/02 → 31/07 (dữ liệu từ 15/02): 158 ngày · 41,8% vs 35,1% · +6,70 điểm · z +1,78 (p một phía 0,046) — đo trong chính cửa sổ dùng để chọn nhánh tốt nhất (Bonferroni ⇒ ngưỡng z ≈ 3,25) ⇒ chưa phải lợi thế đã chứng minh. «+3,01pp z +0,57» của V11101 dùng bộ lọc không ghi rõ — không tái lập.",
+  "phep_do_tai_lap": "docs/tong_ket_20261129/bao_cao_cuoi/bu/mts_02_combo_no_token_mt.py (+ mts_02_out.txt dòng «gio TRON»)",
+  "quyet_dinh_da_dua_tren_so_sai": "Không quyết định nào bị đảo chiều — V10952 (02/08) đã chặn bật lại; số chỉ bị trích lại (V11101, V11165).",
+  "dau_hieu": [
+   "+5,07pp",
+   "z = 2,81",
+   "z 2,81",
+   "+9,57pp",
+   "+3,01pp, z = +0,57",
+   "+3,01 (z+0,57)"
+  ],
+  "bao_cao": "V11245_* REPORT mục 3"
+ },
+ {
+  "id": "RL-084",
+  "ngay_rut": "2026-12-02",
+  "cho_goc": "CHANGELOG.md § V11031 (tiêu đề · «Vì sao câm suốt 67 ngày» · «Từ 02/06/2026») · § V11032 (tiêu đề) · § V11096 (hai chỗ trích lại) · docs/CURRENT_TRUTH_SSOT.md (§ V11032 · «Ba lớp che» · «Lịch sử 908/4.897» · dòng FU-341 «ẩn 67 ngày») · docs/archive/FOLLOW_UP_TRACKER_LICH_SU.md (FU-341) · OWNER_DECISION_LEDGER.json QD-042 (ghi chú nối vào ghi_chu) · kho công khai V11031 (REPORT ×6 · CONTEXT ×2) · V11032 (REPORT · CONTEXT) · V11096 REPORT ×2 · V11097 (REPORT ×4 · CONTEXT ×2) — KHÔNG sửa: chú thích trong mã `gpt_analyzer.py` · `_v11028_cong_dong_bang.py` · `_v11096_kiem_mo_goi_rules.py` (mã đang chạy trên máy chủ — sửa là sinh lệch git ↔ máy chủ), bản máy sinh OWNER_DECISION_LEDGER.md (sinh lại). Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md",
+  "nguyen_van_cau_sai": "«LỖI CÂM 67 NGÀY» · «Từ **02/06/2026** tới **08/08/2026 05:41**» · «build_context_pack(shadow_mode=True) vỡ hoàn toàn từ 02/06/2026» (QD-042) · «ẩn 67 ngày» · «vỡ 67 NGÀY»",
+  "dieu_dung": "«02/06» là đầu tệp trace máy chủ (trace bắt đầu 01/06), không phải đầu lỗi. Trace cũ: 481 lượt gói ngữ cảnh đúng 64 ký tự từ 26/04 16:49 → 31/05, toàn ở lượt bóng ⇒ lỗi ≈ 104 ngày (26/04 → 08/08), ≥ 1.389 lượt (481 + 908).",
+  "phep_do_tai_lap": "docs/tong_ket_20261129/bao_cao_cuoi/bu/trace_cu_04_05_va_token_thang_5.md (mục 4 · D6) · tc45_03_out.json (ctx_64)",
+  "quyet_dinh_da_dua_tren_so_sai": "Các phép so model bóng 26/04 → 08/08 (PHASE-FIRST · cắt model 05/07 · «gpt-5.5 shadow mạnh nhất») — chưa được phép kết luận; QD-042 (mở khoá để vá) không đổi.",
+  "dau_hieu": [
+   "LỖI CÂM 67 NGÀY",
+   "câm suốt 67 ngày",
+   "câm 67 ngày",
+   "vỡ 67 NGÀY",
+   "vỡ 67 ngày",
+   "ẩn 67 ngày",
+   "ẩn **67 ngày**",
+   "sống **67 ngày**",
+   "suốt **67 ngày**",
+   "sau 67 ngày kia",
+   "sau 67 ngày ki"
+  ],
+  "bao_cao": "V11245_* REPORT mục 3"
+ }
+]

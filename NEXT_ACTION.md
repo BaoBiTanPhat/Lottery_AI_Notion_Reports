@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 14:46:27 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 14:58:11 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -22,7 +22,7 @@
 | `FU-468` | `UI0312-1` | `/choi` = số chính thức cố định + tiền theo nháy — ĐÃ CÀI 02/12 (V1122 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-131` | `DPLX-131` | Khối «Trải nghiệm hôm nay» /du-doan-test — GIỮ MỞ `BLOCKED` (agent tự  | **03/12** | `BLOCKED` |
 | `FU-504` | `TD0512` | gpt-oss-120b trả rỗng 4/24 lượt trong 7 ngày (25/11 cả 3 miền | **05/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-482` | `TK0612` | 17 đề xuất rút lại MỚI (N1–N17) — ĐỢT A XONG (RL-079 → RL-082); đợt B  | **06/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-482` | `TK0612` | 17 đề xuất rút lại MỚI (N1–N17) — ĐỢT A + B XONG (RL-079 → RL-084); cò | **06/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-507` | `QD0612-2` | Khung đầu /monitoring: chuỗi trượt bạch thủ ≥ 5 ngày (§36G) báo ĐỎ + « | **06/12** | `OWNER_DECISION_NEEDED` |
 | `FU-481` | `QD0612-1` | Bộ câu tổng kết — Câu C (giữ) | **06/12** | `OWNER_DECISION_NEEDED` |
 | `FU-454` | `KS0712-1` | Cổng tự kiểm đỏ 16 tuần + MB_WATCHDOG báo giả — MB_WATCHDOG — GIỮ — th | **07/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
@@ -95,7 +95,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11244` — FU482 RUT LAI DOT A (2026-12-02)
+**Báo cáo mới nhất:** `V11245` — FU482 RUT LAI DOT B (2026-12-02)
 
 ---
 

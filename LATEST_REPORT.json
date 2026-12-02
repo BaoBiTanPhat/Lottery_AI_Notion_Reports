@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-02 14:46:27",
- "tong_thu_muc": 519,
- "latest_version": "V11244",
+ "_sinh_luc_vn": "2026-12-02 14:58:11",
+ "tong_thu_muc": 520,
+ "latest_version": "V11245",
  "latest": {
-  "version": "V11244",
+  "version": "V11245",
   "ngay": "2026-12-02",
-  "chu_de": "FU482 RUT LAI DOT A",
-  "thu_muc": "V11244_FU482_RUT_LAI_DOT_A_20261202",
+  "chu_de": "FU482 RUT LAI DOT B",
+  "thu_muc": "V11245_FU482_RUT_LAI_DOT_B_20261202",
   "bao_cao": [
-   "V11244_FU482_RUT_LAI_DOT_A_20261202/REPORT_V11244.md"
+   "V11245_FU482_RUT_LAI_DOT_B_20261202/REPORT_V11245.md"
   ],
   "ngu_canh": [
-   "V11244_FU482_RUT_LAI_DOT_A_20261202/CONVERSATION_CONTEXT_V11244_20261202.md"
+   "V11245_FU482_RUT_LAI_DOT_B_20261202/CONVERSATION_CONTEXT_V11245_20261202.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11245",
+   "ngay": "2026-12-02",
+   "chu_de": "FU482 RUT LAI DOT B",
+   "thu_muc": "V11245_FU482_RUT_LAI_DOT_B_20261202",
+   "bao_cao": [
+    "V11245_FU482_RUT_LAI_DOT_B_20261202/REPORT_V11245.md"
+   ],
+   "ngu_canh": [
+    "V11245_FU482_RUT_LAI_DOT_B_20261202/CONVERSATION_CONTEXT_V11245_20261202.md"
+   ]
+  },
   {
    "version": "V11244",
    "ngay": "2026-12-02",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11229_FU498_HOA_VON_THEO_NHAY_20261202/CONVERSATION_CONTEXT_V11229_20261202.md"
-   ]
-  },
-  {
-   "version": "V11228",
-   "ngay": "2026-12-02",
-   "chu_de": "FU496 CHU CU GIAO DIEN",
-   "thu_muc": "V11228_FU496_CHU_CU_GIAO_DIEN_20261202",
-   "bao_cao": [
-    "V11228_FU496_CHU_CU_GIAO_DIEN_20261202/REPORT_V11228.md"
-   ],
-   "ngu_canh": [
-    "V11228_FU496_CHU_CU_GIAO_DIEN_20261202/CONVERSATION_CONTEXT_V11228_20261202.md"
    ]
   }
  ]

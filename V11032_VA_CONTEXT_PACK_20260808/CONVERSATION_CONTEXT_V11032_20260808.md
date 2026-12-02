@@ -29,6 +29,8 @@ MÙ    :6271   cổng canh len > 50, chuỗi lỗi dài 64    → không ai bắ
 Vá mình **GỐC** thì lần vỡ **SAU** vẫn câm y hệt — và sẽ lại mất 67 ngày nữa mới có người thấy.
 Vá mình **MÙ** thì lỗi vẫn còn. §60 gọi đây là *"cấm bỏ nửa chừng"*.
 
+> ⚠ **RÚT LẠI — RL-084 (02/12/2026, V11245 · FU-482 N6):** «LỖI CÂM 67 NGÀY» · «Từ 02/06/2026 tới 08/08/2026 05:41» (V11031 / V11032, 08/08) — SAI ĐẦU: «02/06» là đầu tệp trace máy chủ (trace bắt đầu 01/06), không phải đầu lỗi. Trace cũ tháng 4–5 có 481 lượt gói ngữ cảnh đúng 64 ký tự (chuỗi lỗi «too many values to unpack (expected 10)») từ 26/04 16:49, toàn ở lượt bóng ⇒ lỗi kéo dài ≈ 104 ngày (26/04 → 08/08), ≥ 1.389 lượt (481 + 908). Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/trace_cu_04_05_va_token_thang_5.md` mục 4 + D6 · `tc45_03_out.json` (`ctx_64`: n 481, 2026-04-26 16:49:22 → 2026-05-31 17:52:28). Quyết định đã dựa vào: các phép so model bóng 26/04 → 08/08 (PHASE-FIRST, cắt model 05/07, «gpt-5.5 shadow mạnh nhất») — chưa được phép kết luận (một phần lượt bóng chạy với gói ngữ cảnh hỏng). Chi tiết: sổ rút lại (kho riêng) RL-084.
+
 ## Bằng chứng TRƯỚC / SAU — chạy hàm production thật
 
 ```

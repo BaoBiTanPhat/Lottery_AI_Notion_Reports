@@ -20,6 +20,8 @@
 DEPLOY:** rà soát cuối chu kỳ tìm ra **một lỗi do chính phiên sáng gây ra**, đúng loại đã từng
 ẩn **67 ngày**. Nếu deploy ngay sáng thì nó đã lên máy chủ.
 
+> ⚠ **RÚT LẠI — RL-084 (02/12/2026, V11245 · FU-482 N6):** «LỖI CÂM 67 NGÀY» · «Từ 02/06/2026 tới 08/08/2026 05:41» (V11031 / V11032, 08/08) — SAI ĐẦU: «02/06» là đầu tệp trace máy chủ (trace bắt đầu 01/06), không phải đầu lỗi. Trace cũ tháng 4–5 có 481 lượt gói ngữ cảnh đúng 64 ký tự (chuỗi lỗi «too many values to unpack (expected 10)») từ 26/04 16:49, toàn ở lượt bóng ⇒ lỗi kéo dài ≈ 104 ngày (26/04 → 08/08), ≥ 1.389 lượt (481 + 908). Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/trace_cu_04_05_va_token_thang_5.md` mục 4 + D6 · `tc45_03_out.json` (`ctx_64`: n 481, 2026-04-26 16:49:22 → 2026-05-31 17:52:28). Quyết định đã dựa vào: các phép so model bóng 26/04 → 08/08 (PHASE-FIRST, cắt model 05/07, «gpt-5.5 shadow mạnh nhất») — chưa được phép kết luận (một phần lượt bóng chạy với gói ngữ cảnh hỏng). Chi tiết: sổ rút lại (kho riêng) RL-084.
+
 ---
 
 ## 2. Owner yêu cầu gì (nguyên văn)
@@ -82,12 +84,16 @@ Sổ quyết định báo **10 phép TRÔI**. Truy ra thì trong đó có một 
 > **Đây là `FU-341`/`QD-042` lặp lại y hệt.** Lần trước: `SELECT` 11 cột, chỗ mở gói còn 10 ⇒
 > **vỡ 67 NGÀY**. Lần này `11→12`, **cách nhau 13 ngày**.
 
+> ⚠ **RÚT LẠI — RL-084 (02/12/2026, V11245 · FU-482 N6):** «LỖI CÂM 67 NGÀY» · «Từ 02/06/2026 tới 08/08/2026 05:41» (V11031 / V11032, 08/08) — SAI ĐẦU: «02/06» là đầu tệp trace máy chủ (trace bắt đầu 01/06), không phải đầu lỗi. Trace cũ tháng 4–5 có 481 lượt gói ngữ cảnh đúng 64 ký tự (chuỗi lỗi «too many values to unpack (expected 10)») từ 26/04 16:49, toàn ở lượt bóng ⇒ lỗi kéo dài ≈ 104 ngày (26/04 → 08/08), ≥ 1.389 lượt (481 + 908). Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/trace_cu_04_05_va_token_thang_5.md` mục 4 + D6 · `tc45_03_out.json` (`ctx_64`: n 481, 2026-04-26 16:49:22 → 2026-05-31 17:52:28). Quyết định đã dựa vào: các phép so model bóng 26/04 → 08/08 (PHASE-FIRST, cắt model 05/07, «gpt-5.5 shadow mạnh nhất») — chưa được phép kết luận (một phần lượt bóng chạy với gói ngữ cảnh hỏng). Chi tiết: sổ rút lại (kho riêng) RL-084.
+
 **Vì sao nó độc:** **không làm sập gì cả**. Có `try/except` nên model vẫn nhận prompt, vẫn ra
 số. Không lỗi, không cảnh báo. **Chỉ lộ khi đo độ dài.**
 
 **Và chú thích cảnh báo đã nằm sẵn ngay trên dòng lỗi**, do chính `V11032` viết sau 67 ngày kia.
 Nó **không cứu được** — vì người sửa xuất phát từ **câu `SELECT`**, không xuất phát từ chỗ mở
 gói. Đó chính là lý do `§61` đòi **cổng máy** chứ không phải lời nhắc.
+
+> ⚠ **RÚT LẠI — RL-084 (02/12/2026, V11245 · FU-482 N6):** «LỖI CÂM 67 NGÀY» · «Từ 02/06/2026 tới 08/08/2026 05:41» (V11031 / V11032, 08/08) — SAI ĐẦU: «02/06» là đầu tệp trace máy chủ (trace bắt đầu 01/06), không phải đầu lỗi. Trace cũ tháng 4–5 có 481 lượt gói ngữ cảnh đúng 64 ký tự (chuỗi lỗi «too many values to unpack (expected 10)») từ 26/04 16:49, toàn ở lượt bóng ⇒ lỗi kéo dài ≈ 104 ngày (26/04 → 08/08), ≥ 1.389 lượt (481 + 908). Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/trace_cu_04_05_va_token_thang_5.md` mục 4 + D6 · `tc45_03_out.json` (`ctx_64`: n 481, 2026-04-26 16:49:22 → 2026-05-31 17:52:28). Quyết định đã dựa vào: các phép so model bóng 26/04 → 08/08 (PHASE-FIRST, cắt model 05/07, «gpt-5.5 shadow mạnh nhất») — chưa được phép kết luận (một phần lượt bóng chạy với gói ngữ cảnh hỏng). Chi tiết: sổ rút lại (kho riêng) RL-084.
 
 **Đã dựng cổng `_v11096_kiem_mo_goi_rules.py`** — đếm tĩnh số cột `SELECT` vs số tên ở **mọi**
 vòng mở gói. Thử chặn `RM-15` **ĐẠT**. Nghiệm thu bằng cổng thật: `VA_V11032=ĐẠT 6/6`,
@@ -345,6 +351,9 @@ TanPhatAI cần làm: ① ghi **gói 21/08 ĐÃ LÊN MÁY CHỦ** — tầng `RU
 **22/08 là ngày sạch đầu tiên** của `CTX-18.4` — mọi phép đo prompt mới **tính từ 22/08**, không
 từ 21/08; ③ ghi **rà soát cuối chu kỳ bắt được lỗi do phiên sáng gây ra** — `shadow_mode=True`
 tụt còn **106 ký tự**, đúng loại đã từng ẩn **67 ngày**, và **hoãn deploy nửa ngày đã cứu nó**;
+
+> ⚠ **RÚT LẠI — RL-084 (02/12/2026, V11245 · FU-482 N6):** «LỖI CÂM 67 NGÀY» · «Từ 02/06/2026 tới 08/08/2026 05:41» (V11031 / V11032, 08/08) — SAI ĐẦU: «02/06» là đầu tệp trace máy chủ (trace bắt đầu 01/06), không phải đầu lỗi. Trace cũ tháng 4–5 có 481 lượt gói ngữ cảnh đúng 64 ký tự (chuỗi lỗi «too many values to unpack (expected 10)») từ 26/04 16:49, toàn ở lượt bóng ⇒ lỗi kéo dài ≈ 104 ngày (26/04 → 08/08), ≥ 1.389 lượt (481 + 908). Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/trace_cu_04_05_va_token_thang_5.md` mục 4 + D6 · `tc45_03_out.json` (`ctx_64`: n 481, 2026-04-26 16:49:22 → 2026-05-31 17:52:28). Quyết định đã dựa vào: các phép so model bóng 26/04 → 08/08 (PHASE-FIRST, cắt model 05/07, «gpt-5.5 shadow mạnh nhất») — chưa được phép kết luận (một phần lượt bóng chạy với gói ngữ cảnh hỏng). Chi tiết: sổ rút lại (kho riêng) RL-084.
+
 ④ ghi **cổng mới `_v11096`** đếm cột `SELECT` vs số tên mở gói — dựng vì lỗi **tái phạm hai lần**;
 ⑤ ghi **VPS từng đi sau git 9 ngày** (`_v10958` thiếu khối `V11065`) và bộ deploy nay **phân biệt
 «VPS đi sau» với «ai đó sửa VPS»**; ⑥ ghi **`FU-394` ĐÓNG** — owner ký *«cắt đi»*, hành vi

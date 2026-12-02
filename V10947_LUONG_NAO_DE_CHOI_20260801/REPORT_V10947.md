@@ -38,6 +38,8 @@ Không ai vượt ngưỡng ý nghĩa theo hướng tốt. Cao nhất `gemini-2.
 combo-no-token · MT · 21,56% so với bừa 16,49% · +5,07pp · z = 2,81
 ```
 
+> ⚠ **RÚT LẠI — RL-083 (02/12/2026, V11245 · FU-482 N4):** «combo-no-token · MT · 21,56% so với bừa 16,49% · +5,07pp · z = 2,81» (V10947, 01/08) KHÔNG tái lập: 16,49% là nền của MỘT đài, nền thật của MT theo miền-ngày ≈ 35,1%. Đo lại cùng cửa sổ 08/02 → 31/07 (dữ liệu từ 15/02) bằng thước chuẩn: 158 ngày · 41,8% vs nền 35,1% · +6,70 điểm · z +1,78 (p một phía 0,046) — đo TRONG chính cửa sổ V10947 dùng để chọn nhánh tốt nhất trong nhiều nhánh (báo cáo gốc tự ghi: Bonferroni ⇒ ngưỡng z ≈ 3,25) ⇒ chưa phải lợi thế đã chứng minh. Mọi «lợi thế ở MT» khác của mục này (cả họ no-token · chia đôi «nửa đầu +9,57pp z 3,74» · «Hệ TỪNG có lợi thế thật ở MT») tính trên cùng nền 16,49% — rút theo. Số «+3,01pp, z +0,57» của bản rút lại V11101 (DAO_SAU_LICH_SU §A3) dùng bộ lọc không ghi rõ — cũng không tái lập được. Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/mts_02_combo_no_token_mt.py` (+ `mts_02_out.txt`). Quyết định đã dựa vào: không quyết định nào bị đảo chiều (V10952 một ngày sau đã chặn bật lại); số chỉ bị trích lại. Chi tiết: sổ rút lại (kho riêng) RL-083.
+
 Trên cả mức hoà vốn 18,37%. Và **cả họ no-token ở MT đều dương**:
 
 | model | lợi thế ở MT | z |
@@ -48,6 +50,8 @@ Trên cả mức hoà vốn 18,37%. Và **cả họ no-token ở MT đều dươ
 | `xgboost` | +3,41pp | 1,88 |
 | `smart-ensemble` | +3,04pp | 1,68 |
 | `combo-super` | +2,94pp | 1,65 |
+
+> ⚠ **RÚT LẠI — RL-083 (02/12/2026, V11245 · FU-482 N4):** «combo-no-token · MT · 21,56% so với bừa 16,49% · +5,07pp · z = 2,81» (V10947, 01/08) KHÔNG tái lập: 16,49% là nền của MỘT đài, nền thật của MT theo miền-ngày ≈ 35,1%. Đo lại cùng cửa sổ 08/02 → 31/07 (dữ liệu từ 15/02) bằng thước chuẩn: 158 ngày · 41,8% vs nền 35,1% · +6,70 điểm · z +1,78 (p một phía 0,046) — đo TRONG chính cửa sổ V10947 dùng để chọn nhánh tốt nhất trong nhiều nhánh (báo cáo gốc tự ghi: Bonferroni ⇒ ngưỡng z ≈ 3,25) ⇒ chưa phải lợi thế đã chứng minh. Mọi «lợi thế ở MT» khác của mục này (cả họ no-token · chia đôi «nửa đầu +9,57pp z 3,74» · «Hệ TỪNG có lợi thế thật ở MT») tính trên cùng nền 16,49% — rút theo. Số «+3,01pp, z +0,57» của bản rút lại V11101 (DAO_SAU_LICH_SU §A3) dùng bộ lọc không ghi rõ — cũng không tái lập được. Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/mts_02_combo_no_token_mt.py` (+ `mts_02_out.txt`). Quyết định đã dựa vào: không quyết định nào bị đảo chiều (V10952 một ngày sau đã chặn bật lại); số chỉ bị trích lại. Chi tiết: sổ rút lại (kho riêng) RL-083.
 
 Cả họ cùng dương thì khó là ngẫu nhiên thuần. Nhưng chúng đều dựng từ cùng bộ model ML, nên đây
 là **một** tín hiệu chứ không phải sáu.
@@ -66,6 +70,8 @@ Nếu lợi thế là thật thì phải xuất hiện ở **cả hai nửa**.
 | toàn bộ | 174 | 21,56% | 16,49% | +5,07pp | 2,81 |
 | **nửa đầu** (08/02 – 06/05) | 87 | **26,07%** | 16,50% | **+9,57pp** | **3,74** |
 | **nửa sau** (06/05 – 01/08) | 87 | 17,06% | 16,48% | **+0,58pp** | **0,23** |
+
+> ⚠ **RÚT LẠI — RL-083 (02/12/2026, V11245 · FU-482 N4):** «combo-no-token · MT · 21,56% so với bừa 16,49% · +5,07pp · z = 2,81» (V10947, 01/08) KHÔNG tái lập: 16,49% là nền của MỘT đài, nền thật của MT theo miền-ngày ≈ 35,1%. Đo lại cùng cửa sổ 08/02 → 31/07 (dữ liệu từ 15/02) bằng thước chuẩn: 158 ngày · 41,8% vs nền 35,1% · +6,70 điểm · z +1,78 (p một phía 0,046) — đo TRONG chính cửa sổ V10947 dùng để chọn nhánh tốt nhất trong nhiều nhánh (báo cáo gốc tự ghi: Bonferroni ⇒ ngưỡng z ≈ 3,25) ⇒ chưa phải lợi thế đã chứng minh. Mọi «lợi thế ở MT» khác của mục này (cả họ no-token · chia đôi «nửa đầu +9,57pp z 3,74» · «Hệ TỪNG có lợi thế thật ở MT») tính trên cùng nền 16,49% — rút theo. Số «+3,01pp, z +0,57» của bản rút lại V11101 (DAO_SAU_LICH_SU §A3) dùng bộ lọc không ghi rõ — cũng không tái lập được. Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/mts_02_combo_no_token_mt.py` (+ `mts_02_out.txt`). Quyết định đã dựa vào: không quyết định nào bị đảo chiều (V10952 một ngày sau đã chặn bật lại); số chỉ bị trích lại. Chi tiết: sổ rút lại (kho riêng) RL-083.
 
 Theo tháng còn rõ hơn:
 
