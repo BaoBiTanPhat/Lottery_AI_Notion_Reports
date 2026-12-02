@@ -73,7 +73,7 @@ Chép bản trước-cài `.pre_v11231` của 3 tệp trên máy chủ về ch�
 
 | việc | ai / khi nào |
 |---|---|
-| FU-494 (3): **đã đo chỉ đọc trưa 02/12** (`docs/phien_20261202/fu494_3/do_override_nhay.py` + `_out.txt`, kho riêng). Lớp ghi đè MN cửa sổ 01/08–25/11: số «+14,7 tr» của QD-081 6c đếm theo nháy chỉ còn **+4,9 tr**. Cửa sổ 60 ngày trước 01/08 (V10917): «+14,7 tr» đếm theo nháy là **+24,5 tr**. Dấu không đổi ở cả hai cửa sổ, nên quyết định giữ lớp MN không bị đảo. Lời rút lại RL-071 / RL-072 ghi ở đợt rút lại chiều 02/12 (chỉ tài liệu). Mã đếm theo nháy cài sau chu kỳ xổ (V11232) | agent; owner được báo 12:24 |
+| FU-494 (3): **đã đo chỉ đọc trưa 02/12** (`docs/phien_20261202/fu494_3/do_override_nhay.py` + `_out.txt`, kho riêng). Lớp ghi đè MN cửa sổ 01/08–25/11: số «+14,7 tr» của QD-081 6c đếm theo nháy chỉ còn **+4,9 tr**. Cửa sổ 60 ngày trước 01/08 (V10917): «+14,7 tr» đếm theo nháy là **+24,5 tr**. Dấu không đổi ở cả hai cửa sổ, nên quyết định giữ lớp MN không bị đảo. Lời rút lại RL-071 / RL-072 ghi ở đợt rút lại chiều 02/12 (chỉ tài liệu). Mã đếm theo nháy cài sau chu kỳ xổ tối 02/12 (số hiệu cấp lúc cài) | agent; owner được báo 12:24 |
 | FU-494 (4): cầu luật combo «hôm nay» khi phát lại | cửa sổ bảo trì |
 | FU-494 (6): lệch đặc trưng MB học / dự đoán | cửa sổ bảo trì (C12), cần chạy khô học lại |
 
@@ -87,4 +87,4 @@ Chép bản trước-cài `.pre_v11231` của 3 tệp trên máy chủ về ch�
 
 **Lệch giữa các lớp:** không có chỗ lệch mới.
 
-TanPhatAI cần làm: đồng bộ V11231 (FU-494 còn (3)(4)(6)) vào sổ của TanPhatAI; theo dõi FU-494 (3): đợt rút lại RL-071 / RL-072 chiều 02/12 và bản cài V11232 tối 02/12.
+TanPhatAI cần làm: đồng bộ V11231 (FU-494 còn (3)(4)(6)) vào sổ của TanPhatAI; theo dõi FU-494 (3): đợt rút lại RL-071 / RL-072 chiều 02/12 và bản cài override-watch theo nháy tối 02/12.
