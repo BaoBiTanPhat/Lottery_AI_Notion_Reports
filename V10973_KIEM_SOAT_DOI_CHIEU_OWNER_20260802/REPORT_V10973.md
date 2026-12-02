@@ -28,6 +28,8 @@
 
 ### 3.1 Bảng đối chiếu đầy đủ
 
+> ⚠ **RÚT LẠI — RL-079 (02/12/2026, V11244 · FU-482 N1):** «vốn 579,2 / thu 445,9 / lỗ −133,3 tr (−23% vốn)» của V10945 (01/08) — và các số 7 / 30 ngày cùng cách tính — ĐẾM SAI: đếm theo ĐÀI trúng, trong khi lô trả THEO NHÁY (RL-053), quên 7 lần số về 2 nháy cùng đài (34,3 tr). Đếm đúng theo nháy trên cùng bundle, 50 điểm/đài: 7 ngày −8,10 tr · 30 ngày −31,85 tr · 90 ngày (03/05 → 01/08) **−98,95 tr** trên vòng quay 579,15 tr (= −17,1% vòng quay); ngẫu nhiên kỳ vọng −11,58 ± 52,5 tr, z −1,67 ⇒ không phân biệt được với đánh ngẫu nhiên. Đây là phép đo trên bundle, không phải sổ cược thật. Đo lại: `docs/tong_ket_20261129/pb_lane_tien/out/p03_tinh.txt` [5] · `tien/out/t06_tien.txt` [B] · `tien/out/t06c_nhay_kep.txt`. Quyết định đã dựa vào: QD-013 dừng tiền thật (01/08) — VẪN ĐỨNG (căn cứ chính là 15/15 tổ hợp không khác ngẫu nhiên, không phải độ lớn khoản lỗ). Chi tiết: sổ rút lại (kho riêng) RL-079.
+
 | ID | Class | Chủ đề | Owner nêu gì | Ghi nhận (QD/FU/doc) | Đã đào? | Đã xử lý? | Còn hở gì | Hạn |
 |---|---|---|---|---|---|---|---|---|
 | T01 | ✅ | Edge / P&L / cổng lợi thế | Hệ 90 ngày lỗ lớn, không hơn đánh bừa; cần cổng thống kê trước khi đặt | QD-013 · FU-208 · V10945 · _v10945_edge_gate | V10945: vốn 579,2tr / thu 445,9tr / lỗ −133,3tr (−23%); hòa vốn MN/MT  | YES_GATE_DEPLOYED | Cổng vẫn ĐÓNG 3 miền (02/08); không mở vì 1 ngày đẹp | LX (giữ đến khi ≥3pp và z≥2) |

@@ -77,6 +77,8 @@ Voters thắng (anecdote 1 ngày, V10970): có `gpt-5.4` / `glm-5.1` / `gpt-oss-
 |---|---:|---:|---:|
 | 90 ngày | 579,2 tr | 445,9 tr | **−133,3 tr (−23%)** |
 
+> ⚠ **RÚT LẠI — RL-079 (02/12/2026, V11244 · FU-482 N1):** «vốn 579,2 / thu 445,9 / lỗ −133,3 tr (−23% vốn)» của V10945 (01/08) — và các số 7 / 30 ngày cùng cách tính — ĐẾM SAI: đếm theo ĐÀI trúng, trong khi lô trả THEO NHÁY (RL-053), quên 7 lần số về 2 nháy cùng đài (34,3 tr). Đếm đúng theo nháy trên cùng bundle, 50 điểm/đài: 7 ngày −8,10 tr · 30 ngày −31,85 tr · 90 ngày (03/05 → 01/08) **−98,95 tr** trên vòng quay 579,15 tr (= −17,1% vòng quay); ngẫu nhiên kỳ vọng −11,58 ± 52,5 tr, z −1,67 ⇒ không phân biệt được với đánh ngẫu nhiên. Đây là phép đo trên bundle, không phải sổ cược thật. Đo lại: `docs/tong_ket_20261129/pb_lane_tien/out/p03_tinh.txt` [5] · `tien/out/t06_tien.txt` [B] · `tien/out/t06c_nhay_kep.txt`. Quyết định đã dựa vào: QD-013 dừng tiền thật (01/08) — VẪN ĐỨNG (căn cứ chính là 15/15 tổ hợp không khác ngẫu nhiên, không phải độ lớn khoản lỗ). Chi tiết: sổ rút lại (kho riêng) RL-079.
+
 Hòa vốn MN/MT ~18,37% · MB ~27,55%. Ngưỡng mở cổng: ≥+3pp & z≥2.
 
 ### 3.4 MT tín hiệu rơi (V10955)
@@ -137,6 +139,8 @@ Chi tiết từng folder: `evidence/public_report_index_20d.json` (**116** folde
 | V10969 | Hết live | 3/3; edge ĐÓNG | — |
 | V10970 | Tổng hợp arc + may | Báo cáo | — |
 | **V10971** | Handoff 20 ngày | Gói này | FU mới TK |
+
+> ⚠ **RÚT LẠI — RL-079 (02/12/2026, V11244 · FU-482 N1):** «vốn 579,2 / thu 445,9 / lỗ −133,3 tr (−23% vốn)» của V10945 (01/08) — và các số 7 / 30 ngày cùng cách tính — ĐẾM SAI: đếm theo ĐÀI trúng, trong khi lô trả THEO NHÁY (RL-053), quên 7 lần số về 2 nháy cùng đài (34,3 tr). Đếm đúng theo nháy trên cùng bundle, 50 điểm/đài: 7 ngày −8,10 tr · 30 ngày −31,85 tr · 90 ngày (03/05 → 01/08) **−98,95 tr** trên vòng quay 579,15 tr (= −17,1% vòng quay); ngẫu nhiên kỳ vọng −11,58 ± 52,5 tr, z −1,67 ⇒ không phân biệt được với đánh ngẫu nhiên. Đây là phép đo trên bundle, không phải sổ cược thật. Đo lại: `docs/tong_ket_20261129/pb_lane_tien/out/p03_tinh.txt` [5] · `tien/out/t06_tien.txt` [B] · `tien/out/t06c_nhay_kep.txt`. Quyết định đã dựa vào: QD-013 dừng tiền thật (01/08) — VẪN ĐỨNG (căn cứ chính là 15/15 tổ hợp không khác ngẫu nhiên, không phải độ lớn khoản lỗ). Chi tiết: sổ rút lại (kho riêng) RL-079.
 
 ### 3.9 Production hiện tại (từ V10969 + registry local)
 
@@ -219,6 +223,8 @@ Backup runtime: không áp dụng (không sửa production).
 4. **Sync forensic size-mismatch** (V10970) — máy mới dễ tin DB local. Phải sync hoặc VPS.
 5. **Push public từng dính secret base64** — quét evidence trước push.
 6. **Roadmap ACTIVE còn file cũ** — không hỏi lại CP di sản đã đóng (A54).
+
+> ⚠ **RÚT LẠI — RL-079 (02/12/2026, V11244 · FU-482 N1):** «vốn 579,2 / thu 445,9 / lỗ −133,3 tr (−23% vốn)» của V10945 (01/08) — và các số 7 / 30 ngày cùng cách tính — ĐẾM SAI: đếm theo ĐÀI trúng, trong khi lô trả THEO NHÁY (RL-053), quên 7 lần số về 2 nháy cùng đài (34,3 tr). Đếm đúng theo nháy trên cùng bundle, 50 điểm/đài: 7 ngày −8,10 tr · 30 ngày −31,85 tr · 90 ngày (03/05 → 01/08) **−98,95 tr** trên vòng quay 579,15 tr (= −17,1% vòng quay); ngẫu nhiên kỳ vọng −11,58 ± 52,5 tr, z −1,67 ⇒ không phân biệt được với đánh ngẫu nhiên. Đây là phép đo trên bundle, không phải sổ cược thật. Đo lại: `docs/tong_ket_20261129/pb_lane_tien/out/p03_tinh.txt` [5] · `tien/out/t06_tien.txt` [B] · `tien/out/t06c_nhay_kep.txt`. Quyết định đã dựa vào: QD-013 dừng tiền thật (01/08) — VẪN ĐỨNG (căn cứ chính là 15/15 tổ hợp không khác ngẫu nhiên, không phải độ lớn khoản lỗ). Chi tiết: sổ rút lại (kho riêng) RL-079.
 
 ---
 

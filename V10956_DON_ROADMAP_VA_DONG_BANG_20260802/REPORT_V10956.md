@@ -20,6 +20,8 @@ Owner ky hai quyet dinh ngay 02/08: (1) dong het bon checkpoint roadmap qua han 
 
 Ngay ky: 02/08/2026 (gio VN). Boi canh: do 90 ngay he khong hon danh bua o ca ba mien / nam kieu danh, lo 133 trieu tren 579 trieu von; QD-013 dung tien that; cong loi the nguong >=3pp va z>=2.
 
+> ⚠ **RÚT LẠI — RL-079 (02/12/2026, V11244 · FU-482 N1):** «vốn 579,2 / thu 445,9 / lỗ −133,3 tr (−23% vốn)» của V10945 (01/08) — và các số 7 / 30 ngày cùng cách tính — ĐẾM SAI: đếm theo ĐÀI trúng, trong khi lô trả THEO NHÁY (RL-053), quên 7 lần số về 2 nháy cùng đài (34,3 tr). Đếm đúng theo nháy trên cùng bundle, 50 điểm/đài: 7 ngày −8,10 tr · 30 ngày −31,85 tr · 90 ngày (03/05 → 01/08) **−98,95 tr** trên vòng quay 579,15 tr (= −17,1% vòng quay); ngẫu nhiên kỳ vọng −11,58 ± 52,5 tr, z −1,67 ⇒ không phân biệt được với đánh ngẫu nhiên. Đây là phép đo trên bundle, không phải sổ cược thật. Đo lại: `docs/tong_ket_20261129/pb_lane_tien/out/p03_tinh.txt` [5] · `tien/out/t06_tien.txt` [B] · `tien/out/t06c_nhay_kep.txt`. Quyết định đã dựa vào: QD-013 dừng tiền thật (01/08) — VẪN ĐỨNG (căn cứ chính là 15/15 tổ hợp không khác ngẫu nhiên, không phải độ lớn khoản lỗ). Chi tiết: sổ rút lại (kho riêng) RL-079.
+
 ## 3. Đào bới / phát hiện
 
 - Bon checkpoint briefing dau phien danh qua han: CP-X.1 (93d), CP-2.2 (92d), CP-4.0 (62d), CP-R4 (49d).

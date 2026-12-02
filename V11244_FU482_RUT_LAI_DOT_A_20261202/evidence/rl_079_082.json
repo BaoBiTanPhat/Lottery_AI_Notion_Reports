@@ -1,0 +1,60 @@
+[
+ {
+  "id": "RL-079",
+  "ngay_rut": "2026-12-02",
+  "cho_goc": "CHANGELOG.md § V10945 bảng «Tiền thật — tính lại cho đúng» · docs/CURRENT_TRUTH_SSOT.md hàng «Tiền 90 ngày» · FOLLOW_UP FU-208 bang_chung · docs/TONG_HOP_TINH_HINH_20260802.md (3 chỗ) · docs/TONG_HOP_TOAN_PHIEN_V10970.md · OWNER_DECISION_LEDGER.json QD-013 (bang_chung.tien · vi_sao) + QD-014 (vi_sao) — ghi chú nối vào ghi_chu · kho công khai V10945 · V10956 · V10970 (REPORT + CONTEXT) · V10971 · V10973 (REPORT + evidence/bang_doi_chieu.md) — KHÔNG sửa: AUTOMATION_STATE (bản máy đọc), V10973 evidence/bang_doi_chieu.json, mã `_v10945_governance.py` · `_v10973_build_report.py` (bằng chứng lịch sử). CHƯA gắn: bản công khai V10954_TONG_HOP_TINH_HINH_20260802/TONG_HOP_TINH_HINH.md (3 chỗ) — sửa tệp thì cổng _v11088 chặn dòng cũ :215 (dòng lịch đo, báo động giả TW-001) ⇒ FU-511 chờ owner; bản kho riêng cùng nội dung đã gắn. Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md",
+  "nguyen_van_cau_sai": "«| 90 ngày | 579,2 tr | 445,9 tr | **−133,3 tr** (−23% vốn) |» · «vốn 579,15 triệu · thu 445,90 triệu · lỗ 133,25 triệu (−23% vốn)» (QD-013) · «lỗ 133tr/90d»",
+  "dieu_dung": "Đếm theo nháy (lô trả mỗi nháy — RL-053), cùng bundle, 50 điểm/đài: 7 ngày −8,10 tr · 30 ngày −31,85 tr · 90 ngày 03/05 → 01/08 −98,95 tr trên vòng quay 579,15 tr (−17,1%), ngẫu nhiên kỳ vọng −11,58 ± 52,5 tr, z −1,67. Cách cũ quên 7 lần về 2 nháy cùng đài (34,3 tr). Phép đo trên bundle, không phải sổ cược thật.",
+  "phep_do_tai_lap": "docs/tong_ket_20261129/pb_lane_tien/out/p03_tinh.txt [5] · tien/out/t06_tien.txt [B] · tien/out/t06c_nhay_kep.txt",
+  "quyet_dinh_da_dua_tren_so_sai": "QD-013 dừng tiền thật (01/08) — VẪN ĐỨNG: căn cứ chính là 15/15 tổ hợp không khác ngẫu nhiên, không phải độ lớn khoản lỗ; QD-014 trích bối cảnh.",
+  "dau_hieu": [
+   "−133,3",
+   "lỗ 133,3",
+   "lỗ 133,25",
+   "lỗ 133 triệu",
+   "lo 133 trieu"
+  ],
+  "bao_cao": "V11244_* REPORT mục 3"
+ },
+ {
+  "id": "RL-080",
+  "ngay_rut": "2026-12-02",
+  "cho_goc": "CHANGELOG.md § V11184 khối «AN TOÀN RETRAIN — ĐÃ NỐI VÀO `_v10646_retrain_guard._retrain()`» · kho công khai V11184_Z_MODEL_LEAGUE_ROSTER_20260913 (REPORT_V11184.md hàng 3 bảng + đoạn «Fail-closed» + đoạn «đã đạt đủ» · CONVERSATION_CONTEXT) — KHÔNG sửa: docs/SO_TUONG_TAC_OWNER.md (chỉ ghi thêm), docstring `_v11184_retrain_an_toan.py` (đang chạy trên máy chủ — sửa là sinh lệch git ↔ máy chủ), V11184 evidence/_v11184_retrain_an_toan.py (bản chép mã). Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md",
+  "nguyen_van_cau_sai": "«AN TOÀN RETRAIN — ĐÃ NỐI VÀO `_v10646_retrain_guard._retrain()` … checkpoint bất biến + verify SHA256 từng tệp → cổng thăng hạng trên CÙNG frozen holdout → không đạt thì tự động gỡ về» · «đã đạt đủ bằng checkpoint + cổng + tự động gỡ về»",
+  "dieu_dung": "`_retrain()` chỉ chụp checkpoint (AT.chup_checkpoint · AT.doc_manifest · AT.don_checkpoint_cu) — không gọi cong_thang_hang hay go_ve; hai hàm có trong _v11184_retrain_an_toan.py nhưng chỉ chạy bằng tay / trong bài thử ⇒ học lại không có lưới tự gỡ về.",
+  "phep_do_tai_lap": "grep -n \"cong_thang_hang\\|go_ve\" web/backend/_v10646_retrain_guard.py ⇒ 0 dòng · docs/tong_ket_20261129/bao_cao_cuoi/thiet_ke/tkf_01_out.txt B15 · web/backend/_v11244_rut_lai.py (assert)",
+  "quyet_dinh_da_dua_tren_so_sai": "Không quyết định owner nào ghi trên câu này — hiểu nhầm rằng học lại có lưới tự gỡ về.",
+  "dau_hieu": [
+   "không đạt thì tự động gỡ về",
+   "không đạt thì **tự động gỡ về**",
+   "checkpoint + cổng + tự động gỡ về"
+  ],
+  "bao_cao": "V11244_* REPORT mục 3"
+ },
+ {
+  "id": "RL-081",
+  "ngay_rut": "2026-12-02",
+  "cho_goc": "CHANGELOG.md khối V10.4 (29/03/2026) · CHƯA gắn: hai bản chép CHANGELOG ở kho công khai V52_TO_CURRENT_FULL_CHAIN_20260506 (07_GOVERNANCE_DOCS/CHANGELOG.md · 02_BY_VERSION/V52/src_130_CHANGELOG.md) — sửa tệp thì cổng _v11088 chặn hàng chục câu lịch sử TW-002 không thuộc mục này ⇒ FU-511 chờ owner · KHÔNG sửa: một thư mục bản lưu cũ trong kho riêng, ba tệp .txt chia khúc của V52 (bản lưu thô). Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md",
+  "nguyen_van_cau_sai": "«- Does NOT swap numbers — reduces strength so combo-super de-prioritizes»",
+  "dieu_dung": "Đúng lúc viết (V10.4); bị V10.5 (~22/04, mã vào git 07/05 commit c83eb40) thay mà không có mục CHANGELOG: nhánh BT SWAP đổi số #1 của model bằng UPDATE predictions ([DIVERSITY-V10.5-SWAP], scheduler.py) — 124 lần 24/04 → 07/09.",
+  "phep_do_tai_lap": "docs/tong_ket_20261129/bao_cao_cuoi/bu/co_che_bt_swap_v105.md §1 · bt_swap_03_out.txt · bt_swap_04_out.txt",
+  "quyet_dinh_da_dua_tren_so_sai": "Bảng chấm model model_daily_eval (combo-super, cổng BT) chấm số hệ đổi như số model ở 110/110 lần ⇒ dẫn đầu cả đời ghi sai: gemini-2.5-pro +1,74 (đúng +1,38) trên claude-opus-4-6 +1,21 (đúng +1,41).",
+  "dau_hieu": [
+   "Does NOT swap numbers"
+  ],
+  "bao_cao": "V11244_* REPORT mục 3"
+ },
+ {
+  "id": "RL-082",
+  "ngay_rut": "2026-12-02",
+  "cho_goc": "docs/OWNER_DECISION_LEDGER.json OD-20260726-A ghi_chu (bản .md máy sinh) — KHÔNG sửa docstring `_v10907_per_station.py:11` (mã lịch sử). Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md",
+  "nguyen_van_cau_sai": "«trúng 1 đài = 50 × 98.000»",
+  "dieu_dung": "Lô trả theo nháy (RL-053): mỗi nháy = 50 × 98.000; một đài về 2 nháy thu gấp đôi.",
+  "phep_do_tai_lap": "web/backend/_v11207_thiet_cai_san.py:4 · RL-053 · docs/tong_ket_20261129/tien/out/t06c_nhay_kep.txt",
+  "quyet_dinh_da_dua_tren_so_sai": "Cách tính tiền trong script — cùng kiểu đếm theo đài của RL-079.",
+  "dau_hieu": [
+   "trúng 1 đài = 50 × 98.000"
+  ],
+  "bao_cao": "V11244_* REPORT mục 3"
+ }
+]

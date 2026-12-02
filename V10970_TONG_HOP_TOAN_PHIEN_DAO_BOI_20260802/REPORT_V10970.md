@@ -39,6 +39,8 @@ Chi tiết nguyên văn dài: `CONVERSATION_CONTEXT_V10970_20260802.md` + `evide
 
 ### 3.1 Tiền / edge / P&L / break-even / QD-013 cổng
 
+> ⚠ **RÚT LẠI — RL-079 (02/12/2026, V11244 · FU-482 N1):** «vốn 579,2 / thu 445,9 / lỗ −133,3 tr (−23% vốn)» của V10945 (01/08) — và các số 7 / 30 ngày cùng cách tính — ĐẾM SAI: đếm theo ĐÀI trúng, trong khi lô trả THEO NHÁY (RL-053), quên 7 lần số về 2 nháy cùng đài (34,3 tr). Đếm đúng theo nháy trên cùng bundle, 50 điểm/đài: 7 ngày −8,10 tr · 30 ngày −31,85 tr · 90 ngày (03/05 → 01/08) **−98,95 tr** trên vòng quay 579,15 tr (= −17,1% vòng quay); ngẫu nhiên kỳ vọng −11,58 ± 52,5 tr, z −1,67 ⇒ không phân biệt được với đánh ngẫu nhiên. Đây là phép đo trên bundle, không phải sổ cược thật. Đo lại: `docs/tong_ket_20261129/pb_lane_tien/out/p03_tinh.txt` [5] · `tien/out/t06_tien.txt` [B] · `tien/out/t06c_nhay_kep.txt`. Quyết định đã dựa vào: QD-013 dừng tiền thật (01/08) — VẪN ĐỨNG (căn cứ chính là 15/15 tổ hợp không khác ngẫu nhiên, không phải độ lớn khoản lỗ). Chi tiết: sổ rút lại (kho riêng) RL-079.
+
 | Chỉ số | Giá trị | Nguồn |
 |---|---|---|
 | Vốn 90 ngày | 579,2 triệu | V10945 |
@@ -218,6 +220,8 @@ Backup: không sửa runtime → không backup file production. Evidence VPS tro
 4. **model_count MT 13 / MB 14 < 15** — pool eligible đủ nhưng bundle thiếu phiếu; dễ báo sai “đủ 15”.
 5. **Push public từng bị chặn secret** (V10969 `anthropic_api_key` base64) — V10970 không nhúng probe có key.
 
+> ⚠ **RÚT LẠI — RL-079 (02/12/2026, V11244 · FU-482 N1):** «vốn 579,2 / thu 445,9 / lỗ −133,3 tr (−23% vốn)» của V10945 (01/08) — và các số 7 / 30 ngày cùng cách tính — ĐẾM SAI: đếm theo ĐÀI trúng, trong khi lô trả THEO NHÁY (RL-053), quên 7 lần số về 2 nháy cùng đài (34,3 tr). Đếm đúng theo nháy trên cùng bundle, 50 điểm/đài: 7 ngày −8,10 tr · 30 ngày −31,85 tr · 90 ngày (03/05 → 01/08) **−98,95 tr** trên vòng quay 579,15 tr (= −17,1% vòng quay); ngẫu nhiên kỳ vọng −11,58 ± 52,5 tr, z −1,67 ⇒ không phân biệt được với đánh ngẫu nhiên. Đây là phép đo trên bundle, không phải sổ cược thật. Đo lại: `docs/tong_ket_20261129/pb_lane_tien/out/p03_tinh.txt` [5] · `tien/out/t06_tien.txt` [B] · `tien/out/t06c_nhay_kep.txt`. Quyết định đã dựa vào: QD-013 dừng tiền thật (01/08) — VẪN ĐỨNG (căn cứ chính là 15/15 tổ hợp không khác ngẫu nhiên, không phải độ lớn khoản lỗ). Chi tiết: sổ rút lại (kho riêng) RL-079.
+
 ---
 
 ## 8. Gỡ về
@@ -300,6 +304,8 @@ Ngưỡng hành động tiền: **không** đặt tiền thật tới khi edge g
 | 02/08 17:37 | MB chốt BT 52 |
 | 02/08 ~18:48 | V10969 kiểm hết live: 3/3 WIN, edge ĐÓNG |
 | 02/08 ~21:14+ | Owner yêu cầu tổng hợp siêu đầy đủ + “may hay thật” → **V10970** |
+
+> ⚠ **RÚT LẠI — RL-079 (02/12/2026, V11244 · FU-482 N1):** «vốn 579,2 / thu 445,9 / lỗ −133,3 tr (−23% vốn)» của V10945 (01/08) — và các số 7 / 30 ngày cùng cách tính — ĐẾM SAI: đếm theo ĐÀI trúng, trong khi lô trả THEO NHÁY (RL-053), quên 7 lần số về 2 nháy cùng đài (34,3 tr). Đếm đúng theo nháy trên cùng bundle, 50 điểm/đài: 7 ngày −8,10 tr · 30 ngày −31,85 tr · 90 ngày (03/05 → 01/08) **−98,95 tr** trên vòng quay 579,15 tr (= −17,1% vòng quay); ngẫu nhiên kỳ vọng −11,58 ± 52,5 tr, z −1,67 ⇒ không phân biệt được với đánh ngẫu nhiên. Đây là phép đo trên bundle, không phải sổ cược thật. Đo lại: `docs/tong_ket_20261129/pb_lane_tien/out/p03_tinh.txt` [5] · `tien/out/t06_tien.txt` [B] · `tien/out/t06c_nhay_kep.txt`. Quyết định đã dựa vào: QD-013 dừng tiền thật (01/08) — VẪN ĐỨNG (căn cứ chính là 15/15 tổ hợp không khác ngẫu nhiên, không phải độ lớn khoản lỗ). Chi tiết: sổ rút lại (kho riêng) RL-079.
 
 Transcript gốc: `eeb49d3c-16d5-440b-9e2e-df1485c7bdf9`.
 

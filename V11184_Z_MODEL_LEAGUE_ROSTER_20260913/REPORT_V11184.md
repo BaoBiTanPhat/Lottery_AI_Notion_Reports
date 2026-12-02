@@ -48,6 +48,8 @@ ngày (`scheduler.py` quanh dòng 5897), chứng minh nó lọc theo `allowed_re
 | 7 | Đưa hai tệp canonical VPS-only vào repo | XONG | `_canonical_v11165/` — `.gitignore:126` loại `artifacts/` nên chúng **chưa từng được git theo dõi** |
 | 8 | Bộ thử §Z | XONG | **65/65** local và VPS |
 
+> ⚠ **RÚT LẠI — RL-080 (02/12/2026, V11244 · FU-482 N7):** «ĐÃ NỐI … cổng thăng hạng trên CÙNG frozen holdout → không đạt thì tự động gỡ về» — SAI so với mã: `_v10646_retrain_guard._retrain()` chỉ chụp checkpoint (`AT.chup_checkpoint` · `AT.doc_manifest` · `AT.don_checkpoint_cu`) — KHÔNG gọi `cong_thang_hang` hay `go_ve`; hai hàm có trong `_v11184_retrain_an_toan.py` nhưng chỉ chạy bằng tay (vd lệnh gỡ về in sẵn của bộ cài Câu D) và trong bài thử `_v11184_thu_z.py` ⇒ học lại KHÔNG có lưới tự gỡ về; đường về là checkpoint + gỡ về bằng tay. Đo lại: `grep -n "cong_thang_hang\|go_ve" web/backend/_v10646_retrain_guard.py` ⇒ 0 dòng · `docs/tong_ket_20261129/bao_cao_cuoi/thiet_ke/tkf_01_out.txt` B15. Quyết định đã dựa vào: hiểu nhầm rằng mỗi lượt học lại có lưới tự gỡ về (không quyết định owner nào ghi trên câu này). Chi tiết: sổ rút lại (kho riêng) RL-080.
+
 ---
 
 ## 2b. OWNER YÊU CẦU GÌ (nguyên văn) — `PRJ-INTERACTION-LEDGER-001` · §62 lớp `OWNER_SAID`
@@ -368,6 +370,8 @@ checkpoint bất biến + verify SHA256 từng tệp → train → cổng thăng
 → không đạt thì **tự động gỡ về**. **Fail-closed**: chụp không được thì **huỷ retrain** (`so_loi=99`),
 đã thử bằng cách tiêm lỗi.
 
+> ⚠ **RÚT LẠI — RL-080 (02/12/2026, V11244 · FU-482 N7):** «ĐÃ NỐI … cổng thăng hạng trên CÙNG frozen holdout → không đạt thì tự động gỡ về» — SAI so với mã: `_v10646_retrain_guard._retrain()` chỉ chụp checkpoint (`AT.chup_checkpoint` · `AT.doc_manifest` · `AT.don_checkpoint_cu`) — KHÔNG gọi `cong_thang_hang` hay `go_ve`; hai hàm có trong `_v11184_retrain_an_toan.py` nhưng chỉ chạy bằng tay (vd lệnh gỡ về in sẵn của bộ cài Câu D) và trong bài thử `_v11184_thu_z.py` ⇒ học lại KHÔNG có lưới tự gỡ về; đường về là checkpoint + gỡ về bằng tay. Đo lại: `grep -n "cong_thang_hang\|go_ve" web/backend/_v10646_retrain_guard.py` ⇒ 0 dòng · `docs/tong_ket_20261129/bao_cao_cuoi/thiet_ke/tkf_01_out.txt` B15. Quyết định đã dựa vào: hiểu nhầm rằng mỗi lượt học lại có lưới tự gỡ về (không quyết định owner nào ghi trên câu này). Chi tiết: sổ rút lại (kho riêng) RL-080.
+
 Checkpoint thật đầu tiên: `20260913_210913__thu_cong`, **28 tệp, 52 MB**, manifest
 `f34f655dfec9e07d312b3101fe19821a…`, so với hiện tại **0 khác biệt**. Giữ 6 bản gần nhất (~312 MB).
 
@@ -379,6 +383,8 @@ ba module phục vụ **cả ghi lẫn đọc**, và `_retrain_all.py` chạy nh
 nửa vời còn nguy hiểm hơn không override. Tính chất an toàn thật sự (**không bao giờ mất đường về**)
 đã đạt đủ bằng checkpoint + cổng + tự động gỡ về. Đường tới candidate-path đầy đủ ghi trong
 `KE_HOACH_CANDIDATE_PATH`.
+
+> ⚠ **RÚT LẠI — RL-080 (02/12/2026, V11244 · FU-482 N7):** «ĐÃ NỐI … cổng thăng hạng trên CÙNG frozen holdout → không đạt thì tự động gỡ về» — SAI so với mã: `_v10646_retrain_guard._retrain()` chỉ chụp checkpoint (`AT.chup_checkpoint` · `AT.doc_manifest` · `AT.don_checkpoint_cu`) — KHÔNG gọi `cong_thang_hang` hay `go_ve`; hai hàm có trong `_v11184_retrain_an_toan.py` nhưng chỉ chạy bằng tay (vd lệnh gỡ về in sẵn của bộ cài Câu D) và trong bài thử `_v11184_thu_z.py` ⇒ học lại KHÔNG có lưới tự gỡ về; đường về là checkpoint + gỡ về bằng tay. Đo lại: `grep -n "cong_thang_hang\|go_ve" web/backend/_v10646_retrain_guard.py` ⇒ 0 dòng · `docs/tong_ket_20261129/bao_cao_cuoi/thiet_ke/tkf_01_out.txt` B15. Quyết định đã dựa vào: hiểu nhầm rằng mỗi lượt học lại có lưới tự gỡ về (không quyết định owner nào ghi trên câu này). Chi tiết: sổ rút lại (kho riêng) RL-080.
 
 ---
 
