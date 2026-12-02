@@ -22,6 +22,8 @@ agent**, và **hai phát hiện mới** chưa từng được nêu:
 Hệ quả lịch: **FU-286 không thể thực hiện 13/08** (thiếu ~139 ngày mẫu) · **mốc chốt samday MT
 dời từ 12/08 sang ~17/08** (mới có 21/28 ngày forward, và bảng đứt 2 ngày).
 
+> ⚠ **RÚT LẠI — RL-063 (29/11/2026, V11217):** «`v10801_ml_mark_ab_daily` đứt 05–06/08» · «bảng đứt 2 ngày» · «Thiếu 05/08 và 06/08» (và «21/28», «mốc chốt samday MT không kịp 12/08») — SAI: bảng không đứt ngày nào (05/08 và 06/08 mỗi ngày 8 dòng ghi lúc 19:05; tới 06/08 đủ 23/28 ngày liên tục); V11010–V11011 (07/08) đã đính chính và GIỮ mốc 12/08 (không dời 17/08), nhưng chưa gắn tại chỗ gốc · quyết định đã dựa vào: FU-297 dời mốc chốt 12/08 → 17/08 (V11010 đã trả về 12/08) · đọc lại 29/11: ở mốc 12/08 B−A −6,9pp ⇒ nhánh «≤0pp ⇒ đóng, giữ V10766» đã kích hoạt; phán quyết cuối V10801 `KHONG_DAT` · tái lập: kho riêng `docs/g2_20261129/dot2b/scripts/pb_v10801.py`.
+
 ## 2. Owner yêu cầu gì (nguyên văn — trích brief PL19b)
 
 > *"READ-ONLY tuyệt đối: không mutation, không deploy, không đổi số. Hash 4 bảng official
@@ -126,6 +128,8 @@ Căn cứ đổi ≥4→≥3: `convergence_score` **0 chỗ**, `conv_count` **0 
 `v10801_ml_mark_ab_daily`: **504 dòng · 63 ngày** · 03/06 → **04/08** · ghi đều 8 dòng/ngày.
 Ngày forward từ 15/07: **21/28**. **Thiếu 05/08 và 06/08** ⇒ bảng đã ngừng ghi 2 ngày.
 
+> ⚠ **RÚT LẠI — RL-063 (29/11/2026, V11217):** «`v10801_ml_mark_ab_daily` đứt 05–06/08» · «bảng đứt 2 ngày» · «Thiếu 05/08 và 06/08» (và «21/28», «mốc chốt samday MT không kịp 12/08») — SAI: bảng không đứt ngày nào (05/08 và 06/08 mỗi ngày 8 dòng ghi lúc 19:05; tới 06/08 đủ 23/28 ngày liên tục); V11010–V11011 (07/08) đã đính chính và GIỮ mốc 12/08 (không dời 17/08), nhưng chưa gắn tại chỗ gốc · quyết định đã dựa vào: FU-297 dời mốc chốt 12/08 → 17/08 (V11010 đã trả về 12/08) · đọc lại 29/11: ở mốc 12/08 B−A −6,9pp ⇒ nhánh «≤0pp ⇒ đóng, giữ V10766» đã kích hoạt; phán quyết cuối V10801 `KHONG_DAT` · tái lập: kho riêng `docs/g2_20261129/dot2b/scripts/pb_v10801.py`.
+
 Ba thước lệch nhau vì đo ba thứ khác nhau: V10766 **tiền, toàn wave** · V10801 **top2 hit,
 per-model** · V10994 **McNemar per-day, 4 model gộp**. V10801 tách ra thấy **2 model lợi
 (meta +14,3pp, xgb +11,9pp), 2 model hại (lstm −9,5, rf −4,8)** — gộp lại triệt tiêu thành
@@ -217,6 +221,8 @@ tầng gọi.
 Chỉ thêm tài liệu và mục theo dõi.
 
 ## 9. Theo dõi tiếp
+
+> ⚠ **RÚT LẠI — RL-063 (29/11/2026, V11217):** «`v10801_ml_mark_ab_daily` đứt 05–06/08» · «bảng đứt 2 ngày» · «Thiếu 05/08 và 06/08» (và «21/28», «mốc chốt samday MT không kịp 12/08») — SAI: bảng không đứt ngày nào (05/08 và 06/08 mỗi ngày 8 dòng ghi lúc 19:05; tới 06/08 đủ 23/28 ngày liên tục); V11010–V11011 (07/08) đã đính chính và GIỮ mốc 12/08 (không dời 17/08), nhưng chưa gắn tại chỗ gốc · quyết định đã dựa vào: FU-297 dời mốc chốt 12/08 → 17/08 (V11010 đã trả về 12/08) · đọc lại 29/11: ở mốc 12/08 B−A −6,9pp ⇒ nhánh «≤0pp ⇒ đóng, giữ V10766» đã kích hoạt; phán quyết cuối V10801 `KHONG_DAT` · tái lập: kho riêng `docs/g2_20261129/dot2b/scripts/pb_v10801.py`.
 
 | Mã | Nội dung | Hạn |
 |---|---|---|

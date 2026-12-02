@@ -87,3 +87,5 @@ rules **ép** LLM và **không chạm** ML.
 
 **Ba chỗ thiếu dữ liệu, không suy diễn:** Q3 thiếu 7 ngày forward và bảng đứt 2 ngày · Q6 thiếu
 ~139 ngày · Q8 thiếu phép so khoá cùng tập model. Cả ba đều ghi rõ cần bao nhiêu.
+
+> ⚠ **RÚT LẠI — RL-063 (29/11/2026, V11217):** «`v10801_ml_mark_ab_daily` đứt 05–06/08» · «bảng đứt 2 ngày» · «Thiếu 05/08 và 06/08» (và «21/28», «mốc chốt samday MT không kịp 12/08») — SAI: bảng không đứt ngày nào (05/08 và 06/08 mỗi ngày 8 dòng ghi lúc 19:05; tới 06/08 đủ 23/28 ngày liên tục); V11010–V11011 (07/08) đã đính chính và GIỮ mốc 12/08 (không dời 17/08), nhưng chưa gắn tại chỗ gốc · quyết định đã dựa vào: FU-297 dời mốc chốt 12/08 → 17/08 (V11010 đã trả về 12/08) · đọc lại 29/11: ở mốc 12/08 B−A −6,9pp ⇒ nhánh «≤0pp ⇒ đóng, giữ V10766» đã kích hoạt; phán quyết cuối V10801 `KHONG_DAT` · tái lập: kho riêng `docs/g2_20261129/dot2b/scripts/pb_v10801.py`.
