@@ -44,6 +44,8 @@ Full backfill along the production path, 267 region-days: official **29.2%** (78
 lane's **37.1%** (99/267), a gain of **7.9 percentage points**. Wins 38, losses 17 across 55
 decisive days, McNemar one-sided p ≈ 0.0035.
 
+> ⚠ **RÚT LẠI — RL-089 (02/12/2026, V11250 · FU-482 N13):** «LANE CHỐNG BẦY ĐÀN THẮNG OFFICIAL +7.9pp TRÊN 267 NGÀY · McNemar p ≈ 0.0035» (V10872, 29/07) là phép so HỒI CỨU trên dữ liệu dựng bù (backfill tới 29/07, phần 05/07–28/07 dùng để chỉnh), chọn sau khi thấy dữ liệu — không phải đo tiến. ĐO TIẾN 29/07 → 29/11 (chỉ dòng tạo trước giờ xổ): MN 51,2% vs nền 43,0% (z +1,85) · MT 41,8% vs nền 35,4% (z +1,50) · MB 20,7% vs nền 23,8% (z −0,81, DƯỚI nền); tiền MN +24,1 tr · MT +26,7 tr · MB −36,0 tr ⇒ KHÔNG KHÁC NGẪU NHIÊN (MB đảo dấu; chọn trong họ 88 lane thì z +1,85 là nhiễu). Đo lại: `docs/tong_ket_20261129/lane_choi/lane_choi.md` hàng #11 «Bảng A» (bộ ghi s01 → s08) — không dùng bảng tự chấm `out_pp04.txt` [7]. Quyết định đã dựa vào: chọn de-herd cho «luồng thứ 5 — nghiệm thu 19/08» (V10882, chạy song song, KHÔNG thay official) · chữ trên trang /nghiem-thu · lane chạy bóng tới G4 (02/12); de-herd chưa từng vào đường chính thức (mã chính thức không gọi `_v10872_deherd_selector`). Chi tiết: sổ rút lại (kho riêng) RL-089.
+
 Positive in all three regions:
 
 | Region | Official | De-herd | Wins / losses |

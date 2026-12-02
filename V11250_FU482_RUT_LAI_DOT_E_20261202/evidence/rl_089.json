@@ -1,0 +1,20 @@
+[
+ {
+  "id": "RL-089",
+  "ngay_rut": "2026-12-02",
+  "cho_goc": "CHANGELOG.md § V10872 (tiêu đề + đoạn backfill) · § V10874 («DEHERD_V1 +7.9pp trên 267 ngày là sạch») · bảng «Bộ chọn số» (§ V10879) · docs/CURRENT_TRUTH_SSOT.md hàng «Full backfill» · docs/DECISION_LOG.md (V10872) · docs/PLAYBOOK_PERIODIC_FULL_SYSTEM_CHECK.md (mốc 19/08) · docs/archive/FOLLOW_UP_TRACKER_LICH_SU.md (hai khối) · kho công khai V10872 (BAO_CAO + NOTION_SYNC) · V10874 (BAO_CAO + NOTION_SYNC) · V10879 REPORT — CHƯA gắn: kho công khai V10882_OFFICIAL_NEW_LANE_20260730/REPORT_V10882.md (cổng _v11088 chặn 5 dòng cũ — FU-511) · chữ trên trang /nghiem-thu (`_v10879_nghiemthu_lane.py`, mã đang chạy) · bản máy đọc AUTOMATION_STATE · V10980 evidence vps_probe3.json. Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md · docs/phien_20261202/fu482/deherd_nguon_so.md",
+  "nguyen_van_cau_sai": "«LANE CHỐNG BẦY ĐÀN THẮNG OFFICIAL +7.9pp TRÊN 267 NGÀY» · «267 region-day: official 29.2% (78/267) vs lane 37.1% (99/267) = +7.9pp; thắng 38 thua 17 … McNemar một phía p ≈ 0.0035» · «DEHERD_V1 +7.9pp trên 267 ngày là sạch» · «So the +7.9pp over 267 days stands»",
+  "dieu_dung": "Phép so hồi cứu trên dữ liệu dựng bù (backfill tới 29/07, đoạn 05/07–28/07 dùng để chỉnh), chọn sau khi thấy dữ liệu. Đo tiến 29/07 → 29/11 (dòng tạo trước giờ xổ, lane_choi Bảng A): MN 51,2% vs nền 43,0% (z +1,85) · MT 41,8% vs 35,4% (z +1,50) · MB 20,7% vs 23,8% (z −0,81); tiền MN +24,1 · MT +26,7 · MB −36,0 tr ⇒ không khác ngẫu nhiên (MB đảo dấu; trong họ 88 lane z +1,85 là nhiễu).",
+  "phep_do_tai_lap": "docs/tong_ket_20261129/lane_choi/lane_choi.md hàng #11 Bảng A (bộ ghi lane_choi/s01 → s08) — KHÔNG dùng phuong_phap/out_pp04.txt [7] (bảng tự chấm phát lại)",
+  "quyet_dinh_da_dua_tren_so_sai": "Chọn de-herd cho «luồng thứ 5 — nghiệm thu 19/08» (V10882, song song, không thay official) · chữ trang /nghiem-thu · lane chạy bóng tới G4 (02/12); không vào đường chính thức.",
+  "dau_hieu": [
+   "THẮNG OFFICIAL +7.9pp TRÊN 267 NGÀY",
+   "+7,9pp trên 267 ngày",
+   "+7.9pp trên 267 ngày",
+   "+7.9pp/267 ngày",
+   "+7.9pp over 267 days",
+   "7.9 percentage points"
+  ],
+  "bao_cao": "V11250_* REPORT mục 3"
+ }
+]
