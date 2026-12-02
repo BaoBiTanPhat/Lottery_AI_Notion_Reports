@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 15:10:56 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 15:16:19 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -30,7 +30,6 @@
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
 | `FU-511` | `QD0912-2` | Ba tệp công khai cũ chưa gắn rút lại vì cổng chặn dòng cũ (V10954 | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-300` | `RM0912` | Kiến trúc luật đào 3 bước (Câu 14b) — thêm bản đồ dây chuyền sau Câu D | **09/12** | `OWNER_DECISION_NEEDED` |
-| `FU-289` | `DD0912-1` | Mục treo không ghi hạn — phần RÀ XONG (V11242: 34 → 0); còn cổng chặn  | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-383` | `HT0912` | LX — P2: NGƯỢC MỘT QUYẾT ĐỊNH OWNER ĐÃ KÝ — GIỮ — chờ owner (rà mục kh | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-390` | `TD0912` | rà theo NHÃN — owner ký Q4c 13:58: CẤM đóng hàng loạt — GIỮ — chờ owne | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-399` | `UI0912-2` | Việc UI owner nêu 09/08 — RƠI MẤT HẲN, không có mục theo dõi nào — GIỮ | **09/12** | `OWNER_DECISION_NEEDED` |
@@ -95,7 +94,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11247` — FU482 RUT LAI DOT D (2026-12-02)
+**Báo cáo mới nhất:** `V11248` — FU289 CONG FU KHONG HAN (2026-12-02)
 
 ---
 

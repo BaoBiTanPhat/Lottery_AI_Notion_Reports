@@ -1,0 +1,5 @@
+  ✓ (1) index = HEAD sạch
+  ✓ (2) stage khối FU-999 không hạn ⇒ bắt
+  ✓ (3) chỉ sửa bản làm việc, không stage ⇒ cho qua
+  ✓ (4) HEAD đã có FU-998 ⇒ không khoá cứng; thêm FU-999 ⇒ chỉ bắt FU-999
+THU_CHAN_V11248=DAT
