@@ -1,0 +1,10 @@
+  bản sao chú thích hoá 1 lời gọi `loadGhepNghiemThu();`
+  A. mới + trang thật (mong ĐẠT)
+      → thoát 0 · ĐẠT 14/14 — V10984_GHEP_SHADOW_OK
+  B. mới + trang chú thích hoá (mong TRƯỢT)
+      → thoát 1 · TRƯỢT 2/14: đăng ký đủ 3 chỗ (định nghĩa + loadAllSections + setInterval), nằm trong setInterval(60s) — §52B
+  C. CŨ + trang chú thích hoá (mong ĐẠT — bản cũ mù)
+      → thoát 0 · ĐẠT 14/14 — V10984_GHEP_SHADOW_OK
+  D. CŨ + trang thật (đối chứng, mong ĐẠT)
+      → thoát 0 · ĐẠT 14/14 — V10984_GHEP_SHADOW_OK
+THU_FU503_V11224=DAT

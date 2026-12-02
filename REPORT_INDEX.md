@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-02 10:19:24 (giờ VN) · **500 thư mục báo cáo**
+**Sinh lúc:** 2026-12-02 10:56:45 (giờ VN) · **501 thư mục báo cáo**
 
-**Mới nhất: `V11223`** — VAN HANH MAY CHU QD086 C5 · 2026-12-02
+**Mới nhất: `V11224`** — THIEU SOT DANG DO TRONG NGAY · 2026-12-02
 
-- [REPORT_V11223.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11223_VAN_HANH_MAY_CHU_QD086_C5_20261202/REPORT_V11223.md)
-- [CONVERSATION_CONTEXT_V11223_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11223_VAN_HANH_MAY_CHU_QD086_C5_20261202/CONVERSATION_CONTEXT_V11223_20261202.md)
+- [REPORT_V11224.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202/REPORT_V11224.md)
+- [CONVERSATION_CONTEXT_V11224_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202/CONVERSATION_CONTEXT_V11224_20261202.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11224` | 2026-12-02 | THIEU SOT DANG DO TRONG NGAY | [REPORT_V11224.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202/REPORT_V11224.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202/CONVERSATION_CONTEXT_V11224_20261202.md) | ✓ |
 | `V11223` | 2026-12-02 | VAN HANH MAY CHU QD086 C5 | [REPORT_V11223.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11223_VAN_HANH_MAY_CHU_QD086_C5_20261202/REPORT_V11223.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11223_VAN_HANH_MAY_CHU_QD086_C5_20261202/CONVERSATION_CONTEXT_V11223_20261202.md) | — |
 | `V11222` | 2026-12-02 | CAU D SUA CHO DUNG | [REPORT_V11222.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11222_CAU_D_SUA_CHO_DUNG_20261202/REPORT_V11222.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11222_CAU_D_SUA_CHO_DUNG_20261202/CONVERSATION_CONTEXT_V11222_20261202.md) | ✓ |
 | `V11221` | 2026-12-02 | G4 TINH GON SOAT 13 TRANG | [REPORT_V11221.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11221_G4_TINH_GON_SOAT_13_TRANG_20261202/REPORT_V11221.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11221_G4_TINH_GON_SOAT_13_TRANG_20261202/CONVERSATION_CONTEXT_V11221_20261202.md) | ✓ |

@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-02 10:19:24",
- "tong_thu_muc": 500,
- "latest_version": "V11223",
+ "_sinh_luc_vn": "2026-12-02 10:56:45",
+ "tong_thu_muc": 501,
+ "latest_version": "V11224",
  "latest": {
-  "version": "V11223",
+  "version": "V11224",
   "ngay": "2026-12-02",
-  "chu_de": "VAN HANH MAY CHU QD086 C5",
-  "thu_muc": "V11223_VAN_HANH_MAY_CHU_QD086_C5_20261202",
+  "chu_de": "THIEU SOT DANG DO TRONG NGAY",
+  "thu_muc": "V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202",
   "bao_cao": [
-   "V11223_VAN_HANH_MAY_CHU_QD086_C5_20261202/REPORT_V11223.md"
+   "V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202/REPORT_V11224.md"
   ],
   "ngu_canh": [
-   "V11223_VAN_HANH_MAY_CHU_QD086_C5_20261202/CONVERSATION_CONTEXT_V11223_20261202.md"
+   "V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202/CONVERSATION_CONTEXT_V11224_20261202.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11224",
+   "ngay": "2026-12-02",
+   "chu_de": "THIEU SOT DANG DO TRONG NGAY",
+   "thu_muc": "V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202",
+   "bao_cao": [
+    "V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202/REPORT_V11224.md"
+   ],
+   "ngu_canh": [
+    "V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202/CONVERSATION_CONTEXT_V11224_20261202.md"
+   ]
+  },
   {
    "version": "V11223",
    "ngay": "2026-12-02",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11210_RESTART_GOP_CO_CHET_MAU_SO_ROSTER_20261128/CONVERSATION_CONTEXT_V11210_20261128.md"
-   ]
-  },
-  {
-   "version": "V11209",
-   "ngay": "2026-11-27",
-   "chu_de": "TINH BU SCORECARD KIEM SAU TRIEN KHAI",
-   "thu_muc": "V11209_TINH_BU_SCORECARD_KIEM_SAU_TRIEN_KHAI_20261127",
-   "bao_cao": [
-    "V11209_TINH_BU_SCORECARD_KIEM_SAU_TRIEN_KHAI_20261127/REPORT_V11209.md"
-   ],
-   "ngu_canh": [
-    "V11209_TINH_BU_SCORECARD_KIEM_SAU_TRIEN_KHAI_20261127/CONVERSATION_CONTEXT_V11209_20261127.md"
    ]
   }
  ]

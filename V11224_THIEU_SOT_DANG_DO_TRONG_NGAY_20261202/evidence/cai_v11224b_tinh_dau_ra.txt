@@ -1,0 +1,20 @@
+[0] giờ VN 10:51 · 7 tệp tĩnh
+    web/frontend/index.html          VPS 84315570e36f5aca · cũ 84315570e36f5aca · mới e11f0eeab688ca87 ✓
+    web/frontend/app.js              VPS aa433e984ae60c7d · cũ aa433e984ae60c7d · mới cf0d5a4846098edf ✓
+    web/frontend/accuracy.js         VPS ec463eae32fe788d · cũ ec463eae32fe788d · mới f7799004fb21df49 ✓
+    web/frontend/accuracy.html       VPS 10fb01956d32a205 · cũ 10fb01956d32a205 · mới 29121359db637498 ✓
+    web/frontend/user-view.html      VPS 34857f428f435c4b · cũ 34857f428f435c4b · mới 4db6d5b0b7178188 ✓
+    web/frontend/user-view.js        VPS 18e9def3f9ed0e2d · cũ 18e9def3f9ed0e2d · mới 900e300fc4b007d1 ✓
+    web/frontend/settings.html       VPS be03888d9e55aebc · cũ be03888d9e55aebc · mới 97b608e1516b23c5 ✓
+    mã HTTP trước: {'/': '200', '/app': '200', '/accuracy': '200', '/user-view': '200', '/settings': '200', '/api/health': '200'}
+[1] tải lên (giữ bản .pre_v11224b · đổi tên nguyên khối)
+    web/frontend/index.html          thoát 0 · e11f0eeab688ca87
+    web/frontend/app.js              thoát 0 · cf0d5a4846098edf
+    web/frontend/accuracy.js         thoát 0 · f7799004fb21df49
+    web/frontend/accuracy.html       thoát 0 · 29121359db637498
+    web/frontend/user-view.html      thoát 0 · 4db6d5b0b7178188
+    web/frontend/user-view.js        thoát 0 · 900e300fc4b007d1
+    web/frontend/settings.html       thoát 0 · 97b608e1516b23c5
+[2] mã HTTP sau: {'/': '200', '/app': '200', '/accuracy': '200', '/user-view': '200', '/settings': '200', '/api/health': '200'} · KHÔNG đổi
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+CAI_V11224B=XONG

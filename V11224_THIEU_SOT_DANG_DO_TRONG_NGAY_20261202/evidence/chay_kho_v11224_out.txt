@@ -1,0 +1,19 @@
+K0 ✓ sha 5 tệp khớp
+K1 ✓ biên dịch + số job cu (24, True) · moi (24, True) (mong 24)
+   B1 giai đoạn sáng ['MT', 'MB'] · thiếu cu {'MT': ['combo-no-token'], 'MB': ['combo-no-token']} · thiếu moi {} · status cu «Báo động: Thiếu dữ liệu Model (Timeout/Lỗi)» · moi «Báo động: BT LOSE streak MN(6d)»
+   B3 chuỗi thua cu {'MN': 7, 'MT': 1, 'MB': 1} · moi {'MN': 6, 'MT': 1, 'MB': 1}
+   B5 thanh scheduler cu {"Auto Retrain": {"last_run": "2026-12-02 02:31:11", "message": "🧠 Auto Retrain: sun lúc 02:00"}, "Weight optimizer": {"last_run": "2026-12-01 12:30:17", "message": "🧠 Weight optimizer: sun lúc 03:00"}, "Free Model": {"last_run": "2026-12-02 02:31:10", "message": "🤖 Free Model Auto-Predict: hàng ngà
+      moi {"Auto Retrain": {"last_run": "2026-11-29 02:03:31", "last_run_utc": "2026-11-28 19:03:31", "mui_gio": "VN", "message": "🏁 Auto Retrain hoàn tất!"}, "Weight optimizer": {"last_run": "2026-11-29 03:19:50", "last_run_utc": "2026-11-28 20:19:50", "mui_gio": "VN", "message": "🏁 Hoàn tất tối ưu weights (chi tiết: logs/optimizer_once.log, marker .last_optim"}, "Free Model": {"last_run": "2026-12-02 05:0
+K2 ✓ B1 ✓ · B3 ✓ · B5 ✓
+K3 ✓ moi {'success': True, 'persisted': False, 'dong_truoc': 4655, 'dong_sau': 4655, 'max_created_doi': False} · cu {'success': True, 'persisted': None, 'dong_truoc': 4655, 'dong_sau': 4662, 'max_created_doi': True}
+K4 ✓ moi {'status': 200, 'VIF': 1.0, 'ghi_chu': True, 'co_bang': True} · cu {'status': 200, 'VIF': 2.92, 'ghi_chu': False, 'co_bang': True}
+K5 ✓ ổ cắm POST moi 423 (cu 400) · xoá luật {'status': 409, 'rule_id': 1, 'con_luat': 1} · chạy tay 423 · prediction_mode AI_ONLY moi chặn=True cu chặn=False · lưu cài đặt moi {'status': 400, 'khoa_doi': False} · cu {'status': 400, 'khoa_doi': True} (cu ghi dở = tái hiện lỗi)
+K6 ✓ khung cấm {'05:30': True, '06:31': False, '14:59': False, '15:00': True, '18:44': True, '18:45': False}
+   K7 cu {"job_02h_retrain": {"id": 383818, "log_time": "2026-12-02 02:31:11", "message": "🧠 Auto Retrain: sun lúc 02:00"}, "job_03h_optimizer": null, "job_04h_free_predict": {"id": 383697, "log_time": "2026-12-01 22:00:20", "message": "🏁 Auto Free-Model hoàn tất: 9 thành công, 0 lỗi"}}
+      moi {"job_02h_retrain": {"id": 380195, "log_time": "2026-11-29 02:03:31", "log_time_utc": "2026-11-28 19:03:31", "mui_gio": "VN", "message": "🏁 Auto Retrain hoàn tất!"}, "job_03h_optimizer": {"id": 380202, "log_time": "2026-11-29 03:19:50", "log_time_utc": "2026-11-28 20:19:50", "mui_gio": "VN", "message": "🏁 Hoàn tất tối ưu weights (chi tiết: logs/optimizer_once.log, marker .last_optimizer_run đã tou
+K7 ✓ thẻ Latest moi = giờ VN của dòng CHẠY
+K8 ✓ combo phát lại 2026-11-25→2026-12-01: 21 miền-ngày · số khác cu/moi 0 · gọi AI 0 · gọi mạng 0
+K9 ✓ _v10861 01/12 cu {'MN': 'SHADOW_INCOMPLETE_BY_DEADLINE', 'MT': 'OFFICIAL_INCOMPLETE+TOPK_STALE_POOL_HOLE+SHADOW_INCOMPLETE_BY_DEADLINE+OFFICIAL_SCOREABLE_LT15_POLICY+EXCLUDED_MODEL_BT_SAVE', 'MB': 'SHADOW_INCOMPLETE_BY_DEADLINE'} · moi {'MN': 'PASS', 'MT': 'OFFICIAL_INCOMPLETE+TOPK_STALE_POOL_HOLE+OFFICIAL_SCOREABLE_LT15_POLICY+EXCLUDED_MODEL_BT_SAVE', 'MB': 'PASS'}
+KQ_CHAY_KHO={"K0": "DAT", "K1": "DAT", "K2": "DAT", "K3": "DAT", "K4": "DAT", "K5": "DAT", "K6": "DAT", "K7": "DAT", "K8": "DAT", "K9": "DAT"}
+CHAY_KHO_V11224=DAT
+THOAT=0

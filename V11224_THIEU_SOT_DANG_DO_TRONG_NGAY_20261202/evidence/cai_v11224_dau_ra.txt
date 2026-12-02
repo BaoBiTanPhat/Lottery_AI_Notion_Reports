@@ -1,0 +1,41 @@
+[0] giờ VN 10:46 · 10 tệp
+    PID lottery 2182034 · chạy từ Wed 2026-12-02 09:31:04 +07
+    web/backend/_v10861_runtime_contract_audit.py VPS 5a7a796ffce69fd7 · cũ 5a7a796ffce69fd7 · mới b01c7f9ab8537f28 ✓
+    web/backend/_v10984_kiem.py                  VPS 12dc1993bdaeb688 · cũ 12dc1993bdaeb688 · mới b588717593890568 ✓
+    web/backend/_v11055_kiem_p4.py               VPS 216e17243dc163f1 · cũ 216e17243dc163f1 · mới 983fea56d2881090 ✓
+    web/backend/_v11224_nhat_ky_job.py           VPS KHONG_CO         · cũ KHONG_CO         · mới 080679dfa25021b3 ✓
+    web/backend/combo_super.py                   VPS 9d3092670e089aa6 · cũ 9d3092670e089aa6 · mới 2b750ca29ccd6a83 ✓
+    web/backend/main.py                          VPS 4f0f8d7818b9d3cf · cũ 4f0f8d7818b9d3cf · mới 07df665f16c0cecf ✓
+    web/backend/scheduler.py                     VPS 1739f1e674904f74 · cũ 1739f1e674904f74 · mới 2210858431d8a8e4 ✓
+    web/frontend/monitoring.html                 VPS b5ff2f9d486785e9 · cũ b5ff2f9d486785e9 · mới 096fc0e613b81d85 ✓
+    web/frontend/settings.html                   VPS 82107f7ac08ef67b · cũ 82107f7ac08ef67b · mới be03888d9e55aebc ✓
+    web/frontend/settings.js                     VPS 35d9b1f96ca2fab9 · cũ 35d9b1f96ca2fab9 · mới 5aa41d9d6156a795 ✓
+    ✓ bước 0 đạt
+    4 bảng khoá TRƯỚC: predictions 17743 dòng sha 26ab02b98f256c97 · final_bundles 832 dòng sha 2853823309d84fd9 · lottery_results 15995 dòng sha 7b2809ba602fddfd · model_daily_eval 17582 dòng sha e3c2ce08fd82553e
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    web/backend/_v10861_runtime_contract_audit.py thoát 0 · b01c7f9ab8537f28
+    web/backend/_v10984_kiem.py                  thoát 0 · b588717593890568
+    web/backend/_v11055_kiem_p4.py               thoát 0 · 983fea56d2881090
+    web/backend/_v11224_nhat_ky_job.py           thoát 0 · 080679dfa25021b3
+    web/backend/combo_super.py                   thoát 0 · 2b750ca29ccd6a83
+    web/backend/main.py                          thoát 0 · 07df665f16c0cecf
+    web/backend/scheduler.py                     thoát 0 · 2210858431d8a8e4
+    web/frontend/monitoring.html                 thoát 0 · 096fc0e613b81d85
+    web/frontend/settings.html                   thoát 0 · be03888d9e55aebc
+    web/frontend/settings.js                     thoát 0 · 5aa41d9d6156a795
+    ✓ bước 1 đạt
+[2] restart MỘT lần dịch vụ `lottery` · so PID · journal (mong đúng 24 «Added job», 0 Traceback) · health · admin 401
+    restart lúc 2026-12-02 10:46:55 · active
+    PID 2182034 → 2196682 · Added job 24 (mong 24) · Traceback 0 · admin không đăng nhập ⇒ 401
+    ✓ bước 2 đạt
+[3] kiểm sau trên máy thật (CHỈ ĐỌC · tiến trình riêng: khung đầu /monitoring · freshness GET không ghi · VIF · khoá prediction_mode · thẻ Latest)
+    sha 10 tệp trên VPS = bản mới: có
+    {"hero": {"status_chinh": "Báo động: BT LOSE streak MN(6d)", "kieu_bao_dong": "bt_redline", "missing_output_models_by_region": {"MN": [], "MT": [], "MB": []}, "bt_streak": {"MN": 6, "MT": 1, "MB": 1}, "viec_can_lam_ngay": "Owner decision: MN(6d) red-line — HOLD/ROLLBACK/RESET"}, "sched": {"Auto Retrain": "VN", "Weight optimizer": "VN", "Free Model": "VN", "Daily Eval": "VN"}, "fresh": {"persisted": false, "doi_so_dong": 0}, "vif": 1.0, "pm": true, "latest": {"job_02h_retrain": "VN", "job_03h_optimizer": "VN", "job_04h_free_predict": "VN"}, "oc_post": 423, "xoa_luat": 409, "chay_tay": 423, "v10861_0112": {"MN": "OFFICIAL_INPUT_NOT_EXACT15", "MT": "OFFICIAL_INCOMPLETE+TOPK_STALE_POOL_HOLE+OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY+EXCLUDED_MODEL_BT_SAVE", "MB": "OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY"}}
+    _v10647: 14 phép · không OK: không
+    cổng sống QD-027 (_v10990): ĐẠT
+    ✓ bước 3 đạt
+[4] 4 bảng khoá SAU (dòng id ≤ mốc trước): predictions sha 26ab02b98f256c97 = · tổng 17743 (+0) · final_bundles sha 2853823309d84fd9 = · tổng 832 (+0) · lottery_results sha 7b2809ba602fddfd = · tổng 15995 (+0) · model_daily_eval sha e3c2ce08fd82553e = · tổng 17582 (+0)
+
+CAI_V11224=XONG
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+KQ_CAI={"gio_bat_dau": "2026-12-02T10:46:46+07:00", "tep": ["web/backend/_v10861_runtime_contract_audit.py", "web/backend/_v10984_kiem.py", "web/backend/_v11055_kiem_p4.py", "web/backend/_v11224_nhat_ky_job.py", "web/backend/combo_super.py", "web/backend/main.py", "web/backend/scheduler.py", "web/frontend/monitoring.html", "web/frontend/settings.html", "web/frontend/settings.js"], "pid_truoc": "2182034", "bat_dau_truoc": "Wed 2026-12-02 09:31:04 +07", "sha": {"web/backend/_v10861_runtime_contract_audit.py": {"cu": "5a7a796ffce69fd7", "moi": "b01c7f9ab8537f28"}, "web/backend/_v10984_kiem.py": {"cu": "12dc1993bdaeb688", "moi": "b588717593890568"}, "web/backend/_v11055_kiem_p4.py": {"cu": "216e17243dc163f1", "moi": "983fea56d2881090"}, "web/backend/_v11224_nhat_ky_job.py": {"cu": "KHONG_CO", "moi": "080679dfa25021b3"}, "web/backend/combo_super.py": {"cu": "9d3092670e089aa6", "moi": "2b750ca29ccd6a83"}, "web/backend/main.py": {"cu": "4f0f8d7818b9d3cf", "moi": "07df665f16c0cecf"}, "web/backend/scheduler.py": {"cu": "1739f1e674904f74", "moi": "2210858431d8a8e4"}, "web/frontend/monitoring.html": {"cu": "b5ff2f9d486785e9", "moi": "096fc0e613b81d85"}, "web/frontend/settings.html": {"cu": "82107f7ac08ef67b", "moi": "be03888d9e55aebc"}, "web/frontend/settings.js": {"cu": "35d9b1f96ca2fab9", "moi": "5aa41d9d6156a795"}}, "bam_truoc": {"predictions": {"max_id": 37603, "n": 17743, "sha": "26ab02b98f256c97", "tong": 17743}, "final_bundles": {"max_id": 1358, "n": 832, "sha": "2853823309d84fd9", "tong": 832}, "lottery_results": {"max_id": 16099, "n": 15995, "sha": "7b2809ba602fddfd", "tong": 15995}, "model_daily_eval": {"max_id": 25860, "n": 17582, "sha": "e3c2ce08fd82553e", "tong": 17582}}, "pid_sau": "2196682", "gio_restart": "2026-12-02 10:46:55", "added_job": 24, "traceback": 0, "admin_khong_dang_nhap": "401", "sau": {"hero": {"status_chinh": "Báo động: BT LOSE streak MN(6d)", "kieu_bao_dong": "bt_redline", "missing_output_models_by_region": {"MN": [], "MT": [], "MB": []}, "bt_streak": {"MN": 6, "MT": 1, "MB": 1}, "viec_can_lam_ngay": "Owner decision: MN(6d) red-line — HOLD/ROLLBACK/RESET"}, "sched": {"Auto Retrain": "VN", "Weight optimizer": "VN", "Free Model": "VN", "Daily Eval": "VN"}, "fresh": {"persisted": false, "doi_so_dong": 0}, "vif": 1.0, "pm": true, "latest": {"job_02h_retrain": "VN", "job_03h_optimizer": "VN", "job_04h_free_predict": "VN"}, "oc_post": 423, "xoa_luat": 409, "chay_tay": 423, "v10861_0112": {"MN": "OFFICIAL_INPUT_NOT_EXACT15", "MT": "OFFICIAL_INCOMPLETE+TOPK_STALE_POOL_HOLE+OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY+EXCLUDED_MODEL_BT_SAVE", "MB": "OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY"}}, "system_health": {"ml_retrain": "OK", "bundle_MN": "OK", "bundle_MT": "OK", "bundle_MB": "OK", "scrape_MN": "OK", "scrape_MT": "OK", "scrape_MB": "OK", "predictions_today": "OK", "mined_rules": "OK", "shadow_scoreboard": "OK", "retrain_guard": "OK", "weight_optimizer": "OK", "postdraw_settle": "OK", "sao_luu_db": "OK"}, "cong_qd027": "ĐẠT", "bam_sau": {"predictions": {"max_id": 37603, "n": 17743, "sha": "26ab02b98f256c97", "tong": 17743}, "final_bundles": {"max_id": 1358, "n": 832, "sha": "2853823309d84fd9", "tong": 832}, "lottery_results": {"max_id": 16099, "n": 15995, "sha": "7b2809ba602fddfd", "tong": 15995}, "model_daily_eval": {"max_id": 25860, "n": 17582, "sha": "e3c2ce08fd82553e", "tong": 17582}}, "gio_xong": "2026-12-02T10:50:10+07:00"}
