@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 13:49:06 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 13:52:32 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -23,6 +23,7 @@
 | `FU-454` | `KS0712-1` | Cổng tự kiểm đỏ 16 tuần + MB_WATCHDOG báo giả — MB_WATCHDOG — GIỮ — th | **07/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-270` | `SC0712-2` | Bộ chấm lane test đứng từ 03/08 — owner: đóng khi lane dừng (QD-086 C1 | **07/12** | `OWNER_LOCK` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
+| `FU-509` | `QD0912-1` | Owner xác nhận bảng rà 26 quyết định tới hạn (A đóng | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-508` | `BC0912-2` | Rút lại tuyên bố lợi thế lane AE / HYBRID tháng 6–11 (đo trong cửa sổ  | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-188` | `BC0912` | Tồn đọng báo cáo A55 — GIỮ — chờ owner (rà mục quá hạn ngày 02/12) | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-224` | `UI0912-1` | Dọn trang frontend trùng/chết — GIỮ — chờ owner (rà mục quá hạn ngày 0 | **09/12** | `OWNER_DECISION_NEEDED` |
@@ -74,7 +75,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11239` — FU308 CO CHE BA MIEN (2026-12-02)
+**Báo cáo mới nhất:** `V11240` — RA SOAT 26 QUYET DINH (2026-12-02)
 
 ---
 
