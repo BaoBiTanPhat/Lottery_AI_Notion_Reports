@@ -1,0 +1,5 @@
+V11237 — đầu ra hai cổng trên tệp công khai đã chèn ghi chú (chạy 2026-12-02 13:30:12)
+  quét       : 1 tệp báo cáo mới
+  ✓ [cổng] PRJ_RETRACTION=SACH — không chỗ nào trích lại kết luận đã rút
+  quét           : 1 tệp báo cáo mới
+  ✓ [cổng] PRJ_WINDOW=SACH — không chỗ nào trích một cửa sổ cho tuyên bố hiệu quả
