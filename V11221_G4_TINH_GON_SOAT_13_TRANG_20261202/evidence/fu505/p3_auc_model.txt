@@ -1,0 +1,56 @@
+=== thư mục checkpoint (20 mới nhất) ===
+   20261025_020000__pre_retrain
+   20261101_020000__pre_retrain
+   20261108_020000__pre_retrain
+   20261115_020000__pre_retrain
+   20261122_020000__pre_retrain
+   20261129_020000__pre_retrain
+=== data/models: tệp meta/xgb/rf/lstm + giờ sửa ===
+   lstm_MB.pt                                 2026-11-29T02:03:21
+   lstm_MB_metrics.json                       2026-11-29T02:03:29
+   lstm_MN.pt                                 2026-11-29T02:02:25
+   lstm_MN_metrics.json                       2026-11-29T02:02:34
+   lstm_MT.pt                                 2026-11-29T02:02:55
+   lstm_MT_metrics.json                       2026-11-29T02:03:06
+   meta_learner_MB.pkl                        2026-11-29T02:01:52
+   meta_learner_MN.pkl                        2026-11-29T02:00:43
+   meta_learner_MT.pkl                        2026-11-29T02:01:21
+   random-forest_MB.joblib                    2026-11-29T02:01:57
+   random-forest_MB_metrics.json              2026-11-29T02:01:57
+   random-forest_MB_scaler.joblib             2026-11-29T02:01:57
+   random-forest_MN.joblib                    2026-11-29T02:00:48
+   random-forest_MN_metrics.json              2026-11-29T02:00:48
+   random-forest_MN_scaler.joblib             2026-11-29T02:00:48
+   random-forest_MT.joblib                    2026-11-29T02:01:26
+   random-forest_MT_metrics.json              2026-11-29T02:01:26
+   random-forest_MT_scaler.joblib             2026-11-29T02:01:26
+   xgboost_MB.joblib                          2026-11-29T02:01:52
+   xgboost_MB_metrics.json                    2026-11-29T02:01:52
+   xgboost_MB_scaler.joblib                   2026-11-29T02:01:52
+   xgboost_MN.joblib                          2026-11-29T02:00:44
+   xgboost_MN_metrics.json                    2026-11-29T02:00:44
+   xgboost_MN_scaler.joblib                   2026-11-29T02:00:44
+   xgboost_MT.joblib                          2026-11-29T02:01:22
+   xgboost_MT_metrics.json                    2026-11-29T02:01:22
+   xgboost_MT_scaler.joblib                   2026-11-29T02:01:22
+=== AUC trong tệp metrics theo tuần (phát lại đã dùng) ===
+   2026-11-01 {'lstm/MB': 0.5043, 'lstm/MN': 0.4972, 'lstm/MT': 0.5441, 'random-forest/MB': 0.5196, 'random-forest/MN': 0.5233, 'random-forest/MT': 0.5465, 'xgboost/MB': 0.5188, 'xgboost/MN': 0.5255, 'xgboost/MT': 0.5416}
+   2026-11-08 {'lstm/MB': 0.5042, 'lstm/MN': 0.5126, 'lstm/MT': 0.5334, 'random-forest/MB': 0.5071, 'random-forest/MN': 0.519, 'random-forest/MT': 0.5538, 'xgboost/MB': 0.5171, 'xgboost/MN': 0.5126, 'xgboost/MT': 0.534}
+   2026-11-15 {'lstm/MB': 0.5018, 'lstm/MN': 0.5012, 'lstm/MT': 0.5401, 'random-forest/MB': 0.4822, 'random-forest/MN': 0.525, 'random-forest/MT': 0.5495, 'xgboost/MB': 0.4859, 'xgboost/MN': 0.5249, 'xgboost/MT': 0.5319}
+   2026-11-22 {'lstm/MB': 0.5029, 'lstm/MN': 0.5074, 'lstm/MT': 0.5386, 'random-forest/MB': 0.4809, 'random-forest/MN': 0.5178, 'random-forest/MT': 0.5634, 'xgboost/MB': 0.4888, 'xgboost/MN': 0.5166, 'xgboost/MT': 0.5425}
+   2026-11-29 {'lstm/MB': 0.5072, 'lstm/MN': 0.5081, 'lstm/MT': 0.5474, 'random-forest/MB': 0.4882, 'random-forest/MN': 0.4922, 'random-forest/MT': 0.5562, 'xgboost/MB': 0.4744, 'xgboost/MN': 0.4923, 'xgboost/MT': 0.5413}
+=== khoá analysis_text (đếm) ===
+   {'success': 360, 'method': 360, 'region': 360, 'date': 360, 'main_numbers': 360, 'strength': 360, 'verdict': 360, 'verdict_reason': 360, 'predictions': 360, 'stat_only_top': 360, 'overlap': 360, 'overlap_pct': 360, 'model_type': 270, 'model_auc': 270, 'top_features': 270, '_v68_traceability': 120, 'top_n': 90, 'adaptive_mode': 90, 'confidence': 90, 'model_info': 90}
+=== AUC dòng lưu vs AUC tệp phát lại ===
+  MB lstm           n=30 khớp=0 lệch=0 không_có_auc=30  
+  MB meta-learning  n=30 khớp=0 lệch=0 không_có_auc=30  
+  MB random-forest  n=30 khớp=30 lệch=0 không_có_auc=0  
+  MB xgboost        n=30 khớp=30 lệch=0 không_có_auc=0  
+  MN lstm           n=30 khớp=0 lệch=0 không_có_auc=30  
+  MN meta-learning  n=30 khớp=0 lệch=0 không_có_auc=30  
+  MN random-forest  n=30 khớp=30 lệch=0 không_có_auc=0  
+  MN xgboost        n=30 khớp=30 lệch=0 không_có_auc=0  
+  MT lstm           n=30 khớp=0 lệch=0 không_có_auc=30  
+  MT meta-learning  n=30 khớp=0 lệch=0 không_có_auc=30  
+  MT random-forest  n=30 khớp=30 lệch=0 không_có_auc=0  
+  MT xgboost        n=30 khớp=30 lệch=0 không_có_auc=0  

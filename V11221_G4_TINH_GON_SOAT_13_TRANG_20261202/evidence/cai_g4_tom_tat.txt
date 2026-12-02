@@ -1,0 +1,94 @@
+[0] giờ VN 07:22 · 22 tệp
+    PID lottery 2072024 · chạy từ Tue 2026-12-01 19:30:11 +07
+    web/backend/scheduler.py                       VPS f7e0d6144d032d51 · cũ f7e0d6144d032d51 · mới baba924aa51650ea (local baba924aa51650ea) ✓
+    web/backend/_v10759_money_board.py             VPS 84899f93d6909bd4 · cũ 84899f93d6909bd4 · mới 1caf55f813fa761c (local 1caf55f813fa761c) ✓
+    web/backend/main.py                            VPS 8aae333fc459986e · cũ 8aae333fc459986e · mới 4f0f8d7818b9d3cf (local 4f0f8d7818b9d3cf) ✓
+    web/backend/_v10877_choi_history.py            VPS 002471af4041b827 · cũ 002471af4041b827 · mới d5e9f44110af5dfd (local d5e9f44110af5dfd) ✓
+    web/backend/_v10763_pattern_reasoning_shadow.py VPS b7ebfea2b04f83a4 · cũ b7ebfea2b04f83a4 · mới 5e5dabbb136082f6 (local 5e5dabbb136082f6) ✓
+    web/backend/_v10765_aggregation_signal_shadow.py VPS 2d869ffaaa516b9b · cũ 2d869ffaaa516b9b · mới 494dc5d7fd160915 (local 494dc5d7fd160915) ✓
+    web/backend/_v10772_mb_rf_shadow.py            VPS 3df9ef9e67151746 · cũ 3df9ef9e67151746 · mới b21859be49f16b32 (local b21859be49f16b32) ✓
+    web/backend/_v10869_cp_l6_lean_audit.py        VPS 7a90fa17e9812f50 · cũ 7a90fa17e9812f50 · mới 9bd1587196b01332 (local 9bd1587196b01332) ✓
+    web/backend/_v10803_chase_bias_shadow.py       VPS 2465405419aa97b0 · cũ 2465405419aa97b0 · mới 0661c1d0966db882 (local 0661c1d0966db882) ✓
+    web/backend/_v10647_system_health.py           VPS 7922ea42a4183d53 · cũ 7922ea42a4183d53 · mới 01099af96fd47829 (local 01099af96fd47829) ✓
+    web/backend/_v10900_consistency_guard.py       VPS ecc85cd5ef24df98 · cũ ecc85cd5ef24df98 · mới 40d4e7b1b0e20f66 (local 40d4e7b1b0e20f66) ✓
+    web/backend/_v10800_timetable_selfcheck.py     VPS db96f4bc62a5ce0a · cũ db96f4bc62a5ce0a · mới 705fd7643d319294 (local 705fd7643d319294) ✓
+    web/backend/_v10648_weekly_guard.py            VPS 9ea84f16dfd7f8fc · cũ 9ea84f16dfd7f8fc · mới 43423071f77f2dc3 (local 43423071f77f2dc3) ✓
+    web/backend/_v11213_crontab_g2.py              VPS afbc68fc042d6049 · cũ afbc68fc042d6049 · mới 5cff9b139eb6dc6b (local 5cff9b139eb6dc6b) ✓
+    web/frontend/choi.html                         VPS b0f4cce4f6ff5c4b · cũ b0f4cce4f6ff5c4b · mới 2114168194c7e058 (local 2114168194c7e058) ✓
+    web/frontend/du-doan.html                      VPS c601f2e0d7a2bd30 · cũ c601f2e0d7a2bd30 · mới 940cb1145d803c45 (local 940cb1145d803c45) ✓
+    web/frontend/monitoring.html                   VPS fbae0e7abb6a21ef · cũ fbae0e7abb6a21ef · mới 7a5d0b0a3f9e3e04 (local 7a5d0b0a3f9e3e04) ✓
+    web/frontend/nghiem-thu.html                   VPS a88382202a01d4fb · cũ a88382202a01d4fb · mới bd9c317e2aa90095 (local bd9c317e2aa90095) ✓
+    web/frontend/du-doan-test.html                 VPS 13decee88f0431ec · cũ 13decee88f0431ec · mới 490e9bdbf7d73d10 (local 490e9bdbf7d73d10) ✓
+    web/frontend/v82-monitor.html                  VPS f34a5b00d76affd4 · cũ f34a5b00d76affd4 · mới 49f3084212b7b59b (local 49f3084212b7b59b) ✓
+    web/frontend/settings.html                     VPS 5edc2639fde652b4 · cũ 5edc2639fde652b4 · mới 82107f7ac08ef67b (local 82107f7ac08ef67b) ✓
+    web/frontend/settings.js                       VPS fac4be3d175e5134 · cũ fac4be3d175e5134 · mới 35d9b1f96ca2fab9 (local 35d9b1f96ca2fab9) ✓
+    ✓ bước 0 đạt
+    4 bảng khoá TRƯỚC: predictions 17743 dòng sha 26ab02b98f256c97 · final_bundles 832 dòng sha 2853823309d84fd9 · lottery_results 15995 dòng sha 7b2809ba602fddfd · model_daily_eval 17582 dòng sha e3c2ce08fd82553e
+[1] chụp khoá /choi (tuần 30/11 + ngày hôm nay) + khoá tối ưu — để gỡ về
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    ✓ bước 1 đạt
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    web/backend/scheduler.py                       thoát 0 · baba924aa51650ea
+    web/backend/_v10759_money_board.py             thoát 0 · 1caf55f813fa761c
+    web/backend/main.py                            thoát 0 · 4f0f8d7818b9d3cf
+    web/backend/_v10877_choi_history.py            thoát 0 · d5e9f44110af5dfd
+    web/backend/_v10763_pattern_reasoning_shadow.py thoát 0 · 5e5dabbb136082f6
+    web/backend/_v10765_aggregation_signal_shadow.py thoát 0 · 494dc5d7fd160915
+    web/backend/_v10772_mb_rf_shadow.py            thoát 0 · b21859be49f16b32
+    web/backend/_v10869_cp_l6_lean_audit.py        thoát 0 · 9bd1587196b01332
+    web/backend/_v10803_chase_bias_shadow.py       thoát 0 · 0661c1d0966db882
+    web/backend/_v10647_system_health.py           thoát 0 · 01099af96fd47829
+    web/backend/_v10900_consistency_guard.py       thoát 0 · 40d4e7b1b0e20f66
+    web/backend/_v10800_timetable_selfcheck.py     thoát 0 · 705fd7643d319294
+    web/backend/_v10648_weekly_guard.py            thoát 0 · 43423071f77f2dc3
+    web/backend/_v11213_crontab_g2.py              thoát 0 · 5cff9b139eb6dc6b
+    web/frontend/choi.html                         thoát 0 · 2114168194c7e058
+    web/frontend/du-doan.html                      thoát 0 · 940cb1145d803c45
+    web/frontend/monitoring.html                   thoát 0 · 7a5d0b0a3f9e3e04
+    web/frontend/nghiem-thu.html                   thoát 0 · bd9c317e2aa90095
+    web/frontend/du-doan-test.html                 thoát 0 · 490e9bdbf7d73d10
+    web/frontend/v82-monitor.html                  thoát 0 · 49f3084212b7b59b
+    web/frontend/settings.html                     thoát 0 · 82107f7ac08ef67b
+    web/frontend/settings.js                       thoát 0 · 35d9b1f96ca2fab9
+    ✓ bước 2 đạt
+[3] tắt máy tối ưu trọng số: system.weight_optimizer_enabled '1' → '0' (đặt giá trị, KHÔNG xoá khoá — QD-086 C6 · F10)
+    OPT 1 0
+    ✓ bước 3 đạt
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    thêm --no-lane cho _v10979_early_block.py: 4 dòng (đã có sẵn 0) — 5 trường lịch giữ nguyên
+      dừng _mb_advanced_lane_daily.sh: 2 dòng
+      dừng _mt_advanced_lane_daily.sh: 1 dòng
+      dừng _v10703_output_total_screen.py: 1 dòng
+      dừng _v10822_total_v2_lane.py: 3 dòng
+      dừng _v10832_total_v3_cond_lane.py: 3 dòng
+      dừng _v10872_deherd_selector.py: 4 dòng
+      dừng _v10879_nghiemthu_lane.py: 14 dòng
+      dừng _v10725_champion_selector.py: 1 dòng
+      dừng _v10829_rule_cond_shadow.py: 1 dòng
+      dừng _mb_perpos_daily.sh: 1 dòng
+      dừng _v10644_shadow_scoreboard.py: 1 dòng
+      dừng _v10677_postdraw_settle.py: 1 dòng
+      dòng đang chạy: 52 → 19
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    dòng đang chạy: 19 (mong 19) · so với bản chạy khô: TRUNG_BAN_CHAY_KHO
+    ✓ bước 4 đạt
+[5] restart MỘT lần dịch vụ `lottery` · so PID · journal (mong đúng 24 «Added job», 0 Traceback) · health · admin 401
+    restart lúc 2026-12-02 07:22:30 · active
+    PID 2072024 → 2167445 · Added job 24 (mong 24) · Traceback 0 · /api/admin/deadline-guard không đăng nhập ⇒ 401
+    G4LOG ('2026-12-02 00:22:38', '⏸ V11221 G4 (QD-085 · QD-089): 17 job thử nghiệm KHÔNG đăng ký — du_doan_test_pre_result_t')
+    ✓ bước 5 đạt
+[6] kiểm sau trên máy thật (chỉ đọc)
+    K1 nhóm B còn chạy (kể cả trong .sh): không còn dòng nào
+    K2 _v10979: 4 dòng chạy, thiếu --no-lane 0 · script GIỮ thiếu dòng chạy: không
+    K3 scheduler đang phục vụ: cờ False = True · chỗ bọc = 17 (mong 17)
+    K4 system.weight_optimizer_enabled = '0' (mong '0')
+    KIEM_G4_V11221=DAT
+    _v10647: 13 phép · không OK: không
+    cổng sống QD-027 (_v10990, bảng khuyến cáo rỗng là đúng sau G4): ĐẠT
+    nhãn ngày cuối /monitoring: KIEM_NGAY_CUOI_V11221=LECH
+    ✓ bước 6 đạt
+[7] 4 bảng khoá SAU (dòng id ≤ mốc trước): predictions sha 26ab02b98f256c97 = · tổng 17743 (+0) · final_bundles sha 2853823309d84fd9 = · tổng 832 (+0) · lottery_results sha 7b2809ba602fddfd = · tổng 15995 (+0) · model_daily_eval sha e3c2ce08fd82553e = · tổng 17582 (+0)
+
+CAI_G4_V11221=XONG
+
+V11221b (sau cài, cùng phiên): kiem_ngay_cuoi.py --vps 1/32 LỆCH (sectionGhepNghiemThu) → sửa một nhãn monitoring.html → 32/32 KHỚP.

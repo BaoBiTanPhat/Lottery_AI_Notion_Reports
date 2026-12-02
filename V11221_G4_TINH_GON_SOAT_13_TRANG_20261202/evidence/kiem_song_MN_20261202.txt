@@ -1,0 +1,9 @@
+=== KIỂM SỐNG đội AI mới · MN 2026-12-02 ===
+K1 claude-opus-4-6   : 1 dòng · hợp lệ trước 15:45: 1 · auto_daily 05:16:00 ["23", "80"]
+K1 gemini-2.5-flash  : 1 dòng · hợp lệ trước 15:45: 1 · auto_daily 05:16:01 ["52", "93"]
+K1 gpt-oss-120b      : 1 dòng · hợp lệ trước 15:45: 1 · auto_daily 05:16:01 ["93", "52"]
+K2 combo-super: 1 dòng hợp lệ · 05:16:22 ["49", "46"]
+K3 bundle BT 94 · lo2 ["94", "59"] · tạo 2026-12-02 05:16:22 · output_eligible_row_count 10 · tính phiếu 10 · loại []
+K4 journal 05:00–06:30: COMBO_ROSTER_GATE 1 · «No API key for» 0 · TIMEOUT combo 0
+K5 system_health bundle_MN (lượt 05:xx): DAT — ảnh chụp 2026-12-02 05:05 · OK · chưa tới giờ dự đoán
+KIEM_SONG_MN_V11221=DAT

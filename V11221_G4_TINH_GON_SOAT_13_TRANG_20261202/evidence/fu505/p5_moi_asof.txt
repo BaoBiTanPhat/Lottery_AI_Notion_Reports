@@ -1,0 +1,20 @@
+[chay] 2026-12-01 xong (model tuần 2026-11-29)
+[chay] 2026-11-30 xong (model tuần 2026-11-29)
+[chay] 2026-11-29 xong (model tuần 2026-11-29)
+[chay] 2026-11-28 xong (model tuần 2026-11-22)
+[chay] 2026-11-27 xong (model tuần 2026-11-22)
+[chay] 2026-11-26 xong (model tuần 2026-11-22)
+[chay] 2026-11-25 xong (model tuần 2026-11-22)
+[chay] 2026-11-24 xong (model tuần 2026-11-22)
+[chay] 2026-11-23 xong (model tuần 2026-11-22)
+[chay] 2026-11-22 xong (model tuần 2026-11-22)
+=== MÃ MỚI as-of vs MÃ MỚI DB đủ (pl_moi) · vs số đã lưu ===
+  MB meta-learning  n=10 · trùng pl_moi cả 5 số 10 · trùng pl_moi 2 số đầu 10 · trùng số đã lưu (2 đầu) 0 · lỗi 0
+  MB random-forest  n=10 · trùng pl_moi cả 5 số 10 · trùng pl_moi 2 số đầu 10 · trùng số đã lưu (2 đầu) 0 · lỗi 0
+  MB xgboost        n=10 · trùng pl_moi cả 5 số 10 · trùng pl_moi 2 số đầu 10 · trùng số đã lưu (2 đầu) 0 · lỗi 0
+  MN meta-learning  n=10 · trùng pl_moi cả 5 số 10 · trùng pl_moi 2 số đầu 10 · trùng số đã lưu (2 đầu) 0 · lỗi 0
+  MN random-forest  n=10 · trùng pl_moi cả 5 số 10 · trùng pl_moi 2 số đầu 10 · trùng số đã lưu (2 đầu) 0 · lỗi 0
+  MN xgboost        n=10 · trùng pl_moi cả 5 số 10 · trùng pl_moi 2 số đầu 10 · trùng số đã lưu (2 đầu) 0 · lỗi 0
+  MT meta-learning  n=10 · trùng pl_moi cả 5 số 10 · trùng pl_moi 2 số đầu 10 · trùng số đã lưu (2 đầu) 0 · lỗi 0
+  MT random-forest  n=10 · trùng pl_moi cả 5 số 10 · trùng pl_moi 2 số đầu 10 · trùng số đã lưu (2 đầu) 0 · lỗi 0
+  MT xgboost        n=10 · trùng pl_moi cả 5 số 10 · trùng pl_moi 2 số đầu 10 · trùng số đã lưu (2 đầu) 0 · lỗi 0

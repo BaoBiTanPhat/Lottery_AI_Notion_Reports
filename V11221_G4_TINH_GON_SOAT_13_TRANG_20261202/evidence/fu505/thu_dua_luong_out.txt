@@ -1,0 +1,12 @@
+===== cu
+[mã <tệp tạm> điểm sạch MN 2026-11-28: (('19', 85.2), ('20', 84.3), ('77', 84.3)) …
+Ca 1: 12 lượt MN trong lúc backtest MT chạy · lượt BẨN (khác điểm sạch): 8 ⇒ RÒ CHÉO LUỒNG
+Ca 2: chồng lấn CÓ (A còn chạy khi B bắt đầu: True · B còn chạy khi A xong: True) · backtest A [6] ngày · B [24] ngày · sau khi cả hai xong: hàm calculate_stat_score BỊ THAY · điểm MN BẨN — vá dính lại (('53', 79.0), ('32', 78.7), ('20', 74.7))
+THU_DUA_LUONG=TRUOT
+exit=1
+===== moi_d4
+[mã <tệp tạm> điểm sạch MN 2026-11-28: (('19', 85.2), ('20', 84.3), ('77', 84.3)) …
+Ca 1: 13 lượt MN trong lúc backtest MT chạy · lượt BẨN (khác điểm sạch): 0 ⇒ sạch
+Ca 2: chồng lấn CÓ (A còn chạy khi B bắt đầu: True · B còn chạy khi A xong: True) · backtest A [6] ngày · B [24] ngày · sau khi cả hai xong: hàm calculate_stat_score nguyên gốc · điểm MN sạch (('19', 85.2), ('20', 84.3), ('77', 84.3))
+THU_DUA_LUONG=DAT
+exit=0

@@ -1,0 +1,7 @@
+scheduler_logs cột: ['id', 'log_time', 'log_level', 'message', 'job_name', 'region', 'date_str']
+số dòng log: 604 · sớm nhất 2026-07-04 09:37:47 · muộn nhất 2026-12-01 10:30:34
+
+=== trigger MT (dự đoán lại MB sau KQ MT): 151 lượt có log · băm LỆCH bản cuối: 0 ===
+
+=== trigger MN (dự đoán lại MB sau KQ MN): 151 lượt có log · băm LỆCH bản cuối: 0 ===
+
