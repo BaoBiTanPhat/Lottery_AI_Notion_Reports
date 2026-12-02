@@ -1,0 +1,9 @@
+  MOI ĐẠT  · CU TRƯỢT · Câu D-1 (FU-492 · gộp FU-491 · FU-217 · FU-265): combo-super · mới=True · cũ=LỖI NameError: name '_doc_tra_loi_chinh_thuc' is not defined
+  MOI ĐẠT  · CU TRƯỢT · Câu D-2 (FU-490): prompt AI đúng bản đã dump từ hàm phục vụ  · mới=True · cũ=False
+  MOI ĐẠT  · CU TRƯỢT · Câu D-3 (FU-486): LSTM dựng 28 đặc trưng bằng MỘT hàm cho cả · mới=True · cũ=LỖI NameError: name 'tinh_meta_lstm' is not defined
+  MOI ĐẠT  · CU TRƯỢT · Câu D-3 (FU-489): meta-learning / xgboost / random-forest dự · mới=True · cũ=LỖI NameError: name 'dung_ung_vien_dac_trung' is not defined
+  MOI ĐẠT  · CU TRƯỢT · Câu D-3 (FU-485): smart-ensemble — model «trội» là KHOÁ THẬT · mới=có · cũ=không thấy
+  MOI ĐẠT  · CU TRƯỢT · Câu D-4 (FU-506): trọng số backtest ghi đè THEO LUỒNG (threa · mới=True · cũ=LỖI NameError: name '_TRONG_SO_LUONG' is not defined
+  MOI ĐẠT  · CU TRƯỢT · Câu D-4 (FU-506): backtest_with_weights dùng ghi đè theo luồ · mới=có · cũ=không thấy
+MOI 7/7 ĐẠT · CU 7/7 TRƯỢT
+THU_KIEM_CODE_CAU_D=DAT

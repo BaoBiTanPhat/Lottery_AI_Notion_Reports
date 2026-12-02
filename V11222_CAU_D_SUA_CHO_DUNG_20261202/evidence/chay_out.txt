@@ -1,0 +1,19 @@
+K0 ✓ sha 9 tệp khớp · nền VPS scheduler baba924aa51650ea = G4
+K1 ✓ biên dịch cu/moi True/True · số job cu 24 · moi 24 (mong 24 = G4)
+K2 ✓ nạp main: DB_PATH <tệp tạm> · main <tệp tạm>
+K3 ✓ phép rò: cu {'o_lech': [16, 22, 23, 24, 25], 'ket_luan': 'RO'} · moi {'o_lech': [], 'ket_luan': 'SACH'}
+   cu: Ca 1: 13 lượt MN trong lúc backtest MT chạy · lượt BẨN (khác điểm sạch): 9 ⇒ RÒ CHÉO LUỒNG | Ca 2: chồng lấn CÓ (A còn chạy khi B bắt đầu: True · B còn chạy khi A xong: True) · backtest A [6] ngày · B [24] ngày · sau khi cả hai xong: hàm calculate_stat_score nguyên gốc · điểm MN sạch (('19', 85.2), ('20', 84.3), ('77', 84.3))
+   moi: Ca 1: 14 lượt MN trong lúc backtest MT chạy · lượt BẨN (khác điểm sạch): 0 ⇒ sạch | Ca 2: chồng lấn CÓ (A còn chạy khi B bắt đầu: True · B còn chạy khi A xong: True) · backtest A [6] ngày · B [24] ngày · sau khi cả hai xong: hàm calculate_stat_score nguyên gốc · điểm MN sạch (('19', 85.2), ('20', 84.3), ('77', 84.3))
+K4 ✓ đua luồng: cu ['THU_DUA_LUONG=TRUOT'] · moi ['THU_DUA_LUONG=DAT']
+K5 ✓ học lại chỉ LSTM: {'MN': {'auc': 0.5054, 'auc_cu': 0.5081, 'giay': 36.7}, 'MT': {'auc': 0.502, 'auc_cu': 0.5474, 'giay': 30.3}, 'MB': {'auc': 0.4941, 'auc_cu': 0.5072, 'giay': 26.6}} · checkpoint <tệp tạm>
+K6 ✓ 4 ML × 3 miền ngày 2026-12-02: 12 lượt · lỗi/thiếu 0 · MN/meta-learning=['80', '05'] MN/xgboost=['80', '05'] MN/random-forest=['32', '80'] MN/lstm=['36', '03'] …
+K7 ✓ combo-super moi 2026-12-01: 3 dòng KQ · gọi AI 0 · gọi mạng 0 · thử chặn True
+   dump truoc: kip_confirm": ["6", "8"], "loi_tra_ve": "DUMP_V11222_STOP — không gọi provider"}, {"mien": "MB", "model": "gpt-oss-120b", "so_lan_chup": 1, "ham": "_call_openrouter", "ky_tu_system": 7683, "ky_tu_user": 45080, "rules_skip_confirm": ["6", "8"], "loi_tra_ve": "DUMP_V11222_STOP — không gọi provider"}]}
+   dump sau: kip_confirm": ["6", "8"], "loi_tra_ve": "DUMP_V11222_STOP — không gọi provider"}, {"mien": "MB", "model": "gpt-oss-120b", "so_lan_chup": 1, "ham": "_call_openrouter", "ky_tu_system": 6845, "ky_tu_user": 38668, "rules_skip_confirm": ["6", "8"], "loi_tra_ve": "DUMP_V11222_STOP — không gọi provider"}]}
+K8 ✓ quét 4 thứ: QUET_PROMPT_V11222=SACH
+K9 ✓ bundle 2026-12-01: 3 miền · lỗi 0 · MN BT 46 MT BT 60 MB BT 93
+KQ_TICH_HOP={"K0": "DAT", "K1": "DAT", "K2": "DAT", "K3": "DAT", "K4": "DAT", "K5": "DAT", "K6": "DAT", "K7": "DAT", "K8": "DAT", "K9": "DAT"}
+TICH_HOP_V11222=DAT
+→ e:\Lottery_AI_Test\docs\phien_20261202\v11222\tich_hop\v11222_manifest.json
+THOAT=0
+XONG_LUC 09:19:56

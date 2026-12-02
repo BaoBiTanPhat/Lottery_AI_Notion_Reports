@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-02 07:38:40 (giờ VN) · **498 thư mục báo cáo**
+**Sinh lúc:** 2026-12-02 09:44:29 (giờ VN) · **499 thư mục báo cáo**
 
-**Mới nhất: `V11221`** — G4 TINH GON SOAT 13 TRANG · 2026-12-02
+**Mới nhất: `V11222`** — CAU D SUA CHO DUNG · 2026-12-02
 
-- [REPORT_V11221.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11221_G4_TINH_GON_SOAT_13_TRANG_20261202/REPORT_V11221.md)
-- [CONVERSATION_CONTEXT_V11221_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11221_G4_TINH_GON_SOAT_13_TRANG_20261202/CONVERSATION_CONTEXT_V11221_20261202.md)
+- [REPORT_V11222.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11222_CAU_D_SUA_CHO_DUNG_20261202/REPORT_V11222.md)
+- [CONVERSATION_CONTEXT_V11222_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11222_CAU_D_SUA_CHO_DUNG_20261202/CONVERSATION_CONTEXT_V11222_20261202.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11222` | 2026-12-02 | CAU D SUA CHO DUNG | [REPORT_V11222.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11222_CAU_D_SUA_CHO_DUNG_20261202/REPORT_V11222.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11222_CAU_D_SUA_CHO_DUNG_20261202/CONVERSATION_CONTEXT_V11222_20261202.md) | ✓ |
 | `V11221` | 2026-12-02 | G4 TINH GON SOAT 13 TRANG | [REPORT_V11221.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11221_G4_TINH_GON_SOAT_13_TRANG_20261202/REPORT_V11221.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11221_G4_TINH_GON_SOAT_13_TRANG_20261202/CONVERSATION_CONTEXT_V11221_20261202.md) | ✓ |
 | `V11220` | 2026-12-01 | THI HANH DOI AI SOAT MODEL | [REPORT_V11220.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11220_THI_HANH_DOI_AI_SOAT_MODEL_20261201/REPORT_V11220.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11220_THI_HANH_DOI_AI_SOAT_MODEL_20261201/CONVERSATION_CONTEXT_V11220_20261201.md) | ✓ |
 | `V11219` | 2026-12-01 | QUYET DINH OWNER TO HOP NO TOKEN | [REPORT_V11219.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201/REPORT_V11219.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11219_QUYET_DINH_OWNER_TO_HOP_NO_TOKEN_20261201/CONVERSATION_CONTEXT_V11219_20261201.md) | ✓ |

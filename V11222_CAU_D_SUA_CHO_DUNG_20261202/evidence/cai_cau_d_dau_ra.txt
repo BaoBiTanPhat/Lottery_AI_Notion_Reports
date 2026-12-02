@@ -1,0 +1,46 @@
+[0] giờ VN 09:29 · 9 tệp
+    PID lottery 2167445 · chạy từ Wed 2026-12-02 07:22:31 +07
+    web/backend/combo_super.py               VPS 2da2b7b705c71f18 · cũ 2da2b7b705c71f18 · mới 9d3092670e089aa6 (local 9d3092670e089aa6) ✓
+    web/backend/gpt_analyzer.py              VPS 11de9ea0530a5c0a · cũ 11de9ea0530a5c0a · mới 29aeac9f6073f1a2 (local 29aeac9f6073f1a2) ✓
+    web/backend/lstm_data_builder.py         VPS d5bd113053894b33 · cũ d5bd113053894b33 · mới d27bf54e28a666c5 (local d27bf54e28a666c5) ✓
+    web/backend/lstm_predict.py              VPS 3695b9baca6b028e · cũ 3695b9baca6b028e · mới 5851eabf98cd4639 (local 5851eabf98cd4639) ✓
+    web/backend/meta_data_collector.py       VPS 1a2f8e8fffee2d91 · cũ 1a2f8e8fffee2d91 · mới 9118dbbe4657d92d (local 9118dbbe4657d92d) ✓
+    web/backend/meta_predict.py              VPS 0ceeaea76551596f · cũ 0ceeaea76551596f · mới bef7f4df0cf812f0 (local bef7f4df0cf812f0) ✓
+    web/backend/scheduler.py                 VPS baba924aa51650ea · cũ baba924aa51650ea · mới 1739f1e674904f74 (local 1739f1e674904f74) ✓
+    web/backend/statistical_analyzer.py      VPS eec9ed17d14c72ee · cũ eec9ed17d14c72ee · mới ea489fec984dc8e9 (local ea489fec984dc8e9) ✓
+    web/backend/weight_optimizer.py          VPS 4bfcf5fb1a9bc553 · cũ 4bfcf5fb1a9bc553 · mới c15efe4f56b89b24 (local c15efe4f56b89b24) ✓
+    ✓ bước 0 đạt
+    4 bảng khoá TRƯỚC: predictions 17743 dòng sha 26ab02b98f256c97 · final_bundles 832 dòng sha 2853823309d84fd9 · lottery_results 15995 dòng sha 7b2809ba602fddfd · model_daily_eval 17582 dòng sha e3c2ce08fd82553e
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    web/backend/combo_super.py               thoát 0 · 9d3092670e089aa6
+    web/backend/gpt_analyzer.py              thoát 0 · 29aeac9f6073f1a2
+    web/backend/lstm_data_builder.py         thoát 0 · d27bf54e28a666c5
+    web/backend/lstm_predict.py              thoát 0 · 5851eabf98cd4639
+    web/backend/meta_data_collector.py       thoát 0 · 9118dbbe4657d92d
+    web/backend/meta_predict.py              thoát 0 · bef7f4df0cf812f0
+    web/backend/scheduler.py                 thoát 0 · 1739f1e674904f74
+    web/backend/statistical_analyzer.py      thoát 0 · ea489fec984dc8e9
+    web/backend/weight_optimizer.py          thoát 0 · c15efe4f56b89b24
+    ✓ bước 1 đạt
+[2] học lại CHỈ LSTM bằng mã mới trên đĩa (checkpoint V11184 trước · save_dataset · train_lstm · training_history)
+    CHECKPOINT=data/model_checkpoints/20261202_092931__pre_v11222_lstm n_tep=28 · {'MN': {'auc': 0.5057, 'auc_cu': 0.5081, 'giay': 34.1}, 'MT': {'auc': 0.5132, 'auc_cu': 0.5474, 'giay': 30.7}, 'MB': {'auc': 0.5097, 'auc_cu': 0.5072, 'giay': 25.0}}
+    ✓ bước 2 đạt
+[3] restart MỘT lần dịch vụ `lottery` · so PID · journal (mong đúng 24 «Added job», 0 Traceback, còn log G4) · health · admin 401
+    restart lúc 2026-12-02 09:31:03 · active
+    PID 2167445 → 2182034 · Added job 24 (mong 24) · Traceback 0 · /api/admin/deadline-guard không đăng nhập ⇒ 401
+    G4LOG ('2026-12-02 02:31:11', '⏸ V11221 G4 (QD-085 · QD-089): 17 job thử nghiệm KHÔNG đăng ký — du_doan_test_pre_result_t')
+    ✓ bước 3 đạt
+[4] kiểm sau trên máy thật (chỉ đọc · tiến trình riêng, không ghi DB)
+    sha 9 tệp trên VPS = bản mới: có
+    -rw-r--r-- 1 root root 920719 2026-12-02T09:30 data/models/lstm_MB.pt
+    -rw-r--r-- 1 root root 920655 2026-12-02T09:29 data/models/lstm_MN.pt
+    -rw-r--r-- 1 root root 920655 2026-12-02T09:30 data/models/lstm_MT.pt
+    4 ML × 3 miền dự đoán thử 2026-12-03 (không lưu): 12 lượt · lỗi 0
+    _v10647: 13 phép · không OK: không
+    cổng sống QD-027 (_v10990): ĐẠT
+    ✓ bước 4 đạt
+[5] 4 bảng khoá SAU (dòng id ≤ mốc trước): predictions sha 26ab02b98f256c97 = · tổng 17743 (+0) · final_bundles sha 2853823309d84fd9 = · tổng 832 (+0) · lottery_results sha 7b2809ba602fddfd = · tổng 15995 (+0) · model_daily_eval sha e3c2ce08fd82553e = · tổng 17582 (+0)
+
+CAI_CAU_D_V11222=XONG
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+KQ_CAI={"gio_bat_dau": "2026-12-02T09:29:20+07:00", "pid_truoc": "2167445", "bat_dau_truoc": "Wed 2026-12-02 07:22:31 +07", "sha": {"web/backend/combo_super.py": {"cu": "2da2b7b705c71f18", "moi": "9d3092670e089aa6"}, "web/backend/gpt_analyzer.py": {"cu": "11de9ea0530a5c0a", "moi": "29aeac9f6073f1a2"}, "web/backend/lstm_data_builder.py": {"cu": "d5bd113053894b33", "moi": "d27bf54e28a666c5"}, "web/backend/lstm_predict.py": {"cu": "3695b9baca6b028e", "moi": "5851eabf98cd4639"}, "web/backend/meta_data_collector.py": {"cu": "1a2f8e8fffee2d91", "moi": "9118dbbe4657d92d"}, "web/backend/meta_predict.py": {"cu": "0ceeaea76551596f", "moi": "bef7f4df0cf812f0"}, "web/backend/scheduler.py": {"cu": "baba924aa51650ea", "moi": "1739f1e674904f74"}, "web/backend/statistical_analyzer.py": {"cu": "eec9ed17d14c72ee", "moi": "ea489fec984dc8e9"}, "web/backend/weight_optimizer.py": {"cu": "4bfcf5fb1a9bc553", "moi": "c15efe4f56b89b24"}}, "bam_truoc": {"predictions": {"max_id": 37603, "n": 17743, "sha": "26ab02b98f256c97", "tong": 17743}, "final_bundles": {"max_id": 1358, "n": 832, "sha": "2853823309d84fd9", "tong": 832}, "lottery_results": {"max_id": 16099, "n": 15995, "sha": "7b2809ba602fddfd", "tong": 15995}, "model_daily_eval": {"max_id": 25860, "n": 17582, "sha": "e3c2ce08fd82553e", "tong": 17582}}, "checkpoint_lstm": "data/model_checkpoints/20261202_092931__pre_v11222_lstm", "hoc_lstm": {"MN": {"auc": 0.5057, "auc_cu": 0.5081, "giay": 34.1}, "MT": {"auc": 0.5132, "auc_cu": 0.5474, "giay": 30.7}, "MB": {"auc": 0.5097, "auc_cu": 0.5072, "giay": 25.0}}, "pid_sau": "2182034", "gio_restart": "2026-12-02 09:31:03", "added_job": 24, "traceback": 0, "admin_khong_dang_nhap": "401", "log_g4": "G4LOG ('2026-12-02 02:31:11', '⏸ V11221 G4 (QD-085 · QD-089): 17 job thử nghiệm KHÔNG đăng ký — du_doan_test_pre_result_t')", "ml_thu_ngay_mai": {"n": 12, "loi": {}}, "system_health": {"ml_retrain": "OK", "bundle_MN": "OK", "bundle_MT": "OK", "bundle_MB": "OK", "scrape_MN": "OK", "scrape_MT": "OK", "scrape_MB": "OK", "predictions_today": "OK", "mined_rules": "OK", "shadow_scoreboard": "OK", "retrain_guard": "OK", "weight_optimizer": "OK", "postdraw_settle": "OK"}, "cong_qd027": "ĐẠT", "bam_sau": {"predictions": {"max_id": 37603, "n": 17743, "sha": "26ab02b98f256c97", "tong": 17743}, "final_bundles": {"max_id": 1358, "n": 832, "sha": "2853823309d84fd9", "tong": 832}, "lottery_results": {"max_id": 16099, "n": 15995, "sha": "7b2809ba602fddfd", "tong": 15995}, "model_daily_eval": {"max_id": 25860, "n": 17582, "sha": "e3c2ce08fd82553e", "tong": 17582}}, "gio_xong": "2026-12-02T09:34:20+07:00"}

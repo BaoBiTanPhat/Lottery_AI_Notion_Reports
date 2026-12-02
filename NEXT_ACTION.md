@@ -2,16 +2,14 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 07:38:40 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 09:44:29 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-506` | `SC0212` | Trọng số thống kê rò giữa các miền: backtest trọng số THAY HÀM của cả  | **02/12** | `READY_NOT_DEPLOYED` |
-| `FU-483` | `SC0212` | combo-super gọi được model OpenRouter — ĐÃ CÀI 01/12 (V11220); kiểm số | **02/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-484` | `QD0212` | Cổng phiếu MB ĐÃ TẮT 01/12 (QD-087 Câu B, V11220) — kiểm bundle MB 02/ | **02/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-487` | `SC0212-1` | Báo động đỏ giả 05:05 ĐÃ SỬA (MN 5 → 6, V11220) — kiểm lượt 05:05 + 06 | **02/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-506` | `SC0312` | Trọng số thống kê rò giữa các miền — Câu D-4 ĐÃ CÀI 09:31 02/12 (V1122 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-475` | `DD0312` | G4 ĐÃ CÀI 02/12 (V11221) — kiểm hôm sau: chuỗi MT/MB 02/12 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-468` | `UI0312-1` | `/choi` = số chính thức cố định + tiền theo nháy — ĐÃ CÀI 02/12 (V1122 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-470` | `DO0312` | G3b chạy khô dời SAU G4 (V11216) — bề mặt người đọc gọn hơn sau khi dừ | **03/12** | `READY_TO_BUILD_MEASUREMENT_ONLY` |
@@ -26,12 +24,12 @@
 | `FU-477` | `KS0712` | G6 lượt đầu (01/12 20:30) ĐÃ ĐỌC — `TONG_KET_V11212=XONG`, tái lập đúc | **07/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-270` | `SC0712-2` | Bộ chấm lane test đứng từ 03/08 — owner: đóng khi lane dừng (QD-086 C1 | **07/12** | `OWNER_LOCK` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
-| `FU-495` | `SC0912` | Khung đầu /monitoring báo sai + route GET ghi DB (freshness) + nhãn NG | **09/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-495` | `SC0912` | Khung đầu /monitoring báo sai + route GET ghi DB + nhãn phía máy chủ + | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-500` | `UI0912` | Trang Cài đặt còn lại | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-503` | `KS0912` | Hai bộ kiểm đếm `loadX()` cả trong dòng chú thích ⇒ xanh giả (RM-15) | **09/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-498` | `SC1012` | Cột tính cổng lợi thế vẫn dùng phép RL-053 (`hoa_von = GIA/THU` so tỉ  | **10/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu (tabular MN 75/90 | **10/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-474` | `SC1512` | Lỗi có sẵn lộ ra khi soát G3b (không do G3b) — combo-super NameError | **15/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-154` | `TDLX-154` | V88 6 tab mới (Phase Checkpoints trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` | **15/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-155` | `TDLX-155` | V89 6 tab (Phase Findings trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` (agent | **15/12** | `MEASURED_ROOT_CAUSE` |
@@ -58,7 +56,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11221` — G4 TINH GON SOAT 13 TRANG (2026-12-02)
+**Báo cáo mới nhất:** `V11222` — CAU D SUA CHO DUNG (2026-12-02)
 
 ---
 

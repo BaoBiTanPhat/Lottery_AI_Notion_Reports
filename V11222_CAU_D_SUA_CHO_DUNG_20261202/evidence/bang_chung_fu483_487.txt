@@ -1,0 +1,12 @@
+=== FU-483 — dòng combo-super MN 02/12 (lượt duy nhất chạy mã combo V11220 trước khi Câu D-1 cài 09:31:03) ===
+dòng 37603 · tạo 2026-12-02T05:16:22.268960+07:00 · số ["49", "46"]
+chọn ML ['meta-learning', 'lstm'] · chọn AI ['gpt-oss-120b'] · bỏ ['xgboost', 'random-forest', 'gemini-2.5-flash', 'claude-opus-4-6']
+ai_models gpt-oss-120b → số ['52', '49'] · lỗi None
+errors (combo): {}
+
+=== FU-487 — logs/system_health.log: cron `5 * * * *` (mỗi giờ phút :05), mỗi lượt in ĐÚNG MỘT dòng tổng ===
+tổng số dòng 4450 · dòng tổng 4434 · (mọi dòng đều là dòng tổng: False )
+khoảng cách giữa 10 dòng CRITICAL cuối (đơn vị lượt): [24, 24, 24, 24, 24, 24, 24, 24, 24, 24] ⇒ 24 = mỗi ngày đúng MỘT lượt CRITICAL (lượt 05:05)
+dòng CRITICAL cuối ở vị trí 4422 : [system_health] 13 checks. 🔴 CRITICAL (critical=1 warn=0)
+số lượt SAU dòng CRITICAL cuối: 28 · trong đó ALL OK: 28
+đọc: chạy lúc 2026-12-02 09:40 VN — lượt gần nhất là 2026-12-02 09:05
