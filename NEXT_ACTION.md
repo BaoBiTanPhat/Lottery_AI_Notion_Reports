@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 11:43:21 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 11:48:29 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -19,7 +19,6 @@
 | `FU-466` | `BC0512` | Rút lại «P&L theo khuyến nghị `/choi`» từ 28/06 — số SẠCH «luôn đánh đ | **05/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-507` | `QD0612-2` | Khung đầu /monitoring: chuỗi trượt bạch thủ ≥ 5 ngày (§36G) báo ĐỎ + « | **06/12** | `OWNER_DECISION_NEEDED` |
 | `FU-481` | `QD0612-1` | Bộ câu tổng kết — Câu C (giữ) | **06/12** | `OWNER_DECISION_NEEDED` |
-| `FU-480` | `QD0612` | 5 ghi chú rút lại chưa gắn — owner duyệt (a) miễn trừ hẹp (QD-086 C8); | **06/12** | `OWNER_LOCK` |
 | `FU-482` | `TK0612` | 17 đề xuất rút lại MỚI (N1–N17) từ tổng kết V11218 — ghi sổ `SO_RUT_LA | **06/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-273` | `KS0612` | Ba nơi CÒN CHẠY vẫn đọc bảng lane đã nghỉ — nơi 1 (`_v10737`) ĐÃ DỪNG  | **06/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-270` | `SC0712-2` | Bộ chấm lane test đứng từ 03/08 — owner: đóng khi lane dừng (QD-086 C1 | **07/12** | `OWNER_LOCK` |
@@ -54,7 +53,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11226` — GOI CONG CU AGENT C8 (2026-12-02)
+**Báo cáo mới nhất:** `V11227` — FU480 MIEN TRU HEP RUT LAI (2026-12-02)
 
 ---
 

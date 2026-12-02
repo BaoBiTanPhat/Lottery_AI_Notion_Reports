@@ -1,0 +1,7 @@
+N1 ✓ 3 tệp thật (đã chèn 5 ghi chú): sổ CŨ 6 chỗ chặn · sổ MỚI 0
+N2 ✓ câu vi phạm giả, không ghi chú: sổ MỚI chặn 1 chỗ
+N3 ✓ câu giả + ghi chú rút lại ngay dưới: sổ MỚI 0 · sổ CŨ 1
+N4 ✓ ghi chú rút lại đặt xa 60 dòng: sổ MỚI vẫn chặn 1 chỗ
+N5 ✓ «vào ML =» đặt xa 60 dòng: sổ MỚI vẫn chặn 1 chỗ
+N6 ✓ bộ thử sẵn của cổng (T1–T9) với sổ MỚI ⇒ thoát 0
+THU_CHAN_SO_CUA_SO_V11227=DAT
