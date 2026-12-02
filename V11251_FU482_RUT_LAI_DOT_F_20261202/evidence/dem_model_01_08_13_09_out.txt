@@ -1,0 +1,7 @@
+cửa sổ 2026-08-01 → 2026-09-13 · tổng model mọi nhóm: 27
+  nhóm AI        : 19  ['claude-opus-4-6', 'claude-opus-5-fast', 'claude-sonnet-4-6', 'deepseek-reasoner', 'deepseek-v4-pro-real', 'gemini-2.5-flash', 'gemini-2.5-pro', 'gemini-3.5-flash', 'gemini-3.6-flash', 'glm-5.1', 'glm-5.2', 'gpt-5-mini', 'gpt-5.4', 'gpt-5.5', 'gpt-5.6-sol-pro', 'gpt-oss-120b', 'grok-4.3', 'qwen3-max-thinking', 'qwen3.7-max']
+  nhóm Lai ML+AI : 1  ['combo-super']
+  nhóm ML gốc    : 4  ['lstm', 'meta-learning', 'random-forest', 'xgboost']
+  nhóm ML gộp    : 3  ['combo-no-token', 'smart-ensemble', 'smart-ml']
+  AI official (bỏ phiếu): 9 · AI có chạy bóng: 14 · AI CHỈ chạy bóng: 10
+KQ_N3: tong=27 AI=19 AI_official=9 AI_chi_bong=10

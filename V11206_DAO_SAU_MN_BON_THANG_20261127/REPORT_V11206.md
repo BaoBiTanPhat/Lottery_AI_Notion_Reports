@@ -31,6 +31,8 @@ chứ chạy không mấy tháng trời đốt rất nhiều token và thời gi
 | lượt gọi model AI cho MN | 18,6/ngày (01/08–13/09, 27 model AI) → 3,6/ngày (roster QD-080) → 3,0/ngày (30 ngày) |
 | `/choi` | khuyến nghị «NGHỈ» hôm nay ghi 16:40 — sau giờ xổ (FU-455) |
 
+> ⚠ **RÚT LẠI — RL-090 (02/12/2026, V11251 · FU-482 N3):** «27 model AI, ~56 lượt gọi/ngày (01/08–13/09)» — 27 là model MỌI nhóm có ngày hợp lệ trong cửa sổ: 19 AI (9 bỏ phiếu + 10 chỉ chạy bóng) · 4 ML gốc · 3 ML gộp · 1 lai (combo-super); «~56/ngày» là số DÒNG dự đoán còn lưu (56,2/ngày) — lượt gọi thật ≥ 60,4/ngày (hợp dòng + trace, 44 ngày). Phép so «~56 vs ~12» cùng thước DÒNG (V11212) vẫn đúng tỉ lệ — chỉ chữ «lượt gọi» và «27 model AI» sai. Đo lại: `docs/phien_20261202/fu482/dem_model_01_08_13_09.py` (bảng `docs/tong_ket_20261129/model/model.csv` đã commit) · `docs/tong_ket_20261129/bao_cao_cuoi/bu/mts_05_luot_goi_ai.py` (+ `mts_05_out.txt`). Quyết định đã dựa vào: QD-084 đóng băng đường dự đoán — KHÔNG đổi (lý do là không model nào hơn ngẫu nhiên, không phải số model). Chi tiết: sổ rút lại (kho riêng) RL-090.
+
 ## 4. Hướng xử lý và vì sao chọn
 
 Dùng **một thước cho mọi phép**: nền đúng ngày từng sản phẩm (RM-18), chỉ bản ghi tạo trước hạn output cuối (PRJ-SELECTION-WINDOW lọc 1),

@@ -55,6 +55,8 @@ băng đường dự đoán). Trong phiên này owner không nói thêm.
 3. **Tái lập số cũ (RM-11):** bảng đúc kết 27/11 ra **khớp 6/6** (MN −15,4/+8,4 · MT −40,0/−26,1 · MB +28,2/−2,3) — cùng thước. «~56 lượt gọi/ngày»
    và «~12» của đúc kết cùng một thước (dòng thô: 56,25 · 11,98) — không phải rút lại.
 
+> ⚠ **RÚT LẠI — RL-090 (02/12/2026, V11251 · FU-482 N3):** «27 model AI, ~56 lượt gọi/ngày (01/08–13/09)» — 27 là model MỌI nhóm có ngày hợp lệ trong cửa sổ: 19 AI (9 bỏ phiếu + 10 chỉ chạy bóng) · 4 ML gốc · 3 ML gộp · 1 lai (combo-super); «~56/ngày» là số DÒNG dự đoán còn lưu (56,2/ngày) — lượt gọi thật ≥ 60,4/ngày (hợp dòng + trace, 44 ngày). Phép so «~56 vs ~12» cùng thước DÒNG (V11212) vẫn đúng tỉ lệ — chỉ chữ «lượt gọi» và «27 model AI» sai. Đo lại: `docs/phien_20261202/fu482/dem_model_01_08_13_09.py` (bảng `docs/tong_ket_20261129/model/model.csv` đã commit) · `docs/tong_ket_20261129/bao_cao_cuoi/bu/mts_05_luot_goi_ai.py` (+ `mts_05_out.txt`). Quyết định đã dựa vào: QD-084 đóng băng đường dự đoán — KHÔNG đổi (lý do là không model nào hơn ngẫu nhiên, không phải số model). Chi tiết: sổ rút lại (kho riêng) RL-090.
+
 4. **Kiểm thẳng nguồn kết quả xổ** — `_v11212_kiem_nguon_xo.py`, **đăng ký trước** (ngưỡng, họ phép thử, phân loại viết trong tệp; commit `f819ed0`
    đẩy lên GitHub 11:44:18; chạy số thật 11:44:40). Trước khi đăng ký đã thử phương pháp trên **số giả lập** giữ đúng cấu trúc ngày-đài thật: 2 lần
    sạch ⇒ `KHONG_CO_QUY_LUAT_KHAI_THAC`; 1 lần cài hiệu ứng «lô rơi» giả ⇒ bắt đúng T3 ở cả 3 miền, không báo nhầm phép nào khác (RM-15).

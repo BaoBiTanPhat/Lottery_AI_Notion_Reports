@@ -1,0 +1,16 @@
+[
+ {
+  "id": "RL-090",
+  "ngay_rut": "2026-12-02",
+  "cho_goc": "docs/DUC_KET_HE_DU_DOAN_20261127.md (hàng «đội hình lớn» + hàng «thêm model/lane») · CHANGELOG.md § V11206 («27 model AI») · § V11212 («~56 lượt gọi/ngày … không phải rút lại») · kho công khai V11206 REPORT · V11208 evidence/DUC_KET_HE_DU_DOAN_20261127.md (×2) · V11212 REPORT. Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md",
+  "nguyen_van_cau_sai": "«đội hình lớn: 27 model AI, ~56 lượt gọi/ngày (01/08–13/09)» · «27 model AI, không model nào để lại giá trị đo được» · ««~56 lượt gọi/ngày» và «~12» của đúc kết cùng một thước (dòng thô: 56,25 · 11,98) — không phải rút lại»",
+  "dieu_dung": "27 model mọi nhóm = 19 AI (9 bỏ phiếu + 10 chỉ chạy bóng) + 4 ML gốc + 3 ML gộp + 1 lai; «~56/ngày» là dòng dự đoán còn lưu (56,2), lượt gọi thật ≥ 60,4/ngày (hợp dòng + trace, 44 ngày). Phép so «~56 vs ~12» cùng thước dòng vẫn đúng tỉ lệ.",
+  "phep_do_tai_lap": "docs/phien_20261202/fu482/dem_model_01_08_13_09.py (+ _out.txt) · docs/tong_ket_20261129/bao_cao_cuoi/bu/mts_05_luot_goi_ai.py (+ mts_05_out.txt)",
+  "quyet_dinh_da_dua_tren_so_sai": "QD-084 — không đổi (lý do là không model nào hơn ngẫu nhiên, không phải số model).",
+  "dau_hieu": [
+   "27 model AI",
+   "~56 lượt gọi/ngày"
+  ],
+  "bao_cao": "V11251_* REPORT mục 3"
+ }
+]
