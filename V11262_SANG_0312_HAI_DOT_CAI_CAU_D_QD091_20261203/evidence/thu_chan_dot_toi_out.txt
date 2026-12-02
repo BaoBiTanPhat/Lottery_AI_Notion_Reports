@@ -1,0 +1,62 @@
+T1 — _v11001_kiem_prompt (QD-037)
+  ✓ T1a mã MỚI ⇒ DAT  thoát 0
+  ✓ T1b thêm lại «⏳ GAN CAO» ⇒ TRUOT  thoát 1
+  ✓ T1c đổi tên hàm định dạng ⇒ TRUOT  thoát 1
+  ✓ T1d cổng MỚI trên mã CŨ ⇒ TRUOT (bắt ba khối ở tệp khác)  thoát 1 · 11 dòng bị bắt
+        !!   [feature_engineering.py:format_features_for_prompt] 🔴 OVERDUE (sắp về):
+        !!   [feature_engineering.py:format_features_for_prompt] 🟢 HOT BY GAP:
+        !!   [metrics_calculator.py:format_for_prompt] COLD
+        !!   [metrics_calculator.py:format_for_prompt] JUST_HIT
+        !!   [metrics_calculator.py:format_for_prompt] OVER_HOT
+        !!   [metrics_calculator.py:format_for_prompt] ⛔ SỐ NÊN TRÁNH (
+        !!   [statistical_analyzer.py:format_condensed_stats] HOT
+        !!   [statistical_analyzer.py:format_condensed_stats] | Gan=
+        !!   [statistical_analyzer.py:format_condensed_stats] ⏳ GAN CAO:
+        !!   [statistical_analyzer.py:format_condensed_stats] 🎯 TOP 5 GỢI Ý (Score/Zone/Trend/Gan):
+        !!   [statistical_analyzer.py:format_condensed_stats] 🔥 HOT:
+  ✓ T1e (đối chứng) cổng CŨ trên mã CŨ ⇒ DAT giả  thoát 0
+T2 — _v11195 vế 6d (QD-092)
+  ✓ T2a mã MỚI ⇒ đã gỡ (True)  
+  ✓ T2b mã CŨ ⇒ False  
+  ✓ T2c thêm lời gọi anti-trap vào build_context_pack ⇒ False  
+  ✓ T2d thêm «ANTI-TRAP» vào REASONING_RULEBOOK ⇒ False  
+  ✓ T2e chạy cả cổng QD-081 trên mã MỚI: vế 6d ✓  ✓ 6d  anti-trap ĐÃ GỠ khỏi prompt (QD-092 thay 6d) REASONING_RULEBOOK không còn «ANTI-TRAP · thoát 0
+        ✓ 6a  glm-5.1 đã rút khỏi đội AI MT (QD-087 thay 6a) MT roster = ['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b']
+        ✓ 6c  ghi đè V10640 MN vẫn bật             OVERRIDE_CONFIG['MN']['enabled'] = True
+        ✓ 6d  anti-trap ĐÃ GỠ khỏi prompt (QD-092 thay 6d) REASONING_RULEBOOK không còn «ANTI-TRAP» · build_context_pack không g
+        ✓ 6e  nhãn đo tiến mới qua cổng            tinh_giai_doan có mặt · cổng thoát 0
+        ✓ 6f  MT không áp 10.000, MN/MB vẫn áp     AP_NGUONG = {'MN': True, 'MT': False, 'MB': True}
+        ✓ 6g  chỗ còn lại đã chặn biên             đã vá True · cổng biên anchor thoát 0
+        ✓ [cong] QD081_V11195=DAT
+T3 — C25 (_v10900)
+================================================================================================
+  ⚠ KHÔNG ĐỌC ĐƯỢC CRONTAB TRÊN MÁY NÀY
+================================================================================================
+  Mọi cron của hệ nằm trên VPS. Chạy bộ tự kiểm ở máy local thì các phép
+  so-với-crontab (C4 · C5 · C6) KHÔNG ĐO ĐƯỢC — và sẽ bị bỏ qua, KHÔNG báo LỆCH.
+  V11221: C17 · C18 (lane Nghiệm Thu) cũng KHÔNG ĐO — phải đọc crontab mới biết lane còn chạy
+  hay đã dừng theo G4.
+  Muốn đo đủ thì chạy trên VPS:
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+
+  ✓ T3a gpt_analyzer MỚI ⇒ OK  OK · actual=0 · tổng 19 dòng · 19 check_id
+================================================================================================
+  ⚠ KHÔNG ĐỌC ĐƯỢC CRONTAB TRÊN MÁY NÀY
+================================================================================================
+  Mọi cron của hệ nằm trên VPS. Chạy bộ tự kiểm ở máy local thì các phép
+  so-với-crontab (C4 · C5 · C6) KHÔNG ĐO ĐƯỢC — và sẽ bị bỏ qua, KHÔNG báo LỆCH.
+  V11221: C17 · C18 (lane Nghiệm Thu) cũng KHÔNG ĐO — phải đọc crontab mới biết lane còn chạy
+  hay đã dừng theo G4.
+  Muốn đo đủ thì chạy trên VPS:
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+
+  ✓ T3b gpt_analyzer CŨ (còn khối cổng pha) ⇒ LECH  LECH · actual=2 · tổng 17 dòng · 17 check_id
+T4 — mã MỚI sạch dây chuyền luật trong build_context_pack · 14c
+  ✓ T4a hằng chuỗi build_context_pack sạch  còn: []
+  ✓ T4b build_context_pack không gọi hàm luật  gọi: []
+  ✓ T4c (đối chứng) mã CŨ bị bắt  ['MINED RULES', 'RULE TAILS', 'EVIDENCE TABLE', 'WEEKDAY SCAN', 'ANTI-TRAP', 'BỐI CẢNH SOI CẦU', 'PHASE-FIRST', 'CONVERGENCE TRAP', 'mined_rule', 'Rule match', 'rule match', 'gap agreement']
+  ✓ T4d REASONING_RULEBOOK sạch luật (trừ tiêu đề «Volatility Rules»)  còn: []
+  ✓ T4e REASONING_RULEBOOK đánh số liền 1–15  15 mục
+  ✓ T4f scheduler MỚI: 0 câu SQL «SET main_numbers» (cũ có ≥1)  mới 0 · cũ 1
+  ✓ T4g scheduler MỚI: dự phòng import lỗi = 'off' ×3, không còn 'soft', 'all'  
+THU_CHAN_DOT_TOI=DAT (19/19)

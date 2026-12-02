@@ -9929,6 +9929,8 @@ CREATE TABLE prediction_policies (
 - Full traceability: `[DIVERSITY-PASS]` tag in verdict_reason with original numbers
 - AI token models only — ML/ensemble untouched
 
+> ⚠ **RÚT LẠI — RL-081 (02/12/2026, V11244 · FU-482 N8; gắn tại bản này 03/12/2026 — FU-511 (a)):** «Does NOT swap numbers» (V10.4, 29/03) ĐÚNG lúc viết, nhưng ĐÃ BỊ THAY mà không báo: bản V10.5 (~22/04; mã vào git 07/05, commit `c83eb40`) thêm nhánh BT SWAP đổi số #1 của model bằng `UPDATE predictions` (nhãn `[DIVERSITY-V10.5-SWAP]`, `scheduler.py`) — đã chạy 124 lần 24/04 → 07/09, không có mục CHANGELOG nào; nhánh còn trong mã. Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/co_che_bt_swap_v105.md` §1 · `bt_swap_03_out.txt` (124 dòng SWAP) · `bt_swap_04_out.txt`. Quyết định đã dựa vào: bảng chấm model `model_daily_eval` (combo-super và cổng BT đọc) chấm số hệ đã đổi như số của model ở 110/110 lần ⇒ người dẫn đầu cả đời ghi sai: `gemini-2.5-pro` +1,74 (đúng +1,38) đứng trên `claude-opus-4-6` +1,21 (đúng +1,41). Chi tiết: sổ rút lại (kho riêng) RL-081.
+
 ### Dashboard Visibility (app.js)
 - Added `renderDiversityAlert()` function — 🔄 orange badge for diversity pass
 - Both `renderPrediction` and `renderPredictionFromDB` now show convergence + diversity alerts

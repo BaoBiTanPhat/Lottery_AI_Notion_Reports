@@ -1,0 +1,16 @@
+── KHO CÔNG KHAI (FU-511 (a)) ──
+  + V10882_OFFICIAL_NEW_LANE_20260730/REPORT_V10882.md:45 [khoi] R68 ⇒ chèn ở dòng 46 (cách câu gốc 1 dòng)
+  + V10882_OFFICIAL_NEW_LANE_20260730/REPORT_V10882.md:54 [khoi] R89 ⇒ chèn ở dòng 55 (cách câu gốc 1 dòng)
+    cổng _v11085 trên bản đã chèn: thoát 0 · ================================================================================================ | ✓ [cổng] PRJ_RETRACTION=SACH — không chỗ nào trích lại kết luận đã rút | ================================================================================================
+  + V10954_TONG_HOP_TINH_HINH_20260802/TONG_HOP_TINH_HINH.md:57 [khoi] R79 ⇒ chèn ở dòng 62 (cách câu gốc 5 dòng)
+  + V10954_TONG_HOP_TINH_HINH_20260802/TONG_HOP_TINH_HINH.md:93 [khoi] R79 ⇒ chèn ở dòng 94 (cách câu gốc 1 dòng)
+  + V10954_TONG_HOP_TINH_HINH_20260802/TONG_HOP_TINH_HINH.md:111 [khoi] R79 ⇒ chèn ở dòng 112 (cách câu gốc 1 dòng)
+  + V10954_TONG_HOP_TINH_HINH_20260802/TONG_HOP_TINH_HINH.md:119 [khoi] R53 ⇒ chèn ở dòng 120 (cách câu gốc 1 dòng)
+    cổng _v11085 trên bản đã chèn: thoát 0 · ================================================================================================ | ✓ [cổng] PRJ_RETRACTION=SACH — không chỗ nào trích lại kết luận đã rút | ================================================================================================
+  + V52_TO_CURRENT_FULL_CHAIN_20260506/07_GOVERNANCE_DOCS/CHANGELOG.md:9928 [khoi] R81 ⇒ chèn ở dòng 9931 (cách câu gốc 3 dòng)
+    cổng _v11085 trên bản đã chèn: thoát 0 · ================================================================================================ | ✓ [cổng] PRJ_RETRACTION=SACH — không chỗ nào trích lại kết luận đã rút | ================================================================================================
+  + V52_TO_CURRENT_FULL_CHAIN_20260506/02_BY_VERSION/V52/src_130_CHANGELOG.md:9928 [khoi] R81 ⇒ chèn ở dòng 9931 (cách câu gốc 3 dòng)
+    cổng _v11085 trên bản đã chèn: thoát 0 · ================================================================================================ | ✓ [cổng] PRJ_RETRACTION=SACH — không chỗ nào trích lại kết luận đã rút | ================================================================================================
+  sổ rút lại: 8 thay đổi
+GHI — 16 thay đổi
+FU511_RUT_LAI=XONG

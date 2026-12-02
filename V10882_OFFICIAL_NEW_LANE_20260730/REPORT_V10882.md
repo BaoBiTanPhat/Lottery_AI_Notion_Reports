@@ -44,6 +44,8 @@ Chuyện "cắt đài, đổi số" là do em trộn hai việc khác nhau vào 
 
 **Khác đúng một chỗ — cách đếm phiếu:**
 
+> ⚠ **RÚT LẠI — RL-068 (02/12/2026, V11221; gắn tại bản này 03/12/2026 — FU-511 (a)):** «Khác đúng một chỗ — cách đếm phiếu» (V10882, 30/07; cùng câu trên trang /nghiem-thu) — SAI. Phán quyết thật: chưa được phép kết luận (371 lượt chạy thật, 45 vs 39, p 0,586). Từ 14/09 luồng này dùng 8–11 model, official bỏ phiếu 7–11 model. Hai bên còn khác ở cổng phiếu theo miền (official có, bản mới không — 01/12 MT: phiếu Claude bị cổng loại nên official ra 60, bản mới ra 37). QD-084 (27/11) đóng băng đường dự đoán, QD-085 (29/11) đóng mục tiêu nâng tỉ lệ trúng. Đo lại: `docs/phien_20261202/v11221/hoi_nghiem_thu/ui/q_so_model.py` · `docs/phien_20261202/v11221/hoi_nghiem_thu/q_cong_phieu.py`. Quyết định đã dựa vào: không có quyết định nào thay official dựa trên các câu này. Chi tiết: sổ rút lại (kho riêng) RL-068.
+
 | | Cách đếm |
 |---|---|
 | official | `weighted_voting_wr` — cộng trọng số theo phong độ từng model |
@@ -52,6 +54,8 @@ Chuyện "cắt đài, đổi số" là do em trộn hai việc khác nhau vào 
 Một biến số mỗi lần. Có khác biệt thì biết chắc nó đến từ đâu.
 
 **Vì sao chọn de-herd:** đây là phương pháp duy nhất đã đo xong và sẵn sàng — hơn official +7,9pp trên 267 ngày (McNemar p≈0,0035, V10872) và thắng cả 15 phương án khác ở bake-off V10874. Lý do nó ăn: khi mười model cùng một họ đồng loạt chọn một số, đó là **một tiếng nói bị nhân lên mười**, không phải mười tiếng nói độc lập. Căn bậc hai bóp phần nhân lên đó lại.
+
+> ⚠ **RÚT LẠI — RL-089 (02/12/2026, V11250 · FU-482 N13; gắn tại bản này 03/12/2026 — FU-511 (a)):** «LANE CHỐNG BẦY ĐÀN THẮNG OFFICIAL +7.9pp TRÊN 267 NGÀY · McNemar p ≈ 0.0035» (V10872, 29/07) là phép so HỒI CỨU trên dữ liệu dựng bù (backfill tới 29/07, phần 05/07–28/07 dùng để chỉnh), chọn sau khi thấy dữ liệu — không phải đo tiến. ĐO TIẾN 29/07 → 29/11 (chỉ dòng tạo trước giờ xổ): MN 51,2% vs nền 43,0% (z +1,85) · MT 41,8% vs nền 35,4% (z +1,50) · MB 20,7% vs nền 23,8% (z −0,81, DƯỚI nền); tiền MN +24,1 tr · MT +26,7 tr · MB −36,0 tr ⇒ KHÔNG KHÁC NGẪU NHIÊN (MB đảo dấu; chọn trong họ 88 lane thì z +1,85 là nhiễu). Đo lại: `docs/tong_ket_20261129/lane_choi/lane_choi.md` hàng #11 «Bảng A» (bộ ghi s01 → s08) — không dùng bảng tự chấm `out_pp04.txt` [7]. Quyết định đã dựa vào: chọn de-herd cho «luồng thứ 5 — nghiệm thu 19/08» (V10882, chạy song song, KHÔNG thay official) · chữ trên trang /nghiem-thu · lane chạy bóng tới G4 (02/12); de-herd chưa từng vào đường chính thức (mã chính thức không gọi `_v10872_deherd_selector`). Chi tiết: sổ rút lại (kho riêng) RL-089.
 
 ---
 

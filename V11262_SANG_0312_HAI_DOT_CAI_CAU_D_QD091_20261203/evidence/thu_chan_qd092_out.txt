@@ -1,0 +1,5 @@
+  thử K1 bỏ NOTION-D-21: TRUOT (mong TRUOT) ✓
+  thử K2 câu cũ: TRUOT (mong TRUOT) ✓
+  thử K3 MB = ['MN', 'MT']: TRUOT (mong TRUOT) ✓
+  thử trạng thái thật: DAT (mong DAT) ✓
+THU_CHAN_QD092=DAT 4/4

@@ -52,6 +52,8 @@ duyệt ở V11259 (TOPK). Mọi sửa mã gộp vào MỘT lần khởi động
 | `_v10841_contract_check.py` (chưa cài) | assert M2 trượt giả chặn mọi phép sau | bỏ qua khi cờ thử nghiệm tắt | V11261 | thử chặn 4 ca ĐẠT |
 | bản giải thích câu chờ owner | rải ở 4 tài liệu | một bản 33 câu (kho riêng) | V11261 | gửi owner ~23:05 |
 
+> ⚠ **ĐÍNH CHÍNH (03/12/2026, V11262 — PRJ-RETRACTION-001):** bảng trên, hàng «bản giải thích câu chờ owner» (báo cáo này, công bố 02/12/2026) ghi «gửi owner ~23:05» — giờ ƯỚC SAI. Giờ gửi thật **22:34:56** (dấu thời gian lệnh gửi tệp trong bản chép phiên Claude Code); ảnh trước/sau FU-507 gửi thật **22:25:09** (sổ quyết định QD-090 từng ghi ước «~22:50», đã đính chính ở trường `ghi_chu_dinh_chinh`). Không quyết định nào dựa trên hai giờ ước này.
+
 ## 6. Cổng kiểm
 
 `CHAY_KHO_FU507=DAT` · `QD090_DAT` (thử chặn HEAD cũ: `QD090_LECH`) · `THU_CHAN_V10841=DAT` · `FU445_DEGRADED_BODY=DAT` · sổ quyết định 0 TRÔI · 4 bảng khoá: không

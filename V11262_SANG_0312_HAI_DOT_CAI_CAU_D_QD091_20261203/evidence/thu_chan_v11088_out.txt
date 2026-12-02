@@ -1,0 +1,23 @@
+================================================================================================
+  RM-15 — THỬ CHẶN CỔNG `PRJ-SELECTION-WINDOW-001`
+================================================================================================
+  ✓ ĐẠT  T1 trích MỘT cửa sổ + tuyên bố hiệu quả ⇒ CHẶN
+  ✓ ĐẠT  T2 nêu ĐỦ BỘ cửa sổ ⇒ CHO QUA
+  ✓ ĐẠT  T3 cố ý trích một cửa sổ + có từ khoá miễn trừ ⇒ CHO QUA
+  ✓ ĐẠT  T4 báo cáo sạch ⇒ CHO QUA
+  ✓ ĐẠT  T5 chỉ NHẮC TÊN thước, không tuyên bố hiệu quả ⇒ CHO QUA
+  ✓ ĐẠT  T6 nằm trong khối ``` ⇒ CHO QUA
+  ✓ ĐẠT  T7 sổ rỗng ⇒ cổng KHÔNG bắt gì (chứng minh đọc SỔ, không hardcode)
+  ✓ ĐẠT  T8 thêm thước MỚI vào sổ ⇒ bắt ngay, KHÔNG sửa mã
+  ✓ ĐẠT  T9 thư mục báo cáo MỚI được mở ra lấy .md (thấy 0 tệp)
+  ✓ ĐẠT  T10 báo cáo CŨ chỉ CHÈN ghi chú «RÚT LẠI — RL-» ⇒ miễn trừ hẹp, CHO QUA (FU-511 a)
+  ✓ ĐẠT  T10b cùng văn bản T10 mà quét CẢ tệp (mã trước FU-511) ⇒ CHẶN — chứng minh miễn trừ là thứ cho qua
+  ✓ ĐẠT  T11 chèn ghi chú KHÔNG mang dấu rút lại ⇒ quét cả tệp ⇒ CHẶN dòng cũ
+  ✓ ĐẠT  T12 chèn rút lại + SỬA một dòng cũ ⇒ quét cả tệp ⇒ CHẶN
+  ✓ ĐẠT  T13 đoạn chèn có dấu nhưng kèm tuyên bố MỘT cửa sổ xa dấu > 6 dòng ⇒ vẫn CHẶN dòng mới
+  ✓ ĐẠT  T14 tệp MỚI (chưa có trong HEAD) vi phạm ⇒ quét cả tệp ⇒ CHẶN
+================================================================================================
+  ✓ THU_CHAN_PRJ_WINDOW=DAT · 15/15 phép
+    T7+T8 chứng minh cổng đọc SỔ chứ không giữ danh sách trong mã.
+    T2..T6 canh chiều CHỐNG BÁO ĐỘNG GIẢ — bài học V11085 (20 chỗ báo nhầm).
+================================================================================================

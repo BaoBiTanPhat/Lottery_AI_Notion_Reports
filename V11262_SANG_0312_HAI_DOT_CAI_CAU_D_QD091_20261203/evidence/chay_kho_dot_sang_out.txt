@@ -1,0 +1,12 @@
+K1 AST main.py: 440 câu lệnh khác giống hệt HEAD: True · đổi đúng ['get_parallel_shadow_proof', 'get_runtime_monitoring_center', 'health_check'] · thêm đúng ['_FU257_CACHE', '_fu257_thanh_phan_do_that', '_fu257_tong_thanh_phan', '_qd090_lich_su_chuoi_truot'] ⇒ ĐẠT
+K2 2026-12-02: chuỗi {'MN': 7, 'MT': 0, 'MB': 2} · CŨ «bt_redline» → MỚI «none» «Ổn định» · khoá +2 True · lệch khác không · tự đổi không · 4 trường True · thông tin True ⇒ ĐẠT
+K2 2026-12-01: chuỗi {'MN': 6, 'MT': 1, 'MB': 1} · CŨ «bt_redline» → MỚI «incomplete_bundle» «Cần chú ý» · khoá +2 True · lệch khác không · tự đổi không · 4 trường True · thông tin True ⇒ ĐẠT
+K2 2026-11-27: chuỗi {'MN': 2, 'MT': 1, 'MB': 1} · CŨ «incomplete_bundle» → MỚI «incomplete_bundle» «Cần chú ý» · khoá +2 True · lệch khác không · tự đổi không · 4 trường True · thông tin True ⇒ ĐẠT
+K3 health: CŨ rerank 1 · bóng 11 · thành phần 24 ⇒ MỚI rerank 0 · bóng 0 (đăng ký 11) · thành phần 12 · Cohere ngày cuối 2026-07-09
+   khoá +2 True · trường khác lệch không · số mới khớp đo độc lập True (độc lập: {'cohere_max': '2026-07-09', 'bong_7': 0, 'expected': 12, 'dang_ky_bong': 11, 'active_meas': 23, 'runtime': 30, 'reg_non_active': 3})
+K3 parallel-shadow-proof: CŨ [26, 25, 1, 10, 15, 3, 28, 25] ⇒ MỚI [12, 23, 0, 0, 12, 3, 30, 23]
+   khoá giống True · trường khác lệch không · semantics khác ngoài model_count_note False · số mới khớp đo độc lập True
+   model_count_note MỚI: «runtime_model_count = 23 model đăng ký đo (12 output-eligible + SHADOW_AUTO đăng ký); model bóng còn sinh dòng 7 ngày: 0; rerank Cohere: không chạy (ngày cuối có dòng: 2026-07-09); registry_visible_model_count = 30 (gồm 3 tài sản REGISTERED không chạy) — FU-257, suy từ dữ liệu.»
+K2 route khung đầu: ĐẠT · K3 health + parallel-shadow-proof: ĐẠT
+K4 monitoring.html: node --check lỗi 0 · red-line ngoài chú thích 0 · fallback cũ 0 ⇒ ĐẠT
+CHAY_KHO_DOT_SANG=DAT

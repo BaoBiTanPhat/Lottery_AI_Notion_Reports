@@ -1,0 +1,32 @@
+[0] giờ VN 06:31 · 3 tệp · chế độ CÀI
+    PID lottery 2285171 · chạy từ Wed 2026-12-02 21:40:53 +07 · duyệt ảnh FU-507: «02/12 23:38:43 «1/ đồng ý thay đổi nha em»»
+    web/backend/main.py                              máy chủ 2ec081f02e149157 · HEAD 2ec081f02e149157 · mới f4b87ad646fd0df2 ✓
+    web/frontend/monitoring.html                     máy chủ f80109087fd91f92 · HEAD f80109087fd91f92 · mới 8901af4c3c215698 ✓
+    web/backend/_v10841_contract_check.py            máy chủ 33d5975cd8573677 · HEAD 33d5975cd8573677 · mới df09de0c5cc66a69 ✓
+    chụp «trước» (route thật, mã đang chạy): «bt_redline» «Báo động: BT LOSE streak MN(7d)» · việc «Owner decision: MN(7d) red-line — HOLD/ROLLBACK/RESET» · health rerank 1 · bóng 11
+    thử phép so bước 3 trên mã cũ (cũ đang nạp vs mới nạp thêm): {'mc_khoa': True, 'mc_khac': [], 'mc_bon': True, 'mc_tt': True, 'h_khoa': True, 'h_khac': [], 'ps_khoa': True, 'ps_khac': [], 'ps_sem': True, 'dat': True}
+    ✓ bước 0 đạt
+    4 bảng khoá TRƯỚC: predictions 17776 dòng sha be604ae5affef598 · final_bundles 835 dòng sha 68fb6eff26c08d50 · lottery_results 16001 dòng sha b101fc793b2ef821 · model_daily_eval 17615 dòng sha 03998f57aa8ab331
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    web/backend/main.py                              thoát 0 · f4b87ad646fd0df2
+    web/frontend/monitoring.html                     thoát 0 · 8901af4c3c215698
+    web/backend/_v10841_contract_check.py            thoát 0 · df09de0c5cc66a69
+    ✓ bước 1 đạt
+[2] restart MỘT lần dịch vụ `lottery` · so PID · journal (mong đúng 24 «Added job», 0 Traceback) · health · admin 401
+    restart lúc 2026-12-03 06:31:21 · active
+    PID 2285171 → 2332912 · Added job 24 (mong 24) · Traceback 0 · admin không đăng nhập ⇒ 401
+    ✓ bước 2 đạt
+[3] kiểm sau (CHỈ ĐỌC · route thật đang chạy vs hàm cũ nạp lại từ HEAD — CÙNG LÚC)
+    sha 3 tệp = bản mới: có · monitoring.html «thong_tin_chuoi_truot» 1 · dòng mã red-line / fallback cũ 0
+    khung đầu MỚI: «none» «Ổn định» · việc «Thả chạy bình thường»
+    dòng thông tin: «Thông tin, không phải báo động (QD-090): MN trượt bạch thủ 7 ngày liền. Từ 28/02/2026: MN 4 lần trượt ≥5 ngày liền (dài nhất 7) · MT 11 lần trượt ≥5 ngày liền (dài nhất 12) · MB 18 lần trượt ≥5 ngày liền (dài nhất 18).»
+    health MỚI: {'active_shadow_model_count': 0, 'registry_shadow_model_count': 11, 'active_rerank_measurement_model_count': 0, 'cohere_rerank_last_date': '2026-07-09', 'active_measured_component_count': 12}
+    so cùng lúc mới (đang chạy) vs cũ (HEAD): {'mc_khoa': True, 'mc_khac': [], 'mc_bon': True, 'mc_tt': True, 'h_khoa': True, 'h_khac': [], 'ps_khoa': True, 'ps_khac': [], 'ps_sem': True, 'dat': True}
+    _v10841 trên máy chủ: ĐẠT (bỏ qua M2 — thử nghiệm đã dừng)
+    _v10647: 14 phép · không OK: không
+    cổng sống QD-027 (_v10990): ĐẠT
+    ✓ bước 3 đạt
+[4] 4 bảng khoá SAU (dòng id ≤ mốc trước): predictions sha be604ae5affef598 = · tổng 17776 (+0) · final_bundles sha 68fb6eff26c08d50 = · tổng 835 (+0) · lottery_results sha b101fc793b2ef821 = · tổng 16001 (+0) · model_daily_eval sha 03998f57aa8ab331 = · tổng 17615 (+0)
+
+CAI_DOT_SANG=XONG
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*

@@ -1,0 +1,27 @@
+  index.html           bỏ menu Review + nút Xem nhanh · 58,421 → 58,295 ký tự
+  accuracy.html        bỏ menu Review + nút Xem nhanh · 49,021 → 48,912 ký tự
+  settings.html        bỏ menu Review + nút Xem nhanh · 125,934 → 125,807 ký tự
+  choi.html            bỏ menu Review · 67,795 → 67,732 ký tự
+  du-doan-test.html    bỏ menu Review · 234,196 → 234,133 ký tự
+  du-doan.html         bỏ menu Review · 92,788 → 92,725 ký tự
+  monitoring.html      bỏ menu Review · 622,163 → 622,100 ký tự
+  nghiem-thu.html      bỏ menu Review · 66,642 → 66,579 ký tự
+  pnl-tracker.html     bỏ menu Review · 96,237 → 96,174 ký tự
+  search.html          bỏ menu Review · 61,656 → 61,593 ký tự
+  v82-monitor.html     bỏ menu Review · 55,781 → 55,718 ký tự
+  main.py              /filter → trang báo 410 · /api/filter-2-so-cuoi → 410 · sha mới 09f8852dd1406f8a
+  _v87_master_board.py bỏ dòng review-dashboard khỏi bảng tra cứu trang
+    web\frontend\index.html              sha mới 10cb552d3a06d01c
+    web\frontend\accuracy.html           sha mới 2a5447b021524f0e
+    web\frontend\settings.html           sha mới 09895b458ce43bc6
+    web\frontend\choi.html               sha mới 71814e721927ee24
+    web\frontend\du-doan-test.html       sha mới fded69562f380856
+    web\frontend\du-doan.html            sha mới ffa9a2fde78b968f
+    web\frontend\monitoring.html         sha mới 7d49820f6daf6d12
+    web\frontend\nghiem-thu.html         sha mới 23f29447d6283579
+    web\frontend\pnl-tracker.html        sha mới bdee74d4bf64878a
+    web\frontend\search.html             sha mới 4345c91ff1f57437
+    web\frontend\v82-monitor.html        sha mới 4d925833d02259cc
+    web\backend\main.py                  sha mới 09f8852dd1406f8a
+    web\backend\_v87_master_board.py     sha mới 4dee24160c662123
+CHAY_KHO=DAT — chỉ --ghi khi owner đã duyệt ảnh FU-497 và main.py là bản tối

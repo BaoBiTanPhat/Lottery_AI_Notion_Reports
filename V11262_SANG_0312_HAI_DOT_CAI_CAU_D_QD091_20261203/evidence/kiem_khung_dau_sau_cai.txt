@@ -1,0 +1,3 @@
+=== KHUNG ĐẦU /monitoring SAU CÀI ĐỢT 1 — đọc lúc 2026-12-03 06:34:57 (giờ máy dev = giờ VN) ===
+HERO={"status_chinh": "Ổn định", "kieu_bao_dong": "none", "missing_output_models_by_region": {"MN": [], "MT": [], "MB": []}, "viec_can_lam_ngay": "Thả chạy bình thường", "thong_tin_chuoi_truot": "Thông tin, không phải báo động (QD-090): MN trượt bạch thủ 7 ngày liền. Từ 28/02/2026: MN 4 lần trượt ≥5 ngày liền (dài nhất 7) · MT 11 lần trượt ≥5 ngày liền (dài nhất 12) · MB 18 lần trượt ≥5 ngày liền (dài nhất 18)."}
+KQ_KHUNG_DAU: thieu_du_lieu_gia_combo_no_token=KHONG · doc_duoc=CO · bt_redline=KHONG · co_thong_tin_chuoi_truot=CO

@@ -1,0 +1,22 @@
+[0] giờ VN 06:35 · 2 tệp · chế độ CÀI
+    PID lottery 2332912 · chạy từ Thu 2026-12-03 06:31:22 +07
+    web/backend/model_registry.py                máy chủ 966124fa1915093e · HEAD 966124fa1915093e · mới 4d421b4dedbfe949 ✓
+    web/backend/_v10759_money_board.py           máy chủ d1f3d18bb1bfa3d4 · HEAD d1f3d18bb1bfa3d4 · mới d2d6b52b2f68ae5a ✓
+    «trước»: per-miền [10, 10, 10] · roster ['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'] · toàn hệ 12 · EXPECTED 12 · health 12
+    ✓ bước 0 đạt
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    web/backend/model_registry.py                thoát 0 · 4d421b4dedbfe949
+    web/backend/_v10759_money_board.py           thoát 0 · d2d6b52b2f68ae5a
+    ✓ bước 1 đạt
+[2] restart MỘT lần `lottery` · so PID · journal (24 «Added job», 0 Traceback) · health · admin 401
+    restart lúc 2026-12-03 06:35:26 · active
+    PID 2332912 → 2334596 · Added job 24 · Traceback 0 · admin ⇒ 401
+    ✓ bước 2 đạt
+[3] kiểm sau (CHỈ ĐỌC · registry ĐANG CHẠY)
+    {'sha': True, 'per_mien': True, 'roster': True, 'toan_he': True, 'expected': True, 'canon': True, 'health': True} · toàn hệ 12 → 10 · EXPECTED 12 → 10 · health 12 → 10
+    _v10647: 14 phép · không OK: không · QD-027 ĐẠT
+    ✓ bước 3 đạt
+[4] 4 bảng khoá: predictions = (+0) · final_bundles = (+0) · lottery_results = (+0) · model_daily_eval = (+0)
+
+CAI_DOT_2=XONG
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*

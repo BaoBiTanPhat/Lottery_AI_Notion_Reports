@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-02 22:46:15 (giờ VN) · **536 thư mục báo cáo**
+**Sinh lúc:** 2026-12-03 06:53:09 (giờ VN) · **537 thư mục báo cáo**
 
-**Mới nhất: `V11261`** — QD090 KIEM TOAN HE TOI · 2026-12-02
+**Mới nhất: `V11262`** — SANG 0312 HAI DOT CAI CAU D QD091 · 2026-12-03
 
-- [REPORT_V11261.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11261_QD090_KIEM_TOAN_HE_TOI_20261202/REPORT_V11261.md)
-- [CONVERSATION_CONTEXT_V11261_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11261_QD090_KIEM_TOAN_HE_TOI_20261202/CONVERSATION_CONTEXT_V11261_20261202.md)
+- [REPORT_V11262.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11262_SANG_0312_HAI_DOT_CAI_CAU_D_QD091_20261203/REPORT_V11262.md)
+- [CONVERSATION_CONTEXT_V11262_20261203.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11262_SANG_0312_HAI_DOT_CAI_CAU_D_QD091_20261203/CONVERSATION_CONTEXT_V11262_20261203.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11262` | 2026-12-03 | SANG 0312 HAI DOT CAI CAU D QD091 | [REPORT_V11262.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11262_SANG_0312_HAI_DOT_CAI_CAU_D_QD091_20261203/REPORT_V11262.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11262_SANG_0312_HAI_DOT_CAI_CAU_D_QD091_20261203/CONVERSATION_CONTEXT_V11262_20261203.md) | ✓ |
 | `V11261` | 2026-12-02 | QD090 KIEM TOAN HE TOI | [REPORT_V11261.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11261_QD090_KIEM_TOAN_HE_TOI_20261202/REPORT_V11261.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11261_QD090_KIEM_TOAN_HE_TOI_20261202/CONVERSATION_CONTEXT_V11261_20261202.md) | ✓ |
 | `V11260` | 2026-12-02 | F15 GIU RIENG TRACE DUY NHAT | [REPORT_V11260.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11260_F15_GIU_RIENG_TRACE_DUY_NHAT_20261202/REPORT_V11260.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11260_F15_GIU_RIENG_TRACE_DUY_NHAT_20261202/CONVERSATION_CONTEXT_V11260_20261202.md) | ✓ |
 | `V11259` | 2026-12-02 | FU513 MONITORING BAO DUNG DA CAI | [REPORT_V11259.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11259_FU513_MONITORING_BAO_DUNG_DA_CAI_20261202/REPORT_V11259.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11259_FU513_MONITORING_BAO_DUNG_DA_CAI_20261202/CONVERSATION_CONTEXT_V11259_20261202.md) | ✓ |

@@ -60,6 +60,8 @@ Gọn nhất:
 | 4 | Huấn luyện ML chết 7 chủ nhật | 01/08 khuya | 17/05→12/07: lỗi `I/O operation on closed file`, 12/12 model chết trong 1 giây | **Đã sửa từ 15/07** (chạy tiến trình riêng). 19/07 và 26/07 OK | V10800 (sửa cũ) · V10952 (đào ra) |
 | 5 | Bảng huấn luyện ngừng ghi chất lượng từ 19/07 | 01/08 khuya | Từ 19/07: 0/12 dòng có AUC; trước đó 9/12. Mọi dòng vẫn ghi “OK” | **Đã sửa 01–02/08**. Lượt thật 02/08: 12/12 có AUC | V10952 · V10953 |
 
+> ⚠ **RÚT LẠI — RL-079 (02/12/2026, V11244 · FU-482 N1; gắn tại bản này 03/12/2026 — FU-511 (a)):** «vốn 579,2 / thu 445,9 / lỗ −133,3 tr (−23% vốn)» của V10945 (01/08) — và các số 7 / 30 ngày cùng cách tính — ĐẾM SAI: đếm theo ĐÀI trúng, trong khi lô trả THEO NHÁY (RL-053), quên 7 lần số về 2 nháy cùng đài (34,3 tr). Đếm đúng theo nháy trên cùng bundle, 50 điểm/đài: 7 ngày −8,10 tr · 30 ngày −31,85 tr · 90 ngày (03/05 → 01/08) **−98,95 tr** trên vòng quay 579,15 tr (= −17,1% vòng quay); ngẫu nhiên kỳ vọng −11,58 ± 52,5 tr, z −1,67 ⇒ không phân biệt được với đánh ngẫu nhiên. Đây là phép đo trên bundle, không phải sổ cược thật. Đo lại: `docs/tong_ket_20261129/pb_lane_tien/out/p03_tinh.txt` [5] · `tien/out/t06_tien.txt` [B] · `tien/out/t06c_nhay_kep.txt`. Quyết định đã dựa vào: QD-013 dừng tiền thật (01/08) — VẪN ĐỨNG (căn cứ chính là 15/15 tổ hợp không khác ngẫu nhiên, không phải độ lớn khoản lỗ). Chi tiết: sổ rút lại (kho riêng) RL-079.
+
 ### Nghiêm trọng — lỗi kỹ thuật làm chọn sai model / sai số
 
 | # | Vấn đề | Phát hiện | Bằng chứng | Đã sửa? | Version |
@@ -92,6 +94,8 @@ Gọn nhất:
 
 **Cuối tháng 7 – 01/08.** Hệ tiếp tục tỉa model, đổi bộ lọc, sửa prompt. Đo lại 90 ngày thì **không miền nào hơn đánh bừa có ý nghĩa**. Ngày đẹp 01/08 (+1,2 triệu) không cứu được bức tranh dài: lỗ 133 triệu / 90 ngày.
 
+> ⚠ **RÚT LẠI — RL-079 (02/12/2026, V11244 · FU-482 N1; gắn tại bản này 03/12/2026 — FU-511 (a)):** «vốn 579,2 / thu 445,9 / lỗ −133,3 tr (−23% vốn)» của V10945 (01/08) — và các số 7 / 30 ngày cùng cách tính — ĐẾM SAI: đếm theo ĐÀI trúng, trong khi lô trả THEO NHÁY (RL-053), quên 7 lần số về 2 nháy cùng đài (34,3 tr). Đếm đúng theo nháy trên cùng bundle, 50 điểm/đài: 7 ngày −8,10 tr · 30 ngày −31,85 tr · 90 ngày (03/05 → 01/08) **−98,95 tr** trên vòng quay 579,15 tr (= −17,1% vòng quay); ngẫu nhiên kỳ vọng −11,58 ± 52,5 tr, z −1,67 ⇒ không phân biệt được với đánh ngẫu nhiên. Đây là phép đo trên bundle, không phải sổ cược thật. Đo lại: `docs/tong_ket_20261129/pb_lane_tien/out/p03_tinh.txt` [5] · `tien/out/t06_tien.txt` [B] · `tien/out/t06c_nhay_kep.txt`. Quyết định đã dựa vào: QD-013 dừng tiền thật (01/08) — VẪN ĐỨNG (căn cứ chính là 15/15 tổ hợp không khác ngẫu nhiên, không phải độ lớn khoản lỗ). Chi tiết: sổ rút lại (kho riêng) RL-079.
+
 **Điểm mấu chốt (01–02/08).** Đo lại AUC trên model hiện tại: miền Trung vẫn 0,52–0,55 ở cả bốn họ (random-forest, xgboost, meta-learning, lstm). Miền Bắc đúng bằng ngẫu nhiên. Nghĩa là:
 
 > Tín hiệu ở tầng model **còn**. Phần mất nằm ở khâu biến tín hiệu thành số công bố (bộ lọc, trọng số, lớp ghi đè, cách gộp phiếu…).
@@ -110,6 +114,8 @@ Số liệu từ báo cáo V10945 (01/08), đếm theo **đài trúng** (anh đ�
 | 30 ngày | 198,5 triệu | 147,0 triệu | **−51,5 triệu** |
 | 90 ngày | 579,2 triệu | 445,9 triệu | **−133,3 triệu (−23% vốn)** |
 
+> ⚠ **RÚT LẠI — RL-079 (02/12/2026, V11244 · FU-482 N1; gắn tại bản này 03/12/2026 — FU-511 (a)):** «vốn 579,2 / thu 445,9 / lỗ −133,3 tr (−23% vốn)» của V10945 (01/08) — và các số 7 / 30 ngày cùng cách tính — ĐẾM SAI: đếm theo ĐÀI trúng, trong khi lô trả THEO NHÁY (RL-053), quên 7 lần số về 2 nháy cùng đài (34,3 tr). Đếm đúng theo nháy trên cùng bundle, 50 điểm/đài: 7 ngày −8,10 tr · 30 ngày −31,85 tr · 90 ngày (03/05 → 01/08) **−98,95 tr** trên vòng quay 579,15 tr (= −17,1% vòng quay); ngẫu nhiên kỳ vọng −11,58 ± 52,5 tr, z −1,67 ⇒ không phân biệt được với đánh ngẫu nhiên. Đây là phép đo trên bundle, không phải sổ cược thật. Đo lại: `docs/tong_ket_20261129/pb_lane_tien/out/p03_tinh.txt` [5] · `tien/out/t06_tien.txt` [B] · `tien/out/t06c_nhay_kep.txt`. Quyết định đã dựa vào: QD-013 dừng tiền thật (01/08) — VẪN ĐỨNG (căn cứ chính là 15/15 tổ hợp không khác ngẫu nhiên, không phải độ lớn khoản lỗ). Chi tiết: sổ rút lại (kho riêng) RL-079.
+
 ### Vì sao ngay cả đánh bừa cũng lỗ?
 
 Luật trả thưởng hiện dùng:
@@ -117,6 +123,8 @@ Luật trả thưởng hiện dùng:
 - MB: bỏ 27.000 → **cần 27,55%**. Đánh bừa khoảng **23,8%**.
 
 Phần thiệt đã cài sẵn khoảng **10%** ở MN/MT và **14%** ở MB. Hệ phải hơn ngẫu nhiên ít nhất khoảng **1,9 điểm phần trăm** ở MN/MT chỉ để hòa — chưa nói lãi.
+
+> ⚠ **RÚT LẠI — RL-053 (27/11/2026, V11207; gắn tại bản này 03/12/2026 — FU-511 (a)):** SAI — lô trả THEO NHÁY; kỳ vọng nháy của một số = số giải/100 ⇒ thu 17.640đ / giá 18.000đ (MN/MT) · 26.460đ / 27.000đ (MB) ⇒ thiệt cài sẵn **2,0%** ở cả ba miền (`_v11207_thiet_cai_san.py`). So «≥1 nháy» (16,5% · 23,8%) với 18/98 là so hai đại lượng khác nhau. Kết luận «không hơn đánh bừa» GIỮ NGUYÊN.
 
 ### Cổng lợi thế lúc này (máy chạy thật 02/08 ~15:57)
 
