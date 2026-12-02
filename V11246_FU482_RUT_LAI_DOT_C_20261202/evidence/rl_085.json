@@ -1,0 +1,18 @@
+[
+ {
+  "id": "RL-085",
+  "ngay_rut": "2026-12-02",
+  "cho_goc": "docs/FOLLOW_UP_TRACKER.md «BẢNG n-CẦN CHUẨN» (+ dòng «n-cần đã tính» FU-396) · docs/CURRENT_TRUTH_SSOT.md (§ V11057) · CHANGELOG.md § V11057 («n cần») · § V11058 (hàng A3) · docs/DUYET_GOP_2208.md (bảng 10/8/5 điểm + câu chờ 29 / 115 ngày) · OWNER_DECISION_LEDGER.json QD-057 vi_sao (ghi chú nối vào ghi_chu) · kho công khai V11057 (REPORT ×4 · CONTEXT) · V11058 REPORT · V11153 CONTEXT — CHƯA sửa (chờ owner ký — câu chữ luật): câu ví dụ RM-21 ở CLAUDE.md · AGENTS.md · GEMINI.md · .cursorrules · .Antigravityrules.md · .AGENT.md; KHÔNG sửa tiêu đề bảng (QD-058 khoá chuỗi). Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md",
+  "nguyen_van_cau_sai": "«| **+5pp** | 345 | **115 ngày** | **3,8 tháng** |» · «+5pp → 115 ngày (3,8 tháng)» · «Muốn chứng minh +5pp cần **3,8 tháng**» · «thực tế là **3,8 tháng**» (RM-21)",
+  "dieu_dung": "Bảng 86/29 · 135/45 · 345/115 · 958/319 chỉ đủ sức mạnh 50%. Chuẩn cổng _v11208 (α 0,05 hai phía · 80%), gộp 3 miền, nền 34,01%: +10pp 61 ngày · +8pp 95 · +5pp 240 ngày (718 miền-ngày, 7,9 tháng) · +3pp 660; từng miền +5 điểm: MN 775 · MT 729 · MB ≈ 590 ngày.",
+  "phep_do_tai_lap": "docs/tong_ket_20261129/bao_cao_cuoi/bu/n_can_suc_manh_50_tinh.py (+ n_can_suc_manh_50_out.txt [1] [2] [7])",
+  "quyet_dinh_da_dua_tren_so_sai": "Mọi hạn đo đặt theo bảng (vd FU-400 «còn ~94 ngày», đóng 26/11 ở z −1,80 với sức mạnh 52%) — từ 27/11 cổng _v11208 tự tính n theo chuẩn 80% (PRJ-EXPERIMENT-GATE-001); QD-057 không đổi.",
+  "dau_hieu": [
+   "+5pp → 115 ngày",
+   "+5pp→115 ngày",
+   "115 ngày (3,8 tháng)",
+   "115 ngày = 3,8 tháng"
+  ],
+  "bao_cao": "V11246_* REPORT mục 3"
+ }
+]

@@ -20,6 +20,8 @@ tiến nâng cao chính xác dự đoán nha em đừng đi lùi nữa»*.
 | **B1** | **đo tiến ANTI-TRAP** đủ §52 | bảng 336 dòng · API · panel · cron 21:45 · cổng 6/6 |
 | **B4** | đo nhánh **CHỐT GẤP** | **+0,40 chạy ở 69/90 miền-ngày = 76,7%** |
 
+> ⚠ **RÚT LẠI — RL-085 (02/12/2026, V11246 · FU-482 N2):** «+5pp → 115 ngày (3,8 tháng)» và cả «BẢNG n-CẦN CHUẨN» (+10pp 29 ngày · +8pp 45 · +5pp 115 · +3pp 319) chỉ đủ SỨC MẠNH 50% — một nửa số lần hiệu ứng có thật vẫn sẽ không thấy. Chuẩn cổng `_v11208` (α 0,05 hai phía · sức mạnh 80%), gộp 3 miền, nền 34,01%: +10pp → 61 ngày · +8pp → 95 · **+5pp → 240 ngày** (718 miền-ngày, 7,9 tháng) · +3pp → 660; từng miền, +5 điểm: MN 775 · MT 729 · MB ≈ 590 ngày. Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/n_can_suc_manh_50_tinh.py` (+ `_out.txt` [1] [2] [7]). Quyết định đã dựa vào: mọi hạn đo đặt theo bảng này (vd FU-400 hẹn «còn ~94 ngày», đóng 26/11 ở z −1,80 với sức mạnh chỉ 52%) — từ 27/11 cổng `_v11208` (PRJ-EXPERIMENT-GATE-001) tự tính n theo chuẩn 80%. Tiêu đề bảng giữ nguyên (QD-058 khoá chuỗi); câu ví dụ RM-21 ở 6 tệp luật chờ owner ký. Chi tiết: sổ rút lại (kho riêng) RL-085.
+
 **Và một tín hiệu dương bị chính agent rút lại.** B4 ban đầu cho `+11,5pp · z=+1,77` — con số
 **dương đầu tiên** sau nhiều phiên. Kiểm ra: **cả 105 luật được đào lúc `2026-08-10 00:30`**, nên
 mọi ngày em chấm ngược đều **nằm TRONG cửa sổ đào luật**. Đó là **khớp trong mẫu**, không phải

@@ -104,6 +104,8 @@ loại trừ mọi lợi thế trên +4,5pp.**
 
 Kèm số cần cho kế hoạch: muốn **chứng minh** +5pp phải chạy **115 ngày = 3,8 tháng**. Cho +3pp: **10,5 tháng**.
 
+> ⚠ **RÚT LẠI — RL-085 (02/12/2026, V11246 · FU-482 N2):** «+5pp → 115 ngày (3,8 tháng)» và cả «BẢNG n-CẦN CHUẨN» (+10pp 29 ngày · +8pp 45 · +5pp 115 · +3pp 319) chỉ đủ SỨC MẠNH 50% — một nửa số lần hiệu ứng có thật vẫn sẽ không thấy. Chuẩn cổng `_v11208` (α 0,05 hai phía · sức mạnh 80%), gộp 3 miền, nền 34,01%: +10pp → 61 ngày · +8pp → 95 · **+5pp → 240 ngày** (718 miền-ngày, 7,9 tháng) · +3pp → 660; từng miền, +5 điểm: MN 775 · MT 729 · MB ≈ 590 ngày. Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/n_can_suc_manh_50_tinh.py` (+ `_out.txt` [1] [2] [7]). Quyết định đã dựa vào: mọi hạn đo đặt theo bảng này (vd FU-400 hẹn «còn ~94 ngày», đóng 26/11 ở z −1,80 với sức mạnh chỉ 52%) — từ 27/11 cổng `_v11208` (PRJ-EXPERIMENT-GATE-001) tự tính n theo chuẩn 80%. Tiêu đề bảng giữ nguyên (QD-058 khoá chuỗi); câu ví dụ RM-21 ở 6 tệp luật chờ owner ký. Chi tiết: sổ rút lại (kho riêng) RL-085.
+
 *(Bản nháp đầu ghi 11 tháng vì dùng nhầm `VIF=2,92` của thước khác — nặng hơn **3 lần** thực
 tế. Bắt được lúc buộc mình viết script tái lập theo RM-11. «11 tháng» đọc thành *vô vọng*,
 «3,8 tháng» đọc thành *làm được trong quý này* — lỗi đổi kết luận.)*

@@ -156,6 +156,8 @@ Nên dùng **VIF = 1** (bảo thủ vừa đủ). Kết quả trên **toàn bộ
 
 **Số cần biết để lập kế hoạch:**
 
+> ⚠ **RÚT LẠI — RL-085 (02/12/2026, V11246 · FU-482 N2):** «+5pp → 115 ngày (3,8 tháng)» và cả «BẢNG n-CẦN CHUẨN» (+10pp 29 ngày · +8pp 45 · +5pp 115 · +3pp 319) chỉ đủ SỨC MẠNH 50% — một nửa số lần hiệu ứng có thật vẫn sẽ không thấy. Chuẩn cổng `_v11208` (α 0,05 hai phía · sức mạnh 80%), gộp 3 miền, nền 34,01%: +10pp → 61 ngày · +8pp → 95 · **+5pp → 240 ngày** (718 miền-ngày, 7,9 tháng) · +3pp → 660; từng miền, +5 điểm: MN 775 · MT 729 · MB ≈ 590 ngày. Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/n_can_suc_manh_50_tinh.py` (+ `_out.txt` [1] [2] [7]). Quyết định đã dựa vào: mọi hạn đo đặt theo bảng này (vd FU-400 hẹn «còn ~94 ngày», đóng 26/11 ở z −1,80 với sức mạnh chỉ 52%) — từ 27/11 cổng `_v11208` (PRJ-EXPERIMENT-GATE-001) tự tính n theo chuẩn 80%. Tiêu đề bảng giữ nguyên (QD-058 khoá chuỗi); câu ví dụ RM-21 ở 6 tệp luật chờ owner ký. Chi tiết: sổ rút lại (kho riêng) RL-085.
+
 | muốn chứng minh lợi thế | cần |
 |---|---|
 | +10pp | **29 ngày** (0,9 tháng) |
@@ -198,6 +200,8 @@ Nguyên tắc chi phối mọi đề xuất dưới đây: **không đề xuất
 | **B4** | **Đo `MINED_RULES` nhánh CHỐT GẤP** (`soft: 0.40`) — chưa loại trừ được | boost thật vs 0 | 30 ngày |
 
 **Vì sao tất cả đều là đo, không phải bật:** vì mục 3.7 nói rõ — **muốn thấy +5pp phải chạy 3,8 tháng**. Bật một thứ rồi «thấy tốt sau 2 tuần» là **đúng cái đã rữa sáu lần**.
+
+> ⚠ **RÚT LẠI — RL-085 (02/12/2026, V11246 · FU-482 N2):** «+5pp → 115 ngày (3,8 tháng)» và cả «BẢNG n-CẦN CHUẨN» (+10pp 29 ngày · +8pp 45 · +5pp 115 · +3pp 319) chỉ đủ SỨC MẠNH 50% — một nửa số lần hiệu ứng có thật vẫn sẽ không thấy. Chuẩn cổng `_v11208` (α 0,05 hai phía · sức mạnh 80%), gộp 3 miền, nền 34,01%: +10pp → 61 ngày · +8pp → 95 · **+5pp → 240 ngày** (718 miền-ngày, 7,9 tháng) · +3pp → 660; từng miền, +5 điểm: MN 775 · MT 729 · MB ≈ 590 ngày. Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/n_can_suc_manh_50_tinh.py` (+ `_out.txt` [1] [2] [7]). Quyết định đã dựa vào: mọi hạn đo đặt theo bảng này (vd FU-400 hẹn «còn ~94 ngày», đóng 26/11 ở z −1,80 với sức mạnh chỉ 52%) — từ 27/11 cổng `_v11208` (PRJ-EXPERIMENT-GATE-001) tự tính n theo chuẩn 80%. Tiêu đề bảng giữ nguyên (QD-058 khoá chuỗi); câu ví dụ RM-21 ở 6 tệp luật chờ owner ký. Chi tiết: sổ rút lại (kho riêng) RL-085.
 
 ### 4.3 · PLAN 21/08 — chờ owner ký, đã có `FU-395`
 
@@ -326,6 +330,8 @@ Bản nháp báo cáo ghi *«muốn chứng minh +5pp phải chạy 11 tháng»*
 chính mục 3.7 vừa chứng minh `VIF` của thước này là **0,889**. Khi viết script tái lập
 (`_v11057_do_thuoc_chinh.py`, RM-11) thì con số ra **115 ngày = 3,8 tháng** — **nhẹ hơn 3 lần**.
 
+> ⚠ **RÚT LẠI — RL-085 (02/12/2026, V11246 · FU-482 N2):** «+5pp → 115 ngày (3,8 tháng)» và cả «BẢNG n-CẦN CHUẨN» (+10pp 29 ngày · +8pp 45 · +5pp 115 · +3pp 319) chỉ đủ SỨC MẠNH 50% — một nửa số lần hiệu ứng có thật vẫn sẽ không thấy. Chuẩn cổng `_v11208` (α 0,05 hai phía · sức mạnh 80%), gộp 3 miền, nền 34,01%: +10pp → 61 ngày · +8pp → 95 · **+5pp → 240 ngày** (718 miền-ngày, 7,9 tháng) · +3pp → 660; từng miền, +5 điểm: MN 775 · MT 729 · MB ≈ 590 ngày. Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/n_can_suc_manh_50_tinh.py` (+ `_out.txt` [1] [2] [7]). Quyết định đã dựa vào: mọi hạn đo đặt theo bảng này (vd FU-400 hẹn «còn ~94 ngày», đóng 26/11 ở z −1,80 với sức mạnh chỉ 52%) — từ 27/11 cổng `_v11208` (PRJ-EXPERIMENT-GATE-001) tự tính n theo chuẩn 80%. Tiêu đề bảng giữ nguyên (QD-058 khoá chuỗi); câu ví dụ RM-21 ở 6 tệp luật chờ owner ký. Chi tiết: sổ rút lại (kho riêng) RL-085.
+
 **Đây là lỗi đổi kết luận:** «11 tháng» đọc thành *vô vọng*, «3,8 tháng» đọc thành *làm được
 trong quý này*. Nếu không viết script tái lập thì con số sai đã đi vào sổ.
 
@@ -364,5 +370,7 @@ git revert <sha V11057>
 **Đã dùng 1 mã FU mới (`FU-396`).**
 
 ---
+
+> ⚠ **RÚT LẠI — RL-085 (02/12/2026, V11246 · FU-482 N2):** «+5pp → 115 ngày (3,8 tháng)» và cả «BẢNG n-CẦN CHUẨN» (+10pp 29 ngày · +8pp 45 · +5pp 115 · +3pp 319) chỉ đủ SỨC MẠNH 50% — một nửa số lần hiệu ứng có thật vẫn sẽ không thấy. Chuẩn cổng `_v11208` (α 0,05 hai phía · sức mạnh 80%), gộp 3 miền, nền 34,01%: +10pp → 61 ngày · +8pp → 95 · **+5pp → 240 ngày** (718 miền-ngày, 7,9 tháng) · +3pp → 660; từng miền, +5 điểm: MN 775 · MT 729 · MB ≈ 590 ngày. Đo lại: `docs/tong_ket_20261129/bao_cao_cuoi/bu/n_can_suc_manh_50_tinh.py` (+ `_out.txt` [1] [2] [7]). Quyết định đã dựa vào: mọi hạn đo đặt theo bảng này (vd FU-400 hẹn «còn ~94 ngày», đóng 26/11 ở z −1,80 với sức mạnh chỉ 52%) — từ 27/11 cổng `_v11208` (PRJ-EXPERIMENT-GATE-001) tự tính n theo chuẩn 80%. Tiêu đề bảng giữ nguyên (QD-058 khoá chuỗi); câu ví dụ RM-21 ở 6 tệp luật chờ owner ký. Chi tiết: sổ rút lại (kho riêng) RL-085.
 
 TanPhatAI cần làm: ① ghi `QD-057` (owner 10/08 tối — lệnh kiểm toàn lực + đề xuất an toàn) và `FU-396 · DO1108`; ② **đính chính `REPORT_V11055 §3.4`** — `_apply_hot_cold_post_filter` ở tầng **output từng model**, không phải tầng ráp bundle (đã ghi TRƯỚC/SAU ở mục 7.1); ③ ghi vào sổ RM-18 rằng **`VIF` phải đo theo TỪNG THƯỚC** — `2,92` đúng cho thước 16-model-một-ngày, thước bạch thủ có VIF thực nghiệm **0,889**; ④ ghi con số **n-cần** (3,8 tháng cho +5pp) vào FU-284 · DEHERD_V1 · FU-394 để không ai đọc sớm; ⑤ theo dõi **FU-360 sáng 11/08** và nhớ **chỉ MT/MB chạy dưới cổng hôm nay** — ghi đúng tầng khi đóng.
