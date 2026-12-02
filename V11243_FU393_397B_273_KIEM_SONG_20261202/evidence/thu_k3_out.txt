@@ -1,0 +1,4 @@
+  ✓ LỆCH 3 · chỉ-VPS 0 ⇒ ⓘ K3 của QD-047 là «drift = 0». Hiện LỆCH 3 ⇒ K3 **CHƯA ĐẠT**;       cổng này chỉ chặn nó XẤU ĐI, không tuyên 
+  ✓ LỆCH 0 · chỉ-VPS 2 ⇒ ⓘ K3 của QD-047 («drift = 0»): mã chung KHÔNG lệch (0), nhưng còn 2 tệp CHỈ CÓ TRÊN VPS (không trong git) ⇒ K3
+  ✓ LỆCH 0 · chỉ-VPS 0 ⇒ ⓘ K3 của QD-047 («drift = 0»): **ĐẠT** — 0 tệp lệch, 0 tệp chỉ có trên VPS.
+THU_K3_V11243=DAT
