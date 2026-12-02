@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 15:53:32 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 17:14:51 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -35,7 +35,6 @@
 | `FU-390` | `TD0912` | rà theo NHÃN — owner ký Q4c 13:58: CẤM đóng hàng loạt — GIỮ — chờ owne | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-399` | `UI0912-2` | Việc UI owner nêu 09/08 — RƠI MẤT HẲN, không có mục theo dõi nào — GIỮ | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-401` | `KS0912-4` | C25 canh NHẦM LANE — trace PB-18.0 gần như chỉ có ở SHADOW — GIỮ — age | **09/12** | `DEFER` |
-| `FU-402` | `SC0912-5` | MT CHỐT CÁCH HẠN 1 PHÚT — bộ lấy mẫu khoá DB TẠM DỪNG (đủ mẫu) — GIỮ — | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-461` | `HT0912-1` | Gỡ câu dạy anti-trap ở lần đổi prompt kế tiếp, có đo đối chứng — GIỮ — | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-497` | `UI0912-3` | /review (/filter): «Tỷ lệ trúng 76,6%» — GIỮ — chờ owner (rà mục không | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-509` | `QD0912-1` | Owner xác nhận bảng rà 26 quyết định tới hạn (A đóng | **09/12** | `OWNER_DECISION_NEEDED` |
@@ -94,7 +93,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11251` — FU482 RUT LAI DOT F (2026-12-02)
+**Báo cáo mới nhất:** `V11252` — FU402 MT CHOT SAT HAN DONG (2026-12-02)
 
 ---
 
