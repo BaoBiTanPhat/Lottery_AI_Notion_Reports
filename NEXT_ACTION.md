@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 11:48:29 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 11:52:54 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -23,8 +23,8 @@
 | `FU-273` | `KS0612` | Ba nơi CÒN CHẠY vẫn đọc bảng lane đã nghỉ — nơi 1 (`_v10737`) ĐÃ DỪNG  | **06/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-270` | `SC0712-2` | Bộ chấm lane test đứng từ 03/08 — owner: đóng khi lane dừng (QD-086 C1 | **07/12** | `OWNER_LOCK` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
+| `FU-500` | `UI0912` | Trang Cài đặt — phần đã rõ ĐÃ CÀI (V11224); còn «6 ô trọng số» + stati | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-495` | `SC0912` | Khung đầu /monitoring + route GET ghi DB + VIF — ĐÃ CÀI 10:46 02/12 (V | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-500` | `UI0912` | Trang Cài đặt — phần đã rõ ĐÃ CÀI 10:46 02/12 (V11224); còn «6 ô trọng | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-498` | `SC1012` | Cột tính cổng lợi thế vẫn dùng phép RL-053 (`hoa_von = GIA/THU` so tỉ  | **10/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -53,7 +53,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11227` — FU480 MIEN TRU HEP RUT LAI (2026-12-02)
+**Báo cáo mới nhất:** `V11228` — FU496 CHU CU GIAO DIEN (2026-12-02)
 
 ---
 

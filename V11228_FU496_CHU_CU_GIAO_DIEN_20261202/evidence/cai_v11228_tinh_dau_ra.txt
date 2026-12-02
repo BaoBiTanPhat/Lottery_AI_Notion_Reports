@@ -1,0 +1,16 @@
+[0] giờ VN 11:51 · 5 tệp tĩnh
+    web/frontend/index.html          VPS e11f0eeab688ca87 · cũ e11f0eeab688ca87 · mới ee4075c6740a40c0 ✓
+    web/frontend/accuracy.js         VPS f7799004fb21df49 · cũ f7799004fb21df49 · mới 49f9b64a9eebd8f8 ✓
+    web/frontend/settings.js         VPS 5aa41d9d6156a795 · cũ 5aa41d9d6156a795 · mới b0ea019e9aceb976 ✓
+    web/frontend/pnl-tracker.html    VPS eb315b249e559489 · cũ eb315b249e559489 · mới 20ece11618e02246 ✓
+    web/frontend/monitoring.html     VPS 096fc0e613b81d85 · cũ 096fc0e613b81d85 · mới 3532e7a913c2309d ✓
+    mã HTTP trước: {'/': '200', '/app': '200', '/accuracy': '200', '/settings': '200', '/pnl-tracker': '303', '/monitoring': '401', '/api/health': '200'}
+[1] tải lên (giữ bản .pre_v11228 · đổi tên nguyên khối)
+    web/frontend/index.html          thoát 0 · ee4075c6740a40c0
+    web/frontend/accuracy.js         thoát 0 · 49f9b64a9eebd8f8
+    web/frontend/settings.js         thoát 0 · b0ea019e9aceb976
+    web/frontend/pnl-tracker.html    thoát 0 · 20ece11618e02246
+    web/frontend/monitoring.html     thoát 0 · 3532e7a913c2309d
+[2] mã HTTP sau: {'/': '200', '/app': '200', '/accuracy': '200', '/settings': '200', '/pnl-tracker': '303', '/monitoring': '401', '/api/health': '200'} · KHÔNG đổi
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+CAI_V11228=XONG

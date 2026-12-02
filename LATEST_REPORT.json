@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-02 11:48:29",
- "tong_thu_muc": 504,
- "latest_version": "V11227",
+ "_sinh_luc_vn": "2026-12-02 11:52:54",
+ "tong_thu_muc": 505,
+ "latest_version": "V11228",
  "latest": {
-  "version": "V11227",
+  "version": "V11228",
   "ngay": "2026-12-02",
-  "chu_de": "FU480 MIEN TRU HEP RUT LAI",
-  "thu_muc": "V11227_FU480_MIEN_TRU_HEP_RUT_LAI_20261202",
+  "chu_de": "FU496 CHU CU GIAO DIEN",
+  "thu_muc": "V11228_FU496_CHU_CU_GIAO_DIEN_20261202",
   "bao_cao": [
-   "V11227_FU480_MIEN_TRU_HEP_RUT_LAI_20261202/REPORT_V11227.md"
+   "V11228_FU496_CHU_CU_GIAO_DIEN_20261202/REPORT_V11228.md"
   ],
   "ngu_canh": [
-   "V11227_FU480_MIEN_TRU_HEP_RUT_LAI_20261202/CONVERSATION_CONTEXT_V11227_20261202.md"
+   "V11228_FU496_CHU_CU_GIAO_DIEN_20261202/CONVERSATION_CONTEXT_V11228_20261202.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11228",
+   "ngay": "2026-12-02",
+   "chu_de": "FU496 CHU CU GIAO DIEN",
+   "thu_muc": "V11228_FU496_CHU_CU_GIAO_DIEN_20261202",
+   "bao_cao": [
+    "V11228_FU496_CHU_CU_GIAO_DIEN_20261202/REPORT_V11228.md"
+   ],
+   "ngu_canh": [
+    "V11228_FU496_CHU_CU_GIAO_DIEN_20261202/CONVERSATION_CONTEXT_V11228_20261202.md"
+   ]
+  },
   {
    "version": "V11227",
    "ngay": "2026-12-02",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11214_TINH_LAI_180_CACH_MT_HYBRID_MAY_RUI_20261129/CONVERSATION_CONTEXT_V11214_20261129.md"
-   ]
-  },
-  {
-   "version": "V11213",
-   "ngay": "2026-11-29",
-   "chu_de": "GOI GON G1 DONG HAN CONG K4",
-   "thu_muc": "V11213_GOI_GON_G1_DONG_HAN_CONG_K4_20261129",
-   "bao_cao": [
-    "V11213_GOI_GON_G1_DONG_HAN_CONG_K4_20261129/REPORT_V11213.md"
-   ],
-   "ngu_canh": [
-    "V11213_GOI_GON_G1_DONG_HAN_CONG_K4_20261129/CONVERSATION_CONTEXT_V11213_20261129.md"
    ]
   }
  ]
