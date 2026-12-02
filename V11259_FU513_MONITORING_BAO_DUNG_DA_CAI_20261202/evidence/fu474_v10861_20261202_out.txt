@@ -1,0 +1,16 @@
+v10861_output_deadline_audit 2026-12-02 và 2 ngày trước (date|miền|contract_status|computed_at):
+    2026-11-30|MB|SHADOW_INCOMPLETE_BY_DEADLINE+OFFICIAL_SCOREABLE_LT15_POLICY|2026-11-30T20:45:01+07:00
+    2026-11-30|MN|SHADOW_INCOMPLETE_BY_DEADLINE|2026-11-30T20:45:01+07:00
+    2026-11-30|MT|SHADOW_INCOMPLETE_BY_DEADLINE+OFFICIAL_SCOREABLE_LT15_POLICY|2026-11-30T20:45:01+07:00
+    2026-12-01|MB|SHADOW_INCOMPLETE_BY_DEADLINE+OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY|2026-12-01T20:45:01+07:00
+    2026-12-01|MN|SHADOW_INCOMPLETE_BY_DEADLINE+OFFICIAL_INPUT_NOT_EXACT15|2026-12-01T20:45:01+07:00
+    2026-12-01|MT|OFFICIAL_INCOMPLETE+TOPK_STALE_POOL_HOLE+SHADOW_INCOMPLETE_BY_DEADLINE+OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY+EXCLUDED_MODEL_BT_SAVE|2026-12-01T20:45:01+07:00
+    2026-12-02|MB|TOPK_STALE_POOL_HOLE|2026-12-02T20:45:01+07:00
+    2026-12-02|MN|PASS|2026-12-02T20:45:01+07:00
+    2026-12-02|MT|TOPK_STALE_POOL_HOLE|2026-12-02T20:45:01+07:00
+  đuôi log cron: Traceback 0 — 4 dòng cuối:
+    {'deadline': [{'date': '2026-11-29', 'region': 'MN', 'deadline': '15:45', 'lane_slot': '05:30', 'official_expected': 11, 'official_rows': 11, 'official_complete_at': '2026-11-29T05:16:44.997976+07:00'
+    {'deadline': [{'date': '2026-11-30', 'region': 'MN', 'deadline': '15:45', 'lane_slot': '05:30', 'official_expected': 11, 'official_rows': 11, 'official_complete_at': '2026-11-30T05:17:01.424938+07:00'
+    {'deadline': [{'date': '2026-12-01', 'region': 'MN', 'deadline': '15:45', 'lane_slot': '05:30', 'official_expected': 10, 'official_rows': 10, 'official_complete_at': '2026-12-01T05:17:18.278632+07:00'
+    {'deadline': [{'date': '2026-12-02', 'region': 'MN', 'deadline': '15:45', 'lane_slot': '05:30', 'official_expected': 10, 'official_rows': 10, 'official_complete_at': '2026-12-02T05:16:22.268960+07:00'
+KQ_FU474_3: dong_hom_nay=3 shadow_incomplete=[] luot_20h45=CO traceback=0

@@ -1,0 +1,8 @@
+✓ _v10861_runtime_contract_audit.py · thêm dòng docstring: AST GIỐNG (phải GIỐNG)
+✓ _v10861_runtime_contract_audit.py · thêm chú thích #: AST GIỐNG (phải GIỐNG)
+✓ _v10861_runtime_contract_audit.py · thêm lệnh gán: AST KHÁC (phải KHÁC — chặn)
+✓ _v10900_consistency_guard.py · thêm dòng docstring: AST GIỐNG (phải GIỐNG)
+✓ _v10900_consistency_guard.py · thêm chú thích #: AST GIỐNG (phải GIỐNG)
+✓ _v10900_consistency_guard.py · đổi hằng số BIEN_HAN_DO_GIAY = 480 → BIEN_HAN_DO_GIAY = 481: AST KHÁC (phải KHÁC — chặn)
+✓ _v10900_consistency_guard.py · thêm lệnh gán: AST KHÁC (phải KHÁC — chặn)
+THU_CHAN_AST=DAT

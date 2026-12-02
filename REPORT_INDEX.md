@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-02 19:44:21 (giờ VN) · **533 thư mục báo cáo**
+**Sinh lúc:** 2026-12-02 21:49:41 (giờ VN) · **534 thư mục báo cáo**
 
-**Mới nhất: `V11258`** — FU482 RUT LAI DOT G · 2026-12-02
+**Mới nhất: `V11259`** — FU513 MONITORING BAO DUNG DA CAI · 2026-12-02
 
-- [REPORT_V11258.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11258_FU482_RUT_LAI_DOT_G_20261202/REPORT_V11258.md)
-- [CONVERSATION_CONTEXT_V11258_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11258_FU482_RUT_LAI_DOT_G_20261202/CONVERSATION_CONTEXT_V11258_20261202.md)
+- [REPORT_V11259.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11259_FU513_MONITORING_BAO_DUNG_DA_CAI_20261202/REPORT_V11259.md)
+- [CONVERSATION_CONTEXT_V11259_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11259_FU513_MONITORING_BAO_DUNG_DA_CAI_20261202/CONVERSATION_CONTEXT_V11259_20261202.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11259` | 2026-12-02 | FU513 MONITORING BAO DUNG DA CAI | [REPORT_V11259.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11259_FU513_MONITORING_BAO_DUNG_DA_CAI_20261202/REPORT_V11259.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11259_FU513_MONITORING_BAO_DUNG_DA_CAI_20261202/CONVERSATION_CONTEXT_V11259_20261202.md) | ✓ |
 | `V11258` | 2026-12-02 | FU482 RUT LAI DOT G | [REPORT_V11258.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11258_FU482_RUT_LAI_DOT_G_20261202/REPORT_V11258.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11258_FU482_RUT_LAI_DOT_G_20261202/CONVERSATION_CONTEXT_V11258_20261202.md) | ✓ |
 | `V11257` | 2026-12-02 | FU494 OVERRIDE WATCH THEO NHAY DA CAI | [REPORT_V11257.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11257_FU494_OVERRIDE_WATCH_THEO_NHAY_DA_CAI_20261202/REPORT_V11257.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11257_FU494_OVERRIDE_WATCH_THEO_NHAY_DA_CAI_20261202/CONVERSATION_CONTEXT_V11257_20261202.md) | ✓ |
 | `V11256` | 2026-12-02 | KIEM SONG TOI CHOI CONG LOI THE | [REPORT_V11256.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11256_KIEM_SONG_TOI_CHOI_CONG_LOI_THE_20261202/REPORT_V11256.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11256_KIEM_SONG_TOI_CHOI_CONG_LOI_THE_20261202/CONVERSATION_CONTEXT_V11256_20261202.md) | ✓ |

@@ -1,0 +1,28 @@
+[0] giờ VN 21:40 · 3 tệp · chế độ CÀI
+    PID lottery 2275463 · chạy từ Wed 2026-12-02 19:30:37 +07
+    web/backend/_v10945_edge_gate.py                 máy chủ fa6cec62e66751db · HEAD fa6cec62e66751db · mới 68b1af54a650ed88 ✓
+    web/frontend/monitoring.html                     máy chủ 0bcd1e3db580de3d · HEAD 0bcd1e3db580de3d · mới f80109087fd91f92 ✓
+    web/backend/_v10861_runtime_contract_audit.py    máy chủ b01c7f9ab8537f28 · HEAD b01c7f9ab8537f28 · mới e14d6f75ae34a4b3 ✓
+    chụp «trước» (mã đang chạy, qua route thật): edge-gate ket_luan «ĐỦ ĐIỀU KIỆN đặt tiền ở: MB» · output-contract live [['MN', 'PASS'], ['MT', 'TOPK_STALE_POOL_HOLE'], ['MB', 'TOPK_STALE_POOL_HOLE']]
+    ✓ bước 0 đạt
+    4 bảng khoá TRƯỚC: predictions 17751 dòng sha ebacf6995b07aa2d · final_bundles 834 dòng sha 86d524e859c3eb02 · lottery_results 16001 dòng sha b101fc793b2ef821 · model_daily_eval 17615 dòng sha 03998f57aa8ab331
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    web/backend/_v10945_edge_gate.py                 thoát 0 · 68b1af54a650ed88
+    web/frontend/monitoring.html                     thoát 0 · f80109087fd91f92
+    web/backend/_v10861_runtime_contract_audit.py    thoát 0 · e14d6f75ae34a4b3
+    ✓ bước 1 đạt
+[2] restart MỘT lần dịch vụ `lottery` · so PID · journal (mong đúng 24 «Added job», 0 Traceback) · health · admin 401
+    restart lúc 2026-12-02 21:40:52 · active
+    PID 2275463 → 2285171 · Added job 24 (mong 24) · Traceback 0 · admin không đăng nhập ⇒ 401
+    ✓ bước 2 đạt
+[3] kiểm sau (CHỈ ĐỌC · route thật · so với «trước»)
+    sha 3 tệp = bản mới: có · monitoring.html «CHỈ ĐỂ THEO DÕI» 2 · «KHÔNG ĐẶT TIỀN THẬT» 0
+    edge-gate: mọi số giống «trước» True · chữ mới True · ket_luan «Cổng MỞ ở MB (cửa sổ 90 ngày) — «mở» do may là chuyện bình thường, không dùng để đặt tiền (QD-086 C9); mức cược do anh tự quyết.»
+    output-contract: rows + choi_display giống «trước» True · live chỉ bỏ TOPK True · live [['MN', 'PASS'], ['MT', 'PASS'], ['MB', 'PASS']] · chữ ngưỡng mới True
+    _v10647: 14 phép · không OK: không
+    cổng sống QD-027 (_v10990): ĐẠT
+    ✓ bước 3 đạt
+[4] 4 bảng khoá SAU (dòng id ≤ mốc trước): predictions sha ebacf6995b07aa2d = · tổng 17751 (+0) · final_bundles sha 86d524e859c3eb02 = · tổng 834 (+0) · lottery_results sha b101fc793b2ef821 = · tổng 16001 (+0) · model_daily_eval sha 03998f57aa8ab331 = · tổng 17615 (+0)
+
+CAI_TOI=XONG
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*

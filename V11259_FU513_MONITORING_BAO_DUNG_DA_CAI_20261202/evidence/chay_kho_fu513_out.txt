@@ -1,0 +1,24 @@
+K1 sha máy chủ fa6cec62e66751db = HEAD fa6cec62e66751db: True · bản mới 68b1af54a650ed88
+K2 ngoài ket_luan / ly_do chỉ khác hằng chuỗi: True · hằng chuỗi: −5 +6
+     - «CHƯA miền nào đủ điều kiện — owner đã chốt 01/08 dừng đặt tiền thật»
+     + «Cổng ĐÓNG cả 3 miền (cửa sổ 90 ngày) — cổng chỉ để theo dõi (QD-086 C9); mức cược do anh tự quyết.»
+     - «ĐỦ ĐIỀU KIỆN đặt tiền ở: »
+     + « (cửa sổ 90 ngày) — «mở» do may là chuyện bình thường, không dùng để đặt tiền (QD-086 C9); mức cược do anh tự quyết.»
+     - «ĐỦ ĐIỀU KIỆN đặt tiền»
+     + «cổng MỞ — «mở» do may là chuyện bình thường, không dùng để đặt tiền (QD-086 C9)»
+     + «Cổng MỞ ở »
+     - «, »
+     - «region»
+     + «, »
+     + «region»
+K3 compute_view cũ vs mới (DB chỉ đọc): mọi trường khác giống hệt: True · cong_mo_tong [True, True] · cổng mở theo cửa sổ {'30': [], '90': ['MB'], '180': []}
+     ket_luan CŨ «ĐỦ ĐIỀU KIỆN đặt tiền ở: MB»
+     ket_luan MỚI «Cổng MỞ ở MB (cửa sổ 90 ngày) — «mở» do may là chuyện bình thường, không dùng để đặt tiền (QD-086 C9); mức cược do anh tự quyết.»
+     ly_do MỚI (dòng mở) ['cổng MỞ — «mở» do may là chuyện bình thường, không dùng để đặt tiền (QD-086 C9)']
+K4 monitoring.html khác bản đang serve: +2 −2 (mong +2 −2, chỉ hai ô cổng) ⇒ True
+     -          ? `<div style="margin:6px 0;padding:10px 12px;border-left:4px solid #22c55e;background:rgba(34,197,94,.14);border-radius:6px"><b>CỔNG MỞ</b> — ${esc(data.ket_luan)}</div>`
+     -          : `<div style="margin:6px 0;padding:10px 12px;border-left:4px solid #ef4444;background:rgba(239,68,68,.16);border-radius:6px"><b>CỔNG ĐÓNG — KHÔNG ĐẶT TIỀN THẬT</b><br>${esc(data.ket_luan)}</div>`;
+     +          ? `<div style="margin:6px 0;padding:10px 12px;border-left:4px solid #f59e0b;background:rgba(245,158,11,.14);border-radius:6px"><b>CỔNG MỞ — CHỈ ĐỂ THEO DÕI</b><br>${esc(data.ket_luan)}</div>`
+     +          : `<div style="margin:6px 0;padding:10px 12px;border-left:4px solid #94a3b8;background:rgba(148,163,184,.14);border-radius:6px"><b>CỔNG ĐÓNG — CHỈ ĐỂ THEO DÕI</b><br>${esc(data.ket_luan)}</div>`;
+CHAY_KHO_FU513=DAT · {"k1": true, "k2": true, "k3": true, "k4": true}
+GHI fu513_manifest.json

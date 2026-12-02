@@ -1,0 +1,5 @@
+edge-gate giống (bỏ chữ): True
+output-contract rows giống (bỏ computed_at): True
+choi_display_rows giống (bỏ computed_at): True
+live giống (bỏ trạng thái / giờ): True
+THU_SO_SANH_BUOC3=DAT

@@ -1,0 +1,14 @@
+K5 sha máy chủ b01c7f9ab8537f28 = HEAD b01c7f9ab8537f28: True · bản mới e14d6f75ae34a4b3
+K6 build_deadline_row cũ vs mới: 24 ô (8 ngày × 3 miền) · trường khác ngoài contract_status: [] · contract_status sai quy tắc «bỏ đúng TOPK_STALE_POOL_HOLE»: [] ⇒ True
+   cờ EXPERIMENT_JOBS_ENABLED đọc trên máy chủ: False · ô đổi trạng thái (6):
+     2026-11-25|MT: OFFICIAL_INCOMPLETE+TOPK_STALE_POOL_HOLE+OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY+EXCLUDED_MODEL_BT_SAVE → OFFICIAL_INCOMPLETE+OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY+EXCLUDED_MODEL_BT_SAVE
+     2026-11-25|MB: OFFICIAL_INCOMPLETE+TOPK_STALE_POOL_HOLE+OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY → OFFICIAL_INCOMPLETE+OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY
+     2026-11-29|MB: TOPK_STALE_POOL_HOLE+OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY+EXCLUDED_MODEL_BT_SAVE → OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY+EXCLUDED_MODEL_BT_SAVE
+     2026-12-01|MT: OFFICIAL_INCOMPLETE+TOPK_STALE_POOL_HOLE+OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY+EXCLUDED_MODEL_BT_SAVE → OFFICIAL_INCOMPLETE+OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY+EXCLUDED_MODEL_BT_SAVE
+     2026-12-02|MT: TOPK_STALE_POOL_HOLE → PASS
+     2026-12-02|MB: TOPK_STALE_POOL_HOLE → PASS
+K7 hai chiều — ép cờ True / None ⇒ trạng thái GIỐNG HỆT mã cũ: True
+K8 compute_view (route output-contract) cũ vs mới — rows · choi_display_rows giống hệt, live chỉ bỏ TOPK: True · live hôm nay [['MN', 'PASS', 'PASS'], ['MT', 'TOPK_STALE_POOL_HOLE', 'PASS'], ['MB', 'TOPK_STALE_POOL_HOLE', 'PASS']]
+     action_threshold CŨ: «lane: raw_effective_voters < target_k with enough current models = stale pool hole; official: input rows must equal15, scoreable<15/excluded BT saves are policy alerts for owner gate»
+     action_threshold MỚI: «lane K (V10692 — dừng từ 01/08, chỉ xét khi máy thử nghiệm bật lại): raw_effective_voters < target_k = stale pool hole; official: input rows phải bằng số model roster của miền (len(canon)) — scoreable thấp hơn roster / model bị loại trúng BT là cảnh báo chính sách cho owner»
+CHAY_KHO_TOPK=DAT · {"k5": true, "k6": true, "k7": true, "k8": true}

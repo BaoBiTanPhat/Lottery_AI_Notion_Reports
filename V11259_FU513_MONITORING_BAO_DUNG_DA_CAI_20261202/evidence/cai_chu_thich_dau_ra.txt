@@ -1,0 +1,12 @@
+[0] giờ VN 21:40 · 1 tệp · chế độ CÀI
+    web/backend/_v10900_consistency_guard.py         HEAD 40d4e7b1b0e20f66 · mới 88c41c631ddfe453 · máy chủ 40d4e7b1b0e20f66 · AST bỏ docstring GIỐNG
+    ✓ bước 0 đạt
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    web/backend/_v10900_consistency_guard.py         thoát 0 · 88c41c631ddfe453
+    ✓ bước 1 đạt
+[2] kiểm sau (chỉ đọc): sha máy chủ = bản mới · biên dịch được bằng python máy chủ (py_compile — không chạy mã của tệp)
+    web/backend/_v10900_consistency_guard.py         88c41c631ddfe453 ✓
+    ✓ py_compile đạt · ✓ bước 2 đạt
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+KQ_CAI_CHU_THICH={"tep": {"web/backend/_v10900_consistency_guard.py": {"head": "40d4e7b1b0e20f66", "moi": "88c41c631ddfe453", "vps": "40d4e7b1b0e20f66", "cung_ast": true}}, "gio": "2026-12-02T21:40:31+07:00"}
+CAI_CHU_THICH=XONG
