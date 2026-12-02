@@ -65,6 +65,8 @@ sổ 30/60/90/120/272 ngày đều âm, không cửa sổ nào |z| ≥ 1,96 — 
 | từ 01/09 | 86 | 3 / 4 / 3 | 0,0tr | NÊN GIỮ |
 | từ 01/08 (cửa sổ ngưỡng gốc) | 117 | 7 / 5 / 7 | **+14,7tr** | NÊN GIỮ |
 
+> ⚠ **RÚT LẠI — RL-071 (02/12/2026, V11234):** «cộng dồn 01/08 → 25/11 +14,7tr (7 cứu · 5 phá · 7 hoà)» và hai cửa sổ cùng bảng 6c («từ 01/09 · 3 / 4 / 3 · 0,0tr» · «30 ngày gần nhất · 0 / 2 / 1 · −9,8tr») — SAI: đếm tối đa 1 nháy mỗi đài, trong khi lô trả THEO NHÁY (RL-053). Cùng dòng, cùng phép so của `compute_view`, đếm theo nháy: từ 01/08 → 25/11 **+4,9tr · 7 cứu / 6 phá / 6 hoà** (phép thử dấu p 1,0) · từ 01/09 −9,8tr · 3 / 5 / 2 · 30 ngày −14,7tr · 0 / 3 / 0. Hai cách tách nhau từ 26/10 (số phiếu 28 về 2 nháy) và 14/11 (85 về 2 nháy ở một đài ⇒ hoà thành phá). Tới 23/08 và tới 31/08 cả hai cách đều +14,7tr ⇒ V11108 · V11109 · V11190 «01–31/08» ĐÚNG, không rút. Tái lập: `docs/phien_20261202/fu494_3/do_override_nhay.py` · `docs/phien_20261202/rut_lai/do_override_cong_don_theo_ngay.py` (DB máy chủ, chỉ đọc) · quyết định đã dựa vào: QD-081 6c (owner 26/11: GIỮ lớp MN, đọc theo chênh so với không ghi đè, cộng dồn từ 01/08) — theo nháy vẫn dương ⇒ luật vẫn ra GIỮ, không đảo; mức +14,7 phóng đại gấp ba, và không cửa sổ nào tách khỏi may rủi.
+
 Bảng `/monitoring` chấm ngưỡng trên **cửa sổ trượt 30 ngày** (`compute_view(so_ngay=30)`) — cửa sổ đó không phải luật
 owner duyệt, và hôm nay nó in «NÊN TẮT» đúng lúc owner chốt giữ. Lượt gọi endpoint lúc 24/11 23:20:24 (nginx
 `access.log.2.gz`) chứng minh mô-đun đã nạp trong tiến trình ⇒ phải restart mới có hiệu lực.

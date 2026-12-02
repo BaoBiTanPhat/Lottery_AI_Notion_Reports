@@ -8,6 +8,8 @@
 
 **Tổng lực 30d:** /choi +68.1M (MT +45.2 · MB +14.5 · MN +8.4) · lane MB AE +57.5M mạnh nhất hệ · official MT +30.3M, MB BT 13% mắt xích yếu (K11a đang trị, chốt 16/07). MN tuần lạnh: guard E5 né đúng, chỉ −1.2M.
 
+> ⚠ **RÚT LẠI — RL-073 (02/12/2026, V11234):** số /choi «theo verdict» (stake-adjusted) dùng khuyến nghị ghi SAU giờ xổ ⇒ nhìn trước kết quả. Số khoá sạch, luôn đánh đủ, theo nháy: tuần 06–13/07 +29,6tr · 04/07 → 14/07 +26,6tr (trước 04/07 không có số khoá) · 13/07 +0,8tr · 14/07 −9,0tr. Chi tiết: sổ rút lại (kho riêng) RL-073.
+
 **Bài học:** tách vai chạy đúng (13/07 MB cả official 89✓ lẫn /choi 31✓); chuẩn mới: đổi cặp /choi phải backtest ≥39 ngày 2-nửa-dương.
 
 **Nhắc:** 14/07 tối verify combo lock · 16/07 K11a d7 · 17/07 K15 d7 · 23/07 selector 14d · CP-L6 chờ anh quyết (đề xuất dời 19/07).

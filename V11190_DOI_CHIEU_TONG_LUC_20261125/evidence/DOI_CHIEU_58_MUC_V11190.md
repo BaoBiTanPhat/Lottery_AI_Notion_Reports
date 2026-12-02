@@ -45,6 +45,8 @@ duyệt (`FU-459`).
 | FU-183 | lớp V10640 MN | ĐẠT theo mã / TRƯỢT theo chữ sổ | 01–31/08 chênh vs phiếu **+14,7M**, lãi tuyệt đối −24,5M; **từ 15/09: 1 cứu · 3 phá** | chờ owner chọn cách đọc |
 | FU-285 | đóng băng vs học lại ML | KHÔNG_ĐO_ĐƯỢC | không có bộ chấm; 3 mốc 07/09·07/10·07/11 trôi qua; thư mục đóng băng thiếu lstm/meta | `BLOCKED_NO_SCORER` |
 
+> ⚠ **RÚT LẠI — RL-071 (02/12/2026, V11234):** «từ 15/09: 1 cứu · 3 phá» đếm tối đa 1 nháy mỗi đài; theo nháy **1 cứu · 4 phá** (14/11 số phiếu về 2 nháy ⇒ phá). «01–31/08 +14,7M» ĐÚNG theo nháy, không rút. Chi tiết: ghi chú RL-071 ở REPORT_V11195 §3.3 (kho này).
+
 ## Nhóm lane đo · đo tiến · thử nghiệm (14)
 
 | mã | việc | phán quyết | con số chính | đề xuất nhãn |

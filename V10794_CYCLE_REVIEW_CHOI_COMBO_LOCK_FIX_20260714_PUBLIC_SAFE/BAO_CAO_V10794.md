@@ -43,6 +43,9 @@ Bài học: forward-test đã cứu hệ khỏi một quyết định sai — n�
 ## 4. /choi tuần 06-13/07 + khóa tuần mới
 
 - Tổng stake-adjusted theo verdict (nghỉ=0, cân nhắc=nửa): **+23.4M** — MT +16.4M (động cơ chính) · MB +7.9M · MN −1.2M.
+
+> ⚠ **RÚT LẠI — RL-073 (02/12/2026, V11234):** số «/choi stake-adjusted theo verdict» (NGHỈ = 0 · CÂN NHẮC = ½) và các câu «guard E5 né đúng» — SAI: cột `money_board_log.verdict` từ 28/06 đến 27/11 ghi SAU giờ xổ (FU-455 · FU-466) ⇒ khuyến nghị đã thấy kết quả, không tính lại sạch được. Số sạch duy nhất là số KHOÁ `/choi` (bảng khoá có từ 04/07, khoá trước giờ xổ), luôn đánh đủ 50 điểm/số/đài, tiền theo nháy (hàm của `_v11212_tong_ket.py`): tuần 06–13/07 **+29,6tr** (MT +19,7 · MB +14,1 · MN −4,2; z +1,67) · «30 ngày từ 14/06»: chỉ 29 miền-ngày 04/07 → 14/07 có số khoá sạch (3 dòng khoá sau giờ xổ bị loại) = **+26,6tr** (MT +20,5 · MB +13,6 · MN −7,4; z +1,34), 14/06 → 03/07 không có số khoá ⇒ không đo được · 13/07 +0,8tr (MN −2,7 — không có «né») · 14/07 −9,0tr. Không cửa sổ nào |z| ≥ 1,96. Tái lập: `docs/phien_20261202/rut_lai/do_choi_khoa_cua_so.py` (DB máy chủ, chỉ đọc) · quyết định đã dựa vào: không có quyết định owner; kết luận agent V10796 «guard E5 làm đúng việc, không sửa gì» dựa trên «né đúng» nhìn trước — từ 28/11 nhãn khoá trước giờ xổ và QD-086 C1 cho /choi dùng số official cố định ⇒ hết hiệu lực.
+
 - Khóa tuần MỚI 13-19/07 tự chọn **đúng hạn** (13/07 15:46, trước mọi cutoff):
   - MB = `MB_OUTPUT_V1 + MB_ADAPTIVE_EXPLOIT_V1` (gộp 2 — **lần đầu m1 là lane promote**)
   - MT = `MT_HYBRID_V1 + MT_STRENGTH_WEIGHTED_V52_5_2` (AE MT rớt khỏi lock theo P&L 60d)

@@ -9,6 +9,9 @@
 ## 1. Ngày 14/07 có bất thường không? — KHÔNG
 
 - Kết quả hôm nay: official MN 12✗/04✓ (−0.5M) · MT 17✗ 59✗ (−3.6M) · MB 51✗ 36✗ (−2.7M); /choi cả 3 miền trượt (−5.9M ngày).
+
+> ⚠ **RÚT LẠI — RL-073 (02/12/2026, V11234):** «/choi −5.9M» (14/07) · «13/07 +3.5M» · «tuần 13-19/07 −2.4M» · «E5 guard CÂN NHẮC nửa vốn» — cộng/trừ theo verdict ghi SAU giờ xổ ⇒ nhìn trước kết quả. Số khoá sạch, luôn đánh đủ, theo nháy: 13/07 **+0,8tr** (MN −2,7 · MT +1,3 · MB +2,2) · 14/07 **−9,0tr** (MN −2,7 · MT −3,6 · MB −2,7) · 13–14/07 −8,2tr. Chi tiết: sổ rút lại (kho riêng) RL-073.
+
 - Đo 136 ngày đủ 3 miền: ngày **cả-3-miền-BT-trượt = 32/136 = 24%** (nếu 3 miền độc lập với nền 43/28/15% thì kỳ vọng ~35%). Ngày cả-3-pair-không-nháy chỉ 10%.
 - Journal VPS: 0 traceback; chỉ SCRAPE_FAIL retry-noise trước giờ công bố (tự phục hồi, kết quả đủ trong DB). Health 200.
 - Kết luận: **ngày lạnh nằm trong phân phối**, không phải lỗi hệ thống.
@@ -18,6 +21,9 @@
 - Bể MN hôm nay nóng thật: **10/15 model eligible trúng top-1**, 23/25 model có ≥1 nháy top-2.
 - Vote gốc (ranked[0]) = **04 — TRÚNG** (7 phiếu, gồm 3 AI: gemini-flash, gpt-5.4, gpt-5-mini).
 - Tầng override V10640 (specialist chooser, owner ký V10753) đổi 04 → **12 — TRẬT** (12 chỉ có cụm 4 ML: combo-no-token, xgboost, meta-learning, smart-ensemble). /choi MN (BT1-official) chết theo, may có E5 guard CÂN NHẮC nửa vốn (−1.4M).
+
+> ⚠ **RÚT LẠI — RL-073 (02/12/2026, V11234):** số /choi «theo verdict» (stake-adjusted) dùng khuyến nghị ghi SAU giờ xổ ⇒ nhìn trước kết quả. Số khoá sạch, luôn đánh đủ, theo nháy: tuần 06–13/07 +29,6tr · 04/07 → 14/07 +26,6tr (trước 04/07 không có số khoá) · 13/07 +0,8tr · 14/07 −9,0tr. Chi tiết: sổ rút lại (kho riêng) RL-073.
+
 - **Nhưng KHÔNG sửa gì**, vì forward-test từ 26/06 (sau lần chỉnh V10753): trên 8 ngày override can thiệp, override trúng 4 vs vote1 lẽ-ra-trúng 2 = **override vẫn +2 ngày net**; 60d: override 43% ≥ vote1 41%. Hôm nay là 1 ngày đau, không phải gãy cấu trúc.
 - Nền đối chiếu: những ngày bể-nóng (≥8/15 top1-hit) official trúng BT **23/29 = 79%** lịch sử — hôm nay là ngoại lệ thứ 6/29.
 - Ứng viên cải tiến "AI-cluster ≥3 phiếu → theo AI-plurality": full-history 137 ngày hybrid 47% vs official 43% (**chỉ +5 ngày**, hai nửa +4/+1) → DƯỚI chuẩn bằng chứng V10795 (≥39d hai-nửa-dương rõ ràng). Lane `MN_AI_CHAIN_PRESERVATION_V1` (chính là ý tưởng này, hôm nay chọn đúng 04✓) 60d chỉ 44% ≈ official 43% → không đáng đổi official.
@@ -50,6 +56,8 @@
 | Selector forward (d6) | MB trio +3.4M BT 3/6 (nổi bật, n nhỏ) · MN âm sâu −19.5M (ngược backfill → giữ vote) · MT âm nhẹ | **23/07** |
 | /choi tuần 13-19/07 | −2.4M sau 2 ngày (13/07 +3.5M · 14/07 −5.9M) | cuối tuần |
 | Seesaw union 60d | MN 87 · MT 84 · MB 78 — giữ ≥75% guard | — |
+
+> ⚠ **RÚT LẠI — RL-073 (02/12/2026, V11234):** «/choi −5.9M» (14/07) · «13/07 +3.5M» · «tuần 13-19/07 −2.4M» · «E5 guard CÂN NHẮC nửa vốn» — cộng/trừ theo verdict ghi SAU giờ xổ ⇒ nhìn trước kết quả. Số khoá sạch, luôn đánh đủ, theo nháy: 13/07 **+0,8tr** (MN −2,7 · MT +1,3 · MB +2,2) · 14/07 **−9,0tr** (MN −2,7 · MT −3,6 · MB −2,7) · 13–14/07 −8,2tr. Chi tiết: sổ rút lại (kho riêng) RL-073.
 
 ## 7. Đề xuất trình owner (KHÔNG code phiên này)
 

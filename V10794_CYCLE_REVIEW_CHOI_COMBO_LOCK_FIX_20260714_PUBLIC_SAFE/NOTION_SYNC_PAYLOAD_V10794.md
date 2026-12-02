@@ -7,6 +7,8 @@
 - /choi tuần 06-13/07: +23.4M stake-adjusted (MT +16.4 · MB +7.9 · MN −1.2). Khóa tuần mới 13-19/07 tự chọn đúng hạn (MB lần đầu gộp `MB_OUTPUT_V1+AE`).
 - 🐛 FIX: race khóa số /choi MB — lock 17:36 thiếu leg `MB_OUTPUT_V1` (17:55) → 13/07 lock 41,31 thay vì 89,41 (89 WIN, P&L may mắn hoà). Fix: chỉ freeze khi đủ 2 leg hoặc qua cutoff. Test 5 case PASS, deploy 09:11, hash 4 bảng IDENTICAL.
 
+> ⚠ **RÚT LẠI — RL-073 (02/12/2026, V11234):** số /choi «theo verdict» (stake-adjusted) dùng khuyến nghị ghi SAU giờ xổ ⇒ nhìn trước kết quả. Số khoá sạch, luôn đánh đủ, theo nháy: tuần 06–13/07 +29,6tr · 04/07 → 14/07 +26,6tr (trước 04/07 không có số khoá) · 13/07 +0,8tr · 14/07 −9,0tr. Chi tiết: sổ rút lại (kho riêng) RL-073.
+
 **Quyết định cần owner:**
 - CP-L6 (lean roster, hạn 14/07): đề xuất DỜI 19/07 gộp CP-R4 — không cắt model giữa cửa sổ đo K11a/K15. Chờ anh: (a) dời · (b) làm ngay · (c) huỷ.
 - 41 bảng chết CP-L3 chờ OK drop.

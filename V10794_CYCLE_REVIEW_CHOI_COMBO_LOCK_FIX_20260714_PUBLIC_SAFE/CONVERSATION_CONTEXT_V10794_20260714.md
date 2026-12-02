@@ -20,3 +20,5 @@
 - Selector forward: MN −9.2/−19.0/−23.9M (ngược backfill) · MB trio +6.1M · MT âm nhẹ.
 - /choi tuần 06-13/07: +23.4M stake-adjusted.
 - Defect combo-lock MB: 13/07 lock 41,31 thay vì 89,41 — fixed V10794.
+
+> ⚠ **RÚT LẠI — RL-073 (02/12/2026, V11234):** số /choi «theo verdict» (stake-adjusted) dùng khuyến nghị ghi SAU giờ xổ ⇒ nhìn trước kết quả. Số khoá sạch, luôn đánh đủ, theo nháy: tuần 06–13/07 +29,6tr · 04/07 → 14/07 +26,6tr (trước 04/07 không có số khoá) · 13/07 +0,8tr · 14/07 −9,0tr. Chi tiết: sổ rút lại (kho riêng) RL-073.

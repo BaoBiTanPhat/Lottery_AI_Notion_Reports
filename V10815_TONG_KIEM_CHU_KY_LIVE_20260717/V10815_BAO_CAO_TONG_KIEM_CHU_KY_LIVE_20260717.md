@@ -67,6 +67,8 @@
 - /choi: MN **NGHỈ** (verdict engine đúng — 63 trượt); MT [94, 63] CÂN NHẮC trượt; MB [34, 75] CHƠI-Full trượt.
 - Freeze: MN T-chốt 15:45:00 fired đúng giây · MT promote 16:54 < 16:55 ✓ · MB promote 17:54 < 17:55 ✓ · money board MB lock 17:55:17 ✓ (fix V10794 ngày 4 giữ nhịp).
 
+> ⚠ **RÚT LẠI — RL-073 (02/12/2026, V11234):** «MN NGHỈ (verdict engine đúng — 63 trượt)» — verdict ghi SAU giờ xổ ⇒ «đúng» là nhìn trước kết quả, không phải bằng chứng bộ khuyến nghị. Chi tiết: sổ rút lại (kho riêng) RL-073.
+
 ---
 
 ## 2. V10814 (DEPLOY TRƯA NAY) — LIVE_VERIFIED CẢ 2 VIỆC

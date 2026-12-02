@@ -12,3 +12,5 @@
 - Backtest 5 biến thể cặp combo (39d MB, 64d MT): V0 top1+top1 bền nhất (ăn-ngày cao nhất, 2 nửa dương); "89-31" (V1) hindsight 1 ngày (nửa đầu −9.4M) → GIỮ V0, không code change.
 - Tổng lực 30d: /choi +68.1M · lane MB AE +57.5M · official MT +30.3M, MB BT 13% yếu (K11a trị, chốt 16/07); MN guard E5 né tuần lạnh đúng.
 - Governance: CHANGELOG V10795, SSOT, FU-V10795-WIN31-FORENSIC, AUTOMATION_STATE seq 256, HISTORY, Notion, push 2 repo.
+
+> ⚠ **RÚT LẠI — RL-073 (02/12/2026, V11234):** số /choi «theo verdict» (stake-adjusted) dùng khuyến nghị ghi SAU giờ xổ ⇒ nhìn trước kết quả. Số khoá sạch, luôn đánh đủ, theo nháy: tuần 06–13/07 +29,6tr · 04/07 → 14/07 +26,6tr (trước 04/07 không có số khoá) · 13/07 +0,8tr · 14/07 −9,0tr. Chi tiết: sổ rút lại (kho riêng) RL-073.

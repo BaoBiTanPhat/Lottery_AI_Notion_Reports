@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 12:52:19 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 13:14:07 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -22,7 +22,6 @@
 | `FU-308` | `TK0512` | V10770 đánh dấu SUPERSEDED — GIỮ — agent làm (rà mục quá hạn ngày 02/1 | **05/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-504` | `TD0512` | gpt-oss-120b trả rỗng 4/24 lượt trong 7 ngày (25/11 cả 3 miền | **05/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-473` | `BC0512-1` | Rút lại các tuyên bố hiệu quả HYBRID/ADAPTIVE đo sau giờ xổ hoặc trong | **05/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-466` | `BC0512` | Rút lại «P&L theo khuyến nghị `/choi`» từ 28/06 — số SẠCH «luôn đánh đ | **05/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-507` | `QD0612-2` | Khung đầu /monitoring: chuỗi trượt bạch thủ ≥ 5 ngày (§36G) báo ĐỎ + « | **06/12** | `OWNER_DECISION_NEEDED` |
 | `FU-481` | `QD0612-1` | Bộ câu tổng kết — Câu C (giữ) | **06/12** | `OWNER_DECISION_NEEDED` |
 | `FU-482` | `TK0612` | 17 đề xuất rút lại MỚI (N1–N17) từ tổng kết V11218 — ghi sổ `SO_RUT_LA | **06/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -80,7 +79,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11233` — RA SOAT 118 MUC QUA HAN (2026-12-02)
+**Báo cáo mới nhất:** `V11234` — RUT LAI RL071 073 NHAY CHOI (2026-12-02)
 
 ---
 

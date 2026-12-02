@@ -10,6 +10,8 @@ Owner 18:48: "MB nay tín hiệu tệ thật sự, MN full tín hiệu mà outpu
 - Verify fix combo-lock V10794 (hạn tối nay): PASS — lock MB 17:58:21 đủ 2 leg V0. FU-V10794 ĐÓNG.
 - Nhịp: K11a chốt 16/07 (chênh chỉ 1 ngày đúp); K15 chốt 17/07 (challenger ≥ champion); selector 23/07; /choi tuần −2.4M/2 ngày.
 
+> ⚠ **RÚT LẠI — RL-073 (02/12/2026, V11234):** «/choi −5.9M» (14/07) · «13/07 +3.5M» · «tuần 13-19/07 −2.4M» · «E5 guard CÂN NHẮC nửa vốn» — cộng/trừ theo verdict ghi SAU giờ xổ ⇒ nhìn trước kết quả. Số khoá sạch, luôn đánh đủ, theo nháy: 13/07 **+0,8tr** (MN −2,7 · MT +1,3 · MB +2,2) · 14/07 **−9,0tr** (MN −2,7 · MT −3,6 · MB −2,7) · 13–14/07 −8,2tr. Chi tiết: sổ rút lại (kho riêng) RL-073.
+
 **Chờ owner quyết:**
 1. P1: dời giờ bundle official MT → ~17:05, MB → ~17:56 (pool-đầy, hết lệch) — đổi lại official ra muộn hơn.
 2. CP-L6 QUÁ HẠN 14/07: (a) dời 19/07 (khuyến nghị) / (b) làm ngay / (c) huỷ.

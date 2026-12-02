@@ -59,6 +59,8 @@ Per-leg làm nền: leg1 ≥ leg2 ở hầu hết method (MT STRENGTH leg2 **−
 - MB official BT 13% vẫn là chỗ yếu → K11a (`MB_OUTPUT_V1`) đang trị đúng bệnh, chốt 16/07.
 - MN tuần lạnh 09-13/07 (BT official 1/5): guard E5 làm việc **đúng thiết kế** — NGHỈ 2 ngày né trọn, CÂN NHẮC nửa vốn 2 ngày → cả tuần chỉ −1.2M. Không sửa gì.
 
+> ⚠ **RÚT LẠI — RL-073 (02/12/2026, V11234):** số «/choi stake-adjusted theo verdict» (NGHỈ = 0 · CÂN NHẮC = ½) và các câu «guard E5 né đúng» — SAI: cột `money_board_log.verdict` từ 28/06 đến 27/11 ghi SAU giờ xổ (FU-455 · FU-466) ⇒ khuyến nghị đã thấy kết quả, không tính lại sạch được. Số sạch duy nhất là số KHOÁ `/choi` (bảng khoá có từ 04/07, khoá trước giờ xổ), luôn đánh đủ 50 điểm/số/đài, tiền theo nháy (hàm của `_v11212_tong_ket.py`): tuần 06–13/07 **+29,6tr** (MT +19,7 · MB +14,1 · MN −4,2; z +1,67) · «30 ngày từ 14/06»: chỉ 29 miền-ngày 04/07 → 14/07 có số khoá sạch (3 dòng khoá sau giờ xổ bị loại) = **+26,6tr** (MT +20,5 · MB +13,6 · MN −7,4; z +1,34), 14/06 → 03/07 không có số khoá ⇒ không đo được · 13/07 +0,8tr (MN −2,7 — không có «né») · 14/07 −9,0tr. Không cửa sổ nào |z| ≥ 1,96. Tái lập: `docs/phien_20261202/rut_lai/do_choi_khoa_cua_so.py` (DB máy chủ, chỉ đọc) · quyết định đã dựa vào: không có quyết định owner; kết luận agent V10796 «guard E5 làm đúng việc, không sửa gì» dựa trên «né đúng» nhìn trước — từ 28/11 nhãn khoá trước giờ xổ và QD-086 C1 cho /choi dùng số official cố định ⇒ hết hiệu lực.
+
 ## 5. Bài học đúc kết + đề xuất
 
 1. **Tách vai đang chạy đúng:** 13/07 MB cả 2 mặt cùng thắng — official (vote bắt bầy) ra 89✓, /choi (echo đòi nợ) ra 31✓. Seesaw union hoạt động như thiết kế.

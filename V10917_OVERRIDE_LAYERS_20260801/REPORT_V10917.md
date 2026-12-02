@@ -16,6 +16,8 @@ còn lại làm mất **73,5 triệu**. Đã tắt 5 lớp, giữ lớp duy nh�
 Kỳ vọng: **28,9% → 35,6%** tỉ lệ trúng, **−96,5tr → −23,0tr** trên 60 ngày. Miền Bắc từ lỗ
 27,1tr thành **lãi 12,1tr**.
 
+> ⚠ **RÚT LẠI — RL-072 (02/12/2026, V11234):** mọi số TIỀN của V10917 (bảng từng lớp · «−96,5tr → −23,0tr» · «MB từ lỗ 27,1tr thành lãi 12,1tr» · bootstrap «[+29,4tr, +122,5tr]» · chia tháng · «73,5 triệu») — SAI: `_v10916_significance.py` đếm trúng bằng `set()` đuôi mỗi đài ⇒ tối đa 1 nháy mỗi đài, trong khi lô trả THEO NHÁY (RL-053). Chạy lại đúng mã đó, đúng cửa sổ 02/06–31/07 (cách cũ ra lại ĐÚNG mọi số đã công bố ⇒ dữ liệu không đổi), tiền theo nháy: lớp MN **+24,5tr** (7 tốt / 4 xấu, p 0,549) · MT nt_consensus −39,2tr (2 / 5) · MB prior_region −49,0tr (2 / 9, p 0,065) · V10789 −4,9tr · V10790 −4,9tr (cũ −9,8) · gộp V10640 MT+MB 4 / 14, p 0,031 · hàng V10767 («±0,0tr») không tái lập bằng cách tách lớp tuần tự — để nguyên. Kịch bản (trúng % không đổi): hiện tại −72,0tr · **tắt 5 lớp, giữ MN +30,9tr** (MN −7,5 · MT +1,8 · MB +36,6) · tắt tất cả +6,4tr · KB1 −13,2 · KB4 −62,2 · KB5 −62,2 · KB6 −47,5 · KB7 −37,7tr; bootstrap thắng 100%, trung vị **+102,9tr**, khoảng 95% [+44,1; +166,6]; tháng 6 −32,1 → +21,8 · tháng 7 −39,9 → +9,2; McNemar 15 / 3, p 0,0075 không đổi (đếm trúng / trượt). Vẫn là số TRONG cửa sổ chọn (kịch bản 2 chọn sau khi xem 8 kịch bản trên cùng dữ liệu) ⇒ không phải dự báo lời. Tái lập: `docs/phien_20261202/rut_lai/do_lai_v10916_nhay.py` (DB máy chủ, chỉ đọc) · quyết định đã dựa vào: OD-20260801-A (owner 01/08: tắt 5 lớp, giữ V10640 MN) — theo nháy CÙNG chiều, căn cứ mạnh hơn ⇒ không đảo.
+
 ---
 
 ## 2. Owner yêu cầu gì (nguyên văn)
@@ -88,6 +90,8 @@ bundle chốt, mang `champion_bt=99` là số giữ chỗ).
 | **V10640 · MB** prior_region | 60 | 29 | **2** | **8** | 19 | 0,109 | 31,7%→21,7% | **−29,4tr** |
 | **V10640 · MT** nt_consensus | 60 | 23 | **2** | **5** | 16 | 0,453 | 35,0%→30,0% | **−24,5tr** |
 
+> ⚠ **RÚT LẠI — RL-072 (02/12/2026, V11234):** cột tiền của bảng trên đếm tối đa 1 nháy mỗi đài — số theo nháy ở ghi chú RL-072 đầu báo cáo (cùng tệp).
+
 Gộp hai nhánh MT+MB của V10640: **4 tốt / 13 xấu**, phép thử dấu **p = 0,049**.
 
 ### Đo theo cửa sổ ngày từng lớp được bật
@@ -131,6 +135,8 @@ cổng kiểm đạt **180/180**.
 
 Kịch bản 2, chi tiết theo miền: MN 40,0% (−22,2tr) · MT 35,0% (−12,9tr) · MB **31,7% (+12,1tr)**.
 
+> ⚠ **RÚT LẠI — RL-072 (02/12/2026, V11234):** theo nháy (trúng % không đổi): hiện tại −72,0tr · tắt 5 lớp giữ MN **+30,9tr** (MN −7,5 · MT +1,8 · MB +36,6) · tắt tất cả +6,4 · KB1 −13,2 · KB4 −62,2 · KB5 −62,2 · KB6 −47,5 · KB7 −37,7tr — số TRONG cửa sổ chọn, không phải dự báo lời. Bảng «MB · chỉ V10640 (<01/07)» chưa tính lại.
+
 ---
 
 ## 5. Ba phép kiểm chắc chắn — đều đạt
@@ -140,6 +146,8 @@ Kịch bản 2, chi tiết theo miền: MN 40,0% (−22,2tr) · MT 35,0% (−12,
 | **McNemar** (so từng ngày, dữ liệu ghép cặp) | 15 ngày kịch bản 2 thắng / 3 ngày thua · **p = 0,0075** | ✓ |
 | **Bootstrap** bốc lại 60 ngày 20.000 lần | thắng **99,9%** · trung vị +73,5tr · khoảng 95% **[+29,4tr, +122,5tr]** | ✓ |
 | **Chia đôi thời gian** | tháng 6: −37,0 → −2,8tr · tháng 7: −59,5 → −20,2tr | ✓ cùng chiều |
+
+> ⚠ **RÚT LẠI — RL-072 (02/12/2026, V11234):** theo nháy: bootstrap thắng 100%, trung vị **+102,9tr**, khoảng 95% [+44,1; +166,6]; tháng 6 −32,1 → +21,8 · tháng 7 −39,9 → +9,2; McNemar 15 / 3 không đổi.
 
 Chia đôi theo miền (kiểm chéo): MN giống hệt ở cả hai nửa (đúng — lớp MN giữ nguyên ở cả hai kịch
 bản, đây là phép kiểm tự đối chứng). MT và MB đều cải thiện ở cả hai nửa.
@@ -157,6 +165,8 @@ Mô phỏng chuỗi cho ra **8 kịch bản**. Owner chọn kịch bản 2 sau k
 | Kịch bản 1 — chỉ tắt V10640 cho MB+MT | Loại: bỏ sót V10767/V10789/V10790, chỉ thu hồi 39,2tr thay vì 73,5tr |
 | Kịch bản 6/7 — tắt lẻ từng lớp | Loại: thu hồi ít (14,7–24,5tr) vì các lớp đè lên nhau, tắt lẻ không cắt được chuỗi |
 | **Chạy song song đo tiếp 2 tuần** | **Owner từ chối:** *"Đừng có D chạy song song nữa, số liệu có rõ ràng rồi mà đo hoài"* |
+
+> ⚠ **RÚT LẠI — RL-072 (02/12/2026, V11234):** theo nháy: «thu hồi 39,2tr thay vì 73,5tr» → 58,8 thay vì 102,9 · «mất +14,7tr của lớp MN» / «vứt +14,7tr» → +24,5 · «(14,7–24,5tr)» → 24,5–34,3tr. Lựa chọn kịch bản 2 không đổi.
 
 Vì sao **giữ lớp MN** dù nó chưa đạt chuẩn chắc chắn (p=0,754): đây là phương án **đo được tốt
 nhất**, và bỏ nó là chủ động vứt +14,7tr đã quan sát được. Bù lại đặt ngưỡng hành động bằng văn
@@ -204,6 +214,8 @@ Lỗi này sống nhiều tháng vì **không có chỗ nào đối chiếu** s�
 **Một — vẫn lỗ.** Ngay cả phương án tốt nhất vẫn **−23,0tr/60 ngày**. Đây là bớt chảy máu, chưa
 phải hệ thống có lãi. Chỉ miền Bắc thành có lãi.
 
+> ⚠ **RÚT LẠI — RL-072 (02/12/2026, V11234):** «−23,0tr/60 ngày» và «Giữ vì +14,7tr» đếm tối đa 1 nháy mỗi đài; theo nháy phương án tốt nhất **+30,9tr/60 ngày** (số TRONG cửa sổ chọn, không phải dự báo lời) và lớp MN +24,5tr (p 0,549 — vẫn chưa chứng minh).
+
 **Hai — lớp MN chưa được chứng minh.** Giữ vì +14,7tr là phương án đo được tốt nhất, **không phải
 vì đã chứng minh** (p = 0,754). Ngưỡng đã ghi thành văn bản: rà **31/08**, nếu âm tiền thì tắt
 nốt, không hỏi lại (FU-183).
@@ -226,6 +238,8 @@ Lịch sử `_v10640_official_perslice_override.py` là một chu kỳ lặp:
 | V10753 (26/06) | MN +7,8pp · MB +7,5pp "robust cả 4 cửa sổ" | **đo tiến: MB −29,4tr** |
 | V10789 (09/07) | "+32,9M cả 2 nửa vs official −5,2M" | **đo tiến: −4,9tr** |
 | V10790 (09/07) | "60d BT 38% vs official 30%" | **đo tiến: −9,8tr** |
+
+> ⚠ **RÚT LẠI — RL-072 (02/12/2026, V11234):** «đo tiến: MB −29,4tr» → theo nháy −49,0 · V10790 «−9,8tr» → −4,9 · V10789 «−4,9tr» giữ nguyên.
 
 Chính comment trong file đã ghi *"d_w06 had DECAYED to baseline-level"* — tức chu kỳ này đã lặp
 ít nhất một lần trước đó mà không ai rút ra luật.

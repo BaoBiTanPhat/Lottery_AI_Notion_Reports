@@ -1824,6 +1824,9 @@ model đưa ra; n cần ở α 0,05 hai phía · sức mạnh 80%; "thước" �
    đã đọc ≥ 76 · ≈ 218 mới thấy tiêu đề (≈ 119 trùng CHANGELOG) · ~46 trang đáng mở chưa mở (`bu\bang_da_thu_bao_nhieu.md` dòng 13).
 6. **Trung vị gan 12 · 15 · 68** (CHANGELOG § V11055, 163 ngày) **hay 11 / 14 / 59** (Notion, không ghi cửa sổ).
 7. **Lớp ghi đè MN còn bật: 6 tốt / 4 xấu hay 7 cứu / 5 phá** — chưa đối chiếu định nghĩa (Phụ lục m07 vs `phuong_phap` §2.4).
+
+> ⚠ **RÚT LẠI — RL-071 · RL-072 (02/12/2026, V11234) — đính chính câu trên:** hai cặp số là HAI CỬA SỔ, cùng một định nghĩa (đếm cũ, tối đa 1 nháy mỗi đài): «6 tốt / 4 xấu» = 60 ngày 02/06–31/07 (V10917) · «7 cứu / 5 phá» = 01/08 → 25/11 (QD-081 6c). Theo nháy: 7 / 4 (+24,5tr) và 7 / 6 (+4,9tr).
+
 8. ~~Hai bản chép lời anh 31/07 13:11 (OD-20260731-A) lệch nhau~~ — **đã giải** bằng bản chép phiên gốc (`eeb49d3c-…jsonl` dòng 5271): CHANGELOG § V10893
    khớp nguyên văn; `OD-20260731-A.nguyen_van` bỏ hai câu giữa và tự thêm "MB" ⇒ đề xuất sửa sổ ở cuối Phần IV (b).
 9. **Họ quy luật 75 hay 104** — khác phạm vi (104 = 75 + 21 họ tìm thêm khi soát + 8 họ anh tự nêu).

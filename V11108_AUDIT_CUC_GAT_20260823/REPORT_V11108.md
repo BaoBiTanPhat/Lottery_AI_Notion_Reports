@@ -142,6 +142,8 @@ TỪNG CHẶNG · CẤM cờ bỏ-qua-cổng · §62 ba lớp + «TanPhatAI cầ
 | **lô 2 số** | `main.py:10076` — tính **SAU** ghi đè ⇒ bị kéo theo |
 | **lịch sử** | `V10917` (01/08, owner ký): TẮT MT + MB, GIỮ MN. Đo tiến 60 ngày: MT `−24,5tr` · MB `−29,4tr` · MN `+14,7tr` |
 
+> ⚠ **RÚT LẠI — RL-072 (02/12/2026, V11234):** số tiền đo tiến 60 ngày V10917 (02/06–31/07) đếm tối đa 1 nháy mỗi đài; theo nháy lớp MN **+24,5tr** (7 / 4) · MT nt_consensus −39,2 · MB prior_region −49,0; tắt 5 lớp, giữ MN: lợi **+102,9tr** thay +73,5 — cùng chiều, OD-20260801-A không đảo. Chi tiết + tái lập: sổ rút lại (kho riêng) RL-072 · `docs/phien_20261202/rut_lai/do_lai_v10916_nhay.py` (DB máy chủ, chỉ đọc).
+
 **Giải thích trọn vẹn** phát hiện cũ *«13/93 bundle có `bach_thu ≠ ranked[0]`, TẤT CẢ đều MN»*.
 
 **Đo lại tới 23/08** — tự chạy `_v10918_override_watch`, không lấy số của tác nhân:
