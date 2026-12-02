@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-02 12:05:27",
- "tong_thu_muc": 506,
- "latest_version": "V11229",
+ "_sinh_luc_vn": "2026-12-02 12:07:07",
+ "tong_thu_muc": 507,
+ "latest_version": "V11230",
  "latest": {
-  "version": "V11229",
+  "version": "V11230",
   "ngay": "2026-12-02",
-  "chu_de": "FU498 HOA VON THEO NHAY",
-  "thu_muc": "V11229_FU498_HOA_VON_THEO_NHAY_20261202",
+  "chu_de": "PLAYBOOK GIO HIEN HANH",
+  "thu_muc": "V11230_PLAYBOOK_GIO_HIEN_HANH_20261202",
   "bao_cao": [
-   "V11229_FU498_HOA_VON_THEO_NHAY_20261202/REPORT_V11229.md"
+   "V11230_PLAYBOOK_GIO_HIEN_HANH_20261202/REPORT_V11230.md"
   ],
   "ngu_canh": [
-   "V11229_FU498_HOA_VON_THEO_NHAY_20261202/CONVERSATION_CONTEXT_V11229_20261202.md"
+   "V11230_PLAYBOOK_GIO_HIEN_HANH_20261202/CONVERSATION_CONTEXT_V11230_20261202.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11230",
+   "ngay": "2026-12-02",
+   "chu_de": "PLAYBOOK GIO HIEN HANH",
+   "thu_muc": "V11230_PLAYBOOK_GIO_HIEN_HANH_20261202",
+   "bao_cao": [
+    "V11230_PLAYBOOK_GIO_HIEN_HANH_20261202/REPORT_V11230.md"
+   ],
+   "ngu_canh": [
+    "V11230_PLAYBOOK_GIO_HIEN_HANH_20261202/CONVERSATION_CONTEXT_V11230_20261202.md"
+   ]
+  },
   {
    "version": "V11229",
    "ngay": "2026-12-02",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11216_TONG_HOP_29_11_DE_XUAT_CUOI_G2_SOAT_20261129/CONVERSATION_CONTEXT_V11216_20261129.md"
-   ]
-  },
-  {
-   "version": "V11215",
-   "ngay": "2026-11-29",
-   "chu_de": "G3B THIET KE CHI MIEN PHI VA BAY CHI PHI",
-   "thu_muc": "V11215_G3B_THIET_KE_CHI_MIEN_PHI_VA_BAY_CHI_PHI_20261129",
-   "bao_cao": [
-    "V11215_G3B_THIET_KE_CHI_MIEN_PHI_VA_BAY_CHI_PHI_20261129/REPORT_V11215.md"
-   ],
-   "ngu_canh": [
-    "V11215_G3B_THIET_KE_CHI_MIEN_PHI_VA_BAY_CHI_PHI_20261129/CONVERSATION_CONTEXT_V11215_20261129.md"
    ]
   }
  ]

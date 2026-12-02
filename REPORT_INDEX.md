@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-02 12:05:27 (giờ VN) · **506 thư mục báo cáo**
+**Sinh lúc:** 2026-12-02 12:07:07 (giờ VN) · **507 thư mục báo cáo**
 
-**Mới nhất: `V11229`** — FU498 HOA VON THEO NHAY · 2026-12-02
+**Mới nhất: `V11230`** — PLAYBOOK GIO HIEN HANH · 2026-12-02
 
-- [REPORT_V11229.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11229_FU498_HOA_VON_THEO_NHAY_20261202/REPORT_V11229.md)
-- [CONVERSATION_CONTEXT_V11229_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11229_FU498_HOA_VON_THEO_NHAY_20261202/CONVERSATION_CONTEXT_V11229_20261202.md)
+- [REPORT_V11230.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11230_PLAYBOOK_GIO_HIEN_HANH_20261202/REPORT_V11230.md)
+- [CONVERSATION_CONTEXT_V11230_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11230_PLAYBOOK_GIO_HIEN_HANH_20261202/CONVERSATION_CONTEXT_V11230_20261202.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11230` | 2026-12-02 | PLAYBOOK GIO HIEN HANH | [REPORT_V11230.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11230_PLAYBOOK_GIO_HIEN_HANH_20261202/REPORT_V11230.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11230_PLAYBOOK_GIO_HIEN_HANH_20261202/CONVERSATION_CONTEXT_V11230_20261202.md) | — |
 | `V11229` | 2026-12-02 | FU498 HOA VON THEO NHAY | [REPORT_V11229.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11229_FU498_HOA_VON_THEO_NHAY_20261202/REPORT_V11229.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11229_FU498_HOA_VON_THEO_NHAY_20261202/CONVERSATION_CONTEXT_V11229_20261202.md) | ✓ |
 | `V11228` | 2026-12-02 | FU496 CHU CU GIAO DIEN | [REPORT_V11228.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11228_FU496_CHU_CU_GIAO_DIEN_20261202/REPORT_V11228.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11228_FU496_CHU_CU_GIAO_DIEN_20261202/CONVERSATION_CONTEXT_V11228_20261202.md) | ✓ |
 | `V11227` | 2026-12-02 | FU480 MIEN TRU HEP RUT LAI | [REPORT_V11227.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11227_FU480_MIEN_TRU_HEP_RUT_LAI_20261202/REPORT_V11227.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11227_FU480_MIEN_TRU_HEP_RUT_LAI_20261202/CONVERSATION_CONTEXT_V11227_20261202.md) | ✓ |
