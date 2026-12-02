@@ -1,0 +1,48 @@
+[
+ {
+  "id": "RL-086",
+  "ngay_rut": "2026-12-02",
+  "cho_goc": "CHANGELOG.md § V11184 («cắt một nửa LLM không mất gì đo được») · docs/DUC_KET_HE_DU_DOAN_20261127.md hàng «roster gọn» · docs/FOLLOW_UP_TRACKER.md (G3 cắt chi API) · kho công khai V11208 evidence/DUC_KET_HE_DU_DOAN_20261127.md · V11212 REPORT hàng G3 — KHÔNG thuộc mục này: V11012:86 và FOLLOW_UP lịch sử «cắt theo TỐC ĐỘ thì không mất gì đo được» (phép đo khác, 07/08). Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md",
+  "nguyen_van_cau_sai": "«MB −0,74pp, p=1,0000 cả ba ⇒ cắt một nửa LLM không mất gì đo được» · «chất lượng không đổi — cắt một nửa LLM không phát hiện khác biệt (p = 1,0)» · «(a) ngưng nạp thêm — không mất gì đo được»",
+  "dieu_dung": "Phép chạy lại cắt nửa LLM không có khoảng tin cậy / ngưỡng phát hiện đã lưu. Phép đo gần nhất có khoảng tin cậy (LLM − ML, 817 ngày-miền): +0,86 ± 1,47 điểm, z +0,59 ⇒ khoảng 95% ≈ −2,0 … +3,7 điểm ⇒ chữ đúng «không phân biệt được» (RM-04 · RL-043).",
+  "phep_do_tai_lap": "docs/tong_ket_20261129/model/m11_phan_tich.py (+ m11_out.txt NHÓM toàn bộ)",
+  "quyet_dinh_da_dua_tren_so_sai": "Căn cứ G3b (cắt chi API · roster gọn) — kết luận giữ, chữ phải đúng.",
+  "dau_hieu": [
+   "cắt một nửa LLM không mất gì đo được",
+   "ngưng nạp thêm — không mất gì đo được",
+   "từ nay — không mất gì đo được",
+   "chất lượng không đổi — cắt một nửa LLM"
+  ],
+  "bao_cao": "V11247_* REPORT mục 3"
+ },
+ {
+  "id": "RL-087",
+  "ngay_rut": "2026-12-02",
+  "cho_goc": "CHANGELOG.md § V10694 (E6 scoreboard «V2 PASS 60d+90d») · docs/CURRENT_TRUTH_SSOT.md hàng «E6 scoreboard» · docs/DECISION_LOG.md («MB_PERPOS V2 PASS») — kho công khai không chép số này. Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md",
+  "nguyen_van_cau_sai": "«MB_PERPOS V2 PASS: 60d top1=26.7% (ctrl 15%), 90d top1=24.4% (ctrl 21.1%)» · «V2 PASS cả 2» · «E6 scoreboard (V2 PASS 60d+90d)»",
+  "dieu_dung": "PASS là chấm hồi cứu. Đo tiến (dòng tạo trước giờ xổ) 178 ngày, mb_experimental_preview_shadow 05/04 → 29/11: 23,6% vs nền 23,7%, z −0,05; tiền −10,0 tr (ngẫu nhiên −4,8 ± 33,8 tr), z −0,15 ⇒ không khác ngẫu nhiên.",
+  "phep_do_tai_lap": "docs/tong_ket_20261129/lane_choi/lane_choi.md hàng MB_PERPOS_RULEDRIVEN_V2 (bộ ghi s01 → s08)",
+  "quyet_dinh_da_dua_tren_so_sai": "Nhãn PASS giữ lane MB_PERPOS chạy bóng tới G4 (cron dừng 02/12, V11221); không quyết định chơi tiền nào.",
+  "dau_hieu": [
+   "MB_PERPOS V2 PASS",
+   "V2 PASS cả 2",
+   "V2 PASS 60d+90d"
+  ],
+  "bao_cao": "V11247_* REPORT mục 3"
+ },
+ {
+  "id": "RL-088",
+  "ngay_rut": "2026-12-02",
+  "cho_goc": "CHANGELOG.md § V10636-FORWARD-AUDIT-SETUP (dòng V10636-MAIN) · kho công khai V10667_RULES_PER_REGION_DETAILED_PUBLIC_SAFE/V10673_SESSION_RULE_DIGGING_JOURNEY_VN.md (hàng V10636-main «T7 EITHER +22.5pp» — số khác, cùng luật, chưa đo lại riêng). Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md",
+  "nguyen_van_cau_sai": "«Discovered T7 Saturday broad signal (74.23% EITHER, +12.11pp, n=326, p<0.001)» · «✅ T7 EITHER +22.5pp»",
+  "dieu_dung": "So với nền trung bình 62,2% thay vì nền từng ngày; cùng 326 thứ Bảy, nền từng ngày 71,6%: 74,2% vs 71,6%, +2,7 điểm, z +1,06 ⇒ không khác ngẫu nhiên.",
+  "phep_do_tai_lap": "docs/tong_ket_20261129/quy_luat/q08_v10687_v10636main.py (+ q08_out.txt «thu T7»)",
+  "quyet_dinh_da_dua_tren_so_sai": "Luật vào các sổ luật cũ; không quyết định chơi tiền nào.",
+  "dau_hieu": [
+   "74.23% EITHER",
+   "+12.11pp",
+   "T7 EITHER +22.5pp"
+  ],
+  "bao_cao": "V11247_* REPORT mục 3"
+ }
+]

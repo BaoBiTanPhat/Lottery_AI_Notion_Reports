@@ -24,6 +24,8 @@ vẫn mở thêm hàng chục thử nghiệm.
 
 ## 2. Đã thử gì — ra sao
 
+> ⚠ **RÚT LẠI — RL-086 (02/12/2026, V11247 · FU-482 N14):** «cắt một nửa LLM không mất gì đo được» · «chất lượng không đổi» · «ngưng nạp thêm — không mất gì đo được» NÓI QUÁ: phép chạy lại cắt nửa LLM (MN −0,79 · MT +0,72 · MB −0,74 điểm, p 1,0) không có khoảng tin cậy / ngưỡng phát hiện nào đã lưu, nên không chứng minh được «không mất gì». Phép đo gần nhất có khoảng tin cậy (LLM − ML, 817 ngày-miền): +0,86 ± 1,47 điểm, z +0,59 ⇒ khoảng 95% ≈ −2,0 … +3,7 điểm — không loại trừ được chênh dưới ~3,7 điểm ⇒ chữ đúng: «không phân biệt được» (RM-04 · tiền lệ RL-043). Đo lại: `docs/tong_ket_20261129/model/m11_phan_tich.py` (+ `m11_out.txt`, NHÓM toàn bộ). Quyết định đã dựa vào: căn cứ G3b (cắt chi API · roster gọn) — kết luận GIỮ, chỉ chữ phải đúng. Chi tiết: sổ rút lại (kho riêng) RL-086.
+
 | thứ đã thử | kết quả | nguồn |
 |---|---|---|
 | đội hình lớn: 27 model AI, ~56 lượt gọi/ngày (01/08–13/09) | không model nào hơn ngẫu nhiên | V11206 |

@@ -45,6 +45,8 @@ Cả cuộc trò chuyện đã test **38 đợt giả thuyết**, gom thành **1
 
 ## 2. Chi tiết từng đợt owner trực tiếp yêu cầu (checkpoint)
 
+> ⚠ **RÚT LẠI — RL-088 (02/12/2026, V11247 · FU-482 N15):** «T7 Saturday broad signal (74.23% EITHER, +12.11pp, n=326, p<0.001)» (V10636-MAIN: GĐB MB D-1 → MN/MT) so với nền TRUNG BÌNH 62,2% thay vì nền TỪNG NGÀY — cùng 326 thứ Bảy, nền từng ngày 71,6%: 74,2% vs 71,6%, +2,7 điểm, z +1,06 ⇒ không khác ngẫu nhiên. (Số «+22,5pp» ở bản công khai V10673 là cùng luật, cùng kiểu nền trung bình — chưa đo lại riêng con số đó.) Đo lại: `docs/tong_ket_20261129/quy_luat/q08_v10687_v10636main.py` (+ `q08_out.txt` «thu T7»). Quyết định đã dựa vào: luật vào các sổ luật cũ; không quyết định chơi tiền nào. Chi tiết: sổ rút lại (kho riêng) RL-088.
+
 | Owner hỏi | Đợt | Kết luận | Mạnh nhất |
 |---|---|---|---|
 | MB G4/G6/G7 thêm làm nguồn | FU4 | 🟡 13 pre-register STABLE_ALL | MN←MB:G4#2:TAIL_HEAD D-6 +4.84pp (H2) |
