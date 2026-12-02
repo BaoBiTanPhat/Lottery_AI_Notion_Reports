@@ -1,0 +1,6 @@
+K1 ✓ sha khớp True · biên dịch + số job cu (24, True) · moi (24, True)
+K2 ✓ mã khác nhau ['BTN'] · BTN cu Bạc Liêu → moi Bình Thuận
+K3 ✓ lịch thật 10 tuần T2/T3/T4 = bảng mới True · dòng khác ngoài MN T2–T4: 0
+K4 ✓ /choi compute_board 3 miền: mã cũ = mã mới (bỏ khoá giờ chạy)
+K5 ✓ _truoc_moc 9 ca: [True, True, True, True, True, True, True, True, True]
+CHAY_KHO_V11231=DAT

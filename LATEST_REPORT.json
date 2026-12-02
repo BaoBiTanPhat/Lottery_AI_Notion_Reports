@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-02 12:07:07",
- "tong_thu_muc": 507,
- "latest_version": "V11230",
+ "_sinh_luc_vn": "2026-12-02 12:37:23",
+ "tong_thu_muc": 508,
+ "latest_version": "V11231",
  "latest": {
-  "version": "V11230",
+  "version": "V11231",
   "ngay": "2026-12-02",
-  "chu_de": "PLAYBOOK GIO HIEN HANH",
-  "thu_muc": "V11230_PLAYBOOK_GIO_HIEN_HANH_20261202",
+  "chu_de": "FU494 NHAN DAI CHOI TRUOC MOC BTN",
+  "thu_muc": "V11231_FU494_NHAN_DAI_CHOI_TRUOC_MOC_BTN_20261202",
   "bao_cao": [
-   "V11230_PLAYBOOK_GIO_HIEN_HANH_20261202/REPORT_V11230.md"
+   "V11231_FU494_NHAN_DAI_CHOI_TRUOC_MOC_BTN_20261202/REPORT_V11231.md"
   ],
   "ngu_canh": [
-   "V11230_PLAYBOOK_GIO_HIEN_HANH_20261202/CONVERSATION_CONTEXT_V11230_20261202.md"
+   "V11231_FU494_NHAN_DAI_CHOI_TRUOC_MOC_BTN_20261202/CONVERSATION_CONTEXT_V11231_20261202.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11231",
+   "ngay": "2026-12-02",
+   "chu_de": "FU494 NHAN DAI CHOI TRUOC MOC BTN",
+   "thu_muc": "V11231_FU494_NHAN_DAI_CHOI_TRUOC_MOC_BTN_20261202",
+   "bao_cao": [
+    "V11231_FU494_NHAN_DAI_CHOI_TRUOC_MOC_BTN_20261202/REPORT_V11231.md"
+   ],
+   "ngu_canh": [
+    "V11231_FU494_NHAN_DAI_CHOI_TRUOC_MOC_BTN_20261202/CONVERSATION_CONTEXT_V11231_20261202.md"
+   ]
+  },
   {
    "version": "V11230",
    "ngay": "2026-12-02",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129/CONVERSATION_CONTEXT_V11217_20261129.md"
-   ]
-  },
-  {
-   "version": "V11216",
-   "ngay": "2026-11-29",
-   "chu_de": "TONG HOP 29 11 DE XUAT CUOI G2 SOAT",
-   "thu_muc": "V11216_TONG_HOP_29_11_DE_XUAT_CUOI_G2_SOAT_20261129",
-   "bao_cao": [
-    "V11216_TONG_HOP_29_11_DE_XUAT_CUOI_G2_SOAT_20261129/REPORT_V11216.md"
-   ],
-   "ngu_canh": [
-    "V11216_TONG_HOP_29_11_DE_XUAT_CUOI_G2_SOAT_20261129/CONVERSATION_CONTEXT_V11216_20261129.md"
    ]
   }
  ]

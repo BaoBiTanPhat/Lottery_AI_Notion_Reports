@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 12:07:07 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 12:37:23 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -53,7 +53,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11230` — PLAYBOOK GIO HIEN HANH (2026-12-02)
+**Báo cáo mới nhất:** `V11231` — FU494 NHAN DAI CHOI TRUOC MOC BTN (2026-12-02)
 
 ---
 
