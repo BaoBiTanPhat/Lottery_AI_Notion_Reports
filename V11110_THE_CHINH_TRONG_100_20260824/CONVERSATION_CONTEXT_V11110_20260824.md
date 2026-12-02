@@ -101,6 +101,8 @@ nó.**
 
 Hai điều đúng chồng lên nhau thành một điều **không ai ký**.
 
+> ⚠ **RÚT LẠI — RL-075 (02/12/2026, V11236; rút lần đầu 24/08 trong sổ FU-437):** «Không ai ký điều đó» — SAI: owner ĐÃ ký, hai lần — QD-049 (00:33 09/08: GIỮ cơ chế cổng chặn số; «cái phải sửa là CÂU MÔ TẢ trong tài liệu, không phải code»; `publish_ready=False` ⇒ API trả `bundle=None` ⇒ 0 ô số là ĐÚNG THIẾT KẾ) và QD-054 mục (2) (FU-381 phương án A) — tra `docs/OWNER_DECISION_LEDGER.json` · quyết định đã dựa vào: câu hỏi FU-437 trình owner bị đóng khung sai; V11113 đo lật thêm một phần cách đóng khung; QD-086 C10 (01/12) sau đó THAY QD-049 bằng «luôn ra số, thiếu model thì nhãn DEGRADED».
+
 Đây là loại lỗi mà không cổng nào trong kho bắt được, vì mỗi cổng chỉ soi **một** quyết định.
 
 ---

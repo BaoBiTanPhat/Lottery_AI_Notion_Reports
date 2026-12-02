@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 13:14:07 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 13:22:54 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -11,8 +11,6 @@
 | `FU-484` | `QD0212` | Cổng phiếu MB ĐÃ TẮT 01/12 (QD-087 Câu B, V11220) — kiểm bundle MB 02/ | **02/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-304` | `TK0312` | Đính chính DO_TIEN 15 → 45 — GIỮ — agent làm (rà mục quá hạn ngày 02/1 | **03/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-377` | `TK0312-1` | ĐÍNH CHÍNH khung «MB lỗi PHỦ / MN-MT lỗi CHỌN» (03/07) — GIỮ — agent l | **03/12** | `MEASURED_ROOT_CAUSE` |
-| `FU-436` | `SC0312-1` | RÚT LẠI — SAI CẢ HAI VẾ. Em không tra bảng override trước khi kết luận | **03/12** | `FALSE_NEGATIVE` |
-| `FU-437` | `UI0312-2` | RÚT LẠI — OWNER ĐÃ KÝ, EM VIẾT «KHÔNG AI KÝ» — GIỮ — agent làm (rà mục | **03/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-445` | `KS0312-2` | DEGRADED_BODY_OVER_HTTP CHƯA XÁC MINH — GIỮ — chờ owner (rà mục quá hạ | **03/12** | `OWNER_DECISION_NEEDED` |
 | `FU-349` | `KS0312-1` | Claude Code KHÔNG chạy hook đầu phiên — ĐÃ CẮM hook SessionStart (V112 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-506` | `SC0312` | Trọng số thống kê rò giữa các miền — Câu D-4 ĐÃ CÀI 09:31 02/12 (V1122 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
@@ -79,7 +77,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11234` — RUT LAI RL071 073 NHAY CHOI (2026-12-02)
+**Báo cáo mới nhất:** `V11236` — RUT LAI RL074 075 FU436 FU437 (2026-12-02)
 
 ---
 

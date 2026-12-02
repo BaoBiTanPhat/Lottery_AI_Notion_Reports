@@ -241,6 +241,8 @@ lúc này là **hạ sàn cho hết đỏ** — owner cấm.
 **Không nâng trần 300s.** Có bằng chứng nó quá chặt cho `glm-5.1` (`p90 = 339s > 300s`), nhưng
 nâng trần là **đổi một biến production** trong phiên READ-ONLY, và cần **ngưỡng đo trước/sau**.
 
+> ⚠ **RÚT LẠI — RL-074 (02/12/2026, V11236; rút lần đầu 24/08 ở V11111):** «`glm-5.1` có `p90 = 339 giây`, CAO HƠN chính cái trần 300 giây … `3× glm-5.1` + `1× deepseek-reasoner` — đúng hai model chậm nhất» và «quá chặt cho `glm-5.1` (`p90 = 339s > 300s`)» — SAI CẢ HAI VẾ: `glm-5.1` có trần RIÊNG 840s (`web/backend/_v10785_late_fill.py:31-38` `MODEL_HARD_TIMEOUT_OVERRIDES`, từ V10931 01/08) và đường official truyền trần riêng đó; đo timeout 60 ngày (REPORT_V11111): trần 300s chỉ nổ ở 50 lượt không gán được model + 2 lượt `deepseek-reasoner` — KHÔNG có sự kiện timeout nào của `glm-5.1`; `p90` đo từ `MODEL_CALL_END` bị méo bởi bể song song (FU-425) · quyết định đã dựa vào: không có (chính đoạn này kết luận «không nâng trần»); `glm-5.1` đã rời đội AI (QD-087).
+
 ---
 
 ## 5 · ĐÃ LÀM GÌ
