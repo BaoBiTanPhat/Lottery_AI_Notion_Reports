@@ -1,5 +1,7 @@
 # V75 — NEXT-ACTION PROPOSAL (post-V74)
 
+> ⚠ **RÚT LẠI — RL-077 (02/12/2026, V11238 · FU-473):** các tỉ lệ / tiền / so sánh hiệu quả của tầng CONSENSUS · HYBRID · HIGH trong tài liệu này (V69 → V77 và các bảng tổng hợp trích lại sau đó) đo trên bản tính bù 14 ngày hoặc bản chạy lại 19:00 SAU giờ xổ — trước giờ xổ tầng CONSENSUS ở MT chưa từng có dòng nào; số «HYBRID» MT trước giờ xổ thực chất là số V67 (AE) tính 23:40 đêm trước (kiểm độc lập V11214: 0 dòng lane trước xổ · mã scheduler · chính mục V77). Số V67 / V68 (AE) tính bù trong cửa sổ dựng phương pháp, n ≤ 14 ngày mỗi miền — chưa được phép kết luận (RM-04). Đo sạch về sau (V11214, `_v11214_so_sanh_phuong_phap.py`, DB máy chủ chỉ đọc): `MT_HYBRID_V1` ngoài mẫu 11/05 → 30/06 −2,4tr (z −0,01); 01/07 → 28/11, tính việc chọn trong 180 chuỗi: p 0,13–0,18 ⇒ `MAY_RUI` · quyết định đã dựa vào: trạng thái «owner-final balanced» V73 (07/05) và nhãn V82 (RL-069) — lane đã dừng (QD-089 G4), không còn hiệu lực.
+
 **Date:** 2026-05-07 11:55 VN
 **Scope:** test-lane only / governance only / measurement only. ZERO official touch unless explicitly owner-approved.
 **Audience:** owner — chọn ưu tiên để em triển khai.
@@ -141,6 +143,8 @@ Thêm section vào UI:
 - Pending/duplicate/readiness warnings inline
 - Latency band per model (xanh/vàng/đỏ)
 
+> ⚠ **RÚT LẠI — RL-077 (02/12/2026, V11238 · FU-473):** số trúng / lời của bộ k số (lô2 · lô3 · xiên) và so OFFICIAL / HYBRID / CONSENSUS / C-16 ở đây cùng họ: đo trên bản tính bù 14 ngày / chạy lại SAU giờ xổ, MỘT cửa sổ duy nhất — không phải hiệu quả chơi được (xem ghi chú đầu tệp).
+
 **Risk:** Read-only UI. Frontend only. ZERO backend write.
 
 ### P1-4. Per-station + per-weekday consensus
@@ -174,6 +178,8 @@ Phân tích từng region xem method nào ổn định nhất:
 - MB: HYBRID 50% (vs official 28.6%) — biggest delta, cần 30d confirm
 
 ### P2-4. Lo3 / Xien 2-3 axis consensus
+
+> ⚠ **RÚT LẠI — RL-077 (02/12/2026, V11238 · FU-473):** số trúng / lời của bộ k số (lô2 · lô3 · xiên) và so OFFICIAL / HYBRID / CONSENSUS / C-16 ở đây cùng họ: đo trên bản tính bù 14 ngày / chạy lại SAU giờ xổ, MỘT cửa sổ duy nhất — không phải hiệu quả chơi được (xem ghi chú đầu tệp).
 
 Hiện CONSENSUS chỉ cover BT. Mở rộng:
 - LO3 strict 3-digit consensus

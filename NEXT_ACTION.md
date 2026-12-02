@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 13:30:36 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 13:44:09 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -17,7 +17,6 @@
 | `FU-131` | `DPLX-131` | Khối «Trải nghiệm hôm nay» /du-doan-test — GIỮ MỞ `BLOCKED` (agent tự  | **03/12** | `BLOCKED` |
 | `FU-308` | `TK0512` | V10770 đánh dấu SUPERSEDED — GIỮ — agent làm (rà mục quá hạn ngày 02/1 | **05/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-504` | `TD0512` | gpt-oss-120b trả rỗng 4/24 lượt trong 7 ngày (25/11 cả 3 miền | **05/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-473` | `BC0512-1` | Rút lại các tuyên bố hiệu quả HYBRID/ADAPTIVE đo sau giờ xổ hoặc trong | **05/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-507` | `QD0612-2` | Khung đầu /monitoring: chuỗi trượt bạch thủ ≥ 5 ngày (§36G) báo ĐỎ + « | **06/12** | `OWNER_DECISION_NEEDED` |
 | `FU-481` | `QD0612-1` | Bộ câu tổng kết — Câu C (giữ) | **06/12** | `OWNER_DECISION_NEEDED` |
 | `FU-482` | `TK0612` | 17 đề xuất rút lại MỚI (N1–N17) từ tổng kết V11218 — ghi sổ `SO_RUT_LA | **06/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -25,6 +24,7 @@
 | `FU-454` | `KS0712-1` | Cổng tự kiểm đỏ 16 tuần + MB_WATCHDOG báo giả — MB_WATCHDOG — GIỮ — th | **07/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-270` | `SC0712-2` | Bộ chấm lane test đứng từ 03/08 — owner: đóng khi lane dừng (QD-086 C1 | **07/12** | `OWNER_LOCK` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
+| `FU-508` | `BC0912-2` | Rút lại tuyên bố lợi thế lane AE / HYBRID tháng 6–11 (đo trong cửa sổ  | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-188` | `BC0912` | Tồn đọng báo cáo A55 — GIỮ — chờ owner (rà mục quá hạn ngày 02/12) | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-224` | `UI0912-1` | Dọn trang frontend trùng/chết — GIỮ — chờ owner (rà mục quá hạn ngày 0 | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-250` | `KS0912-1` | Soát nốt cổng còn thoát 0 khi trượt — GIỮ — agent làm (rà mục quá hạn  | **09/12** | `MEASURED_ROOT_CAUSE` |
@@ -75,7 +75,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11237` — FU304 RL076 DO TIEN FU377 (2026-12-02)
+**Báo cáo mới nhất:** `V11238` — FU473 RUT LAI HYBRID CONSENSUS (2026-12-02)
 
 ---
 

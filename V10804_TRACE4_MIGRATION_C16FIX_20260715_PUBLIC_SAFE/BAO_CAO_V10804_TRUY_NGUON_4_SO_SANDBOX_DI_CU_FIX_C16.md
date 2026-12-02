@@ -25,6 +25,8 @@
 - money_board_daily_lock MT 15/07 = ["17","19"], method `MT_HYBRID_V1 + MT_STRENGTH_WEIGHTED_V52_5_2`, lock 16:40:54 (trước xổ 17:15) → **17 NỔ MT**.
 - 17 = **BT official MT ngày 14/07 vừa trượt** → MT_HYBRID_V1 đánh LẠI số vừa trượt. KHÔNG phải may mắn thuần: khớp đúng pattern H1 (dưới). MT_HYBRID_V1 lịch sử BT 29/68 = **43%** (68 ngày) so official MT 30d chỉ 20%.
 
+> ⚠ **RÚT LẠI — RL-078 (02/12/2026, V11238 · FU-473):** «MT_HYBRID_V1 lịch sử BT 29/68 = 43% (> official MT 20% 30d)» — SAI THƯỚC: tính bằng `_v10804_migration_sandbox.py:188-212` (`GROUP BY run_date`, không xác định dòng nào trong ngày) trên `experimental_preview_shadow` — bảng bị ghi lại SAU giờ xổ (137/150 ngày khác bản trước xổ, V11214) — rồi so với official MT 30 ngày (khác cửa sổ, khác nền). Câu «khớp H1 (45.9% vs null 34.8%, p≈0.027), không phải may mắn thuần» trái với chính cảnh báo gốc «~25 test ngầm … CHƯA vượt ngưỡng đa-so-sánh». Đo sạch (V11214): bản trước giờ xổ của lane là số AE tính 23:40 đêm trước; ngoài mẫu 11/05 → 30/06 −2,4tr (z −0,01) ⇒ `MAY_RUI` · quyết định đã dựa vào: không có (giải thích sau sự kiện cho số 17 MT 14/07).
+
 ## 2. SANDBOX DI CƯ — kiểm mọi giả thuyết owner (120 ngày, null HOÁN VỊ 4000 sim)
 
 Phương pháp: giữ nguyên picks, xáo ngày-kết-quả cùng miền (uniform + weekday-matched + day-block) — chuẩn hơn "random số" vì pick của hệ dồn vào đuôi phổ biến.

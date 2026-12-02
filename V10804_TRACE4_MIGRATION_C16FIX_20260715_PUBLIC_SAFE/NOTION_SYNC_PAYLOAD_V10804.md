@@ -10,6 +10,8 @@
 - Audit prompt 3 miền: fix header MT (5 nhãn → 3 đài, alias QB/QT); PHÁT HIỆN khối "CHỈ SỐ ĐỊNH LƯỢNG" dùng chung 129 đuôi 9 đài cả 3 miền → "ĐỀ XUẤT PYTHON: 96, 57" y hệt trong 3 prompt = nguồn herding xuyên miền → chờ owner ký CP-L6.
 - Prompt V10768 pre/post: MT pool KHÔNG giảm (55.8→56.2%); official MT 13→29%, MB 7→14%, MN 40→29%; herd share tăng MT/MB. Ứng viên thay API đợt cắt: gemini-2.5-flash (29%), gpt-5-mini (36%); giữ opus-4-6 (86%), qwen3-max (73%), deepseek-pro-real (64%).
 
+> ⚠ **RÚT LẠI — RL-078 (02/12/2026, V11238 · FU-473):** «MT_HYBRID_V1 lịch sử BT 29/68 = 43% (> official MT 20% 30d)» — SAI THƯỚC: tính bằng `_v10804_migration_sandbox.py:188-212` (`GROUP BY run_date`, không xác định dòng nào trong ngày) trên `experimental_preview_shadow` — bảng bị ghi lại SAU giờ xổ (137/150 ngày khác bản trước xổ, V11214) — rồi so với official MT 30 ngày (khác cửa sổ, khác nền). Câu «khớp H1 (45.9% vs null 34.8%, p≈0.027), không phải may mắn thuần» trái với chính cảnh báo gốc «~25 test ngầm … CHƯA vượt ngưỡng đa-so-sánh». Đo sạch (V11214): bản trước giờ xổ của lane là số AE tính 23:40 đêm trước; ngoài mẫu 11/05 → 30/06 −2,4tr (z −0,01) ⇒ `MAY_RUI` · quyết định đã dựa vào: không có (giải thích sau sự kiện cho số 17 MT 14/07).
+
 **An toàn**: hash 4 bảng official pre=post IDENTICAL; /du-doan, selector, T-chốt không đụng; rollback backups/v10804_pre.
 
 **Quyết định chờ owner**: (1) CP-L6 — khối định lượng per-miền + danh sách cắt/thay API; (2) sau 30d — promote/huỷ H3b.

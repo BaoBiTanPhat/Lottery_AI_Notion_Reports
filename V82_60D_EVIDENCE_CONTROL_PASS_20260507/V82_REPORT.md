@@ -1,5 +1,7 @@
 # V82 — 60D EVIDENCE CONTROL PASS — Báo cáo tiếng Việt
 
+> ⚠ **RÚT LẠI — RL-077 (02/12/2026, V11238 · FU-473):** các tỉ lệ / tiền / so sánh hiệu quả của tầng CONSENSUS · HYBRID · HIGH trong tài liệu này (V69 → V77 và các bảng tổng hợp trích lại sau đó) đo trên bản tính bù 14 ngày hoặc bản chạy lại 19:00 SAU giờ xổ — trước giờ xổ tầng CONSENSUS ở MT chưa từng có dòng nào; số «HYBRID» MT trước giờ xổ thực chất là số V67 (AE) tính 23:40 đêm trước (kiểm độc lập V11214: 0 dòng lane trước xổ · mã scheduler · chính mục V77). Số V67 / V68 (AE) tính bù trong cửa sổ dựng phương pháp, n ≤ 14 ngày mỗi miền — chưa được phép kết luận (RM-04). Đo sạch về sau (V11214, `_v11214_so_sanh_phuong_phap.py`, DB máy chủ chỉ đọc): `MT_HYBRID_V1` ngoài mẫu 11/05 → 30/06 −2,4tr (z −0,01); 01/07 → 28/11, tính việc chọn trong 180 chuỗi: p 0,13–0,18 ⇒ `MAY_RUI` · quyết định đã dựa vào: trạng thái «owner-final balanced» V73 (07/05) và nhãn V82 (RL-069) — lane đã dừng (QD-089 G4), không còn hiệu lực.
+
 Ngày: 2026-05-07T23:05:06+07:00
 Trạng thái: SHADOW ONLY — KHÔNG động official.
 
@@ -41,6 +43,8 @@ Chi tiết: `evidence/p0_status_matrix.md`.
 | MN_SPECIALIST_ROSTER_V1 | 51.7% (31/60) | 60 | 4 | 0 | +4 | **PROMOTION_CANDIDATE_CLEAN** |
 | AI_HERD | 48.3% (29/60) | 60 | 6 | 4 | +2 | PARITY+ |
 | OFFICIAL | 45.0% (27/60) | 60 | 0 | 0 | baseline | BASELINE |
+
+> ⚠ **RÚT LẠI — RL-069 (02/12/2026, V11221; gắn tại bản công khai ở V11238):** các nhãn «PROMOTION_CANDIDATE_CLEAN» · «PROMOTION_CANDIDATE_AFTER_DOSSIER» · «MN_2_PROMOTION_CANDIDATES_60D_CLEAN» là nhãn VIẾT TAY, không qua ngưỡng thống kê nào: n 41–60; McNemar trên chính cột Sv/Br: MN AI_CHAIN 5/1 p 0,22 · MN SPECIALIST 4/0 p 0,13 · MB SPECIALIST 5/0 p 0,06 · MT AI_HERD 8/12 p 0,50 — 0/12 phép p < 0,05 · quyết định đã dựa vào: không quyết định owner nào. Chi tiết: `docs/SO_RUT_LAI.json` RL-069.
 
 → MN có ≥ 2 method beat OFFICIAL +6.7pp đến +7.5pp 60d, nhưng chưa promote vì cần 14d fresh live + dossier owner OK.
 

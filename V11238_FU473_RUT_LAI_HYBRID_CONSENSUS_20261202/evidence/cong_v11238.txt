@@ -1,0 +1,5 @@
+V11238 — đầu ra hai cổng trên 35 tệp công khai đã chèn ghi chú (chạy 2026-12-02 13:42:59)
+  quét       : 35 tệp báo cáo mới
+  ✓ [cổng] PRJ_RETRACTION=SACH — không chỗ nào trích lại kết luận đã rút
+  quét           : 35 tệp báo cáo mới
+  ✓ [cổng] PRJ_WINDOW=SACH — không chỗ nào trích một cửa sổ cho tuyên bố hiệu quả

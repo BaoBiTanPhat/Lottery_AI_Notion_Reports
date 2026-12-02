@@ -1,5 +1,7 @@
 # READ THIS FIRST — V77 Post-Closeout Incident Audit (2026-05-07)
 
+> ⚠ **RÚT LẠI — RL-077 (02/12/2026, V11238 · FU-473):** các tỉ lệ / tiền / so sánh hiệu quả của tầng CONSENSUS · HYBRID · HIGH trong tài liệu này (V69 → V77 và các bảng tổng hợp trích lại sau đó) đo trên bản tính bù 14 ngày hoặc bản chạy lại 19:00 SAU giờ xổ — trước giờ xổ tầng CONSENSUS ở MT chưa từng có dòng nào; số «HYBRID» MT trước giờ xổ thực chất là số V67 (AE) tính 23:40 đêm trước (kiểm độc lập V11214: 0 dòng lane trước xổ · mã scheduler · chính mục V77). Số V67 / V68 (AE) tính bù trong cửa sổ dựng phương pháp, n ≤ 14 ngày mỗi miền — chưa được phép kết luận (RM-04). Đo sạch về sau (V11214, `_v11214_so_sanh_phuong_phap.py`, DB máy chủ chỉ đọc): `MT_HYBRID_V1` ngoài mẫu 11/05 → 30/06 −2,4tr (z −0,01); 01/07 → 28/11, tính việc chọn trong 180 chuỗi: p 0,13–0,18 ⇒ `MAY_RUI` · quyết định đã dựa vào: trạng thái «owner-final balanced» V73 (07/05) và nhãn V82 (RL-069) — lane đã dừng (QD-089 G4), không còn hiệu lực.
+
 ## Context
 
 Owner báo: dự đoán hôm nay rất tệ, MN đã tệ 4 ngày liên tục, MB cũng tệ. Yêu cầu emergency audit sau chu kỳ xổ số 2026-05-07 đã kết thúc.
@@ -9,6 +11,8 @@ Owner báo: dự đoán hôm nay rất tệ, MN đã tệ 4 ngày liên tục, M
 ## TL;DR — One-Paragraph Summary
 
 V77 đã chạy emergency audit sau khi 3 miền MN/MT/MB đã closeout 2026-05-07. **Owner verdict đúng cho MN và MB**: OFFICIAL **MN 0/4 ngày**, **MB 0/4 ngày** trong 4 ngày liên tiếp 2026-05-04..05-07 — đây là cold streak có thật (regime shift), KHÔNG phải lỗi hệ thống. **MT vẫn ổn**: OFFICIAL 4/4 ngày perfect. Audit phát hiện 1 lỗi timing trong test-lane: V70 CONSENSUS cron 23:45 thực tế fire lúc 01:50 VN (delayed) — TRƯỚC khi daily `/du-doan-test` runner ghi BUDGET/AI_CHAIN/SPECIALIST/NO_TOKEN_HERD picks → V70 chỉ thấy 1 vote V67 → `agreement_count=1` < `MIN_AGREEMENT=3` → không có consensus row → V73 HYBRID fallback về V67-only → MT hôm nay V73=95 ❌ trong khi consensus thật ra là 88 ✅. Sau backfill với pool đầy đủ: V70 hit MT 4/4 last 4d; V73 would-save=1 (MT today) would-break=0 vs OFFICIAL. **V77 đã deploy** 2 cron mới: (1) 19:00 VN re-run V70+V73 sau khi MB runner xong, (2) 19:05 VN fast incident monitor (5 alert classes RED_FAST/ORANGE_FAST/YELLOW_FAST/EXPLOIT_FAIL_FAST/BUDGET_FAIL_FAST). 2026-05-07 alerts: 5 RED_FAST (đa số là MB cold) + 1 BUDGET_FAIL_FAST + 9 GREEN. Hash 4 official tables UNCHANGED.
+
+> ⚠ **RÚT LẠI — RL-077 (02/12/2026, V11238 · FU-473):** «57,1%» / «4/4» / số hiệu quả tầng CONSENSUS · HYBRID ở đây đo trên bản tính bù hoặc bản chạy lại SAU giờ xổ — không chơi được; số «HYBRID» MT trước giờ xổ là số V67 (AE) đêm trước; đo sạch (V11214): ngoài mẫu 11/05 → 30/06 −2,4tr (z −0,01) ⇒ `MAY_RUI`. Chi tiết: sổ rút lại (kho riêng) RL-077.
 
 ## Files in this package
 

@@ -32,6 +32,8 @@
 - AI_HERD 48.3% save=6 break=4 → PARITY+.
 - V67/V73 trùng 95 vs OFFICIAL 94 trên 2026-05-07 — first save signal under stress.
 
+> ⚠ **RÚT LẠI — RL-069 (02/12/2026, V11221; gắn tại bản công khai ở V11238):** các nhãn «PROMOTION_CANDIDATE_CLEAN» · «PROMOTION_CANDIDATE_AFTER_DOSSIER» · «MN_2_PROMOTION_CANDIDATES_60D_CLEAN» là nhãn VIẾT TAY, không qua ngưỡng thống kê nào: n 41–60; McNemar trên chính cột Sv/Br: MN AI_CHAIN 5/1 p 0,22 · MN SPECIALIST 4/0 p 0,13 · MB SPECIALIST 5/0 p 0,06 · MT AI_HERD 8/12 p 0,50 — 0/12 phép p < 0,05 · quyết định đã dựa vào: không quyết định owner nào. Chi tiết: `docs/SO_RUT_LAI.json` RL-069.
+
 ## V79 cluster + V81 pilot
 
 - V79 cluster_weighted_tail MN 2/4 hits + 2 saves + 0 breaks (n=4 only, INSUFFICIENT).

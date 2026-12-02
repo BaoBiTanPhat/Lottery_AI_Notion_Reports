@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-02 13:30:36 (giờ VN) · **512 thư mục báo cáo**
+**Sinh lúc:** 2026-12-02 13:44:09 (giờ VN) · **513 thư mục báo cáo**
 
-**Mới nhất: `V11237`** — FU304 RL076 DO TIEN FU377 · 2026-12-02
+**Mới nhất: `V11238`** — FU473 RUT LAI HYBRID CONSENSUS · 2026-12-02
 
-- [REPORT_V11237.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11237_FU304_RL076_DO_TIEN_FU377_20261202/REPORT_V11237.md)
-- [CONVERSATION_CONTEXT_V11237_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11237_FU304_RL076_DO_TIEN_FU377_20261202/CONVERSATION_CONTEXT_V11237_20261202.md)
+- [REPORT_V11238.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11238_FU473_RUT_LAI_HYBRID_CONSENSUS_20261202/REPORT_V11238.md)
+- [CONVERSATION_CONTEXT_V11238_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11238_FU473_RUT_LAI_HYBRID_CONSENSUS_20261202/CONVERSATION_CONTEXT_V11238_20261202.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11238` | 2026-12-02 | FU473 RUT LAI HYBRID CONSENSUS | [REPORT_V11238.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11238_FU473_RUT_LAI_HYBRID_CONSENSUS_20261202/REPORT_V11238.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11238_FU473_RUT_LAI_HYBRID_CONSENSUS_20261202/CONVERSATION_CONTEXT_V11238_20261202.md) | ✓ |
 | `V11237` | 2026-12-02 | FU304 RL076 DO TIEN FU377 | [REPORT_V11237.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11237_FU304_RL076_DO_TIEN_FU377_20261202/REPORT_V11237.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11237_FU304_RL076_DO_TIEN_FU377_20261202/CONVERSATION_CONTEXT_V11237_20261202.md) | ✓ |
 | `V11236` | 2026-12-02 | RUT LAI RL074 075 FU436 FU437 | [REPORT_V11236.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11236_RUT_LAI_RL074_075_FU436_FU437_20261202/REPORT_V11236.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11236_RUT_LAI_RL074_075_FU436_FU437_20261202/CONVERSATION_CONTEXT_V11236_20261202.md) | ✓ |
 | `V11234` | 2026-12-02 | RUT LAI RL071 073 NHAY CHOI | [REPORT_V11234.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11234_RUT_LAI_RL071_073_NHAY_CHOI_20261202/REPORT_V11234.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11234_RUT_LAI_RL071_073_NHAY_CHOI_20261202/CONVERSATION_CONTEXT_V11234_20261202.md) | ✓ |

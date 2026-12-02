@@ -1,5 +1,7 @@
 # V69 metrics expansion + V70 CONSENSUS_V1 selector — beats OFFICIAL on 14d
 
+> ⚠ **RÚT LẠI — RL-077 (02/12/2026, V11238 · FU-473):** các tỉ lệ / tiền / so sánh hiệu quả của tầng CONSENSUS · HYBRID · HIGH trong tài liệu này (V69 → V77 và các bảng tổng hợp trích lại sau đó) đo trên bản tính bù 14 ngày hoặc bản chạy lại 19:00 SAU giờ xổ — trước giờ xổ tầng CONSENSUS ở MT chưa từng có dòng nào; số «HYBRID» MT trước giờ xổ thực chất là số V67 (AE) tính 23:40 đêm trước (kiểm độc lập V11214: 0 dòng lane trước xổ · mã scheduler · chính mục V77). Số V67 / V68 (AE) tính bù trong cửa sổ dựng phương pháp, n ≤ 14 ngày mỗi miền — chưa được phép kết luận (RM-04). Đo sạch về sau (V11214, `_v11214_so_sanh_phuong_phap.py`, DB máy chủ chỉ đọc): `MT_HYBRID_V1` ngoài mẫu 11/05 → 30/06 −2,4tr (z −0,01); 01/07 → 28/11, tính việc chọn trong 180 chuỗi: p 0,13–0,18 ⇒ `MAY_RUI` · quyết định đã dựa vào: trạng thái «owner-final balanced» V73 (07/05) và nhãn V82 (RL-069) — lane đã dừng (QD-089 G4), không còn hiệu lực.
+
 **Date:** 2026-05-07 01:50 VN
 **Scope:** test-lane only. Pre/post hashes for `predictions`, `final_bundles`, `lottery_results`, `model_daily_eval` UNCHANGED on LOCAL+VPS.
 
@@ -19,6 +21,8 @@
 | MT | 42.9% (6/14) | 57.1% | 64.3% | +466u (−14.2pp vs official) |
 | MB | 14.3% (2/14) | 28.6% | 50.0% | +126u (−14.3pp vs official) |
 
+> ⚠ **RÚT LẠI — RL-077 (02/12/2026, V11238 · FU-473):** số trúng / lời của bộ k số (lô2 · lô3 · xiên) và so OFFICIAL / HYBRID / CONSENSUS / C-16 ở đây cùng họ: đo trên bản tính bù 14 ngày / chạy lại SAU giờ xổ, MỘT cửa sổ duy nhất — không phải hiệu quả chơi được (xem ghi chú đầu tệp).
+
 → Mở rộng 15-20 voters **giúp MN** (vượt official +7pp), nhưng **không cứu MT/MB**. Đây là evidence rằng "lấy nhiều model mạnh hơn" không phải đáp án duy nhất.
 
 ---
@@ -30,6 +34,8 @@
 | MN | 2 | 100% | 100% | +158u |
 | MT | 2 | 50% | 50% | +78u |
 | MB | 6 | 50% | 50% | +204u |
+
+> ⚠ **RÚT LẠI — RL-077 (02/12/2026, V11238 · FU-473):** số trúng / lời của bộ k số (lô2 · lô3 · xiên) và so OFFICIAL / HYBRID / CONSENSUS / C-16 ở đây cùng họ: đo trên bản tính bù 14 ngày / chạy lại SAU giờ xổ, MỘT cửa sổ duy nhất — không phải hiệu quả chơi được (xem ghi chú đầu tệp).
 
 Sample còn nhỏ (CP-66.7 14d gate chưa kết thúc). Nhưng V67 vẫn keep highest single-method rate.
 
