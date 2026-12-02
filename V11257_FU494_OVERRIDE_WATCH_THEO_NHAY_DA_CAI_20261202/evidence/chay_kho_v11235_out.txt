@@ -1,0 +1,16 @@
+V11235 — CHẠY KHÔ override-watch theo nháy (chỉ đọc)
+K1 sha máy chủ ['1baa499dfbe6e774', '86db127bc932cf44'] = HEAD ['1baa499dfbe6e774', '86db127bc932cf44']: True
+   mã mới biên dịch trên máy chủ: True 
+K2 so_ngay=30: 45 dòng · thêm ['nhay_cong_bo', 'nhay_phieu'] · trường khác đổi [] · ket_cuc đổi [] ⇒ True
+     tổng cũ {'so_luot': 93, 'so_lan_ghi_de': 3, 'cuu': 0, 'pha': 2, 'hoa': 1, 'p': 0.5, 'lai_neu_theo_phieu_tr': -24.2, 'lai_thuc_te_tr': -34.0, 'chenh_tr': -9.8}
+     tổng mới {'so_luot': 93, 'so_lan_ghi_de': 3, 'cuu': 0, 'pha': 3, 'hoa': 0, 'p': 0.25, 'lai_neu_theo_phieu_tr': -9.6, 'lai_thuc_te_tr': -24.2, 'chenh_tr': -14.7}
+K2 so_ngay=60: 45 dòng · thêm ['nhay_cong_bo', 'nhay_phieu'] · trường khác đổi [] · ket_cuc đổi [] ⇒ True
+     tổng cũ {'so_luot': 183, 'so_lan_ghi_de': 6, 'cuu': 1, 'pha': 3, 'hoa': 2, 'p': 0.625, 'lai_neu_theo_phieu_tr': 3.6, 'lai_thuc_te_tr': -6.2, 'chenh_tr': -9.8}
+     tổng mới {'so_luot': 183, 'so_lan_ghi_de': 6, 'cuu': 1, 'pha': 4, 'hoa': 1, 'p': 0.375, 'lai_neu_theo_phieu_tr': 23.2, 'lai_thuc_te_tr': 3.6, 'chenh_tr': -19.6}
+K2 so_ngay=400: 45 dòng · thêm ['nhay_cong_bo', 'nhay_phieu'] · trường khác đổi [] · ket_cuc đổi [] ⇒ True
+     tổng cũ {'so_luot': 834, 'so_lan_ghi_de': 87, 'cuu': 17, 'pha': 24, 'hoa': 46, 'p': 0.3489, 'lai_neu_theo_phieu_tr': -152.4, 'lai_thuc_te_tr': -191.6, 'chenh_tr': -39.2}
+     tổng mới {'so_luot': 834, 'so_lan_ghi_de': 87, 'cuu': 18, 'pha': 26, 'hoa': 43, 'p': 0.2912, 'lai_neu_theo_phieu_tr': -0.5, 'lai_thuc_te_tr': -69.1, 'chenh_tr': -68.6}
+K3 cộng dồn từ 01/08: cũ 14.7 · 7/5 → mới 4.9 · 7/6 · kết luận ngưỡng ['ĐANG ĐO', 'ĐANG ĐO'] ⇒ True
+     lý do mới: QD-081 (owner 26/11/2026): GIỮ lớp MN, đọc theo chênh so với không ghi đè · từ 2026-11-26: +0.0tr sau 7 ngày (0 lần ghi đè · 0 cứu / 0 phá) · cộng dồn từ 2026-08-01: +4.9tr (7 cứu / 6 phá) · mốc xem lại 2027-02-26 — chưa tới mốc, KHÔNG tắt
+K4 monitoring.html: +3 −2 dòng (mong +3 −2: 1 ghi chú + 2 ô) ⇒ True
+CHAY_KHO_V11235=DAT

@@ -1,0 +1,19 @@
+{"hero": {"status_chinh": "Báo động: BT LOSE streak MN(7d)", "kieu_bao_dong": "bt_redline", "missing_output_models_by_region": {"MN": [], "MT": [], "MB": []}}, "sched": {"Auto Retrain": "VN", "Weight optimizer": "VN", "Free Model": "VN", "Daily Eval": "VN"}, "fresh": {"persisted": false, "doi_so_dong": 0}, "vif": 1.0, "latest": {"job_02h_retrain": "VN", "job_03h_optimizer": "VN", "job_04h_free_predict": "VN"}, "v10861_0112": {"MN": "OFFICIAL_INPUT_NOT_EXACT15", "MT": "OFFICIAL_INCOMPLETE+TOPK_STALE_POOL_HOLE+OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY+EXCLUDED_MODEL_BT_SAVE", "MB": "OFFICIAL_INPUT_NOT_EXACT15+OFFICIAL_SCOREABLE_LT15_POLICY"}, "best_model_trong_doi": true, "tu_van_trong_doi": true, "huy_hieu_khoa": ["mb", "mn", "mt"], "huy_hieu_ngoai": {"MN": [], "MT": [], "MB": []}, "huy_hieu_so": {"MN": 11, "MT": 11, "MB": 11}, "huy_hieu_cnt": {"MN": true, "MT": true, "MB": true}, "eg_khoa_nhay": true, "eg_bua_nhay": {"MB": 27.0, "MN": 18.0, "MT": 18.0}, "btn": "Bình Thuận", "mb_truoc_moc": true, "pm": true}
+✓ fresh không ghi
+✓ VIF 1.0
+✓ khoá prediction_mode
+✓ scheduler múi VN
+✓ latest VN/None
+✓ _v10861 01/12 không SHADOW_INCOMPLETE
+✓ best_model trong đội
+✓ tư vấn trong đội
+✓ huy hiệu 3 miền
+✓ huy hiệu không model ngoài
+✓ huy hiệu ≥10
+✓ huy hiệu có combo-no-token
+✓ cổng lợi thế theo nháy
+✓ nền nháy 18/27
+✓ BTN Bình Thuận
+✓ MB trước mốc
+✓ khung đầu không báo thiếu combo-no-token
+KQ_TRUOC_PROBE: dat=17/17 truot=[]

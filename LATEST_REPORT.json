@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-02 19:05:53",
- "tong_thu_muc": 531,
- "latest_version": "V11256",
+ "_sinh_luc_vn": "2026-12-02 19:38:15",
+ "tong_thu_muc": 532,
+ "latest_version": "V11257",
  "latest": {
-  "version": "V11256",
+  "version": "V11257",
   "ngay": "2026-12-02",
-  "chu_de": "KIEM SONG TOI CHOI CONG LOI THE",
-  "thu_muc": "V11256_KIEM_SONG_TOI_CHOI_CONG_LOI_THE_20261202",
+  "chu_de": "FU494 OVERRIDE WATCH THEO NHAY DA CAI",
+  "thu_muc": "V11257_FU494_OVERRIDE_WATCH_THEO_NHAY_DA_CAI_20261202",
   "bao_cao": [
-   "V11256_KIEM_SONG_TOI_CHOI_CONG_LOI_THE_20261202/REPORT_V11256.md"
+   "V11257_FU494_OVERRIDE_WATCH_THEO_NHAY_DA_CAI_20261202/REPORT_V11257.md"
   ],
   "ngu_canh": [
-   "V11256_KIEM_SONG_TOI_CHOI_CONG_LOI_THE_20261202/CONVERSATION_CONTEXT_V11256_20261202.md"
+   "V11257_FU494_OVERRIDE_WATCH_THEO_NHAY_DA_CAI_20261202/CONVERSATION_CONTEXT_V11257_20261202.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11257",
+   "ngay": "2026-12-02",
+   "chu_de": "FU494 OVERRIDE WATCH THEO NHAY DA CAI",
+   "thu_muc": "V11257_FU494_OVERRIDE_WATCH_THEO_NHAY_DA_CAI_20261202",
+   "bao_cao": [
+    "V11257_FU494_OVERRIDE_WATCH_THEO_NHAY_DA_CAI_20261202/REPORT_V11257.md"
+   ],
+   "ngu_canh": [
+    "V11257_FU494_OVERRIDE_WATCH_THEO_NHAY_DA_CAI_20261202/CONVERSATION_CONTEXT_V11257_20261202.md"
+   ]
+  },
   {
    "version": "V11256",
    "ngay": "2026-12-02",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11243_FU393_397B_273_KIEM_SONG_20261202/CONVERSATION_CONTEXT_V11243_20261202.md"
-   ]
-  },
-  {
-   "version": "V11242",
-   "ngay": "2026-12-02",
-   "chu_de": "FU289 RA SOAT 34 MUC KHONG HAN",
-   "thu_muc": "V11242_FU289_RA_SOAT_34_MUC_KHONG_HAN_20261202",
-   "bao_cao": [
-    "V11242_FU289_RA_SOAT_34_MUC_KHONG_HAN_20261202/REPORT_V11242.md"
-   ],
-   "ngu_canh": [
-    "V11242_FU289_RA_SOAT_34_MUC_KHONG_HAN_20261202/CONVERSATION_CONTEXT_V11242_20261202.md"
    ]
   }
  ]

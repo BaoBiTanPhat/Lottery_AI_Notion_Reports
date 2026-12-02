@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 19:05:53 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 19:38:15 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -52,12 +52,12 @@
 | `FU-495` | `SC0912` | Khung đầu /monitoring + route GET ghi DB + VIF — ĐÃ CÀI 10:46 02/12 (V | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-494` | `DD1312-3` | Bảy lỗi nhỏ miền/thứ/đài — (3) ĐÃ CÀI (V11257, PID 2221289 → 2275463); | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-510` | `DD1312-4` | Hai tệp bản chép thử V11158 chỉ có trên máy chủ (không ai nạp) — chờ o | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-387` | `SC1312-4` | CƠ CHẾ RELOAD CỦA API DEPLOY CHƯA BAO GIỜ ĐẤU NỐI — GIỮ — agent làm (r | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-413` | `DD1312-1` | Hai bản sao roster NGOÀI phạm vi FU-380 — cùng kiểu trôi — GIỮ — agent | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-414` | `TD1312` | model_latency_cost_audit_daily chết 107 ngày nhưng còn 2 điểm ĐỌC SỐNG | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-488` | `DD1312-2` | Cấu hình chết mt_rerun_post_mn_boost — chỉ là nhãn metadata trong bund | **13/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-494` | `DD1312-3` | Bảy lỗi nhỏ miền/thứ/đài — (3) ĐÃ ĐO + ĐÃ RÚT LẠI (RL-071 — GIỮ — agen | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-257` | `SC1312` | Cohere chết 25 ngày mà health vẫn khai đang chạy — GIỮ — agent làm (rà | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-267` | `SC1312-1` | Cổng 80 chỉ chuyển hướng /, đường dẫn sâu vẫn 404 — GIỮ — agent làm (r | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-324` | `KS1312` | MỞ LẠI — dọn lối ghi không đóng tay, THIẾT KẾ ĐÚNG — GIỮ — agent làm ( | **13/12** | `MEASURED_ROOT_CAUSE` |
@@ -87,7 +87,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11256` — KIEM SONG TOI CHOI CONG LOI THE (2026-12-02)
+**Báo cáo mới nhất:** `V11257` — FU494 OVERRIDE WATCH THEO NHAY DA CAI (2026-12-02)
 
 ---
 
