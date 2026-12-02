@@ -1,0 +1,14 @@
+=== /choi sau G4 · 2026-12-02 · số official: {'MB': ['39', '74'], 'MN': ['94'], 'MT': ['70', '15']} · số đài có kết quả: {'MB': 1, 'MN': 3, 'MT': 2} ===
+K1 bảng hiển thị /choi (v10861_choi_display_output):
+    ✓ MN: ['94'] · MN_BT1_OFFICIAL_V1 · nguồn CAPITAL_LOCK
+    ✓ MT: ['70', '15'] · MT_ST_OFFICIAL_V1 · nguồn CAPITAL_LOCK
+    ✓ MB: ['39', '74'] · MB_ST_OFFICIAL_V1 · nguồn CAPITAL_LOCK
+K2 khoá ngày (money_board_daily_lock):
+    ✓ MN: ['94'] · MN_BT1_OFFICIAL_V1 · 15:43:01
+    ✓ MT: ['70', '15'] · MT_ST_OFFICIAL_V1 · 16:56:01
+    ✓ MB: ['39', '74'] · MB_ST_OFFICIAL_V1 · 17:56:01
+K3 tiền theo nháy — compute_view (cửa sổ {'from': '2026-12-02', 'to': '2026-12-02', 'days': 1}, 50 điểm, giá {'MN': 18000, 'MT': 18000, 'MB': 27000, 'payout_per_point_per_nhay': 98000}) vs tính lại theo q08:
+    ✓ MN: số ['94'] · 3 đài · 0 nháy · vốn 2,700,000 · trả 0 · lãi -2,700,000 ║ q08: ['94'] · 3 đài · 0 nháy · vốn 2,700,000 · trả 0 · lãi -2,700,000
+    ✓ MT: số ['70', '15'] · 2 đài · 2 nháy · vốn 3,600,000 · trả 9,800,000 · lãi +6,200,000 ║ q08: ['70', '15'] · 2 đài · 2 nháy · vốn 3,600,000 · trả 9,800,000 · lãi +6,200,000
+    ✓ MB: số ['39', '74'] · 1 đài · 1 nháy · vốn 2,700,000 · trả 4,900,000 · lãi +2,200,000 ║ q08: ['39', '74'] · 1 đài · 1 nháy · vốn 2,700,000 · trả 4,900,000 · lãi +2,200,000
+KQ_FU468: k1=DAT k2=DAT k3=DAT

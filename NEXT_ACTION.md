@@ -2,12 +2,13 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 18:29:57 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 19:05:53 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
+| `FU-513` | `SC0312-6` | /monitoring hiện «CỔNG MỞ — ĐỦ ĐIỀU KIỆN đặt tiền ở: MB» trái QD-086 C | **03/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-506` | `SC0312` | Trọng số thống kê rò giữa các miền — Câu D-4 ĐÃ CÀI 09:31 02/12 (V1122 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-401` | `KS0312-3` | C25 hết canh nhầm lane (không còn dòng shadow) — tiền đề chú thích đã  | **03/12** | `READY_NOT_DEPLOYED` |
 | `FU-485` | `SC0312-2` | smart-ensemble so nhãn sai — Câu D-3 ĐÃ CÀI 09:31 02/12 (V11222) — GIỮ | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
@@ -17,7 +18,6 @@
 | `FU-491` | `SC0312-4` | combo-super ép chèn số «luật đào» — GỠ ở Câu D-1 (V11222, gộp FU-492)  | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-492` | `SC0312-5` | combo-super chỉ gộp câu trả lời chính thức — Câu D-1 ĐÃ CÀI 09:31 02/1 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-445` | `KS0312-2` | DEGRADED_BODY_OVER_HTTP CHƯA XÁC MINH — GIỮ — chờ owner (rà mục quá hạ | **03/12** | `OWNER_DECISION_NEEDED` |
-| `FU-468` | `UI0312-1` | `/choi` = số chính thức cố định + tiền theo nháy — ĐÃ CÀI 02/12 (V1122 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-131` | `DPLX-131` | Khối «Trải nghiệm hôm nay» /du-doan-test — GIỮ MỞ `BLOCKED` (agent tự  | **03/12** | `BLOCKED` |
 | `FU-504` | `TD0512` | gpt-oss-120b trả rỗng 4/24 lượt trong 7 ngày (25/11 cả 3 miền | **05/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-482` | `TK0612` | 17 đề xuất rút lại MỚI (N1–N17) — ĐỢT A → F XONG (RL-079 → RL-090); cò | **06/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -50,7 +50,6 @@
 | `FU-462` | `DD0912-4` | Dọn dẹp cuốn chiếu — Đợt 1 đã chạy sống 28/11 (kiểm trong ngày 18/18); | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-500` | `UI0912` | Trang Cài đặt — phần đã rõ ĐÃ CÀI (V11224); còn «6 ô trọng số» + stati | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-495` | `SC0912` | Khung đầu /monitoring + route GET ghi DB + VIF — ĐÃ CÀI 10:46 02/12 (V | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-498` | `SC1012` | Cổng lợi thế + bảng ghép lane còn dùng phép RL-053 — ĐÃ SỬA so theo NH | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-510` | `DD1312-4` | Hai tệp bản chép thử V11158 chỉ có trên máy chủ (không ai nạp) — chờ o | **13/12** | `OWNER_DECISION_NEEDED` |
@@ -88,7 +87,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11255` — FU512 V10900 26 PHEP SAU MAT (2026-12-02)
+**Báo cáo mới nhất:** `V11256` — KIEM SONG TOI CHOI CONG LOI THE (2026-12-02)
 
 ---
 

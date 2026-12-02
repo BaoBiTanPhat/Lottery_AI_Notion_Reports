@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-02 18:29:57",
- "tong_thu_muc": 530,
- "latest_version": "V11255",
+ "_sinh_luc_vn": "2026-12-02 19:05:53",
+ "tong_thu_muc": 531,
+ "latest_version": "V11256",
  "latest": {
-  "version": "V11255",
+  "version": "V11256",
   "ngay": "2026-12-02",
-  "chu_de": "FU512 V10900 26 PHEP SAU MAT",
-  "thu_muc": "V11255_FU512_V10900_26_PHEP_SAU_MAT_20261202",
+  "chu_de": "KIEM SONG TOI CHOI CONG LOI THE",
+  "thu_muc": "V11256_KIEM_SONG_TOI_CHOI_CONG_LOI_THE_20261202",
   "bao_cao": [
-   "V11255_FU512_V10900_26_PHEP_SAU_MAT_20261202/REPORT_V11255.md"
+   "V11256_KIEM_SONG_TOI_CHOI_CONG_LOI_THE_20261202/REPORT_V11256.md"
   ],
   "ngu_canh": [
-   "V11255_FU512_V10900_26_PHEP_SAU_MAT_20261202/CONVERSATION_CONTEXT_V11255_20261202.md"
+   "V11256_KIEM_SONG_TOI_CHOI_CONG_LOI_THE_20261202/CONVERSATION_CONTEXT_V11256_20261202.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11256",
+   "ngay": "2026-12-02",
+   "chu_de": "KIEM SONG TOI CHOI CONG LOI THE",
+   "thu_muc": "V11256_KIEM_SONG_TOI_CHOI_CONG_LOI_THE_20261202",
+   "bao_cao": [
+    "V11256_KIEM_SONG_TOI_CHOI_CONG_LOI_THE_20261202/REPORT_V11256.md"
+   ],
+   "ngu_canh": [
+    "V11256_KIEM_SONG_TOI_CHOI_CONG_LOI_THE_20261202/CONVERSATION_CONTEXT_V11256_20261202.md"
+   ]
+  },
   {
    "version": "V11255",
    "ngay": "2026-12-02",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11242_FU289_RA_SOAT_34_MUC_KHONG_HAN_20261202/CONVERSATION_CONTEXT_V11242_20261202.md"
-   ]
-  },
-  {
-   "version": "V11241",
-   "ngay": "2026-12-02",
-   "chu_de": "FU266 CONG BAO CAO DO TEP LA GIT REFS",
-   "thu_muc": "V11241_FU266_CONG_BAO_CAO_DO_TEP_LA_GIT_REFS_20261202",
-   "bao_cao": [
-    "V11241_FU266_CONG_BAO_CAO_DO_TEP_LA_GIT_REFS_20261202/REPORT_V11241.md"
-   ],
-   "ngu_canh": [
-    "V11241_FU266_CONG_BAO_CAO_DO_TEP_LA_GIT_REFS_20261202/CONVERSATION_CONTEXT_V11241_20261202.md"
    ]
   }
  ]

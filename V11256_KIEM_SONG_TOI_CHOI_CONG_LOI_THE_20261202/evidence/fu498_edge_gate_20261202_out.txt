@@ -1,0 +1,17 @@
+edge_gate_daily — cột chọn ['date', 'region', 'he_nhay_pct', 'bua_nhay_pct', 'con_thieu_pp', 'cach_tinh', 'created_at']
+  2026-12-02: 3 dòng
+    2026-12-02 · MB · 36.26 · 27.0 · -8.71 · NHAY_V11229 · 2026-12-02 19:00:02
+    2026-12-02 · MN · 17.83 · 18.0 · 0.54 · NHAY_V11229 · 2026-12-02 19:00:02
+    2026-12-02 · MT · 15.84 · 18.0 · 2.53 · NHAY_V11229 · 2026-12-02 19:00:02
+  hôm trước (để so):
+    2026-12-01 · MB · None · None · -5.42 · None · 2026-12-01 19:00:01
+    2026-12-01 · MN · None · None · 1.23 · None · 2026-12-01 19:00:01
+    2026-12-01 · MT · None · None · 3.44 · None · 2026-12-01 19:00:01
+  đuôi log cron: Traceback 0 · ERROR 0 — 6 dòng cuối:
+    
+      ── cửa sổ 180 ngày ──
+        miền     kỳ    đài  trúng       hệ      bừa   lợi thế       z   hệ nháy   hoà vốn  còn thiếu   cổng
+        MB      181    181     47   25.97%   23.77%    +2.20pp    0.69    28.18%    27.55%     -0.63pp   ĐÓNG
+        MN      181    569     92   16.17%    16.5%    -0.33pp   -0.21    17.22%    18.37%     +1.14pp   ĐÓNG
+        MT      181    439     63   14.35%    16.6%    -2.25pp   -1.27    15.03%    18.37%     +3.33pp   ĐÓNG
+KQ_FU498: dong=3 nhay_v11229=3 mien=['MB', 'MN', 'MT'] traceback=0
