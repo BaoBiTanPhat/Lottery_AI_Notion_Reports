@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-02",
+ "status_chinh": "Báo động: BT LOSE streak MN(7d)",
+ "kieu_bao_dong": "bt_redline",
+ "mien_can_chu_y": [
+  "MN"
+ ],
+ "so_luong_model": {
+  "MN": 10,
+  "MT": 10,
+  "MB": 10
+ },
+ "expected_model_count_by_region": {
+  "MN": 10,
+  "MT": 10,
+  "MB": 10
+ },
+ "trang_thai_bundle": {
+  "MB": "moderate",
+  "MN": "strong",
+  "MT": "strong"
+ },
+ "bt_streak": {
+  "MN": 7,
+  "MT": 0,
+  "MB": 2
+ },
+ "incomplete_regions": [],
+ "viec_can_lam_ngay": "Owner decision: MN(7d) red-line — HOLD/ROLLBACK/RESET",
+ "missing_output_models_by_region": {
+  "MN": [],
+  "MT": [],
+  "MB": []
+ },
+ "shadow_missing_models_by_region": {
+  "MN": [],
+  "MT": [],
+  "MB": []
+ },
+ "model_stage_by_region": {
+  "MN": "full_output_expected",
+  "MT": "full_output_expected_post_MN_verify",
+  "MB": "full_output_expected_post_MT_verify"
+ }
+}
+{
+ "MN": {
+  "so_ngay_cham": 278,
+  "ngay_dau": "2026-02-28",
+  "trung": 121,
+  "ti_le_trung": 0.4353,
+  "chuoi_ge5": 4,
+  "chuoi_ge6": 3,
+  "dai_nhat": 7,
+  "dang_truot": 7
+ },
+ "MT": {
+  "so_ngay_cham": 278,
+  "ngay_dau": "2026-02-28",
+  "trung": 100,
+  "ti_le_trung": 0.3597,
+  "chuoi_ge5": 11,
+  "chuoi_ge6": 8,
+  "dai_nhat": 12,
+  "dang_truot": 0
+ },
+ "MB": {
+  "so_ngay_cham": 278,
+  "ngay_dau": "2026-02-28",
+  "trung": 70,
+  "ti_le_trung": 0.2518,
+  "chuoi_ge5": 18,
+  "chuoi_ge6": 17,
+  "dai_nhat": 18,
+  "dang_truot": 2
+ }
+}
+DO_KHUNG_DAU=XONG

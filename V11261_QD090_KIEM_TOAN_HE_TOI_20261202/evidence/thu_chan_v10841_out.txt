@@ -1,0 +1,5 @@
+a_moi_co_that: thoát 0 · PASS True · ĐÚNG MONG · V10841_CONTRACT_PASS vn_date 2026-12-02 last_bundle 2026-12-02 pool {'MN': 10, 'MT': 10, 'MB': 10} canon {'MN': 10, 'MT': 10, 'MB': 10} official_bundle {'MN': {'input': 10, 'scoreable': 10, 'bundle_model_count': 10, 'incomplete': False}, 'MT': {'input': 10, 's
+b_moi_ep_True: thoát 1 · PASS False · ĐÚNG MONG · AssertionError: FAIL: V10869 M2 A n drift {'n': 406, 'm2_bt_hits': 143, 'm2_any_hits': 232, 'official_bt_hits': 145, 'official_any_hits': 233, 'bt_lift_pp_vs_official': -0.5, 'any_lift_pp_vs_official'
+c_moi_ep_None: thoát 1 · PASS False · ĐÚNG MONG · AssertionError: FAIL: V10869 M2 A n drift {'n': 406, 'm2_bt_hits': 143, 'm2_any_hits': 232, 'official_bt_hits': 145, 'official_any_hits': 233, 'bt_lift_pp_vs_official': -0.5, 'any_lift_pp_vs_official'
+d_ban_dang_chay: thoát 1 · ĐÚNG MONG (trượt như cũ) · AssertionError: FAIL: V10869 M2 A n drift {'n': 406, 'm2_bt_hits': 143, 'm2_any_hits': 232, 'official_bt_hits': 145, 'official_any_hits': 233, 'bt_lift_pp_vs_of
+THU_CHAN_V10841=DAT

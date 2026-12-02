@@ -1,0 +1,4 @@
+khoá cấp đầu: ['active_model_ids', 'actual_model_count', 'bundle', 'bundle_quality', 'completeness_ratio', 'degraded', 'degraded_reason', 'diagnostic_empty_models', 'eligibility_version', 'empty', 'expected_model_count', 'expected_models', 'fallback', 'hard_timeout_models', 'late_result_assimilation', 'message', 'missing_lanes', 'missing_output_eligible_models', 'output_eligible_models', 'output_eligible_row_count', 'publication_status', 'publish_gate', 'publish_gate_reason', 'publish_ready', 'quality_filtered_model_count', 'quality_filtered_models', 'requested_date', 'scoreable_bundle_quality', 'scoreable_model_count', 'success']
+bundle: date 2026-08-28 · region MT · bach_thu 11 · consensus strong
+nhãn: {"is_fallback": false, "empty": false, "bundle_quality": "INCOMPLETE", "publication_status": "PUBLISHED_DEGRADED"}
+FU445_DEGRADED_BODY=DAT

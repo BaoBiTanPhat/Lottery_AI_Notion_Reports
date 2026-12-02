@@ -1,0 +1,19 @@
+K1 AST main.py: 442 câu lệnh cấp đầu khác giống hệt HEAD: True · route đổi: True · thêm đúng 1 hàm _qd090_lich_su_chuoi_truot: True ⇒ ĐẠT
+K2 ngày 2026-12-02: chuỗi {'MN': 7, 'MT': 0, 'MB': 2} · đèn CŨ «bt_redline» «Báo động: BT LOSE streak MN(7d)» · việc «Owner decision: MN(7d) red-line — HOLD/ROLLBACK/RESET»
+     ⇒ MỚI «none» «Ổn định» · việc «Thả chạy bình thường» · miền chú ý ['MN'] → []
+     dòng thông tin: «Thông tin, không phải báo động (QD-090): MN trượt bạch thủ 7 ngày liền. Từ 28/02/2026: MN 4 lần trượt ≥5 ngày liền (dài nhất 7) · MT 11 lần trượt ≥5 ngày liền (dài nhất 12) · MB 18 lần trượt ≥5 ngày liền (dài nhất 18).»
+     khoá đúng (+2): True · trường khác lệch: không · trường tự đổi giữa 2 lần gọi cũ (bỏ so): không · 4 trường báo động đúng: True · thông tin ⇔ chuỗi ≥3: True ⇒ ĐẠT
+K2 ngày 2026-12-01: chuỗi {'MN': 6, 'MT': 1, 'MB': 1} · đèn CŨ «bt_redline» «Báo động: BT LOSE streak MN(6d)» · việc «Owner decision: MN(6d) red-line — HOLD/ROLLBACK/RESET»
+     ⇒ MỚI «incomplete_bundle» «Cần chú ý» · việc «Model bị gate ở MT, MB — kiểm tra BT threshold» · miền chú ý ['MT', 'MB', 'MN'] → ['MT', 'MB']
+     dòng thông tin: «Thông tin, không phải báo động (QD-090): MN trượt bạch thủ 6 ngày liền. Từ 28/02/2026: MN 4 lần trượt ≥5 ngày liền (dài nhất 7) · MT 11 lần trượt ≥5 ngày liền (dài nhất 12) · MB 18 lần trượt ≥5 ngày liền (dài nhất 18).»
+     khoá đúng (+2): True · trường khác lệch: không · trường tự đổi giữa 2 lần gọi cũ (bỏ so): không · 4 trường báo động đúng: True · thông tin ⇔ chuỗi ≥3: True ⇒ ĐẠT
+K2 ngày 2026-11-27: chuỗi {'MN': 2, 'MT': 1, 'MB': 1} · đèn CŨ «incomplete_bundle» «Cần chú ý» · việc «Model bị gate ở MN, MT, MB — kiểm tra BT threshold»
+     ⇒ MỚI «incomplete_bundle» «Cần chú ý» · việc «Model bị gate ở MN, MT, MB — kiểm tra BT threshold» · miền chú ý ['MN', 'MT', 'MB'] → ['MN', 'MT', 'MB']
+     dòng thông tin: «None»
+     khoá đúng (+2): True · trường khác lệch: không · trường tự đổi giữa 2 lần gọi cũ (bỏ so): không · 4 trường báo động đúng: True · thông tin ⇔ chuỗi ≥3: True ⇒ ĐẠT
+     chuoi_truot_bt 2026-12-02: {"MN": {"tu_ngay": "2026-02-28", "so_ngay_cham": 278, "ti_le_trung": 0.4353, "so_chuoi_ge5": 4, "dai_nhat": 7, "dang_truot": 7}, "MT": {"tu_ngay": "2026-02-28", "so_ngay_cham": 278, "ti_le_trung": 0.3597, "so_chuoi_ge5": 11, "dai_nhat": 12, "dang_truot": 0}, "MB": {"tu_ngay": "2026-02-28", "so_ngay_cham": 278, "ti_le_trung": 0.2518, "so_chuoi_ge5": 18, "dai_nhat": 18, "dang_truot": 2}}
+     chuoi_truot_bt 2026-12-01: {"MN": {"tu_ngay": "2026-02-28", "so_ngay_cham": 277, "ti_le_trung": 0.4368, "so_chuoi_ge5": 4, "dai_nhat": 7, "dang_truot": 6}, "MT": {"tu_ngay": "2026-02-28", "so_ngay_cham": 277, "ti_le_trung": 0.3574, "so_chuoi_ge5": 11, "dai_nhat": 12, "dang_truot": 1}, "MB": {"tu_ngay": "2026-02-28", "so_ngay_cham": 277, "ti_le_trung": 0.2527, "so_chuoi_ge5": 18, "dai_nhat": 18, "dang_truot": 1}}
+     chuoi_truot_bt 2026-11-27: {"MN": {"tu_ngay": "2026-02-28", "so_ngay_cham": 273, "ti_le_trung": 0.4432, "so_chuoi_ge5": 3, "dai_nhat": 7, "dang_truot": 2}, "MT": {"tu_ngay": "2026-02-28", "so_ngay_cham": 273, "ti_le_trung": 0.3553, "so_chuoi_ge5": 11, "dai_nhat": 12, "dang_truot": 1}, "MB": {"tu_ngay": "2026-02-28", "so_ngay_cham": 273, "ti_le_trung": 0.2527, "so_chuoi_ge5": 18, "dai_nhat": 18, "dang_truot": 1}}
+K2 route cũ vs mới trên DB sống (3 ngày): ĐẠT
+K3 monitoring.html: node --check bản MỚI lỗi 0 (bản CŨ đối chứng lỗi 0) · chữ red-line ngoài chú thích: 0 · có thong_tin_chuoi_truot: True ⇒ ĐẠT
+CHAY_KHO_FU507=DAT

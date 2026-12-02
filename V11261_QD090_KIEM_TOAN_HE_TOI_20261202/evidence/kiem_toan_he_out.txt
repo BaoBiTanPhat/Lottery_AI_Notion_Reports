@@ -1,0 +1,49 @@
+== v10800_10_bat_bien (vps) · thoát 0 · 1 giây
+      PASS  6.MDE_yday_du_model          models=13 thiếu=không
+      PASS  7.tchot_yday_3regions        regions logged=3/3
+      PASS  8.lane_da_dung_khong_ghi     lane đã dừng (cờ service False · 0 dòng cron lane) — dòng tạo sau mốc dừng 2026-12-02 12:16: 0
+      PASS  9.bundles_yday_3regions      regions=3
+      PASS  10.weekly_lock_tuan_truoc    tuần 2026-11-23 regions=3 · tuần này 2026-11-30 regions=3 (tạo 15:43 thứ Hai)
+      PASS  11.no_shortcode_station_14d  rows=0 []
+== v10834_gio_that (vps) · thoát 0 · 0 giây
+     ✅ TỐI: KQ MB đủ → job 19:05 (mlab)                 biên xấu nhất   +32p  OK
+     ✅ TỐI: MRE giờ thật → M2s shadow                   biên xấu nhất +1220p  OK
+     ✅ TỐI: M2s → 📐 rule-cond (giờ thật)                biên xấu nhất   +10p  OK
+   ======================================================================================
+   C. CHI TIẾT NGÀY LỆCH (nếu có vi phạm/mỏng) — liệt kê từng ngày
+   DONE 2026-12-02T22:37:22
+== v10841_hop_dong (vps) · thoát 1 · 10 giây
+   Traceback (most recent call last):
+     File "web/backend/_v10841_contract_check.py", line 96, in <module>
+       main()
+     File "web/backend/_v10841_contract_check.py", line 77, in main
+       assert arm_a.get("n") == gate.get("n_region_days"), (
+   AssertionError: FAIL: V10869 M2 A n drift {'n': 406, 'm2_bt_hits': 143, 'm2_any_hits': 232, 'official_bt_hits': 145, 'official_any_hits': 233, 'bt_lift_pp_vs_official': -0.5, 'any_lift_pp_vs_official': -0.2} vs {'n_regio
+== v10647_suc_khoe (vps) · thoát 0 · 0 giây
+     [OK      ] shadow_scoreboard    shadow_scoreboard: ĐÃ DỪNG theo G4 (QD-086 C1 · V11221) — không còn dòng cron _v10644_shadow_scoreboard; bảng giữ làm bằng chứng, không chấm tuổi
+     [OK      ] retrain_guard        guard 0.7d
+     [OK      ] weight_optimizer     optimizer ĐÃ DỪNG (QD-086 C6 · V11221) — system.weight_optimizer_enabled='0'; không chấm tuổi marker
+     [OK      ] postdraw_settle      V10677 settle ĐÃ DỪNG theo G4 (QD-086 C1 · V11221) — không còn dòng cron _v10677_postdraw_settle; không chấm tuổi marker
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+   [system_health] 14 checks. 🟢 ALL OK (critical=0 warn=0)
+== v11050_lech_ma (local) · thoát 0 · 94 giây
+   --------------------------------------------------------------------------------------------
+     git HEAD 2044 tệp · VPS 567 tệp · chung 565 · LỆCH 0 (trần 30)
+     ✓ [cong] DRIFT_K3_V11050=DAT — không phình quá trần, không ai sửa thẳng trên VPS
+       ⓘ K3 của QD-047 («drift = 0»): mã chung KHÔNG lệch (0), nhưng còn 2 tệp CHỈ CÓ TRÊN VPS (không trong git) ⇒ K3 **CHƯA SẠCH HẲN**;
+         dọn khỏi máy chủ hoặc đưa vào git, rồi chạy lại.
+   ============================================================================================
+== v10988_cong_deploy (local) · thoát 0 · 0 giây
+             cho qua: mong đợi False · thật False
+   ================================================================================================
+     HAI CA BẮT BUỘC CỦA FU-207: 2/2
+     TOÀN BỘ: 6/6
+     ✓ ĐẠT
+   ================================================================================================
+== v10925_sau_mat (local) · thoát 0 · 0 giây
+     FILE QUY TẮC CHẾT Ở GỐC REPO
+   ============================================================================================
+     ✓ không còn file quy tắc lạ hay rỗng ở gốc repo
+   ============================================================================================
+     ✓ SÁU MẶT ĐỒNG BỘ · MỌI .mdc ĐỀU ĐƯỢC TỰ NẠP · KHÔNG CÒN FILE CHẾT
+   ============================================================================================
