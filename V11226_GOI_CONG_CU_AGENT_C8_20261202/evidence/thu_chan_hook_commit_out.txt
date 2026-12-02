@@ -1,0 +1,6 @@
+H1 ✓ SOI có _v11015 (--staged), không còn _v11028
+H2 ✓ sạch ⇒ hook thoát 0
+H3 ✓ stage bản cụt ⇒ hook thoát 2 · _v11015 --staged thoát 1
+H4 ✓ hook CŨ cùng giả lập ⇒ thoát 0 — cho tệp cụt đi qua (cổng chưa từng được gọi từ Claude Code)
+H5 ✓ trả nguyên trạng: tệp thử khớp HEAD, không còn gì stage
+THU_CHAN_HOOK_COMMIT_V11226=DAT

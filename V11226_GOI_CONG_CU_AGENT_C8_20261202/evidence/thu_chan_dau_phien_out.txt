@@ -1,0 +1,5 @@
+D1 ✓ thật ⇒ thoát 0 · JSON SessionStart · bản tin G6 3 dòng · briefing mới · điểm danh
+D2 ✓ giấu bản chép G6 ⇒ thoát 0 · ngữ cảnh kêu «chưa đọc»
+D3 ✓ bộ kiểm hỏng ⇒ hook thoát 0 (không chặn phiên) · ngữ cảnh nói rõ
+D4 ✓ trả nguyên trạng: bản chép G6 về tên cũ · tệp tạm đã xoá · briefing sinh lại từ bộ kiểm thật
+THU_CHAN_DAU_PHIEN_V11226=DAT

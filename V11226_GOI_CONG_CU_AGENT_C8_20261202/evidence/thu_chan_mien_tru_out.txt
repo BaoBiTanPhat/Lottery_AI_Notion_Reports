@@ -1,0 +1,9 @@
+T1 ✓ mặc định ⇒ thoát 0 · ⚪ 39 = đúng 39 bản trong danh sách · ✗ 0 bản ngoài danh sách []
+T2 ✓ --khong-mien-tru ⇒ thoát 1 · ✗ 39 = 0 + 39 · ⚪ 0
+T3 ✓ V11225 mất một phần (bản làm việc) ⇒ thoát 1 · V11225     ✗ V11225_FU496_PHIA_MAY_CHU_20261202           thiếu 1/9 phần· 1 file ĐÃ SỬA mà CHƯA COMMIT ⇒ bản công khai đang CŨ: REPORT_V11225.md
+T4 ✓ V11157 sửa chưa commit ⇒ thoát 1 · V11157     ✗ V11157_RUT_LAI_3CANG_VA_VA_LO_HONG_QUAN_SAT_ thiếu 7/9 phần· §62 thiếu 1/4· 1 file ĐÃ SỬA mà CHƯA COMMIT ⇒ bản công khai đang CŨ: REPORT_
+T8 ✓ cổng CŨ cùng giả lập: dòng V11157 V11157     ✗ V11157_RUT_LAI_3CANG_VA_VA_LO_HONG_QUAN_SAT_ thiếu 7/9 phần· §62 thiếu 1/4 ⇒ không thấy «ĐÃ SỬA» (mù, đúng như dự đoán)
+T5 ✓ danh sách bị sửa, mã băm giữ nguyên ⇒ thoát 2
+T6 ✓ chỉ định V11157 ⇒ thoát 0 (⚪) · thêm --khong-mien-tru ⇒ thoát 1
+T7 ✓ trả nguyên trạng: kho công khai sạch · tệp tạm đã xoá
+THU_CHAN_MIEN_TRU_V11226=DAT
