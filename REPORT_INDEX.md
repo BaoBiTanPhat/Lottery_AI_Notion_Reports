@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-02 18:23:47 (giờ VN) · **529 thư mục báo cáo**
+**Sinh lúc:** 2026-12-02 18:29:57 (giờ VN) · **530 thư mục báo cáo**
 
-**Mới nhất: `V11254`** — KIEM SONG CHIEU MB G4 · 2026-12-02
+**Mới nhất: `V11255`** — FU512 V10900 26 PHEP SAU MAT · 2026-12-02
 
-- [REPORT_V11254.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11254_KIEM_SONG_CHIEU_MB_G4_20261202/REPORT_V11254.md)
-- [CONVERSATION_CONTEXT_V11254_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11254_KIEM_SONG_CHIEU_MB_G4_20261202/CONVERSATION_CONTEXT_V11254_20261202.md)
+- [REPORT_V11255.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11255_FU512_V10900_26_PHEP_SAU_MAT_20261202/REPORT_V11255.md)
+- [CONVERSATION_CONTEXT_V11255_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11255_FU512_V10900_26_PHEP_SAU_MAT_20261202/CONVERSATION_CONTEXT_V11255_20261202.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11255` | 2026-12-02 | FU512 V10900 26 PHEP SAU MAT | [REPORT_V11255.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11255_FU512_V10900_26_PHEP_SAU_MAT_20261202/REPORT_V11255.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11255_FU512_V10900_26_PHEP_SAU_MAT_20261202/CONVERSATION_CONTEXT_V11255_20261202.md) | ✓ |
 | `V11254` | 2026-12-02 | KIEM SONG CHIEU MB G4 | [REPORT_V11254.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11254_KIEM_SONG_CHIEU_MB_G4_20261202/REPORT_V11254.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11254_KIEM_SONG_CHIEU_MB_G4_20261202/CONVERSATION_CONTEXT_V11254_20261202.md) | ✓ |
 | `V11253` | 2026-12-02 | FU302 PNL TRACKER TIEN THAT RL091 | [REPORT_V11253.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11253_FU302_PNL_TRACKER_TIEN_THAT_RL091_20261202/REPORT_V11253.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11253_FU302_PNL_TRACKER_TIEN_THAT_RL091_20261202/CONVERSATION_CONTEXT_V11253_20261202.md) | ✓ |
 | `V11252` | 2026-12-02 | FU402 MT CHOT SAT HAN DONG | [REPORT_V11252.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11252_FU402_MT_CHOT_SAT_HAN_DONG_20261202/REPORT_V11252.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11252_FU402_MT_CHOT_SAT_HAN_DONG_20261202/CONVERSATION_CONTEXT_V11252_20261202.md) | ✓ |

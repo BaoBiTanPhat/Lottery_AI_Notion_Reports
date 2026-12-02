@@ -1,0 +1,34 @@
+============================================================================================
+  KIỂM AGENTS.md CÓ KHỚP CLAUDE.md KHÔNG
+============================================================================================
+  AGENTS.md                đã khớp CLAUDE.md, không cần ghi
+  GEMINI.md                đã khớp CLAUDE.md, không cần ghi
+
+============================================================================================
+  KIỂM SÁU MẶT QUY TẮC
+============================================================================================
+  mặt                         kích thước  thiếu dấu hiệu
+  .Antigravityrules.md          134,714B  ✓ đủ
+  .antigravityrules               3,326B  ✓ đủ
+  .AGENT.md                      62,758B  ✓ đủ
+  .cursorrules                   47,298B  ✓ đủ
+  CLAUDE.md                      53,332B  ✓ đủ
+  AGENTS.md                      53,495B  ✓ đủ
+  GEMINI.md                      53,479B  ✓ đủ
+
+============================================================================================
+  KIỂM .cursor/rules/*.mdc — có được Cursor TỰ NẠP không
+============================================================================================
+  active-roadmap-precedence.mdc                frontmatter=có · alwaysApply=true  ✓ tự nạp
+  governance-traceability-automation.mdc       frontmatter=có · alwaysApply=true  ✓ tự nạp
+  live-data-integrity.mdc                      frontmatter=có · alwaysApply=true  ✓ tự nạp
+  playbook-first.mdc                           frontmatter=có · alwaysApply=true  ✓ tự nạp
+
+============================================================================================
+  FILE QUY TẮC CHẾT Ở GỐC REPO
+============================================================================================
+  ✓ không còn file quy tắc lạ hay rỗng ở gốc repo
+
+============================================================================================
+  ✓ SÁU MẶT ĐỒNG BỘ · MỌI .mdc ĐỀU ĐƯỢC TỰ NẠP · KHÔNG CÒN FILE CHẾT
+============================================================================================

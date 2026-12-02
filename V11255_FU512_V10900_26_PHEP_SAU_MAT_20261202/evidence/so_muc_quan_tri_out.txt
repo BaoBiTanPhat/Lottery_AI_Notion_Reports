@@ -1,0 +1,23 @@
+============================================================================================
+  CỔNG CHẶN MẤT MỤC QUẢN TRỊ   (sổ chụp 2026-08-08 00:14:42)
+============================================================================================
+  CLAUDE.md                  sổ  17 · nay  23   + thêm 6
+  AGENTS.md                  sổ  16 · nay  23   + thêm 7
+  GEMINI.md                  sổ  16 · nay  23   + thêm 7
+  .cursorrules               sổ  20 · nay  26   + thêm 6
+  .Antigravityrules.md       sổ  65 · nay  71   + thêm 6
+  .AGENT.md                  sổ  28 · nay  34   + thêm 6
+
+  + 38 mục MỚI (chạy `--chup` để cập nhật sổ):
+      CLAUDE.md                  BA LUẬT PHẠM VI DỰ ÁN — `PRJ-*` (V11083 · 17/08/2026)
+      CLAUDE.md                  CONTEXT7 — THIRD-PARTY DOCUMENTATION ASSISTANT
+      CLAUDE.md                  `PRJ-EXPERIMENT-GATE-001` — ĐƯỜNG DỰ ĐOÁN ĐÓNG BĂNG · THỬ 
+      CLAUDE.md                  `PRJ-INTERACTION-LEDGER-001` — SỔ TƯƠNG TÁC OWNER: CODE ĐƯ
+      CLAUDE.md                  §62 (A60) — NGUỒN BA LỚP: OWNER_SAID · CODE_DID · DOC_SAID
+      CLAUDE.md                  §63 (A61) — CƠ CHẾ NÂNG VERSION: BỐN MẶT ĐI CÙNG NHAU
+      AGENTS.md                  BA LUẬT PHẠM VI DỰ ÁN — `PRJ-*` (V11083 · 17/08/2026)
+      AGENTS.md                  BẢNG QUY HOẠCH SÁU MẶT QUẢN TRỊ — đọc trước khi sửa bất kỳ
+      AGENTS.md                  CONTEXT7 — THIRD-PARTY DOCUMENTATION ASSISTANT
+      AGENTS.md                  `PRJ-EXPERIMENT-GATE-001` — ĐƯỜNG DỰ ĐOÁN ĐÓNG BĂNG · THỬ 
+
+  ✓ Không mục nào biến mất · không điều mới nào thiếu mặt.

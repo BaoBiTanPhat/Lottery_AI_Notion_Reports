@@ -2,13 +2,12 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 18:23:47 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 18:29:57 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-512` | `TK0312-2` | Sáu mặt quy tắc + PLAYBOOK ghi bộ tự kiểm `_v10900` «24 phép» — máy ch | **03/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-506` | `SC0312` | Trọng số thống kê rò giữa các miền — Câu D-4 ĐÃ CÀI 09:31 02/12 (V1122 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-401` | `KS0312-3` | C25 hết canh nhầm lane (không còn dòng shadow) — tiền đề chú thích đã  | **03/12** | `READY_NOT_DEPLOYED` |
 | `FU-485` | `SC0312-2` | smart-ensemble so nhãn sai — Câu D-3 ĐÃ CÀI 09:31 02/12 (V11222) — GIỮ | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
@@ -89,7 +88,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11254` — KIEM SONG CHIEU MB G4 (2026-12-02)
+**Báo cáo mới nhất:** `V11255` — FU512 V10900 26 PHEP SAU MAT (2026-12-02)
 
 ---
 

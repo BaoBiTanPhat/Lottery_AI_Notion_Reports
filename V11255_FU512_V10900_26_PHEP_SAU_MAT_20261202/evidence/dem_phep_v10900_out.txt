@@ -1,0 +1,4 @@
+① MÁY 2026-12-02: 26 check_id — C1_money_board_output_due C2_runtime_audit_deadline C3_lane_output_freeze C4_lock_before_final C5_nghiemthu_lane_time C6_lane_slot C7_settings_vs_seed C8_no_new_utc_table C9_vn_views_present C10_freeze_equals_final C11_tchot_before_final C12_bien_2_phut C13_lane_bien_bang_khoa C14_tz_khong_chong_cheo C15_cot_khai_VN_dung_khuon C16_dang_ky_du C17_nghiemthu_co_output C18_bien_lane_du_rong C19_bien_han_du_rong C20_bien_han_khong_troi C21_co_thong_bao_da_xong C22_giao_dien_toan_ven C23_vung_ban_dung_bien C24_khong_sai_nhan_moi C25_trace_ba_truong_phase C26_muc_treo_archive
+② MÃ: 26 số phép khác nhau C1–C26 · thiếu số: []
+   mọi check_id máy ghi đều có nguyên văn trong mã: CÓ · tên khác trong mã (nhãn nhóm trong chú thích · `C1_final` là dòng lỗi dự phòng khi không đọc được mốc FINAL): ['C10_C11_freeze', 'C12_C13_bien', 'C17_C18_nghiemthu_output', 'C1_final', 'C23_C24_vung_ban', 'C8_C9_timezone']
+KQ_FU512: may=26 ma=26 khop=CO
