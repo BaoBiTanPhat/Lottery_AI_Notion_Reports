@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-02 11:22:31 (giờ VN) · **502 thư mục báo cáo**
+**Sinh lúc:** 2026-12-02 11:41:44 (giờ VN) · **503 thư mục báo cáo**
 
-**Mới nhất: `V11225`** — FU496 PHIA MAY CHU · 2026-12-02
+**Mới nhất: `V11226`** — GOI CONG CU AGENT C8 · 2026-12-02
 
-- [REPORT_V11225.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11225_FU496_PHIA_MAY_CHU_20261202/REPORT_V11225.md)
-- [CONVERSATION_CONTEXT_V11225_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11225_FU496_PHIA_MAY_CHU_20261202/CONVERSATION_CONTEXT_V11225_20261202.md)
+- [REPORT_V11226.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11226_GOI_CONG_CU_AGENT_C8_20261202/REPORT_V11226.md)
+- [CONVERSATION_CONTEXT_V11226_20261202.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11226_GOI_CONG_CU_AGENT_C8_20261202/CONVERSATION_CONTEXT_V11226_20261202.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11226` | 2026-12-02 | GOI CONG CU AGENT C8 | [REPORT_V11226.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11226_GOI_CONG_CU_AGENT_C8_20261202/REPORT_V11226.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11226_GOI_CONG_CU_AGENT_C8_20261202/CONVERSATION_CONTEXT_V11226_20261202.md) | ✓ |
 | `V11225` | 2026-12-02 | FU496 PHIA MAY CHU | [REPORT_V11225.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11225_FU496_PHIA_MAY_CHU_20261202/REPORT_V11225.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11225_FU496_PHIA_MAY_CHU_20261202/CONVERSATION_CONTEXT_V11225_20261202.md) | ✓ |
 | `V11224` | 2026-12-02 | THIEU SOT DANG DO TRONG NGAY | [REPORT_V11224.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202/REPORT_V11224.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11224_THIEU_SOT_DANG_DO_TRONG_NGAY_20261202/CONVERSATION_CONTEXT_V11224_20261202.md) | ✓ |
 | `V11223` | 2026-12-02 | VAN HANH MAY CHU QD086 C5 | [REPORT_V11223.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11223_VAN_HANH_MAY_CHU_QD086_C5_20261202/REPORT_V11223.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11223_VAN_HANH_MAY_CHU_QD086_C5_20261202/CONVERSATION_CONTEXT_V11223_20261202.md) | — |

@@ -1,0 +1,6 @@
+S1 ✓ X1 ACTIVE + X2 SUPERSEDED lệch: mới thoát 2 «1 PHÉP TRÔI» + «1 ĐÃ BỊ THAY» · cũ thoát 2 «2 PHÉP TRÔI»: True
+S3 ✓ phép lệch của X2 vẫn in ra, đánh dấu tham khảo
+S2 ✓ chỉ X2 SUPERSEDED lệch: mới thoát 0 · cũ thoát 2
+S4 ✓ X3 DONG_PHAN_* lệch: mới thoát 2 — vẫn tính TRÔI
+S5 ✓ sổ thật không đổi True · tệp tạm đã xoá
+THU_CHAN_SO_QUYET_DINH_V11226=DAT

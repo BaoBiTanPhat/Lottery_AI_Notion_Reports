@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-02 11:22:31",
- "tong_thu_muc": 502,
- "latest_version": "V11225",
+ "_sinh_luc_vn": "2026-12-02 11:41:44",
+ "tong_thu_muc": 503,
+ "latest_version": "V11226",
  "latest": {
-  "version": "V11225",
+  "version": "V11226",
   "ngay": "2026-12-02",
-  "chu_de": "FU496 PHIA MAY CHU",
-  "thu_muc": "V11225_FU496_PHIA_MAY_CHU_20261202",
+  "chu_de": "GOI CONG CU AGENT C8",
+  "thu_muc": "V11226_GOI_CONG_CU_AGENT_C8_20261202",
   "bao_cao": [
-   "V11225_FU496_PHIA_MAY_CHU_20261202/REPORT_V11225.md"
+   "V11226_GOI_CONG_CU_AGENT_C8_20261202/REPORT_V11226.md"
   ],
   "ngu_canh": [
-   "V11225_FU496_PHIA_MAY_CHU_20261202/CONVERSATION_CONTEXT_V11225_20261202.md"
+   "V11226_GOI_CONG_CU_AGENT_C8_20261202/CONVERSATION_CONTEXT_V11226_20261202.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11226",
+   "ngay": "2026-12-02",
+   "chu_de": "GOI CONG CU AGENT C8",
+   "thu_muc": "V11226_GOI_CONG_CU_AGENT_C8_20261202",
+   "bao_cao": [
+    "V11226_GOI_CONG_CU_AGENT_C8_20261202/REPORT_V11226.md"
+   ],
+   "ngu_canh": [
+    "V11226_GOI_CONG_CU_AGENT_C8_20261202/CONVERSATION_CONTEXT_V11226_20261202.md"
+   ]
+  },
   {
    "version": "V11225",
    "ngay": "2026-12-02",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11212_TONG_KET_5_THANG_KIEM_NGUON_XO_20261129/CONVERSATION_CONTEXT_V11212_20261129.md"
-   ]
-  },
-  {
-   "version": "V11211",
-   "ngay": "2026-11-28",
-   "chu_de": "KIEM TRONG NGAY SAU RESTART V11210",
-   "thu_muc": "V11211_KIEM_TRONG_NGAY_SAU_RESTART_V11210_20261128",
-   "bao_cao": [
-    "V11211_KIEM_TRONG_NGAY_SAU_RESTART_V11210_20261128/REPORT_V11211.md"
-   ],
-   "ngu_canh": [
-    "V11211_KIEM_TRONG_NGAY_SAU_RESTART_V11210_20261128/CONVERSATION_CONTEXT_V11211_20261128.md"
    ]
   }
  ]

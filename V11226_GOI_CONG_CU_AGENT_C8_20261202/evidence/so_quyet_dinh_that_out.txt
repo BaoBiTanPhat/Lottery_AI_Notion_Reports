@@ -1,0 +1,192 @@
+============================================================================================
+  SỔ QUYẾT ĐỊNH — code có còn khớp với những gì anh đã chốt không
+============================================================================================
+
+  QD-041             🟢 khớp 2/2             Gia hạn QD-014 từ 08/08 → HẾT 2026-08-21. Phạm
+
+  QD-022             🟢 khớp 8/8             9 mục còn đáo hạn 10/08 mà KHÔNG thuộc nhóm 14
+
+  QD-021             ⚪ ĐÃ BỊ THAY bởi QD-066 14 mục cùng đáo hạn 08/08 được GIÃN thành lịch
+
+  QD-020             🟢 khớp 8/8             Sau khi dữ liệu đầu vào ĐỦ và VERIFY đạt thì m
+
+  OD-20260803-B      🟢 khớp 5/5             Bất kỳ miền nào qua mốc FINAL của nó (MN 15:45
+
+  OD-20260803-A      🟢 khớp 5/5             Sửa 5 lỗi xanh giả ở tầng cổng tự kiểm; cổng p
+
+  OD-20260801-A      🟢 khớp 6/6             Tắt 5 lớp ghi đè bạch thủ đang làm tệ đi; giữ 
+
+  OD-20260801-B      🟢 khớp 3/3             Cho 6 lane hết hạn đo nghỉ: V10707, V10781, V1
+
+  OD-20260801-C      ⚪ không kiểm máy       Không dựng thêm luồng đo song song khi số liệu
+
+  OD-20260801-D      ⚪ ĐÃ BỊ THAY bởi QD-041 Đóng băng đường ra số từ 01/08 đến 08/08 — khô
+
+  OD-20260801-E      🟢 khớp 4/4             Mọi quyết định của owner, mọi vướng vấp, mọi h
+
+  OD-20260801-H      🟢 khớp 5/5             Bộ mặt quy tắc gồm SÁU file, đồng bộ đa chiều;
+
+  OD-20260801-G      🟢 khớp 6/6             CLAUDE.md thành mặt quy tắc thứ tư; bộ đồng bộ
+
+  OD-20260801-F      🟢 khớp 6/6             Sau MỌI việc code/fix/audit phải đẩy báo cáo l
+
+  OD-20260731-A      🟢 khớp 4/4             Hạn output cuối cùng: MN 15:45 · MT 16:58 · MB
+
+  OD-20260731-B      🟢 khớp 1/1             Biên an toàn trước mốc FINAL thống nhất 2 phút
+
+  OD-20260731-C      🟢 khớp 1/1             Toàn hệ dùng giờ Việt Nam nhất quán; bảng nào 
+
+  OD-20260726-A      🟢 khớp 1/1             Cách tính tiền: vốn 18.000đ/điểm cho MN+MT, 27
+
+  QD-013             🟢 khớp 3/3             Dừng đặt tiền thật cho tới khi chứng minh được
+
+  QD-014             ⚪ ĐÃ BỊ THAY bởi QD-041 Đóng băng đường ra số công bố tới hết 2026-08-
+
+  QD-015             🟢 khớp 4/4             Sau khi hết đóng băng 08/08: chạy luồng bóng (
+
+  QD-016             🟢 khớp 3/3             Sau 08/08: trên luồng bóng (shadow) bỏ lệnh bắ
+
+  QD-017             🟢 khớp 3/3             Sau 08/08: chạy hai prompt song song trên CÙNG
+
+  QD-019             🟢 khớp 3/3             Áp phương án B — giữ mã máy (FU-xxx, QD-xxx, C
+
+  QD-018             🟢 khớp 3/3             Sau cửa sổ đóng băng 08/08: thực hiện ĐÚNG BA 
+
+  QD-023             🟢 khớp 4/4             Chứng chỉ TLS phải phủ ĐỦ MỌI tên miền mà DNS 
+
+  QD-024             🟢 khớp 5/5             Owner yêu cầu ba việc: (A) chấm kết quả hôm na
+
+  QD-025             🟢 khớp 11/11           Khoá luật cắt model an toàn thành mục §59 (A57
+
+  QD-026             🟢 khớp 13/13           Kiểm tổng lực đầu ngày VÀ deploy phần đang chờ
+
+  QD-027             ⚪ ĐÃ BỊ THAY bởi QD-066 VIỆC 1 (FU-269) — bỏ phần số của lane `{MIỀN}_
+
+  QD-028             🟢 khớp 2/2             VƯỚNG MẮC 1 — duyệt PHƯƠNG ÁN A: gộp bốn chỗ c
+
+  QD-029             ⚪ ĐÃ BỊ THAY bởi QD-041 VƯỚNG MẮC 2 — MỞ đóng băng. Được sửa và deploy
+
+  QD-030             🟢 khớp 1/1             VƯỚNG MẮC 3 — em là NGƯỜI GHI DUY NHẤT (writer
+
+  QD-031             🟢 khớp 1/1             Mở rộng _v10660_no_lookahead_harness.py sang f
+
+  QD-032             🟢 khớp 1/1             Do A2/A3 tren bang A/B san co; xac minh bang s
+
+  QD-033             🟢 khớp 1/1             Chon huong (b): danh co roi loc theo co. Thuc 
+
+  QD-034             🟢 khớp 1/1             Sau khi xem bang truoc/sau day du, owner duyet
+
+  QD-035             🟢 khớp 1/1             BO khung cam cu 05:00-18:15 (chi chua ban dem)
+
+  QD-036             🟢 khớp 1/1             Doi lich sinh so MN tu 04:16-05:20 sang bat da
+
+  QD-037             🟢 khớp 1/1             Go TAM cho gan/nong/lanh khoi prompt (ke hoach
+
+  QD-038             🟢 khớp 1/1             GIU NGUYEN nhip huan luyen lai hang tuan (khon
+
+  QD-039             🟢 khớp 1/1             Owner duyet lam M4. Da dung _v11003_m4_doi_chu
+
+  QD-040             🟢 khớp 1/1             Dung _v11004_chong_quen.py bat hai kieu quen: 
+
+  QD-042             🟢 khớp 4/4             Mo khoa QD-041 MOT LAN de va FU-341: build_con
+
+  QD-043             🟢 khớp 1/1             FU-284 GIU HAN 21/08 nen nguong phai doi theo 
+
+  QD-044             🟢 khớp 3/3             Mo khoa hep lan 2 cho goi TONG LUC 08/08: (1) 
+
+  QD-045             🟢 khớp 2/2             Ba quyet dinh QD-015 (shadow MT bach thu = ran
+
+  QD-046             🟢 khớp 2/2             Sua cach cham de luot model KHONG TRA VE GI kh
+
+  QD-047             🟢 khớp 5/5             Duyet toan bo lo trinh 10 ngay. Cuu canh KHONG
+
+  QD-048             🟢 khớp 1/1             Chon phuong an A cua FU-290: bo co output_elig
+
+  QD-049             ⚪ ĐÃ BỊ THAY bởi QD-086 Owner chon PHUONG AN A (ky 00:33 09/08): GIU c
+
+  QD-050             🟢 khớp 1/1             Dong lo hong /api/status. Thi hanh theo dung y
+
+  QD-051             ⚪ không kiểm máy       Owner chon CHI BO viewer.html (ky 00:33 09/08)
+
+  QD-052             🟢 khớp 1/1             Duyet gian cac ngay vuot tran ~6 muc/ngay. Day
+
+  QD-053             🟢 khớp 1/1             Owner chon GIU TRANG THAI HIEN TAI theo V10750
+
+  QD-054             🟢 khớp 2/2             Thi hanh sau muc tren. Ve bang 57 muc: dong 43
+
+  QD-055             🟢 khớp 5/5             (1) FU-360: deploy ban va chan ghi de CHEO LAN
+
+  QD-056             🟢 khớp 4/4             (1) Ghi §62 (bi danh A60) vao DU SAU MAT gover
+
+  QD-057             🟢 khớp 3/3             Kiem 6 mat (dung gio / SINH / CHON / bay dan /
+
+  QD-058             🟢 khớp 5/5             Thi hanh 5 viec, KHONG viec nao doi hanh vi pr
+
+  QD-059             🟢 khớp 5/5             Chay lane A/B shadow NGAY: CONTROL = du doan o
+
+  QD-060             🟢 khớp 6/6             Kiem toan dien bang 8 tac nhan doi khang. Va 4
+
+  QD-061             🟢 khớp 4/4             (1) LUAT LAM VIEC: bao tien do TUNG CHANG tron
+
+  QD-062             🟢 khớp 4/4             Dung §63 vao DU SAU MAT + cong cu dung lai _v1
+
+  QD-063             🟢 khớp 4/4             Dung bang shadow model_latency_shadow_v11063 +
+
+  QD-064             🟢 khớp 4/4             Thi hanh ca bon: (1) danh dau D-2 la THAM KHAO
+
+  QD-065             ⚪ ĐÃ BỊ THAY bởi QD-066 Dung phep do FU-400 (McNemar ghep cap, 437 mie
+
+  QD-066             🟢 khớp 3/3             (1) FU-360 va FU-389 GIU NGUYEN nhan DEPLOYED_
+
+  QD-068             🟢 khớp 5/5             Thi hanh ca nam: (1) kich hoat nguong bay dan 
+
+  QD-069             🟢 khớp 5/5             (1) DEPLOY goi 21/08 ngay trong toi 21/08 — da
+
+  QD-070             🟢 khớp 4/4             (1) FU-416 DA VA VA DEPLOY 21/08 toi — nhung K
+
+  QD-067             🟢 khớp 3/3             VE (2)+(3) DA THI HANH 16/08: 49 tac nhan · 40
+
+  QD-071             🟢 khớp 5/5             VE (1): FU-420 DONG. Ba muc QD-021 · QD-027 · 
+
+  QD-072             🟢 khớp 6/6             THI HANH. Hai lane chay SHADOW, ghi ra artifac
+
+  QD-073             ⚪ không kiểm máy       MATERIALIZATION_OPTION = B (giu frozen artifac
+
+  QD-074             🟢 khớp 3/3             FINAL_BUNDLES_ZERO_WRITE = TRUE. Goi SC-12 KHO
+
+  QD-075             🟢 khớp 3/3             (1) DONG SC-12 live path va historical repair 
+
+  QD-076             ⚪ không kiểm máy       
+
+  QD-077             ⚪ không kiểm máy       
+
+  QD-078             ⚪ không kiểm máy       
+
+  QD-079             ⚪ không kiểm máy       TRINH ba de xuat, KHONG trien khai: C1 `weight
+
+  QD-080             ⚪ không kiểm máy       Duoc phep: (a) dung leaderboard current-regime
+
+  QD-081             🟢 khớp 3/3             6a FU-195 GIỮ glm-5.1, đo lại 28 ngày (loại ng
+
+  QD-082             ⚪ không kiểm máy       Thi hành phương án dọn dẹp theo đợt nhỏ, việc 
+
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+
+  QD-084             🟢 khớp 4/4             (1) không chuyển sang Hermes để mong dự đoán t
+
+  QD-085             🟢 khớp 2/2             Duyệt gói GỌN trình 29/11 (V11212, FU-464) the
+
+  QD-086             🟢 khớp 7/7             (C1 · Câu 1 = A) /choi dùng số chính thức /du-
+
+  QD-087             🟢 khớp 4/4             (A) đội AI mỗi miền = claude-opus-4-6 · gemini
+
+  QD-088             🟢 khớp 1/1             (1) Thi hành NGAY các khoản đã quyết của QD-08
+
+  QD-089             🟢 khớp 10/10           (1) Duyệt 4 ảnh G4 (QD-086 C4 — điều kiện của 
+
+============================================================================================
+  ✓ KHÔNG CÓ QUYẾT ĐỊNH NÀO BỊ TRÔI
+  ⚪ 7 quyết định ĐÃ BỊ THAY — phép vẫn chạy để tra, không tính TRÔI: QD-021 · OD-20260801-D · QD-014 · QD-027 · QD-029 · QD-049 · QD-065
+============================================================================================
+
+đã sinh bản đọc cho người: docs\OWNER_DECISION_LEDGER.md  (kiểm tươi 2026-12-02 11:38:34)

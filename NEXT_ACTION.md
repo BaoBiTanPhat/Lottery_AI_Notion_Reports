@@ -2,13 +2,14 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-02 11:22:31 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-02 11:41:44 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
 | `FU-484` | `QD0212` | Cổng phiếu MB ĐÃ TẮT 01/12 (QD-087 Câu B, V11220) — kiểm bundle MB 02/ | **02/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-349` | `KS0312-1` | Claude Code KHÔNG chạy hook đầu phiên — ĐÃ CẮM hook SessionStart (V112 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-506` | `SC0312` | Trọng số thống kê rò giữa các miền — Câu D-4 ĐÃ CÀI 09:31 02/12 (V1122 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-475` | `DD0312` | G4 ĐÃ CÀI 02/12 (V11221) — kiểm hôm sau: chuỗi MT/MB 02/12 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-468` | `UI0312-1` | `/choi` = số chính thức cố định + tiền theo nháy — ĐÃ CÀI 02/12 (V1122 | **03/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
@@ -21,7 +22,6 @@
 | `FU-480` | `QD0612` | 5 ghi chú rút lại chưa gắn — owner duyệt (a) miễn trừ hẹp (QD-086 C8); | **06/12** | `OWNER_LOCK` |
 | `FU-482` | `TK0612` | 17 đề xuất rút lại MỚI (N1–N17) từ tổng kết V11218 — ghi sổ `SO_RUT_LA | **06/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-273` | `KS0612` | Ba nơi CÒN CHẠY vẫn đọc bảng lane đã nghỉ — nơi 1 (`_v10737`) ĐÃ DỪNG  | **06/12** | `MEASURED_ROOT_CAUSE` |
-| `FU-477` | `KS0712` | G6 lượt đầu (01/12 20:30) ĐÃ ĐỌC — `TONG_KET_V11212=XONG`, tái lập đúc | **07/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-270` | `SC0712-2` | Bộ chấm lane test đứng từ 03/08 — owner: đóng khi lane dừng (QD-086 C1 | **07/12** | `OWNER_LOCK` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
 | `FU-495` | `SC0912` | Khung đầu /monitoring + route GET ghi DB + VIF — ĐÃ CÀI 10:46 02/12 (V | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
@@ -50,11 +50,11 @@
 
 > 🔒 **3 mục vận hành / an toàn máy chủ** trong cửa sổ — chỉ ghi ở kho riêng, không in ở kho công khai.
 
-> ⚠ **Ngoài cửa sổ còn 114 mục quá hạn lâu hơn 14 ngày** (cũ nhất hạn 06/08/2026). `QD-066` xếp chúng vào việc *dọn sổ*, nên bảng trên không liệt kê — **không có nghĩa là hết nợ**. Danh sách đủ: `docs/FOLLOW_UP_TRACKER.md`.
+> ⚠ **Ngoài cửa sổ còn 113 mục quá hạn lâu hơn 14 ngày** (cũ nhất hạn 06/08/2026). `QD-066` xếp chúng vào việc *dọn sổ*, nên bảng trên không liệt kê — **không có nghĩa là hết nợ**. Danh sách đủ: `docs/FOLLOW_UP_TRACKER.md`.
 
 ---
 
-**Báo cáo mới nhất:** `V11225` — FU496 PHIA MAY CHU (2026-12-02)
+**Báo cáo mới nhất:** `V11226` — GOI CONG CU AGENT C8 (2026-12-02)
 
 ---
 
