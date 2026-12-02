@@ -66,6 +66,9 @@ Ví dụ verify MB 31/05/2026: G.4 bộ 1=7717, bộ 2=7829, bộ 3=5183, bộ 4
 - [V10667_RULES_FLAT_RANKING.md](./V10667_RULES_FLAT_RANKING.md) — flat ranking (all 3 regions in one MD)
 - [machine_readable/V10667_RULES_PER_REGION_RAW.json](./machine_readable/V10667_RULES_PER_REGION_RAW.json) — structured per-station data
 - [machine_readable/V10668_FORWARD_AUDIT_REGISTRY_FIXED.json](./machine_readable/V10668_FORWARD_AUDIT_REGISTRY_FIXED.json) — **28 BH-pass rules (temporal-clean, 7 invalid removed)**. Bản 35-rule cũ đã DEPRECATED + gỡ khỏi public.
+
+> ⚠ **RÚT LẠI — RL-092 (02/12/2026, V11258 · FU-482 N15-B3):** «28 BH-pass rules (temporal-clean)» · «28 forward audit rules hợp lệ làm baseline thực sự» · lift từng luật «+13,0x pp · p<0,0001 · ✅ / STRONG» — các lift này đo TRONG MẪU với nền kiểu cũ (trung bình mỗi ngày, nhị thức, không hiệu chỉnh cụm): gộp 28 luật lịch sử 64,0% vs nền 51,0% = +13,0 điểm. Nền đúng (từng ngày, z theo cụm ngày-miền): lịch sử chỉ +4,0 điểm — vẫn là số trong mẫu, luật đã được chọn trên chính dữ liệu đó; **ĐO TIẾN 03/06 → 29/11 gộp 28 luật: 60,0% vs nền 60,4% (−0,4 điểm, z cụm −0,22), 0/28 luật đạt z ≥ +1,96** ⇒ không khác ngẫu nhiên. Đo lại: `docs/tong_ket_20261129/quy_luat/q05_luat_tu_ket_qua.py` (+ `q05_out.txt`). Quyết định đã dựa vào: không quyết định nào trong sổ (sổ đo tiến V10636 «NOT live», không lên đường chính thức) — không đổi. Chi tiết: sổ rút lại (kho riêng) RL-092.
+
 - [V10672_MASTER_VERIFICATION_REPORT_VN.md](./V10672_MASTER_VERIFICATION_REPORT_VN.md) + [V10669_TEMPORAL_VERIFICATION_REPORT_VN.md](./V10669_TEMPORAL_VERIFICATION_REPORT_VN.md) + [V10670_SOURCE_SEMANTICS_LEGEND.md](./V10670_SOURCE_SEMANTICS_LEGEND.md) — verification + source semantics
 
 ## Methodology summary

@@ -1,0 +1,15 @@
+{
+ "id": "RL-092",
+ "ngay_rut": "2026-12-02",
+ "cho_goc": "CHANGELOG.md § V10636-FORWARD-AUDIT-SETUP (tiêu đề) · dòng «VALIDATED (BH-pass) … 28 forward-audit 90d» · «Remaining valid: 232 BH-pass cells + 28 forward audit rules» · kho công khai V10667_RULES_PER_REGION_DETAILED_PUBLIC_SAFE/: README (registry «28 BH-pass rules») · V10669 REPORT (×2) · V10668 NOTICE (bảng lift +13,xx pp) · V10667 FLAT_RANKING (đầu tệp). Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md (mục N15)",
+ "nguyen_van_cau_sai": "«28 BH-pass rules (temporal-clean, 7 invalid removed)» · «Vẫn còn 232 BH-pass cells + 28 forward audit rules hợp lệ làm baseline thực sự» · «| 12 | MB G2#1 D-3 → MT T5 | +13.02pp | <0.0001 | ✅ |» (và các dòng lift +13,xx pp cùng bảng) · «VALIDATED (BH-pass): only V10636-CROSS (… 28 forward-audit 90d …)»",
+ "dieu_dung": "Lift +13,0 điểm là số trong mẫu với nền kiểu cũ (TB mỗi ngày, nhị thức, không hiệu chỉnh cụm); nền đúng trong mẫu +4,0 điểm; đo tiến 03/06 → 29/11 gộp 28 luật 60,0% vs nền 60,4% (−0,4 điểm, z cụm −0,22), 0/28 luật z ≥ +1,96 ⇒ không khác ngẫu nhiên.",
+ "phep_do_tai_lap": "docs/tong_ket_20261129/quy_luat/q05_luat_tu_ket_qua.py (+ q05_out.txt)",
+ "quyet_dinh_da_dua_tren_so_sai": "Không quyết định nào trong sổ quyết định (sổ đo tiến V10636 «NOT live», không lên đường chính thức).",
+ "dau_hieu": [
+  "28 BH-pass rules (temporal-clean",
+  "28 forward audit rules",
+  "28 forward-audit 90d"
+ ],
+ "bao_cao": "V11258_* REPORT mục 3"
+}

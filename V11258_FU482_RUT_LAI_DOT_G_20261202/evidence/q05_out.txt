@@ -1,0 +1,237 @@
+nap: 7467 (ngay, mien) · ngay cuoi 2026-11-29
+
+====================================================================================================
+A. 28 LUAT LIEN MIEN V10668 (BH-pass, audit 90 ngay moc 02/06) — DO LAI VOI NEN TUNG NGAY
+====================================================================================================
+nen 1 so trung binh MOI ngay (kieu cu, 2020→02/06): {'MN': 0.4283, 'MT': 0.3375, 'MB': 0.2379}
+   nen 1 so MN thu T2: 0.4137 (n=331)
+   nen 1 so MN thu T3: 0.4105 (n=332)
+   nen 1 so MN thu T4: 0.4145 (n=329)
+   nen 1 so MN thu T5: 0.4178 (n=332)
+   nen 1 so MN thu T6: 0.4145 (n=332)
+   nen 1 so MN thu T7: 0.5111 (n=330)
+   nen 1 so MN thu CN: 0.4161 (n=330)
+   nen 1 so MT thu T2: 0.3035 (n=331)
+   nen 1 so MT thu T3: 0.3031 (n=332)
+   nen 1 so MT thu T4: 0.3032 (n=329)
+   nen 1 so MT thu T5: 0.4164 (n=332)
+   nen 1 so MT thu T6: 0.3030 (n=332)
+   nen 1 so MT thu T7: 0.4191 (n=330)
+   nen 1 so MT thu CN: 0.3143 (n=330)
+  MT:G2#1:D-2->(MT,T7)     | LICH SU nen-ngay: n=329 · trung 284 = 86.3% · nen 80.2% · chenh +6.2 diem · z +2.81
+                           | LICH SU nen-cu   : n=329 · trung 284 = 86.3% · nen 70.8% · chenh +15.5 diem · z +6.20   (registry: n 329 · 86.32% vs 70.82% · +15.5)
+                           | DO TIEN 03/06→   : n=26 · trung 20 = 76.9% · nen 80.3% · chenh -3.4 diem · z -0.44
+  MT:G2#1:D-2->(MT,T5)     | LICH SU nen-ngay: n=330 · trung 233 = 70.6% · nen 65.5% · chenh +5.1 diem · z +1.97
+                           | LICH SU nen-cu   : n=330 · trung 233 = 70.6% · nen 55.7% · chenh +14.9 diem · z +5.46   (registry: n 330 · 70.61% vs 55.78% · +14.82)
+                           | DO TIEN 03/06→   : n=26 · trung 18 = 69.2% · nen 66.8% · chenh +2.4 diem · z +0.26
+  MB:G4#2:D-1->(MT,T5)     | LICH SU nen-ngay: n=328 · trung 158 = 48.2% · nen 41.7% · chenh +6.5 diem · z +2.39
+                           | LICH SU nen-cu   : n=328 · trung 158 = 48.2% · nen 33.8% · chenh +14.4 diem · z +5.52   (registry: n 328 · 48.17% vs 33.75% · +14.42)
+                           | DO TIEN 03/06→   : n=26 · trung 11 = 42.3% · nen 42.4% · chenh -0.1 diem · z -0.01
+  MN:G5#1:D->(MT,T5)       | LICH SU nen-ngay: n=332 · trung 280 = 84.3% · nen 79.5% · chenh +4.8 diem · z +2.20
+                           | LICH SU nen-cu   : n=332 · trung 280 = 84.3% · nen 70.4% · chenh +13.9 diem · z +5.58   (registry: n 332 · 84.34% vs 70.49% · +13.85)
+                           | DO TIEN 03/06→   : n=26 · trung 23 = 88.5% · nen 80.8% · chenh +7.6 diem · z +0.99
+  MB:G4#2:D-3->(MT,T7)     | LICH SU nen-ngay: n=326 · trung 155 = 47.5% · nen 41.9% · chenh +5.6 diem · z +2.07
+                           | LICH SU nen-cu   : n=326 · trung 155 = 47.5% · nen 33.8% · chenh +13.8 diem · z +5.27   (registry: n 326 · 47.55% vs 33.75% · +13.79)
+                           | DO TIEN 03/06→   : n=26 · trung 15 = 57.7% · nen 42.0% · chenh +15.7 diem · z +1.63
+  MT:DB#1:D-1->(MT,T5)     | LICH SU nen-ngay: n=329 · trung 229 = 69.6% · nen 65.8% · chenh +3.8 diem · z +1.47
+                           | LICH SU nen-cu   : n=329 · trung 229 = 69.6% · nen 56.0% · chenh +13.6 diem · z +4.98   (registry: n 329 · 69.6% vs 56.0% · +13.6)
+                           | DO TIEN 03/06→   : n=26 · trung 16 = 61.5% · nen 66.8% · chenh -5.3 diem · z -0.57
+  MT:G5#1:D-2->(MT,T7)     | LICH SU nen-ngay: n=329 · trung 276 = 83.9% · nen 79.8% · chenh +4.1 diem · z +1.85
+                           | LICH SU nen-cu   : n=329 · trung 276 = 83.9% · nen 70.4% · chenh +13.5 diem · z +5.36   (registry: n 329 · 83.89% vs 70.52% · +13.37)
+                           | DO TIEN 03/06→   : n=26 · trung 20 = 76.9% · nen 80.3% · chenh -3.4 diem · z -0.44
+  MB:G1#1:D-3->(MN,T7)     | LICH SU nen-ngay: n=326 · trung 183 = 56.1% · nen 51.1% · chenh +5.0 diem · z +1.81
+                           | LICH SU nen-cu   : n=326 · trung 183 = 56.1% · nen 42.8% · chenh +13.3 diem · z +4.86   (registry: n 326 · 56.13% vs 42.83% · +13.31)
+                           | DO TIEN 03/06→   : n=26 · trung 15 = 57.7% · nen 51.1% · chenh +6.6 diem · z +0.67
+  MB:G2#2:D-3->(MT,T7)     | LICH SU nen-ngay: n=326 · trung 153 = 46.9% · nen 41.9% · chenh +5.0 diem · z +1.84
+                           | LICH SU nen-cu   : n=326 · trung 153 = 46.9% · nen 33.8% · chenh +13.2 diem · z +5.03   (registry: n 326 · 46.93% vs 33.75% · +13.18)
+                           | DO TIEN 03/06→   : n=26 · trung 13 = 50.0% · nen 42.0% · chenh +8.0 diem · z +0.83
+  MB:G6#3:D-3->(MT,T7)     | LICH SU nen-ngay: n=326 · trung 153 = 46.9% · nen 41.9% · chenh +5.0 diem · z +1.84
+                           | LICH SU nen-cu   : n=326 · trung 153 = 46.9% · nen 33.8% · chenh +13.2 diem · z +5.03   (registry: n 326 · 46.93% vs 33.75% · +13.18)
+                           | DO TIEN 03/06→   : n=26 · trung 12 = 46.2% · nen 42.0% · chenh +4.2 diem · z +0.43
+  MN:G3#2:D-3->(MT,T5)     | LICH SU nen-ngay: n=329 · trung 274 = 83.3% · nen 79.1% · chenh +4.2 diem · z +1.88
+                           | LICH SU nen-cu   : n=329 · trung 274 = 83.3% · nen 69.9% · chenh +13.3 diem · z +5.30   (registry: n 329 · 83.28% vs 70.12% · +13.17)
+                           | DO TIEN 03/06→   : n=26 · trung 21 = 80.8% · nen 80.8% · chenh -0.1 diem · z -0.01
+  MB:G2#1:D-3->(MT,T5)     | LICH SU nen-ngay: n=325 · trung 152 = 46.8% · nen 41.7% · chenh +5.1 diem · z +1.87
+                           | LICH SU nen-cu   : n=325 · trung 152 = 46.8% · nen 33.8% · chenh +13.0 diem · z +4.96   (registry: n 325 · 46.77% vs 33.75% · +13.02)
+                           | DO TIEN 03/06→   : n=26 · trung 11 = 42.3% · nen 42.4% · chenh -0.1 diem · z -0.01
+  MB:G2#2:D-1->(MN,T7)     | LICH SU nen-ngay: n=326 · trung 182 = 55.8% · nen 51.1% · chenh +4.7 diem · z +1.71
+                           | LICH SU nen-cu   : n=326 · trung 182 = 55.8% · nen 42.8% · chenh +13.0 diem · z +4.74   (registry: n 326 · 55.83% vs 42.83% · +13.0)
+                           | DO TIEN 03/06→   : n=26 · trung 7 = 26.9% · nen 51.1% · chenh -24.2 diem · z -2.47
+  MT:G7#1:D-3->(MT,T5)     | LICH SU nen-ngay: n=329 · trung 226 = 68.7% · nen 65.5% · chenh +3.2 diem · z +1.21
+                           | LICH SU nen-cu   : n=329 · trung 226 = 68.7% · nen 55.8% · chenh +12.9 diem · z +4.73   (registry: n 329 · 68.69% vs 55.84% · +12.85)
+                           | DO TIEN 03/06→   : n=26 · trung 14 = 53.8% · nen 66.8% · chenh -13.0 diem · z -1.40
+  MT:G5#1:D-1->(MT,T5)     | LICH SU nen-ngay: n=329 · trung 225 = 68.4% · nen 65.2% · chenh +3.2 diem · z +1.23
+                           | LICH SU nen-cu   : n=329 · trung 225 = 68.4% · nen 55.4% · chenh +13.0 diem · z +4.74   (registry: n 329 · 68.39% vs 55.56% · +12.83)
+                           | DO TIEN 03/06→   : n=26 · trung 18 = 69.2% · nen 66.8% · chenh +2.4 diem · z +0.26
+  MT:G1#1:D-1->(MT,T5)     | LICH SU nen-ngay: n=329 · trung 225 = 68.4% · nen 65.4% · chenh +3.0 diem · z +1.15
+                           | LICH SU nen-cu   : n=329 · trung 225 = 68.4% · nen 55.6% · chenh +12.8 diem · z +4.67   (registry: n 329 · 68.39% vs 55.73% · +12.66)
+                           | DO TIEN 03/06→   : n=26 · trung 21 = 80.8% · nen 66.8% · chenh +14.0 diem · z +1.51
+  MN:G8#1:D-3->(MT,T7)     | LICH SU nen-ngay: n=329 · trung 271 = 82.4% · nen 79.1% · chenh +3.3 diem · z +1.46
+                           | LICH SU nen-cu   : n=329 · trung 271 = 82.4% · nen 69.7% · chenh +12.7 diem · z +5.03   (registry: n 329 · 82.37% vs 69.93% · +12.44)
+                           | DO TIEN 03/06→   : n=26 · trung 19 = 73.1% · nen 78.7% · chenh -5.6 diem · z -0.71
+  MT:DB#1:D-3->(MT,T7)     | LICH SU nen-ngay: n=329 · trung 225 = 68.4% · nen 66.1% · chenh +2.3 diem · z +0.90
+                           | LICH SU nen-cu   : n=329 · trung 225 = 68.4% · nen 56.0% · chenh +12.4 diem · z +4.54   (registry: n 329 · 68.39% vs 56.0% · +12.39)
+                           | DO TIEN 03/06→   : n=26 · trung 16 = 61.5% · nen 66.2% · chenh -4.7 diem · z -0.51
+  MT:G5#1:D-2->(MT,T5)     | LICH SU nen-ngay: n=330 · trung 225 = 68.2% · nen 65.6% · chenh +2.6 diem · z +0.98
+                           | LICH SU nen-cu   : n=330 · trung 225 = 68.2% · nen 55.8% · chenh +12.3 diem · z +4.52   (registry: n 330 · 68.18% vs 55.89% · +12.29)
+                           | DO TIEN 03/06→   : n=26 · trung 15 = 57.7% · nen 66.8% · chenh -9.1 diem · z -0.99
+  MB:G1#1:D-2->(MT,T7)     | LICH SU nen-ngay: n=326 · trung 150 = 46.0% · nen 41.9% · chenh +4.1 diem · z +1.50
+                           | LICH SU nen-cu   : n=326 · trung 150 = 46.0% · nen 33.8% · chenh +12.3 diem · z +4.68   (registry: n 326 · 46.01% vs 33.75% · +12.26)
+                           | DO TIEN 03/06→   : n=26 · trung 12 = 46.2% · nen 42.0% · chenh +4.2 diem · z +0.43
+  MT:G5#1:D-3->(MT,T7)     | LICH SU nen-ngay: n=329 · trung 223 = 67.8% · nen 65.5% · chenh +2.3 diem · z +0.89
+                           | LICH SU nen-cu   : n=329 · trung 223 = 67.8% · nen 55.4% · chenh +12.3 diem · z +4.52   (registry: n 329 · 67.78% vs 55.56% · +12.22)
+                           | DO TIEN 03/06→   : n=26 · trung 19 = 73.1% · nen 66.2% · chenh +6.8 diem · z +0.74
+  MN:G8#1:D-1->(MT,T5)     | LICH SU nen-ngay: n=329 · trung 270 = 82.1% · nen 78.8% · chenh +3.2 diem · z +1.44
+                           | LICH SU nen-cu   : n=329 · trung 270 = 82.1% · nen 69.7% · chenh +12.4 diem · z +4.91   (registry: n 329 · 82.07% vs 69.93% · +12.14)
+                           | DO TIEN 03/06→   : n=26 · trung 16 = 61.5% · nen 79.2% · chenh -17.7 diem · z -2.24
+  MB:G7#1:D-3->(MT,T5)     | LICH SU nen-ngay: n=325 · trung 149 = 45.8% · nen 41.7% · chenh +4.2 diem · z +1.53
+                           | LICH SU nen-cu   : n=325 · trung 149 = 45.8% · nen 33.8% · chenh +12.1 diem · z +4.61   (registry: n 325 · 45.85% vs 33.75% · +12.09)
+                           | DO TIEN 03/06→   : n=26 · trung 11 = 42.3% · nen 42.4% · chenh -0.1 diem · z -0.01
+  MB:G6#1:D-2->(MN,T7)     | LICH SU nen-ngay: n=326 · trung 179 = 54.9% · nen 51.1% · chenh +3.8 diem · z +1.38
+                           | LICH SU nen-cu   : n=326 · trung 179 = 54.9% · nen 42.8% · chenh +12.1 diem · z +4.41   (registry: n 326 · 54.91% vs 42.83% · +12.08)
+                           | DO TIEN 03/06→   : n=26 · trung 14 = 53.8% · nen 51.1% · chenh +2.7 diem · z +0.28
+  MT:DB#1:D-2->(MT,T7)     | LICH SU nen-ngay: n=329 · trung 272 = 82.7% · nen 79.9% · chenh +2.7 diem · z +1.24
+                           | LICH SU nen-cu   : n=329 · trung 272 = 82.7% · nen 70.6% · chenh +12.1 diem · z +4.83   (registry: n 329 · 82.67% vs 70.63% · +12.04)
+                           | DO TIEN 03/06→   : n=26 · trung 23 = 88.5% · nen 80.3% · chenh +8.1 diem · z +1.05
+  MB:G6#1:D-1->(MT,T5)     | LICH SU nen-ngay: n=328 · trung 150 = 45.7% · nen 41.7% · chenh +4.1 diem · z +1.49
+                           | LICH SU nen-cu   : n=328 · trung 150 = 45.7% · nen 33.8% · chenh +12.0 diem · z +4.59   (registry: n 328 · 45.73% vs 33.75% · +11.98)
+                           | DO TIEN 03/06→   : n=26 · trung 12 = 46.2% · nen 42.4% · chenh +3.7 diem · z +0.39
+  MB:DB#1:D-1->(MT,T7)     | LICH SU nen-ngay: n=326 · trung 149 = 45.7% · nen 41.9% · chenh +3.8 diem · z +1.40
+                           | LICH SU nen-cu   : n=326 · trung 149 = 45.7% · nen 33.8% · chenh +12.0 diem · z +4.56   (registry: n 326 · 45.71% vs 33.75% · +11.95)
+                           | DO TIEN 03/06→   : n=26 · trung 8 = 30.8% · nen 42.0% · chenh -11.2 diem · z -1.16
+  MT:G8#1:D-1->(MT,T7)     | LICH SU nen-ngay: n=330 · trung 224 = 67.9% · nen 66.0% · chenh +1.9 diem · z +0.73
+                           | LICH SU nen-cu   : n=330 · trung 224 = 67.9% · nen 55.9% · chenh +12.0 diem · z +4.38   (registry: n 330 · 67.88% vs 55.95% · +11.93)
+                           | DO TIEN 03/06→   : n=26 · trung 17 = 65.4% · nen 65.3% · chenh +0.1 diem · z +0.01
+
+  GOP 28 luat — LICH SU (nen tung ngay, z theo cum ngay-mien): n=9184 · cum 991 · trung 64.0% · nen 59.9% · chenh +4.0 diem · z(cum) +8.06 · VIF do 1.06
+  GOP 28 luat — LICH SU (nen kieu cu = TB moi ngay, nhi thuc, KHONG hieu chinh cum): n=9184 · trung 5875 = 64.0% · nen 51.0% · chenh +13.0 diem · z +26.02
+  GOP 28 luat — DO TIEN 03/06 → nay (nen tung ngay, z cum): n=728 · cum 78 · trung 60.0% · nen 60.4% · chenh -0.4 diem · z(cum) -0.22 · VIF do 1.18
+  so luat do tien z>0: 14/28 · z>=+1,96: 0 · z<=-1,96: 2
+
+====================================================================================================
+B. HO GDB MB — V10816 dao 2 so dau · V10817 phoi dieu kien · V10825 xuoi + GDB cheo
+====================================================================================================
+  cap ngay (D→D+1): 2465 · 2020-01-01 → 2026-11-28
+  V10816 GDB MB(D) dao 2 so dau (chuc-ngan+ngan) → lo MB(D+1)
+     toan ky : n=2465 · trung 590 = 23.9% · nen 23.8% · chenh +0.2 diem · z +0.18
+     nua dau : n=1232 · trung 305 = 24.8% · nen 23.8% · chenh +1.0 diem · z +0.82 · nua sau: n=1233 · trung 285 = 23.1% · nen 23.8% · chenh -0.7 diem · z -0.57
+     TRUOC moc owner (2026-07-17): n=2330 · trung 562 = 24.1% · nen 23.8% · chenh +0.3 diem · z +0.38
+     DO TIEN tu 2026-07-17: n=135 · trung 28 = 20.7% · nen 23.7% · chenh -3.0 diem · z -0.82
+     DO TIEN tu 17/08 (sau han doc 16/08): n=104 · trung 22 = 21.2% · nen 23.8% · chenh -2.7 diem · z -0.64
+  V10817 E2 cand ∈ lo MT(D) ∧ gan MB 3–9
+     toan ky : n=296 · trung 90 = 30.4% · nen 23.9% · chenh +6.5 diem · z +2.64
+     nua dau : n=148 · trung 47 = 31.8% · nen 23.8% · chenh +8.0 diem · z +2.28 · nua sau: n=148 · trung 43 = 29.1% · nen 24.0% · chenh +5.1 diem · z +1.45
+     TRUOC moc owner (2026-07-17): n=287 · trung 88 = 30.7% · nen 23.9% · chenh +6.8 diem · z +2.69
+     DO TIEN tu 2026-07-17: n=9 · trung 2 = 22.2% · nen 23.6% · chenh -1.3 diem · z -0.09
+     DO TIEN tu 17/08 (sau han doc 16/08): n=8 · trung 2 = 25.0% · nen 23.8% · chenh +1.2 diem · z +0.08
+  V10817 A2 cand ∈ lo MT(D)
+     toan ky : n=822 · trung 214 = 26.0% · nen 23.8% · chenh +2.2 diem · z +1.50
+     nua dau : n=411 · trung 119 = 29.0% · nen 23.8% · chenh +5.2 diem · z +2.46 · nua sau: n=411 · trung 95 = 23.1% · nen 23.8% · chenh -0.7 diem · z -0.34
+     TRUOC moc owner (2026-07-17): n=780 · trung 207 = 26.5% · nen 23.8% · chenh +2.7 diem · z +1.78
+     DO TIEN tu 2026-07-17: n=42 · trung 7 = 16.7% · nen 23.5% · chenh -6.9 diem · z -1.05
+     DO TIEN tu 17/08 (sau han doc 16/08): n=33 · trung 6 = 18.2% · nen 23.7% · chenh -5.5 diem · z -0.75
+  V10817 A6 cand ∈ DB/G1/G7/G8 MT(D)
+     toan ky : n=207 · trung 57 = 27.5% · nen 23.8% · chenh +3.8 diem · z +1.27
+     nua dau : n=103 · trung 26 = 25.2% · nen 23.7% · chenh +1.6 diem · z +0.37 · nua sau: n=104 · trung 31 = 29.8% · nen 23.9% · chenh +5.9 diem · z +1.42
+     TRUOC moc owner (2026-07-17): n=196 · trung 55 = 28.1% · nen 23.8% · chenh +4.3 diem · z +1.40
+     DO TIEN tu 2026-07-17: n=11 · trung 2 = 18.2% · nen 23.2% · chenh -5.0 diem · z -0.39
+     DO TIEN tu 17/08 (sau han doc 16/08): n=7 · trung 1 = 14.3% · nen 23.3% · chenh -9.0 diem · z -0.56
+  V10817 B3 cand ∈ MN∪MT(D+1)
+     toan ky : n=1507 · trung 361 = 24.0% · nen 23.8% · chenh +0.1 diem · z +0.12
+     nua dau : n=753 · trung 188 = 25.0% · nen 23.8% · chenh +1.2 diem · z +0.76 · nua sau: n=754 · trung 173 = 22.9% · nen 23.9% · chenh -0.9 diem · z -0.58
+     TRUOC moc owner (2026-07-17): n=1426 · trung 346 = 24.3% · nen 23.8% · chenh +0.4 diem · z +0.39
+     DO TIEN tu 2026-07-17: n=81 · trung 15 = 18.5% · nen 23.8% · chenh -5.3 diem · z -1.12
+     DO TIEN tu 17/08 (sau han doc 16/08): n=58 · trung 10 = 17.2% · nen 23.9% · chenh -6.7 diem · z -1.19
+  V10817 C2 hot7 ≥ 2
+     toan ky : n=1289 · trung 317 = 24.6% · nen 23.7% · chenh +0.9 diem · z +0.73
+     nua dau : n=644 · trung 170 = 26.4% · nen 23.7% · chenh +2.7 diem · z +1.62 · nua sau: n=645 · trung 147 = 22.8% · nen 23.8% · chenh -1.0 diem · z -0.59
+     TRUOC moc owner (2026-07-17): n=1209 · trung 301 = 24.9% · nen 23.7% · chenh +1.2 diem · z +0.95
+     DO TIEN tu 2026-07-17: n=80 · trung 16 = 20.0% · nen 23.7% · chenh -3.7 diem · z -0.77
+     DO TIEN tu 17/08 (sau han doc 16/08): n=62 · trung 12 = 19.4% · nen 23.8% · chenh -4.5 diem · z -0.83
+  V10825 GDB MB(D) XUOI 2 so dau → lo MB(D+1)
+     toan ky : n=2465 · trung 603 = 24.5% · nen 23.8% · chenh +0.7 diem · z +0.79
+     nua dau : n=1232 · trung 333 = 27.0% · nen 23.8% · chenh +3.3 diem · z +2.69 · nua sau: n=1233 · trung 270 = 21.9% · nen 23.8% · chenh -1.9 diem · z -1.57
+     TRUOC moc owner (2026-07-19): n=2332 · trung 577 = 24.7% · nen 23.8% · chenh +1.0 diem · z +1.08
+     DO TIEN tu 2026-07-19: n=133 · trung 26 = 19.5% · nen 23.7% · chenh -4.2 diem · z -1.13
+     DO TIEN tu 17/08 (sau han doc 16/08): n=104 · trung 19 = 18.3% · nen 23.8% · chenh -5.6 diem · z -1.34
+  V10825 X1 cand = duoi GDB MN(D+1)
+     toan ky : n=83 · trung 20 = 24.1% · nen 23.8% · chenh +0.3 diem · z +0.06
+     nua dau : n=41 · trung 9 = 22.0% · nen 23.8% · chenh -1.8 diem · z -0.27 · nua sau: n=42 · trung 11 = 26.2% · nen 23.9% · chenh +2.3 diem · z +0.36
+     TRUOC moc owner (2026-07-19): n=77 · trung 20 = 26.0% · nen 23.8% · chenh +2.2 diem · z +0.45
+     DO TIEN tu 2026-07-19: n=6 · trung 0 = 0.0% · nen 23.8% · chenh -23.8 diem · z -1.37
+     DO TIEN tu 17/08 (sau han doc 16/08): n=4 · trung 0 = 0.0% · nen 24.8% · chenh -24.8 diem · z -1.15
+  V10825 X3 cand = duoi GDB MN∪MT(D+1)
+     toan ky : n=132 · trung 33 = 25.0% · nen 23.9% · chenh +1.1 diem · z +0.30
+     nua dau : n=66 · trung 18 = 27.3% · nen 23.9% · chenh +3.4 diem · z +0.65 · nua sau: n=66 · trung 15 = 22.7% · nen 23.9% · chenh -1.2 diem · z -0.22
+     TRUOC moc owner (2026-07-19): n=124 · trung 33 = 26.6% · nen 23.9% · chenh +2.8 diem · z +0.72
+     DO TIEN tu 2026-07-19: n=8 · trung 0 = 0.0% · nen 24.1% · chenh -24.1 diem · z -1.60
+     DO TIEN tu 17/08 (sau han doc 16/08): n=6 · trung 0 = 0.0% · nen 24.8% · chenh -24.8 diem · z -1.41
+  V10825 X4 cand la chuoi con GDB MN∪MT(D+1)
+     toan ky : n=586 · trung 143 = 24.4% · nen 23.7% · chenh +0.7 diem · z +0.38
+     nua dau : n=293 · trung 72 = 24.6% · nen 23.7% · chenh +0.8 diem · z +0.34 · nua sau: n=293 · trung 71 = 24.2% · nen 23.7% · chenh +0.5 diem · z +0.20
+     TRUOC moc owner (2026-07-19): n=551 · trung 137 = 24.9% · nen 23.7% · chenh +1.1 diem · z +0.62
+     DO TIEN tu 2026-07-19: n=35 · trung 6 = 17.1% · nen 23.6% · chenh -6.5 diem · z -0.90
+     DO TIEN tu 17/08 (sau han doc 16/08): n=29 · trung 6 = 20.7% · nen 24.0% · chenh -3.3 diem · z -0.41
+
+====================================================================================================
+C. BANG CAU LIEN MIEN (cau_forward_shadow, V10755/V10756) — moi dong = 1 cau 'no', 1 so
+====================================================================================================
+  dong fired+known: 2317 · hit tinh lai lech cot DB: 0 · dong ghi SAU gio ket qua dich vao DB: 764
+  FORWARD  GOP: n=2317 · cum 465 · trung 33.1% · nen 34.0% · chenh -0.9 diem · z(cum) -0.90 · VIF do 1.14
+                chi dong ghi TRUOC ket qua: n=1553 · cum 312 · trung 28.4% · nen 29.7% · chenh -1.3 diem · z(cum) -1.03 · VIF do 1.14
+  FORWARD  MB : n=769 · cum 155 · trung 20.7% · nen 23.7% · chenh -3.1 diem · z(cum) -1.97 · VIF do 1.03
+  FORWARD  MN : n=774 · cum 155 · trung 42.4% · nen 42.9% · chenh -0.5 diem · z(cum) -0.28 · VIF do 1.16
+                chi dong ghi TRUOC ket qua: n=10 · cum 2 · trung 20.0% · nen 41.5% · chenh -21.5 diem · z(cum) -0.98 · VIF do 2.00
+  FORWARD  MT : n=774 · cum 155 · trung 36.2% · nen 35.4% · chenh +0.8 diem · z(cum) +0.42 · VIF do 1.21
+  khoang ngay forward: ('2026-06-28', '2026-11-29', 465)
+
+====================================================================================================
+D. DIEU KIEN LUAT A→B V10829 (v10829_rule_cond_daily)
+====================================================================================================
+  row_source: {'backfill': 60, 'forward': 393}
+  --- backfill: 60 mien-ngay · 2026-07-01 → 2026-07-20
+   MN  B-best BT: n=17 · trung 10 = 58.8% · nen 43.7% · chenh +15.1 diem · z +1.26
+   MN  M0 BT    : n=20 · trung 6 = 30.0% · nen 43.4% · chenh -13.4 diem · z -1.21
+   MN  M2s raw BT: n=20 · trung 9 = 45.0% · nen 43.4% · chenh +1.6 diem · z +0.15
+   MN  do chinh xac hop luat THO (moi so trong union): 20 ngay · 217 so · trung 47.9% · nen 43.7% · chenh +4.2 diem
+   MN  do chinh xac A-best union: 11 ngay · 48 so · trung 58.3% · nen 48.2% · chenh +10.1 diem
+   MT  B-best BT: n=13 · trung 10 = 76.9% · nen 35.3% · chenh +41.6 diem · z +3.16
+   MT  M0 BT    : n=20 · trung 5 = 25.0% · nen 35.8% · chenh -10.8 diem · z -1.02
+   MT  M2s raw BT: n=20 · trung 7 = 35.0% · nen 35.8% · chenh -0.8 diem · z -0.08
+   MT  do chinh xac hop luat THO (moi so trong union): 20 ngay · 215 so · trung 40.9% · nen 35.7% · chenh +5.3 diem
+   MT  do chinh xac A-best union: 20 ngay · 102 so · trung 49.0% · nen 38.5% · chenh +10.5 diem
+   MB  B-best BT: n=12 · trung 6 = 50.0% · nen 23.5% · chenh +26.5 diem · z +2.17
+   MB  M0 BT    : n=20 · trung 2 = 10.0% · nen 23.6% · chenh -13.6 diem · z -1.43
+   MB  M2s raw BT: n=20 · trung 9 = 45.0% · nen 23.6% · chenh +21.4 diem · z +2.26
+   MB  do chinh xac hop luat THO (moi so trong union): 20 ngay · 233 so · trung 32.6% · nen 23.6% · chenh +9.1 diem
+   MB  do chinh xac A-best union: 20 ngay · 79 so · trung 38.0% · nen 23.6% · chenh +14.4 diem
+   GOP B-best BT: n=42 · trung 26 = 61.9% · nen 35.3% · chenh +26.6 diem · z +3.67
+   GOP M0 BT    : n=60 · trung 13 = 21.7% · nen 34.2% · chenh -12.6 diem · z -2.09
+   GOP M2s raw BT: n=60 · trung 25 = 41.7% · nen 34.2% · chenh +7.4 diem · z +1.23
+   GOP do chinh xac hop luat THO (moi so trong union): 60 ngay · 665 so · trung 40.3% · nen 34.1% · chenh +6.2 diem
+   GOP do chinh xac A-best union: 51 ngay · 229 so · trung 47.2% · nen 35.4% · chenh +11.8 diem
+   McNemar B-best vs M0 (BT cung ngay): B hon 21 · M0 hon 2 · z +3.96
+  --- forward: 393 mien-ngay · 2026-07-21 → 2026-11-28
+   MN  B-best BT: n=107 · trung 48 = 44.9% · nen 42.9% · chenh +2.0 diem · z +0.41
+   MN  M0 BT    : n=131 · trung 60 = 45.8% · nen 42.9% · chenh +2.9 diem · z +0.67
+   MN  M2s raw BT: n=131 · trung 56 = 42.7% · nen 42.9% · chenh -0.2 diem · z -0.04
+   MN  do chinh xac hop luat THO (moi so trong union): 131 ngay · 1423 so · trung 44.7% · nen 42.9% · chenh +1.7 diem
+   MN  do chinh xac A-best union: 100 ngay · 378 so · trung 49.5% · nen 45.2% · chenh +4.3 diem
+   MT  B-best BT: n=97 · trung 31 = 32.0% · nen 35.2% · chenh -3.2 diem · z -0.67
+   MT  M0 BT    : n=131 · trung 42 = 32.1% · nen 35.3% · chenh -3.3 diem · z -0.79
+   MT  M2s raw BT: n=130 · trung 45 = 34.6% · nen 35.4% · chenh -0.8 diem · z -0.18
+   MT  do chinh xac hop luat THO (moi so trong union): 131 ngay · 1480 so · trung 35.8% · nen 35.3% · chenh +0.5 diem
+   MT  do chinh xac A-best union: 118 ngay · 604 so · trung 39.9% · nen 37.3% · chenh +2.6 diem
+   MB  B-best BT: n=104 · trung 26 = 25.0% · nen 23.8% · chenh +1.2 diem · z +0.28
+   MB  M0 BT    : n=131 · trung 39 = 29.8% · nen 23.7% · chenh +6.0 diem · z +1.63
+   MB  M2s raw BT: n=131 · trung 27 = 20.6% · nen 23.7% · chenh -3.1 diem · z -0.84
+   MB  do chinh xac hop luat THO (moi so trong union): 131 ngay · 1556 so · trung 25.1% · nen 23.7% · chenh +1.4 diem
+   MB  do chinh xac A-best union: 128 ngay · 604 so · trung 29.3% · nen 23.8% · chenh +5.5 diem
+   GOP B-best BT: n=308 · trung 105 = 34.1% · nen 34.0% · chenh +0.1 diem · z +0.02
+   GOP M0 BT    : n=393 · trung 141 = 35.9% · nen 34.0% · chenh +1.9 diem · z +0.81
+   GOP M2s raw BT: n=392 · trung 128 = 32.7% · nen 34.0% · chenh -1.3 diem · z -0.57
+   GOP do chinh xac hop luat THO (moi so trong union): 393 ngay · 4459 so · trung 34.9% · nen 33.7% · chenh +1.2 diem
+   GOP do chinh xac A-best union: 346 ngay · 1586 so · trung 38.1% · nen 34.0% · chenh +4.1 diem
+   McNemar B-best vs M0 (BT cung ngay): B hon 52 · M0 hon 50 · z +0.20
+
+XONG q05 2026-11-29T19:31:34

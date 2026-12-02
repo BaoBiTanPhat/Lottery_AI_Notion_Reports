@@ -81,6 +81,8 @@ Em đã đăng ký 35 rule cho 90-day forward audit. Sau khi audit temporal viol
 
 ### Top 15 cells valid (BH-pass) — đã loại violations
 
+> ⚠ **RÚT LẠI — RL-092 (02/12/2026, V11258 · FU-482 N15-B3):** «28 BH-pass rules (temporal-clean)» · «28 forward audit rules hợp lệ làm baseline thực sự» · lift từng luật «+13,0x pp · p<0,0001 · ✅ / STRONG» — các lift này đo TRONG MẪU với nền kiểu cũ (trung bình mỗi ngày, nhị thức, không hiệu chỉnh cụm): gộp 28 luật lịch sử 64,0% vs nền 51,0% = +13,0 điểm. Nền đúng (từng ngày, z theo cụm ngày-miền): lịch sử chỉ +4,0 điểm — vẫn là số trong mẫu, luật đã được chọn trên chính dữ liệu đó; **ĐO TIẾN 03/06 → 29/11 gộp 28 luật: 60,0% vs nền 60,4% (−0,4 điểm, z cụm −0,22), 0/28 luật đạt z ≥ +1,96** ⇒ không khác ngẫu nhiên. Đo lại: `docs/tong_ket_20261129/quy_luat/q05_luat_tu_ket_qua.py` (+ `q05_out.txt`). Quyết định đã dựa vào: không quyết định nào trong sổ (sổ đo tiến V10636 «NOT live», không lên đường chính thức) — không đổi. Chi tiết: sổ rút lại (kho riêng) RL-092.
+
 | Rank | Rule | Lift | p | Direction valid? |
 |---|---|---|---|---|
 | 1 | MT G2#1 D-2 → MT T7 (self-lag) | +15.50pp | <0.0001 | ✅ |
