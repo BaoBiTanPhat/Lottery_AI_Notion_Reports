@@ -44,7 +44,7 @@
 
 | việc | TRƯỚC | SAU | PHIÊN BẢN | KIỂM |
 |---|---|---|---|---|
-| sổ quyết định NOTION-D-28 | «SUPERSEDED_BY_QD085» cả mục | ACTIVE · `thay_boi_mot_phan` QD-085 | 03/12 ~12:10 | sổ 0 TRÔI |
+| sổ quyết định NOTION-D-28 | «SUPERSEDED_BY_QD085» cả mục | ACTIVE · `thay_boi_mot_phan` QD-085 | 03/12 11:14 (đính chính giờ 11:29: bản đầu ghi nhầm «~12:10») | sổ 0 TRÔI |
 | đo ô nhiễm | chưa có số trên trace / dump sau đợt tối | trace 40/40 · cổng V2 0/9 → 0/9 | `do_o_nhiem_trace.py` · `quet_o_nhiem_v2_dump.py` | tái lập |
 | FU-519 | — | mở, chờ owner | V11264 | — |
 
