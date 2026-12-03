@@ -1,0 +1,5 @@
+  thử K1 du-doan bản cũ (mặc định 15): TRUOT (mong TRUOT) ✓
+  thử K2 bỏ đăng ký setInterval: TRUOT (mong TRUOT) ✓
+  thử K3 mục 107 không owner_duyet: TRUOT (mong TRUOT) ✓
+  thử trạng thái thật: DAT (mong DAT) ✓
+THU_CHAN_QD093=DAT 4/4

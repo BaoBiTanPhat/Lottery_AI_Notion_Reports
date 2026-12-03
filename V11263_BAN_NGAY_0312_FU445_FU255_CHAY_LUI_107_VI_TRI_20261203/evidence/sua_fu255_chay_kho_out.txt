@@ -1,0 +1,9 @@
+  thay  chèn phần tử khối đầu trang
+  thay  chèn hàm trước khối «BẢNG NÊN CHƠI»
+  thay  đăng ký init()
+  thay  đăng ký setInterval 60 s
+  C22: setInterval 2 → 2 · lời gọi loadXxx 211 → 215 · byte 643544 → 648734
+  node --check các khối script nội tuyến: lỗi 0
+  MO_PHONG=4/4
+monitoring.html sha bỏ-CR mới bd85ff94f5bf9cb5
+CHAY_KHO=DAT — chỉ --ghi khi owner đã duyệt ảnh FU-255

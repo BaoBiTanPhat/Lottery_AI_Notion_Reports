@@ -1,0 +1,3 @@
+scheduler.py nguồn bản dựng thử (--sched) sha bỏ-CR c84857df876a357d (mong c84857df876a357d)
+  «UPDATE predictions» 2 → 1 · không còn SET strength · compile OK · scheduler.py sha bỏ-CR mới 6dbc164a3e8821d4
+CHAY_KHO=DAT

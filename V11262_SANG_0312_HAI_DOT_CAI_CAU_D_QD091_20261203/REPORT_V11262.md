@@ -95,6 +95,9 @@ kiểm sổ trên bản dự kiến trước khi đổi số model, không chỉ
 - FU-486: đọc ngưỡng LSTM sau lượt MB 17:31 05/12.
 - FU-474: lượt cron 20:45 03/12 ghi MT/MB `PASS`.
 - Ảnh chờ duyệt: FU-255 · FU-497/224 · FU-445.
+
+> ⚠ **RÚT LẠI — RL-093 (03/12/2026, V11263):** ảnh `evidence/anh_fu255.png` (báo cáo này, công bố 03/12/2026 sáng) ghi «Khi cài: 8 cảnh báo cũ 04–05/2026 về shadow (shadow đã dừng từ G4) đánh dấu «đã xử lý»» — SAI MỘT PHẦN. Đọc lại bảng system_alerts lúc cài (03/12 09:54, trước khi sửa): 8 dòng = 5 SHADOW_EVAL_FAIL + 1 PREFLIGHT_FAIL (thiếu tệp meta_learner, 16/04) + 2 ROW_DEFICIT (lượt 04:00 — 18/04 · 26/04); 3 dòng không phải shadow cũng đã hết hiệu lực (meta-learning ra số đủ 3 miền 30/11 → 03/12; 0 cảnh báo cùng loại từ 05/2026). Đo lại: bộ cài ban ngày đọc 8 dòng trước khi sửa (kho riêng). Quyết định đã dựa vào: owner duyệt ảnh 03/12 09:34:05 (QD-093) — việc đánh dấu 8 dòng giữ nguyên, chỉ lý do của 3 dòng khác. Chi tiết: V11263 · sổ rút lại (kho riêng) RL-093.
+
 - FU-462: ~09/12. FU-516 · FU-517 mới.
 
 ## Ba lớp nguồn (§62)

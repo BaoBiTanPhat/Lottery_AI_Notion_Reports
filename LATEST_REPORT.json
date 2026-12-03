@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-03 06:53:09",
- "tong_thu_muc": 537,
- "latest_version": "V11262",
+ "_sinh_luc_vn": "2026-12-03 10:45:44",
+ "tong_thu_muc": 538,
+ "latest_version": "V11263",
  "latest": {
-  "version": "V11262",
+  "version": "V11263",
   "ngay": "2026-12-03",
-  "chu_de": "SANG 0312 HAI DOT CAI CAU D QD091",
-  "thu_muc": "V11262_SANG_0312_HAI_DOT_CAI_CAU_D_QD091_20261203",
+  "chu_de": "BAN NGAY 0312 FU445 FU255 CHAY LUI 107 VI TRI",
+  "thu_muc": "V11263_BAN_NGAY_0312_FU445_FU255_CHAY_LUI_107_VI_TRI_20261203",
   "bao_cao": [
-   "V11262_SANG_0312_HAI_DOT_CAI_CAU_D_QD091_20261203/REPORT_V11262.md"
+   "V11263_BAN_NGAY_0312_FU445_FU255_CHAY_LUI_107_VI_TRI_20261203/REPORT_V11263.md"
   ],
   "ngu_canh": [
-   "V11262_SANG_0312_HAI_DOT_CAI_CAU_D_QD091_20261203/CONVERSATION_CONTEXT_V11262_20261203.md"
+   "V11263_BAN_NGAY_0312_FU445_FU255_CHAY_LUI_107_VI_TRI_20261203/CONVERSATION_CONTEXT_V11263_20261203.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11263",
+   "ngay": "2026-12-03",
+   "chu_de": "BAN NGAY 0312 FU445 FU255 CHAY LUI 107 VI TRI",
+   "thu_muc": "V11263_BAN_NGAY_0312_FU445_FU255_CHAY_LUI_107_VI_TRI_20261203",
+   "bao_cao": [
+    "V11263_BAN_NGAY_0312_FU445_FU255_CHAY_LUI_107_VI_TRI_20261203/REPORT_V11263.md"
+   ],
+   "ngu_canh": [
+    "V11263_BAN_NGAY_0312_FU445_FU255_CHAY_LUI_107_VI_TRI_20261203/CONVERSATION_CONTEXT_V11263_20261203.md"
+   ]
+  },
   {
    "version": "V11262",
    "ngay": "2026-12-03",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11249_FU441_HOOK_CLAUDE_DU_CONG_20261202/CONVERSATION_CONTEXT_V11249_20261202.md"
-   ]
-  },
-  {
-   "version": "V11248",
-   "ngay": "2026-12-02",
-   "chu_de": "FU289 CONG FU KHONG HAN",
-   "thu_muc": "V11248_FU289_CONG_FU_KHONG_HAN_20261202",
-   "bao_cao": [
-    "V11248_FU289_CONG_FU_KHONG_HAN_20261202/REPORT_V11248.md"
-   ],
-   "ngu_canh": [
-    "V11248_FU289_CONG_FU_KHONG_HAN_20261202/CONVERSATION_CONTEXT_V11248_20261202.md"
    ]
   }
  ]
