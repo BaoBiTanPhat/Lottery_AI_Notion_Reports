@@ -1,0 +1,5 @@
+  ✓ model TRONG pool (claude-opus-4-6) rớt sàn ⇒ TRƯỢT — mất ứng viên 1 (mong 1)
+  ✓ model NGOÀI pool rớt sàn ⇒ ĐẠT — mất ứng viên 0 (mong 0)
+  ✓ model TRONG pool (claude-opus-4-6) đủ sàn ⇒ ĐẠT — mất ứng viên 0 (mong 0)
+  ✓ BỎ bộ lọc pool ⇒ model ngoài pool rớt sàn TRƯỢT (hành vi cũ) — mất ứng viên 1 (mong 1)
+  [cong] THU_CHAN_NO_ANSWER_V11036=DAT (4/4)

@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-03 20:57:37",
- "tong_thu_muc": 542,
- "latest_version": "V11267",
+ "_sinh_luc_vn": "2026-12-04 06:15:41",
+ "tong_thu_muc": 543,
+ "latest_version": "V11268",
  "latest": {
-  "version": "V11267",
-  "ngay": "2026-12-03",
-  "chu_de": "FU474 LUOT 2045 PHASE3C LUAT TAY",
-  "thu_muc": "V11267_FU474_LUOT_2045_PHASE3C_LUAT_TAY_20261203",
+  "version": "V11268",
+  "ngay": "2026-12-04",
+  "chu_de": "QD046 UNG VIEN THEO POOL",
+  "thu_muc": "V11268_QD046_UNG_VIEN_THEO_POOL_20261204",
   "bao_cao": [
-   "V11267_FU474_LUOT_2045_PHASE3C_LUAT_TAY_20261203/REPORT_V11267.md"
+   "V11268_QD046_UNG_VIEN_THEO_POOL_20261204/REPORT_V11268.md"
   ],
   "ngu_canh": [
-   "V11267_FU474_LUOT_2045_PHASE3C_LUAT_TAY_20261203/CONVERSATION_CONTEXT_V11267_20261203.md"
+   "V11268_QD046_UNG_VIEN_THEO_POOL_20261204/CONVERSATION_CONTEXT_V11268_20261204.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11268",
+   "ngay": "2026-12-04",
+   "chu_de": "QD046 UNG VIEN THEO POOL",
+   "thu_muc": "V11268_QD046_UNG_VIEN_THEO_POOL_20261204",
+   "bao_cao": [
+    "V11268_QD046_UNG_VIEN_THEO_POOL_20261204/REPORT_V11268.md"
+   ],
+   "ngu_canh": [
+    "V11268_QD046_UNG_VIEN_THEO_POOL_20261204/CONVERSATION_CONTEXT_V11268_20261204.md"
+   ]
+  },
   {
    "version": "V11267",
    "ngay": "2026-12-03",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11254_KIEM_SONG_CHIEU_MB_G4_20261202/CONVERSATION_CONTEXT_V11254_20261202.md"
-   ]
-  },
-  {
-   "version": "V11253",
-   "ngay": "2026-12-02",
-   "chu_de": "FU302 PNL TRACKER TIEN THAT RL091",
-   "thu_muc": "V11253_FU302_PNL_TRACKER_TIEN_THAT_RL091_20261202",
-   "bao_cao": [
-    "V11253_FU302_PNL_TRACKER_TIEN_THAT_RL091_20261202/REPORT_V11253.md"
-   ],
-   "ngu_canh": [
-    "V11253_FU302_PNL_TRACKER_TIEN_THAT_RL091_20261202/CONVERSATION_CONTEXT_V11253_20261202.md"
    ]
   }
  ]

@@ -1,0 +1,27 @@
+============================================================================================
+  CỔNG NGHIỆM THU V11036 — lượt không-trả-lời (QD-046 / FU-355)
+============================================================================================
+  ✓ dòng RỖNG mang nhãn LOSE: 0   (tổng rỗng 207, đã gắn NO_ANSWER 207)
+  ✓ dòng RỖNG mà bt_hit ≠ 0: 0
+
+  sàn dự tuyển MIN_MAU_DU_TUYEN = 5 · pool combo-super hiện tại (7): ['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b', 'lstm', 'meta-learning', 'random-forest', 'xgboost']
+    MN 30ng: 2 model có lượt rỗng
+        claude-sonnet-4-6        n= 14 rỗng= 1 pct=42.9   (ngoài pool)
+        gpt-oss-120b             n= 29 rỗng= 1 pct=31.0
+    MT  7ng: 1 model có lượt rỗng
+        gpt-oss-120b             n=  6 rỗng= 1 pct=16.7
+    MT 30ng: 3 model có lượt rỗng
+        claude-opus-4-6          n= 16 rỗng= 1 pct=18.8
+        glm-5.1                  n= 25 rỗng= 3 pct=32.0   (ngoài pool)
+        gpt-oss-120b             n= 28 rỗng= 2 pct=53.6
+    MB  7ng: 1 model có lượt rỗng  ⓘ NGOÀI POOL combo-super (không tính mất ứng viên): ['glm-5.1']
+        glm-5.1                  n=  4 rỗng= 1 pct=25.0   (ngoài pool)
+    MB 30ng: 2 model có lượt rỗng
+        glm-5.1                  n= 26 rỗng= 2 pct=11.5   (ngoài pool)
+        gpt-oss-120b             n= 28 rỗng= 2 pct=25.0
+
+  ✓ `_ti_le_bach_thu` trả về khoá `rong` (bằng chứng đã loại lượt rỗng khỏi mẫu số) — 0 ô thiếu
+  ✓ model TRONG pool rớt sàn vì loại lượt rỗng: 0
+
+============================================================================================
+  ✓ [cong] NO_ANSWER_V11036=DAT

@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-03 20:57:37 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-04 06:15:41 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -53,7 +53,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11267` — FU474 LUOT 2045 PHASE3C LUAT TAY (2026-12-03)
+**Báo cáo mới nhất:** `V11268` — QD046 UNG VIEN THEO POOL (2026-12-04)
 
 ---
 
