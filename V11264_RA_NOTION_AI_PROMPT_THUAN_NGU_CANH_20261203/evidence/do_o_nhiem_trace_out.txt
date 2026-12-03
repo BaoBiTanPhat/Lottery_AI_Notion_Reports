@@ -1,0 +1,38 @@
+trace đồng bộ từ VPS: 2026-12-03T09:45:24.750757+07:00
+  2026-11-30 MB claude-opus-4-6      contam_hits [4] · 1 lượt
+  2026-11-30 MB gemini-2.5-flash     contam_hits [4] · 2 lượt
+  2026-11-30 MB glm-5.1              contam_hits [4] · 1 lượt
+  2026-11-30 MB gpt-oss-120b         contam_hits [4] · 1 lượt
+  2026-11-30 MN claude-opus-4-6      contam_hits [4] · 1 lượt
+  2026-11-30 MN claude-sonnet-4-6    contam_hits [4] · 1 lượt
+  2026-11-30 MN gemini-2.5-flash     contam_hits [4] · 2 lượt
+  2026-11-30 MN gpt-oss-120b         contam_hits [4] · 1 lượt
+  2026-11-30 MT claude-opus-4-6      contam_hits [4] · 1 lượt
+  2026-11-30 MT gemini-2.5-flash     contam_hits [4] · 1 lượt
+  2026-11-30 MT glm-5.1              contam_hits [4] · 1 lượt
+  2026-11-30 MT gpt-oss-120b         contam_hits [4] · 1 lượt
+  2026-12-01 MB claude-opus-4-6      contam_hits [4] · 1 lượt
+  2026-12-01 MB gemini-2.5-flash     contam_hits [4] · 2 lượt
+  2026-12-01 MB glm-5.1              contam_hits [4] · 1 lượt
+  2026-12-01 MB gpt-oss-120b         contam_hits [4] · 1 lượt
+  2026-12-01 MN claude-opus-4-6      contam_hits [4] · 1 lượt
+  2026-12-01 MN claude-sonnet-4-6    contam_hits [4] · 2 lượt
+  2026-12-01 MN gemini-2.5-flash     contam_hits [4] · 1 lượt
+  2026-12-01 MN gpt-oss-120b         contam_hits [4] · 1 lượt
+  2026-12-01 MT claude-opus-4-6      contam_hits [4] · 1 lượt
+  2026-12-01 MT gemini-2.5-flash     contam_hits [4] · 1 lượt
+  2026-12-01 MT glm-5.1              contam_hits [4] · 1 lượt
+  2026-12-02 MB claude-opus-4-6      contam_hits [4] · 1 lượt
+  2026-12-02 MB gemini-2.5-flash     contam_hits [4] · 1 lượt
+  2026-12-02 MB gpt-oss-120b         contam_hits [4] · 1 lượt
+  2026-12-02 MN claude-opus-4-6      contam_hits [4] · 1 lượt
+  2026-12-02 MN gemini-2.5-flash     contam_hits [4] · 1 lượt
+  2026-12-02 MN gpt-oss-120b         contam_hits [4] · 2 lượt
+  2026-12-02 MT claude-opus-4-6      contam_hits [4] · 1 lượt
+  2026-12-02 MT gemini-2.5-flash     contam_hits [4] · 1 lượt
+  2026-12-02 MT gpt-oss-120b         contam_hits [4] · 1 lượt
+  2026-12-03 MN claude-opus-4-6      contam_hits [4] · 1 lượt
+  2026-12-03 MN gemini-2.5-flash     contam_hits [4] · 1 lượt
+  2026-12-03 MN gpt-oss-120b         contam_hits [4] · 1 lượt
+TỪ 2026-11-30: 40 lượt AI chính thức · phân bố contam_hits {4: 40} · lượt = 0: 0
+DO_O_NHIEM_TRACE=O_NHIEM

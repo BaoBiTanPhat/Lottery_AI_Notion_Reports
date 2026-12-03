@@ -2,27 +2,28 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-03 10:45:44 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-03 11:25:38 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
+| `FU-461` | `HT0912-1` | Gỡ khối anti-trap khỏi prompt — cài cùng lượt tối 03/12; trả lời «vì s | **03/12** | `READY_NOT_DEPLOYED` |
 | `FU-497` | `UI0912-3` | Gỡ trang Review (/filter | **03/12** | `READY_NOT_DEPLOYED` |
 | `FU-224` | `UI0912-1` | API lọc 2 số cuối → 410 «đã gỡ» — cài cùng FU-497 tối 03/12 (owner duy | **03/12** | `READY_NOT_DEPLOYED` |
 | `FU-517` | `QD1312-3` | Gỡ ghi ngược strength của Diversity Pass — owner «ok» 09:34:05; ĐÍNH C | **03/12** | `READY_NOT_DEPLOYED` |
 | `FU-413` | `DD1312-1` | Bản sao danh sách model cũ — money_board ĐÃ CÀI; gpt_analyzer | **03/12** | `READY_NOT_DEPLOYED` |
 | `FU-300` | `RM0912` | Câu 14b — gỡ dây chuyền luật đào khỏi đường ra số: mã + chạy khô ĐẠT,  | **03/12** | `READY_NOT_DEPLOYED` |
 | `FU-337` | `SC0912-3` | Gỡ nốt họ gan/nóng/lạnh trong prompt THẬT — mã + chạy khô ĐẠT, cài cùn | **03/12** | `READY_NOT_DEPLOYED` |
-| `FU-461` | `HT0912-1` | Gỡ «10B. OWNER ANTI-TRAP DOCTRINE» + khối «OWNER ANTI-TRAP CHECK» — cà | **03/12** | `READY_NOT_DEPLOYED` |
+| `FU-519` | `HT0512` | Prompt AI chính thức CHƯA thuần ngữ cảnh (NOTION-D-28 | **05/12** | `OWNER_DECISION_NEEDED` |
 | `FU-504` | `TD0512` | gpt-oss-120b trả rỗng 4/24 lượt trong 7 ngày (25/11 cả 3 miền | **05/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-486` | `TD0312` | LSTM «đứng yên» — ngày đầu sau Câu D-3 top-10 đổi hẳn; ĐĂNG KÝ NGƯỠNG  | **06/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-482` | `TK0612` | 17 đề xuất rút lại MỚI (N1–N17) — ĐỢT A → G XONG (RL-079 → RL-090 | **06/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-454` | `KS0712-1` | Cổng tự kiểm `_v10800` hết đỏ (lượt 30/11 0 FAIL | **07/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
+| `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-441` | `KS0912-2` | Hook Cursor chưa có ở Claude Code — ĐÃ NỐI 3 cổng commit (V11249); còn | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-508` | `BC0912-2` | Rút lại tuyên bố lợi thế lane AE / HYBRID tháng 6–11 (đo trong cửa sổ  | **09/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-462` | `DD0912-4` | Dọn dẹp cuốn chiếu — Đợt 1 đã chạy sống 28/11 (kiểm trong ngày 18/18); | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-500` | `UI0912` | Trang Cài đặt — phần đã rõ ĐÃ CÀI (V11224); còn «6 ô trọng số» + stati | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
@@ -58,7 +59,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11263` — BAN NGAY 0312 FU445 FU255 CHAY LUI 107 VI TRI (2026-12-03)
+**Báo cáo mới nhất:** `V11264` — RA NOTION AI PROMPT THUAN NGU CANH (2026-12-03)
 
 ---
 

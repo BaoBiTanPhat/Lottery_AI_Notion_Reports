@@ -1,0 +1,19 @@
+  truoc MN claude-opus-4-6    dat=False
+  truoc MN gemini-2.5-flash   dat=False
+  truoc MN gpt-oss-120b       dat=False
+  truoc MT claude-opus-4-6    dat=False
+  truoc MT gemini-2.5-flash   dat=False
+  truoc MT gpt-oss-120b       dat=False
+  truoc MB claude-opus-4-6    dat=False
+  truoc MB gemini-2.5-flash   dat=False
+  truoc MB gpt-oss-120b       dat=False
+  sau   MN claude-opus-4-6    dat=False
+  sau   MN gemini-2.5-flash   dat=False
+  sau   MN gpt-oss-120b       dat=False
+  sau   MT claude-opus-4-6    dat=False
+  sau   MT gemini-2.5-flash   dat=False
+  sau   MT gpt-oss-120b       dat=False
+  sau   MB claude-opus-4-6    dat=False
+  sau   MB gemini-2.5-flash   dat=False
+  sau   MB gpt-oss-120b       dat=False
+TRƯỚC đạt 0/9 · SAU đạt 0/9
