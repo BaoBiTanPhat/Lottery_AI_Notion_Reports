@@ -1,0 +1,23 @@
+# 03/12/2026 18:46:49 — sau khi đổi mốc ca thử K6 (sua_manifest_k6_1843.py)
+================================================================================================
+  ĐỢT TỐI 03/12/2026 — QD-091 14b · 14c · FU-337 · QD-092 FU-461 — kiểm mã ở web\backend
+================================================================================================
+  ✓ K1  main.MINED_RULES_MODE = 'off'
+  ✓ K2  dự phòng import lỗi: {'se': ['off'], 'sm': ['off'], 'cnt': ['off']}
+  ✓ K3  gọi hàm luật [] · chữ còn []
+  ✓ K4  chữ còn [] · 15 mục, liền True
+  ✓ K5  _v11001 thoát 0
+  ✓ K6  câu SQL «SET main_numbers» trong scheduler: 0
+  ✓ [cong] DOT_TOI_20261203=DAT
+--- thoát 0
+  ✓ nguyên trạng ⇒ ĐẠT
+  ✓ K1 đưa lại thứ đã gỡ (main.py) ⇒ K1 TRƯỢT
+  ✓ K2 đưa lại thứ đã gỡ (scheduler.py) ⇒ K2 TRƯỢT
+  ✓ K3 đưa lại thứ đã gỡ (gpt_analyzer.py) ⇒ K3 TRƯỢT
+  ✓ K3 đưa lại thứ đã gỡ (gpt_analyzer.py) ⇒ K3 TRƯỢT
+  ✓ K4 đưa lại thứ đã gỡ (gpt_analyzer.py) ⇒ K4 TRƯỢT
+  ✓ K5 đưa lại thứ đã gỡ (statistical_analyzer.py) ⇒ K5 TRƯỢT
+  ✓ K6 đưa lại thứ đã gỡ (scheduler.py) ⇒ K6 TRƯỢT
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+  [cong] THU_CHAN_DOT_TOI_20261203=DAT
+--- thoát 0

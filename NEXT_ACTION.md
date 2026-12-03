@@ -2,19 +2,13 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-03 11:27:57 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-03 19:08:49 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-461` | `HT0912-1` | Gỡ khối anti-trap khỏi prompt — cài cùng lượt tối 03/12; trả lời «vì s | **03/12** | `READY_NOT_DEPLOYED` |
-| `FU-497` | `UI0912-3` | Gỡ trang Review (/filter | **03/12** | `READY_NOT_DEPLOYED` |
-| `FU-224` | `UI0912-1` | API lọc 2 số cuối → 410 «đã gỡ» — cài cùng FU-497 tối 03/12 (owner duy | **03/12** | `READY_NOT_DEPLOYED` |
-| `FU-517` | `QD1312-3` | Gỡ ghi ngược strength của Diversity Pass — owner «ok» 09:34:05; ĐÍNH C | **03/12** | `READY_NOT_DEPLOYED` |
-| `FU-413` | `DD1312-1` | Bản sao danh sách model cũ — money_board ĐÃ CÀI; gpt_analyzer | **03/12** | `READY_NOT_DEPLOYED` |
-| `FU-300` | `RM0912` | Câu 14b — gỡ dây chuyền luật đào khỏi đường ra số: mã + chạy khô ĐẠT,  | **03/12** | `READY_NOT_DEPLOYED` |
-| `FU-337` | `SC0912-3` | Gỡ nốt họ gan/nóng/lạnh trong prompt THẬT — mã + chạy khô ĐẠT, cài cùn | **03/12** | `READY_NOT_DEPLOYED` |
+| `FU-300` | `RM0912` | Câu 14b — gỡ dây chuyền luật đào khỏi đường ra số — ĐÃ CÀI 18:46 03/12 | **04/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-519` | `HT0512` | Prompt AI chính thức CHƯA thuần ngữ cảnh (NOTION-D-28 | **05/12** | `OWNER_DECISION_NEEDED` |
 | `FU-504` | `TD0512` | gpt-oss-120b trả rỗng 4/24 lượt trong 7 ngày (25/11 cả 3 miền | **05/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-486` | `TD0312` | LSTM «đứng yên» — ngày đầu sau Câu D-3 top-10 đổi hẳn; ĐĂNG KÝ NGƯỠNG  | **06/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
@@ -53,13 +47,13 @@
 
 *Không có mục nào.*
 
-> 🔒 **2 mục vận hành / an toàn máy chủ** trong cửa sổ — chỉ ghi ở kho riêng, không in ở kho công khai.
+> 🔒 **1 mục vận hành / an toàn máy chủ** trong cửa sổ — chỉ ghi ở kho riêng, không in ở kho công khai.
 
 > ⚠ **Ngoài cửa sổ còn 1 mục quá hạn lâu hơn 14 ngày** (cũ nhất hạn 08/08/2026). `QD-066` xếp chúng vào việc *dọn sổ*, nên bảng trên không liệt kê — **không có nghĩa là hết nợ**. Danh sách đủ: `docs/FOLLOW_UP_TRACKER.md`.
 
 ---
 
-**Báo cáo mới nhất:** `V11264` — RA NOTION AI PROMPT THUAN NGU CANH (2026-12-03)
+**Báo cáo mới nhất:** `V11265` — CAI DOT TOI 14B 14C FU337 FU461 FU497 (2026-12-03)
 
 ---
 

@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-03 11:27:57 (giờ VN) · **539 thư mục báo cáo**
+**Sinh lúc:** 2026-12-03 19:08:49 (giờ VN) · **540 thư mục báo cáo**
 
-**Mới nhất: `V11264`** — RA NOTION AI PROMPT THUAN NGU CANH · 2026-12-03
+**Mới nhất: `V11265`** — CAI DOT TOI 14B 14C FU337 FU461 FU497 · 2026-12-03
 
-- [REPORT_V11264.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11264_RA_NOTION_AI_PROMPT_THUAN_NGU_CANH_20261203/REPORT_V11264.md)
-- [CONVERSATION_CONTEXT_V11264_20261203.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11264_RA_NOTION_AI_PROMPT_THUAN_NGU_CANH_20261203/CONVERSATION_CONTEXT_V11264_20261203.md)
+- [REPORT_V11265.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11265_CAI_DOT_TOI_14B_14C_FU337_FU461_FU497_20261203/REPORT_V11265.md)
+- [CONVERSATION_CONTEXT_V11265_20261203.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11265_CAI_DOT_TOI_14B_14C_FU337_FU461_FU497_20261203/CONVERSATION_CONTEXT_V11265_20261203.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11265` | 2026-12-03 | CAI DOT TOI 14B 14C FU337 FU461 FU497 | [REPORT_V11265.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11265_CAI_DOT_TOI_14B_14C_FU337_FU461_FU497_20261203/REPORT_V11265.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11265_CAI_DOT_TOI_14B_14C_FU337_FU461_FU497_20261203/CONVERSATION_CONTEXT_V11265_20261203.md) | ✓ |
 | `V11264` | 2026-12-03 | RA NOTION AI PROMPT THUAN NGU CANH | [REPORT_V11264.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11264_RA_NOTION_AI_PROMPT_THUAN_NGU_CANH_20261203/REPORT_V11264.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11264_RA_NOTION_AI_PROMPT_THUAN_NGU_CANH_20261203/CONVERSATION_CONTEXT_V11264_20261203.md) | ✓ |
 | `V11263` | 2026-12-03 | BAN NGAY 0312 FU445 FU255 CHAY LUI 107 VI TRI | [REPORT_V11263.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11263_BAN_NGAY_0312_FU445_FU255_CHAY_LUI_107_VI_TRI_20261203/REPORT_V11263.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11263_BAN_NGAY_0312_FU445_FU255_CHAY_LUI_107_VI_TRI_20261203/CONVERSATION_CONTEXT_V11263_20261203.md) | ✓ |
 | `V11262` | 2026-12-03 | SANG 0312 HAI DOT CAI CAU D QD091 | [REPORT_V11262.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11262_SANG_0312_HAI_DOT_CAI_CAU_D_QD091_20261203/REPORT_V11262.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11262_SANG_0312_HAI_DOT_CAI_CAU_D_QD091_20261203/CONVERSATION_CONTEXT_V11262_20261203.md) | ✓ |
