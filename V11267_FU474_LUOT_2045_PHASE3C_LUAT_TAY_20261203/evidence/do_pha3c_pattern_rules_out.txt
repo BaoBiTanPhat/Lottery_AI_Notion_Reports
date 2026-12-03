@@ -1,0 +1,119 @@
+Đo lúc 2026-12-03 20:51:27 (giờ máy dev = giờ VN) · từ 2026-11-01 · nguồn: DB + journal của dịch vụ trên máy chủ (chỉ đọc)
+
+P1 pattern_rules — cột: id, name, region, day_of_week, station, priority, condition_type, condition_source, condition_operator, condition_value, suggested_numbers, reason, is_active, times_applied, times_won, win_rate, last_applied, created_at, updated_at, source_region, source_day_of_week, source_station
+   tổng 160 · đang bật 0 · đang bật DẠNG GIẢI 0
+
+P2 combo-super (cột có: analysis_text, reasoning_json, main_numbers, run_source, created_at) — 99 dòng
+   2026-11-01 MB số ['65', '85'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-01T17:33:48
+   2026-11-01 MN số ['65', '78'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-01T05:17:42
+   2026-11-01 MT số ['46', '78'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-01T16:41:44
+   2026-11-02 MB số ['16', '03'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-02T17:33:22
+   2026-11-02 MN số ['17', '03'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-02T05:19:03
+   2026-11-02 MT số ['17', '65'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn fallback · tạo 2026-11-02T16:45:50
+   2026-11-03 MB số ['81', '32'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-03T17:34:07
+   2026-11-03 MN số ['05', '07'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-03T05:17:41
+   2026-11-03 MT số ['29', '64'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-03T16:42:22
+   2026-11-04 MB số ['34', '12'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-04T17:35:41
+   2026-11-04 MN số ['68', '00'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-04T05:17:39
+   2026-11-04 MT số ['80', '46'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-04T16:38:56
+   2026-11-05 MB số ['77', '15'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-05T17:32:15
+   2026-11-05 MN số ['17', '93'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-05T05:18:14
+   2026-11-05 MT số ['74', '46'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-05T16:41:25
+   2026-11-06 MB số ['56', '12'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-06T17:31:50
+   2026-11-06 MN số ['34', '03'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-06T05:17:56
+   2026-11-06 MT số ['02', '27'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-06T16:41:31
+   2026-11-07 MB số ['77', '12'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-07T17:33:15
+   2026-11-07 MN số ['27', '13'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-07T05:17:59
+   2026-11-07 MT số ['46', '30'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-07T16:51:20
+   2026-11-08 MB số ['30', '05'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-08T17:34:12
+   2026-11-08 MN số ['63', '12'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-08T05:18:28
+   2026-11-08 MT số ['64', '11'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-08T16:41:21
+   2026-11-09 MB số ['77', '26'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-09T17:34:14
+   2026-11-09 MN số ['64', '41'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-09T05:17:47
+   2026-11-09 MT số ['93', '64'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-09T16:41:06
+   2026-11-10 MB số ['59', '20'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-10T17:35:18
+   2026-11-10 MN số ['43', '72'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-10T05:17:44
+   2026-11-10 MT số ['19', '13'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-10T16:40:11
+   2026-11-11 MB số ['94', '92'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-11T17:33:03
+   2026-11-11 MN số ['76', '83'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-11T05:17:28
+   2026-11-11 MT số ['59', '83'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-11T16:37:26
+   2026-11-12 MB số ['77', '69'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-12T17:32:42
+   2026-11-12 MN số ['03', '89'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-12T05:22:08
+   2026-11-12 MT số ['64', '93'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-12T16:39:39
+   2026-11-13 MB số ['26', '68'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-13T17:31:52
+   2026-11-13 MN số ['18', '27'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-13T05:15:46
+   2026-11-13 MT số ['33', '17'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-13T16:49:50
+   2026-11-14 MB số ['99', '26'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-14T17:35:42
+   2026-11-14 MN số ['19', '03'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-14T05:15:39
+   2026-11-14 MT số ['64', '26'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-14T16:42:50
+   2026-11-15 MB số ['83', '97'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-15T17:33:50
+   2026-11-15 MN số ['49', '96'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-15T05:15:53
+   2026-11-15 MT số ['61', '60'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-15T16:37:59
+   2026-11-16 MB số ['53', '19'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-16T17:31:43
+   2026-11-16 MN số ['55', '25'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-16T05:15:42
+   2026-11-16 MT số ['46', '47'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-16T16:41:32
+   2026-11-17 MB số ['47', '99'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-17T17:34:15
+   2026-11-17 MN số ['14', '85'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-17T05:16:30
+   2026-11-17 MT số ['47', '03'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-17T16:41:52
+   2026-11-18 MB số ['83', '39'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-18T17:31:06
+   2026-11-18 MN số ['64', '29'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-18T05:16:28
+   2026-11-18 MT số ['46', '65'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-18T16:37:20
+   2026-11-19 MB số ['53', '41'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-19T17:31:21
+   2026-11-19 MN số ['16', '25'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-19T05:16:19
+   2026-11-19 MT số ['16', '67'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-19T16:40:57
+   2026-11-20 MB số ['02', '63'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-20T17:32:44
+   2026-11-20 MN số ['16', '00'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-20T05:16:22
+   2026-11-20 MT số ['14', '87'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-20T16:42:39
+   2026-11-21 MB số ['88', '44'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-21T17:34:28
+   2026-11-21 MN số ['47', '14'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-21T05:16:23
+   2026-11-21 MT số ['19', '60'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-21T16:43:57
+   2026-11-22 MB số ['43', '89'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-22T17:33:16
+   2026-11-22 MN số ['71', '28'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-22T05:16:19
+   2026-11-22 MT số ['27', '47'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-22T16:40:35
+   2026-11-23 MB số ['60', '22'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-23T17:37:04
+   2026-11-23 MN số ['68', '13'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-23T05:16:04
+   2026-11-23 MT số ['39', '63'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-23T16:48:10
+   2026-11-24 MB số ['42', '49'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-24T17:35:12
+   2026-11-24 MN số ['02', '50'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-24T05:16:33
+   2026-11-24 MT số ['14', '99'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-24T16:38:00
+   2026-11-25 MB số ['50', '70'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-25T17:34:13
+   2026-11-25 MN số ['35', '27'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-25T05:17:11
+   2026-11-25 MT số ['93', '89'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-25T16:37:18
+   2026-11-26 MB số ['74', '30'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-26T17:34:56
+   2026-11-26 MN số ['85', '88'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-26T05:17:39
+   2026-11-26 MT số ['89', '16'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-26T16:39:15
+   2026-11-27 MB số ['55', '40'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-27T17:36:39
+   2026-11-27 MN số ['17', '21'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-27T05:16:50
+   2026-11-27 MT số ['98', '34'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-27T16:43:39
+   2026-11-28 MB số ['27', '52'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-28T17:34:52
+   2026-11-28 MN số ['17', '07'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-28T05:16:50
+   2026-11-28 MT số ['75', '33'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-28T16:43:55
+   2026-11-29 MB số ['55', '27'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-29T17:35:51
+   2026-11-29 MN số ['47', '46'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-29T05:16:44
+   2026-11-29 MT số ['27', '34'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-29T16:42:29
+   2026-11-30 MB số ['93', '75'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-30T17:34:03
+   2026-11-30 MN số ['16', '10'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-11-30T05:17:01
+   2026-11-30 MT số ['76', '93'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-11-30T16:42:51
+   2026-12-01 MB số ['66', '63'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-12-01T17:34:02
+   2026-12-01 MN số ['46', '07'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-12-01T05:17:18
+   2026-12-01 MT số ['28', '76'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-12-01T16:42:08
+   2026-12-02 MB số ['92', '24'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-12-02T17:32:07
+   2026-12-02 MN số ['49', '46'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-12-02T05:16:22
+   2026-12-02 MT số ['35', '28'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-12-02T16:35:40
+   2026-12-03 MB số ['14', '54'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-12-03T17:30:59
+   2026-12-03 MN số ['07', '19'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn auto_daily · tạo 2026-12-03T05:15:58
+   2026-12-03 MT số ['26', '63'] · prize_prefilter có · active False · seed [] · giao số chốt — · shadow None · nguồn ai_chain · tạo 2026-12-03T16:36:41
+   ⇒ 99 dòng có khoá prize_prefilter · 0 dòng active=True · 0 dòng có số mồi nằm trong số chốt
+
+P3 journal dịch vụ (dòng đầu còn giữ: 2026-11-27T00:30:00) — đếm theo ngày:
+   2026-11-27: «PHASE 3: Weighted Scoring» 3
+   2026-11-28: «PHASE 3: Weighted Scoring» 3
+   2026-11-29: «PHASE 3: Weighted Scoring» 3
+   2026-11-30: «PHASE 3: Weighted Scoring» 3
+   2026-12-01: «PHASE 3: Weighted Scoring» 3
+   2026-12-02: «PHASE 3: Weighted Scoring» 3
+   2026-12-03: «PHASE 3: Weighted Scoring» 3
+   30 dòng khớp cuối:
+   đối chứng dương «PHASE 3: Weighted Scoring» (combo có in vào journal): 21 dòng
+
+KQ_PHA3C=KHONG_DOC · luật giải đang bật 0 · combo active 0/99 · giao số chốt 0 · journal INJECT 0 · HỘI TỤ boost 0

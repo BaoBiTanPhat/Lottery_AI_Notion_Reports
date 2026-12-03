@@ -1,0 +1,8 @@
+Đo lúc 2026-12-03 20:54:43 (giờ VN) — máy chủ (chỉ đọc) vs kho
+
+main.py: máy chủ 6ae084efc2b9aefa · kho 6ae084efc2b9aefa · KHỚP · máy chủ sửa lần cuối 19:18:00 03/12/2026
+combo_super.py: máy chủ 2b750ca29ccd6a83 · kho 2b750ca29ccd6a83 · KHỚP · máy chủ sửa lần cuối 10:46:52 02/12/2026
+tiến trình dịch vụ PID 2426446 khởi động 19:18:02 03/12/2026 ⇒ SAU lần sửa cuối của cả hai tệp: ✓
+máy chủ main.py: MINED_RULES_MODE = 'off' · ✓
+máy chủ combo_super.py: cổng luật đào (`if _rm != 'off' and _ra in ('all', 'combo_super'):`) 2 chỗ · ✓
+KQ_MA_MAY_CHU=KHOP

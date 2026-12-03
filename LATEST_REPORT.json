@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-03 19:29:34",
- "tong_thu_muc": 541,
- "latest_version": "V11266",
+ "_sinh_luc_vn": "2026-12-03 20:57:37",
+ "tong_thu_muc": 542,
+ "latest_version": "V11267",
  "latest": {
-  "version": "V11266",
+  "version": "V11267",
   "ngay": "2026-12-03",
-  "chu_de": "PROMPT THUAN NGU CANH FU519 QD094",
-  "thu_muc": "V11266_PROMPT_THUAN_NGU_CANH_FU519_QD094_20261203",
+  "chu_de": "FU474 LUOT 2045 PHASE3C LUAT TAY",
+  "thu_muc": "V11267_FU474_LUOT_2045_PHASE3C_LUAT_TAY_20261203",
   "bao_cao": [
-   "V11266_PROMPT_THUAN_NGU_CANH_FU519_QD094_20261203/REPORT_V11266.md"
+   "V11267_FU474_LUOT_2045_PHASE3C_LUAT_TAY_20261203/REPORT_V11267.md"
   ],
   "ngu_canh": [
-   "V11266_PROMPT_THUAN_NGU_CANH_FU519_QD094_20261203/CONVERSATION_CONTEXT_V11266_20261203.md"
+   "V11267_FU474_LUOT_2045_PHASE3C_LUAT_TAY_20261203/CONVERSATION_CONTEXT_V11267_20261203.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11267",
+   "ngay": "2026-12-03",
+   "chu_de": "FU474 LUOT 2045 PHASE3C LUAT TAY",
+   "thu_muc": "V11267_FU474_LUOT_2045_PHASE3C_LUAT_TAY_20261203",
+   "bao_cao": [
+    "V11267_FU474_LUOT_2045_PHASE3C_LUAT_TAY_20261203/REPORT_V11267.md"
+   ],
+   "ngu_canh": [
+    "V11267_FU474_LUOT_2045_PHASE3C_LUAT_TAY_20261203/CONVERSATION_CONTEXT_V11267_20261203.md"
+   ]
+  },
   {
    "version": "V11266",
    "ngay": "2026-12-03",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11253_FU302_PNL_TRACKER_TIEN_THAT_RL091_20261202/CONVERSATION_CONTEXT_V11253_20261202.md"
-   ]
-  },
-  {
-   "version": "V11252",
-   "ngay": "2026-12-02",
-   "chu_de": "FU402 MT CHOT SAT HAN DONG",
-   "thu_muc": "V11252_FU402_MT_CHOT_SAT_HAN_DONG_20261202",
-   "bao_cao": [
-    "V11252_FU402_MT_CHOT_SAT_HAN_DONG_20261202/REPORT_V11252.md"
-   ],
-   "ngu_canh": [
-    "V11252_FU402_MT_CHOT_SAT_HAN_DONG_20261202/CONVERSATION_CONTEXT_V11252_20261202.md"
    ]
   }
  ]

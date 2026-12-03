@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-03 19:29:34 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-03 20:57:37 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -32,7 +32,6 @@
 | `FU-327` | `KS1312-1` | Cổng chặn kết luận khi nguồn 0 dòng — ĐÃ DỰNG — GIỮ — agent làm (rà mụ | **13/12** | `READY_NOT_DEPLOYED` |
 | `FU-429` | `SC1312-2` | TÌM RA LỚP GHI ĐÈ — có tên, có cờ, có bảng theo dõi, và owner ĐÃ DUYỆT | **13/12** | `MEASURED_ROOT_CAUSE_FOUND` |
 | `FU-493` | `KS1312-2` | Học lại hằng tuần đè thẳng model đang chạy, không cổng so; không cố đị | **13/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-474` | `SC1512` | combo lý giải | **15/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-285` | `DO0709` | Bản đóng băng vs bản học lại ML — GIỮ MỞ BLOCKED (đối chiếu FU-459, V1 | **15/12** | `BLOCKED` |
 | `FU-154` | `TDLX-154` | V88 6 tab mới (Phase Checkpoints trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` | **15/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-155` | `TDLX-155` | V89 6 tab (Phase Findings trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` (agent | **15/12** | `MEASURED_ROOT_CAUSE` |
@@ -54,7 +53,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11266` — PROMPT THUAN NGU CANH FU519 QD094 (2026-12-03)
+**Báo cáo mới nhất:** `V11267` — FU474 LUOT 2045 PHASE3C LUAT TAY (2026-12-03)
 
 ---
 

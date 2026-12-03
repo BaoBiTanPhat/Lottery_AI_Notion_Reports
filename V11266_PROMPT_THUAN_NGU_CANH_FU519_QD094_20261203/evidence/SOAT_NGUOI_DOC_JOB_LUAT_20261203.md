@@ -31,6 +31,8 @@ ngày · `_v10647_system_health` phút :05 mỗi giờ — WARN khi > 14 ngày (
 | `_v10647` · `_v10648` · `_v10800` | không | `_v10648` sẽ TỰ ĐÀO LẠI sau 9 ngày; hai bộ còn lại báo WARN / FAIL giả |
 | một dòng log `RULE_QUALITY_ALERT` trong `_run_ai_predict_job` | không | chỉ ghi log |
 
+> ⓘ **Bổ sung phạm vi (20:56 03/12/2026, V11267) — không phải rút lại:** bảng này soát người đọc dữ liệu CỦA CÁC JOB LUẬT (luật đào). Combo-super còn đọc một nguồn luật khác — luật tay `pattern_rules` (PHASE 3c «Prize-Based Pre-filter», `combo_super.py` ~1911–2132) — KHÔNG qua cổng `MINED_RULES_MODE`. Đo trên máy chủ: 0/160 luật đang bật ⇒ hiện không đổi số (chi tiết dưới câu kết luận mục 4).
+
 Bảng chỉ ghi, không ai đọc lúc chạy: `mb_rerank_log` · `mb_t3_prereg_daily` (rỗng) · `mb_t2_manual_daily` (mọi người đọc đã dừng / không đăng ký).
 
 ## 3. Lưới đỡ làm việc dừng lẻ vô hiệu
@@ -42,6 +44,8 @@ Bảng chỉ ghi, không ai đọc lúc chạy: `mb_rerank_log` · `mb_t3_prereg
 ## 4. Đề xuất cho owner (chưa làm gì — không tự tắt)
 
 Sau 14b (QD-091) + FU-519 (QD-094): **không đường ra số nào đọc dữ liệu luật**. Các job chỉ còn nuôi bảng quản trị và tự canh nhau.
+
+> ⓘ **Bổ sung phạm vi (20:56 03/12/2026, V11267):** câu trên đúng cho dữ liệu của các job luật (luật đào). Ngoài phạm vi đó, combo-super PHASE 3c truy vấn bảng luật tay `pattern_rules` ở mọi lượt, không qua cổng 14b. Đo trên DB + journal của dịch vụ (`docs/phien_20261203/rm20/do_pha3c_pattern_rules.py`, chỉ đọc): 0/160 luật đang bật · 0/99 dòng combo-super từ 01/11 có `prize_prefilter` bật · journal từ 27/11 có 0 dòng cộng / chèn (đối chứng: 21 lượt combo có in vào journal) ⇒ hiện KHÔNG đổi số. Nhánh «chèn số» (V9.6) là mã chết — bảng không có cột `production_tier`; nhánh `+0,50` «hội tụ đa giải» sẽ sống lại nếu bật lại một luật dạng giải ⇒ đưa vào FU-520 (C) cho owner quyết.
 
 - **(A) — khuyến nghị:** dừng 4 job (guard 17:00 · chấm 20:15 · xếp MB 20:30/04:45 · đào tuần) + bộ canh `_v10648` (crontab) cùng một lượt;
   dạy lại `_v10647` · `_v10800` (bỏ phép độ tươi luật, như G4 đã làm cho phần khác); các bảng quản trị luật hiện «dữ liệu luật đóng băng từ
