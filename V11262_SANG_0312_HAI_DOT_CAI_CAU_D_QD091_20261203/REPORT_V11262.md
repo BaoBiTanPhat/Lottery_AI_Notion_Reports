@@ -12,6 +12,8 @@ sống gói Câu D trên lượt thật sáng 03/12 đạt ⇒ đóng 6 mục; L
 (kèm phép máy) · rà 26 quyết định quá hạn (còn 0) · chép 17 quyết định Notion vào sổ kho. Đợt tối (đổi số chính thức) đã chạy khô: prompt AI gỡ dây chuyền
 luật đào + gan/nóng/lạnh + anti-trap (−50,4% độ dài, quét bốn lỗi sạch), tắt luật cộng điểm cho ML/bộ gộp, gỡ nhánh sửa ngược số bạch thủ.
 
+> ⚠ **RÚT LẠI — RL-094 (03/12/2026, V11266):** câu «luật đào + gan/nóng/lạnh + anti-trap (−50,4% độ dài, quét bốn lỗi sạch)» ở dòng trên đo trên bản dump KHÔNG nạp tệp cấu hình môi trường (.env) của máy chủ ⇒ thiếu cờ MB_PROMPT_DOCTRINE_ENABLE=1 (bật từ 05/06) ⇒ không thấy khối «MB RULE STACK + MB EXPERT DOCTRINE» (luật đào MB) trong prompt MB official thật. Đo lại CÓ .env (03/12 tối, cùng đầu vào ngày 02/12): SAU đợt tối khối này CÒN ở 3/3 prompt MB — 14b chưa trọn cho MB; độ dài 9 prompt 402,438 → 203,361 ký tự (-49.5%). Gỡ hẳn ở FU-519 cùng tối (19:18, QD-094 — QD-091 14b thay quyết định bật 05/06). Phép đo tái lập: `docs/phien_20261203/fu519/dump_vps_fu519.py` + `ket_luan_dump_vps.py`. Quyết định dựa trên câu sai: cài 14b 18:46 — hướng đúng, phần sót đã vá trước lượt AI chính thức kế tiếp (MN 05:15 04/12; dòng predictions máy chủ tạo từ 18:40 tới 19:22:42 = 0 — `docs/phien_20261203/fu519/dem_luot_ai_tu_1840.py`). Sổ rút lại (kho riêng) RL-094.
+
 ## 2. Owner yêu cầu gì (nguyên văn + giờ — prompt chính VÀ mọi yêu cầu trong phiên)
 
 *(Nguyên văn chép từ `docs/SO_TUONG_TAC_OWNER.md`; tin 23:38:43 bỏ thẻ IDE tự gắn «tệp đang mở» ở đầu — không phải lời owner. Tin 00:01:22 kèm bản

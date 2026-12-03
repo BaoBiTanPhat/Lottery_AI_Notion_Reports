@@ -21,6 +21,9 @@
 
 1. **Trace production** — mỗi lượt AI ghi `runtime_prompt_contam_hits` đo trên chuỗi đã gửi: 2026-11-30: 40 lượt AI chính thức · phân bố contam_hits {4: 40} · lượt = 0: 0.
 2. **Cổng `CONTAMINATION_GATE_V2`** trên 18 bản dump (trước / sau đợt tối, 3 miền × 3 model): 1665 → 969 điểm; producer vi phạm 31 → 15;
+
+> ⚠ **RÚT LẠI — RL-095 (03/12/2026, V11266):** số «1665 → 969 điểm» (cổng CONTAMINATION_GATE_V2, 9 prompt) đếm trên bản dump KHÔNG nạp .env máy chủ ⇒ prompt MB thiếu khối MB RULE STACK. Đo lại CÓ .env (cùng đầu vào ngày 02/12): trước đợt tối 1671 · sau đợt tối 972 điểm (đầu vào chuẩn hoá: 1674 · 975 — cổng lệch vị trí ở ký tự biến thể U+FE0F); 0/9 đạt KHÔNG đổi. Phép đo tái lập: `docs/phien_20261203/fu519/dump_vps_fu519.py` + `ket_luan_dump_vps.py`. Quyết định dựa trên số sai: duyệt bước 2 (QD-094) — dựa trên «0/9 đạt», giữ nguyên. Sổ rút lại (kho riêng) RL-095.
+
    0/9 → 0/9 đạt. Còn (MB): «Thứ … HAY RA» · «ĐỀ XUẤT PYTHON» (đáp án đưa sẵn kèm «AI nên ưu tiên») · lịch sử thắng của chính model · tổng chữ số
    số trúng · tần suất đuôi · hiệu suất gần đây / số đã trúng · bảng xếp hạng model + «ưu tiên patterns từ models có win_rate cao hơn» · MB HARD
    MODE («AI TOKEN GẦN NHƯ BẤT LỰC», «accept SKIP», «4 tuần 0 WIN → xem xét SKIP»).

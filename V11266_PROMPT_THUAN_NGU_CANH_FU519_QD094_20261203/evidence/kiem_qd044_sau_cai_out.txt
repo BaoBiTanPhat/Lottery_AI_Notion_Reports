@@ -1,0 +1,25 @@
+# 03/12/2026 19:28:36 — chạy trên mã ĐÃ CÀI bước 2 (web/backend máy dev = bản trên máy chủ)
+QD-044 (1) sau 14b · FU-519 — gói ngữ cảnh 2026-12-02 · mã web\backend · PROMPT_VERSIONS {'system_prompt': 'SP-5.0', 'reasoning_rulebook': 'RR-18.0', 'context_pack': 'CTX-20.0', 'prompt_bundle': 'PB-22.0'}
+  ✓ cũ        MN shadow=False   2,433 ký tự
+  ✓ cũ        MN shadow=True    2,433 ký tự
+  ✓ cũ        MT shadow=False   2,423 ký tự
+  ✓ cũ        MT shadow=True    2,423 ký tự
+  ✓ cũ        MB shadow=False   3,616 ký tự
+  ✓ cũ        MB shadow=True    3,616 ký tự
+  ✓ thuần     MN shadow=False     584 ký tự · thuần (dấu đầu)
+  ✓ thuần     MN shadow=True      584 ký tự · thuần (dấu đầu)
+  ✓ thuần     MT shadow=False     584 ký tự · thuần (dấu đầu)
+  ✓ thuần     MT shadow=True      584 ký tự · thuần (dấu đầu)
+  ✓ thuần     MB shadow=False     691 ký tự · thuần (dấu đầu)
+  ✓ thuần     MB shadow=True      691 ký tự · thuần (dấu đầu)
+KIEM_QD044_GOI=DAT
+--- thoát 0
+  ✓ nguyên trạng ⇒ ĐẠT (không ô nào trượt)
+  ✓ [cấy: nhánh shadow trả cờ lỗi] ⇒ TRƯỢT — chặn được (6 ô)
+  ✓ [cấy: nhánh shadow trả gói cụt (30%)] ⇒ TRƯỢT — chặn được (6 ô)
+  ✓ [cấy: lọt nhãn rác «Week-slot error»] ⇒ TRƯỢT — chặn được (12 ô)
+  ✓ [cấy: gói cũ cụt 200 ký tự không dấu] ⇒ TRƯỢT — chặn được (12 ô)
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+  (mã có tham số thuan_ngu_canh: có)
+THU_CHAN_QD044=DAT
+--- thoát 0

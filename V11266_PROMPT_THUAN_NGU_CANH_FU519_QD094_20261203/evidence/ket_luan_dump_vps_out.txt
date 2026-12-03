@@ -1,0 +1,10 @@
+nạp .env thật: {'C': True, 'truoc_env': True, 'B_env': True, 'head_env': True}
+B ≡ truoc: Y HỆT 18/18 · B_env = truoc_env bỏ đúng khối luật MB: ĐẠT · truoc_env MB có khối: [True, True, True]
+cổng V2 C (thuần, CÓ .env): 9/9 · chuẩn hoá 9/9 · khối luật MB: không
+SỐ head_env : ô nhiễm 1671 (chuẩn hoá 1674) · đạt 0/9 · 402,438 ký tự · MB có khối luật: 3/3
+SỐ truoc_env: ô nhiễm 972 (chuẩn hoá 975) · đạt 0/9 · 203,361 ký tự · MB có khối luật: 3/3
+SỐ truoc    : ô nhiễm 969 (chuẩn hoá 972) · đạt 0/9 · 196,242 ký tự · MB có khối luật: 0/3
+v11107: thoát 0 True · «PROMPT_MO_COI=ĐẠT» True
+v11107_thu_chan: thoát 0 True · «ĐẠT 4/4» True
+v11152: thoát 0 True · «ĐẠT» True
+KET_LUAN_FU519=DAT
