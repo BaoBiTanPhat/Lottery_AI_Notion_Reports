@@ -1,0 +1,94 @@
+== TRONG_PROMPT: 0
+== GHI_VAO_PROMPT: 0
+== DANG_KY_JOB: 0
+== CRON: 0
+== GIAO_DIEN: 6
+   web/frontend/settings.html:2598  <!-- Tab 1: Manual Rules -->
+   web/frontend/settings.html:2752  <div class="stat-label">Manual Rules WR</div>
+   web/frontend/settings.html:2847  Manual Rules
+   web/frontend/settings.js:1662  'manual_rules': 'eff-manual-rules'   // DB uses manual_rules
+   web/frontend/settings.js:1705  const rW = Math.round((sw.manual_rules || 0) * 100);
+   web/frontend/settings.js:1794  output += `  Manual Rules: ${((sw.manual_rules || 0) * 100).toFixed(0)}%\n\n`;
+== TAI_LIEU: 10
+   docs/CURRENT_TRUTH_SSOT.md:6686  | **Bug miner T2 (gốc + bù)** | Job APScheduler `auto_weekly_mining` T2 00:30 VN chạy in-process → 3/5 tuần chết tức thì `I/O operation on closed file
+   docs/CURRENT_TRUTH_SSOT.md:6979  | **Fix (một đường chạy duy nhất)** | CN 02:00 retrain = subprocess `retrain_guard --force` (đường guard đã chứng minh 100%); CN 03:00 optimizer = sub
+   docs/CURRENT_TRUTH_SSOT.md:6982  | **Các mốc học tập/xếp hạng verify đúng** | v10708 rules MN/MT 04:40+20:35 (15/07 OK n=35×2) · MB rules 04:45+17:00+20:30 (snapshot 15/07) · mining T
+   docs/CURRENT_TRUTH_SSOT.md:7828  | **Chờ OK** | `_v10648_weekly_guard`, `_v10661_live_edge`, `_v10662/64/65_*_ai_limit` (0 đọc nhưng nhạy cảm). | grep | `PENDING_OWNER` |
+   docs/CURRENT_TRUTH_SSOT.md:7864  | **Fix** | Thêm job `auto_mb_rule_rerank_morning` CronTrigger 04:45 (mirror _v10708 04:40) → MB snapshot same-day trước predict. Giữ guard 17:00 + ev
+   docs/CURRENT_TRUTH_SSOT.md:8070  | **Scheduler** | NEW jobs only: `auto_mb_rule_rerank` 20:30 (after MRE 20:15) + `auto_mb_rule_guard` 17:00 (stale rebuild before AI MB 17:42). No exi
+   docs/CURRENT_TRUTH_SSOT.md:8227  | **V10640..V10662 fix verification** | 13/13 items VERIFIED working as designed today: D1 slice_health 46 đài (WEAK still runs + flagged), D2 model_p
+   docs/PLAYBOOK_PERIODIC_FULL_SYSTEM_CHECK.md:22  | 00:30 T2 | khai mỏ luật hằng tuần (`auto_weekly_mining`) | scheduler |
+   docs/PLAYBOOK_PERIODIC_FULL_SYSTEM_CHECK.md:25  | 04:45 | xếp lại luật MB buổi sáng (`auto_mb_rule_rerank_morning`) | scheduler |
+   docs/PLAYBOOK_PERIODIC_FULL_SYSTEM_CHECK.md:42  | 17:00 | canh luật MB (`auto_mb_rule_guard`) | scheduler |
+== CODE: 138
+   web/backend/combo_super.py:1929  from database import get_pattern_rules, get_lottery_results
+   web/backend/combo_super.py:1943  all_rules = (get_pattern_rules(region=target_region, day_of_week=dow, active_only=True)
+   web/backend/combo_super.py:1944  + get_pattern_rules(region='ALL', day_of_week=dow, active_only=True))
+   web/backend/combo_super.py:2206  w = learned_weights.get('manual_rules', 1.0)
+   web/backend/combo_super.py:2601  "type": "manual_rules",
+   web/backend/combo_super.py:2679  "manual_rules": round(rules_w, 2),
+   web/backend/combo_super.py:2687  "manual_rules": 0.3,
+   web/backend/combo_super.py:2694  "manual_rules": 0.3,
+   web/backend/database.py:4318  def get_pattern_rules(region: str = None, day_of_week: str = None,
+   web/backend/gpt_analyzer.py:2770  from database import get_pattern_rules
+   web/backend/gpt_analyzer.py:2777  active_rules = get_pattern_rules(region=target_region, day_of_week=dow_p20, active_only=True)
+   web/backend/knowledge_weights.py:7  👤 USER_RULE — Quy luật anh nhập tay (Manual Rules P1/P2/P3)
+   web/backend/knowledge_weights.py:254  from database import get_pattern_rules
+   web/backend/knowledge_weights.py:258  rules = get_pattern_rules(region=region, day_of_week=day_of_week, active_only=True)
+   web/backend/knowledge_weights.py:260  all_region = get_pattern_rules(region='ALL', day_of_week=day_of_week, active_only=True)
+   web/backend/main.py:165  save_pattern_rule, get_pattern_rules, update_pattern_rule,
+   web/backend/main.py:3559  rules = get_pattern_rules(region=region, day_of_week=day, active_only=active_only)
+   web/backend/main.py:4310  rules = get_pattern_rules(active_only=False)
+   web/backend/main.py:7973  from database import get_pattern_rules, get_lottery_results
+   web/backend/main.py:7983  rules = get_pattern_rules(region=target_region, day_of_week=dow, active_only=True)
+   web/backend/main.py:7984  all_rules = get_pattern_rules(region='ALL', day_of_week=dow, active_only=True)
+   web/backend/run_self_learning_sim.py:141  "source_weights": {"prompt": 0.7, "ai_learned": 0.0, "manual_rules": 0.3},
+   web/backend/scheduler.py:20  - Mined Rule Eval: 20:15
+   web/backend/scheduler.py:2733  _add_log(f"❌ Weight optimizer subprocess rc={r.returncode} — weekly_guard 07:00 sẽ backstop (threshold 9 ngày)")
+   web/backend/scheduler.py:2748  def _run_weekly_rule_mining():
+   web/backend/scheduler.py:2755  (weekly_guard 07:00 ngày 15/07, catch-up tay 20/07) SUCCESS 100%.
+   web/backend/scheduler.py:2762  _add_log("⛏️ Bắt đầu Weekly Rule Mining (V10826: subprocess weekly_rule_miner)...")
+   web/backend/scheduler.py:2786  f"weekly_guard 07:00 backstop (threshold 9d); xem logs/weekly_miner_cron.log")
+   web/backend/scheduler.py:3935  "manual_rules": round(rules_w, 2),
+   web/backend/scheduler.py:3939  source_weights = {"prompt": 0.7, "ai_learned": 0.0, "manual_rules": 0.3}
+   web/backend/scheduler.py:8007  optimizer qua weekly_guard) thành công 100% — model files 6 tuần nay đều do
+   web/backend/scheduler.py:8383  _add_log("⏸️ Weekly Rule Mining (T2 00:30) DỪNG — QD-095 (A) 04/12 · bảng luật đóng băng")
+   web/backend/scheduler.py:8386  _run_weekly_rule_mining,
+   web/backend/scheduler.py:8388  id="auto_weekly_mining",
+   web/backend/scheduler.py:8389  name="⛏️ Weekly Rule Mining (T2 00:30)",
+   web/backend/scheduler.py:8395  _add_log("⛏️ Weekly Rule Mining: T2 lúc 00:30")
+   web/backend/scheduler.py:9177  def _run_mined_rule_eval():
+   web/backend/scheduler.py:9194  _add_log(f"⏸️ Mined Rule Eval ({mre_time}) DỪNG — QD-095 (A) 04/12 · bảng luật đóng băng")
+   web/backend/scheduler.py:9197  _run_mined_rule_eval,
+   web/backend/scheduler.py:9199  id="auto_mined_rule_eval",
+   web/backend/scheduler.py:9200  name=f"📏 Mined Rule Eval ({mre_time})",
+   web/backend/scheduler.py:9203  _add_log(f"📏 Mined Rule Eval: hàng ngày lúc {mre_time}")
+   web/backend/scheduler.py:9209  def _run_mb_rule_rerank():
+   web/backend/scheduler.py:9221  def _run_mb_rule_guard():
+   web/backend/scheduler.py:9231  _add_log("⏸️ MB Rule Re-rank (20:30 + 04:45) · MB Rule Guard (17:00) DỪNG — QD-095 (A) 04/12 · bảng luật đóng băng")
+   web/backend/scheduler.py:9234  _run_mb_rule_rerank,
+   web/backend/scheduler.py:9236  id="auto_mb_rule_rerank",
+   web/backend/scheduler.py:9237  name="🔵 MB Rule Re-rank (20:30)",
+   web/backend/scheduler.py:9249  _run_mb_rule_rerank,
+   web/backend/scheduler.py:9251  id="auto_mb_rule_rerank_morning",
+   web/backend/scheduler.py:9252  name="🔵 MB Rule Re-rank (04:45 — same-day fresh, khớp MN/MT)",
+   web/backend/scheduler.py:9261  _run_mb_rule_guard,
+   web/backend/scheduler.py:9263  id="auto_mb_rule_guard",
+   web/backend/scheduler.py:9264  name="🔵 MB Rule Guard (17:00)",
+   web/backend/scheduler.py:9270  _add_log("🔵 MB Rule Re-rank: hàng ngày 20:30 (+ guard 17:00)")
+   web/backend/_check_selflearn.py:60  print(f'  {r["date"]} {r["target_region"]}: prompt={sw.get("prompt","?")} | learned={sw.get("ai_learned","?")} | rules={sw.get("manual_rules","?")}')
+   web/backend/_run_optimizer_once.py:4  - `_v10648_weekly_guard.py` (07:00 daily) — launch khi marker > 9 ngày (backstop).
+   web/backend/_test_reasoning.py:31  print(f"   Source Weights: ML={sw.get('prompt',0):.0%} Learned={sw.get('ai_learned',0):.0%} Rules={sw.get('manual_rules',0):.0%}")
+   web/backend/_v10648_weekly_guard.py:12  Writes `weekly_guard_log`. No provider/wallet/official mutation beyond the normal weekly refresh.
+   web/backend/_v10648_weekly_guard.py:19  Usage:  python _v10648_weekly_guard.py            # check + run stale weekly jobs
+   … còn 78 dòng
+== CHU_THICH: 7
+   web/backend/scheduler.py:362  # chấm luật 20:15 · xếp lại luật MB 20:30 + 04:45 · guard MB 17:00 — CÙNG lượt dừng bộ canh crontab `_v10648_weekly_guard` 07:00
+   web/backend/scheduler.py:2705  # (đường weekly_guard 07:00 đã dùng thành công — lần gần nhất 10/07).
+   web/backend/scheduler.py:8379  # === V6.0: Weekly Rule Mining (T2 00:30 = Monday 00:30 VN) ===
+   web/backend/scheduler.py:9259  # rebuild it before the 17:42 MB AI predict. Mirrors _v10648_weekly_guard pattern.
+   web/backend/_analyze_recent.py:130  # ── 6. Check Manual Rules ──
+   web/backend/_v10800_timetable_selfcheck.py:150  # 2. Optimizer marker tuổi <= 9 ngày (CN 03:00 + weekly_guard 07:00 backstop)
+   web/backend/_v11221_kiem_g4.py:30  # QD-095 (A) · owner 04/12/2026 19:48:32: bộ canh `_v10648_weekly_guard` (crontab 07:00 — tự đào lại luật khi > 9 ngày) RỜI danh sách
+
+KQ_QUET_NGUOC_QD095: phải xử 0 · giao diện (chờ ảnh) 6 · tài liệu hiện hành 10 · mã 138 · chú thích 7

@@ -1,0 +1,23 @@
+MÃ CŨ  · phép QD-095 ⇒ thoát 1 · ✓ TRƯỢT (đối chứng âm)
+    ✗ K1  cờ QD095_DUNG_JOB_LUAT = [] · add_job (gác sau cờ?) auto_weekly_mining [False] · auto_mined_rule_eval [False] · auto_mb_rule_rerank [False] · auto_mb_rule_rerank_morning [False] · auto_mb_rule_guard [False]
+    ✗ K2  get_pattern_rules sau cổng `_rm != 'off'`: [False, False]
+    ✗ K3  _v10647 LỖI AttributeError: module '_qd095__v10647_system_health_3991714121606344150' has no attribute '_qd095_dung_job_luat' | _v10800 LỖI AttributeError: module '_qd095__v10800_timetable_selfcheck_3991714121606344150' has 
+MÃ MỚI · phép QD-095 ⇒ thoát 0 · ✓ ĐẠT
+    ✓ K1  cờ QD095_DUNG_JOB_LUAT = [True] · add_job (gác sau cờ?) auto_weekly_mining [True] · auto_mined_rule_eval [True] · auto_mb_rule_rerank [True] · auto_mb_rule_rerank_morning [True] · auto_mb_rule_guard [True]
+    ✓ K2  get_pattern_rules sau cổng `_rm != 'off'`: [True, True]
+    ✓ K3  _v10647 cờ=True · mined_rules OK · đóng băng (QD-095 A · job luật dừng 04/12) — mới nhất 2026-11-30; không chấm tuổi | _v10800 cờ=True · PASS  4.rules_fresh                ĐÃ DỪNG (QD-095 A · 04/12) — 5 lịch job luật + cront
+MÃ MỚI · thử chặn QD-095 ⇒ thoát 0 · 7/7 · ✓
+    ✓ nguyên trạng ⇒ ĐẠT
+    ✓ K1 cấy «cờ = False (bật lại job luật mà không sửa sổ)» (scheduler.py) ⇒ K1 TRƯỢT
+    ✓ K1 cấy «thêm một add_job job luật KHÔNG gác sau cờ» (scheduler.py) ⇒ K1 TRƯỢT
+    ✓ K2 cấy «PHASE 3c đọc luật tay không qua cổng 14b» (combo_super.py) ⇒ K2 TRƯỢT
+    ✓ K3 cấy «bộ canh mined_rules bỏ đọc cờ» (_v10647_system_health.py) ⇒ K3 TRƯỢT
+    ✓ K3 cấy «phép 4.rules_fresh bỏ đọc cờ» (_v10800_timetable_selfcheck.py) ⇒ K3 TRƯỢT
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+MÃ MỚI · phép 14b K1–K6 ⇒ thoát 0 · ✓ · ["✓ K2  dự phòng import lỗi: {'scheduler.py': ['off', 'off', 'off'], 'combo_super.py': ['off', 'off', 'off'], 'cross_region.py': ['off']}"]
+MÃ MỚI · thử chặn 14b ⇒ thoát 0 · 11/11 · ✓
+CRONTAB · biến đổi: 1 dòng đổi · số dòng 176 → 176 · tiền tố «# [QD-095 (A) DỪNG 04/12 — job luật đóng băng]»
+G4 MỚI · crontab hiện hành ⇒ KIEM_G4_V11221=TRUOT K5 · ["K5 QD-095 (A) bộ canh dừng — còn chạy (kể cả trong .sh): {'_v10648_weekly_guard': 1}"] ⇒ ✓ (mong TRUOT)
+G4 MỚI · crontab đã chú thích ⇒ KIEM_G4_V11221=DAT · ['K5 QD-095 (A) bộ canh dừng — còn chạy (kể cả trong .sh): không còn dòng nào'] ⇒ ✓ (mong DAT)
+SỔ · QD-095 có, kiem_code rỗng · QD-089 kiem_code[1] = phép G4, chưa ghi_chu_doi_phep ⇒ ✓
+CHAY_KHO_QD095=DAT — thêm --ghi để ghi bản làm việc (ngay trước khung cài)

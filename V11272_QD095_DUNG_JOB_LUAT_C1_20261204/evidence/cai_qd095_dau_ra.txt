@@ -1,0 +1,47 @@
+[0] giờ VN 21:43 · 5 tệp + crontab · chế độ CÀI
+    web/backend/_v11221_kiem_g4.py               chỉ máy dev (không chép lên máy chủ) · local 8bdda5e826d50ecc = manifest ✓
+    local web/backend/_v20261204_kiem_qd095.py ⇒ thoát 0 · ✓ KIEM_QD095=DAT
+    local web/backend/_v20261204_kiem_qd095.py --thu-chan ⇒ thoát 0 · ✓ THU_CHAN_QD095=DAT
+    local web/backend/_v20261203_kiem_dot_toi.py ⇒ thoát 0 · ✓ DOT_TOI_20261203=DAT
+    local web/backend/_v20261203_kiem_dot_toi.py --thu-chan ⇒ thoát 0 · ✓ THU_CHAN_DOT_TOI_20261203=DAT
+    web/backend/scheduler.py                     máy chủ 6dbc164a3e8821d4 · gốc 6dbc164a3e8821d4 · mới 9dbf20941b62bb94 ✓
+    web/backend/combo_super.py                   máy chủ ea03f4f208e6fa50 · gốc ea03f4f208e6fa50 · mới 48340cb4120e346a ✓
+    web/backend/_v10647_system_health.py         máy chủ 5f12685c99762323 · gốc 5f12685c99762323 · mới 4dce8911228bef78 ✓
+    web/backend/_v10800_timetable_selfcheck.py   máy chủ 705fd7643d319294 · gốc 705fd7643d319294 · mới 7a01a5cff2ad3707 ✓
+    web/backend/_v20261204_kiem_qd095.py         máy chủ MISSING · gốc MISSING · mới e41c3489bf62cd71 ✓
+    crontab: CR=CON_CHAY 1 dong ✓
+    PID dịch vụ 2522555 · khởi động Fri 2026-12-04 18:51:35 +07
+    ✓ bước 0 đạt
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    web/backend/scheduler.py                     thoát 0 · 9dbf20941b62bb94
+    web/backend/combo_super.py                   thoát 0 · 48340cb4120e346a
+    web/backend/_v10647_system_health.py         thoát 0 · 4dce8911228bef78
+    web/backend/_v10800_timetable_selfcheck.py   thoát 0 · 7a01a5cff2ad3707
+    web/backend/_v20261204_kiem_qd095.py         thoát 0 · e41c3489bf62cd71
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    ✓ bước 1 đạt
+[2] restart MỘT lần `lottery` · so PID · journal (19 «Added job», 0 job luật, ≥3 dòng DỪNG QD-095, 0 Traceback) · health · admin 401
+    restart lúc 2026-12-04 21:44:25 · active
+    PID 2522555 → 2536965 · Added job 19 (job luật 0) · dòng «DỪNG — QD-095 (A)» 3 · Traceback 0 · admin ⇒ 401
+    ✓ bước 2 đạt
+[3] kiểm sau (CHỈ ĐỌC · mã ĐANG CHẠY trên máy chủ)
+    máy chủ _v20261204_kiem_qd095.py ⇒ thoát 0 · True
+        ✓ K1  cờ QD095_DUNG_JOB_LUAT = [True] · add_job (gác sau cờ?) auto_weekly_mining [True] · auto_mined_rule_eval [True] · auto_mb_rule_rerank [True] · auto_mb_rule_rerank_morning [True] · auto_mb_rule_g
+        ✓ K2  get_pattern_rules sau cổng `_rm != 'off'`: [True, True]
+        ✓ K3  _v10647 cờ=True · mined_rules OK · đóng băng (QD-095 A · job luật dừng 04/12) — mới nhất 2026-11-30; không chấm tuổi | _v10800 cờ=True · PASS  4.rules_fresh                ĐÃ DỪNG (QD-095 A · 04
+    máy chủ _v20261203_kiem_dot_toi.py ⇒ thoát 0 · True
+        ✓ K1  main.MINED_RULES_MODE = 'off'
+        ✓ K2  dự phòng import lỗi: {'scheduler.py': ['off', 'off', 'off'], 'combo_super.py': ['off', 'off', 'off'], 'cross_region.py': ['off']}
+        ✓ K3  gọi hàm luật [] · chữ còn []
+        ✓ K4  chữ còn [] · 15 mục, liền True
+        ✓ K5  _v11001 thoát 0
+        ✓ K6  câu SQL «SET main_numbers» trong scheduler: 0
+        ✓ [cong] DOT_TOI_20261203=DAT
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    _v10647: 14 phép · không OK: không · mined_rules ['OK', 'đóng băng (QD-095 A · job luật dừng 04/12) — mới nhất 2026-11-30; không chấm tuổi'] · QD-027 ĐẠT
+    {'sha': True, 'pid_khop': True, '_v20261204_kiem_qd095.py': True, '_v20261203_kiem_dot_toi.py': True, 'g4_crontab_that': True, 'v10647': True, 'v10647_mined_rules_dong_bang': True, 'qd027': True}
+    ✓ bước 3 đạt
+[4] 4 bảng khoá: predictions = (+0) · final_bundles = (+0) · lottery_results = (+0) · model_daily_eval = (+0)
+
+CAI_QD095=XONG
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*

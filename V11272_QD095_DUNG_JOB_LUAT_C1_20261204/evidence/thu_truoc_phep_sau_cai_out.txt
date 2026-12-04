@@ -1,0 +1,10 @@
+(a) crontab «xem» ⇒ thoát 0 · ['CR=CON_CHAY 1 dong'] ⇒ ✓
+(b) journal lần khởi động 18:51:34 (mã cũ) ⇒ Added job 24 · Traceback 0 · job luật 5 · QD-095 0 ⇒ ✓ mẫu tên bắt đủ 5 job luật
+      Added job "⛏️ Weekly Rule Mining (T2 00:30)" to job store "default"
+      Added job "📏 Mined Rule Eval (20:15)" to job store "default"
+      Added job "🔵 MB Rule Re-rank (20:30)" to job store "default"
+      Added job "🔵 MB Rule Re-rank (04:45 — same-day fresh, khớp MN/MT)" to job store "de
+      Added job "🔵 MB Rule Guard (17:00)" to job store "default"
+(c) _v10647 máy chủ (mã cũ): 14 phép · không OK không · mined_rules ['OK', 'mined_rules 5d'] ⇒ ✓
+
+THU_TRUOC_PHEP_SAU_CAI=DAT

@@ -1,0 +1,9 @@
+Đo lúc 2026-12-04 21:43:48 (giờ VN) — model_daily_eval ngày 2026-12-04 (DB dịch vụ, chỉ đọc)
+kết quả xổ đã về: MB 1 đài · MN 3 đài · MT 2 đài
+   MB: 11 dòng · created_at 2026-12-04 20:20:00 → 2026-12-04 20:20:00 · id 26125–26135
+   MN: 11 dòng · created_at 2026-12-04 20:20:00 → 2026-12-04 20:20:00 · id 26136–26146
+   MT: 11 dòng · created_at 2026-12-04 20:20:00 → 2026-12-04 20:20:00 · id 26147–26157
+
+KQ_MDE_1845=CHUA_XONG (đủ 3 miền mang created_at 2026-12-04 18:45:00)
+
+GHI_CHU: luot 20:20 (luot cuoi ngay) da ghi lai du 3 mien x 11 dong (id lien nhau) - phep viet cho dau 18:45 nen bao CHUA_XONG; tu nay toi 16:50 05/12 khong con luot danh gia nao => an toan bam 4 bang.
