@@ -1,0 +1,5 @@
+Đo lúc 2026-12-04 05:43:42 (giờ VN) — máy chủ, mã đang chạy, chặn `import main`, DB chỉ đọc · nhãn «truoc_sua»
+sha máy chủ: {'combo_super.py': '2b750ca29ccd6a83', 'cross_region.py': '03015a59556db913'}
+cross_region.get_rule_based_candidates('MN', '2026-12-04') ⇒ rule_summary='No rules triggered' · số ứng viên 0
+dòng in có chữ RULE: ['[RULE_ENGINE_V2] MN_T6 @ 2026-12-04 [shadow]: 5 rules triggered [SHADOW] (7 LIMITED_WEIGHT, 2 READY_STRONG, 7 READY_WITH_CAUTION) + 2 convergent tails', '  🔥 Conv: 19 from 2 rules', '  🔥 Conv: 68 from 4 rules']
+KQ_DAU_DO=CHAY_VAO_RULE_ENGINE · ung_vien=0

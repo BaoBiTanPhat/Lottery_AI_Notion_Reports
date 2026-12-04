@@ -2,14 +2,13 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-04 06:15:41 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-04 17:53:47 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-519` | `HT0512` | Prompt AI chính thức THUẦN NGỮ CẢNH (NOTION-D-28 | **04/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-300` | `RM0912` | Câu 14b — gỡ dây chuyền luật đào khỏi đường ra số — TRỌN cả MB (19:18  | **04/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-300` | `RM0912` | Câu 14b — gỡ dây chuyền luật đào khỏi đường ra số — trace MB 04/12 ĐẠT | **04/12** | `READY_NOT_DEPLOYED` |
 | `FU-504` | `TD0512` | gpt-oss-120b trả rỗng 4/24 lượt trong 7 ngày (25/11 cả 3 miền | **05/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-486` | `TD0312` | LSTM «đứng yên» — ngày đầu sau Câu D-3 top-10 đổi hẳn; ĐĂNG KÝ NGƯỠNG  | **06/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-482` | `TK0612` | 17 đề xuất rút lại MỚI (N1–N17) — ĐỢT A → G XONG (RL-079 → RL-090 | **06/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -53,7 +52,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11268` — QD046 UNG VIEN THEO POOL (2026-12-04)
+**Báo cáo mới nhất:** `V11269` — FU519 DONG TRACE 0412 FU300 (2026-12-04)
 
 ---
 

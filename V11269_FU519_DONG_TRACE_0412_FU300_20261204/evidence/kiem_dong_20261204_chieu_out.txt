@@ -1,0 +1,39 @@
+Đo lúc 2026-12-04 17:50:40 (giờ VN) — trace + DB dịch vụ (chỉ đọc) ngày 2026-12-04 · nhãn «chieu»
+
+MN: 3 lượt AI chính thức có trace · DAT · dòng dự đoán lưu có số: 3/3
+   ✓ gemini-2.5-flash   2026-12-04 05:15:03 · CONTEXT_ONLY_V2 · PB-22.0 · nhiễm 0 · lane all · gói 585 · payload 14869 (dump 03/12 14716, lệch +153) · số None · finish FinishReason.STOP · sha 971b0256f3742779
+   ✓ gpt-oss-120b       2026-12-04 05:15:15 · CONTEXT_ONLY_V2 · PB-22.0 · nhiễm 0 · lane all · gói 585 · payload 14869 (dump 03/12 14716, lệch +153) · số None · finish stop · sha 971b0256f3742779
+   ✓ claude-opus-4-6    2026-12-04 05:15:38 · CONTEXT_ONLY_V2 · PB-22.0 · nhiễm 0 · lane all · gói 585 · payload 14869 (dump 03/12 14716, lệch +153) · số None · finish end_turn · sha 971b0256f3742779
+   dự đoán #37770 claude-opus-4-6    ["54"] · run_source auto_daily · late 0 · tạo 2026-12-04T05:15:39.029973+07:00
+   dự đoán #37771 gemini-2.5-flash   ["54", "71"] · run_source auto_daily · late 0 · tạo 2026-12-04T05:15:39.200604+07:00
+   dự đoán #37772 gpt-oss-120b       ["54"] · run_source auto_daily · late 0 · tạo 2026-12-04T05:15:39.389991+07:00
+MT: 3 lượt AI chính thức có trace · DAT · dòng dự đoán lưu có số: 3/3
+   ✓ gemini-2.5-flash   2026-12-04 16:38:49 · CONTEXT_ONLY_V2 · PB-22.0 · nhiễm 0 · lane all · gói 585 · payload 15181 (dump 03/12 15223, lệch -42) · số None · finish FinishReason.STOP · sha 584f34930195f88c
+   ✓ gpt-oss-120b       2026-12-04 16:39:08 · CONTEXT_ONLY_V2 · PB-22.0 · nhiễm 0 · lane all · gói 585 · payload 15181 (dump 03/12 15223, lệch -42) · số None · finish stop · sha 584f34930195f88c
+   ✓ claude-opus-4-6    2026-12-04 16:39:27 · CONTEXT_ONLY_V2 · PB-22.0 · nhiễm 0 · lane all · gói 585 · payload 15181 (dump 03/12 15223, lệch -42) · số None · finish end_turn · sha 584f34930195f88c
+   dự đoán #37791 claude-opus-4-6    ["07"] · run_source ai_chain · late 0 · tạo 2026-12-04T16:39:27.162191+07:00
+   dự đoán #37792 gemini-2.5-flash   ["43", "34"] · run_source ai_chain · late 0 · tạo 2026-12-04T16:39:27.332189+07:00
+   dự đoán #37793 gpt-oss-120b       ["64"] · run_source ai_chain · late 0 · tạo 2026-12-04T16:39:27.518301+07:00
+MB: 3 lượt AI chính thức có trace · DAT · dòng dự đoán lưu có số: 3/3
+   ✓ gemini-2.5-flash   2026-12-04 17:30:41 · CONTEXT_ONLY_V2 · PB-22.0 · nhiễm 0 · lane all · gói 692 · payload 15360 (dump 03/12 15345, lệch +15) · số None · finish FinishReason.STOP · sha 8385f3896f817fec
+   ✓ gpt-oss-120b       2026-12-04 17:30:58 · CONTEXT_ONLY_V2 · PB-22.0 · nhiễm 0 · lane all · gói 692 · payload 15360 (dump 03/12 15345, lệch +15) · số None · finish stop · sha 8385f3896f817fec
+   ✓ claude-opus-4-6    2026-12-04 17:31:42 · CONTEXT_ONLY_V2 · PB-22.0 · nhiễm 0 · lane all · gói 692 · payload 15360 (dump 03/12 15345, lệch +15) · số None · finish end_turn · sha 8385f3896f817fec
+   dự đoán #37812 claude-opus-4-6    ["57"] · run_source ai_chain · late 0 · tạo 2026-12-04T17:31:42.721651+07:00
+   dự đoán #37813 gemini-2.5-flash   ["53"] · run_source ai_chain · late 0 · tạo 2026-12-04T17:31:42.933070+07:00
+   dự đoán #37814 gpt-oss-120b       ["57", "27"] · run_source ai_chain · late 0 · tạo 2026-12-04T17:31:43.203291+07:00
+soát phụ — trường `prediction_numbers` của trace (lượt AI chính thức) theo ngày|regime|có số/rỗng từ 30/11: 2026-11-30|LEGACY_PROMPT|rong 14 · 2026-12-01|LEGACY_PROMPT|rong 13 · 2026-12-02|LEGACY_PROMPT|rong 10 · 2026-12-03|LEGACY_PROMPT|rong 9 · 2026-12-04|CONTEXT_ONLY_V2|rong 9
+
+MÃ AI máy chủ gpt_analyzer.py ac20c062caa25845 · kho ac20c062caa25845 · KHỚP · sửa lần cuối 19:17:57 03/12/2026 · dịch vụ PID 2426446 khởi động 19:18:02 03/12/2026 ⇒ sau lần sửa: ✓
+   _GO_MB_RULE_STACK_14B = True · `_build_mb_layered_section(` 2 lần (định nghĩa + 1 chỗ gọi) · `sections.append(MB_EXPERT_DOCTRINE)` 1 · cổng `and not _GO_MB_RULE_STACK_14B` 1 · nhánh thuần trả về sớm 1 ⇒ ✓
+MỐC ĐỘ DÀI: hằng MB_EXPERT_DOCTRINE 1095 ký tự (phần tối thiểu luôn đi cùng khối) · cả khối đo 02/12 (truoc_env − truoc): claude-opus-4-6 2373 · gemini-2.5-flash 2373 · gpt-oss-120b 2373 · dao động payload thuần 02/12 ↔ 03/12 (dump): tối đa 230 ký tự
+MB (b) gói ngữ cảnh [692, 692, 692] < 1095 ⇒ khối không thể nằm trong gói: ✓
+MB (c) payload − dump 03/12 = [15, 15, 15] · ngưỡng khối 2373 − dao động 230 = 2143 ⇒ ✓ không có chỗ cho khối (phụ trợ)
+
+FU-300 (d) phía số — dòng combo-super (DB, chỉ đọc) từ 01/12: lượt TRƯỚC 14b 9 dòng · có mục MINED- 5 dòng (5 mục) · có yếu tố manual_rules 0 dòng ⇒ đối chứng: phép dò THẤY được khi luật còn chạy
+   ngày 2026-12-04: 3 dòng combo-super · #37773 MN 05:15 lý giải có · MINED- 0 · manual_rules 0 · #37794 MT 16:39 lý giải có · MINED- 0 · manual_rules 0 · #37815 MB 17:31 lý giải có · MINED- 0 · manual_rules 0
+   journal dịch vụ (múi ['+0700']): dòng in của khối luật đào TRƯỚC 14b (01/12 → 18:46:37 03/12) 254 · SAU 14b 0 · đối chứng «PHASE 3: Weighted Scoring» sau 14b 3 (ngày 2026-12-04: 3)
+   ví dụ dòng luật đào truoc_14b: 2026-12-01T05:00:02 [RULE_ENGINE_V2] MT_T3 @ 2026-12-01 [soft]: 1 rules triggered [SOFT] (2 READY_WITH_CAUTION) + 0 convergent tails
+   «[RULE_ENGINE_V2]» (rule_engine in mỗi lần chạy tới bước chấm luật) theo ngày-giờ VN: 01/12 05h 30 · 16h 19 · 17h 20 | 02/12 00h 1 · 05h 27 · 08h 2 · 16h 14 · 17h 15 | 03/12 05h 23 · 16h 15 · 17h 15 — ngày 2026-12-04: 0
+   ⇒ (d) ✓ không cộng điểm luật đào · độ nhạy của phép dò (đối chứng trước 14b): ✓
+
+KQ_DONG_20261204: FU519=DONG_DUOC · FU300=DONG_DUOC · MN DAT · MT DAT · MB DAT
