@@ -1,0 +1,29 @@
+[0] giờ VN 18:51 · 4 tệp · chế độ CÀI
+    local web/backend/_v20261203_kiem_dot_toi.py ⇒ thoát 0 · ✓ DOT_TOI_20261203=DAT
+    local web/backend/_v20261203_kiem_dot_toi.py --thu-chan ⇒ thoát 0 · ✓ THU_CHAN_DOT_TOI_20261203=DAT
+    web/backend/combo_super.py                   máy chủ 2b750ca29ccd6a83 · gốc 2b750ca29ccd6a83 · mới ea03f4f208e6fa50 ✓
+    web/backend/cross_region.py                  máy chủ 03015a59556db913 · gốc 03015a59556db913 · mới 7582203ed37677e8 ✓
+    web/backend/_v20261203_kiem_dot_toi.py       máy chủ b88183395b25421e · gốc b88183395b25421e · mới d53ab037f25f7254 ✓
+    web/backend/_v11036_kiem_no_answer.py        máy chủ 2eaf679452d60a3d · gốc 2eaf679452d60a3d · mới 66b3e3080e1b84c3 ✓
+    PID dịch vụ 2426446 · khởi động Thu 2026-12-03 19:18:02 +07
+    ✓ bước 0 đạt
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    web/backend/combo_super.py                   thoát 0 · ea03f4f208e6fa50
+    web/backend/cross_region.py                  thoát 0 · 7582203ed37677e8
+    web/backend/_v20261203_kiem_dot_toi.py       thoát 0 · d53ab037f25f7254
+    web/backend/_v11036_kiem_no_answer.py        thoát 0 · 66b3e3080e1b84c3
+    ✓ bước 1 đạt
+[2] restart MỘT lần `lottery` · so PID · journal (24 «Added job», 0 Traceback) · health · admin 401
+    restart lúc 2026-12-04 18:51:34 · active
+    PID 2426446 → 2522555 · Added job 24 · Traceback 0 · admin ⇒ 401
+    ✓ bước 2 đạt
+[3] kiểm sau (CHỈ ĐỌC · mã ĐANG CHẠY trên máy chủ)
+    máy chủ _v20261203_kiem_dot_toi.py ⇒ thoát 0 · True · ["✓ K2  dự phòng import lỗi: {'scheduler.py': ['off', 'off', 'off'], 'combo_super.py': ['off', 'off'], 'cross_region.py': ['off']}"]
+    máy chủ đầu dò cross_region (chặn import main, DB chỉ đọc) ⇒ {'summary': 'Rules engine OFF', 'n': 0}
+    _v10647: 14 phép · không OK: không · QD-027 ĐẠT
+    {'sha': True, 'pid_khop': True, '_v20261203_kiem_dot_toi.py': True, 'dau_do_off': True, 'v10647': True, 'qd027': True}
+    ✓ bước 3 đạt
+[4] 4 bảng khoá: predictions = (+0) · final_bundles = (+0) · lottery_results = (+0) · model_daily_eval = (+0)
+
+CAI_DU_PHONG_OFF=XONG
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*

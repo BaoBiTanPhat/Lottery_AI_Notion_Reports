@@ -1,0 +1,20 @@
+BẢN CŨ  · đầu dò cross_region (chặn import main): {'summary': 'No rules triggered', 'n': 0} ⇒ đối chứng âm: ✓ chạy vào rule_engine
+BẢN CŨ  · phép máy hiện hành ⇒ thoát 0 · True
+BẢN MỚI · phép máy K1–K6 ⇒ thoát 0 · True · ["✓ K2  dự phòng import lỗi: {'scheduler.py': ['off', 'off', 'off'], 'combo_super.py': ['off', 'off'], 'cross_region.py': ['off']}"]
+BẢN MỚI · thử chặn ⇒ thoát 0 · 11/11 · True
+    ✓ nguyên trạng ⇒ ĐẠT
+    ✓ K1 đưa lại thứ đã gỡ (main.py) ⇒ K1 TRƯỢT
+    ✓ K2 đưa lại thứ đã gỡ (scheduler.py) ⇒ K2 TRƯỢT
+    ✓ K2 đưa lại thứ đã gỡ (combo_super.py) ⇒ K2 TRƯỢT
+    ✓ K2 đưa lại thứ đã gỡ (cross_region.py) ⇒ K2 TRƯỢT
+    ✓ K3 đưa lại thứ đã gỡ (gpt_analyzer.py) ⇒ K3 TRƯỢT
+    ✓ K3 đưa lại thứ đã gỡ (gpt_analyzer.py) ⇒ K3 TRƯỢT
+    ✓ K4 đưa lại thứ đã gỡ (gpt_analyzer.py) ⇒ K4 TRƯỢT
+    ✓ K5 đưa lại thứ đã gỡ (statistical_analyzer.py) ⇒ K5 TRƯỢT
+    ✓ K6 đưa lại thứ đã gỡ (scheduler.py) ⇒ K6 TRƯỢT
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+BẢN MỚI · đầu dò cross_region (chặn import main): {'summary': 'Rules engine OFF', 'n': 0} ⇒ ✓ TẮT, không đọc bảng luật
+KÈM    · _v11036_kiem_no_answer.py: kho 66b3e3080e1b84c3 · máy chủ trước 2eaf679452d60a3d ⇒ ✓ khác, sẽ đưa lên
+SỔ QD-091 kiem_code mô tả cũ ⇒ ✓
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+SUA_DU_PHONG_OFF=GHI_XONG

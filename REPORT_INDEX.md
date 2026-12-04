@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-04 18:02:16 (giờ VN) · **545 thư mục báo cáo**
+**Sinh lúc:** 2026-12-04 18:56:54 (giờ VN) · **546 thư mục báo cáo**
 
-**Mới nhất: `V11270`** — FU504 DONG GPT OSS KHONG RONG · 2026-12-04
+**Mới nhất: `V11271`** — DU PHONG OFF FU300 DONG · 2026-12-04
 
-- [REPORT_V11270.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11270_FU504_DONG_GPT_OSS_KHONG_RONG_20261204/REPORT_V11270.md)
-- [CONVERSATION_CONTEXT_V11270_20261204.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11270_FU504_DONG_GPT_OSS_KHONG_RONG_20261204/CONVERSATION_CONTEXT_V11270_20261204.md)
+- [REPORT_V11271.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11271_DU_PHONG_OFF_FU300_DONG_20261204/REPORT_V11271.md)
+- [CONVERSATION_CONTEXT_V11271_20261204.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11271_DU_PHONG_OFF_FU300_DONG_20261204/CONVERSATION_CONTEXT_V11271_20261204.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11271` | 2026-12-04 | DU PHONG OFF FU300 DONG | [REPORT_V11271.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11271_DU_PHONG_OFF_FU300_DONG_20261204/REPORT_V11271.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11271_DU_PHONG_OFF_FU300_DONG_20261204/CONVERSATION_CONTEXT_V11271_20261204.md) | ✓ |
 | `V11270` | 2026-12-04 | FU504 DONG GPT OSS KHONG RONG | [REPORT_V11270.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11270_FU504_DONG_GPT_OSS_KHONG_RONG_20261204/REPORT_V11270.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11270_FU504_DONG_GPT_OSS_KHONG_RONG_20261204/CONVERSATION_CONTEXT_V11270_20261204.md) | ✓ |
 | `V11269` | 2026-12-04 | FU519 DONG TRACE 0412 FU300 | [REPORT_V11269.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11269_FU519_DONG_TRACE_0412_FU300_20261204/REPORT_V11269.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11269_FU519_DONG_TRACE_0412_FU300_20261204/CONVERSATION_CONTEXT_V11269_20261204.md) | ✓ |
 | `V11268` | 2026-12-04 | QD046 UNG VIEN THEO POOL | [REPORT_V11268.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11268_QD046_UNG_VIEN_THEO_POOL_20261204/REPORT_V11268.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11268_QD046_UNG_VIEN_THEO_POOL_20261204/CONVERSATION_CONTEXT_V11268_20261204.md) | ✓ |

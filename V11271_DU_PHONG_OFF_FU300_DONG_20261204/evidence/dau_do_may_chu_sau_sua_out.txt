@@ -1,0 +1,5 @@
+Đo lúc 2026-12-04 18:54:52 (giờ VN) — máy chủ, mã đang chạy, chặn `import main`, DB chỉ đọc · nhãn «sau_sua»
+sha máy chủ: {'combo_super.py': 'ea03f4f208e6fa50', 'cross_region.py': '7582203ed37677e8'}
+cross_region.get_rule_based_candidates('MN', '2026-12-04') ⇒ rule_summary='Rules engine OFF' · số ứng viên 0
+dòng in có chữ RULE: []
+KQ_DAU_DO=OFF · ung_vien=0
