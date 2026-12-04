@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-04 17:53:47",
- "tong_thu_muc": 544,
- "latest_version": "V11269",
+ "_sinh_luc_vn": "2026-12-04 18:02:16",
+ "tong_thu_muc": 545,
+ "latest_version": "V11270",
  "latest": {
-  "version": "V11269",
+  "version": "V11270",
   "ngay": "2026-12-04",
-  "chu_de": "FU519 DONG TRACE 0412 FU300",
-  "thu_muc": "V11269_FU519_DONG_TRACE_0412_FU300_20261204",
+  "chu_de": "FU504 DONG GPT OSS KHONG RONG",
+  "thu_muc": "V11270_FU504_DONG_GPT_OSS_KHONG_RONG_20261204",
   "bao_cao": [
-   "V11269_FU519_DONG_TRACE_0412_FU300_20261204/REPORT_V11269.md"
+   "V11270_FU504_DONG_GPT_OSS_KHONG_RONG_20261204/REPORT_V11270.md"
   ],
   "ngu_canh": [
-   "V11269_FU519_DONG_TRACE_0412_FU300_20261204/CONVERSATION_CONTEXT_V11269_20261204.md"
+   "V11270_FU504_DONG_GPT_OSS_KHONG_RONG_20261204/CONVERSATION_CONTEXT_V11270_20261204.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11270",
+   "ngay": "2026-12-04",
+   "chu_de": "FU504 DONG GPT OSS KHONG RONG",
+   "thu_muc": "V11270_FU504_DONG_GPT_OSS_KHONG_RONG_20261204",
+   "bao_cao": [
+    "V11270_FU504_DONG_GPT_OSS_KHONG_RONG_20261204/REPORT_V11270.md"
+   ],
+   "ngu_canh": [
+    "V11270_FU504_DONG_GPT_OSS_KHONG_RONG_20261204/CONVERSATION_CONTEXT_V11270_20261204.md"
+   ]
+  },
   {
    "version": "V11269",
    "ngay": "2026-12-04",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11256_KIEM_SONG_TOI_CHOI_CONG_LOI_THE_20261202/CONVERSATION_CONTEXT_V11256_20261202.md"
-   ]
-  },
-  {
-   "version": "V11255",
-   "ngay": "2026-12-02",
-   "chu_de": "FU512 V10900 26 PHEP SAU MAT",
-   "thu_muc": "V11255_FU512_V10900_26_PHEP_SAU_MAT_20261202",
-   "bao_cao": [
-    "V11255_FU512_V10900_26_PHEP_SAU_MAT_20261202/REPORT_V11255.md"
-   ],
-   "ngu_canh": [
-    "V11255_FU512_V10900_26_PHEP_SAU_MAT_20261202/CONVERSATION_CONTEXT_V11255_20261202.md"
    ]
   }
  ]

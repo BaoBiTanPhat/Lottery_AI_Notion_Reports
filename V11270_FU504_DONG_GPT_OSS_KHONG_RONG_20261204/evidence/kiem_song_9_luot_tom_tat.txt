@@ -1,0 +1,15 @@
+Tóm tắt 9 lượt `_v11221_kiem_song_doi_ai.py <miền> <ngày>` (chỉ đọc DB dịch vụ + journal) — dòng gpt-oss-120b của K1 + kết luận mỗi lượt.
+Tệp đầy đủ `kiem_song_<miền>_<ngày>.txt` (có dòng journal K4) chỉ ghi ở kho riêng.
+
+2026-12-02 MN · K1 gpt-oss-120b: 1 dòng · hợp lệ trước 15:45: 1 · auto_daily 05:16:01 ["93", "52"] · KIEM_SONG=DAT_K1_K4
+2026-12-02 MT · K1 gpt-oss-120b: 1 dòng · hợp lệ trước 16:58: 1 · ai_chain 16:35:40 ["59", "39"] · KIEM_SONG=DAT
+2026-12-02 MB · K1 gpt-oss-120b: 1 dòng · hợp lệ trước 17:58: 1 · ai_chain 17:32:07 ["39", "59"] · KIEM_SONG=DAT
+2026-12-03 MN · K1 gpt-oss-120b: 1 dòng · hợp lệ trước 15:45: 1 · auto_daily 05:15:57 ["07", "70"] · KIEM_SONG=DAT_K1_K4
+2026-12-03 MT · K1 gpt-oss-120b: 1 dòng · hợp lệ trước 16:58: 1 · ai_chain 16:36:41 ["72", "07"] · KIEM_SONG=DAT
+2026-12-03 MB · K1 gpt-oss-120b: 1 dòng · hợp lệ trước 17:58: 1 · ai_chain 17:30:58 ["57", "54"] · KIEM_SONG=DAT
+2026-12-04 MN · K1 gpt-oss-120b: 1 dòng · hợp lệ trước 15:45: 1 · auto_daily 05:15:39 ["54"] · KIEM_SONG=DAT_K1_K4
+2026-12-04 MT · K1 gpt-oss-120b: 1 dòng · hợp lệ trước 16:58: 1 · ai_chain 16:39:27 ["64"] · KIEM_SONG=DAT
+2026-12-04 MB · K1 gpt-oss-120b: 1 dòng · hợp lệ trước 17:58: 1 · ai_chain 17:31:43 ["57", "27"] · KIEM_SONG=DAT
+
+MN DAT_K1_K4: K5 (ảnh chụp sức khoẻ lượt 05:xx) không còn đọc được cho ngày đã qua — lượt sau ghi đè; không liên quan FU-504.
+KQ_9_LUOT=DAT · 9/9 lượt có số

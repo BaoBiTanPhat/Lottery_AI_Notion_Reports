@@ -1,0 +1,26 @@
+Đo lúc 2026-12-04 17:58:56 (giờ VN) — DB dịch vụ (chỉ đọc) · 2026-11-24 → 2026-12-04 · theo dõi từ 2026-12-02
+(1) dòng chẩn đoán rỗng của gpt-oss-120b trong predictions: 4
+    #36987 2026-11-25 MN · ERROR · 1.382 s · run_source auto_daily · tạo 2026-11-25T05:16:13
+    #37009 2026-11-25 MT · ERROR · 1.514 s · run_source ai_chain · tạo 2026-11-25T16:37:16
+    #37030 2026-11-25 MB · ERROR · 1.265 s · run_source ai_chain · tạo 2026-11-25T17:32:02
+    #37536 2026-12-01 MT · EMPTY_PROVIDER_OUTPUT · 156.859 s · run_source ai_chain · tạo 2026-12-01T16:41:02
+(2) scheduler_logs EMPTY_PROVIDER_OUTPUT của gpt-oss-120b (giờ VN = log_time + 7): 3
+    2026-12-01 16:41:02 · MT · ngày 2026-12-01 · 🧾 [OFFICIAL_DIAGNOSTIC_ROW] MT gpt-oss-120b: persisted empty diagnostic row for non-timeout outcome=EMPTY_PROVIDER_OUTPUT
+    2026-12-01 16:41:03 · MT · ngày 2026-12-01 · [MODEL_CALL_END] model=gpt-oss-120b region=MT status=EMPTY_PROVIDER_OUTPUT duration=156.9s
+    2026-12-01 16:42:08 · None · ngày None · 🚨 FAILED MODELS MT: gpt-oss-120b(EMPTY_PROVIDER_OUTPUT)
+    model khác có dòng rỗng từ 2026-12-02: không
+(3) lượt gpt-oss-120b chính thức CÓ SỐ theo ngày (đội AI QD-087 từ 01/12; trước đó roster khác):
+    2026-11-24: MN 1 · MT 1 · MB 1
+    2026-11-26: MN 1 · MT 1 · MB 1
+    2026-11-27: MN 1 · MT 1 · MB 1
+    2026-11-28: MN 1 · MT 1 · MB 1
+    2026-11-29: MN 1 · MT 1 · MB 1
+    2026-11-30: MN 1 · MT 1 · MB 1
+    2026-12-01: MN 1 · MT 0 · MB 1
+    2026-12-02: MN 1 · MT 1 · MB 1
+    2026-12-03: MN 1 · MT 1 · MB 1
+    2026-12-04: MN 1 · MT 1 · MB 1
+ĐỐI CHỨNG DƯƠNG (25/11 ×3 miền · 01/12 MT): thấy 4/4 [('2026-11-25', 'MB'), ('2026-11-25', 'MN'), ('2026-11-25', 'MT'), ('2026-12-01', 'MT')] ⇒ ✓ phép dò thấy được
+THEO DÕI 2026-12-02 → 2026-12-04: 3 ngày · mỗi miền-ngày có lượt chính thức có số: ✓ · lượt rỗng: 0 
+
+KQ_FU504=KHONG_LAP_LAI
