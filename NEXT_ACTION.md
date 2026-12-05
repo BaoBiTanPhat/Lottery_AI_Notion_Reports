@@ -2,14 +2,13 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-05 08:04:19 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-05 08:16:48 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
 | `FU-520` | `DD1012` | Dừng job luật + bộ canh _v10648 sau 14b — ĐÃ CÀI (QD-095 A + C1); chờ  | **05/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-482` | `TK0612` | 17 đề xuất rút lại MỚI (N1–N17) — ĐỢT A → K XONG (RL-079 → RL-090 | **06/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-486` | `TD0312` | LSTM «đứng yên» — ngày đầu sau Câu D-3 top-10 đổi hẳn; ĐĂNG KÝ NGƯỠNG  | **06/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-454` | `KS0712-1` | Cổng tự kiểm `_v10800` hết đỏ (lượt 30/11 0 FAIL | **07/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
@@ -17,6 +16,7 @@
 | `FU-441` | `KS0912-2` | Hook Cursor chưa có ở Claude Code — ĐÃ NỐI 3 cổng commit (V11249); còn | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-508` | `BC0912-2` | Rút lại tuyên bố lợi thế lane AE / HYBRID tháng 6–11 (đo trong cửa sổ  | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-500` | `UI0912` | Trang Cài đặt — phần đã rõ ĐÃ CÀI (V11224); còn «6 ô trọng số» + stati | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-522` | `UI1012-2` | Hai chỗ mã còn chép số đã rút (RL-098 | **10/12** | `OWNER_DECISION_NEEDED` |
 | `FU-521` | `UI1012-1` | Giao diện luật đóng băng + nhãn «Manual Rules» (QD-095 khoản 3) — ảnh  | **10/12** | `OWNER_DECISION_NEEDED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
@@ -51,7 +51,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11276` — FU482 DOT K RUT LAI N9 KIEM KE (2026-12-05)
+**Báo cáo mới nhất:** `V11277` — FU482 DOT L RUT LAI N10 SPILLOVER DONG FU482 (2026-12-05)
 
 ---
 

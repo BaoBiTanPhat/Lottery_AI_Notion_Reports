@@ -1,0 +1,19 @@
+[
+ {
+  "id": "RL-101",
+  "ngay_rut": "2026-12-05",
+  "cho_goc": "kho riêng CHANGELOG.md § V20.3.37.94 («Câu 4 — Cross-region spillover CONFIRMED …») + bảng FU-164 (V11046) · docs/CROSS_REGION_LEAKAGE_DOCTRINE.md §1.2 bảng + §1.3 «Strongest single edge» · docs/CURRENT_TRUTH_SSOT.md bảng chỉ mục (dòng V94) · docs/FOLLOW_UP_TRACKER.md FU-167 · FU-165 · FU-164 (evidence) · docs/V96_MASTER_TRACKING_INDEX.md bảng · docs/archive/ACTIVE_ROADMAP_LAG1_ADAPTIVE_EXPLOIT_CLOSED_20260709.md · kho công khai V98_ABSOLUTE_RUNTIME_PUBLIC_NOTION_SYNC_20260509/ (REPORT ×2 · claim_verification_matrix · db_freshness_audit) · V11041 REPORT + CONTEXT · governance/ACTIVE_ROADMAP_LAG1_ADAPTIVE_EXPLOIT.md trong V66 / V67 / V74. docs/AUTOMATION_STATE.json (JSON) không gắn được; mã cũ `web/backend/_v98_command_center.py:177` giữ nguyên. Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md (mục N10)",
+  "nguyen_van_cau_sai": "«**Câu 4 — Cross-region spillover CONFIRMED**: 5 spillover events 2026-05-08; 30d aggregate MN→MT +13.70pp, MN→MB +12.78pp, MT→MB +6.32pp (all 🚨 ALERT vs random baseline). Cross-region next-day MN→MT 60d/90d +24.29/+21.61pp — edge mạnh nhất hệ thống.» · «→ Strongest single edge in entire system.» · «→ **MN→MT next-day là edge mạnh nhất, ổn định cả 30d/90d**» · «**C6** | Cross-region spillover strong shadow-only | **CONFIRMED SHADOW_ONLY + HIGH_IMPACT_ON_ACCURACY**»",
+  "dieu_dung": "Đo lại đúng định nghĩa (bạch thủ official trượt ở nguồn, dòng tạo trước hạn §55, nền từng ngày) trên DB dịch vụ: trong cửa sổ V94 (≤ 08/05) MN→MT n 21 · 52,4% vs nền 34,0% (+18,3, z +1,79); NGOÀI cửa sổ MN→MT n 119 · 32,8% vs nền 35,1% (−2,4, z −0,54) · MN(D)→MT(D+1) n 118 · 34,7% vs 34,9% (−0,2, z −0,04) · MN→MB n 119 · +1,3 (z +0,34) — «lợi thế» chỉ có trong cửa sổ chọn. V11212 T8 (số đã xổ MN ⇒ MT, 2.392 ngày) −0,41% [−1,81%; +0,99%].",
+  "phep_do_tai_lap": "docs/phien_20261205/fu482/n10_spillover.py (+ n10_spillover_out.txt · n10_spillover.json) — chạy trên DB dịch vụ, chỉ đọc",
+  "quyet_dinh_da_dua_tren_so_sai": "V94.1 (08/05) 3 bảng bóng spillover-aware + bộ theo dõi rò rỉ + tài liệu doctrine (chỉ bóng; job v94_safe_batch không đăng ký từ V11221 G4); FU-164 (huỷ) · FU-165 · FU-167 đề xuất đổi doctrine Anti-Trap (đóng, chưa thi hành); V98 C6. Không vào đường chính thức.",
+  "dau_hieu": [
+   "Cross-region spillover CONFIRMED",
+   "edge mạnh nhất hệ thống",
+   "MN→MT next-day là edge mạnh nhất",
+   "Strongest single edge in entire system",
+   "CONFIRMED SHADOW_ONLY + HIGH_IMPACT_ON_ACCURACY"
+  ],
+  "bao_cao": "V11277_* REPORT mục 3"
+ }
+]

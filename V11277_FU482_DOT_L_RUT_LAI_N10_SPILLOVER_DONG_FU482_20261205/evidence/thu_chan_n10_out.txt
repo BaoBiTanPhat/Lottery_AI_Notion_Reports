@@ -1,0 +1,13 @@
+FU-482 N10 — thử hai chiều cổng `_v11085` với dấu hiệu RL-101 (8 tệp công khai)
+[chiều 1] bản HEAD — CHƯA chèn: thoát 1
+    sổ rút lại : docs\SO_RUT_LAI.json · 101 mục (bản 2026-12-05 · V11277)
+    quét       : 8 tệp báo cáo mới
+    ✗ 0_V98_REPORT.md:49 — trích «CONFIRMED SHADOW_ONLY + HIGH_IMPACT_ON_ACCURACY» (RL-101) KHÔNG kèm nhãn rút lại
+    ✗ 5_ACTIVE_ROADMAP_LAG1_ADAPTIVE_EXPLOIT.md:49 — trích «MN→MT next-day là edge mạnh nhất» (RL-101) KHÔNG kèm nhãn rút lại
+    ✗ 6_ACTIVE_ROADMAP_LAG1_ADAPTIVE_EXPLOIT.md:49 — trích «MN→MT next-day là edge mạnh nhất» (RL-101) KHÔNG kèm nhãn rút lại
+    ✗ 7_ACTIVE_ROADMAP_LAG1_ADAPTIVE_EXPLOIT.md:49 — trích «MN→MT next-day là edge mạnh nhất» (RL-101) KHÔNG kèm nhãn rút lại
+    ✗ [cổng] PRJ_RETRACTION_SILENT — 4 chỗ trích lại kết luận đã rút
+[chiều 2] bản ĐÃ chèn: thoát 0
+    quét       : 8 tệp báo cáo mới
+    ✓ [cổng] PRJ_RETRACTION=SACH — không chỗ nào trích lại kết luận đã rút
+THU_CHAN_N10=DAT · chiều 1 chặn 4 chỗ RL-101 (thoát 1) · chiều 2 thoát 0

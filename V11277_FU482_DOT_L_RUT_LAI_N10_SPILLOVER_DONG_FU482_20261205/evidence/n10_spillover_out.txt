@@ -1,0 +1,16 @@
+FU-482 N10 — spillover V94 đo lại trên DB dịch vụ (chỉ đọc) · đo lúc 2026-12-05T08:10:14+07:00 · bạch thủ official 745 miền-ngày (2026-03-30 → 2026-12-05) · bỏ: tạo/sửa sau hạn §55 96 · rỗng 0
+  mốc cửa sổ V94: TRONG ≤ 2026-05-08 (V94 đo 30/60/90 ngày tới 08/05) · NGOÀI ≥ 2026-05-09
+
+  MN→MT cùng ngày          [TRƯỢT ở nguồn] TRONG n 21 · 52.4% vs nền 34.0% · chênh +18.3 điểm · z +1.79 | NGOAI n 119 · 32.8% vs nền 35.1% · chênh -2.4 điểm · z -0.54 | GOP n 140 · 35.7% vs nền 35.0% · chênh +0.7 điểm · z +0.19
+  MN→MT cùng ngày          [đối chứng: TRÚNG ở nguồn] TRONG n 19 · 26.3% vs nền 35.9% · chênh -9.6 điểm · z -0.88 | NGOAI n 91 · 31.9% vs nền 35.5% · chênh -3.7 điểm · z -0.74 | GOP n 110 · 30.9% vs nền 35.6% · chênh -4.7 điểm · z -1.03
+
+  MN→MB cùng ngày          [TRƯỢT ở nguồn] TRONG n 21 · 38.1% vs nền 23.8% · chênh +14.3 điểm · z +1.54 | NGOAI n 119 · 25.2% vs nền 23.9% · chênh +1.3 điểm · z +0.34 | GOP n 140 · 27.1% vs nền 23.9% · chênh +3.3 điểm · z +0.9
+  MN→MB cùng ngày          [đối chứng: TRÚNG ở nguồn] TRONG n 19 · 31.6% vs nền 23.5% · chênh +8.1 điểm · z +0.83 | NGOAI n 91 · 23.1% vs nền 23.6% · chênh -0.5 điểm · z -0.11 | GOP n 110 · 24.5% vs nền 23.6% · chênh +1.0 điểm · z +0.24
+
+  MT→MB cùng ngày          [TRƯỢT ở nguồn] TRONG n 20 · 20.0% vs nền 23.7% · chênh -3.7 điểm · z -0.39 | NGOAI n 143 · 26.6% vs nền 23.7% · chênh +2.9 điểm · z +0.81 | GOP n 163 · 25.8% vs nền 23.7% · chênh +2.1 điểm · z +0.62
+  MT→MB cùng ngày          [đối chứng: TRÚNG ở nguồn] TRONG n 17 · 35.3% vs nền 23.6% · chênh +11.7 điểm · z +1.14 | NGOAI n 67 · 31.3% vs nền 23.9% · chênh +7.4 điểm · z +1.43 | GOP n 84 · 32.1% vs nền 23.8% · chênh +8.3 điểm · z +1.79
+
+  MN(D)→MT(D+1) hôm sau    [TRƯỢT ở nguồn] TRONG n 21 · 52.4% vs nền 38.4% · chênh +14.0 điểm · z +1.33 | NGOAI n 118 · 34.7% vs nền 34.9% · chênh -0.2 điểm · z -0.04 | GOP n 139 · 37.4% vs nền 35.4% · chênh +2.0 điểm · z +0.49
+  MN(D)→MT(D+1) hôm sau    [đối chứng: TRÚNG ở nguồn] TRONG n 19 · 26.3% vs nền 31.7% · chênh -5.4 điểm · z -0.51 | NGOAI n 91 · 38.5% vs nền 35.7% · chênh +2.7 điểm · z +0.55 | GOP n 110 · 36.4% vs nền 35.0% · chênh +1.3 điểm · z +0.3
+
+KQ_N10: NGOÀI cửa sổ V94 — MN→MT cùng ngày (BT trượt) n 119 · 32.8% vs nền 35.1% · -2.4 điểm · z -0.54 | MN(D)→MT(D+1) n 118 · 34.7% vs nền 34.9% · -0.2 điểm · z -0.04

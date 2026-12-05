@@ -1,0 +1,225 @@
+{
+ "do_luc": "2026-12-05T08:10:14+07:00",
+ "bo": {
+  "muon": 96,
+  "rong": 0
+ },
+ "ket_qua": {
+  "MN→MT cùng ngày|TRƯỢT ở nguồn|TRONG": {
+   "n": 21,
+   "trung": 11,
+   "ky_vong": 7.15,
+   "ti_le": 52.4,
+   "nen": 34.0,
+   "chenh": 18.3,
+   "z": 1.79
+  },
+  "MN→MT cùng ngày|TRƯỢT ở nguồn|NGOAI": {
+   "n": 119,
+   "trung": 39,
+   "ky_vong": 41.81,
+   "ti_le": 32.8,
+   "nen": 35.1,
+   "chenh": -2.4,
+   "z": -0.54
+  },
+  "MN→MT cùng ngày|TRƯỢT ở nguồn|GOP": {
+   "n": 140,
+   "trung": 50,
+   "ky_vong": 48.96,
+   "ti_le": 35.7,
+   "nen": 35.0,
+   "chenh": 0.7,
+   "z": 0.19
+  },
+  "MN→MT cùng ngày|đối chứng: TRÚNG ở nguồn|TRONG": {
+   "n": 19,
+   "trung": 5,
+   "ky_vong": 6.82,
+   "ti_le": 26.3,
+   "nen": 35.9,
+   "chenh": -9.6,
+   "z": -0.88
+  },
+  "MN→MT cùng ngày|đối chứng: TRÚNG ở nguồn|NGOAI": {
+   "n": 91,
+   "trung": 29,
+   "ky_vong": 32.33,
+   "ti_le": 31.9,
+   "nen": 35.5,
+   "chenh": -3.7,
+   "z": -0.74
+  },
+  "MN→MT cùng ngày|đối chứng: TRÚNG ở nguồn|GOP": {
+   "n": 110,
+   "trung": 34,
+   "ky_vong": 39.15,
+   "ti_le": 30.9,
+   "nen": 35.6,
+   "chenh": -4.7,
+   "z": -1.03
+  },
+  "MN→MB cùng ngày|TRƯỢT ở nguồn|TRONG": {
+   "n": 21,
+   "trung": 8,
+   "ky_vong": 5.0,
+   "ti_le": 38.1,
+   "nen": 23.8,
+   "chenh": 14.3,
+   "z": 1.54
+  },
+  "MN→MB cùng ngày|TRƯỢT ở nguồn|NGOAI": {
+   "n": 119,
+   "trung": 30,
+   "ky_vong": 28.44,
+   "ti_le": 25.2,
+   "nen": 23.9,
+   "chenh": 1.3,
+   "z": 0.34
+  },
+  "MN→MB cùng ngày|TRƯỢT ở nguồn|GOP": {
+   "n": 140,
+   "trung": 38,
+   "ky_vong": 33.44,
+   "ti_le": 27.1,
+   "nen": 23.9,
+   "chenh": 3.3,
+   "z": 0.9
+  },
+  "MN→MB cùng ngày|đối chứng: TRÚNG ở nguồn|TRONG": {
+   "n": 19,
+   "trung": 6,
+   "ky_vong": 4.46,
+   "ti_le": 31.6,
+   "nen": 23.5,
+   "chenh": 8.1,
+   "z": 0.83
+  },
+  "MN→MB cùng ngày|đối chứng: TRÚNG ở nguồn|NGOAI": {
+   "n": 91,
+   "trung": 21,
+   "ky_vong": 21.46,
+   "ti_le": 23.1,
+   "nen": 23.6,
+   "chenh": -0.5,
+   "z": -0.11
+  },
+  "MN→MB cùng ngày|đối chứng: TRÚNG ở nguồn|GOP": {
+   "n": 110,
+   "trung": 27,
+   "ky_vong": 25.92,
+   "ti_le": 24.5,
+   "nen": 23.6,
+   "chenh": 1.0,
+   "z": 0.24
+  },
+  "MT→MB cùng ngày|TRƯỢT ở nguồn|TRONG": {
+   "n": 20,
+   "trung": 4,
+   "ky_vong": 4.74,
+   "ti_le": 20.0,
+   "nen": 23.7,
+   "chenh": -3.7,
+   "z": -0.39
+  },
+  "MT→MB cùng ngày|TRƯỢT ở nguồn|NGOAI": {
+   "n": 143,
+   "trung": 38,
+   "ky_vong": 33.89,
+   "ti_le": 26.6,
+   "nen": 23.7,
+   "chenh": 2.9,
+   "z": 0.81
+  },
+  "MT→MB cùng ngày|TRƯỢT ở nguồn|GOP": {
+   "n": 163,
+   "trung": 42,
+   "ky_vong": 38.63,
+   "ti_le": 25.8,
+   "nen": 23.7,
+   "chenh": 2.1,
+   "z": 0.62
+  },
+  "MT→MB cùng ngày|đối chứng: TRÚNG ở nguồn|TRONG": {
+   "n": 17,
+   "trung": 6,
+   "ky_vong": 4.01,
+   "ti_le": 35.3,
+   "nen": 23.6,
+   "chenh": 11.7,
+   "z": 1.14
+  },
+  "MT→MB cùng ngày|đối chứng: TRÚNG ở nguồn|NGOAI": {
+   "n": 67,
+   "trung": 21,
+   "ky_vong": 16.01,
+   "ti_le": 31.3,
+   "nen": 23.9,
+   "chenh": 7.4,
+   "z": 1.43
+  },
+  "MT→MB cùng ngày|đối chứng: TRÚNG ở nguồn|GOP": {
+   "n": 84,
+   "trung": 27,
+   "ky_vong": 20.02,
+   "ti_le": 32.1,
+   "nen": 23.8,
+   "chenh": 8.3,
+   "z": 1.79
+  },
+  "MN(D)→MT(D+1) hôm sau|TRƯỢT ở nguồn|TRONG": {
+   "n": 21,
+   "trung": 11,
+   "ky_vong": 8.06,
+   "ti_le": 52.4,
+   "nen": 38.4,
+   "chenh": 14.0,
+   "z": 1.33
+  },
+  "MN(D)→MT(D+1) hôm sau|TRƯỢT ở nguồn|NGOAI": {
+   "n": 118,
+   "trung": 41,
+   "ky_vong": 41.21,
+   "ti_le": 34.7,
+   "nen": 34.9,
+   "chenh": -0.2,
+   "z": -0.04
+  },
+  "MN(D)→MT(D+1) hôm sau|TRƯỢT ở nguồn|GOP": {
+   "n": 139,
+   "trung": 52,
+   "ky_vong": 49.27,
+   "ti_le": 37.4,
+   "nen": 35.4,
+   "chenh": 2.0,
+   "z": 0.49
+  },
+  "MN(D)→MT(D+1) hôm sau|đối chứng: TRÚNG ở nguồn|TRONG": {
+   "n": 19,
+   "trung": 5,
+   "ky_vong": 6.03,
+   "ti_le": 26.3,
+   "nen": 31.7,
+   "chenh": -5.4,
+   "z": -0.51
+  },
+  "MN(D)→MT(D+1) hôm sau|đối chứng: TRÚNG ở nguồn|NGOAI": {
+   "n": 91,
+   "trung": 35,
+   "ky_vong": 32.5,
+   "ti_le": 38.5,
+   "nen": 35.7,
+   "chenh": 2.7,
+   "z": 0.55
+  },
+  "MN(D)→MT(D+1) hôm sau|đối chứng: TRÚNG ở nguồn|GOP": {
+   "n": 110,
+   "trung": 40,
+   "ky_vong": 38.53,
+   "ti_le": 36.4,
+   "nen": 35.0,
+   "chenh": 1.3,
+   "z": 0.3
+  }
+ }
+}
