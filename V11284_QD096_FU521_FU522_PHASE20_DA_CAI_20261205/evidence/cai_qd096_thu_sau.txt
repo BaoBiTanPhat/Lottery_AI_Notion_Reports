@@ -1,0 +1,34 @@
+[0] giờ VN 10:43 · 8 tệp · chế độ thu_sau
+    local web/backend/_v20261205_kiem_qd096.py ⇒ thoát 0 · ✓ KIEM_QD096=DAT
+    local web/backend/_v20261205_kiem_qd096.py --thu-chan ⇒ thoát 0 · ✓ THU_CHAN_QD096=DAT
+    local web/backend/_v20261204_kiem_qd095.py ⇒ thoát 0 · ✓ KIEM_QD095=DAT
+    local web/backend/_v20261204_kiem_qd095.py --thu-chan ⇒ thoát 0 · ✓ THU_CHAN_QD095=DAT
+    local web/backend/_v20261203_kiem_dot_toi.py ⇒ thoát 0 · ✓ DOT_TOI_20261203=DAT
+    local web/backend/_v20261203_kiem_dot_toi.py --thu-chan ⇒ thoát 0 · ✓ THU_CHAN_DOT_TOI_20261203=DAT
+    web/backend/gpt_analyzer.py                  máy chủ ac20c062caa25845 · gốc ac20c062caa25845 · mới ff0db2020a70cb0c ✓
+    web/backend/combo_super.py                   máy chủ 48340cb4120e346a · gốc 48340cb4120e346a · mới b1145f6a9bd05f7c ✓
+    web/backend/_v98_command_center.py           máy chủ 57fd9fad1221047f · gốc 57fd9fad1221047f · mới b98201826509f454 ✓
+    web/backend/main.py                          máy chủ 6ae084efc2b9aefa · gốc 6ae084efc2b9aefa · mới 849ae5250dea308a ✓
+    web/frontend/settings.js                     máy chủ b0ea019e9aceb976 · gốc b0ea019e9aceb976 · mới 610552bfd1172c62 ✓
+    web/frontend/settings.html                   máy chủ 09895b458ce43bc6 · gốc 09895b458ce43bc6 · mới ae95b543884da255 ✓
+    web/frontend/monitoring.html                 máy chủ f07682063d66cca9 · gốc f07682063d66cca9 · mới 0bb71d13d4ea2f69 ✓
+    web/backend/_v20261205_kiem_qd096.py         máy chủ MISSING · gốc MISSING · mới 98214799325e5b62 ✓
+    PID dịch vụ 2536965 · khởi động Fri 2026-12-04 21:44:26 +07
+    ✓ bước 0 đạt
+[thử] các phép bước 3 trên mã ĐANG CHẠY (chưa cài) — mong thấy BẢN CŨ ở mọi phép đọc bản
+    máy chủ phép QD-096 ⇒ thoát 1 · mong «KIEM_QD096=TRUOT K1,K2,K3,K4,K5,K6» True
+        ✗ K1  get_pattern_rules sau cổng `_rm_p20 != 'off' and _ra_p20 == 'all'`: [False] · đọc cờ + dự phòng ('off','all'): False
+        ✗ K2  gán trang_thai_luat 0 lần · TAT/BAT theo _tat_luat False · _tat_luat = `_rm == 'off' or _ra not in ('all', 'combo_super')` False
+        ✗ K3  thiếu / trùng: ['hàm _veOLuat', 'ô Trọng số nguồn đọc trường', 'khung Lý giải đọc trường', 'dòng Luật: TẮT', 'lớp o-luat-tat', 'id ô', 'id nhãn', 'id gợi ý', 'CSS .o-luat-tat', 'phiên bản settings.js']
+        ✗ K4  0/6 huy hiệu khớp DB · lỗi ['sectionRules: 0 huy hiệu bảng «mined_rule_effectiveness:date,mined_rules:mined_at»', 'sectionShadowEmit: 0 huy hiệu bảng «mined_rule_effectiveness:date»', 'sectionRuleOffset: 0 huy hiệu
+        ✗ K5  dòng CROSS_REGION_LEAKAGE «đã rút» False · còn «13.70pp» ['CROSS_REGION_LEAKAGE'] · vẽ nền xám False
+        ✗ K6  MT warn = nhãn rút lại False · còn «cỗ máy lời» ['MT']
+    máy chủ _v20261204_kiem_qd095.py ⇒ thoát 0 · True
+    máy chủ _v20261203_kiem_dot_toi.py ⇒ thoát 0 · True
+    build_payload V98 (hàm route gọi) ⇒ CROSS_REGION_LEAKAGE mức 'P0' · còn «13.70pp» ['CROSS_REGION_LEAKAGE'] · đúng bản cũ True
+    phục vụ /settings.js?v=20261205-qd096 ⇒ 200 · sha b0ea019e9aceb976 · mong bản cũ b0ea019e9aceb976 True
+    phục vụ /settings ⇒ 200 · sha 09895b458ce43bc6 · mong bản cũ 09895b458ce43bc6 True
+    huy hiệu /monitoring (G4 + QD-096) khớp ngày DB máy chủ ⇒ ['32 nhãn · lệch 0'] · True
+    _v10647: 14 phép · không OK: không · QD-027 ĐẠT
+    {'kiem_qd096': True, '_v20261204_kiem_qd095.py': True, '_v20261203_kiem_dot_toi.py': True, 'v98_route': True, 'phuc_vu /settings.js?v=20261205-qd096': True, 'phuc_vu /settings': True, 'huy_hieu_ngay_vps': True, 'v10647': True, 'qd027': True}
+THU_SAU_QD096=DAT

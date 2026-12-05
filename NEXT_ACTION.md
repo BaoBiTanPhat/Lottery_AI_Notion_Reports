@@ -2,20 +2,19 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-05 20:35:29 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-05 21:53:56 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
+| `FU-521` | `UI1012-1` | Giao diện luật đóng băng + nhãn «Luật: TẮT» (QD-095 khoản 3) — ĐÃ CÀI  | **06/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-454` | `KS0712-1` | Cổng tự kiểm `_v10800` hết đỏ (lượt 30/11 0 FAIL | **07/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
 | `FU-525` | `TK0812` | Ma trận đủ ngữ cảnh prompt AI chính thức theo yêu cầu A-10 + bản đồ đầ | **08/12** | `READY_TO_BUILD_MEASUREMENT_ONLY` |
 | `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-441` | `KS0912-2` | Hook Cursor chưa có ở Claude Code — ĐÃ NỐI 3 cổng commit (V11249); còn | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-500` | `UI0912` | Trang Cài đặt — phần đã rõ ĐÃ CÀI (V11224); còn «6 ô trọng số» + stati | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-522` | `UI1012-2` | Hai chỗ mã còn chép số đã rút (RL-098 | **10/12** | `OWNER_DECISION_NEEDED` |
-| `FU-521` | `UI1012-1` | Giao diện luật đóng băng + nhãn «Manual Rules» (QD-095 khoản 3) — ảnh  | **10/12** | `OWNER_DECISION_NEEDED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-524` | `QD1312-4` | Combo-super còn 3 lớp đổi điểm trước khi chọn số (trọng số học | **13/12** | `OWNER_DECISION_NEEDED` |
@@ -51,7 +50,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11283` — FU520 DONG KIEM SONG QD095 (2026-12-05)
+**Báo cáo mới nhất:** `V11284` — QD096 FU521 FU522 PHASE20 DA CAI (2026-12-05)
 
 ---
 

@@ -1,0 +1,18 @@
+DB: {'luat_bat_id': 24, 'luat_bat_ten': 'T6 MN ←MN ĐB+G8 #9ZPV', 'so_luat_bat_db_luat': 1, 'so_luat_bat_db_sach': 0}
+1_A_mac_dinh     lane=None/all · mạng thử 0 · chụp 3 · tệp 6 · có khối LEGACY 0 · [Phase 20] thuần 3 · TẮT 0 · Injected 0 · lỗi 0
+2_B_mac_dinh     lane=None/all · mạng thử 0 · chụp 3 · tệp 6 · có khối LEGACY 0 · [Phase 20] thuần 3 · TẮT 0 · Injected 0 · lỗi 0
+3_A_off          lane=off/off · mạng thử 0 · chụp 3 · tệp 6 · có khối LEGACY 0 · [Phase 20] thuần 0 · TẮT 0 · Injected 0 · lỗi 0
+4_B_off          lane=off/off · mạng thử 0 · chụp 3 · tệp 6 · có khối LEGACY 0 · [Phase 20] thuần 0 · TẮT 3 · Injected 0 · lỗi 0
+5_A_off_luat     lane=off/off · mạng thử 0 · chụp 3 · tệp 6 · có khối LEGACY 1 · [Phase 20] thuần 0 · TẮT 0 · Injected 1 · lỗi 0
+6_B_off_luat     lane=off/off · mạng thử 0 · chụp 3 · tệp 6 · có khối LEGACY 0 · [Phase 20] thuần 0 · TẮT 3 · Injected 0 · lỗi 0
+7_Bsoft_off_luat lane=off/off · mạng thử 0 · chụp 3 · tệp 6 · có khối LEGACY 1 · [Phase 20] thuần 0 · TẮT 0 · Injected 1 · lỗi 0
+✓ P1 mặc định A≡B (6 tệp)
+✓ P2 lane off A≡B (6 tệp)
+✓ P3 mã cũ + 1 luật bật ⇒ 1 dump MN có khối LEGACY · Injected 1
+✓ P4 mã mới + 1 luật bật ⇒ 0 dump có khối · nhật ký TẮT 3 · 0 cảnh báo
+✓ P5 mã mới + cờ soft + 1 luật bật ⇒ 1 dump MN có khối · Injected 1 · 0 cảnh báo
+✓ P6 mặc định: Phase 20 bỏ qua cả 3 lượt (thuần ngữ cảnh) ở A và B
+✓ P7 0 lần thử mạng · 3 lần chụp mỗi lượt (≥ 3 — đủ 3 miền)
+✓ P8 luật bật + cổng đóng ⇒ prompt Y HỆT không bật luật: B·luat ≡ B·sach
+✓ P9 lượt 3 (A·off) ≡ lượt 6 (B·off·luat): cổng đóng = mã cũ khi 0 luật bật
+THU_PHASE20_QD096=DAT

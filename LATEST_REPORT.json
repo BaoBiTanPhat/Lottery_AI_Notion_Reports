@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-05 20:35:29",
- "tong_thu_muc": 558,
- "latest_version": "V11283",
+ "_sinh_luc_vn": "2026-12-05 21:53:56",
+ "tong_thu_muc": 559,
+ "latest_version": "V11284",
  "latest": {
-  "version": "V11283",
+  "version": "V11284",
   "ngay": "2026-12-05",
-  "chu_de": "FU520 DONG KIEM SONG QD095",
-  "thu_muc": "V11283_FU520_DONG_KIEM_SONG_QD095_20261205",
+  "chu_de": "QD096 FU521 FU522 PHASE20 DA CAI",
+  "thu_muc": "V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205",
   "bao_cao": [
-   "V11283_FU520_DONG_KIEM_SONG_QD095_20261205/REPORT_V11283.md"
+   "V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/REPORT_V11284.md"
   ],
   "ngu_canh": [
-   "V11283_FU520_DONG_KIEM_SONG_QD095_20261205/CONVERSATION_CONTEXT_V11283_20261205.md"
+   "V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/CONVERSATION_CONTEXT_V11284_20261205.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11284",
+   "ngay": "2026-12-05",
+   "chu_de": "QD096 FU521 FU522 PHASE20 DA CAI",
+   "thu_muc": "V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205",
+   "bao_cao": [
+    "V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/REPORT_V11284.md"
+   ],
+   "ngu_canh": [
+    "V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/CONVERSATION_CONTEXT_V11284_20261205.md"
+   ]
+  },
   {
    "version": "V11283",
    "ngay": "2026-12-05",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11270_FU504_DONG_GPT_OSS_KHONG_RONG_20261204/CONVERSATION_CONTEXT_V11270_20261204.md"
-   ]
-  },
-  {
-   "version": "V11269",
-   "ngay": "2026-12-04",
-   "chu_de": "FU519 DONG TRACE 0412 FU300",
-   "thu_muc": "V11269_FU519_DONG_TRACE_0412_FU300_20261204",
-   "bao_cao": [
-    "V11269_FU519_DONG_TRACE_0412_FU300_20261204/REPORT_V11269.md"
-   ],
-   "ngu_canh": [
-    "V11269_FU519_DONG_TRACE_0412_FU300_20261204/CONVERSATION_CONTEXT_V11269_20261204.md"
    ]
   }
  ]

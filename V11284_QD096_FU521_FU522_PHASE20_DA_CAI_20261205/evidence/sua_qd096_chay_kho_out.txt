@@ -1,0 +1,42 @@
+NGÀY bảng luật trên DB máy chủ: {'mined_rule_effectiveness:date': '2026-12-04', 'mined_rules:mined_at': '2026-11-30', 'shadow_rule_d1_comparison:date': '2026-12-01'} ⇒ ✓ trùng giá trị đo 05/12 (bảng đóng băng)
+C22 monitoring.html «setInterval(»: 2 → 2 ✓
+C22 monitoring.html «async function load»: 76 → 76 ✓
+MÃ CŨ  · phép QD-096 ⇒ thoát 1 · ✓ TRƯỢT cả 6 (đối chứng âm)
+    ✗ K1  get_pattern_rules sau cổng `_rm_p20 != 'off' and _ra_p20 == 'all'`: [False] · đọc cờ + dự phòng ('off','all'): False
+    ✗ K2  gán trang_thai_luat 0 lần · TAT/BAT theo _tat_luat False · _tat_luat = `_rm == 'off' or _ra not in ('all', 'combo_super')` False
+    ✗ K3  thiếu / trùng: ['hàm _veOLuat', 'ô Trọng số nguồn đọc trường', 'khung Lý giải đọc trường', 'dòng Luật: TẮT', 'lớp o-luat-tat', 'id ô', 'id nhãn', 'id gợi ý', 'CSS .o-luat-tat', 'phiên bản settings.js']
+    ✗ K4  0/6 huy hiệu khớp DB · lỗi ['sectionRules: 0 huy hiệu bảng «mined_rule_effectiveness:date,mined_rules:mined_at»', 'sectionShadowEmit: 0 huy hiệu bảng «mined_rule_effectiveness:date»', 'sectionRuleOffset: 0 huy hiệu
+    ✗ K5  dòng CROSS_REGION_LEAKAGE «đã rút» False · còn «13.70pp» ['CROSS_REGION_LEAKAGE'] · vẽ nền xám False
+    ✗ K6  MT warn = nhãn rút lại False · còn «cỗ máy lời» ['MT']
+MÃ MỚI · phép QD-096 ⇒ thoát 0 · ✓ ĐẠT
+    ✓ K1  get_pattern_rules sau cổng `_rm_p20 != 'off' and _ra_p20 == 'all'`: [True] · đọc cờ + dự phòng ('off','all'): True
+    ✓ K2  gán trang_thai_luat 1 lần · TAT/BAT theo _tat_luat True · _tat_luat = `_rm == 'off' or _ra not in ('all', 'combo_super')` True
+    ✓ K3  thiếu / trùng: không
+    ✓ K4  6/6 huy hiệu khớp DB · lỗi không
+    ✓ K5  dòng CROSS_REGION_LEAKAGE «đã rút» True · còn «13.70pp» không · vẽ nền xám True
+    ✓ K6  MT warn = nhãn rút lại True · còn «cỗ máy lời» không
+MÃ MỚI · thử chặn QD-096 ⇒ thoát 0 · 10/10 · ✓
+    ✓ nguyên trạng ⇒ ĐẠT
+    ✓ ca K1 · gpt_analyzer.py ⇒ K1 TRƯỢT · phép khác trượt không · get_pattern_rules sau cổng `_rm_p20 != 'off' and _ra_p20 == 'all'`: [False] · đọc cờ + dự phòng ('off','all'): True
+    ✓ ca K1 · gpt_analyzer.py ⇒ K1 TRƯỢT · phép khác trượt không · get_pattern_rules sau cổng `_rm_p20 != 'off' and _ra_p20 == 'all'`: [True] · đọc cờ + dự phòng ('off','all'): False
+    ✓ ca K2 · combo_super.py ⇒ K2 TRƯỢT · phép khác trượt không · gán trang_thai_luat 0 lần · TAT/BAT theo _tat_luat False · _tat_luat = `_rm == 'off' or _ra not in ('all', 'combo_super')` True
+    ✓ ca K3 · ../frontend/settings.js ⇒ K3 TRƯỢT · phép khác trượt không · thiếu / trùng: ['ô Trọng số nguồn đọc trường']
+    ✓ ca K3 · ../frontend/settings.html ⇒ K3 TRƯỢT · phép khác trượt không · thiếu / trùng: ['phiên bản settings.js']
+    ✓ ca K4 · ../frontend/monitoring.html ⇒ K4 TRƯỢT · phép khác trượt không · 5/6 huy hiệu khớp DB · lỗi ['sectionShadowEmit: 0 huy hiệu bảng «mined_rule_effectiveness:date»']
+    ✓ ca K4 · ../frontend/monitoring.html ⇒ K4 TRƯỢT · phép khác trượt không · 5/6 huy hiệu khớp DB · lỗi ['sectionRules: nhãn 2026-12-03 · DB 2026-12-04']
+    ✓ ca K5 · _v98_command_center.py ⇒ K5 TRƯỢT · phép khác trượt không · dòng CROSS_REGION_LEAKAGE «đã rút» False · còn «13.70pp» không · vẽ nền xám True
+    ✓ ca K6 · main.py ⇒ K6 TRƯỢT · phép khác trượt không · MT warn = nhãn rút lại False · còn «cỗ máy lời» ['MT']
+MÃ MỚI · _v20261204_kiem_qd095.py ⇒ thoát 0 · True ·  ✓
+MÃ MỚI · _v20261204_kiem_qd095.py --thu-chan ⇒ thoát 0 · True · 7/7 ✓
+MÃ MỚI · _v20261203_kiem_dot_toi.py --thu-muc <tạm> ⇒ thoát 0 · True ·  ✓
+MÃ MỚI · _v20261203_kiem_dot_toi.py --thu-chan --thu-muc <tạm> ⇒ thoát 0 · True · 11/11 ✓
+MÃ MỚI · _v11001_kiem_prompt.py ⇒ thoát 0 · True ·  ✓
+SỔ · QD-096 có, kiem_code rỗng ⇒ ✓
+    web/backend/gpt_analyzer.py          ac20c062caa25845 → ff0db2020a70cb0c · CRLF False
+    web/backend/combo_super.py           48340cb4120e346a → b1145f6a9bd05f7c · CRLF False
+    web/backend/_v98_command_center.py   57fd9fad1221047f → b98201826509f454 · CRLF True
+    web/backend/main.py                  6ae084efc2b9aefa → 849ae5250dea308a · CRLF False
+    web/frontend/settings.js             b0ea019e9aceb976 → 610552bfd1172c62 · CRLF False
+    web/frontend/settings.html           09895b458ce43bc6 → ae95b543884da255 · CRLF True
+    web/frontend/monitoring.html         f07682063d66cca9 → 0bb71d13d4ea2f69 · CRLF False
+CHAY_KHO_QD096=DAT — thêm --ghi để ghi bản làm việc (ngay trước khung cài)

@@ -1,0 +1,204 @@
+{
+ "ngay": "2026-12-04",
+ "db": {
+  "luat_bat_id": 24,
+  "luat_bat_ten": "T6 MN ←MN ĐB+G8 #9ZPV",
+  "so_luat_bat_db_luat": 1,
+  "so_luat_bat_db_sach": 0
+ },
+ "luot": {
+  "1_A_mac_dinh": {
+   "lane_env": null,
+   "lane_ma": "all",
+   "mang_thu": 0,
+   "chup": 3,
+   "co_khoi": [],
+   "p20_tat": 0,
+   "p20_inj": 0,
+   "p20_thuan": 3,
+   "p20_loi": 0,
+   "loi_tra_ve": [
+    "Anthropic package not installed. Run: pip install anthropic",
+    "DUMP_FU519_STOP — không gọi provider",
+    "Google GenAI package not installed. Run: pip install google-"
+   ],
+   "so_tep": 6
+  },
+  "2_B_mac_dinh": {
+   "lane_env": null,
+   "lane_ma": "all",
+   "mang_thu": 0,
+   "chup": 3,
+   "co_khoi": [],
+   "p20_tat": 0,
+   "p20_inj": 0,
+   "p20_thuan": 3,
+   "p20_loi": 0,
+   "loi_tra_ve": [
+    "Anthropic package not installed. Run: pip install anthropic",
+    "DUMP_FU519_STOP — không gọi provider",
+    "Google GenAI package not installed. Run: pip install google-"
+   ],
+   "so_tep": 6
+  },
+  "3_A_off": {
+   "lane_env": "off",
+   "lane_ma": "off",
+   "mang_thu": 0,
+   "chup": 3,
+   "co_khoi": [],
+   "p20_tat": 0,
+   "p20_inj": 0,
+   "p20_thuan": 0,
+   "p20_loi": 0,
+   "loi_tra_ve": [
+    "Anthropic package not installed. Run: pip install anthropic",
+    "DUMP_FU519_STOP — không gọi provider",
+    "Google GenAI package not installed. Run: pip install google-"
+   ],
+   "so_tep": 6
+  },
+  "4_B_off": {
+   "lane_env": "off",
+   "lane_ma": "off",
+   "mang_thu": 0,
+   "chup": 3,
+   "co_khoi": [],
+   "p20_tat": 3,
+   "p20_inj": 0,
+   "p20_thuan": 0,
+   "p20_loi": 0,
+   "loi_tra_ve": [
+    "Anthropic package not installed. Run: pip install anthropic",
+    "DUMP_FU519_STOP — không gọi provider",
+    "Google GenAI package not installed. Run: pip install google-"
+   ],
+   "so_tep": 6
+  },
+  "5_A_off_luat": {
+   "lane_env": "off",
+   "lane_ma": "off",
+   "mang_thu": 0,
+   "chup": 3,
+   "co_khoi": [
+    "MN_gpt-oss-120b_user.txt"
+   ],
+   "p20_tat": 0,
+   "p20_inj": 1,
+   "p20_thuan": 0,
+   "p20_loi": 0,
+   "loi_tra_ve": [
+    "Anthropic package not installed. Run: pip install anthropic",
+    "DUMP_FU519_STOP — không gọi provider",
+    "Google GenAI package not installed. Run: pip install google-"
+   ],
+   "so_tep": 6
+  },
+  "6_B_off_luat": {
+   "lane_env": "off",
+   "lane_ma": "off",
+   "mang_thu": 0,
+   "chup": 3,
+   "co_khoi": [],
+   "p20_tat": 3,
+   "p20_inj": 0,
+   "p20_thuan": 0,
+   "p20_loi": 0,
+   "loi_tra_ve": [
+    "Anthropic package not installed. Run: pip install anthropic",
+    "DUMP_FU519_STOP — không gọi provider",
+    "Google GenAI package not installed. Run: pip install google-"
+   ],
+   "so_tep": 6
+  },
+  "7_Bsoft_off_luat": {
+   "lane_env": "off",
+   "lane_ma": "off",
+   "mang_thu": 0,
+   "chup": 3,
+   "co_khoi": [
+    "MN_gpt-oss-120b_user.txt"
+   ],
+   "p20_tat": 0,
+   "p20_inj": 1,
+   "p20_thuan": 0,
+   "p20_loi": 0,
+   "loi_tra_ve": [
+    "Anthropic package not installed. Run: pip install anthropic",
+    "DUMP_FU519_STOP — không gọi provider",
+    "Google GenAI package not installed. Run: pip install google-"
+   ],
+   "so_tep": 6
+  }
+ },
+ "bam": {
+  "1_A_mac_dinh": {
+   "MB_gpt-oss-120b_system.txt": "2c7a613eebc3864f",
+   "MB_gpt-oss-120b_user.txt": "92aeca736386a0dc",
+   "MN_gpt-oss-120b_system.txt": "2c7a613eebc3864f",
+   "MN_gpt-oss-120b_user.txt": "f8fa74f39402ed89",
+   "MT_gpt-oss-120b_system.txt": "2c7a613eebc3864f",
+   "MT_gpt-oss-120b_user.txt": "3d688bef9925ba53"
+  },
+  "2_B_mac_dinh": {
+   "MB_gpt-oss-120b_system.txt": "2c7a613eebc3864f",
+   "MB_gpt-oss-120b_user.txt": "92aeca736386a0dc",
+   "MN_gpt-oss-120b_system.txt": "2c7a613eebc3864f",
+   "MN_gpt-oss-120b_user.txt": "f8fa74f39402ed89",
+   "MT_gpt-oss-120b_system.txt": "2c7a613eebc3864f",
+   "MT_gpt-oss-120b_user.txt": "3d688bef9925ba53"
+  },
+  "3_A_off": {
+   "MB_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MB_gpt-oss-120b_user.txt": "813254383666eaff",
+   "MN_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MN_gpt-oss-120b_user.txt": "1842fe9f58581179",
+   "MT_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MT_gpt-oss-120b_user.txt": "0ce12a4b5963d254"
+  },
+  "4_B_off": {
+   "MB_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MB_gpt-oss-120b_user.txt": "813254383666eaff",
+   "MN_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MN_gpt-oss-120b_user.txt": "1842fe9f58581179",
+   "MT_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MT_gpt-oss-120b_user.txt": "0ce12a4b5963d254"
+  },
+  "5_A_off_luat": {
+   "MB_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MB_gpt-oss-120b_user.txt": "813254383666eaff",
+   "MN_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MN_gpt-oss-120b_user.txt": "28431eb720ebd10c",
+   "MT_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MT_gpt-oss-120b_user.txt": "0ce12a4b5963d254"
+  },
+  "6_B_off_luat": {
+   "MB_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MB_gpt-oss-120b_user.txt": "813254383666eaff",
+   "MN_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MN_gpt-oss-120b_user.txt": "1842fe9f58581179",
+   "MT_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MT_gpt-oss-120b_user.txt": "0ce12a4b5963d254"
+  },
+  "7_Bsoft_off_luat": {
+   "MB_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MB_gpt-oss-120b_user.txt": "813254383666eaff",
+   "MN_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MN_gpt-oss-120b_user.txt": "28431eb720ebd10c",
+   "MT_gpt-oss-120b_system.txt": "2b41b269a9eb7319",
+   "MT_gpt-oss-120b_user.txt": "0ce12a4b5963d254"
+  }
+ },
+ "phep": {
+  "P1 mặc định A≡B (6 tệp)": true,
+  "P2 lane off A≡B (6 tệp)": true,
+  "P3 mã cũ + 1 luật bật ⇒ 1 dump MN có khối LEGACY · Injected 1": true,
+  "P4 mã mới + 1 luật bật ⇒ 0 dump có khối · nhật ký TẮT 3 · 0 cảnh báo": true,
+  "P5 mã mới + cờ soft + 1 luật bật ⇒ 1 dump MN có khối · Injected 1 · 0 cảnh báo": true,
+  "P6 mặc định: Phase 20 bỏ qua cả 3 lượt (thuần ngữ cảnh) ở A và B": true,
+  "P7 0 lần thử mạng · 3 lần chụp mỗi lượt (≥ 3 — đủ 3 miền)": true,
+  "P8 luật bật + cổng đóng ⇒ prompt Y HỆT không bật luật: B·luat ≡ B·sach": true,
+  "P9 lượt 3 (A·off) ≡ lượt 6 (B·off·luat): cổng đóng = mã cũ khi 0 luật bật": true
+ },
+ "ket_qua": "DAT"
+}

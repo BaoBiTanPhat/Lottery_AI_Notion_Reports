@@ -1,0 +1,66 @@
+== SQL_THANG pattern_rules (mã phục vụ): 6
+   _analyze_recent.py ⇐ không tệp phục vụ nào nạp
+   _check_rules.py ⇐ không tệp phục vụ nào nạp
+   _check_schema.py ⇐ không tệp phục vụ nào nạp
+   database.py ⇐ 180 chỗ nạp (định nghĩa get_pattern_rules + CRUD luật tay — đã soát ở các lời gọi bên dưới)
+   filter_2_so_cuoi.py ⇐ ['main.py:4085 (route /api/filter-2-so-cuoi)', 'main.py:4107 (route /api/review-hub/filter)']
+   run_self_learning_sim.py ⇐ không tệp phục vụ nào nạp
+== DUONG_RA_SO_CHUA_GAC: 0
+== SO_DA_RUT_CON_HIEN: 0
+== DUONG_RA_SO_DA_GAC: 3
+   web/backend/combo_super.py:1943  all_rules = (get_pattern_rules(region=target_region, day_of_week=dow, active_only=True)
+   web/backend/combo_super.py:1944  + get_pattern_rules(region='ALL', day_of_week=dow, active_only=True))
+   web/backend/gpt_analyzer.py:2787  active_rules = get_pattern_rules(region=target_region, day_of_week=dow_p20, active_only=True)
+== MA_KHONG_GOI: 4
+   web/backend/knowledge_weights.py:258  rules = get_pattern_rules(region=region, day_of_week=day_of_week, active_only=True)
+   web/backend/knowledge_weights.py:260  all_region = get_pattern_rules(region='ALL', day_of_week=day_of_week, active_only=True)
+   web/backend/main.py:7983  rules = get_pattern_rules(region=target_region, day_of_week=dow, active_only=True)
+   web/backend/main.py:7984  all_rules = get_pattern_rules(region='ALL', day_of_week=dow, active_only=True)
+== GIAO_DIEN_DA_XU: 8
+   web/backend/_v20261205_kiem_qd096.py:17  RL-101, không dòng nào còn «13.70pp»; monitoring.html vẽ dòng «đã rút» nền #f5f5f5.
+   web/backend/_v20261205_kiem_qd096.py:18  K6  FU-522 (2): main.PLAY_RECOMMENDATION["MT"]["warn"] = nhãn rút lại RL-098, không còn «cỗ máy lời».
+   web/backend/_v20261205_kiem_qd096.py:213  return ok_dong and not con and ve, f"dòng CROSS_REGION_LEAKAGE «đã rút» {ok_dong} · còn «13.70pp» {con or 'không'} · vẽ nền xám {ve}"
+   web/backend/_v98_command_center.py:179  "ref": "ĐÃ RÚT LẠI — RL-101 (05/12): ngoài cửa sổ chọn không khác nền — MN→MT n 119 · 32,8% vs nền 35,1% (z −0,54) · hôm sau n 118 (z −0,04); «+13,70pp» là số trong cửa s
+   web/frontend/settings.html:2856  Manual Rules
+   web/frontend/settings.js:1695  if (nhan) nhan.textContent = tat ? 'Luật' : 'Manual Rules';
+   web/frontend/settings.js:1721  const rW = Math.round((sw.manual_rules || 0) * 100);
+   web/frontend/settings.js:1815  output += `  Manual Rules: ${((sw.manual_rules || 0) * 100).toFixed(0)}%\n\n`;
+== GIAO_DIEN_NGOAI_ANH: 2
+   web/frontend/settings.html:2759  <div class="stat-label">Manual Rules WR</div>
+   web/frontend/settings.js:1662  'manual_rules': 'eff-manual-rules'   // DB uses manual_rules
+== DEMO_ANH: 1
+   web/frontend/_v11220_demo_g4_2.html:55  </style></head><body><div class='wrap'><div class='demo-strip'>BẢN DEMO — /du-doan (ảnh 2/4) — trang thật CHƯA ĐỔI · gói G4 (QD-086 C4)</div><h1>🎯 /du-doan — sau gói G4</
+== CODE: 33
+   web/backend/combo_super.py:2206  w = learned_weights.get('manual_rules', 1.0)
+   web/backend/combo_super.py:2611  "type": "manual_rules",
+   web/backend/combo_super.py:2689  "manual_rules": round(rules_w, 2),
+   web/backend/combo_super.py:2697  "manual_rules": 0.3,
+   web/backend/combo_super.py:2704  "manual_rules": 0.3,
+   web/backend/database.py:4318  def get_pattern_rules(region: str = None, day_of_week: str = None,
+   web/backend/knowledge_weights.py:7  👤 USER_RULE — Quy luật anh nhập tay (Manual Rules P1/P2/P3)
+   web/backend/main.py:3559  rules = get_pattern_rules(region=region, day_of_week=day, active_only=active_only)
+   web/backend/main.py:4310  rules = get_pattern_rules(active_only=False)
+   web/backend/run_self_learning_sim.py:141  "source_weights": {"prompt": 0.7, "ai_learned": 0.0, "manual_rules": 0.3},
+   web/backend/scheduler.py:3935  "manual_rules": round(rules_w, 2),
+   web/backend/scheduler.py:3939  source_weights = {"prompt": 0.7, "ai_learned": 0.0, "manual_rules": 0.3}
+   web/backend/_check_selflearn.py:60  print(f'  {r["date"]} {r["target_region"]}: prompt={sw.get("prompt","?")} | learned={sw.get("ai_learned","?")} | rules={sw.get("manual_rules","?")}')
+   web/backend/_test_reasoning.py:31  print(f"   Source Weights: ML={sw.get('prompt',0):.0%} Learned={sw.get('ai_learned',0):.0%} Rules={sw.get('manual_rules',0):.0%}")
+   web/backend/_v10690_mb_manual_drive_shadow.py:58  def _load_manual_rules(conn, wd_label):
+   web/backend/_v10690_mb_manual_drive_shadow.py:222  rules, snap = _load_manual_rules(conn, wd_label)
+   web/backend/_v10707_mnmt_doctrine_shadow.py:526  summary["manual_rules_wd"] = len(manual_wd)
+   web/backend/_v10707_mnmt_doctrine_shadow.py:701  "prod_rules": len(prod), "manual_rules_wd": len(manual_wd),
+   web/backend/_v11220_demo_g4.py:93  "<div class='rec r-play bo'>✅ NÊN CHƠI — khung admin dựa hằng số backtest V10753 («MT song-thủ là cỗ máy lời +102M»)</div>"
+   web/backend/_v11224_ghi_tai_lieu.py:91  `_v10861` không gắn SHADOW_INCOMPLETE · ngày luật kích hoạt combo có lý giải `manual_rules` · nhật ký không có dòng ghi `freshness_chain_daily` từ route xem.
+   web/backend/_v11224_ghi_tai_lieu.py:138  "20:45 02/12 `_v10861` · 03/12 sáng khung đầu · ngày luật kích hoạt có lý giải `manual_rules`.")
+   web/backend/_v11259_ghi_tai_lieu.py:73  `manual_rules` (02/12 không có ngày như vậy — số được cộng không vào số chính của combo) · (2) khung đầu sáng 03/12 · lượt cron 20:45 ngày 03/12 ghi MT/MB `PASS`.
+   web/backend/_v11259_ghi_tai_lieu.py:98  f"{LIVE_S}. Còn: (1) ngày luật kích hoạt có lý giải `manual_rules` (02/12 số được cộng không vào số chính combo ⇒ chưa có ngày kiểm) · (2) khung đầu "
+   web/backend/_v11259_ghi_tai_lieu.py:199  - **FU-474** (hạn 15/12): (1) ngày luật kích hoạt có lý giải `manual_rules` · (2) khung đầu sáng 03/12 · cron 20:45 ngày 03/12 ghi MT/MB `PASS`.
+   web/backend/_v11262_ghi_tai_lieu.py:167  "luật kích hoạt có lý giải `manual_rules` — sau đợt tối 14b luật không còn cộng điểm ⇒ (1) sẽ hết đối tượng, đóng ở bản sau đợt tối.", due="2026-12-15"),
+   … còn 8 dòng (script đo / chẩn đoán đọc source_weights.manual_rules · định nghĩa hàm · route quản trị)
+== CHU_THICH: 4
+   web/backend/combo_super.py:2558  # «Manual Rules». source_weights GIỮ nguyên — không đổi số, không đổi trọng số; dòng cũ không có trường ⇒ giao diện hiện như trước.
+   web/backend/_analyze_recent.py:130  # ── 6. Check Manual Rules ──
+   web/frontend/settings.html:2605  <!-- Tab 1: Manual Rules -->
+   web/frontend/settings.js:1724  // QD-096 (FU-521 ①): lý giải ghi luật TẮT ⇒ ô «Luật: TẮT»; không có trường ⇒ «Manual Rules X%» như trước
+
+KQ_QUET_NGUOC_QD096: phải xử 0 · đường ra số đã gác 3 · giao diện đã xử 8 · giao diện ngoài ảnh (ghi nhận) 2 · hàm không ai gọi 4 · demo 1 · mã 33 · chú thích 4
