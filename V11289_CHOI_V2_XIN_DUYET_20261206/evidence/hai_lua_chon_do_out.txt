@@ -1,0 +1,120 @@
+HAI LỰA CHỌN /choi — số thật 05/12/2026 · DB máy chủ đọc trực tiếp (mode=ro, query_only=1) · chạy 06/12/2026 01:49 giờ VN
+CHỈ ĐỌC · không ghi DB · không sửa mã · không gọi API hãng AI · QD-085 G1: chỉ mô tả, không khuyên cách nào «tốt hơn»
+
+(0) MÃ ĐANG PHỤC VỤ = MÃ TRONG KHO? (sha256 bỏ CR)
+   web/backend/main.py                                  khớp  849ae5250dea
+   web/backend/database.py                              khớp  2279b9a538d4
+   web/backend/_v10759_money_board.py                   khớp  d2d6b52b2f68
+   web/backend/_v10640_official_perslice_override.py    khớp  390de693c3e7
+   web/frontend/choi.html                               khớp  71814e721927
+   web/frontend/du-doan.html                            khớp  9d7e8c7d91db
+   ⇒ mọi tệp khớp — số dòng dưới đây là số dòng của mã ĐANG PHỤC VỤ
+   hàm 3 càng trích từ main.py máy chủ: 1 hàm · dòng [10771, 10869] · sha 4e6e6aa082b9
+
+(1) MỐC MÃ (tệp:dòng — chuỗi khớp đúng một dòng)
+   main.py:9810  — bộ tạo bundle
+   main.py:10383  — đọc 5 khoá bảng chính sách
+   main.py:10388  — chỉ dùng policy_version của single_pick
+   main.py:10427  — lô 2 = bạch thủ + số mạnh nhất còn lại
+   main.py:10489  — 3 càng tính từ BẠCH THỦ
+   main.py:10496  — dự phòng khi hàm 3 càng NỔ: chữ đầu bạch thủ +1
+   main.py:10501  — xiên 2 = hạng 1 + hạng 2
+   main.py:10508  — cổng xiên 3 đọc từ bảng chính sách
+   main.py:10513  — tỉ lệ điểm hạng 3 / hạng 1
+   main.py:10515  — xiên 3 = hạng 1-2-3 khi qua cổng
+   main.py:10648  — bảng xếp hạng top 10 lưu vào bundle
+   main.py:10771  — hàm 3 càng
+   main.py:10802  — cửa sổ 180 ngày (cứng trong mã)
+   main.py:10843  — đếm chữ số đứng NGAY TRƯỚC cặp số, ở MỌI vị trí trong giải
+   main.py:10859  — xếp: đếm nhiều nhất, hoà thì đếm ở đuôi giải
+   main.py:10866  — ít dữ liệu chỉ in cảnh báo, vẫn dùng
+   main.py:10876  — PLAY_RECOMMENDATION của /du-doan — đã thôi gọi từ V11221 G4 (du-doan.html:1182–1184); KHÔNG phải luật /choi (luật /choi: _v10759_money_board.py _official_nums)
+   database.py:4590  — ghi bundle
+   database.py:4766  — đọc bundle (lo3 để nguyên chuỗi)
+   database.py:4794  — đuôi 2 số theo TỪNG ĐÀI
+   database.py:4821  — bộ dò bundle
+   database.py:4892  — 3 càng: 3 số cuối của MỌI giải, mọi đài
+   database.py:4895  — chấm 3 càng
+   database.py:4910  — xiên 2: đủ số trong CÙNG MỘT đài
+   database.py:4929  — xiên 3: đủ số trong CÙNG MỘT đài
+   _v10759_money_board.py:102  — số /choi: MN bạch thủ · MT/MB 2 số đầu bộ lô
+   _v10759_money_board.py:423  — khối cược phụ /choi
+   _v10640_official_perslice_override.py:67  — MN: bạch thủ có thể khác hạng 1
+   migration_prediction_policies.py:55  — hạt giống bảng chính sách lo3_prefix
+   du-doan.html:1659  — thẻ Lô 3 Càng /du-doan
+   choi.html:730  — dòng 3 càng trong khối cược phụ /choi
+
+(2) BẢNG CHÍNH SÁCH prediction_policies TRÊN MÁY CHỦ (5 khoá bộ tạo bundle đọc)
+   lo3_prefix   v1_frequency           hoạt động=1 · frequency_cooccurrence · {"tail_source":"single_pick_top1","prefix_method":"argmax_frequency","lookback_days":90,"min_occurrences":10,"fallback":"neighbor_plus_minus_1"} · sửa lần cuối 2026-03-30 01:49:23
+   single_pick  v1_aggregated_top1     hoạt động=1 · aggregated_top1 · {"source":"combo_super.main_numbers[0]","eval_field":"daily_eval_log.top1_hit"} · sửa lần cuối 2026-03-30 01:49:23
+   two_pick     v1_aggregated_top2     hoạt động=1 · aggregated_top2 · {"source":"combo_super.main_numbers[0:2]","eval_field":"predictions.hit_count"} · sửa lần cuối 2026-03-30 01:49:23
+   xien2        v1_same_prediction     hoạt động=1 · same_prediction_pair · {"source":"combo_super.main_numbers[0:2]","verify":"both_hit_same_draw"} · sửa lần cuối 2026-03-30 01:49:23
+   xien3        v1_gated_top3          hoạt động=1 · gated_top3 · {"source":"combo_super.sorted_nums[0:3]","gate_threshold":0.40,"gate_logic":"score_ratio","fallback":"skip_xien3_if_gate_fail"} · sửa lần cuối 2026-03-30 01:49:23
+   ⇒ mã chỉ DÙNG 2 thứ trong bảng: policy_version của single_pick (nhãn) + gate_threshold của xien3 = 0,40.
+   ⇒ LỆCH DOC/CODE (§62): lo3_prefix ghi lookback_days=90 · min_occurrences=10 · fallback=neighbor_plus_minus_1 — mã KHÔNG đọc dòng này: cửa sổ 180 ngày cứng · không có ngưỡng tối thiểu (dưới 3 lần chỉ in cảnh báo) · dự phòng chỉ +1 và chỉ khi hàm NỔ (hàm trả None thì 3 càng bỏ trống).
+
+(3) BUNDLE OFFICIAL 05/12 + BẢNG XẾP HẠNG ĐÃ LƯU (số · điểm · số phiếu)
+   MN bundle 1376 (bản 2, 1 dòng ACTIVE): BT 69 · lô2 69-54 · 3 càng 469 · xiên2 69-54 · xiên3 — · cổng lưu 0.4 · frequency_cooccurrence
+        trạng thái dò: bach_thu=WIN · lo2=WIN · lo3=WIN · xien2=LOSE · xien3=N/A · dò lúc 2026-12-05 16:39:40
+        hạng: 1) 69 0,310 5p · 2) 54 0,138 (0,44×h1) 2p · 3) 99 0,114 (0,37×h1) 2p · 4) 57 0,100 (0,32×h1) 2p · 5) 86 0,095 (0,31×h1) 1p · 6) 59 0,092 (0,30×h1) 1p
+   MT bundle 1378 (bản 2, 1 dòng ACTIVE): BT 75 · lô2 75-15 · 3 càng 075 · xiên2 75-15 · xiên3 75-15-23 · cổng lưu 0.4 · frequency_cooccurrence
+        trạng thái dò: bach_thu=WIN · lo2=PARTIAL · lo3=WIN · xien2=LOSE · xien3=LOSE · dò lúc 2026-12-05 17:31:33
+        hạng: 1) 75 0,341 5p · 2) 15 0,202 (0,59×h1) 3p · 3) 23 0,155 (0,46×h1) 3p · 4) 43 0,102 (0,30×h1) 3p · 5) 54 0,077 (0,23×h1) 2p · 6) 19 0,076 (0,22×h1) 1p
+   MB bundle 1380 (bản 2, 1 dòng ACTIVE): BT 34 · lô2 34-60 · 3 càng 434 · xiên2 34-60 · xiên3 34-60-18 · cổng lưu 0.4 · frequency_cooccurrence
+        trạng thái dò: bach_thu=LOSE · lo2=LOSE · lo3=LOSE · xien2=LOSE · xien3=LOSE · dò lúc 2026-12-05 18:33:36
+        hạng: 1) 34 0,240 3p · 2) 60 0,138 (0,58×h1) 3p · 3) 18 0,103 (0,43×h1) 2p · 4) 55 0,101 (0,42×h1) 2p · 5) 43 0,086 (0,36×h1) 1p · 6) 42 0,078 (0,33×h1) 2p
+
+(4) CÁCH A — «3 càng cho CẢ HAI số»: giữ 3 càng của bạch thủ + thêm 3 càng cho số thứ hai, chữ số hàng trăm theo ĐÚNG hàm đang chạy
+    (hàm trích từ main.py máy chủ, chạy cho ngày 2026-12-05: kết quả xổ từ 2026-12-05 − 180 ngày tới trước 2026-12-05; 180 ngày có kết quả)
+   MN bạch thủ 69 → 469 · tự kiểm so với lo3 đã lưu 469: KHỚP · đếm chữ số đứng trước (top 5): {'4': 30, '9': 30, '7': 29, '2': 28, '5': 27}
+   MN số thứ hai 54 → 554 · đếm chữ số đứng trước (top 5): {'5': 35, '4': 29, '6': 29, '2': 28, '9': 28} · minh hoạ dò 05/12: mọi giải ✗ · giải ĐB ✗
+   MT bạch thủ 75 → 075 · tự kiểm so với lo3 đã lưu 075: KHỚP · đếm chữ số đứng trước (top 5): {'0': 25, '3': 23, '5': 23, '4': 23, '2': 22}
+   MT số thứ hai 15 → 115 · đếm chữ số đứng trước (top 5): {'1': 24, '0': 22, '5': 21, '2': 21, '8': 19} · minh hoạ dò 05/12: mọi giải ✗ · giải ĐB ✗
+   MB bạch thủ 34 → 434 · tự kiểm so với lo3 đã lưu 434: KHỚP · đếm chữ số đứng trước (top 5): {'4': 18, '6': 14, '7': 14, '3': 14, '9': 12}
+   MB số thứ hai 60 → 360 · đếm chữ số đứng trước (top 5): {'3': 14, '1': 13, '7': 9, '8': 9, '6': 9} · minh hoạ dò 05/12: mọi giải ✗ · giải ĐB ✗
+   ⇒ tự kiểm hàm đang chạy tái tạo đúng 3 càng đã lưu: ĐẠT 3/3
+   ⇒ /choi MN chơi 1 số (bạch thủ) ⇒ ở MN cách A KHÔNG thêm số nào; dòng «số thứ hai» MN chỉ để tham khảo (số 2 bộ lô của bundle).
+
+(5) CÁCH B — «hai bộ xiên» từ bảng xếp hạng đã lưu: xiên 2 bộ 2 = hạng 1 + hạng 3 · xiên 3 bộ 2 = hạng 1-2-4 (cùng cổng 0,40 × điểm hạng 1)
+   MN: hạng 1-4 = 69 · 54 · 99 · 57 · hạng 3 = 0,37×h1 · hạng 4 = 0,32×h1
+        xiên 2: bộ 1 (đang có) 69-54 ✗ [khớp số đã lưu: có] · bộ 2 69-99 ✗
+        xiên 3: bộ 1 (đang có) — [khớp số đã lưu: có] · bộ 2 — (hạng 4 dưới cổng)
+   MT: hạng 1-4 = 75 · 15 · 23 · 43 · hạng 3 = 0,46×h1 · hạng 4 = 0,30×h1
+        xiên 2: bộ 1 (đang có) 75-15 ✗ [khớp số đã lưu: có] · bộ 2 75-23 ✗
+        xiên 3: bộ 1 (đang có) 75-15-23 ✗ [khớp số đã lưu: có] · bộ 2 — (hạng 4 dưới cổng)
+   MB: hạng 1-4 = 34 · 60 · 18 · 55 · hạng 3 = 0,43×h1 · hạng 4 = 0,42×h1
+        xiên 2: bộ 1 (đang có) 34-60 ✗ [khớp số đã lưu: có] · bộ 2 34-18 ✗
+        xiên 3: bộ 1 (đang có) 34-60-18 ✗ [khớp số đã lưu: có] · bộ 2 34-60-55 ✗
+   (✓ đài = đủ số trong CÙNG MỘT đài như bộ dò đang chạy; dấu chỉ minh hoạ cách hiện của MỘT ngày — không phải bằng chứng cách nào tốt hơn)
+
+(6) CÁCH C — «hai kiểu chấm 3 càng» (KHÔNG thêm số): cùng số 3 càng, hai trạng thái trên kết quả xổ 05/12
+   MN 3 càng 469 (4 đài): lô 3 càng (mọi giải) ✓ TRÚNG 1 nháy: Long An Giải tư 54469 [trạng thái đã lưu: WIN]
+        3 càng giải ĐB: ✗ TRƯỢT — 3 số cuối giải ĐB từng đài: TP. HCM 067871→871 · Long An 253843→843 · Bình Phước 565472→472 · Hậu Giang 670134→134
+   MT 3 càng 075 (3 đài): lô 3 càng (mọi giải) ✓ TRÚNG 1 nháy: Đà Nẵng Giải sáu 6075 [trạng thái đã lưu: WIN]
+        3 càng giải ĐB: ✗ TRƯỢT — 3 số cuối giải ĐB từng đài: Đà Nẵng 112851→851 · Quảng Ngãi 503442→442 · Đắk Nông 812581→581
+   MB 3 càng 434 (1 đài): lô 3 càng (mọi giải) ✗ TRƯỢT [trạng thái đã lưu: LOSE]
+        3 càng giải ĐB: ✗ TRƯỢT — 3 số cuối giải ĐB từng đài: Nam Định 90016→016
+
+(7) ĐO 05/11 – 05/12: 3 càng HIỆN CÓ — ngày «trúng mọi giải» mà KHÔNG trúng giải ĐB (chỉ đếm, không khuyên)
+    «mọi giải» = đúng luật verify_final_bundle (3 số cuối của BẤT KỲ giải nào, mọi đài trong miền) · «giải ĐB» = 3 số cuối giải ĐB của BẤT KỲ đài nào
+   MN: 31 ngày có 3 càng + kết quả · trúng mọi giải 5 ngày (5 nháy) · trúng giải ĐB 0 ngày · ⇒ trúng mọi giải mà KHÔNG trúng ĐB: 5 ngày
+        nền ngẫu nhiên (số ngày trúng KỲ VỌNG nếu chọn số 3 chữ số ngẫu nhiên): mọi giải 1,61 · giải ĐB 0,10 · số giải ≥ 3 chữ số mỗi đài {17: 98} (đài-ngày)
+   MT: 31 ngày có 3 càng + kết quả · trúng mọi giải 2 ngày (2 nháy) · trúng giải ĐB 0 ngày · ⇒ trúng mọi giải mà KHÔNG trúng ĐB: 2 ngày
+        nền ngẫu nhiên (số ngày trúng KỲ VỌNG nếu chọn số 3 chữ số ngẫu nhiên): mọi giải 1,26 · giải ĐB 0,08 · số giải ≥ 3 chữ số mỗi đài {17: 76} (đài-ngày)
+   MB: 31 ngày có 3 càng + kết quả · trúng mọi giải 0 ngày (0 nháy) · trúng giải ĐB 0 ngày · ⇒ trúng mọi giải mà KHÔNG trúng ĐB: 0 ngày
+        nền ngẫu nhiên (số ngày trúng KỲ VỌNG nếu chọn số 3 chữ số ngẫu nhiên): mọi giải 0,71 · giải ĐB 0,03 · số giải ≥ 3 chữ số mỗi đài {23: 31} (đài-ngày)
+   CẢ 3 MIỀN: 93 miền-ngày · trúng mọi giải 7 · trúng giải ĐB 0 · ⇒ trúng mọi giải mà KHÔNG trúng ĐB: 7 miền-ngày
+   NỀN NGẪU NHIÊN CẢ 3 MIỀN (RM-18): mọi giải 3,58 ngày · giải ĐB 0,21 ngày — hai kiểu đặt trên số giải khác nhau (mọi giải: 17 giải/đài MN · 17 MT · 23 MB · giải ĐB: 1 giải/đài) ⇒ số ✓ của hai kiểu KHÔNG so với nhau được.
+   31 ngày/miền là n nhỏ ⇒ CHƯA ĐƯỢC PHÉP KẾT LUẬN (RM-04). Thước dài: lane_choi.md:323 (729 ngày, tới 28/11) 3 càng mọi giải 3,98% vs nền 3,85%, z +0,18 — không khác ngẫu nhiên.
+   chi tiết các ngày trúng mọi giải:
+      12/11 MN 326: An Giang Giải nhì 18326 · giải ĐB ✗ · đã lưu WIN
+      14/11 MN 519: Long An Giải nhì 69519 · giải ĐB ✗ · đã lưu WIN
+      15/11 MN 749: Tiền Giang Giải nhì 01749 · giải ĐB ✗ · đã lưu WIN
+      19/11 MN 864: An Giang Giải nhất 71864 · giải ĐB ✗ · đã lưu WIN
+      05/12 MN 469: Long An Giải tư 54469 · giải ĐB ✗ · đã lưu WIN
+      15/11 MT 561: Kon Tum Giải sáu 0561 · giải ĐB ✗ · đã lưu WIN
+      05/12 MT 075: Đà Nẵng Giải sáu 6075 · giải ĐB ✗ · đã lưu WIN
+   tự kiểm: trạng thái 3 càng đã lưu (WIN/LOSE) so với tính lại theo luật mọi giải — lệch 0
+   đài thiếu giải ĐB trong prizes_json: 0 · dòng kết quả trùng đài: 0
+
+Ghi chú: «3 càng giải ĐB» ở MN/MT nhiều đài tính khớp ở BẤT KỲ đài nào; nếu anh đánh 3 càng một đài (vd đài chính) thì số ngày trúng chỉ có thể ít hơn hoặc bằng (nền cũng nhỏ đi theo).

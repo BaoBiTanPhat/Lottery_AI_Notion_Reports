@@ -1,0 +1,27 @@
+KIỂM ĐỀ XUẤT /choi — owner 06/12/2026 00:33:09 · chỉ đọc · không ghi gì ngoài tệp này
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+
+K1 DAT · choi.html kho = máy chủ (sha 71814e72…) · web/frontend/ sạch · đề xuất +142 −11 dòng, 14 khúc đổi, tất cả trong <style> riêng (dòng 373–464) hoặc <script> chính (dòng 656–911) · node --check 4/4 khối bản đề xuất + 4 khối bản cũ
+K2 DAT · 38 ca × 2 bản (node vm, nguyên khối <script> chính) — SAU đúng ký hiệu từng ca, bản cũ 0 dấu ở mọi ca · (e) làm mới 60 giây: cũ DONG → đề xuất MO
+K3 DAT · DOM Edge của đúng 5 tài liệu nhúng trong ảnh (① ② ③): 27 dòng cược phụ + dấu từng số 9 thẻ khớp do_cuoc_phu_out.txt (bundle 04–05/12 + trạng thái bộ dò ghi) · % trúng + nền giữ nguyên như bản cũ
+K4 DAT · đường mới (tĩnh) ['/api/admin/choi-history?days=7', '/api/final-bundle/history?region=MB&limit=1', '/api/final-bundle/history?region=MN&limit=1', '/api/final-bundle/history?region=MT&limit=1'] — cổng admin trong main.py trước return: True · method ['POST'] = ['POST'] · lúc chạy (Edge, ①) bản đề xuất gọi thêm 4 lệnh, toàn GET
+K5 DAT · ① 00:30 06/12 bản cũ = ảnh owner: 69 · 75 · 15 · 34 · 60, NGHỈ/NGHỈ/CÂN NHẮC, MB «Nửa (25 điểm)» + «Form 7 lần gần: 4/7», 0 dấu ✓/✗, 9/9 dòng cược phụ «⏳», MN «⏳ · 8% trúng (61n) · nền 7,9%» · ② 21:00 05/12 bản cũ: chỉ một dòng «✅ 1 nháy / ❌ trật» cho cả bộ, cược phụ có số nhưng 0 dấu dò; MN xiên 3 hiện «⏳» dù bundle ghi N/A
+K6 DAT · luồng load() — 9 kịch bản × bản đề xuất (+ bản cũ ở S2/S7/S8): về ngay 1 lần vẽ có dấu · TREO ⇒ bảng vốn hiện sau 4 giây đủ tiền/nhãn/cảnh báo, dấu «?» · về muộn ⇒ vẽ lại có dấu · lỗi mạng / HTTP 500 ⇒ vẽ ngay, «?» · bundle rỗng ⇒ cược phụ «⏳» như cũ · 401 ⇒ /login, money-board lỗi ⇒ báo như cũ, không gọi đường phụ · lượt cũ về muộn không đè lượt mới
+
+THỬ CHẶN (RM-15) — cấy 12 lỗi vào bản đề xuất (chỉ trong bộ nhớ), phép tương ứng phải TRƯỢT:
+     bắt · đảo WIN↔LOSE ở dấu dò cược phụ ⇒ K2 TRƯỢT (đúng) [16 lỗi, đầu: [SAU c1 bundle hôm qua 05/12 (lúc 00:30 06/12)] Xiên 2: dấu dau-trung ≠ dau-trat]
+     bắt · dấu từng số luôn ✓ (bỏ qua hit) ⇒ K2 TRƯỢT (đúng) [5 lỗi, đầu: [SAU a1 last_output MT 05/12 đã xổ] số+dấu [('75', 'dau-trung'), ('15', 'dau-trung')] ≠ [('75', 'dau-trung'), ('15', 'dau-trat')]]
+     bắt · bỏ dấu nhánh số hôm trước (về bản cũ ở (a)) ⇒ K2 TRƯỢT (đúng) [9 lỗi, đầu: [SAU a1 last_output MT 05/12 đã xổ] số+dấu [] ≠ [('75', 'dau-trung'), ('15', 'dau-trat')]]
+     bắt · JSON.parse chuỗi lo3 trần (mất số 0 đầu) ⇒ K2 TRƯỢT (đúng) [15 lỗi, đầu: [SAU c1 bundle hôm qua 05/12 (lúc 00:30 06/12)] 3 càng: số «—» ≠ «469»]
+     bắt · đọc thêm một đường KHÔNG admin ⇒ K4 TRƯỢT (đúng) [1 lỗi, đầu: đường mới /api/predictions?limit=1: không thấy cổng admin trước lệnh return trong main.py]
+     bắt · thêm lệnh ghi POST ⇒ K4 TRƯỢT (đúng) [1 lỗi, đầu: method đổi: ['POST'] → ['POST', 'POST']]
+     bắt · sửa NGOÀI vùng cho phép (khối điều hướng) ⇒ K1 TRƯỢT (đúng) [1 lỗi, đầu: insert dòng cũ 996–995: ['  var _x = 1;']]
+     bắt · bỏ hạn chờ: đường phụ CHẶN bảng vốn (bản trước) ⇒ K6 TRƯỢT (đúng) [5 lỗi, đầu: S2: đường phụ TREO ⇒ sau 4 giây vẽ 0 lần (mong 1 — bảng vốn không được đứng «Đang tải»)]
+     bắt · bỏ chặn lượt cũ về muộn ⇒ K6 TRƯỢT (đúng) [2 lỗi, đầu: S9: số lần vẽ (1, 2, 3) (mong 1, 2, 2)]
+     bắt · bundle lỗi mà ô không số hiện «—» (bản trước) ⇒ K2 TRƯỢT (đúng) [4 lỗi, đầu: [SAU c7 lỗi API bundle, hôm nay chưa có số] Xiên 2: số «—» ≠ «⏳»] · K6 TRƯỢT (đúng) [3 lỗi, đầu: S6 MN: không có bundle nào, hôm nay chưa có số ⇒ cược phụ phải «⏳» như bản cũ — thấy {'Xiên 2': {'so': '—', 'lop': None, 'dau': '', 'ti_le': '· 8% trú]
+     bắt · bỏ dòng «cách dò ✓/✗» (3 càng không phải chỉ giải đặc biệt) ⇒ K2 TRƯỢT (đúng) [1 lỗi, đầu: [SAU e3 cách dò 3 càng nói rõ (không phải chỉ giải đặc biệt)] thiếu «KHÔNG phải chỉ giải đặc biệt»]
+     bắt · số cược phụ về màu cứng #cbd5e1 (chủ đề sáng mất số) ⇒ K2 TRƯỢT (đúng) [2 lỗi, đầu: [SAU e4 số cược phụ màu theo chủ đề (không tô cứng #cbd5e1 — chủ đề sáng mất số)] không được có «<b style="color:#cbd5e1">»]
+     bắt · K1 phân loại git (dữ liệu giả): đúng 6/6 — web/frontend/ đổi ⇒ trượt · chỉ web/backend/ đổi ⇒ ghi chú
+THU_CHAN DAT · bắt 12/12 đột biến · trạng thái sạch ở trên: K1–K6 ĐẠT
+
+KIEM_CHOI=DAT K1 DAT · K2 DAT · K3 DAT · K4 DAT · K5 DAT · K6 DAT · THU_CHAN DAT

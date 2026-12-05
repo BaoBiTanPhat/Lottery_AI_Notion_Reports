@@ -2,14 +2,14 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-06 01:16:59 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-06 01:56:15 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
 | `FU-521` | `UI1012-1` | Giao diện luật đóng băng + nhãn «Luật: TẮT» (QD-095 khoản 3) — ĐÃ CÀI  | **06/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-526` | `UI0712-1` | /choi thiếu số cược phụ (xiên 2 | **07/12** | `READY_TO_BUILD_UI_TEST_ONLY` |
+| `FU-526` | `UI0712-1` | /choi v2 — ảnh + phiếu cài sẵn, chờ owner duyệt rồi cài tệp tĩnh | **07/12** | `READY_TO_BUILD_UI_TEST_ONLY` |
 | `FU-454` | `KS0712-1` | Cổng tự kiểm `_v10800` hết đỏ (lượt 30/11 0 FAIL | **07/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
 | `FU-525` | `TK0812` | Ma trận A-10 → prompt đang phục vụ — thêm mẫu payload thật từng miền ( | **08/12** | `READY_TO_BUILD_MEASUREMENT_ONLY` |
@@ -18,6 +18,8 @@
 | `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-528` | `SC1312-6` | /choi tính lại nhãn khuyến nghị sau giờ xổ — MT 05/12 21:00 hiện NGHỈ  | **13/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-529` | `QD1312-5` | «Hai lựa chọn» xiên 2 | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-527` | `TK1312` | F05 hướng dẫn vận hành một trang (thiết kế FINAL, ưu tiên P0) — chưa l | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-524` | `QD1312-4` | Bản đồ đầu-cuối các lớp chỉnh số (combo 3 lớp + 5 lớp chỉnh phiếu AI n | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-493` | `KS1312-2` | Học lại: seed + cổng kiểm hợp lệ + lưới đỡ xét mọi tệp — KHÔNG chặn FI | **13/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -52,7 +54,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11288` — QD097 PHIEU CAI (2026-12-06)
+**Báo cáo mới nhất:** `V11289` — CHOI V2 XIN DUYET (2026-12-06)
 
 ---
 

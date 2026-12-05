@@ -1,0 +1,82 @@
+KIỂM ĐỐI NGHỊCH «hai lựa chọn» /choi — tính lại độc lập · DB máy chủ (mode=ro, query_only=1) · chạy 06/12/2026 01:49 giờ VN
+CHỈ ĐỌC · không exec hàm trích từ mã · QD-085 G1: chỉ mô tả, không khuyên
+
+K0 TÊN GIẢI + SỐ GIẢI ≥ 3 CHỮ SỐ MỖI ĐÀI (cửa sổ đo)
+   tên giải: Giải ba (—) · Giải bảy (—) · Giải nhì (—) · Giải nhất (—) · Giải năm (—) · Giải sáu (—) · Giải tám (—) · Giải tư (—) · Giải Đặc Biệt (ĐB)
+   số giải ≥ 3 chữ số mỗi đài: MN {17: 98} · MT {17: 76} · MB {23: 31}
+   số giá trị ĐB mỗi đài: {1: 205} · dòng prizes_json không phải dict: 0
+
+K1 BUNDLE 05/12 (đọc lại thẳng final_bundles)
+   [KHỚP] MN BT/lô2/3 càng/xiên2/xiên3: tính lại ['69', ['69', '54'], '469', ['69', '54'], []] · bản gốc ['69', ['69', '54'], '469', ['69', '54'], []]
+   [KHỚP] MN trạng thái 3 càng/xiên2/xiên3: tính lại ['WIN', 'LOSE', 'N/A'] · bản gốc ['WIN', 'LOSE', 'N/A']
+   [KHỚP] MT BT/lô2/3 càng/xiên2/xiên3: tính lại ['75', ['75', '15'], '075', ['75', '15'], ['75', '15', '23']] · bản gốc ['75', ['75', '15'], '075', ['75', '15'], ['75', '15', '23']]
+   [KHỚP] MT trạng thái 3 càng/xiên2/xiên3: tính lại ['WIN', 'LOSE', 'LOSE'] · bản gốc ['WIN', 'LOSE', 'LOSE']
+   [KHỚP] MB BT/lô2/3 càng/xiên2/xiên3: tính lại ['34', ['34', '60'], '434', ['34', '60'], ['34', '60', '18']] · bản gốc ['34', ['34', '60'], '434', ['34', '60'], ['34', '60', '18']]
+   [KHỚP] MB trạng thái 3 càng/xiên2/xiên3: tính lại ['LOSE', 'LOSE', 'LOSE'] · bản gốc ['LOSE', 'LOSE', 'LOSE']
+
+K2 CÁCH A — thuật toán 3 càng VIẾT LẠI (không exec), cửa sổ 2026-06-08 → trước 2026-12-05
+   [KHỚP] MN bạch thủ 69 → 3 càng: tính lại 469 · bản gốc 469
+        top 5 (chữ, đếm mọi vị trí, đếm ở đuôi): [('4', 30, 13), ('9', 30, 9), ('7', 29, 9), ('2', 28, 10), ('5', 27, 10)] · hoà cả hai phép đếm: không · 3 thứ tự dòng cho cùng kết quả: có
+   [KHỚP] MN số thứ hai 54 → 3 càng: tính lại 554 · bản gốc 554
+        top 5 (chữ, đếm mọi vị trí, đếm ở đuôi): [('5', 35, 15), ('4', 29, 12), ('6', 29, 9), ('2', 28, 13), ('9', 28, 9)] · hoà cả hai phép đếm: không · 3 thứ tự dòng cho cùng kết quả: có
+   [KHỚP] MT bạch thủ 75 → 3 càng: tính lại 075 · bản gốc 075
+        top 5 (chữ, đếm mọi vị trí, đếm ở đuôi): [('0', 25, 7), ('3', 23, 10), ('5', 23, 8), ('4', 23, 6), ('2', 22, 8)] · hoà cả hai phép đếm: không · 3 thứ tự dòng cho cùng kết quả: có
+   [KHỚP] MT số thứ hai 15 → 3 càng: tính lại 115 · bản gốc 115
+        top 5 (chữ, đếm mọi vị trí, đếm ở đuôi): [('1', 24, 10), ('0', 22, 5), ('5', 21, 7), ('2', 21, 7), ('8', 19, 5)] · hoà cả hai phép đếm: không · 3 thứ tự dòng cho cùng kết quả: có
+   [KHỚP] MB bạch thủ 34 → 3 càng: tính lại 434 · bản gốc 434
+        top 5 (chữ, đếm mọi vị trí, đếm ở đuôi): [('4', 18, 10), ('6', 14, 8), ('7', 14, 7), ('3', 14, 6), ('9', 12, 8)] · hoà cả hai phép đếm: không · 3 thứ tự dòng cho cùng kết quả: có
+   [KHỚP] MB số thứ hai 60 → 3 càng: tính lại 360 · bản gốc 360
+        top 5 (chữ, đếm mọi vị trí, đếm ở đuôi): [('3', 14, 6), ('1', 13, 8), ('7', 9, 6), ('8', 9, 5), ('6', 9, 4)] · hoà cả hai phép đếm: không · 3 thứ tự dòng cho cùng kết quả: có
+
+K3 CÁCH B — từ bảng xếp hạng đã lưu (cổng xiên 3 đọc lại từ bảng chính sách)
+   [KHỚP] MN xiên 2 bộ 1 tái tạo = đã lưu: tính lại ['69', '54'] · bản gốc ['69', '54']
+   [KHỚP] MN xiên 3 bộ 1 tái tạo = đã lưu: tính lại [] · bản gốc []
+   [KHỚP] MN xiên 2 bộ 2 / xiên 3 bộ 2: tính lại [['69', '99'], []] · bản gốc [['69', '99'], []]
+   [KHỚP] MN tỉ lệ hạng 3 / hạng 4 so hạng 1 (2 số lẻ): tính lại ['0,37', '0,32'] · bản gốc ['0,37', '0,32']
+   [KHỚP] MN đài trúng 05/12 (bộ 1 xiên 2 · bộ 2 xiên 2 · bộ 2 xiên 3): tính lại [[], [], None] · bản gốc [[], [], None]
+   [KHỚP] MN xiên 2/3 trạng thái đã lưu khớp phép dò lại: tính lại ['LOSE', 'N/A'] · bản gốc ['LOSE', 'N/A']
+   [KHỚP] MT xiên 2 bộ 1 tái tạo = đã lưu: tính lại ['75', '15'] · bản gốc ['75', '15']
+   [KHỚP] MT xiên 3 bộ 1 tái tạo = đã lưu: tính lại ['75', '15', '23'] · bản gốc ['75', '15', '23']
+   [KHỚP] MT xiên 2 bộ 2 / xiên 3 bộ 2: tính lại [['75', '23'], []] · bản gốc [['75', '23'], []]
+   [KHỚP] MT tỉ lệ hạng 3 / hạng 4 so hạng 1 (2 số lẻ): tính lại ['0,46', '0,30'] · bản gốc ['0,46', '0,30']
+   [KHỚP] MT đài trúng 05/12 (bộ 1 xiên 2 · bộ 2 xiên 2 · bộ 2 xiên 3): tính lại [[], [], None] · bản gốc [[], [], None]
+   [KHỚP] MT xiên 2/3 trạng thái đã lưu khớp phép dò lại: tính lại ['LOSE', 'LOSE'] · bản gốc ['LOSE', 'LOSE']
+   [KHỚP] MB xiên 2 bộ 1 tái tạo = đã lưu: tính lại ['34', '60'] · bản gốc ['34', '60']
+   [KHỚP] MB xiên 3 bộ 1 tái tạo = đã lưu: tính lại ['34', '60', '18'] · bản gốc ['34', '60', '18']
+   [KHỚP] MB xiên 2 bộ 2 / xiên 3 bộ 2: tính lại [['34', '18'], ['34', '60', '55']] · bản gốc [['34', '18'], ['34', '60', '55']]
+   [KHỚP] MB tỉ lệ hạng 3 / hạng 4 so hạng 1 (2 số lẻ): tính lại ['0,43', '0,42'] · bản gốc ['0,43', '0,42']
+   [KHỚP] MB đài trúng 05/12 (bộ 1 xiên 2 · bộ 2 xiên 2 · bộ 2 xiên 3): tính lại [[], [], []] · bản gốc [[], [], []]
+   [KHỚP] MB xiên 2/3 trạng thái đã lưu khớp phép dò lại: tính lại ['LOSE', 'LOSE'] · bản gốc ['LOSE', 'LOSE']
+
+K4 CÁCH C — 05/12: 3 càng hiện có, hai kiểu chấm + 3 số cuối giải ĐB từng đài
+   [KHỚP] MN 3 càng 469 trúng mọi giải ở: tính lại [['Long An', 'Giải tư', '54469']] · bản gốc [['Long An', 'Giải tư', '54469']]
+   [KHỚP] MN trúng giải ĐB: tính lại [] · bản gốc []
+   [KHỚP] MN 3 số cuối ĐB từng đài: tính lại [['Bình Phước', '472'], ['Hậu Giang', '134'], ['Long An', '843'], ['TP. HCM', '871']] · bản gốc [['Bình Phước', '472'], ['Hậu Giang', '134'], ['Long An', '843'], ['TP. HCM', '871']]
+   [KHỚP] MT 3 càng 075 trúng mọi giải ở: tính lại [['Đà Nẵng', 'Giải sáu', '6075']] · bản gốc [['Đà Nẵng', 'Giải sáu', '6075']]
+   [KHỚP] MT trúng giải ĐB: tính lại [] · bản gốc []
+   [KHỚP] MT 3 số cuối ĐB từng đài: tính lại [['Quảng Ngãi', '442'], ['Đà Nẵng', '851'], ['Đắk Nông', '581']] · bản gốc [['Quảng Ngãi', '442'], ['Đà Nẵng', '851'], ['Đắk Nông', '581']]
+   [KHỚP] MB 3 càng 434 trúng mọi giải ở: tính lại [] · bản gốc []
+   [KHỚP] MB trúng giải ĐB: tính lại [] · bản gốc []
+   [KHỚP] MB 3 số cuối ĐB từng đài: tính lại [['Nam Định', '016']] · bản gốc [['Nam Định', '016']]
+
+K5 ĐO 2026-11-05 → 2026-12-05: đếm lại + NỀN NGẪU NHIÊN cho TỪNG kiểu chấm (RM-18)
+    nền một miền-ngày = số «3 số cuối» KHÁC NHAU (chỉ chữ số) / 1000 — xác suất một số 3 chữ số chọn ngẫu nhiên khớp;
+    cộng qua các ngày = số ngày trúng KỲ VỌNG nếu chọn ngẫu nhiên. 31 ngày/miền là n nhỏ ⇒ chưa được phép kết luận (RM-04).
+   [KHỚP] MN số ngày · trúng mọi giải · trúng ĐB: tính lại [31, 5, 0] · bản gốc [31, 5, 0]
+   [KHỚP] MN nền ngẫu nhiên mọi giải · giải ĐB (ngày): tính lại [1.61, 0.1] · bản gốc [1.61, 0.1]
+        MN: kỳ vọng nếu chọn ngẫu nhiên — mọi giải 1,61 ngày · giải ĐB 0,10 ngày · trạng thái đã lưu lệch phép dò lại: 0
+   [KHỚP] MT số ngày · trúng mọi giải · trúng ĐB: tính lại [31, 2, 0] · bản gốc [31, 2, 0]
+   [KHỚP] MT nền ngẫu nhiên mọi giải · giải ĐB (ngày): tính lại [1.26, 0.08] · bản gốc [1.26, 0.08]
+        MT: kỳ vọng nếu chọn ngẫu nhiên — mọi giải 1,26 ngày · giải ĐB 0,08 ngày · trạng thái đã lưu lệch phép dò lại: 0
+   [KHỚP] MB số ngày · trúng mọi giải · trúng ĐB: tính lại [31, 0, 0] · bản gốc [31, 0, 0]
+   [KHỚP] MB nền ngẫu nhiên mọi giải · giải ĐB (ngày): tính lại [0.71, 0.03] · bản gốc [0.71, 0.03]
+        MB: kỳ vọng nếu chọn ngẫu nhiên — mọi giải 0,71 ngày · giải ĐB 0,03 ngày · trạng thái đã lưu lệch phép dò lại: 0
+   CẢ 3 MIỀN: 93 miền-ngày · trúng mọi giải 7 (kỳ vọng ngẫu nhiên 3,58) · trúng giải ĐB 0 (kỳ vọng ngẫu nhiên 0,21) · lệch trạng thái đã lưu 0
+   [KHỚP] các ngày trúng mọi giải: tính lại ['05/12 MN 469', '05/12 MT 075', '12/11 MN 326', '14/11 MN 519', '15/11 MN 749', '15/11 MT 561', '19/11 MN 864'] · bản gốc ['05/12 MN 469', '05/12 MT 075', '12/11 MN 326', '14/11 MN 519', '15/11 MN 749', '15/11 MT 561', '19/11 MN 864']
+
+K6 CỔNG XIÊN 3 2026-11-05 → 2026-12-05: số ngày qua cổng 0,40 × hạng 1 (bộ 1 = hạng 3 · bộ 2 = hạng 4), từ bảng xếp hạng đã lưu
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+   MT: 31 ngày · xiên 3 bộ 1 qua cổng 27 ngày (bundle đã lưu có xiên 3: 27) · xiên 3 bộ 2 qua cổng 19 ngày
+   MB: 31 ngày · xiên 3 bộ 1 qua cổng 29 ngày (bundle đã lưu có xiên 3: 29) · xiên 3 bộ 2 qua cổng 28 ngày
+
+KẾT LUẬN KIỂM SỐ: MỌI SỐ KHỚP

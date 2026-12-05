@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-06 01:16:59 (giờ VN) · **563 thư mục báo cáo**
+**Sinh lúc:** 2026-12-06 01:56:15 (giờ VN) · **564 thư mục báo cáo**
 
-**Mới nhất: `V11288`** — QD097 PHIEU CAI · 2026-12-06
+**Mới nhất: `V11289`** — CHOI V2 XIN DUYET · 2026-12-06
 
-- [REPORT_V11288.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11288_QD097_PHIEU_CAI_20261206/REPORT_V11288.md)
-- [CONVERSATION_CONTEXT_V11288_20261206.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11288_QD097_PHIEU_CAI_20261206/CONVERSATION_CONTEXT_V11288_20261206.md)
+- [REPORT_V11289.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11289_CHOI_V2_XIN_DUYET_20261206/REPORT_V11289.md)
+- [CONVERSATION_CONTEXT_V11289_20261206.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11289_CHOI_V2_XIN_DUYET_20261206/CONVERSATION_CONTEXT_V11289_20261206.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11289` | 2026-12-06 | CHOI V2 XIN DUYET | [REPORT_V11289.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11289_CHOI_V2_XIN_DUYET_20261206/REPORT_V11289.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11289_CHOI_V2_XIN_DUYET_20261206/CONVERSATION_CONTEXT_V11289_20261206.md) | ✓ |
 | `V11288` | 2026-12-06 | QD097 PHIEU CAI | [REPORT_V11288.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11288_QD097_PHIEU_CAI_20261206/REPORT_V11288.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11288_QD097_PHIEU_CAI_20261206/CONVERSATION_CONTEXT_V11288_20261206.md) | — |
 | `V11287` | 2026-12-06 | DINH CHINH LO TRINH CHOI | [REPORT_V11287.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11287_DINH_CHINH_LO_TRINH_CHOI_20261206/REPORT_V11287.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11287_DINH_CHINH_LO_TRINH_CHOI_20261206/CONVERSATION_CONTEXT_V11287_20261206.md) | ✓ |
 | `V11286` | 2026-12-05 | LO TRINH FINAL | [REPORT_V11286.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11286_LO_TRINH_FINAL_20261205/REPORT_V11286.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11286_LO_TRINH_FINAL_20261205/CONVERSATION_CONTEXT_V11286_20261205.md) | ✓ |
