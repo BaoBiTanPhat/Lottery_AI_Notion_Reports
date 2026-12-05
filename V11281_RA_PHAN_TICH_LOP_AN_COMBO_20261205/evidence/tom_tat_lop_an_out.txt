@@ -1,0 +1,27 @@
+ĐO 3 LỚP ẨN COMBO-SUPER (FU-524) — tệp do_lop_an_2026-11-05_2026-12-04_dau_ra.txt · DO_LOP_AN_FU524=DAT
+miền-ngày 90 · có dòng combo 90 · chạy đủ 5 biến thể 90 · lỗi 0 · gọi provider 0 · gọi mạng 0
+tái lập: V0 (đủ lớp — mã đang phục vụ) = 2 số combo ĐÃ LƯU ở 11/90 miền-ngày (từ 02/12 — mã V11222: 9/9); bundle official phát lại với combo V0 = bundle ĐÃ LƯU: BT 80/90 · lô 2 số 58/90
+
+1) Combo-super — so với V0 (đủ lớp), số miền-ngày ĐỔI:
+   biến thể                       | đổi bộ 2 số | đổi số #1 (BT combo) | MN | MT | MB  (đổi bộ 2 số theo miền)
+   tắt PHASE 6 (trọng số học)     |   5/90 |   7/90 | 1/30 | 4/30 | 0/30
+   tắt Knowledge Weights          |   0/90 |   0/90 | 0/30 | 0/30 | 0/30
+   tắt lọc nóng/lạnh              |  60/90 |  46/90 | 13/30 | 19/30 | 28/30
+   tắt cả ba                      |  60/90 |  46/90 | 13/30 | 19/30 | 28/30
+
+2) Bundle OFFICIAL — combo = số V4 (tắt cả ba) thay vì V0, cùng mọi điều kiện khác: đổi BT 7/90 · đổi lô 2 số 16/90 · lỗi phát lại 0
+   2026-11-10 MB: BT official 83 → 09
+   2026-11-15 MT: BT official 71 → 61
+   2026-11-22 MT: BT official 21 → 27
+   2026-11-23 MB: BT official 79 → 42
+   2026-11-24 MT: BT official 35 → 89
+   2026-11-27 MT: BT official 42 → 98
+   2026-11-28 MB: BT official 43 → 27
+
+3) Mẫu tham số lớp ẩn (trạng thái hiện tại):
+   MN: Knowledge Weights prompt 0.35 · ai 0.35 · rule 0.3 · «tuần học» 42 · ai_penalized  ⇒ hệ số ML ×1.05 · AI ×1.05 (chỉ áp khi |hệ số − 1| > 0,05)
+   MT: Knowledge Weights prompt 0.55 · ai 0.15 · rule 0.3 · «tuần học» 2 · ai_penalized  ⇒ hệ số ML ×1.65 · AI ×0.45 (chỉ áp khi |hệ số − 1| > 0,05)
+   MB: Knowledge Weights prompt 0.35 · ai 0.35 · rule 0.3 · «tuần học» 42 · ai_penalized  ⇒ hệ số ML ×1.05 · AI ×1.05 (chỉ áp khi |hệ số − 1| > 0,05)
+   MB: 🧠 Learned Weights (MB/dow=4): {'ml_consensus': 1.306, 'cross_region': 1.205, 'ai_confirm': 1.187, 'hot_cold': 1.13}
+   MN: 🧠 Learned Weights (MN/dow=4): {'ml_consensus': 2.0, 'ai_confirm': 1.826, 'cross_region': 1.722, 'hot_cold': 1.647}
+   MT: 🧠 Learned Weights (MT/dow=4): {'ml_consensus': 1.796, 'cross_region': 1.778, 'ai_confirm': 1.522, 'hot_cold': 1.143}

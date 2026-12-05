@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-05 13:11:48 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-05 14:48:40 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -12,6 +12,7 @@
 | `FU-486` | `TD0312` | LSTM «đứng yên» — ngày đầu sau Câu D-3 top-10 đổi hẳn; ĐĂNG KÝ NGƯỠNG  | **06/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-454` | `KS0712-1` | Cổng tự kiểm `_v10800` hết đỏ (lượt 30/11 0 FAIL | **07/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
+| `FU-525` | `TK0812` | Ma trận đủ ngữ cảnh prompt AI chính thức theo yêu cầu A-10 + bản đồ đầ | **08/12** | `READY_TO_BUILD_MEASUREMENT_ONLY` |
 | `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-441` | `KS0912-2` | Hook Cursor chưa có ở Claude Code — ĐÃ NỐI 3 cổng commit (V11249); còn | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-500` | `UI0912` | Trang Cài đặt — phần đã rõ ĐÃ CÀI (V11224); còn «6 ô trọng số» + stati | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
@@ -19,6 +20,7 @@
 | `FU-521` | `UI1012-1` | Giao diện luật đóng băng + nhãn «Manual Rules» (QD-095 khoản 3) — ảnh  | **10/12** | `OWNER_DECISION_NEEDED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-524` | `QD1312-4` | Combo-super còn 3 lớp đổi điểm trước khi chọn số (trọng số học | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-523` | `UI1312` | Ảnh đề xuất gộp 5 chỗ ngoài ảnh QD-096 (thẻ WR trang Cài đặt | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-516` | `KS1312-5` | Registry còn 3 model token ACTIVE không ai gọi (deepseek-reasoner | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-434` | `SC1312-3` | Nhánh hết giờ không ghi dòng chẩn đoán — PHÁT HIỆN: cố ý từ thiết kế ( | **13/12** | `MEASURED_ROOT_CAUSE_FOUND` |
@@ -51,7 +53,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11280` — FU523 DE XUAT GOP 5 CHO (2026-12-05)
+**Báo cáo mới nhất:** `V11281` — RA PHAN TICH LOP AN COMBO (2026-12-05)
 
 ---
 
