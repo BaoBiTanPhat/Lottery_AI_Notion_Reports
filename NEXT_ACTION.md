@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-06 01:56:15 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-06 03:00:30 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -18,10 +18,11 @@
 | `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-530` | `SC1312-7` | smart-ml / smart-ensemble chọn 2 số trong vùng giao theo THỨ TỰ BĂM —  | **13/12** | `MEASURED_ROOT_CAUSE` |
+| `FU-524` | `QD1312-4` | Bản đồ đầu-cuối XONG (134 lớp) — chờ owner trả lời Q10 | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-528` | `SC1312-6` | /choi tính lại nhãn khuyến nghị sau giờ xổ — MT 05/12 21:00 hiện NGHỈ  | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-529` | `QD1312-5` | «Hai lựa chọn» xiên 2 | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-527` | `TK1312` | F05 hướng dẫn vận hành một trang (thiết kế FINAL, ưu tiên P0) — chưa l | **13/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-524` | `QD1312-4` | Bản đồ đầu-cuối các lớp chỉnh số (combo 3 lớp + 5 lớp chỉnh phiếu AI n | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-493` | `KS1312-2` | Học lại: seed + cổng kiểm hợp lệ + lưới đỡ xét mọi tệp — KHÔNG chặn FI | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-429` | `SC1312-2` | Ghi đè MN V10640: bản ghi FINAL mô tả số TRƯỚC ghi đè — phạm vi mở rộn | **13/12** | `MEASURED_ROOT_CAUSE_FOUND` |
 | `FU-516` | `KS1312-5` | 3 model token ACTIVE — KHÔNG đóng với lý do «cửa khẩn cấp còn gọi được | **13/12** | `MEASURED_ROOT_CAUSE` |
@@ -54,7 +55,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11289` — CHOI V2 XIN DUYET (2026-12-06)
+**Báo cáo mới nhất:** `V11290` — BAN DO DAU CUOI (2026-12-06)
 
 ---
 

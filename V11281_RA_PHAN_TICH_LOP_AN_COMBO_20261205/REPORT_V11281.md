@@ -57,6 +57,10 @@ chọn top-2 có ngưỡng chênh điểm 30% (`COMBO_TOP_N = 2` · `SCORE_GAP_T
   V11001 đã gỡ khỏi prompt; kiểm nguồn 7 năm (V11212) không thấy «số nóng» có lợi thế.
 - **Đường tới số chính thức:** combo-super là 1 trong 10 phiếu official (QD-087) — mọi lớp trên đi vào bundle qua đúng một phiếu.
 
+> ⚠ **RÚT LẠI — RL-106 (06/12/2026, V11290)** — «lạnh ×0,3» SAI: mã đang chạy nhân LẠNH ×0,6 (combo_super.py:669); ×0,3 chỉ còn trong chú thích cũ (combo_super.py:607) — sổ theo dõi đã ghi từ 21/08 (FU-394 · QD-069: nhánh ×0,3 là mã chết). Đúng: lạnh ×0,6 · mát ×0,7 · ấm ×1,2 · nóng ×1,5.
+
+> ⚠ **RÚT LẠI — RL-107 (06/12/2026, V11290)** — «MT: ML ×1,65 / chỉ-AI ×0,45» SAI: hệ số Knowledge Weights lấy MAX theo loại nguồn và mệnh đề combo_super.py:2244 cộng pw·3 cả cho số chỉ-AI ⇒ MT ×1,65 cho MỌI số (nhân đều, không đổi thứ hạng); MN/MB hệ số 1,05 không vượt ngưỡng |m−1| > 0,05 (combo_super.py:2249) nên không áp ⇒ KW hiện gần như không có tác dụng — khớp phát lại «tắt KW 0/90» (V11281).
+
 **Phát lại 30 ngày** (05/11 → 04/12, 90 miền-ngày đủ 5 biến thể; bản sao máy chủ, mã đang phục vụ, chặn mạng + cấm gọi provider: gọi provider 0 ·
 gọi mạng 0; WR / BT nhìn qua view `date < D`, mốc = giờ bắt đầu lượt combo đã lưu, pool AI như ngày đó — khung của bộ phát lại V11222).
 Tái lập: V0 (đủ lớp) = 2 số combo đã lưu ở 11/90 miền-ngày — từ 02/12 (mã V11222) 9/9; bundle

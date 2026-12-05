@@ -116,6 +116,10 @@ lượt (~5 điểm %) — vẫn là phần lớn. 501 dòng `scheduler_logs` c�
 - Lỗi đã chứng minh vs giả thuyết: **đã chứng minh** — bộ đếm tuần KW sai · ô PHASE 6 trộn hai cách đếm · log `AI_wt=0.1` MN lệch mã (MN/MT = 1,0).
   **Giả thuyết, không đo** — ba lớp làm tốt/xấu tỉ lệ trúng (QD-085 G1 đã đóng mục tiêu này).
 
+> ⚠ **RÚT LẠI — RL-106 (06/12/2026, V11290)** — «lạnh ×0,3» SAI: mã đang chạy nhân LẠNH ×0,6 (combo_super.py:669); ×0,3 chỉ còn trong chú thích cũ (combo_super.py:607) — sổ theo dõi đã ghi từ 21/08 (FU-394 · QD-069: nhánh ×0,3 là mã chết). Đúng: lạnh ×0,6 · mát ×0,7 · ấm ×1,2 · nóng ×1,5.
+
+> ⚠ **RÚT LẠI — RL-107 (06/12/2026, V11290)** — «MT: ML ×1,65 / chỉ-AI ×0,45» SAI: hệ số Knowledge Weights lấy MAX theo loại nguồn và mệnh đề combo_super.py:2244 cộng pw·3 cả cho số chỉ-AI ⇒ MT ×1,65 cho MỌI số (nhân đều, không đổi thứ hạng); MN/MB hệ số 1,05 không vượt ngưỡng |m−1| > 0,05 (combo_super.py:2249) nên không áp ⇒ KW hiện gần như không có tác dụng — khớp phát lại «tắt KW 0/90» (V11281).
+
 **PHÁT HIỆN MỚI — phạm vi rộng hơn ba lớp của combo** (grep 05/12 23:57, RM-10): `get_learned_weights` (đọc chính các ô trộn ở 1a) có điểm gọi trong mã
 phục vụ ngoài PHASE 6: `combo_super.py:1101` (trong `_run_ai_models`) · `2448` · `2652` · `ensemble_voting.py:162` (`run_ensemble_prediction`) · `main.py:8918`
 · `scheduler.py:1931` (bộ chấm hằng ngày) · `3917` · `4355` (`_run_ai_models_predict`) · `5934` (`_rerun_mb_ai_after_mt_verify`) · API `main.py:4328`.

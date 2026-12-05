@@ -1,0 +1,502 @@
+C2 — BẢN ĐỒ ĐẦU-CUỐI · CHẶNG 2: 3 AI CHÍNH THỨC — phép đo CHỈ ĐỌC (DB máy chủ mode=ro + query_only · trace · nhật ký dịch vụ · sha mã)
+giờ đo (đồng hồ máy chủ): 2026-12-06T01:31:19+07:00 · múi giờ tiến trình máy chủ: +0700
+Không chấm trúng/trượt (QD-085 G1): không đọc cột status/hit. Cửa sổ: 20/11–05/12/2026; dòng 3 AI = claude-opus-4-6 · gemini-2.5-flash · gpt-oss-120b.
+
+== [A] MÃ ĐANG ĐỌC = MÃ ĐANG CHẠY? (sha256 bỏ CR, 16 hex) ==
+  KHỚP  gpt_analyzer.py                máy chủ ff0db2020a70cb0c · kho ff0db2020a70cb0c
+  KHỚP  scheduler.py                   máy chủ 9dbf20941b62bb94 · kho 9dbf20941b62bb94
+  KHỚP  strength_calibrator.py         máy chủ 44226fe9cc294163 · kho 44226fe9cc294163
+  KHỚP  post_filter.py                 máy chủ aa5483b50e6834ee · kho aa5483b50e6834ee
+  KHỚP  prediction_guard.py            máy chủ 7314b4416675cf52 · kho 7314b4416675cf52
+  KHỚP  database.py                    máy chủ 2279b9a538d4c51f · kho 2279b9a538d4c51f
+  KHỚP  sliding_window.py              máy chủ 02d515c7d86fcda1 · kho 02d515c7d86fcda1
+  KHỚP  statistical_analyzer.py        máy chủ 94ac97ed0084ef0f · kho 94ac97ed0084ef0f
+  KHỚP  _v11185_roster_goi_token.py    máy chủ dcd25647bb132d6f · kho dcd25647bb132d6f
+  KHỚP  _v11184_cach_ly_provider.py    máy chủ 08829f18c8be78c7 · kho 08829f18c8be78c7
+  KHỚP  _v10782_freeze.py              máy chủ 0e96816092d285fe · kho 0e96816092d285fe
+  KHỚP  main.py                        máy chủ 849ae5250dea308a · kho 849ae5250dea308a
+  KHỚP  combo_super.py                 máy chủ b1145f6a9bd05f7c · kho b1145f6a9bd05f7c
+  KHỚP  model_registry.py              máy chủ 4d421b4dedbfe949 · kho 4d421b4dedbfe949
+  ⇒ 14/14 tệp khớp — số dòng trích trong bản đồ là số dòng của mã đang chạy
+
+== [B] CÀI ĐẶT (app_settings) + CỜ MÔI TRƯỜNG không bí mật ==
+  rules           rule_brave_mode                  = "0"                                          cập nhật 2026-02-25T00:31:35.889228+07:00
+  rules           rule_cluster                     = "1"                                          cập nhật 2026-02-25T00:31:35.876812+07:00
+  rules           rule_confirm_threshold           = "8"                                          cập nhật 2026-02-25T00:31:35.891794+07:00
+  rules           rule_cross                       = "1"                                          cập nhật 2026-02-25T00:31:35.880274+07:00
+  rules           rule_min_strength_for_chot       = "5"                                          cập nhật 2026-02-25T00:31:35.892933+07:00
+  rules           rule_min_strength_for_chot_MB    = "6"                                          cập nhật 2026-02-14T15:30:28.441955
+  rules           rule_min_strength_for_chot_MN    = "5"                                          cập nhật 2026-02-14T15:30:28.446733
+  rules           rule_min_strength_for_chot_MT    = "5"                                          cập nhật 2026-02-14T15:30:28.448754
+  rules           rule_mirror                      = "1"                                          cập nhật 2026-02-25T00:31:35.878934+07:00
+  rules           rule_skip_threshold              = "6"                                          cập nhật 2026-02-25T00:31:35.890560+07:00
+  sliding_window  optimal_MB                       = {"best_window": 30, "khoa": ["all_results", "best_lift", "best_window", "optimized_at"]} cập nhật 2026-02-10 05:57:40
+  sliding_window  optimal_MN                       = {"best_window": 15, "khoa": ["all_results", "best_lift", "best_window", "optimized_at"]} cập nhật 2026-02-10 05:57:05
+  sliding_window  optimal_MT                       = {"best_window": 30, "khoa": ["all_results", "best_lift", "best_window", "optimized_at"]} cập nhật 2026-02-10 05:57:26
+  system          ai_predict_mb_time               = "17:42"                                      cập nhật 2026-04-05 04:28:01
+  system          ai_predict_mn_time               = "05:15"                                      cập nhật 2026-07-31T14:51:04.431876+07:00
+  system          ai_predict_mt_time               = "16:42"                                      cập nhật 2026-04-05 04:28:01
+  system          prediction_mode                  = "HYBRID"                                     cập nhật 2026-02-15T15:42:41.510668
+  system          schedule_mb                      = "18:30"                                      cập nhật 2026-02-15T15:42:41.509426
+  system          schedule_mn                      = "16:30"                                      cập nhật 2026-04-05 04:28:01
+  system          schedule_mt                      = "17:30"                                      cập nhật 2026-04-05 04:28:01
+  system          statistical_depth                = "60"                                         cập nhật 2026-02-15T15:42:41.511833
+  khoá Fix5/Fix6 (weights backtest_*): 0 ⇒ Fix5/Fix6 KHÔNG BAO GIỜ chạy
+  cờ trong tệp môi trường: {'MB_PROMPT_DOCTRINE_ENABLE': '1', 'AI_PARALLEL_ENABLE': '1', 'AI_PARALLEL_WORKERS': '5'} · cờ trong môi trường tiến trình dịch vụ: {'LLM_CONTEXT_ONLY_V2_LANE': 'all'}
+  khoá KHÔNG đặt ở cả hai nơi ⇒ mã dùng mặc định: OWNER_AI_TOKEN_ONCE_DAILY_ONLY '1' = bật · LLM_CONTEXT_ONLY_V2 rỗng · AI_MODEL_HARD_TIMEOUT_SEC 300 · AI_MODEL_SOFT_CONTINUE_SEC 90
+  dòng log «[PARALLEL] … BẬT» (bể gọi song song đang bật thật) 20/11 → 06/12: 48 — gọi song song, xử lý + ghi DB vẫn tuần tự (scheduler.py:4738-4783); MB_PROMPT_DOCTRINE_ENABLE=1 bị chặn bởi gpt_analyzer.py:903 _GO_MB_RULE_STACK_14B = True
+
+== [C] LƯỢT NÀO · GIỜ NÀO · TỪNG MIỀN (20/11–05/12) ==
+ĐỊNH NGHĨA: «bắt đầu» = dòng [TOKEN_ROSTER] region=X trong scheduler_logs (giờ UTC +7); «xong» = created_at muộn nhất của 3 dòng AI;
+  «dư so với hạn» = hạn §55 (MN 15:45 · MT 16:58 · MB 17:58) − «xong». run_source đọc thẳng từ dòng predictions.
+  -- MN (hạn 15:45) --
+   ngày   lệnh kích hoạt (giờ/nguồn)        roster     3 dòng AI (giờ tạo)        run_source        dư so với hạn   late
+   11-20  05:15/auto_daily                  05:15:00   05:15:45→05:15:45     auto_daily          629 phút   0
+   11-21  05:15/auto_daily                  05:15:00   05:15:43→05:15:48     auto_daily          629 phút   0
+   11-22  05:15/auto_daily                  05:15:00   05:15:41→05:15:41     auto_daily          629 phút   0
+   11-23  05:15/auto_daily                  05:15:00   05:15:32→05:15:32     auto_daily          629 phút   0
+   11-24  05:15/auto_daily                  05:15:00   05:15:56→05:15:56     auto_daily          629 phút   0
+   11-25  05:15/auto_daily                  05:15:00   05:15:42→05:16:13     auto_daily          629 phút   0
+   11-26  05:15/auto_daily                  05:15:00   05:16:04→05:16:04     auto_daily          629 phút   0
+   11-27  05:15/auto_daily                  05:15:00   05:16:05→05:16:05     auto_daily          629 phút   0
+   11-28  05:15/auto_daily                  05:15:00   05:16:01→05:16:02     auto_daily          629 phút   0
+   11-29  05:15/auto_daily                  05:15:00   05:16:06→05:16:07     auto_daily          629 phút   0
+   11-30  05:15/auto_daily                  05:15:00   05:15:59→05:16:00     auto_daily          629 phút   0
+   12-01  05:15/auto_daily                  05:15:00   05:16:01→05:16:02     auto_daily          629 phút   0
+   12-02  05:15/auto_daily                  05:15:02   05:16:00→05:16:01     auto_daily          629 phút   0
+   12-03  05:15/auto_daily                  05:15:00   05:15:57→05:15:57     auto_daily          629 phút   0
+   12-04  05:15/auto_daily                  05:15:00   05:15:39→05:15:39     auto_daily          629 phút   0
+   12-05  05:15/auto_daily                  05:15:00   05:15:40→05:15:41     auto_daily          629 phút   0
+   ⇒ MN: bắt đầu 05:15:00–05:15:02 · xong 05:15:32–05:16:13 · dư so với hạn 629–629 phút
+  -- MT (hạn 16:58) --
+   ngày   lệnh kích hoạt (giờ/nguồn)        roster     3 dòng AI (giờ tạo)        run_source        dư so với hạn   late
+   11-20  16:40/ai_chain                    16:40:00   16:40:43→16:41:55     ai_chain             16 phút   0
+   11-21  16:41/ai_chain                    16:41:01   16:41:44→16:43:14     ai_chain             15 phút   0
+   11-22  16:38/ai_chain                    16:38:59   16:39:37→16:40:34     ai_chain             17 phút   0
+   11-23  16:42/fallback, 16:43/ai_chain    16:43:02   16:43:52→16:45:22     ai_chain             13 phút   0
+   11-24  16:35/ai_chain                    16:35:55   16:36:36→16:37:58     ai_chain             20 phút   0
+   11-25  16:35/ai_chain                    16:35:13   16:36:12→16:37:16     ai_chain             21 phút   0
+   11-26  16:37/ai_chain                    16:37:19   16:38:16→16:38:17     ai_chain             20 phút   0
+   11-27  16:41/ai_chain                    16:41:22   16:42:27→16:43:37     ai_chain             14 phút   0
+   11-28  16:40/ai_chain                    16:40:45   16:41:45→16:43:16     ai_chain             15 phút   0
+   11-29  16:40/ai_chain                    16:40:38   16:41:36→16:42:27     ai_chain             16 phút   0
+   11-30  16:40/ai_chain                    16:40:36   16:41:42→16:42:49     ai_chain             15 phút   0
+   12-01  16:38/ai_chain                    16:38:25   16:39:32→16:41:02     ai_chain             17 phút   0
+   12-02  16:34/ai_chain                    16:34:46   16:35:39→16:35:40     ai_chain             22 phút   0
+   12-03  16:35/ai_chain                    16:35:48   16:36:41→16:36:41     ai_chain             21 phút   0
+   12-04  16:38/ai_chain                    16:38:46   16:39:27→16:39:27     ai_chain             19 phút   0
+   12-05  16:39/ai_chain                    16:39:48   16:40:57→16:40:57     ai_chain             17 phút   0
+   ⇒ MT: bắt đầu 16:34:46–16:43:02 · xong 16:35:40–16:45:22 · dư so với hạn 13–22 phút
+  -- MB (hạn 17:58) --
+   ngày   lệnh kích hoạt (giờ/nguồn)        roster     3 dòng AI (giờ tạo)        run_source        dư so với hạn   late
+   11-20  17:30/ai_chain                    17:30:19   17:31:01→17:31:01     ai_chain             27 phút   0
+   11-21  17:31/ai_chain                    17:31:53   17:32:36→17:32:36     ai_chain             25 phút   0
+   11-22  17:30/ai_chain                    17:30:21   17:31:18→17:31:18     ai_chain             27 phút   0
+   11-23  17:30/ai_chain                    17:30:21   17:31:01→17:31:02     ai_chain             27 phút   0
+   11-24  17:31/ai_chain                    17:31:20   17:32:17→17:32:17     ai_chain             26 phút   0
+   11-25  17:30/ai_chain                    17:30:39   17:31:31→17:32:02     ai_chain             26 phút   0
+   11-26  17:30/ai_chain                    17:30:38   17:31:36→17:31:36     ai_chain             26 phút   0
+   11-27  17:31/ai_chain                    17:31:12   17:32:12→17:35:06     ai_chain             23 phút   0
+   11-28  17:32/ai_chain                    17:32:11   17:33:15→17:33:15     ai_chain             25 phút   0
+   11-29  17:30/ai_chain                    17:30:44   17:31:38→17:31:39     ai_chain             26 phút   0
+   11-30  17:30/ai_chain                    17:30:43   17:31:36→17:31:55     ai_chain             26 phút   0
+   12-01  17:30/ai_chain                    17:30:41   17:31:34→17:31:34     ai_chain             26 phút   0
+   12-02  17:31/ai_chain                    17:31:07   17:32:06→17:32:07     ai_chain             26 phút   0
+   12-03  17:30/ai_chain                    17:30:07   17:30:58→17:30:58     ai_chain             27 phút   0
+   12-04  17:30/ai_chain                    17:30:38   17:31:42→17:31:43     ai_chain             26 phút   0
+   12-05  17:31/ai_chain                    17:31:39   17:33:00→17:33:01     ai_chain             25 phút   0
+   ⇒ MB: bắt đầu 17:30:07–17:32:11 · xong 17:30:58–17:35:06 · dư so với hạn 23–27 phút
+  -- đường dự phòng / khoá (đếm dòng scheduler_logs 20/11 → 06/12) --
+   lệnh kích hoạt theo (miền, nguồn): MB/ai_chain=16 · MN/auto_daily=16 · MT/ai_chain=16 · MT/fallback=1
+   ONCE_DAILY_BLOCK         39   2026-11-20 16:42:00 🚫 [AI_ONCE_DAILY_BLOCK] MT (2026-11-20): token/provider AI already attempted today (state=RUNNING lease_con=480s). Owner contract: no manual refill, n
+   DUPLICATE_PREVENTED       0   
+   FINAL_LOCK_PASSED         0   
+   BLOCKED_PRECONDITION      1   2026-11-23 16:42:00 [AI_TOKEN_STATE] MT 2026-11-23: state=BLOCKED_PRECONDITION run_id=MT_2026-11-23_f47b2100 source=fallback reason=MN:0/3,D2=OK
+   FALLBACK_BLOCKED          1   2026-11-23 16:42:00 🚫 [FALLBACK_BLOCKED] MT (2026-11-23): fallback cron BLOCKED. Upstream actuals not complete (MN:0/3,D2=OK). B-STRICT policy: no predict on unverified u
+   FALLBACK_CLEAR            0   
+   MB_WATCHDOG_DA_DU         8   2026-11-28 17:55:00 ✅ [MB_WATCHDOG] 2026-11-28: prediction already complete (ai_chain=5, bundle=1)
+   MB_WATCHDOG_CHAY          8   2026-11-20 17:55:00 🚑 [MB_WATCHDOG] 2026-11-20: MB prediction incomplete (ai_chain=4, rerun=7, bundle=1, holiday_advisory=0). Running AI chain now. Upstream: MN:3/3,D2=OK
+   MB_WATCHDOG_KHAC          0   
+   TOKEN_ROSTER_INVALID      0   
+   LOCK_SKIP_AI_CHAIN        0   
+   DIVERSITY                32   2026-11-26 05:16:06 🔍 Diversity Pass V10.5: checking MN for herding...
+   SOFT_CONTINUE            16   2026-11-20 17:32:31 ⏭️ [SOFT_CONTINUE_90S] glm-5.1 → MB: chưa có output sau 90s; chạy model kế tiếp, chờ tối đa 300s để nhận output muộn
+   LI_LOI                    0   
+  -- kết thúc lượt gọi từng model ([MODEL_CALL_END], 20/11 → 06/12) --
+   MB claude-opus-4-6    OK                           11
+   MB gemini-2.5-flash   OK                           16
+   MB gpt-oss-120b       FAIL                         1
+   MB gpt-oss-120b       OK                           14
+   MB gpt-oss-120b       OK_AFTER_SOFT_CONTINUE_90S   1
+   MN claude-opus-4-6    OK                           10
+   MN gemini-2.5-flash   OK                           16
+   MN gpt-oss-120b       FAIL                         1
+   MN gpt-oss-120b       OK                           15
+   MT claude-opus-4-6    OK                           11
+   MT gemini-2.5-flash   OK                           16
+   MT gpt-oss-120b       EMPTY_PROVIDER_OUTPUT        1
+   MT gpt-oss-120b       FAIL                         1
+   MT gpt-oss-120b       OK                           14
+  dòng chẩn đoán rỗng (official_diagnostic) của 3 AI trong cửa sổ: 4 2026-11-25 MB gpt-oss-120b · 2026-11-25 MN gpt-oss-120b · 2026-11-25 MT gpt-oss-120b · 2026-12-01 MT gpt-oss-120b
+  dòng late=1 của 3 AI trong cửa sổ: 0 · số dòng 3 AI: 128 · lane: {'OFFICIAL': 128}
+  -- dữ liệu nguồn + độ phủ thượng nguồn (dạng dòng log, số đã thay <n>) --
+     16 × 2026-11-20 05:15:00 📦 Source data MN: MB(D-1)=1, MT(D-1)=3, MN(D-1)=3 đài
+     16 × 2026-11-20 16:40:00 📦 [PILOT] Source data MT: MT(D-1)=3, MB(D-1)=1, MN(D-1)=3, MN(D)=3 đài
+     16 × 2026-11-20 16:40:00 ✅ [UPSTREAM_COVERAGE] MT←MN(D): 3/3 = COMPLETE D2=OK
+     16 × 2026-11-20 17:30:19 📦 [PILOT] Source data MB: MT(D-1)=3, MB(D-1)=1, MN(D-1)=3, MN(D)=3, MT(D)=2 đài
+     16 × 2026-11-20 17:30:19 ✅ [UPSTREAM_COVERAGE] MB←MN(D):3/3=OK,D2=OK | MT(D):2/2=OK,D2=OK
+
+== [D] REGIME PROMPT TỪNG LƯỢT (prediction_trace.jsonl, 3 AI, 20/11–05/12) ==
+  kích thước trace: 40210 KB · số dòng 3 AI trong cửa sổ: 150 
+  lượt official ĐẦU TIÊN mang regime CONTEXT_ONLY_V2 (thuần ngữ cảnh): 2026-12-04 05:15:03
+  regime            miền  lane_mode  shadow  n   ký tự payload (min–trung vị–max)   dấu ô nhiễm   gói ngữ cảnh (ký tự)   rules  prompt_version
+  CONTEXT_ONLY_V2   MB    all        False    6  15360–15499–15499                  {0: 6}        [692]                  ['17'] ['PB-22.0']
+  CONTEXT_ONLY_V2   MN    all        False    6  14869–14922–14922                  {0: 6}        [585]                  ['17'] ['PB-22.0']
+  CONTEXT_ONLY_V2   MT    all        False    6  15181–15355–15355                  {0: 6}        [585]                  ['17'] ['PB-22.0']
+  LEGACY_PROMPT     MB    shadow     False   46  16699–24149–24726                  {4: 43, 5: 3} [14549, 14753, 14879, 14895, 14920, 1492 ['17'] ['PB-20.1', 'PB-20.2']
+  LEGACY_PROMPT     MN    shadow     False   48  15783–23790–24130                  {5: 14, 4: 34} [10398, 10552, 10593, 10640, 10676, 1071 ['17'] ['PB-20.1', 'PB-20.2']
+  LEGACY_PROMPT     MT    shadow     False   38  16357–24117–24878                  {5: 5, 4: 33} [10247, 10425, 10460, 10510, 10546, 1061 ['17'] ['PB-20.1', 'PB-20.2']
+  lượt THUẦN từng (ngày, miền, model): ký tự payload · dấu ô nhiễm · finish_reason · độ trễ (s) · strength trong trace (đã qua trần MB)
+   2026-12-04 MB claude-opus-4-6    15360 ký tự · ô nhiễm 0 · end_turn · 63.5 s · str 5.0 · số ['57'] · sha 8385f3896f81
+   2026-12-04 MB gemini-2.5-flash   15360 ký tự · ô nhiễm 0 · FinishReason.STOP · 2.9 s · str 5.0 · số ['53'] · sha 8385f3896f81
+   2026-12-04 MB gpt-oss-120b       15360 ký tự · ô nhiễm 0 · stop · 19.0 s · str 6.0 · số ['57', '27'] · sha 8385f3896f81
+   2026-12-04 MN claude-opus-4-6    14869 ký tự · ô nhiễm 0 · end_turn · 38.1 s · str 5.5 · số ['54'] · sha 971b0256f374
+   2026-12-04 MN gemini-2.5-flash   14869 ký tự · ô nhiễm 0 · FinishReason.STOP · 3.0 s · str 6.5 · số ['54', '71'] · sha 971b0256f374
+   2026-12-04 MN gpt-oss-120b       14869 ký tự · ô nhiễm 0 · stop · 14.5 s · str 5.0 · số ['54'] · sha 971b0256f374
+   2026-12-04 MT claude-opus-4-6    15181 ký tự · ô nhiễm 0 · end_turn · 40.4 s · str 5.5 · số ['07'] · sha 584f34930195
+   2026-12-04 MT gemini-2.5-flash   15181 ký tự · ô nhiễm 0 · FinishReason.STOP · 3.2 s · str 6.5 · số ['43', '34'] · sha 584f34930195
+   2026-12-04 MT gpt-oss-120b       15181 ký tự · ô nhiễm 0 · stop · 22.0 s · str 5.0 · số ['64'] · sha 584f34930195
+   2026-12-05 MB claude-opus-4-6    15499 ký tự · ô nhiễm 0 · end_turn · 81.3 s · str 6.0 · số ['34'] · sha c93d36a59729
+   2026-12-05 MB gemini-2.5-flash   15499 ký tự · ô nhiễm 0 · FinishReason.STOP · 3.0 s · str 6.0 · số ['34', '43'] · sha c93d36a59729
+   2026-12-05 MB gpt-oss-120b       15499 ký tự · ô nhiễm 0 · stop · 13.6 s · str 6.0 · số ['34'] · sha c93d36a59729
+   2026-12-05 MN claude-opus-4-6    14922 ký tự · ô nhiễm 0 · end_turn · 39.9 s · str 5.5 · số ['57'] · sha 1a47e9f908a2
+   2026-12-05 MN gemini-2.5-flash   14922 ký tự · ô nhiễm 0 · FinishReason.STOP · 2.9 s · str 6.5 · số ['57', '16'] · sha 1a47e9f908a2
+   2026-12-05 MN gpt-oss-120b       14922 ký tự · ô nhiễm 0 · stop · 30.0 s · str 8.0 · số ['16', '63'] · sha 1a47e9f908a2
+   2026-12-05 MT claude-opus-4-6    15355 ký tự · ô nhiễm 0 · end_turn · 68.9 s · str 8.0 · số ['43'] · sha 70b30bef7b78
+   2026-12-05 MT gemini-2.5-flash   15355 ký tự · ô nhiễm 0 · FinishReason.STOP · 3.5 s · str 6.5 · số ['43', '54'] · sha 70b30bef7b78
+   2026-12-05 MT gpt-oss-120b       15355 ký tự · ô nhiễm 0 · stop · 18.6 s · str 7.0 · số ['43', '20'] · sha 70b30bef7b78
+
+== [E] NHẬT KÝ DỊCH VỤ — DẤU «BỎ KHỐI / BƠM KHỐI» TỪNG NGÀY (print của gpt_analyzer, giờ VN) ==
+  phạm vi nhật ký đọc được: 2026-11-29T13:00:00+07:00 → 2026-12-06T01:30:00+07:00 · 44355 dòng · rc=0
+  ngày            p19_bo p19_inject      tk_bo  tk_inject     p12_bo p12_inject     p11_bo p11_inject    p14a_bo p14a_injec     p15_bo     p20_bo ctxonly_la   ctx_pack rules_nguo  rules_tat    sliding     mbhard      trace json_repai json_lenie      reuse  debug_raw  pf_ketqua    pf_cold    pf_cool
+  2026-11-29           0          9          0          9          0          9          0         13          0          9          0          0          0          9         12         12          2          2          9          0          0          0          9          7          1          3
+  2026-11-30           0         14          0         14          0         13          0         14          0         14          0          0          0         14         17         17          3          1         14          0          0          0         14         12          0          3
+  2026-12-01           0         14          0         13          0         14          0         13          0         14          0          0          0         14         17         17          3          0         13          1          0          0         14         11          1          4
+  2026-12-02           0         10          0         10          0         10          0         10          0          9          0          0          0         10         10         10          3          0         10          0          0          0         10          9          2          2
+  2026-12-03           0          9          0          9          0          9          0          9          0          9          0          0          0          9          9          9          3          0          9          0          0          0          9          9          0          7
+  2026-12-04           9          0          9          0          9          0          9          0          9          0         18          9          9          9          9          9          3          1          9          0          0          0          9          9          1          1
+  2026-12-05           9          0          9          0          9          0          9          0          9          0         18          9          9          9          9          9          3          3          9          0          0          0          9          9          0          1
+  -- câu phân biệt (số thay <n>), đếm cả cửa sổ --
+   [rules_nguong]   83 × [RULES] Ngưỡng: SKIP < <n>, CHỐT ≥ <n>
+   [rules_tat]   83 × [RULES] Disabled methods: None
+   [rules_custom]   82 × [RULES] Custom prompt archived only: <n> chars (legacy head fragment would be <n> chars) — not injected at runtime
+   [rules_custom]    1 × [V<n> Phase <n>] Injected history for <n> stations[RULES] Custom prompt archived only: <n> chars (legacy head fragment would be <n> chars) — not injected at runtime
+   [sliding]    7 × [SLIDING-WINDOW] MT: Using stored optimal window = <n> days
+   [sliding]    7 × [SLIDING-WINDOW] MB: Using stored optimal window = <n> days
+   [sliding]    6 × [SLIDING-WINDOW] MN: Using stored optimal window = <n> days
+   [ctxonly_lane]    6 × [CONTEXT_ONLY_V<n>] lane=shadow model=claude-opus-<n>-<n> → prompt NGỮ CẢNH THUẦN
+   [ctxonly_lane]    6 × [CONTEXT_ONLY_V<n>] lane=shadow model=gemini-<n>-flash → prompt NGỮ CẢNH THUẦN
+   [ctxonly_lane]    4 × [CONTEXT_ONLY_V<n>] lane=shadow model=gpt-oss-<n>b → prompt NGỮ CẢNH THUẦN
+   [ctxonly_lane]    2 × [CONTEXT_ONLY_V<n>] lane=shadow model=gpt-oss-<n>b → prompt NGỮ CẢNH THUẦN[SCHEDULER] [PARALLEL] 🏊 BỂ <n> chỗ BẬT: start trước <n>/<n> model, hàng đợi <n> (rolling — xử lý vẫn tuần
+   [ctxonly_v11160]   14 × [CONTEXT_ONLY_V<n>][V<n>] model=gpt-oss-<n>b thuộc SHADOW_GATE_MODELS nhưng lượt NÀY là OFFICIAL → GIỮ prompt cũ, KHÔNG cho ăn prompt thí nghiệm
+   [ctxonly_v11160]    1 × [CONTEXT_ONLY_V<n>][V<n>] model=gpt-oss-<n>b thuộc SHADOW_GATE_MODELS nhưng lượt NÀY là OFFICIAL → GIỮ prompt cũ, KHÔNG cho ăn prompt thí nghiệm[SCHEDULER] [PARALLEL] 🏊 BỂ <n> chỗ 
+   [p19_bo]   16 × [V<n> Phase <n>][THUẦN NGỮ CẢNH] bỏ TRÍ TUỆ TỰ HỌC — WR / trọng số yếu tố (FU-<n> · QD-<n>)
+   [p19_bo]    1 × [V<n> Phase <n>][THUẦN NGỮ CẢNH] bỏ TRÍ TUỆ TỰ HỌC — WR / trọng số yếu tố (FU-<n> · QD-<n>)[SCHEDULER] 🔄 Đang chạy claude-opus-<n>-<n> → MT (attempt <n>/<n>)...
+   [p19_bo]    1 ×   📍 [V<n>] Deep Focus: Thứ Bảy, target=MB, đài=[Nam Định][V<n> Phase <n>][THUẦN NGỮ CẢNH] bỏ TRÍ TUỆ TỰ HỌC — WR / trọng số yếu tố (FU-<n> · QD-<n>)
+   [p19_inject]   54 × [V<n> Phase <n>] Injected learned intelligence (<n> chars)
+   [p19_inject]    1 × [V<n> Phase <n>] Injected learned intelligence (<n> chars)[RULE_ENGINE-fix<n>] 🔒 WEAK MT_CN (score=<n><<n>) → READY_STRONG only
+   [p19_inject]    1 × [V<n> Phase <n>] Injected history for <n> stations[V<n> Phase <n>] Injected learned intelligence (<n> chars)
+   [tk_inject]   43 × [THỐNG KÊ] Đã inject <n> ký tự dữ liệu thống kê CONDENSED (<n> ngày, source=DB) vào prompt
+   [tk_inject]    2 × [THỐNG KÊ] Đã inject <n> ký tự dữ liệu thống kê CONDENSED (<n> ngày, source=DB) vào prompt[STAT] ④ Trends: <n> trending UP
+   [tk_inject]    1 × [STAT] ⚡ Using LEARNED weights for MT: {'convergence': <n>, 'trend': <n>, 'gan': <n>, 'recency': <n>}[THỐNG KÊ] Đã inject <n> ký tự dữ liệu thống kê CONDENSED (<n> ngày, source=DB)
+   [tk_inject]    1 × [STAT] ⑤ Pairs: <n> significant pairs[THỐNG KÊ] Đã inject <n> ký tự dữ liệu thống kê CONDENSED (<n> ngày, source=DB) vào prompt
+   [tk_inject]    1 × [STAT] ⑦ Score: Top <n> = ['<n>', '<n>', '<n>', '<n>', '<n>', '<n>', '<n>', '<n>', '<n>', '<n>'][THỐNG KÊ] Đã inject <n> ký tự dữ liệu thống kê CONDENSED (<n> ngày, source=DB) vào 
+   [tk_inject]    1 × [STAT] ⚡ Using LEARNED weights for MN: {'convergence': <n>, 'trend': <n>, 'gan': <n>, 'recency': <n>}[THỐNG KÊ] Đã inject <n> ký tự dữ liệu thống kê CONDENSED (<n> ngày, source=DB)
+   [p12_inject]   41 × [Phase <n>] Đã inject <n> ký tự CHỈ SỐ ĐỊNH LƯỢNG (Python tính sẵn) vào prompt
+   [p12_inject]    1 × [STAT] ⑤ Pairs: <n> significant pairs[Phase <n>] Đã inject <n> ký tự CHỈ SỐ ĐỊNH LƯỢNG (Python tính sẵn) vào prompt
+   [p12_inject]    1 × [Phase <n>] Đã inject <n> ký tự CHỈ SỐ ĐỊNH LƯỢNG (Python tính sẵn) vào prompt[STAT] ⚡ Using LEARNED weights for MB: {'convergence': <n>, 'trend': <n>, 'gan': <n>, 'recency': <n>}
+   [p12_inject]    1 × [Phase <n>] Đã inject <n> ký tự CHỈ SỐ ĐỊNH LƯỢNG (Python tính sẵn) vào prompt[Phase <n>] Đã inject <n> ký tự CHỈ SỐ ĐỊNH LƯỢNG (Python tính sẵn) vào prompt
+   [p12_inject]    1 × [Phase <n>] Đã inject <n> ký tự CHỈ SỐ ĐỊNH LƯỢNG (Python tính sẵn) vào prompt[Phase <n>] V<n>.<n>: Inject self-learning feedback (<n> predictions, WR=<n>%)[STAT] ⑥ Markov: transit
+   [p12_inject]    1 × [Phase <n>] Đã inject <n> ký tự CHỈ SỐ ĐỊNH LƯỢNG (Python tính sẵn) vào prompt[STAT] === Analysis complete! Top <n>: ['<n>', '<n>', '<n>', '<n>', '<n>', '<n>', '<n>', '<n>', '<n>',
+   [p11_inject]   51 × [Phase <n>] Injected performance: <n>% win rate (<n> verified)
+   [p11_inject]    3 × [Phase <n>] Injected <n> recent winning numbers
+   [p11_inject]    1 × [Phase <n>] Đã inject Feature Engineering (<n> ký tự)[Phase <n>] Injected <n> recent winning numbers
+   [p11_inject]    1 × [Phase <n>] Injected performance: <n>% win rate (<n> verified)[RULE_ENGINE] DH: rule <n> mult=<n> (neutral/insufficient data)
+   [p11_inject]    1 × [Phase <n>] Injected performance: <n>% win rate (<n> verified)[Phase <n>] Đã inject <n> kết quả ngày trước
+   [p11_inject]    1 × [Phase <n>] Injected performance: <n>% win rate (<n> verified)[Phase <n>] Injected performance: <n>% win rate (<n> verified)
+   [p14a_inject]   51 × [Phase <n>A] Injected <n> model win rates into prompt
+   [p14a_inject]    1 × [Phase <n>A] Injected <n> model win rates into prompt[RULE_ENGINE-fix<n>] ↩️ FALLBACK MT_CN: <n> RS → top-<n> RWC
+   [p14a_inject]    1 × [Phase <n>A] Injected <n> model win rates into prompt[V<n> Phase <n>] Injected history for <n> stations
+   [p14a_inject]    1 × [Phase <n>A] Injected <n> model win rates into prompt[Phase <n>] Injected performance: <n>% win rate (<n> verified)
+   [p14a_inject]    1 × [Phase <n>A] Injected <n> model win rates into prompt[Phase <n>A] Injected <n> model win rates into prompt
+   [deherd]   26 × [V<n>-DEHERD] MB <n>-<n>-<n>: ctx <n>→<n> chars (WR/BT ranking removed)
+   [deherd]   24 × [V<n>-DEHERD] MT <n>-<n>-<n>: ctx <n>→<n> chars (WR/BT ranking removed)
+   [deherd]   21 × [V<n>-DEHERD] MN <n>-<n>-<n>: ctx <n>→<n> chars (WR/BT ranking removed)
+   [deherd]    2 × [V<n>-DEHERD] MN <n>-<n>-<n>: ctx <n>→<n> chars (WR/BT ranking removed)  🔥 Conv: <n> from <n> rules
+   [deherd]    1 ×   🔥 Conv: <n> from <n> rules[V<n>-DEHERD] MB <n>-<n>-<n>: ctx <n>→<n> chars (WR/BT ranking removed)
+   [ctx_pack]   23 × [CONTEXT_PACK]  Injected <n> chars + REASONING_RULEBOOK (model=gemini-<n>-flash)
+   [ctx_pack]   21 × [CONTEXT_PACK] [SHADOW-GATE ON] Injected <n> chars + REASONING_RULEBOOK (model=gpt-oss-<n>b)
+   [ctx_pack]   19 × [CONTEXT_PACK]  Injected <n> chars + REASONING_RULEBOOK (model=claude-opus-<n>-<n>)
+   [ctx_pack]    6 × [CONTEXT_PACK]  Injected <n> chars + REASONING_RULEBOOK (model=glm-<n>)
+   [ctx_pack]    3 × [CONTEXT_PACK]  Injected <n> chars + REASONING_RULEBOOK (model=claude-sonnet-<n>-<n>)
+   [ctx_pack]    1 × [RULE_ENGINE_V<n>] MT_T<n> @ <n>-<n>-<n> [soft]: <n> rules triggered [SOFT] (<n> READY_STRONG) + <n> convergent tails[CONTEXT_PACK]  Injected <n> chars + REASONING_RULEBOOK (model=
+
+== [F] TRẦN MB 6,0 TRÊN CÂU TRẢ LỜI GỐC (gpt_analyzer.py:6502-6515) — giá trị model trả về TRƯỚC trần ==
+ĐỊNH NGHĨA: mỗi dòng nhật ký «[MB-HARD] Capped strength.score: X → 6.0» gán cho model của dòng «[TRACE] <model> … → MB» KẾ SAU trong ≤ 3 giây
+  (cùng luồng gọi: trần → ghi trace). Không gán được thì ghi «?». analysis_text + trace của dòng đó chỉ còn 6,0.
+   2026-11-29 17:31:13  strength.score     7.5 → 6.0   model gpt-oss-120b
+   2026-11-29 17:35:51  strength.score     7.5 → 6.0   model gemini-2.5-flash
+   2026-11-30 17:31:43  strength.score     7.0 → 6.0   model gemini-2.5-flash
+   2026-12-04 17:30:58  strength.score     8.0 → 6.0   model gpt-oss-120b
+   2026-12-05 17:31:42  strength.score     6.5 → 6.0   model gemini-2.5-flash
+   2026-12-05 17:31:52  strength.score     7.0 → 6.0   model gpt-oss-120b
+   2026-12-05 17:33:00  strength.score     7.0 → 6.0   model claude-opus-4-6
+  ⇒ 7 lần ghi đè trên câu trả lời gốc MB trong phạm vi nhật ký; dòng MB có strength gốc (analysis_text) = 6,0: 27/42 · > 6,0: 0/42
+
+== [G] TỪ VỰNG NHÃN verdict.decision GỐC (analysis_text) × NHÃN LƯU — 3 AI, từ 01/08 ==
+  guard chỉ xét CHOT_HA/CHOT (prediction_guard.py:204, 330); CONV/Fix3 chỉ đếm số của dòng verdict='CHOT_HA' (:143);
+  bundle: CHOT/CHOT_HA ×1,5 · SKIP/BO_QUA ×0,7|0,4 · nhãn khác ×1,0 (main.py:10144-10153).
+   claude-opus-4-6    OFFICIAL  gốc DE_XUAT      → lưu DE_XUAT        45 dòng · 2026-08-07 → 2026-12-02
+   claude-opus-4-6    OFFICIAL  gốc DU_DOAN      → lưu DU_DOAN        12 dòng · 2026-08-17 → 2026-11-01
+   claude-opus-4-6    OFFICIAL  gốc CHOT_1_SO    → lưu CHOT_1_SO       5 dòng · 2026-09-04 → 2026-12-05
+   claude-opus-4-6    OFFICIAL  gốc GỢI Ý        → lưu GỢI Ý           4 dòng · 2026-08-23 → 2026-10-02
+   claude-opus-4-6    OFFICIAL  gốc CHON_CAN_THAN → lưu CHON_CAN_THAN    1 dòng · 2026-10-11 → 2026-10-11
+   claude-opus-4-6    OFFICIAL  gốc None         → lưu SKIP            1 dòng · 2026-11-11 → 2026-11-11
+   gemini-2.5-flash   OFFICIAL  gốc CHON_CAN_THAN → lưu CHON_CAN_THAN    3 dòng · 2026-09-25 → 2026-10-02
+   gemini-2.5-flash   OFFICIAL  gốc None         → lưu SKIP            1 dòng · 2026-10-02 → 2026-10-02
+   gemini-2.5-flash   OFFICIAL  gốc CHỌN_CẨN_THẬN → lưu CHỌN_CẨN_THẬN    1 dòng · 2026-10-17 → 2026-10-17
+   gpt-oss-120b       OFFICIAL  gốc None         → lưu SKIP           10 dòng · 2026-08-15 → 2026-12-01
+   gpt-oss-120b       OFFICIAL  gốc None         → lưu UNKNOWN         5 dòng · 2026-08-07 → 2026-11-27
+   (nhãn gốc CHOT_HA/CHOT — trong từ vựng: claude-opus-4-6/OFFICIAL 271 · gemini-2.5-flash/OFFICIAL 375 · gpt-oss-120b/OFFICIAL 364 · gpt-oss-120b/TEST 1)
+  nhãn GỐC theo regime prompt (20/11–05/12; mốc = lượt THUẦN đầu tiên):
+   CŨ     claude-opus-4-6    CHOT_HA      20
+   CŨ     claude-opus-4-6    DE_XUAT      6
+   CŨ     gemini-2.5-flash   CHOT_HA      42
+   CŨ     gpt-oss-120b       CHOT_HA      37
+   THUẦN  claude-opus-4-6    CHOT_1_SO    4
+   THUẦN  claude-opus-4-6    CHOT_HA      2
+   THUẦN  gemini-2.5-flash   CHOT_HA      6
+   THUẦN  gpt-oss-120b       CHOT_HA      6
+  hệ số verdict của phiếu AI trong bundle (bản cuối mỗi miền-ngày, 20/11–05/12) theo (nhãn gốc → nhãn lưu):
+   gốc CHOT_1_SO    → lưu CHOT_1_SO    hệ số 1.0                      3
+   gốc CHOT_1_SO    → lưu CHOT_1_SO    hệ số không thấy trong bundle  1
+   gốc CHOT_HA      → lưu CHOT_HA      hệ số 1.5                      73
+   gốc CHOT_HA      → lưu CHOT_HA      hệ số không thấy trong bundle  1
+   gốc CHOT_HA      → lưu SKIP         hệ số 0.4                      9
+   gốc CHOT_HA      → lưu SKIP         hệ số 0.7                      21
+   gốc CHOT_HA      → lưu SKIP         hệ số không thấy trong bundle  9
+   gốc DE_XUAT      → lưu DE_XUAT      hệ số 1.0                      6
+   gốc None         → lưu SKIP         hệ số không thấy trong bundle  4
+   gốc None         → lưu UNKNOWN      hệ số 1.0                      1
+
+== [H] calibrate_strength Ở MB: hệ số thật (log a → b) + ô «cao» (strength LƯU ≥ 7) ==
+   MB claude-opus-4-6    b/a ≈ 0.75   2 lượt
+   MB claude-opus-4-6    b/a ≈ 0.76   3 lượt
+   MB claude-opus-4-6    b/a ≈ 1.3   4 lượt
+   MB claude-opus-4-6    b/a ≈ 1.31   2 lượt
+   MB gemini-2.5-flash   b/a ≈ 1.3   15 lượt
+   MB gemini-2.5-flash   b/a ≈ 1.31   1 lượt
+   MB gpt-oss-120b       b/a ≈ 1.29   1 lượt
+   MB gpt-oss-120b       b/a ≈ 1.3   14 lượt
+   MN claude-opus-4-6    b/a ≈ 0.74   2 lượt
+   MN claude-opus-4-6    b/a ≈ 0.75   7 lượt
+   MN claude-opus-4-6    b/a ≈ 1.3   1 lượt
+   MN gpt-oss-120b       b/a ≈ 0.69   1 lượt
+   MN gpt-oss-120b       b/a ≈ 0.7   6 lượt
+   MN gpt-oss-120b       b/a ≈ 1.11   1 lượt
+   MN gpt-oss-120b       b/a ≈ 1.18   1 lượt
+   MN gpt-oss-120b       b/a ≈ 1.31   2 lượt
+   MT claude-opus-4-6    b/a ≈ 0.74   1 lượt
+   MT claude-opus-4-6    b/a ≈ 0.75   9 lượt
+   MT claude-opus-4-6    b/a ≈ 1.31   1 lượt
+   MT gemini-2.5-flash   b/a ≈ 0.54   5 lượt
+   MT gemini-2.5-flash   b/a ≈ 0.55   2 lượt
+   MT gemini-2.5-flash   b/a ≈ 0.56   1 lượt
+   MT gemini-2.5-flash   b/a ≈ 1.27   3 lượt
+   MT gemini-2.5-flash   b/a ≈ 1.29   1 lượt
+   MT gemini-2.5-flash   b/a ≈ 1.3   2 lượt
+   MT gpt-oss-120b       b/a ≈ 0.69   2 lượt
+   MT gpt-oss-120b       b/a ≈ 0.7   11 lượt
+   MT gpt-oss-120b       b/a ≈ 1.31   1 lượt
+  strength ĐÃ LƯU từ 01/09 (dòng không shadow): model · miền · n · max · ≥7 · 5–<7 · <5
+   claude-opus-4-6    MB n=82   max=6.0 ≥7=0 5–7=76 <5=6
+   claude-opus-4-6    MN n=82   max=9.7 ≥7=21 5–7=37 <5=24
+   claude-opus-4-6    MT n=83   max=8.8 ≥7=6 5–7=18 <5=59
+   gemini-2.5-flash   MB n=96   max=6.0 ≥7=0 5–7=95 <5=1
+   gemini-2.5-flash   MN n=96   max=10.0 ≥7=61 5–7=18 <5=17
+   gemini-2.5-flash   MT n=96   max=10.0 ≥7=11 5–7=3 <5=82
+   gpt-oss-120b       MB n=96   max=6.0 ≥7=0 5–7=89 <5=7
+   gpt-oss-120b       MN n=96   max=10.0 ≥7=31 5–7=37 <5=28
+   gpt-oss-120b       MT n=96   max=10.0 ≥7=32 5–7=33 <5=31
+
+== [I] PHÁT LẠI CẤP PHIẾU (KHÔNG PHẢI FINAL): tắt từng lớp thì strength/verdict của dòng AI đổi bao nhiêu ==
+ĐỊNH NGHĨA: cho mỗi dòng AI có câu trả lời (20/11–05/12): gốc = analysis_text (MB đã qua trần 6,0 ở lớp [F]); X = strength trong dòng log
+  «✅ model → miền: … (strength=X, verdict=V)» (sau calibrate + hậu lọc + CONV, TRƯỚC trần lúc ghi); b = «Strength calibrated a → b»
+  (chỉ in khi |Δ| > 0,5; không có ⇒ b ≈ gốc, đánh dấu ước lượng); đầu vào guard g = X + 1,5·CONV; hậu lọc pf = g − b.
+  Fix1 đọc từ verdict_reason (không phụ thuộc strength). Fix7: nhãn CHOT_HA/CHOT và g < ngưỡng miền (MN 5 · MT 5 · MB 6).
+  Kịch bản: tắt calibrate (g' = gốc + pf) · tắt hậu lọc (g' = b) · tắt cả hai (g' = gốc) · tắt Fix1 · tắt Fix7 · tắt trần MB lúc ghi.
+  số dòng phát lại được: {'MB': 41, 'MN': 41, 'MT': 41} · dựng lại khớp dòng đã lưu (verdict + strength): MB khớp 41 · MN khớp 41 · MT khớp 41
+  dòng dùng b ≈ gốc (không có log calibrated): {'MN': 20, 'MT': 2} · trong đó sát ngưỡng ±0,5 (kết luận Fix7 có thể khác): {'MN': 1}
+  kịch bản                 đổi lớp hệ số phiếu (miền, trước→sau): số dòng                     đổi strength lưu (≥0,05): theo miền
+   tat_calibrate          MB 1,5→SKIP: 8, MN SKIP→1,5: 2, MT SKIP→1,5: 15                {'MB': 21, 'MN': 21, 'MT': 39}
+   tat_hau_loc            MN 1,5→SKIP: 2, MT 1,5→SKIP: 1, MT SKIP→1,5: 1                 {'MN': 34, 'MT': 36, 'MB': 3}
+   tat_ca_hai             MB 1,5→SKIP: 6, MN SKIP→1,5: 2, MT SKIP→1,5: 15                {'MN': 39, 'MT': 41, 'MB': 15}
+   tat_fix1               MB SKIP→1,5: 12, MN SKIP→1,5: 5, MT SKIP→1,5: 2                {}
+   tat_fix7               MB SKIP→1,5: 1, MN SKIP→1,5: 2, MT SKIP→1,5: 17                {}
+   tat_tran_mb_luc_ghi    không đổi                                                      {'MB': 36}
+  ⇒ Đây là đổi Ở LÁ PHIẾU (strength/verdict/hệ số), CHƯA phải đổi số FINAL — số FINAL cần phát lại bundle trên bản sao (việc 20:00).
+
+== [J] KIỂM LỆCH CỦA PHÉP PHÁT LẠI + CÁC NHÁNH PHỤ ==
+  dòng dựng lại KHÔNG khớp dòng đã lưu (0):
+  dòng CHOT_HA gặp Fix1 THIẾU MẪU (< 3 dòng đã chấm) ⇒ guard trả về sớm, bỏ qua CONV/Fix7 (6):
+   2026-11-25 MT claude-opus-4-6 (1 dòng đã chấm/14 ngày) g=4.6 ngưỡng 5 ⇒ Fix7 LẼ RA hạ SKIP nhưng bị bỏ qua
+   2026-11-26 MB claude-opus-4-6 (1 dòng đã chấm/14 ngày) g=4.2 ngưỡng 6 ⇒ Fix7 LẼ RA hạ SKIP nhưng bị bỏ qua
+   2026-11-26 MN claude-opus-4-6 (0 dòng đã chấm/14 ngày) g=4.9 ngưỡng 5 ⇒ Fix7 LẼ RA hạ SKIP nhưng bị bỏ qua
+   2026-11-26 MT claude-opus-4-6 (1 dòng đã chấm/14 ngày) g=5.6 ngưỡng 5 ⇒ không ảnh hưởng (g ≥ ngưỡng)
+   2026-11-27 MN claude-opus-4-6 (1 dòng đã chấm/14 ngày) g=5.0 ngưỡng 5 ⇒ không ảnh hưởng (g ≥ ngưỡng)
+   2026-11-28 MN claude-opus-4-6 (2 dòng đã chấm/14 ngày) g=4.9 ngưỡng 5 ⇒ Fix7 LẼ RA hạ SKIP nhưng bị bỏ qua
+  dòng mà «tắt Fix7» đổi hệ số (20):
+   2026-11-20 MT gemini-2.5-flash   g=4.5 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-21 MT gemini-2.5-flash   g=4.0 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-22 MT gemini-2.5-flash   g=4.6 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-22 MT gpt-oss-120b       g=4.9 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-23 MT gemini-2.5-flash   g=4.0 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-23 MT gpt-oss-120b       g=3.6 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-24 MT gemini-2.5-flash   g=4.5 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-25 MT gemini-2.5-flash   g=4.1 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-26 MT gemini-2.5-flash   g=4.4 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-26 MT gpt-oss-120b       g=2.8 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-27 MT gemini-2.5-flash   g=4.2 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-28 MT claude-opus-4-6    g=4.3 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-29 MB claude-opus-4-6    g=4.0 < 6 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-29 MT claude-opus-4-6    g=4.6 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-30 MN claude-opus-4-6    g=4.9 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-11-30 MT gpt-oss-120b       g=3.4 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-12-01 MT claude-opus-4-6    g=4.9 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-12-02 MN claude-opus-4-6    g=4.1 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-12-02 MT claude-opus-4-6    g=4.4 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+   2026-12-04 MT gpt-oss-120b       g=3.8 < 5 · dấu lưu ['FIX7'] · lưu SKIP
+  Diversity Pass V10.5 (scheduler.py:4972 — chỉ chạy khi ≥ 4 model AI thành công) theo ngày:
+   2026-11-20    4 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-11-20    4 ×   🔄 DIVERSITY: replaced <n> with <n> (from lstm)
+   2026-11-20    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+   2026-11-21    3 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-11-21    2 ×   🔄 DIVERSITY: replaced <n> with <n> (from lstm)
+   2026-11-21    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from xgboost)
+   2026-11-21    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+   2026-11-22    2 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-11-22    2 ×   🔄 DIVERSITY: replaced <n> with <n> (from lstm)
+   2026-11-22    1 × ⚠️ [DIVERSITY_ALERT] MB: diversity <n>.<n>% < <n>.<n>% threshold! 
+   2026-11-22    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+   2026-11-23    4 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-11-23    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from lstm)
+   2026-11-23    2 ×   🔄 DIVERSITY: replaced <n> with <n> (from meta-learning)
+   2026-11-23    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from random-forest)
+   2026-11-23    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> du
+   2026-11-24    4 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-11-24    2 ×   🔄 DIVERSITY: replaced <n> with <n> (from meta-learning)
+   2026-11-24    2 ×   🔄 DIVERSITY: replaced <n> with <n> (from xgboost)
+   2026-11-24    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+   2026-11-25    3 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-11-25    3 ×   🔄 DIVERSITY: replaced <n> with <n> (from meta-learning)
+   2026-11-25    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+   2026-11-26    3 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-11-26    2 ×   🔄 DIVERSITY: replaced <n> with <n> (from lstm)
+   2026-11-26    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from meta-learning)
+   2026-11-26    1 × ✅ Diversity Pass: no herding in MB (max <n> models on same tai
+   2026-11-26    1 × ✅ Diversity Pass: no herding in MN (max <n> models on same tai
+   2026-11-26    1 × ✅ Diversity Pass: no herding in MT (max <n> models on same tai
+   2026-11-26    1 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> du
+   2026-11-26    1 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+   2026-11-26    1 × 🔍 Diversity Pass V<n>.<n>: checking MB for herding...
+   2026-11-26    1 × 🔍 Diversity Pass V<n>.<n>: checking MN for herding...
+   2026-11-26    1 × 🔍 Diversity Pass V<n>.<n>: checking MT for herding...
+   2026-11-27    1 × ⚠️ [DIVERSITY_ALERT] MB: diversity <n>.<n>% < <n>.<n>% threshold! 
+   2026-11-27    1 × ✅ Diversity Pass: no herding in MB (max <n> models on same tai
+   2026-11-27    1 × ✅ Diversity Pass: no herding in MN (max <n> models on same tai
+   2026-11-27    1 × ✅ Diversity Pass: no herding in MT (max <n> models on same tai
+   2026-11-27    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+   2026-11-27    1 × 🔍 Diversity Pass V<n>.<n>: checking MB for herding...
+   2026-11-27    1 × 🔍 Diversity Pass V<n>.<n>: checking MN for herding...
+   2026-11-27    1 × 🔍 Diversity Pass V<n>.<n>: checking MT for herding...
+   2026-11-28    4 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-11-28    2 ×   🔄 DIVERSITY: replaced <n> with <n> (from lstm)
+   2026-11-28    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from meta-learning)
+   2026-11-28    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from random-forest)
+   2026-11-28    1 × ⚠️ [DIVERSITY_ALERT] MB: diversity <n>.<n>% < <n>.<n>% threshold! 
+   2026-11-28    1 × ⚠️ [REPREDICT_DIVERSITY_DROP] MB: diversity dropped +<n>.<n>pp 
+   2026-11-28    1 × ✅ Diversity Pass: no herding in MB (max <n> models on same tai
+   2026-11-28    1 × ✅ Diversity Pass: no herding in MN (max <n> models on same tai
+   2026-11-28    1 × ✅ Diversity Pass: no herding in MT (max <n> models on same tai
+   2026-11-28    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+   2026-11-28    1 × 🔍 Diversity Pass V<n>.<n>: checking MB for herding...
+   2026-11-28    1 × 🔍 Diversity Pass V<n>.<n>: checking MN for herding...
+   2026-11-28    1 × 🔍 Diversity Pass V<n>.<n>: checking MT for herding...
+   2026-11-29    3 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-11-29    2 ×   🔄 DIVERSITY: replaced <n> with <n> (from meta-learning)
+   2026-11-29    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from random-forest)
+   2026-11-29    1 × ✅ Diversity Pass: no herding in MN (max <n> models on same tai
+   2026-11-29    1 × ✅ Diversity Pass: no herding in MT (max <n> models on same tai
+   2026-11-29    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+   2026-11-29    1 × 🔍 Diversity Pass V<n>.<n>: checking MN for herding...
+   2026-11-29    1 × 🔍 Diversity Pass V<n>.<n>: checking MT for herding...
+   2026-11-30    4 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-11-30    2 ×   🔄 DIVERSITY: replaced <n> with <n> (from lstm)
+   2026-11-30    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from random-forest)
+   2026-11-30    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from xgboost)
+   2026-11-30    1 × ✅ Diversity Pass: no herding in MB (max <n> models on same tai
+   2026-11-30    1 × ✅ Diversity Pass: no herding in MN (max <n> models on same tai
+   2026-11-30    1 × ✅ Diversity Pass: no herding in MT (max <n> models on same tai
+   2026-11-30    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+   2026-11-30    1 × 🔍 Diversity Pass V<n>.<n>: checking MB for herding...
+   2026-11-30    1 × 🔍 Diversity Pass V<n>.<n>: checking MN for herding...
+   2026-11-30    1 × 🔍 Diversity Pass V<n>.<n>: checking MT for herding...
+   2026-12-01    5 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-12-01    2 ×   🔄 DIVERSITY: replaced <n> with <n> (from lstm)
+   2026-12-01    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from meta-learning)
+   2026-12-01    2 ×   🔄 DIVERSITY: replaced <n> with <n> (from xgboost)
+   2026-12-01    1 × ✅ Diversity Pass: no herding in MB (max <n> models on same tai
+   2026-12-01    1 × ✅ Diversity Pass: no herding in MN (max <n> models on same tai
+   2026-12-01    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+   2026-12-01    1 × 🔍 Diversity Pass V<n>.<n>: checking MB for herding...
+   2026-12-01    1 × 🔍 Diversity Pass V<n>.<n>: checking MN for herding...
+   2026-12-02    3 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-12-02    2 ×   🔄 DIVERSITY: replaced <n> with <n> (from random-forest)
+   2026-12-02    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from xgboost)
+   2026-12-02    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+   2026-12-03    4 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-12-03    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from lstm)
+   2026-12-03    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from meta-learning)
+   2026-12-03    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from random-forest)
+   2026-12-03    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from xgboost)
+   2026-12-03    1 × ⚠️ [DIVERSITY_ALERT] MB: diversity <n>.<n>% < <n>.<n>% threshold! 
+   2026-12-03    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+   2026-12-04    4 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-12-04    2 ×   🔄 DIVERSITY: replaced <n> with <n> (from lstm)
+   2026-12-04    2 ×   🔄 DIVERSITY: replaced <n> with <n> (from xgboost)
+   2026-12-04    1 × ⚠️ [DIVERSITY_ALERT] MB: diversity <n>.<n>% < <n>.<n>% threshold! 
+   2026-12-04    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+   2026-12-05    2 ×   ⚠️ DIVERSITY: all picks from <n> model → injecting diverse p
+   2026-12-05    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from lstm)
+   2026-12-05    1 ×   🔄 DIVERSITY: replaced <n> with <n> (from meta-learning)
+   2026-12-05    2 × 📊 [DIVERSITY_METRICS] MB: div=<n>.<n>% unique=<n>/<n> top=<n>x<n> dup
+  MB_WATCHDOG 17:55 (scheduler.py:1144):
+   2026-11-20 17:55 🚑 [MB_WATCHDOG] 2026-11-20: MB prediction incomplete (ai_chain=4, rerun=7, bundle=1, holiday_advisory=0). Runn
+   2026-11-21 17:55 🚑 [MB_WATCHDOG] 2026-11-21: MB prediction incomplete (ai_chain=4, rerun=7, bundle=1, holiday_advisory=0). Runn
+   2026-11-22 17:55 🚑 [MB_WATCHDOG] 2026-11-22: MB prediction incomplete (ai_chain=4, rerun=7, bundle=1, holiday_advisory=0). Runn
+   2026-11-23 17:55 🚑 [MB_WATCHDOG] 2026-11-23: MB prediction incomplete (ai_chain=4, rerun=7, bundle=1, holiday_advisory=0). Runn
+   2026-11-24 17:55 🚑 [MB_WATCHDOG] 2026-11-24: MB prediction incomplete (ai_chain=4, rerun=7, bundle=1, holiday_advisory=0). Runn
+   2026-11-25 17:55 🚑 [MB_WATCHDOG] 2026-11-25: MB prediction incomplete (ai_chain=5, rerun=7, bundle=1, holiday_advisory=0). Runn
+   2026-11-26 17:55 🚑 [MB_WATCHDOG] 2026-11-26: MB prediction incomplete (ai_chain=5, rerun=7, bundle=1, holiday_advisory=0). Runn
+   2026-11-27 17:55 🚑 [MB_WATCHDOG] 2026-11-27: MB prediction incomplete (ai_chain=5, rerun=7, bundle=1, holiday_advisory=0). Runn
+   2026-11-28 17:55 ✅ [MB_WATCHDOG] 2026-11-28: prediction already complete (ai_chain=5, bundle=1)
+   2026-11-29 17:55 ✅ [MB_WATCHDOG] 2026-11-29: prediction already complete (ai_chain=5, bundle=1)
+   2026-11-30 17:55 ✅ [MB_WATCHDOG] 2026-11-30: prediction already complete (ai_chain=5, bundle=1)
+   2026-12-01 17:55 ✅ [MB_WATCHDOG] 2026-12-01: prediction already complete (ai_chain=5, bundle=1)
+   2026-12-02 17:55 ✅ [MB_WATCHDOG] 2026-12-02: prediction already complete (ai_chain=4, bundle=1)
+   2026-12-03 17:55 ✅ [MB_WATCHDOG] 2026-12-03: prediction already complete (ai_chain=4, bundle=1)
+   2026-12-04 17:55 ✅ [MB_WATCHDOG] 2026-12-04: prediction already complete (ai_chain=4, bundle=1)
+   2026-12-05 17:55 ✅ [MB_WATCHDOG] 2026-12-05: prediction already complete (ai_chain=4, bundle=1)
+  dòng AI có câu trả lời qua nhánh SỬA JSON (_meta._repaired / _repaired_lenient — nhánh này trả về TRƯỚC trần MB và TRƯỚC ghi trace): không có
+   nhật ký 2026-12-01 16:40:04 [JSON] V5.9.5: Repaired truncated JSON (67132/67132 chars used)
+

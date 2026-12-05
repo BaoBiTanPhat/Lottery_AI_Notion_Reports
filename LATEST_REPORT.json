@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-06 01:56:15",
- "tong_thu_muc": 564,
- "latest_version": "V11289",
+ "_sinh_luc_vn": "2026-12-06 03:00:30",
+ "tong_thu_muc": 565,
+ "latest_version": "V11290",
  "latest": {
-  "version": "V11289",
+  "version": "V11290",
   "ngay": "2026-12-06",
-  "chu_de": "CHOI V2 XIN DUYET",
-  "thu_muc": "V11289_CHOI_V2_XIN_DUYET_20261206",
+  "chu_de": "BAN DO DAU CUOI",
+  "thu_muc": "V11290_BAN_DO_DAU_CUOI_20261206",
   "bao_cao": [
-   "V11289_CHOI_V2_XIN_DUYET_20261206/REPORT_V11289.md"
+   "V11290_BAN_DO_DAU_CUOI_20261206/REPORT_V11290.md"
   ],
   "ngu_canh": [
-   "V11289_CHOI_V2_XIN_DUYET_20261206/CONVERSATION_CONTEXT_V11289_20261206.md"
+   "V11290_BAN_DO_DAU_CUOI_20261206/CONVERSATION_CONTEXT_V11290_20261206.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11290",
+   "ngay": "2026-12-06",
+   "chu_de": "BAN DO DAU CUOI",
+   "thu_muc": "V11290_BAN_DO_DAU_CUOI_20261206",
+   "bao_cao": [
+    "V11290_BAN_DO_DAU_CUOI_20261206/REPORT_V11290.md"
+   ],
+   "ngu_canh": [
+    "V11290_BAN_DO_DAU_CUOI_20261206/CONVERSATION_CONTEXT_V11290_20261206.md"
+   ]
+  },
   {
    "version": "V11289",
    "ngay": "2026-12-06",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11276_FU482_DOT_K_RUT_LAI_N9_KIEM_KE_20261205/CONVERSATION_CONTEXT_V11276_20261205.md"
-   ]
-  },
-  {
-   "version": "V11275",
-   "ngay": "2026-12-05",
-   "chu_de": "FU482 DOT J RUT LAI N15 B8 V10687",
-   "thu_muc": "V11275_FU482_DOT_J_RUT_LAI_N15_B8_V10687_20261205",
-   "bao_cao": [
-    "V11275_FU482_DOT_J_RUT_LAI_N15_B8_V10687_20261205/REPORT_V11275.md"
-   ],
-   "ngu_canh": [
-    "V11275_FU482_DOT_J_RUT_LAI_N15_B8_V10687_20261205/CONVERSATION_CONTEXT_V11275_20261205.md"
    ]
   }
  ]

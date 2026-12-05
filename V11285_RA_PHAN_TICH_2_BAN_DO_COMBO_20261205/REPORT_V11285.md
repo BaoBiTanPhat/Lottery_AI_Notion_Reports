@@ -86,6 +86,8 @@ trần «dùng» của bộ chấm hằng ngày = 254 lượt × 3 miền = 762 
 | **nóng/lạnh** | z tần suất 30 ngày ⇒ ×0,3 / 0,7 / 1,2 / 1,5 rồi sắp lại | 2262 |
 | chọn | top-2, ngưỡng chênh điểm 30% | `COMBO_TOP_N = 2` · `SCORE_GAP_THRESHOLD = 0.30` |
 
+> ⚠ **RÚT LẠI — RL-106 (06/12/2026, V11290)** — «lạnh ×0,3» SAI: mã đang chạy nhân LẠNH ×0,6 (combo_super.py:669); ×0,3 chỉ còn trong chú thích cũ (combo_super.py:607) — sổ theo dõi đã ghi từ 21/08 (FU-394 · QD-069: nhánh ×0,3 là mã chết). Đúng: lạnh ×0,6 · mát ×0,7 · ấm ×1,2 · nóng ×1,5.
+
 Lệch nhật ký ↔ mã: dòng log «V3.0 ML-Prob Weighted: MN (AI_wt=0.1, …)» in `REGION_SCORING['ai_weight_mult']`, nhưng mã thật đặt hệ số AI của MN/MT
 = **1,0** (bước 3d) — đọc log dễ tưởng AI ở MN gần như không có tiếng.
 

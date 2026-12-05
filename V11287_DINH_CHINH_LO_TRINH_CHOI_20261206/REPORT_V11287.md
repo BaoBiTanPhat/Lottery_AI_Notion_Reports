@@ -1,5 +1,7 @@
 # V11287 — Đính chính lộ trình V11286 (RL-104) + kiểm ngược phản biện: lớp chỉnh phiếu AI ngoài combo có thật (31/36 phiếu bị chỉnh) · 13/12 chỉ là đề xuất · FU-493 không chặn · /choi thiếu số cược phụ và dấu trúng/trật (06/12/2026)
 
+> ⚠ **RÚT LẠI — RL-105 (06/12/2026, V11290)** — «31/36 phiếu AI … lưu khác câu trả lời gốc» ĐẾM THIẾU: ở MB trần strength 6,0 được áp NGAY TRÊN câu trả lời model TRƯỚC khi lưu analysis_text (gpt_analyzer.py:6502–6515) — phép so analysis_text ↔ cột lưu không thấy các lần hạ này. Nhật ký «[MB-HARD] Capped» 02–05/12: 04/12 gpt-oss 8,0 → 6,0 · 05/12 gemini 6,5 · gpt-oss 7,0 · claude 7,0 → 6,0 ⇒ đúng là ≥ 34/36 (docs/phien_20261206/ban_do/c2_ba_ai_chinh_thuc_out.txt mục [F]). Kết luận «phiếu AI bị chỉnh nhiều lớp» giữ nguyên, nặng hơn.
+
 > Phiên: 06/12/2026 rạng sáng · Agent: Claude Code (Opus 5.5) · Tầng (RM-12): **REPORT_PROVEN** — đọc mã ĐANG CHẠY (sha bỏ CR khớp máy chủ ở mọi tệp
 > đã trích) + phép đo chỉ đọc trên DB máy chủ (mode=ro, query_only). Không đổi mã, không cài. Không chấm trúng/trượt để chọn phương án (QD-085 G1).
 
@@ -109,6 +111,8 @@ của anh; em dùng các ý em đồng ý làm kế hoạch của em (mục 4).
 | K5 quản trị (FU-493 · FU-285 · cửa sổ · C7 · F05) | K5e-3 | **DUNG** | QD-084 (7): «dọn 3 cờ official chết (bỏ cờ, không dừng hẳn)…», được owner duyệt theo khuyến nghị ngày 27/11. Quyết định không nói gì về cửa khẩn cấp; lý do cửa khẩn cấp là chú thích của agent ở model_registry.py:129–131. |
 | K5 quản trị (FU-493 · FU-285 · cửa sổ · C7 · F05) | K5e-4 | **MOT_PHAN** | Không đóng FU-516 với lý do «đúng thiết kế, để cửa khẩn cấp còn gọi được». Ghi đúng: «giữ ACTIVE theo chữ QD-084 (7); cửa khẩn cấp KHÔNG được dùng (THIET_KE §6.3/F05); nếu mở thì sẽ gọi deepseek-reasoner + gemini-2.5-pro (không cách ly) mà không thêm phiếu nào… |
 
+> ⚠ **RÚT LẠI — RL-105 (06/12/2026, V11290)** — «31/36 phiếu AI … lưu khác câu trả lời gốc» ĐẾM THIẾU: ở MB trần strength 6,0 được áp NGAY TRÊN câu trả lời model TRƯỚC khi lưu analysis_text (gpt_analyzer.py:6502–6515) — phép so analysis_text ↔ cột lưu không thấy các lần hạ này. Nhật ký «[MB-HARD] Capped» 02–05/12: 04/12 gpt-oss 8,0 → 6,0 · 05/12 gemini 6,5 · gpt-oss 7,0 · claude 7,0 → 6,0 ⇒ đúng là ≥ 34/36 (docs/phien_20261206/ban_do/c2_ba_ai_chinh_thuc_out.txt mục [F]). Kết luận «phiếu AI bị chỉnh nhiều lớp» giữ nguyên, nặng hơn.
+
 ### 3.2 Năm lớp chỉnh phiếu AI ngoài combo — đường official đang chạy, đo DB máy chủ 02–05/12 (`k2_lop_chinh_phieu` · `k3_do_chinh_phieu`)
 
 | # | lớp | chỗ trong mã | tác động đo được 02–05/12 |
@@ -124,6 +128,8 @@ CHỐT_HA cuối 25/07/2026) ⇒ phiếu combo luôn ×0,7 (×0,4 ở 8 bundle M
 > *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
 sự gì»* nhưng quyết định chỉ phủ PROMPT (đã thi hành 03/12); lớp cộng/trừ nóng-lạnh trên strength **chưa từng được trình anh** ⇒ đưa vào bản đồ để anh quyết (§62 —
 lệch tinh thần, không phải «mã trôi khỏi QD-037»).
+
+> ⚠ **RÚT LẠI — RL-105 (06/12/2026, V11290)** — «31/36 phiếu AI … lưu khác câu trả lời gốc» ĐẾM THIẾU: ở MB trần strength 6,0 được áp NGAY TRÊN câu trả lời model TRƯỚC khi lưu analysis_text (gpt_analyzer.py:6502–6515) — phép so analysis_text ↔ cột lưu không thấy các lần hạ này. Nhật ký «[MB-HARD] Capped» 02–05/12: 04/12 gpt-oss 8,0 → 6,0 · 05/12 gemini 6,5 · gpt-oss 7,0 · claude 7,0 → 6,0 ⇒ đúng là ≥ 34/36 (docs/phien_20261206/ban_do/c2_ba_ai_chinh_thuc_out.txt mục [F]). Kết luận «phiếu AI bị chỉnh nhiều lớp» giữ nguyên, nặng hơn.
 
 ### 3.3 Trang Cài đặt (`k1_cai_dat`)
 
@@ -265,6 +271,8 @@ mất nếu bỏ** · tắt thì đổi gì · gỡ về · mức bằng chứng
 | `OWNER_SAID` | 00:20:16 «đi lẹ đi … cần anh quyết điều gì?» · 00:27:41 «Xem tiếp dùm anh» · 00:33:09 /choi «thiếu sót này thì không được rồi» | `docs/SO_TUONG_TAC_OWNER.md` |
 | `CODE_DID` | 5 lớp chỉnh phiếu AI (31/36) · lối hở trang Cài đặt · /choi không đọc trạng thái có sẵn · 3 ML (không phải 4) học MT tới D-1 | `phan_bien/k1…k6_out.txt` · `choi/do_cuoc_phu_out.txt` |
 | `DOC_SAID` | V11286: 13/12 «theo luật của anh» · 6/33 · mốc 14/12 · 20/12 · 61,3% · 20/02 | REPORT_V11286 (đã gắn RL-104) |
+
+> ⚠ **RÚT LẠI — RL-105 (06/12/2026, V11290)** — «31/36 phiếu AI … lưu khác câu trả lời gốc» ĐẾM THIẾU: ở MB trần strength 6,0 được áp NGAY TRÊN câu trả lời model TRƯỚC khi lưu analysis_text (gpt_analyzer.py:6502–6515) — phép so analysis_text ↔ cột lưu không thấy các lần hạ này. Nhật ký «[MB-HARD] Capped» 02–05/12: 04/12 gpt-oss 8,0 → 6,0 · 05/12 gemini 6,5 · gpt-oss 7,0 · claude 7,0 → 6,0 ⇒ đúng là ≥ 34/36 (docs/phien_20261206/ban_do/c2_ba_ai_chinh_thuc_out.txt mục [F]). Kết luận «phiếu AI bị chỉnh nhiều lớp» giữ nguyên, nặng hơn.
 
 **Lệch (finding bắt buộc):** `DOC_SAID` (V11286) ≠ `CODE_DID`/sổ quyết định ⇒ RL-104. `OWNER_SAID` (QD-037, 06/08 «gan , cold , hot nó chả tích sự gì») ≠ `CODE_DID`
 (cộng/trừ nóng-lạnh trên strength 29/36 phiếu AI) — ngoài phạm vi QD-037 nên là câu cần hỏi anh trong bản đồ, không phải mã trôi.
