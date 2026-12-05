@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-05 08:33:38",
- "tong_thu_muc": 553,
- "latest_version": "V11278",
+ "_sinh_luc_vn": "2026-12-05 08:43:33",
+ "tong_thu_muc": 554,
+ "latest_version": "V11279",
  "latest": {
-  "version": "V11278",
+  "version": "V11279",
   "ngay": "2026-12-05",
-  "chu_de": "FU508 DOT M RUT LAI LANE AE EDGE MB",
-  "thu_muc": "V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205",
+  "chu_de": "FU508 DOT N RUT LAI MN AE BUDGET DONG FU508",
+  "thu_muc": "V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205",
   "bao_cao": [
-   "V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205/REPORT_V11278.md"
+   "V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205/REPORT_V11279.md"
   ],
   "ngu_canh": [
-   "V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205/CONVERSATION_CONTEXT_V11278_20261205.md"
+   "V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205/CONVERSATION_CONTEXT_V11279_20261205.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11279",
+   "ngay": "2026-12-05",
+   "chu_de": "FU508 DOT N RUT LAI MN AE BUDGET DONG FU508",
+   "thu_muc": "V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205",
+   "bao_cao": [
+    "V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205/REPORT_V11279.md"
+   ],
+   "ngu_canh": [
+    "V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205/CONVERSATION_CONTEXT_V11279_20261205.md"
+   ]
+  },
   {
    "version": "V11278",
    "ngay": "2026-12-05",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11265_CAI_DOT_TOI_14B_14C_FU337_FU461_FU497_20261203/CONVERSATION_CONTEXT_V11265_20261203.md"
-   ]
-  },
-  {
-   "version": "V11264",
-   "ngay": "2026-12-03",
-   "chu_de": "RA NOTION AI PROMPT THUAN NGU CANH",
-   "thu_muc": "V11264_RA_NOTION_AI_PROMPT_THUAN_NGU_CANH_20261203",
-   "bao_cao": [
-    "V11264_RA_NOTION_AI_PROMPT_THUAN_NGU_CANH_20261203/REPORT_V11264.md"
-   ],
-   "ngu_canh": [
-    "V11264_RA_NOTION_AI_PROMPT_THUAN_NGU_CANH_20261203/CONVERSATION_CONTEXT_V11264_20261203.md"
    ]
   }
  ]

@@ -1,0 +1,24 @@
+[
+ {
+  "id": "RL-103",
+  "ngay_rut": "2026-12-05",
+  "cho_goc": "kho riêng CHANGELOG.md § V10677 (×2) · § 03/06 bảng (49% / 61%) · § V10701-M5 · § V10720 · § V10725 · § V10725.1 · § V10757 · § V10758 · § V10759 · § V10759.2 (×2) · docs/CURRENT_TRUTH_SSOT.md (×4) · docs/V10720_OOS_BT_METHOD_AUDIT_20260614.md (×2) · docs/MONEY_BOARD_TRACKING.md · docs/V66_ADAPTIVE_EXPLOIT_EVIDENCE_PACK_2026-06-05.md · docs/ACTIVE_ROADMAP_STANDARDIZATION_ACCURACY.md (×2) · docs/MASTER_REGISTER_20260601.md · docs/OPEN_ITEMS_REGISTER.md · docs/DECISION_LOG.md (M2) · roadmap LAG1 lưu trữ · sổ theo dõi lưu trữ (×2) · kho công khai V10677 OWNER_REPORT · V10680 (V10667) · V10691 OWNER_REPORT · V10720 OOS AUDIT. Danh sách: docs/phien_20261202/rut_lai/fu473_b3_vi_tri_lane_thang6_11.md",
+  "nguyen_van_cau_sai": "«MN_ADAPTIVE_EXPLOIT_V1: 27 total / 24 closed / 13 hits = **54% hit-rate**» · «ADAPTIVE_EXPLOIT_V1 was NOT a flop» · «CP-66.7 evidence final: MN … 26 closed / 58%» · «ADAPTIVE_EXPLOIT 49% / 61%» · «MN 14d 64% vs 50% (+14pp) … MEASURED+» · «MN ADAPTIVE_EXPLOIT/HYBRID 64.5% [52-75] VƯỢT official 48.4% (CHẮC)» · «KHÔNG phải bịa: lane THẬT SỰ vượt official ở MN» · «MN→OFFICIAL (watch ADAPTIVE 64%)» · «**MN_ADAPTIVE_BUDGET 58% (vs 45%, +13pp)**» · «MN: ADAPTIVE_EXPLOIT song-thủ +69.3M (… = ỔN ĐỊNH) 75% → CHƠI» · «MN **gộp ADAPTIVE_EXPLOIT + ADAPTIVE_BUDGET = +72.3M, 88% hit, CHƠI full**»",
+  "dieu_dung": "Đo tiến trọn đời (≤ hạn §55, nền từng ngày): MN AE 59 ngày bạch thủ 52,5% vs nền 42,9% (z +1,50) — không khác ngẫu nhiên, n < 120; official cùng ngày 44,1%; lô 2 số 72,9% vs 65,8%, +59,1tr (z +1,68) — dương nhưng không đủ; MN BUDGET 208 ngày 45,2% vs 42,9% (z +0,67), −39,8tr (lô 2 số −64,9tr). So với official / control thay vì nền là sai thước (RM-18); cặp «tốt nhất» chọn trên chính cửa sổ đo (PRJ-SELECTION-WINDOW-001).",
+  "phep_do_tai_lap": "docs/tong_ket_20261129/lane_choi/s04_tinh.py (+ ket_qua_s04.json → lane_choi.md hàng MN_ADAPTIVE_EXPLOIT_V1 · MN_ADAPTIVE_BUDGET_SELECTOR_V1)",
+  "quyet_dinh_da_dua_tren_so_sai": "Hồ sơ CP-66.7 / CP-66.8 (ứng viên thăng hạng AE MN — owner đóng CP-66.9 ngày 05/07, không thăng); /choi MN khoá AE rồi cặp AE + BUDGET (28/06 → 05/07; từ 06/07 bạch thủ official; từ 02/12 số official cố định — FU-468); bộ chọn từng vị trí M2 «MN BT←ADAPTIVE_EXPLOIT» (DECISION_LOG).",
+  "dau_hieu": [
+   "ADAPTIVE_EXPLOIT_V1 was NOT a flop",
+   "26 closed / 58%",
+   "ADAPTIVE_EXPLOIT / HYBRID 64.5%",
+   "THẬT SỰ vượt official",
+   "MN_ADAPTIVE_BUDGET 58% (vs 45%",
+   "+72.3M, 88% hit",
+   "+72.3M/88%",
+   "ADAPTIVE_EXPLOIT song-thủ +69.3M",
+   "ADAPTIVE_EXPLOIT +69.3M/75% hit",
+   "watch ADAPTIVE 64%"
+  ],
+  "bao_cao": "V11279_* REPORT mục 3"
+ }
+]

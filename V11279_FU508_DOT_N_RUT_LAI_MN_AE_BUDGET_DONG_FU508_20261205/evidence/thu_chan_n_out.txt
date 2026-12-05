@@ -1,0 +1,11 @@
+FU-508 đợt N — thử hai chiều cổng `_v11085` với dấu hiệu RL-103 (4 tệp công khai)
+[chiều 1] bản HEAD — CHƯA chèn: thoát 1
+    sổ rút lại : docs\SO_RUT_LAI.json · 103 mục (bản 2026-12-05 · V11279)
+    quét       : 4 tệp báo cáo mới
+    ✗ 0_V10677_OWNER_REPORT_VN_PUBLIC.md:45 — trích «ADAPTIVE_EXPLOIT_V1 was NOT a flop» (RL-103) KHÔNG kèm nhãn rút lại
+    ✗ 1_V10680_MB_RULE_STACK_CLARIFICATION_AND_NEXT_STEPS_VN.md:151 — trích «26 closed / 58%» (RL-103) KHÔNG kèm nhãn rút lại
+    ✗ [cổng] PRJ_RETRACTION_SILENT — 2 chỗ trích lại kết luận đã rút
+[chiều 2] bản ĐÃ chèn: thoát 0
+    quét       : 4 tệp báo cáo mới
+    ✓ [cổng] PRJ_RETRACTION=SACH — không chỗ nào trích lại kết luận đã rút
+THU_CHAN_FU508N=DAT · chiều 1 chặn 2 chỗ RL-103 (thoát 1) · chiều 2 thoát 0

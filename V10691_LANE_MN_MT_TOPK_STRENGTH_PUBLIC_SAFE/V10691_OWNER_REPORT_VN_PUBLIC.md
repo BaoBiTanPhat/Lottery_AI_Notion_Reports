@@ -92,6 +92,8 @@ MN ngược lại: model khá đều (top 79 vs đáy 45), lọc ít tác dụng
 | Full-pool D_w06 (mới) | 47% | 57% |
 | Top-22 strength-filtered (mới) | 43% | 57% |
 
+> ⚠ **RÚT LẠI — RL-103 (05/12/2026, V11279 · FU-508):** tỉ lệ trúng / tiền lane MN ADAPTIVE_EXPLOIT (AE) · ADAPTIVE_BUDGET (06–07/2026) — «54% hit-rate … NOT a flop» · «26 closed / 58%» · «ADAPTIVE_EXPLOIT 49% / 61%» · «MN 14d 64% vs 50% … MEASURED+» · «ADAPTIVE_EXPLOIT/HYBRID 64.5% VƯỢT official 48.4% (CHẮC)» · «lane THẬT SỰ vượt official ở MN» · «watch ADAPTIVE 64%» · «MN_ADAPTIVE_BUDGET 58% (vs 45%, +13pp)» · «AE song-thủ +69.3M ỔN ĐỊNH → CHƠI» · «gộp AE + BUDGET +72.3M, 88% hit, CHƠI full» — số 14–60 ngày, so với official / control thay vì NỀN (RM-18), cặp «tốt nhất» chọn trên chính cửa sổ đo (PRJ-SELECTION-WINDOW-001). Đo tiến TRỌN ĐỜI (lọc ≤ hạn §55, nền từng ngày — `docs/tong_ket_20261129/lane_choi/s04_tinh.py` → `lane_choi.md`): **MN AE 59 ngày bạch thủ 52,5% vs nền 42,9% (z +1,50)** — không khác ngẫu nhiên, n < 120 chỉ loại được chênh lớn; official cùng ngày 44,1%; lô 2 số 72,9% vs nền 65,8%, tiền **+59,1tr (z +1,68) — dương nhưng không đủ để gọi «ổn định»**; **MN BUDGET 208 ngày 45,2% vs nền 42,9% (z +0,67), tiền −39,8tr** (lô 2 số −64,9tr). Đo lại: `docs/tong_ket_20261129/lane_choi/s04_tinh.py`. Quyết định đã dựa vào: hồ sơ CP-66.7 / CP-66.8 (ứng viên thăng hạng AE MN — owner đóng CP-66.9 05/07, không thăng); /choi MN khoá AE rồi cặp AE + BUDGET (28/06 → 05/07; từ 06/07 bạch thủ official, từ 02/12 số official cố định — FU-468); bộ chọn từng vị trí M2 «MN BT←ADAPTIVE_EXPLOIT». Chi tiết: sổ rút lại (kho riêng) RL-103.
+
 ---
 
 ## 6. An toàn — cô lập tuyệt đối
