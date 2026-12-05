@@ -116,6 +116,8 @@ lượt (~5 điểm %) — vẫn là phần lớn. 501 dòng `scheduler_logs` c�
 - Lỗi đã chứng minh vs giả thuyết: **đã chứng minh** — bộ đếm tuần KW sai · ô PHASE 6 trộn hai cách đếm · log `AI_wt=0.1` MN lệch mã (MN/MT = 1,0).
   **Giả thuyết, không đo** — ba lớp làm tốt/xấu tỉ lệ trúng (QD-085 G1 đã đóng mục tiêu này).
 
+> ⚠ **RÚT LẠI — RL-108 (06/12/2026, V11291)** — «bạch thủ / BT official đổi 7/90 · lô 16/90» KHÔNG phải số FINAL đã công bố bị đổi — đó là số PHẢN THỰC TẾ (combo chạy mã hiện tại trên câu trả lời đã lưu cho cả 30 ngày rồi bỏ phiếu lại); chữ «official» làm đọc nhầm. Trên FINAL đã công bố tái tạo đúng (02/12 MT → 05/12 MB, 11 miền-ngày): tắt cả ba lớp ⇒ **BT 0/11** (tắt riêng nóng/lạnh 1/11). Phản thực tế đo lại 06/12 (bước 0 tái tạo FINAL 90/90, đội bỏ phiếu đúng từng ngày): BT 6/90 · lô 13/90 · ≥ 1 thẻ 25/90 (dựng theo cách V11281 vẫn ra 7/90, khác 2/7 ngày) — docs/phien_20261206/phat_lai/TAC_DONG_FINAL.md. «2 số combo đổi 60/90» cũng là phản thực tế.
+
 > ⚠ **RÚT LẠI — RL-106 (06/12/2026, V11290)** — «lạnh ×0,3» SAI: mã đang chạy nhân LẠNH ×0,6 (combo_super.py:669); ×0,3 chỉ còn trong chú thích cũ (combo_super.py:607) — sổ theo dõi đã ghi từ 21/08 (FU-394 · QD-069: nhánh ×0,3 là mã chết). Đúng: lạnh ×0,6 · mát ×0,7 · ấm ×1,2 · nóng ×1,5.
 
 > ⚠ **RÚT LẠI — RL-107 (06/12/2026, V11290)** — «MT: ML ×1,65 / chỉ-AI ×0,45» SAI: hệ số Knowledge Weights lấy MAX theo loại nguồn và mệnh đề combo_super.py:2244 cộng pw·3 cả cho số chỉ-AI ⇒ MT ×1,65 cho MỌI số (nhân đều, không đổi thứ hạng); MN/MB hệ số 1,05 không vượt ngưỡng |m−1| > 0,05 (combo_super.py:2249) nên không áp ⇒ KW hiện gần như không có tác dụng — khớp phát lại «tắt KW 0/90» (V11281).
@@ -168,6 +170,8 @@ FINAL cần mô tả đúng bản chất ⇒ em đưa thành **câu hỏi 5** (m
 | **(A)** | bỏ PHASE 6 · KW · nóng/lạnh trong combo; GIỮ PHASE 3 | combo đổi 60/90 · BT official 7/90 · lô 16/90 | phát lại, không lượt thật; điểm gọi ngoài combo chưa phân loại (3.3) | đổi số official qua 1/10 phiếu; có thể chưa gỡ hết ảnh hưởng ô trộn | trả sha cũ `combo_super.py` + restart, so PID |
 | **(B)** | giữ nguyên | 0 | — | giữ hai lỗi đã chứng minh (bộ đếm tuần KW · ô trộn) trên đường ra số; FINAL phải ghi rõ chúng là «chấp nhận» | — |
 | **(C)** | bỏ một phần — ví dụ bỏ PHASE 6 + KW (hai lớp có lỗi), giữ nóng/lạnh | combo đổi 5/90 (P6) · 0/90 (KW) | như (A) | nhẹ nhất mà vẫn gỡ hai lỗi | như (A) |
+
+> ⚠ **RÚT LẠI — RL-108 (06/12/2026, V11291)** — «bạch thủ / BT official đổi 7/90 · lô 16/90» KHÔNG phải số FINAL đã công bố bị đổi — đó là số PHẢN THỰC TẾ (combo chạy mã hiện tại trên câu trả lời đã lưu cho cả 30 ngày rồi bỏ phiếu lại); chữ «official» làm đọc nhầm. Trên FINAL đã công bố tái tạo đúng (02/12 MT → 05/12 MB, 11 miền-ngày): tắt cả ba lớp ⇒ **BT 0/11** (tắt riêng nóng/lạnh 1/11). Phản thực tế đo lại 06/12 (bước 0 tái tạo FINAL 90/90, đội bỏ phiếu đúng từng ngày): BT 6/90 · lô 13/90 · ≥ 1 thẻ 25/90 (dựng theo cách V11281 vẫn ra 7/90, khác 2/7 ngày) — docs/phien_20261206/phat_lai/TAC_DONG_FINAL.md. «2 số combo đổi 60/90» cũng là phản thực tế.
 
 Khuyến nghị **giữ (A) làm hướng**, nhưng **chỉ chốt sau bảng (4)** — nếu các điểm gọi ngoài combo còn sống trên đường ra số, phương án phải gồm cả chúng.
 

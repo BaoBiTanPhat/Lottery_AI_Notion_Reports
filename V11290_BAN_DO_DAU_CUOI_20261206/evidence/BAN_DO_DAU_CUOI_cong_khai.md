@@ -23,13 +23,15 @@
   1.26 số lần khởi động lại 02–05/12 là **16** (bản đầu: «ít nhất 4»).
 - **Lớp làm đổi số FINAL nhiều nhất (đã đo):** (1) smart-* chọn 2 số theo **thứ tự băm** — bạch thủ công bố phụ thuộc lần khởi động lại dịch
   vụ ở 5/12 miền-ngày (1.26); (2) **đếm lặp** — bỏ 3 phiếu gộp thì bạch thủ đổi 3/12 (5.07); (3) **nóng/lạnh trong combo** — tắt cùng
-  PHASE 6 và KW thì bạch thủ official đổi 7/90, lô 16/90 (3.18, phát lại V11281).
+  PHASE 6 và KW thì bạch thủ official đổi 7/90, lô 16/90 [RÚT LẠI — RL-108: số phản thực tế; FINAL công bố tái tạo đúng: BT 0/11] (3.18, phát lại V11281).
 - **Lỗi rõ ở MB:** phiếu «LSTM MB» thực chất là luật tay «chép đuôi ĐB MT hôm nay» (13/14 ngày — 1.06); 3 ML MB học một nghĩa, chốt một nghĩa
   (đổi 2 số 9–10/14 ngày — 1.04); hệ số hiệu chỉnh ×1,3 ở MB không dựa dữ liệu (2B.01).
 - **3 càng:** cách CHỌN khác cách CHẤM ở 48/90 ngày (4.25 · 4.43) — cần anh chốt kiểu chơi.
 - **Câu cần anh quyết: mục 5 — 9 câu (Q1–Q7 · Q10 · Q11).** [phản biện] **Q8 và Q9 em tự trả lời được** (giữ như nay — lý do ở từng mục), không
   cần anh quyết. Nên trả lời trước: **Q10** (3 càng / xiên) và **Q11** (gói sửa không đổi số, nay 15 mục). Các câu đổi số (Q1–Q7) nên quyết khi
   có số đo tác động FINAL: phát lại bundle lúc 20:00 (Q3 đã có số đo; Q2 chỉ đo được sau một lượt học). Q6 + Q7 chính là câu FU-524 đang chờ.
+
+> ⚠ **RÚT LẠI — RL-108 (06/12/2026, V11291)** — «bạch thủ / BT official đổi 7/90 · lô 16/90» KHÔNG phải số FINAL đã công bố bị đổi — đó là số PHẢN THỰC TẾ (combo chạy mã hiện tại trên câu trả lời đã lưu cho cả 30 ngày rồi bỏ phiếu lại); chữ «official» làm đọc nhầm. Trên FINAL đã công bố tái tạo đúng (02/12 MT → 05/12 MB, 11 miền-ngày): tắt cả ba lớp ⇒ **BT 0/11** (tắt riêng nóng/lạnh 1/11). Phản thực tế đo lại 06/12 (bước 0 tái tạo FINAL 90/90, đội bỏ phiếu đúng từng ngày): BT 6/90 · lô 13/90 · ≥ 1 thẻ 25/90 (dựng theo cách V11281 vẫn ra 7/90, khác 2/7 ngày) — docs/phien_20261206/phat_lai/TAC_DONG_FINAL.md. «2 số combo đổi 60/90» cũng là phản thực tế.
 
 ## Cách đọc
 
@@ -469,13 +471,15 @@ phát lại trên bản sao trước. Giao diện cần ảnh anh duyệt trư�
 
 - **Đang xảy ra:** 06/08 anh nói *«gan , cold , hot nó chả tích sự gì»*, nhưng QD-037 chỉ ghi gỡ khỏi **prompt**. Mã còn 3 lớp: (1) cộng/trừ
   strength phiếu AI theo nóng/lạnh — chạm 29/36 phiếu 02–05/12; (2) lọc nóng/lạnh trong combo — lớp đổi 2 số combo **nhiều nhất** (9/11 lượt;
-  60/90 ở phát lại V11281; tắt cùng PHASE 6 + KW thì bạch thủ official đổi 7/90, lô 16/90); (3) liên miền +0,3 strength combo (6/12 lượt).
+  60/90 ở phát lại V11281; tắt cùng PHASE 6 + KW thì bạch thủ official đổi 7/90, lô 16/90 [RÚT LẠI — RL-108: số phản thực tế; FINAL công bố tái tạo đúng: BT 0/11]); (3) liên miền +0,3 strength combo (6/12 lượt).
 - **Câu hỏi:** lời QD-037 có phủ 3 lớp này không?
 - **Em khuyến nghị:** em hiểu lời anh là nói chung, nên **nghiêng về «có phủ»**: tắt riêng 3 lớp trong gói FU-524, sau số đo FINAL 20:00. Nếu anh chỉ
   muốn áp cho prompt: giữ, ghi «chưa xác minh».
 - **Vì sao:** không lớp nào có căn cứ đo (kiểm nguồn 7 năm V11212 không thấy quy luật khai thác); hiện mã làm khác lời anh (§62: OWNER_SAID ≠
   CODE_DID).
 - **Gỡ về:** `combo_super.py` về sha b1145f6a9bd05f7c / `scheduler.py` bản trước + restart, so PID.
+
+> ⚠ **RÚT LẠI — RL-108 (06/12/2026, V11291)** — «bạch thủ / BT official đổi 7/90 · lô 16/90» KHÔNG phải số FINAL đã công bố bị đổi — đó là số PHẢN THỰC TẾ (combo chạy mã hiện tại trên câu trả lời đã lưu cho cả 30 ngày rồi bỏ phiếu lại); chữ «official» làm đọc nhầm. Trên FINAL đã công bố tái tạo đúng (02/12 MT → 05/12 MB, 11 miền-ngày): tắt cả ba lớp ⇒ **BT 0/11** (tắt riêng nóng/lạnh 1/11). Phản thực tế đo lại 06/12 (bước 0 tái tạo FINAL 90/90, đội bỏ phiếu đúng từng ngày): BT 6/90 · lô 13/90 · ≥ 1 thẻ 25/90 (dựng theo cách V11281 vẫn ra 7/90, khác 2/7 ngày) — docs/phien_20261206/phat_lai/TAC_DONG_FINAL.md. «2 số combo đổi 60/90» cũng là phản thực tế.
 
 ### Q7 — PHASE 6 và Knowledge Weights trong combo · lớp 3.16 · 3.17 · LOI_RO
 
@@ -614,14 +618,19 @@ phát lại trên bản sao trước. Giao diện cần ảnh anh duyệt trư�
 
 ## 6. Việc còn thiếu bằng chứng — chưa kiểm được
 
-1. **Tác động lên số FINAL khi tắt từng lớp — chưa đo** cho: 2B.01 hiệu chỉnh · 2B.02 nóng/lạnh AI · 2B.03 Fix1 · 2B.07 Fix7 · 2B.09 trần MB ·
-   2B.08 nhãn verdict · 1.06 LSTM MB +0,05 · 1.04 đặc trưng MB (phải học lại) · 1.20 strength LSTM · 3.20 strength combo · 3.21 verdict combo ·
-   4.09–4.13 các hệ số trọng số · 4.05 cổng bạch thủ MN/MT. Đã đo: 1.26 thứ tự băm · 5.03–5.05 · 5.07 phiếu gộp · 3.16–3.18 (V11281). ⇒ phát lại
-   bundle trên bản sao 20:00.
+1. **Tác động lên số FINAL khi tắt từng lớp** — [đo 06/12 — xem phat_lai/TAC_DONG_FINAL.md] cho: 2B.01 hiệu chỉnh · 2B.02 nóng/lạnh AI · 2B.03 Fix1 ·
+   2B.07 Fix7 · 2B.09 trần MB · 2B.08 nhãn verdict (06/11–05/12, 90 miền-ngày) · 1.06 LSTM MB +0,05 (02–05/12 MB, n = 4; BT 0–1/4) · 1.04 đặc
+   trưng MB — chỉ hướng «chốt bằng MT tới D−1» (02–05/12 MB, n = 4) · 1.26 thứ tự băm (90) · 5.07 phiếu gộp (90) · 3.16–3.18 (tầng S 11
+   miền-ngày trên FINAL đã công bố + phản thực tế 90). Phát lại trên bản chép 06/12 03:00–04:20 (thay cho lượt dự kiến 20:00), bước 0 tái
+   tạo 90/90. **Vẫn chưa đo:** 1.04 hướng khuyến nghị «học với MT ≤ D» (chỉ đo được sau một lượt học lại) · 1.20 strength LSTM · 2B.06 tập
+   đếm CONV · 3.13 liên miền +0,3 · 3.20 strength combo · 3.21 verdict combo · 4.09–4.13 các hệ số trọng số · 4.05 cổng bạch thủ MN/MT.
+   Đã đo từ trước: 5.03–5.05.
 2. **FU-525** — payload thật băm khớp runtime_prompt_sha256 — chưa làm; vì vậy 5.02 (3 AI dùng chung đầu vào) ở mức «chưa đủ».
 3. **Lưới đỡ 2.02** (cron 16:42 / 17:42) có đỡ được khi chuỗi chính chết giữa chừng không (khoá RUNNING 480 s) — chưa kiểm. [phản biện] Phần «đường
    chạy được» đã chứng minh: 02/11 MT lưới đỡ sinh 5 phiếu official (16:43–16:45) vì tới trước chuỗi chính (pb2 [J]).
-4. **KW thời kỳ còn lệch** (tới 28/11 ở MN): tác động thật lên số combo / FINAL chưa đo (phép phát lại dùng tham số hôm nay).
+4. **KW thời kỳ còn lệch** (tới 28/11 ở MN): tác động thật lên số combo / FINAL chưa đo (phép phát lại dùng tham số hôm nay). [đo 06/12 — xem phat_lai/TAC_DONG_FINAL.md] phản
+   thực tế với KW đã lưu của từng ngày (combo mã hiện tại): combo đổi 2 số 13/90; FINAL BT 0/90 · lô 2 1/90 · xiên 3 4/90. FINAL đã công bố
+   của thời kỳ này vẫn không tái tạo được (combo trước 02/12 do mã cũ sinh). KW MN tự bật lại từ 06/12 — chưa kiểm trên lượt thật.
 5. **MB 25 · 26 · 28/11 (mã cũ):** số 05:00 khác số sau-dò-MN ở meta/xgb/rf dù chưa có kết quả MT/MB mới — nguyên nhân chưa rõ; FU-506 chỉ là giả
    thuyết.
 6. **Lượt sửa JSON 01/12 16:40 (MT):** chưa gán chắc model (trùng giờ với dòng rỗng của gpt-oss).
@@ -636,7 +645,8 @@ phát lại trên bản sao trước. Giao diện cần ảnh anh duyệt trư�
 14. **Strength combo (3.20)** hiệu chỉnh 02/2026 — chưa đối chiếu lại.
 15. **Giới hạn dữ liệu:** JSON bundle chỉ giữ top-10 số × ≤ 8 phiếu nên «phiếu thấy được» 9–10/bundle (random-forest MB chỉ thấy 13/14 ngày; MB 02/12
     và MT 04/12 thấy 9/10 theo JSON — đếm bằng dòng predictions thì đủ). 22 phiếu AI (MN 20 · MT 2) không có log hiệu chỉnh nên phép phát lại cấp
-    phiếu dùng giá trị ≈ gốc; 1 phiếu sát ngưỡng.
+    phiếu dùng giá trị ≈ gốc; 1 phiếu sát ngưỡng. [đo 06/12 — xem phat_lai/TAC_DONG_FINAL.md] phát lại 06/12 dùng dòng predictions (đủ phiếu) và tính lại
+    hệ số hiệu chỉnh «nhìn tại ngày D» — khớp nhật ký 239/239 (AI) · 146/146 (smart-*) — nên phiếu không có log dùng hệ số tính lại.
 16. [phản biện] **Đối chiếu GIÁ TRỊ giữa 3 nguồn cào** (1.29) — chưa đo; cổng D1/D2 chỉ kiểm cấu trúc (số đài, số ô giải).
 17. [phản biện] **Ca cổng đủ đài không đạt** (1.30) — 0 lần từ 01/09; hệ quả theo mã (không dò tự động, chặn chuỗi MT/MB) chưa thử trên bản sao.
 18. [phản biện] **Đã soát, KHÔNG thêm lớp vì không đổi số:** /du-doan khi thiếu phiếu (main.py:11222-11240 — V11136: ≥ 1 phiếu vẫn công bố, nhãn

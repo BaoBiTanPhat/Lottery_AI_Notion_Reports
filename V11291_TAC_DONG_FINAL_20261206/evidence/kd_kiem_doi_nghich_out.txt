@@ -1,0 +1,125 @@
+KĐ — KIỂM ĐỐI NGHỊCH các phép phát lại QD-097 (p1_ · p2_ · p3_) — chỉ đếm SỐ FINAL đổi, KHÔNG chấm trúng/trượt (QD-085 G1)
+chạy lúc 2026-12-06T04:19:58+07:00 · cửa sổ 2026-11-06 → 2026-12-05 · RM-01 tuổi bản đồng bộ 1,31 giờ · sha256 DB local = manifest False
+  sha256 lệch ⇒ so từng bảng với ảnh chụp đồng bộ: sơ đồ giống True · bảng khác số dòng [tên, ảnh chụp, local] [['no_lookahead_audit', 14945, 14962]] · băm nội dung bảng đường bundle giống {'predictions': True, 'final_bundles': True, 'lottery_results': True, 'model_daily_eval': True, 'app_settings': True, 'scheduler_logs': True} · no_lookahead_audit ghi sau đồng bộ (đầu, cuối, số dòng) ['2026-12-06T03:01:35.568281+07:00', '2026-12-06T03:01:35.583787+07:00', 825]
+ĐỔI = so 5 thẻ FINAL: bạch thủ / 3 càng theo giá trị; lô 2 / xiên 2 / xiên 3 theo TẬP số (có ↔ không cũng là đổi). Không so điểm, không chấm trúng/trượt.
+
+== [A0] CỬA SỔ + LỌC PRJ-SELECTION-WINDOW-001 ==
+  final_bundles 90 dòng (cần 90) · gate_diagnostics rỗng 4 · predictions official tạo SAU giờ chốt T10 0 · late 0 · trùng model cùng miền-ngày 0
+  final_bundles tạo SAU hạn §55 (MN 15:45 · MT 16:58 · MB 17:58): 0 []
+
+== [A] ĐẾM LẠI TỪ CHI TIẾT TỪNG MIỀN-NGÀY (đọc _out.json của chính phép đo + FINAL đã lưu đọc thẳng DB) ==
+  p1 q4_tat_hieu_chinh            khớp bảng [C]: True · BT 15 · lô 2 20 · 3c 15 · x2 21 · x3 32 · bất kỳ 45 · «trước» ≠ lưu 0 · the_doi ghi sai 0 · 3 càng lệch BT 0
+  p1 q4_sua_nhom_trong            khớp bảng [C]: True · BT 6 · lô 2 11 · 3c 6 · x2 11 · x3 12 · bất kỳ 22 · «trước» ≠ lưu 0 · the_doi ghi sai 0 · 3 càng lệch BT 0
+  p1 q4_tat_nong_lanh             khớp bảng [C]: True · BT 1 · lô 2 4 · 3c 1 · x2 4 · x3 3 · bất kỳ 7 · «trước» ≠ lưu 0 · the_doi ghi sai 0 · 3 càng lệch BT 0
+  p1 q4_tat_fix1                  khớp bảng [C]: True · BT 13 · lô 2 16 · 3c 13 · x2 16 · x3 20 · bất kỳ 26 · «trước» ≠ lưu 0 · the_doi ghi sai 0 · 3 càng lệch BT 0
+  p1 q4_tat_fix7                  khớp bảng [C]: True · BT 1 · lô 2 4 · 3c 1 · x2 5 · x3 6 · bất kỳ 11 · «trước» ≠ lưu 0 · the_doi ghi sai 0 · 3 càng lệch BT 0
+  p1 q4_tat_tran_mb               khớp bảng [C]: True · BT 7 · lô 2 8 · 3c 7 · x2 8 · x3 13 · bất kỳ 21 · «trước» ≠ lưu 0 · the_doi ghi sai 0 · 3 càng lệch BT 0
+  p1 q4_tat_ca_goi                khớp bảng [C]: True · BT 26 · lô 2 36 · 3c 26 · x2 37 · x3 46 · bất kỳ 64 · «trước» ≠ lưu 0 · the_doi ghi sai 0 · 3 càng lệch BT 0
+  p1 q5a_chot1so_ve_chotha        khớp bảng [C]: True · BT 1 · lô 2 0 · 3c 1 · x2 0 · x3 0 · bất kỳ 1 · «trước» ≠ lưu 0 · the_doi ghi sai 0 · 3 càng lệch BT 0
+  p1 q5b_moi_nhan_la_ve_chotha    khớp bảng [C]: True · BT 2 · lô 2 3 · 3c 2 · x2 3 · x3 4 · bất kỳ 7 · «trước» ≠ lưu 0 · the_doi ghi sai 0 · 3 càng lệch BT 0
+  p1 q5c_moi_nhan_la_ve_skip      khớp bảng [C]: True · BT 2 · lô 2 2 · 3c 2 · x2 2 · x3 4 · bất kỳ 6 · «trước» ≠ lưu 0 · the_doi ghi sai 0 · 3 càng lệch BT 0
+  p1 bo_3_phieu_gop               khớp bảng [C]: True · BT 30 · lô 2 40 · 3c 30 · x2 40 · x3 57 · bất kỳ 69 · «trước» ≠ lưu 0 · the_doi ghi sai 0 · 3 càng lệch BT 0
+  p1 bo_smart_ml                  khớp bảng [C]: True · BT 20 · lô 2 29 · 3c 20 · x2 30 · x3 39 · bất kỳ 51 · «trước» ≠ lưu 0 · the_doi ghi sai 0 · 3 càng lệch BT 0
+  p1 bo_smart_ensemble            khớp bảng [C]: True · BT 16 · lô 2 20 · 3c 16 · x2 19 · x3 29 · bất kỳ 43 · «trước» ≠ lưu 0 · the_doi ghi sai 0 · 3 càng lệch BT 0
+  p1 bo_combo_super               khớp bảng [C]: True · BT 6 · lô 2 11 · 3c 6 · x2 11 · x3 13 · bất kỳ 23 · «trước» ≠ lưu 0 · the_doi ghi sai 0 · 3 càng lệch BT 0
+  p2 tầng S S1_tat_P6      n 11 · đếm lại {} · khớp bảng: True · S0 ≠ FINAL lưu 0
+  p2 tầng S S2_tat_KW      n 11 · đếm lại {} · khớp bảng: True · S0 ≠ FINAL lưu 0
+  p2 tầng S S3_tat_NL      n 11 · đếm lại {'bach_thu': 1, 'lo3': 1, 'xien3': 1} · khớp bảng: True · S0 ≠ FINAL lưu 0
+  p2 tầng S S4_tat_ca_ba   n 11 · đếm lại {'xien3': 1} · khớp bảng: True · S0 ≠ FINAL lưu 0
+  p3 Q3 K1   khớp bảng: True · «luu» ≠ FINAL lưu 0 · cờ đổi ghi sai 0 · {'MN': {'xien3': 10, 'bat_ky': 15, 'bach_thu': 7, 'lo2': 9, 'lo3': 7, 'xien2': 9}, 'MT': {'lo2': 8, 'xien2': 8, 'xien3': 10, 'bat_ky': 13, 'bach_thu': 7, 'lo3': 7}, 'MB': {'bach_thu': 1, 'lo2': 2, 'lo3': 1, 'xien2': 2, 'xien3': 3, 'bat_ky': 3}}
+  p3 Q3 K2   khớp bảng: True · «luu» ≠ FINAL lưu 0 · cờ đổi ghi sai 0 · {'MN': {'xien3': 10, 'bat_ky': 15, 'bach_thu': 7, 'lo2': 8, 'lo3': 7, 'xien2': 8}, 'MT': {'lo2': 8, 'xien2': 8, 'xien3': 10, 'bat_ky': 13, 'bach_thu': 7, 'lo3': 7}, 'MB': {'bach_thu': 2, 'lo2': 2, 'lo3': 2, 'xien2': 2, 'xien3': 3, 'bat_ky': 4}}
+  p3 Q3 K1c  khớp bảng: True · «luu» ≠ FINAL lưu 0 · cờ đổi ghi sai 0 · {'MN': {'xien3': 10, 'bat_ky': 15, 'bach_thu': 7, 'lo2': 9, 'lo3': 7, 'xien2': 9}, 'MT': {'lo2': 8, 'xien2': 8, 'xien3': 9, 'bat_ky': 12, 'bach_thu': 6, 'lo3': 6}, 'MB': {'bach_thu': 1, 'lo2': 1, 'lo3': 1, 'xien2': 1, 'xien3': 3, 'bat_ky': 3}}
+  p3 Q1 tầng A khớp bảng: True · {'bt_chac': 1, 'bt_co_the': 1, 'lo2_chac': 1, 'lo2_co_the': 1, 'lo3_chac': 1, 'lo3_co_the': 1, 'xien2_chac': 1, 'xien2_co_the': 1, 'xien3_chac': 3, 'xien3_co_the': 3, 'bat_ky_chac': 3, 'bat_ky_co_the': 3}
+  p3 Q2 tầng A khớp bảng: True · {'bt_chac': 0, 'bt_co_the': 1, 'lo2_chac': 2, 'lo2_co_the': 2, 'lo3_chac': 0, 'lo3_co_the': 1, 'xien2_chac': 2, 'xien2_co_the': 2, 'xien3_chac': 2, 'xien3_co_the': 3, 'bat_ky_chac': 2, 'bat_ky_co_the': 4}
+  đối chiếu bản đồ Q4 (tắt hiệu chỉnh, phiếu AI 20/11–05/12): chuỗi p1 cho {'MB CHOT→SKIP 3 AI hiện hành': 8, 'MN SKIP→CHOT 3 AI hiện hành': 2, 'MN SKIP→CHOT AI đội cũ': 2, 'MT SKIP→CHOT 3 AI hiện hành': 15, 'MT SKIP→CHOT AI đội cũ': 3} · bản đồ ghi {'MB CHOT→SKIP': 8, 'MT SKIP→CHOT': 15, 'MN SKIP→CHOT': 2} (3 AI hiện hành) · khớp: True
+
+== [B0] BƯỚC 0 CHẠY LẠI bằng bộ lái RIÊNG (hàm thật main.generate_final_bundle, dòng predictions đã lưu, WR/BT + tập vào cổng đã lưu) ==
+  5 thẻ = FINAL đã lưu: 90/90 · số phiếu (model_count) = đã lưu: 90/90 · tất định (PYTHONHASHSEED 0 vs 777): 90/90 · lỗi 0
+
+== [B1] p1 — MỌI kịch bản chạy lại bằng bộ lái riêng (ghi đè cấp phiếu dựng bằng p1_chuoi_phieu) ==
+  kịch bản                       phơi   BT  lô2  3c   x2   x3  bất kỳ | khớp bảng p1 | miền-ngày khác p1
+  q4_tat_hieu_chinh                90   15   20   15   21   32     45 | True  | []
+  q4_sua_nhom_trong                67    6   11    6   11   12     22 | True  | []
+  q4_tat_nong_lanh                 67    1    4    1    4    3      7 | True  | []
+  q4_tat_fix1                      41   13   16   13   16   20     26 | True  | []
+  q4_tat_fix7                      42    1    4    1    5    6     11 | True  | []
+  q4_tat_tran_mb                   30    7    8    7    8   13     21 | True  | []
+  q4_tat_ca_goi                    90   26   36   26   37   46     64 | True  | []
+  q5a_chot1so_ve_chotha             4    1    0    1    0    0      1 | True  | []
+  q5b_moi_nhan_la_ve_chotha        32    2    3    2    3    4      7 | True  | []
+  q5c_moi_nhan_la_ve_skip          32    2    2    2    2    4      6 | True  | []
+  bo_3_phieu_gop                   90   30   40   30   40   57     69 | True  | []
+  bo_smart_ml                      90   20   29   20   30   39     51 | True  | []
+  bo_smart_ensemble                90   16   20   16   19   29     43 | True  | []
+  bo_combo_super                   90    6   11    6   11   13     23 | True  | []
+
+== [B2] p3 — PHÉP CHÉO MÁY: p3 dựng bảng điểm bằng bản sao mã (p3_chung.dung_bang); nay chạy lại bằng HÀM THẬT ==
+  Q3 K1: 66 miền-ngày có phiếu smart-* đổi · thẻ hàm thật ≠ thẻ p3: 0 · đếm bằng hàm thật {'MN': {'xien3': 10, 'bat_ky': 15, 'bach_thu': 7, 'lo2': 9, 'lo3': 7, 'xien2': 9}, 'MT': {'lo2': 8, 'xien2': 8, 'xien3': 10, 'bat_ky': 13, 'bach_thu': 7, 'lo3': 7}, 'MB': {'bach_thu': 1, 'lo2': 2, 'lo3': 1, 'xien2': 2, 'xien3': 3, 'bat_ky': 3}}
+  Q3 K2: 68 miền-ngày có phiếu smart-* đổi · thẻ hàm thật ≠ thẻ p3: 0 · đếm bằng hàm thật {'MN': {'xien3': 10, 'bat_ky': 15, 'bach_thu': 7, 'lo2': 8, 'lo3': 7, 'xien2': 8}, 'MT': {'lo2': 8, 'xien2': 8, 'xien3': 10, 'bat_ky': 13, 'bach_thu': 7, 'lo3': 7}, 'MB': {'bach_thu': 2, 'lo2': 2, 'lo3': 2, 'xien2': 2, 'xien3': 3, 'bat_ky': 4}}
+  Q3 K1c: 66 miền-ngày có phiếu smart-* đổi · thẻ hàm thật ≠ thẻ p3: 0 · đếm bằng hàm thật {'MN': {'xien3': 10, 'bat_ky': 15, 'bach_thu': 7, 'lo2': 9, 'lo3': 7, 'xien2': 9}, 'MT': {'lo2': 8, 'xien2': 8, 'xien3': 9, 'bat_ky': 12, 'bach_thu': 6, 'lo3': 6}, 'MB': {'bach_thu': 1, 'lo2': 1, 'lo3': 1, 'xien2': 1, 'xien3': 3, 'bat_ky': 3}}
+  p3q|q1|2026-12-02|MB: khớp p3 True · đổi so với FINAL lưu ['xien3'] · BT hàm thật 39 (p3 39)
+  p3q|q2|2026-12-02|MB: khớp p3 True · đổi so với FINAL lưu [] · BT hàm thật 39 (p3 39)
+  p3q|q1|2026-12-03|MB: khớp p3 True · đổi so với FINAL lưu ['lo2', 'xien2', 'xien3'] · BT hàm thật 34 (p3 34)
+  p3q|q2|2026-12-03|MB: khớp p3 True · đổi so với FINAL lưu [] · BT hàm thật 34 (p3 34)
+  p3q|q1|2026-12-04|MB: khớp p3 True · đổi so với FINAL lưu ['bach_thu', 'lo3', 'xien3'] · BT hàm thật 42 (p3 42)
+  p3q|q2|2026-12-04|MB: khớp p3 True · đổi so với FINAL lưu ['lo2', 'xien2', 'xien3'] · BT hàm thật 57 (p3 57)
+  p3q|q1|2026-12-05|MB: khớp p3 True · đổi so với FINAL lưu [] · BT hàm thật 34 (p3 34)
+  p3q|q2|2026-12-05|MB: khớp p3 True · đổi so với FINAL lưu ['lo2', 'xien2', 'xien3'] · BT hàm thật 34 (p3 34)
+  độ nhạy — «conv_proxy»: áp CONV −1,5 / +1,5 khi cờ ước lượng lật (p3 chỉ gắn cờ, không áp) ⇒ kịch bản THẬT có thể xảy ra;
+            «chi_lstm_combo»: giữ phiếu smart-ensemble như lưu — KHÔNG phải kịch bản thật (khi LSTM đổi số, vùng giao smart-ensemble đổi
+            theo mã); chỉ để thấy phiếu smart-ensemble quyết định BT ở 03/12 · 04/12.
+  độ nhạy p3q_nhay|q1_chi_lstm_combo|2026-12-02|MB: BT 39 · lô 2 ['39', '74'] · đổi so với FINAL lưu ['xien3']
+  độ nhạy p3q_nhay|q1_chi_lstm_combo|2026-12-03|MB: BT 15 · lô 2 ['15', '34'] · đổi so với FINAL lưu ['bach_thu', 'lo2', 'lo3', 'xien2', 'xien3']
+  độ nhạy p3q_nhay|q1_chi_lstm_combo|2026-12-04|MB: BT 57 · lô 2 ['57', '42'] · đổi so với FINAL lưu ['xien3']
+  độ nhạy p3q_nhay|q1_chi_lstm_combo|2026-12-05|MB: BT 34 · lô 2 ['34', '60'] · đổi so với FINAL lưu []
+  độ nhạy p3q_nhay|q1_conv_proxy|2026-12-04|MB: BT 57 · lô 2 ['57', '42'] · đổi so với FINAL lưu ['xien3'] · CONV proxy lật ['smart-ensemble 1→4']
+
+== [B3] p2 tầng S — CHÉO CÁCH TIÊM (p2: WR/BT qua VIEW date < D; ở đây: bảng đã lưu) == khớp 55/55
+
+== [B4] p2 tầng R-k làm lại trên CẢ 90 miền-ngày (bundle tái tạo đúng nhờ tập vào cổng đã lưu; combo vẫn là PHẢN THỰC TẾ của mã hiện tại) ==
+  FINAL của mốc so (combo R0k) = FINAL đã lưu: 67/90 (khác ở ngày combo mã hiện tại ≠ combo đã lưu)
+  tắt PHASE 6          BT 0/90 · lô 2 1 · 3c 0 · x2 1 · x3 1 · bất kỳ 2 | MN 0/0/0/0/0 · MT 0/1/0/1/1 · MB 0/0/0/0/0 | BT đổi: []
+  tắt KW               BT 0/90 · lô 2 1 · 3c 0 · x2 1 · x3 4 · bất kỳ 5 | MN 0/0/0/0/2 · MT 0/1/0/1/0 · MB 0/0/0/0/2 | BT đổi: []
+  tắt lọc nóng/lạnh    BT 6/90 · lô 2 12 · 3c 6 · x2 12 · x3 12 · bất kỳ 22 | MN 0/1/0/1/3 · MT 3/5/3/5/3 · MB 3/6/3/6/6 | BT đổi: ['2026-11-08|MB 54→31', '2026-11-15|MT 71→61', '2026-11-22|MT 21→27', '2026-11-23|MB 79→42', '2026-11-27|MT 42→98', '2026-12-04|MB 57→42']
+  tắt cả ba            BT 6/90 · lô 2 13 · 3c 6 · x2 13 · x3 14 · bất kỳ 25 | MN 0/1/0/1/5 · MT 3/6/3/6/2 · MB 3/6/3/6/7 | BT đổi: ['2026-11-08|MB 54→31', '2026-11-10|MB 83→09', '2026-11-15|MT 71→61', '2026-11-22|MT 21→27', '2026-11-23|MB 79→42', '2026-11-27|MT 42→98']
+  khung V11281 (mốc R0 · tắt cả ba «bỏ hẳn hàm» · chỉ thay SỐ combo) trên bundle tái tạo đúng: {'lo2': 11, 'xien2': 10, 'bach_thu': 7, 'lo3': 7, 'xien3': 13} · BT đổi: ['2026-11-08|MB 54→31', '2026-11-10|MB 83→09', '2026-11-11|MN 92→04', '2026-11-15|MT 71→61', '2026-11-22|MT 21→27', '2026-11-23|MB 79→42', '2026-11-27|MT 42→98']
+
+== [C] ĐỘ SÁT NÚT — tỉ số điểm số 2 / số 1 (bảng xếp hạng đã lưu) ==
+  cả cửa sổ: n 90 · trung vị 0,786 · ≥ 0,9: 16
+  miền-ngày đổi BT · p1 q4_tat_hieu_chinh: n 15 · trung vị 0,840 · ≥ 0,9: 4
+  miền-ngày đổi BT · p1 q4_sua_nhom_trong: n 6 · trung vị 0,963 · ≥ 0,9: 4
+  miền-ngày đổi BT · p1 q4_tat_nong_lanh: n 1 · trung vị 0,975 · ≥ 0,9: 1
+  miền-ngày đổi BT · p1 q4_tat_fix1: n 13 · trung vị 0,862 · ≥ 0,9: 4
+  miền-ngày đổi BT · p1 q4_tat_fix7: n 1 · trung vị 0,964 · ≥ 0,9: 1
+  miền-ngày đổi BT · p1 q4_tat_tran_mb: n 7 · trung vị 0,953 · ≥ 0,9: 4
+  miền-ngày đổi BT · p1 q4_tat_ca_goi: n 26 · trung vị 0,843 · ≥ 0,9: 8
+  miền-ngày đổi BT · p1 q5a_chot1so_ve_chotha: n 1 · trung vị 0,927 · ≥ 0,9: 1
+  miền-ngày đổi BT · p1 q5b_moi_nhan_la_ve_chotha: n 2 · trung vị 0,860 · ≥ 0,9: 1
+  miền-ngày đổi BT · p1 q5c_moi_nhan_la_ve_skip: n 2 · trung vị 0,890 · ≥ 0,9: 1
+  miền-ngày đổi BT · p1 bo_3_phieu_gop: n 30 · trung vị 0,804 · ≥ 0,9: 5
+  miền-ngày đổi BT · p1 bo_smart_ml: n 20 · trung vị 0,828 · ≥ 0,9: 3
+  miền-ngày đổi BT · p1 bo_smart_ensemble: n 16 · trung vị 0,857 · ≥ 0,9: 5
+  miền-ngày đổi BT · p1 bo_combo_super: n 6 · trung vị 0,905 · ≥ 0,9: 3
+  miền-ngày đổi BT · p3 Q3 K1: n 15 · trung vị 0,840 · ≥ 0,9: 3
+  miền-ngày đổi BT ở nhiều phép nhất (miền-ngày, số phép, tỉ số): [['2026-11-08|MB', 6, 0.996], ['2026-11-12|MT', 6, 0.84], ['2026-11-29|MT', 6, 0.728], ['2026-11-15|MT', 5, 0.883], ['2026-11-17|MT', 5, 0.647], ['2026-11-30|MB', 5, 0.994], ['2026-11-10|MB', 4, 0.961], ['2026-11-14|MT', 4, 0.978]]
+
+== [D] QUÉT CHỮ (RM-09: phân loại, không đếm thô) ==
+  docs/phien_20261206/phat_lai/p1_phat_lai_lop_chinh_phieu_out.json: {'TU_CHOI_CHAM': 1}
+  docs/phien_20261206/phat_lai/p1_phat_lai_lop_chinh_phieu_out.txt: {'TU_CHOI_CHAM': 1}
+  docs/phien_20261206/phat_lai/p2_combo_lop_an_luat_dao_out.json: không có dòng nhắc
+  docs/phien_20261206/phat_lai/p2_combo_lop_an_luat_dao_out.txt: không có dòng nhắc
+  docs/phien_20261206/phat_lai/p2_combo_lop_an_out.json: không có dòng nhắc
+  docs/phien_20261206/phat_lai/p2_combo_lop_an_out.txt: {'TU_CHOI_CHAM': 1, 'CO_CHE_LOP': 4}
+  docs/phien_20261206/phat_lai/p2_combo_lop_an_thu_chan_out.txt: không có dòng nhắc
+  docs/phien_20261206/phat_lai/p3_combo_out.json: không có dòng nhắc
+  docs/phien_20261206/phat_lai/p3_combo_out.txt: không có dòng nhắc
+  docs/phien_20261206/phat_lai/p3_ml_raw.jsonl: không có dòng nhắc
+  docs/phien_20261206/phat_lai/p3_q12_do_out.json: không có dòng nhắc
+  docs/phien_20261206/phat_lai/p3_q12_do_out.txt: {'TU_CHOI_CHAM': 1}
+  docs/phien_20261206/phat_lai/p3_q3_thu_bam_out.json: không có dòng nhắc
+  docs/phien_20261206/phat_lai/p3_q3_thu_bam_out.txt: {'TU_CHOI_CHAM': 1}
+  riêng tư (tên máy / IP / đường dẫn máy chủ / tên lệnh đăng nhập từ xa) trong tệp kết quả: SẠCH
+
+== [RM-15] thử chặn == phép so: 8/8 · bộ lái đặt trong kho thật: {'thoat_khac_0': True, 'co_chu_tu_choi': True, 'db_khong_doi': True}
+== [AN TOÀN] == mạng thử gọi 0 · provider thử gọi 0 · DB local không đổi True · mã nạp từ bản chép True · lượt A 204,4 giây · lượt B 10,0 giây
+KD_KIEM_DOI_NGHICH=DAT

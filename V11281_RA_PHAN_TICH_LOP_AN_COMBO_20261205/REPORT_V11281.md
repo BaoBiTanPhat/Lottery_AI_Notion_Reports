@@ -1,5 +1,7 @@
 # V11281 — Rà bài phân tích owner dán 14:32 (4 điểm kiểm soát trước «final»): điểm 1 ĐÚNG và rộng hơn — combo-super còn 3 lớp ẩn đổi điểm trước khi chọn số (phát lại 30 ngày: đổi 2 số combo 60/90, đổi BT official 7/90) · điểm 2 đúng · điểm 3 đúng, đã có QD-081 6c · điểm 4 đúng, đang xử lý (05/12/2026)
 
+> ⚠ **RÚT LẠI — RL-108 (06/12/2026, V11291)** — «bạch thủ / BT official đổi 7/90 · lô 16/90» KHÔNG phải số FINAL đã công bố bị đổi — đó là số PHẢN THỰC TẾ (combo chạy mã hiện tại trên câu trả lời đã lưu cho cả 30 ngày rồi bỏ phiếu lại); chữ «official» làm đọc nhầm. Trên FINAL đã công bố tái tạo đúng (02/12 MT → 05/12 MB, 11 miền-ngày): tắt cả ba lớp ⇒ **BT 0/11** (tắt riêng nóng/lạnh 1/11). Phản thực tế đo lại 06/12 (bước 0 tái tạo FINAL 90/90, đội bỏ phiếu đúng từng ngày): BT 6/90 · lô 13/90 · ≥ 1 thẻ 25/90 (dựng theo cách V11281 vẫn ra 7/90, khác 2/7 ngày) — docs/phien_20261206/phat_lai/TAC_DONG_FINAL.md. «2 số combo đổi 60/90» cũng là phản thực tế.
+
 > Phiên: 05/12/2026 chiều · Agent: Claude Code (Opus 5.5) · Tầng (RM-12): **REPORT_PROVEN** — đọc mã + DB máy chủ (chỉ đọc) + phát lại trên BẢN SAO máy
 > chủ (mã đang phục vụ, không gọi provider, không gọi mạng); không đổi mã chạy, không cài, không khởi động lại.
 
@@ -78,6 +80,8 @@ official phát lại với combo V0 = bundle đã lưu: BT 80/90 · lô 2 số 5
 Bundle OFFICIAL — chỉ thay 2 số combo V0 bằng V4 (tắt cả ba), mọi điều kiện khác giữ nguyên: **đổi BT 7/90 · đổi lô 2 số
 16/90** (10/11 MB 83→09; 15/11 MT 71→61; 22/11 MT 21→27; 23/11 MB 79→42; 24/11 MT 35→89; 27/11 MT 42→98; 28/11 MB 43→27).
 
+> ⚠ **RÚT LẠI — RL-108 (06/12/2026, V11291)** — «bạch thủ / BT official đổi 7/90 · lô 16/90» KHÔNG phải số FINAL đã công bố bị đổi — đó là số PHẢN THỰC TẾ (combo chạy mã hiện tại trên câu trả lời đã lưu cho cả 30 ngày rồi bỏ phiếu lại); chữ «official» làm đọc nhầm. Trên FINAL đã công bố tái tạo đúng (02/12 MT → 05/12 MB, 11 miền-ngày): tắt cả ba lớp ⇒ **BT 0/11** (tắt riêng nóng/lạnh 1/11). Phản thực tế đo lại 06/12 (bước 0 tái tạo FINAL 90/90, đội bỏ phiếu đúng từng ngày): BT 6/90 · lô 13/90 · ≥ 1 thẻ 25/90 (dựng theo cách V11281 vẫn ra 7/90, khác 2/7 ngày) — docs/phien_20261206/phat_lai/TAC_DONG_FINAL.md. «2 số combo đổi 60/90» cũng là phản thực tế.
+
 Giới hạn đã biết: `pattern_effectiveness` và Knowledge Weights không có lịch sử theo ngày ⇒ phép đo áp **tham số hôm nay** lên 30 ngày câu trả lời đã lưu
 (đo «lớp ẩn hiện tại đổi bao nhiêu», không tái lập từng lượt cũ). Không chấm trúng/trượt các ngày đổi: QD-085 G1 — đổi cách chọn không đổi kỳ vọng; câu
 hỏi ở đây là **minh bạch** (combo có đúng là «gộp câu trả lời chính thức» như QD-089 Câu D-1 mô tả không), không phải lợi thế.
@@ -131,6 +135,8 @@ QD-085 G1». Câu đó **thiếu**: không nói 2191 (PHASE 6) **đổi điểm 
 | **(A) gỡ cả ba lớp** — khuyến nghị | combo-super chỉ còn «gộp câu trả lời chính thức» đúng như QD-089 Câu D-1 mô tả: bỏ PHASE 6 · Knowledge Weights · lọc nóng/lạnh | 2 số combo đổi 60/90 lượt; BT official 7/90; lô 16/90 |
 | (B) giữ nguyên | chỉ ghi nhãn đúng nghĩa (FU-523 a2) | không đổi |
 | (C) gỡ một phần | ví dụ chỉ gỡ lọc nóng/lạnh + sửa lỗi «tuần học» | 2 số combo đổi ~60/90 (riêng lọc nóng/lạnh) |
+
+> ⚠ **RÚT LẠI — RL-108 (06/12/2026, V11291)** — «bạch thủ / BT official đổi 7/90 · lô 16/90» KHÔNG phải số FINAL đã công bố bị đổi — đó là số PHẢN THỰC TẾ (combo chạy mã hiện tại trên câu trả lời đã lưu cho cả 30 ngày rồi bỏ phiếu lại); chữ «official» làm đọc nhầm. Trên FINAL đã công bố tái tạo đúng (02/12 MT → 05/12 MB, 11 miền-ngày): tắt cả ba lớp ⇒ **BT 0/11** (tắt riêng nóng/lạnh 1/11). Phản thực tế đo lại 06/12 (bước 0 tái tạo FINAL 90/90, đội bỏ phiếu đúng từng ngày): BT 6/90 · lô 13/90 · ≥ 1 thẻ 25/90 (dựng theo cách V11281 vẫn ra 7/90, khác 2/7 ngày) — docs/phien_20261206/phat_lai/TAC_DONG_FINAL.md. «2 số combo đổi 60/90» cũng là phản thực tế.
 
 Vì sao khuyến nghị (A): ba lớp dựa trên số không nền / nhãn sai / một lỗi tính tuần và một luật «nóng/lạnh» mà anh đã gỡ khỏi prompt; QD-085 G1 ⇒ đổi
 không làm kỳ vọng tốt hay xấu đi, nên lý do duy nhất để chọn là **minh bạch và đúng mô tả**. Cài: khung bảo trì (gợi ý 13/12 cùng FU-462), phép máy +
