@@ -1,0 +1,32 @@
+[
+ {
+  "id": "RL-096",
+  "ngay_rut": "2026-12-05",
+  "cho_goc": "kho công khai V106_38R8_…/V10638R8_OWNER_REPORT_VN_PUBLIC.md (×3: «Edge thật duy nhất có ý nghĩa thống kê» · bảng «MB frequency (số nóng) p≈0.004 ĐẠT» · «Edge thật duy nhất: MB frequency» · Bottom line) · V106_38R8D (×1) · V106_38R8E (×2: «p=0.0089» · «Edge token-free thật») · V106_38R8F (bảng «+15.7pp») · REPORT_INDEX_VIET_TAY_DEN_20260727.md (×3 dòng Latest) · kho riêng docs/CURRENT_TRUTH_SSOT.md (HONEST ceiling) · docs/ACTIVE_ROADMAP_STANDARDIZATION_ACCURACY.md (×2) · docs/MASTER_REGISTER_20260601.md. Hai tệp JSON máy đọc (V10638R8_EXECUTION_SUMMARY.json «only_significant_edge» · V10638R8E_SUMMARY.json) KHÔNG gắn được ghi chú (giữ định dạng JSON) — báo cáo người đọc cạnh chúng đã gắn. Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md (mục N5)",
+  "nguyen_van_cau_sai": "«3. **Edge thật duy nhất có ý nghĩa thống kê: MB \"số nóng\" (frequency), miễn phí**» · «| **MB frequency (số nóng)** | **+~0.4 hít/ngày (p≈0.004)** | **ĐẠT (borderline)** |» · «→ **Edge thật duy nhất: MB frequency — và miễn phí (không token AI).**» · «Backtest 91 ngày: **2.75 hít/ngày vs 2.38 random, lift +0.37, z=2.62, p=0.0089**» · «Edge token-free thật: MB freq_hot (p~0.009)» · «| **MB** | **freq_hot (token-free)** | **34.3%** | 18.6% | **+15.7pp** |» · «only MB-frequency a borderline edge (p~0.004)»",
+  "dieu_dung": "p nhỏ nhất là phép tốt nhất trong 28 phép cùng tối 29/05 trên cùng 91 ngày, không hiệu chỉnh: ngưỡng 0,05/28 = 0,0018 ⇒ 0/28 đạt; riêng 20 cấu hình quét 0/20 ở cả bản 29/05 và bản chạy lại 30/05; cùng cấu hình tính ba lần p 0,0044 · 0,0089 · 0,0138. «+15.7pp» là ARTIFACT (V10641: so với official đang lạnh; lift cấu trúc toàn lịch sử ~0). Đo dài hạn đăng ký trước V11212 T5 MB (10 số nóng 30 ngày, 2.443 ngày): +1,59% tương đối [−3,01%; +6,19%], hai nửa p 0,53 / 0,21 ⇒ không có dấu hiệu.",
+  "phep_do_tai_lap": "docs/phien_20261205/fu482/n5_mb_freq.py (+ n5_mb_freq_out.txt) — đọc tệp đã công bố + bản chép bản chạy lại 30/05",
+  "quyet_dinh_da_dua_tren_so_sai": "Cùng họ số nóng MB: V10656 (31/05, owner duyệt) đưa lớp đè bạch thủ MB hot30 vào official — V10677 (02/06 22:50) thay bằng d_w06 sau chuỗi thua 11 ngày; lane bóng A1 MB freq (roadmap G0-3) chỉ chạy bóng. Không quyết định nào trong sổ quyết định hiện hành dựa vào.",
+  "dau_hieu": [
+   "Edge thật duy nhất",
+   "only MB-frequency a borderline edge",
+   "Edge token-free thật",
+   "p=0.0089",
+   "Only statistically significant edge = MB frequency"
+  ],
+  "bao_cao": "V11273_* REPORT mục 3"
+ },
+ {
+  "id": "RL-097",
+  "ngay_rut": "2026-12-05",
+  "cho_goc": "tổng kết V11218 (30/11/2026): kho công khai V11218_TONG_KET_TOAN_BO_HE_THONG_20261130/evidence/TONG_KET_TOAN_BO_HE_THONG_20261130.md (bảng GĐ03 bổ sung · dòng IV.b N5) · kho riêng docs/TONG_KET_TOAN_BO_HE_THONG_20261130.md (bản chính; bảng GĐ03 · IV.b N5 · phụ lục B) · docs/tong_ket_20261129/bao_cao_cuoi/TONG_KET_TOAN_BO_HE_THONG_20261130.md (bảng GĐ03 · IV.b N5 · phụ lục B) · bu/ban_chep_chat_21_05_den_03_06.md (§1 mục 6 · §6 hàng 14). Dòng mở FU-482 trong docs/FOLLOW_UP_TRACKER.md (V11218) là lịch sử sổ — không sửa. Các bản nháp chương / script sinh trong docs/tong_ket_20261129/bao_cao_cuoi/ (c01 · bt_05 · bt_07 · muc2/m01 · m01_ghep.py · bc2105_07_sinh_bao_cao.py · tk_01_out.txt) là bản làm việc đã gộp vào bản cuối — KHÔNG gắn.",
+  "nguyen_van_cau_sai": "«MB freq_hot “p 0,0034” **không tái lập** (0/20 cấu hình qua ngưỡng)» · «***“Edge thật duy nhất”* MB freq_hot không tái lập được (RM-11):**» · «DOC_SAID — **không tái lập** từ tệp lưu» · «MB freq_hot không tái lập» · dòng IV.b «tệp kết quả lưu 30/05 08:04 cùng cấu hình: p 0,0138 … — `V10638R8_MB_FREQ_PROTOTYPE_20260529.json`»",
+  "dieu_dung": "p 0,0034 có trong tệp dàn V10638R8_PROTOTYPE_DAN_20260529.json (MB freq_hot) và p 0,0044 có trong bản 29/05 20:20 của V10638R8_MB_FREQ_PROTOTYPE_20260529.json (30 ngày · 10 số) — cả hai công bố từ 29/05. Số 0,0138 / 0,012 / 3/20 là của bản chạy lại 30/05 08:04 (tệp cùng tên, chưa commit — nay chép vào docs/phien_20261205/fu482/evidence/ban_30_05_0804/). Kết luận chính không đổi (RL-096).",
+  "phep_do_tai_lap": "docs/phien_20261205/fu482/n5_mb_freq.py (dòng TAI_LAP_SO_CHAT)",
+  "quyet_dinh_da_dua_tren_so_sai": "Không có — câu chỉ dẫn tới đề nghị rút lại N5 (nay là RL-096).",
+  "dau_hieu": [
+   "MB freq_hot không tái lập"
+  ],
+  "bao_cao": "V11273_* REPORT mục 3"
+ }
+]

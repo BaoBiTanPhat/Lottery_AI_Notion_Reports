@@ -1,0 +1,44 @@
+FU-482 N5 — MB «số nóng» (freq_hot): tái lập từ tệp đã công bố · chỉ đọc
+
+[nguồn] bản 29/05 V106_38R8_TOTAL_TRUTH_STANDARDIZATION_FLOW_PUBLIC_SAFE\machine_readable\V10638R8_MB_FREQ_PROTOTYPE_20260529.json · sha nội dung (bỏ CR) 07a057f6ed83 · công bố f77f814 29/05/2026 20:57
+[nguồn] tệp dàn V106_38R8_TOTAL_TRUTH_STANDARDIZATION_FLOW_PUBLIC_SAFE\machine_readable\V10638R8_PROTOTYPE_DAN_20260529.json · sha nội dung (bỏ CR) 8c1fe4734816 · công bố f77f814 29/05/2026 20:57
+[nguồn] bản chạy lại 30/05 08:04 (tệp CÙNG TÊN, chưa từng commit — bản chép nguyên nội dung) docs\phien_20261205\fu482\evidence\ban_30_05_0804\V10638R8_MB_FREQ_PROTOTYPE_20260529.json · sha nội dung (bỏ CR) 24b0b44f281d
+
+[1] Quét 20 cấu hình (cửa sổ × cỡ dàn) — HAI bản cùng tên tệp
+  bản 29/05 (đã công bố): tạo 2026-05-29T20:20:39+07:00 · 20 cấu hình (cửa sổ [15, 20, 30, 45, 60] × cỡ dàn [8, 10, 12, 15]) · [91] ngày
+    ngưỡng hiệu chỉnh 0,05/20 = 0.0025 · p < 0,05: 2/20 · p < 0.0025: 0/20
+    cấu hình 30 ngày · 10 số: hít/ngày 2.78 vs ngẫu nhiên 2.38 · lift 0.4 · z 2.85 · p 0.0044
+    5 cấu hình p nhỏ nhất: 30·10 p 0.0044 (lift 0.4) · 30·12 p 0.0147 (lift 0.38) · 45·10 p 0.066 (lift 0.26) · 60·10 p 0.0924 (lift 0.24) · 45·12 p 0.0972 (lift 0.26)
+  bản chạy lại 30/05: tạo 2026-05-30T08:04:36+07:00 · 20 cấu hình (cửa sổ [15, 20, 30, 45, 60] × cỡ dàn [8, 10, 12, 15]) · [91] ngày
+    ngưỡng hiệu chỉnh 0,05/20 = 0.0025 · p < 0,05: 3/20 · p < 0.0025: 0/20
+    cấu hình 30 ngày · 10 số: hít/ngày 2.73 vs ngẫu nhiên 2.38 · lift 0.35 · z 2.46 · p 0.0138
+    5 cấu hình p nhỏ nhất: 30·12 p 0.012 (lift 0.39) · 30·10 p 0.0138 (lift 0.35) · 45·10 p 0.0461 (lift 0.28) · 30·15 p 0.0931 (lift 0.29) · 45·12 p 0.0972 (lift 0.26)
+
+[2] Tệp dàn 29/05 — 3 cách chọn × 3 miền
+    MN model_curated  lift +0.07 · z +0.56 · p 0.5748
+    MN freq_hot       lift -0.03 · z -0.20 · p 0.8402
+    MN hybrid         lift +0.07 · z +0.40 · p 0.6867
+    MT model_curated  lift +0.18 · z +1.31 · p 0.1907
+    MT freq_hot       lift -0.15 · z -0.95 · p 0.3412
+    MT hybrid         lift +0.04 · z +0.24 · p 0.8119
+    MB model_curated  lift +0.06 · z +0.46 · p 0.6421
+    MB freq_hot       lift +0.41 · z +2.93 · p 0.0034
+    MB hybrid         lift +0.13 · z +0.90 · p 0.3662
+    tạo 2026-05-29T20:04:57+07:00 · 9 phép · p nhỏ nhất 0.0034 (MB freq_hot) · p < 0,05: 1/9 · ngưỡng hiệu chỉnh RIÊNG tệp này 0,05/9 = 0.0056
+
+[2b] Họ phép CÙNG TỐI 29/05 (tệp dàn + bản quét 29/05, trùng 1): 28 phép · ngưỡng hiệu chỉnh 0,05/28 = 0.0018 · đạt: 0/28 · p nhỏ nhất 0.0034
+
+[3] Bản đêm R8E (30/05) — lần tính thứ ba của cùng cấu hình
+    MB_freq_lift_per_day 0.37 · MB_freq_pvalue 0.0089
+
+[4] V10641 (30/05, kho công khai) — số «+15.7pp»
+    | **D** | MB freq_hot | **HOLD-LANE** | "+15.7pp" = ARTIFACT (freq_hot recent-hot 34.3% − official recent-COLD 18.6%=trailing-70d, official −5.1pp DƯỚI base). Cấu trúc full-history lift ~0 (W30 +0.5pp p=0.30). Tín hiệu chỉ ở W60 recent (không bền, ≠ config dàn W30 đã publish). Token-free xác nhận. |
+
+[5] Đo dài hạn ĐĂNG KÝ TRƯỚC — V11212 phép T5 (10 số NÓNG nhất 30 ngày trước, 2020 → 11/2026)
+    | T5 | MN | 10 số NÓNG nhất 30 ngày trước | 2362 | 0.1808 | 0.18 | +0.43% | [-2.76%, +3.62%] | -0.29% (p 0.81) | +1.05% (p 0.36) | CHUA_LOAI_TRU_DUOC |
+    | T5 | MT | 10 số NÓNG nhất 30 ngày trước | 2465 | 0.1776 | 0.18 | -1.33% | [-4.93%, +2.28%] | -1.50% (p 0.28) | -1.16% (p 0.35) | CHUA_LOAI_TRU_DUOC |
+    | T5 | MB | 10 số NÓNG nhất 30 ngày trước | 2443 | 0.2743 | 0.27 | +1.59% | [-3.01%, +6.19%] | +1.12% (p 0.53) | +2.03% (p 0.21) | CHUA_LOAI_TRU_DUOC |
+    | T5 | MN+MT+MB | GỘP · 10 số NÓNG nhất 30 ngày trước | 7270 | 1.0023 | 1.00 | +0.23% | [-2.00%, +2.45%] | -0.23% (p 0.79) | +0.63% (p 0.41) | CHUA_LOAI_TRU_DUOC |
+
+TAI_LAP_SO_CHAT: p 0,0044 = bản 29/05 cấu hình 30·10 → CÓ · p 0,0034 = tệp dàn MB freq_hot → CÓ
+KQ_N5: bản 29/05 p nhỏ nhất 0.0044 (30·10) · đạt ngưỡng 0.0025: 0/20 · p<0,05: 2/20 | bản 30/05 p nhỏ nhất 0.012 (30·12) · đạt: 0/20 · p<0,05: 3/20 | dàn 9 phép p nhỏ nhất 0.0034 | họ cùng tối 28 phép ngưỡng 0.0018 đạt 0/28 | cùng cấu hình 30·10 ba lần tính: 0.0044 · 0.0089 · 0.0138 | chat «không tái lập» = SAI

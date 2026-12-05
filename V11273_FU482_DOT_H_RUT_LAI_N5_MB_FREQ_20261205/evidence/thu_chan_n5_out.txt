@@ -1,0 +1,19 @@
+FU-482 N5 — thử hai chiều cổng `_v11085` với dấu hiệu RL-096 · RL-097 (6 tệp công khai)
+[chiều 1] bản HEAD — CHƯA chèn: thoát 1
+    sổ rút lại : docs\SO_RUT_LAI.json · 97 mục (bản 2026-12-05 · V11273)
+    quét       : 6 tệp báo cáo mới
+    ✗ 0_V10638R8_OWNER_REPORT_VN_PUBLIC.md:19 — trích «Edge thật duy nhất» (RL-096) KHÔNG kèm nhãn rút lại
+    sự thật: p nhỏ nhất là phép tốt nhất trong 28 phép cùng tối 29/05 trên cùng 91 ngày, không hiệu chỉnh: ngưỡng 0,05/28 = 0,0018 ⇒ 0/28 đạt; riêng 20 cấu hình quét 0/20 ở
+    ✗ 0_V10638R8_OWNER_REPORT_VN_PUBLIC.md:49 — trích «Edge thật duy nhất» (RL-096) KHÔNG kèm nhãn rút lại
+    sự thật: p nhỏ nhất là phép tốt nhất trong 28 phép cùng tối 29/05 trên cùng 91 ngày, không hiệu chỉnh: ngưỡng 0,05/28 = 0,0018 ⇒ 0/28 đạt; riêng 20 cấu hình quét 0/20 ở
+    ✗ 2_V10638R8E_OWNER_REPORT_VN_PUBLIC.md:28 — trích «p=0.0089» (RL-096) KHÔNG kèm nhãn rút lại
+    sự thật: p nhỏ nhất là phép tốt nhất trong 28 phép cùng tối 29/05 trên cùng 91 ngày, không hiệu chỉnh: ngưỡng 0,05/28 = 0,0018 ⇒ 0/28 đạt; riêng 20 cấu hình quét 0/20 ở
+    ✗ 4_REPORT_INDEX_VIET_TAY_DEN_20260727.md:158 — trích «p=0.0089» (RL-096) KHÔNG kèm nhãn rút lại
+    sự thật: p nhỏ nhất là phép tốt nhất trong 28 phép cùng tối 29/05 trên cùng 91 ngày, không hiệu chỉnh: ngưỡng 0,05/28 = 0,0018 ⇒ 0/28 đạt; riêng 20 cấu hình quét 0/20 ở
+    ✗ 4_REPORT_INDEX_VIET_TAY_DEN_20260727.md:204 — trích «Only statistically significant edge = MB frequency» (RL-096) KHÔNG kèm nhãn rút lại
+    sự thật: p nhỏ nhất là phép tốt nhất trong 28 phép cùng tối 29/05 trên cùng 91 ngày, không hiệu chỉnh: ngưỡng 0,05/28 = 0,0018 ⇒ 0/28 đạt; riêng 20 cấu hình quét 0/20 ở
+    ✗ [cổng] PRJ_RETRACTION_SILENT — 5 chỗ trích lại kết luận đã rút
+[chiều 2] bản ĐÃ chèn: thoát 0
+    quét       : 6 tệp báo cáo mới
+    ✓ [cổng] PRJ_RETRACTION=SACH — không chỗ nào trích lại kết luận đã rút
+THU_CHAN_N5=DAT · chiều 1 chặn 5 chỗ RL-096/097 (thoát 1) · chiều 2 thoát 0

@@ -1,0 +1,14 @@
+================================================================================================
+  CỔNG `PRJ-SELECTION-WINDOW-001` — trích MỘT cửa sổ cho một tuyên bố hiệu quả
+================================================================================================
+  sổ cửa sổ chọn : docs\SO_CUA_SO_CHON.json · 3 thước (bản 2026-12-02 · V11227)
+  quét           : 6 tệp báo cáo mới
+  miễn trừ hẹp FU-511 (a): REPORT_INDEX_VIET_TAY_DEN_20260727.md — tệp cũ chỉ chèn 6 dòng rút lại ⇒ chỉ xét dòng thêm
+  miễn trừ hẹp FU-511 (a): V10638R8D_PHASE1_OWNER_REPORT_VN_PUBLIC.md — tệp cũ chỉ chèn 2 dòng rút lại ⇒ chỉ xét dòng thêm
+  miễn trừ hẹp FU-511 (a): V10638R8E_OWNER_REPORT_VN_PUBLIC.md — tệp cũ chỉ chèn 6 dòng rút lại ⇒ chỉ xét dòng thêm
+  miễn trừ hẹp FU-511 (a): V10638R8F_OWNER_REPORT_VN_PUBLIC.md — tệp cũ chỉ chèn 2 dòng rút lại ⇒ chỉ xét dòng thêm
+  miễn trừ hẹp FU-511 (a): V10638R8_OWNER_REPORT_VN_PUBLIC.md — tệp cũ chỉ chèn 7 dòng rút lại ⇒ chỉ xét dòng thêm
+  miễn trừ hẹp FU-511 (a): TONG_KET_TOAN_BO_HE_THONG_20261130.md — tệp cũ chỉ chèn 4 dòng rút lại ⇒ chỉ xét dòng thêm
+================================================================================================
+  ✓ [cổng] PRJ_WINDOW=SACH — không chỗ nào trích một cửa sổ cho tuyên bố hiệu quả
+================================================================================================

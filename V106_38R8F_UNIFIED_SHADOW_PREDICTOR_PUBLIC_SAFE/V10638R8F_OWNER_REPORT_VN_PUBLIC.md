@@ -17,6 +17,8 @@
 | MT | ML-free vote | 24.3% | 21.4% | +2.9pp |
 | MN | per-slice ranking | 20.0% | 22.9% | −2.9pp |
 
+> ⚠ **RÚT LẠI — RL-096 (05/12/2026, V11273 · FU-482 N5):** «Edge thật duy nhất có ý nghĩa thống kê: MB "số nóng" (frequency)» · «p≈0.004 / p 0,0034 / p=0.0089» · «+15.7pp» (V106.38-R8 → R8F, 29–31/05/2026) — p nhỏ nhất là phép TỐT NHẤT trong **28 phép cùng tối 29/05** trên cùng 91 ngày (9 phép dàn + 20 cấu hình quét cửa sổ × cỡ dàn, trùng 1), không hiệu chỉnh đa kiểm định: ngưỡng 0,05/28 = 0,0018 ⇒ **0/28 đạt**; riêng 20 cấu hình quét (ngưỡng 0,0025) 0/20 ở bản 29/05 lẫn bản chạy lại 30/05; cùng cấu hình 30 ngày · 10 số tính ba lần ra p 0,0044 · 0,0089 · 0,0138 — không ổn định. «+15.7pp» (34,3% vs 18,6%) so với official đang lạnh, không so với nền — V10641 (30/05) đã gọi là ARTIFACT, lift cấu trúc toàn lịch sử ~0 (W30 +0,5 điểm, p 0,30). Đo dài hạn ĐĂNG KÝ TRƯỚC (V11212 phép T5, MB, 10 số nóng nhất 30 ngày, 2.443 ngày 2020 → 11/2026): **+1,59% tương đối, khoảng [−3,01%; +6,19%]**, hai nửa p 0,53 / 0,21 ⇒ không có dấu hiệu. Đo lại: `docs/phien_20261205/fu482/n5_mb_freq.py` ở kho riêng — kết quả chép ở `V11273_FU482_DOT_H_RUT_LAI_N5_MB_FREQ_20261205/evidence/n5_mb_freq_out.txt`. Quyết định đã dựa vào (cùng họ số nóng MB): V10656 (31/05, owner duyệt) đưa lớp đè bạch thủ MB hot30 vào official — V10677 (02/06 22:50) thay bằng d_w06 sau chuỗi thua 11 ngày; lane bóng A1 MB freq (roadmap G0-3) chỉ chạy bóng. Chi tiết: sổ rút lại (kho riêng) RL-096.
+
 ## 3. ĐỌC TRUNG THỰC
 - **MB freq_hot** là ứng viên mạnh nhất + miễn phí → nên thử qua lane/shadow live trước khi bàn deploy.
 - MT ml-free hơn nhẹ. MN ranking KHÔNG hơn official (AI MN đã tốt) → cần lever khác hoặc chấp nhận trần.

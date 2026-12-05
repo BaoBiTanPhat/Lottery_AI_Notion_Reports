@@ -1,0 +1,329 @@
+{
+  "generated_at": "2026-05-30T08:04:36+07:00",
+  "region": "MB",
+  "mode": "ARTIFACT_ONLY_RECOMMENDATION",
+  "param_sweep": [
+    {
+      "window": 15,
+      "K": 8,
+      "days": 91,
+      "avg_hits": 2.01,
+      "random": 1.9,
+      "lift": 0.11,
+      "beat_pct": 51.6,
+      "z": 0.86,
+      "p": 0.3895,
+      "sig": false
+    },
+    {
+      "window": 15,
+      "K": 10,
+      "days": 91,
+      "avg_hits": 2.47,
+      "random": 2.38,
+      "lift": 0.09,
+      "beat_pct": 44.0,
+      "z": 0.67,
+      "p": 0.5029,
+      "sig": false
+    },
+    {
+      "window": 15,
+      "K": 12,
+      "days": 91,
+      "avg_hits": 2.81,
+      "random": 2.85,
+      "lift": -0.04,
+      "beat_pct": 44.0,
+      "z": -0.26,
+      "p": 0.7935,
+      "sig": false
+    },
+    {
+      "window": 15,
+      "K": 15,
+      "days": 91,
+      "avg_hits": 3.49,
+      "random": 3.57,
+      "lift": -0.07,
+      "beat_pct": 48.4,
+      "z": -0.42,
+      "p": 0.6746,
+      "sig": false
+    },
+    {
+      "window": 20,
+      "K": 8,
+      "days": 91,
+      "avg_hits": 2.01,
+      "random": 1.9,
+      "lift": 0.11,
+      "beat_pct": 57.1,
+      "z": 0.86,
+      "p": 0.3895,
+      "sig": false
+    },
+    {
+      "window": 20,
+      "K": 10,
+      "days": 91,
+      "avg_hits": 2.52,
+      "random": 2.38,
+      "lift": 0.14,
+      "beat_pct": 49.5,
+      "z": 0.98,
+      "p": 0.3263,
+      "sig": false
+    },
+    {
+      "window": 20,
+      "K": 12,
+      "days": 91,
+      "avg_hits": 2.91,
+      "random": 2.85,
+      "lift": 0.06,
+      "beat_pct": 52.7,
+      "z": 0.38,
+      "p": 0.7052,
+      "sig": false
+    },
+    {
+      "window": 20,
+      "K": 15,
+      "days": 91,
+      "avg_hits": 3.6,
+      "random": 3.57,
+      "lift": 0.04,
+      "beat_pct": 50.5,
+      "z": 0.22,
+      "p": 0.8288,
+      "sig": false
+    },
+    {
+      "window": 30,
+      "K": 8,
+      "days": 91,
+      "avg_hits": 2.09,
+      "random": 1.9,
+      "lift": 0.19,
+      "beat_pct": 57.1,
+      "z": 1.47,
+      "p": 0.1415,
+      "sig": false
+    },
+    {
+      "window": 30,
+      "K": 10,
+      "days": 91,
+      "avg_hits": 2.73,
+      "random": 2.38,
+      "lift": 0.35,
+      "beat_pct": 53.8,
+      "z": 2.46,
+      "p": 0.0138,
+      "sig": true
+    },
+    {
+      "window": 30,
+      "K": 12,
+      "days": 91,
+      "avg_hits": 3.24,
+      "random": 2.85,
+      "lift": 0.39,
+      "beat_pct": 59.3,
+      "z": 2.51,
+      "p": 0.012,
+      "sig": true
+    },
+    {
+      "window": 30,
+      "K": 15,
+      "days": 91,
+      "avg_hits": 3.86,
+      "random": 3.57,
+      "lift": 0.29,
+      "beat_pct": 56.0,
+      "z": 1.68,
+      "p": 0.0931,
+      "sig": false
+    },
+    {
+      "window": 45,
+      "K": 8,
+      "days": 91,
+      "avg_hits": 2.1,
+      "random": 1.9,
+      "lift": 0.2,
+      "beat_pct": 59.3,
+      "z": 1.56,
+      "p": 0.1194,
+      "sig": false
+    },
+    {
+      "window": 45,
+      "K": 10,
+      "days": 91,
+      "avg_hits": 2.66,
+      "random": 2.38,
+      "lift": 0.28,
+      "beat_pct": 54.9,
+      "z": 1.99,
+      "p": 0.0461,
+      "sig": true
+    },
+    {
+      "window": 45,
+      "K": 12,
+      "days": 91,
+      "avg_hits": 3.11,
+      "random": 2.85,
+      "lift": 0.26,
+      "beat_pct": 59.3,
+      "z": 1.66,
+      "p": 0.0972,
+      "sig": false
+    },
+    {
+      "window": 45,
+      "K": 15,
+      "days": 91,
+      "avg_hits": 3.74,
+      "random": 3.57,
+      "lift": 0.17,
+      "beat_pct": 57.1,
+      "z": 0.98,
+      "p": 0.3273,
+      "sig": false
+    },
+    {
+      "window": 60,
+      "K": 8,
+      "days": 91,
+      "avg_hits": 1.98,
+      "random": 1.9,
+      "lift": 0.08,
+      "beat_pct": 58.2,
+      "z": 0.6,
+      "p": 0.549,
+      "sig": false
+    },
+    {
+      "window": 60,
+      "K": 10,
+      "days": 91,
+      "avg_hits": 2.57,
+      "random": 2.38,
+      "lift": 0.19,
+      "beat_pct": 51.6,
+      "z": 1.37,
+      "p": 0.1703,
+      "sig": false
+    },
+    {
+      "window": 60,
+      "K": 12,
+      "days": 91,
+      "avg_hits": 2.91,
+      "random": 2.85,
+      "lift": 0.06,
+      "beat_pct": 53.8,
+      "z": 0.38,
+      "p": 0.7052,
+      "sig": false
+    },
+    {
+      "window": 60,
+      "K": 15,
+      "days": 91,
+      "avg_hits": 3.56,
+      "random": 3.57,
+      "lift": -0.01,
+      "beat_pct": 46.2,
+      "z": -0.04,
+      "p": 0.9696,
+      "sig": false
+    }
+  ],
+  "best_params": {
+    "window": 30,
+    "K": 12,
+    "days": 91,
+    "avg_hits": 3.24,
+    "random": 2.85,
+    "lift": 0.39,
+    "beat_pct": 59.3,
+    "z": 2.51,
+    "p": 0.012,
+    "sig": true
+  },
+  "recommended": {
+    "for_date": "2026-05-30",
+    "weekday": "T7",
+    "as_of": "2026-05-29",
+    "dan": [
+      "14",
+      "91",
+      "51",
+      "54",
+      "83",
+      "46",
+      "12",
+      "73",
+      "92",
+      "97",
+      "84",
+      "52"
+    ],
+    "detail": [
+      {
+        "tail": "14",
+        "freq_in_window": 14
+      },
+      {
+        "tail": "91",
+        "freq_in_window": 13
+      },
+      {
+        "tail": "51",
+        "freq_in_window": 12
+      },
+      {
+        "tail": "54",
+        "freq_in_window": 11
+      },
+      {
+        "tail": "83",
+        "freq_in_window": 11
+      },
+      {
+        "tail": "46",
+        "freq_in_window": 11
+      },
+      {
+        "tail": "12",
+        "freq_in_window": 11
+      },
+      {
+        "tail": "73",
+        "freq_in_window": 10
+      },
+      {
+        "tail": "92",
+        "freq_in_window": 10
+      },
+      {
+        "tail": "97",
+        "freq_in_window": 10
+      },
+      {
+        "tail": "84",
+        "freq_in_window": 10
+      },
+      {
+        "tail": "52",
+        "freq_in_window": 10
+      }
+    ]
+  },
+  "disclaimer": "Lottery near-random. Edge is small (~+0.4 hits/day on 10-num dan). NOT a guarantee. Forward-validate before any production use."
+}
