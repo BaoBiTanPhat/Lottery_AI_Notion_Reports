@@ -1,0 +1,16 @@
+[
+ {
+  "id": "RL-099",
+  "ngay_rut": "2026-12-05",
+  "cho_goc": "kho riêng CHANGELOG.md § V10687 (dòng «STRONG (p<.01) candidates CÓ …») · kho công khai V10667_RULES_PER_REGION_DETAILED_PUBLIC_SAFE/V10687_DIG_T6T7CN_STRONG_CANDIDATES_VN.md (tóm tắt «Tín hiệu CÓ thật» · danh sách mạnh nhất T6/T7/CN · §5 bảng ứng viên forward-audit). JSON máy đọc V10687_T6T7CN_STRONG_CANDIDATES.json không gắn được. Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md (mục N15 — B8)",
+  "nguyen_van_cau_sai": "«Tín hiệu CÓ thật nhưng ở mức **STRONG (p<.01)**, chưa đủ ngưỡng gold.» · «STRONG (p<.01) candidates CÓ: T6 `MN:G1#1:FIRST2:D-4`(+10.9pp), T7 `MB:G6#3:LAST2:D-7`(+7.27pp), CN `MN:G2#1:HEAD_TAIL:D-2`(+9.45pp).»",
+  "dieu_dung": "Lift là số trong mẫu (chọn từ 1.809 ô). Đo tiến đúng 9 ô đã nạp forward-audit (V10690 PHASE 3) 03/06 → 28/11, nền từng ngày: gộp 107/234 = 45,7% vs nền 46,6% (−0,9 điểm, z −0,28); 1/9 ô z ≥ +1,96 (xác suất may nhất trong 9 = 0,095); từng ô n 26 — chưa được phép kết luận.",
+  "phep_do_tai_lap": "docs/phien_20261205/fu482/n15b8_gop_9.py (+ n15b8_gop_9_out.txt) — đọc docs/tong_ket_20261129/quy_luat/q08_out.txt (q08_v10687_v10636main.py) + web/backend/mb_rule_ranker.py",
+  "quyet_dinh_da_dua_tren_so_sai": "V10690 PHASE 3 (03/06) nạp 9 ô vào pool MANUAL dạng chỉ xác nhận (drive_weight=0, không lái số); dây chuyền luật đã dừng (QD-091 14b · QD-095, 04/12).",
+  "dau_hieu": [
+   "Tín hiệu CÓ thật nhưng ở mức",
+   "STRONG (p<.01) candidates CÓ"
+  ],
+  "bao_cao": "V11275_* REPORT mục 3"
+ }
+]

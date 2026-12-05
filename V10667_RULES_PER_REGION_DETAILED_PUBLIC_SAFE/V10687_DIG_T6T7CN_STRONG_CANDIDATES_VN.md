@@ -12,6 +12,8 @@
 > **KHÔNG có rule gold (BH-pass FDR) cho T6/T7/CN — kể cả sau khi đào sâu mở rộng nguồn/lag/transform.**
 > Tín hiệu CÓ thật nhưng ở mức **STRONG (p<.01)**, chưa đủ ngưỡng gold. Đây là **đặc tính của dữ liệu**, không phải thiếu nỗ lực.
 
+> ⚠ **RÚT LẠI — RL-099 (05/12/2026, V11275 · FU-482 N15-B8):** «Tín hiệu CÓ thật nhưng ở mức STRONG (p<.01)» · «STRONG (p<.01) candidates CÓ: T6 `MN:G1#1:FIRST2:D-4` (+10.9pp), T7 `MB:G6#3:LAST2:D-7` (+7.27pp), CN `MN:G2#1:HEAD_TAIL:D-2` (+9.45pp)» (V10687, 03/06/2026) — các lift là số TRONG MẪU, chọn từ 1.809 ô (lịch sử ≤ 02/06). Đo tiến ĐÚNG 9 ô đã nạp forward-audit (V10690 PHASE 3 — danh sách trong `mb_rule_ranker.py`) từ 03/06 tới 28/11, nền từng ngày: **gộp 107/234 = 45,7% vs nền 46,6% (−0,9 điểm, z −0,28)**; 5/9 ô z > 0, 1/9 ô z ≥ +1,96 (T6 `MN:G7#1:LAST2:D-4` z +2,29 — xác suất «may nhất trong 9» 0,095), 1/9 ô z ≤ −1,96; từng ô n 26 ⇒ **chưa được phép kết luận** (RM-04) ⇒ «tín hiệu có thật» không đứng. Đo lại: `docs/phien_20261205/fu482/n15b8_gop_9.py` (đọc `q08_out.txt` 29/11 + `mb_rule_ranker.py`). Quyết định đã dựa vào: V10690 (03/06) nạp 9 ô vào pool MANUAL dạng CHỈ XÁC NHẬN (drive_weight=0, không lái số); dây chuyền luật nay đã dừng (QD-091 14b · QD-095, 04/12). Chi tiết: sổ rút lại (kho riêng) RL-099.
+
 Đề xuất: nạp các ứng viên STRONG vào **forward-audit 90 ngày** (`live_eligible=False`), KHÔNG gắn nhãn gold. Sau audit mới xét.
 
 ---
@@ -63,6 +65,8 @@
 - **T7**: `MB:G6#3:LAST2:D-7` — lift +7.27pp, p=0.0014
 - **CN**: `MN:G2#1:HEAD_TAIL:D-2` — lift +9.45pp, p=0.00036
 
+> ⚠ **RÚT LẠI — RL-099 (05/12/2026, V11275 · FU-482 N15-B8):** «Tín hiệu CÓ thật nhưng ở mức STRONG (p<.01)» · «STRONG (p<.01) candidates CÓ: T6 `MN:G1#1:FIRST2:D-4` (+10.9pp), T7 `MB:G6#3:LAST2:D-7` (+7.27pp), CN `MN:G2#1:HEAD_TAIL:D-2` (+9.45pp)» (V10687, 03/06/2026) — các lift là số TRONG MẪU, chọn từ 1.809 ô (lịch sử ≤ 02/06). Đo tiến ĐÚNG 9 ô đã nạp forward-audit (V10690 PHASE 3 — danh sách trong `mb_rule_ranker.py`) từ 03/06 tới 28/11, nền từng ngày: **gộp 107/234 = 45,7% vs nền 46,6% (−0,9 điểm, z −0,28)**; 5/9 ô z > 0, 1/9 ô z ≥ +1,96 (T6 `MN:G7#1:LAST2:D-4` z +2,29 — xác suất «may nhất trong 9» 0,095), 1/9 ô z ≤ −1,96; từng ô n 26 ⇒ **chưa được phép kết luận** (RM-04) ⇒ «tín hiệu có thật» không đứng. Đo lại: `docs/phien_20261205/fu482/n15b8_gop_9.py` (đọc `q08_out.txt` 29/11 + `mb_rule_ranker.py`). Quyết định đã dựa vào: V10690 (03/06) nạp 9 ô vào pool MANUAL dạng CHỈ XÁC NHẬN (drive_weight=0, không lái số); dây chuyền luật nay đã dừng (QD-091 14b · QD-095, 04/12). Chi tiết: sổ rút lại (kho riêng) RL-099.
+
 Ngay cả ứng viên mạnh nhất (T6, p=4.9e-5) vẫn **suýt trượt** focused-BH (ngưỡng rank-1 trong family 1809 cells = 0.05/1809 = **2.76e-5**). p=4.9e-5 > 2.76e-5 → KHÔNG pass.
 
 ---
@@ -80,6 +84,8 @@ Ngay cả ứng viên mạnh nhất (T6, p=4.9e-5) vẫn **suýt trượt** focu
 ## 5. Ứng viên STRONG đề xuất cho forward-audit (per weekday)
 
 Tất cả temporal hợp lệ (lag ≥ 2), `live_eligible=False`, `status=PRE_REGISTER_FORWARD_AUDIT`, cờ `SELECTION_BIAS_RISK`.
+
+> ⚠ **RÚT LẠI — RL-099 (05/12/2026, V11275 · FU-482 N15-B8):** «Tín hiệu CÓ thật nhưng ở mức STRONG (p<.01)» · «STRONG (p<.01) candidates CÓ: T6 `MN:G1#1:FIRST2:D-4` (+10.9pp), T7 `MB:G6#3:LAST2:D-7` (+7.27pp), CN `MN:G2#1:HEAD_TAIL:D-2` (+9.45pp)» (V10687, 03/06/2026) — các lift là số TRONG MẪU, chọn từ 1.809 ô (lịch sử ≤ 02/06). Đo tiến ĐÚNG 9 ô đã nạp forward-audit (V10690 PHASE 3 — danh sách trong `mb_rule_ranker.py`) từ 03/06 tới 28/11, nền từng ngày: **gộp 107/234 = 45,7% vs nền 46,6% (−0,9 điểm, z −0,28)**; 5/9 ô z > 0, 1/9 ô z ≥ +1,96 (T6 `MN:G7#1:LAST2:D-4` z +2,29 — xác suất «may nhất trong 9» 0,095), 1/9 ô z ≤ −1,96; từng ô n 26 ⇒ **chưa được phép kết luận** (RM-04) ⇒ «tín hiệu có thật» không đứng. Đo lại: `docs/phien_20261205/fu482/n15b8_gop_9.py` (đọc `q08_out.txt` 29/11 + `mb_rule_ranker.py`). Quyết định đã dựa vào: V10690 (03/06) nạp 9 ô vào pool MANUAL dạng CHỈ XÁC NHẬN (drive_weight=0, không lái số); dây chuyền luật nay đã dừng (QD-091 14b · QD-095, 04/12). Chi tiết: sổ rút lại (kho riêng) RL-099.
 
 ### T6 (Thứ Sáu — Hải Phòng)
 | Lineage | Lift | Hit% | p-value | n | Tier | Nguồn dig |

@@ -1,0 +1,18 @@
+FU-482 N15-B8 — đo tiến đúng 9 ô đã nạp (V10690 PHASE 3) · nguồn q08_out.txt (29/11) · chỉ đọc
+  9 ô đã nạp (mb_rule_ranker.py): T6 MN:G1#1:FIRST2:D-4 · T6 MT:DB#1:FIRST2:D-6 · T6 MN:G7#1:LAST2:D-4 · T7 MB:G6#3:LAST2:D-7 · T7 MT:G5#1:HEAD_TAIL:D-4 · T7 MN:G2#1:LAST2:D-5 · CN MN:G2#1:HEAD_TAIL:D-2 · CN MT:G7#1:HEAD_TAIL:D-7 · CN MB:G7#2:LAST2:D-7
+  2 ô KHÔNG nạp (có trong 11 ứng viên): CN MB:G2#1:LAST2:D-4 · T6 MB:DB#1:LAST2:D-4
+
+  T6 MN:G1#1:FIRST2:D-4       lịch sử n 325 65.8% vs nền 54.7% (z +4.07) | ĐO TIẾN n 26 · trúng 12/26 = 46.2% vs nền 55.2% · z -0.92
+  T6 MT:DB#1:FIRST2:D-6       lịch sử n 324 64.2% vs nền 55.3% (z +3.24) | ĐO TIẾN n 26 · trúng 16/26 = 61.5% vs nền 54.1% · z +0.77
+  T6 MN:G7#1:LAST2:D-4        lịch sử n 325 63.4% vs nền 54.5% (z +3.22) | ĐO TIẾN n 26 · trúng 20/26 = 76.9% vs nền 54.6% · z +2.29
+  T7 MB:G6#3:LAST2:D-7        lịch sử n 322 31.1% vs nền 23.7% (z +3.10) | ĐO TIẾN n 26 · trúng 7/26 = 26.9% vs nền 24.0% · z +0.34
+  T7 MT:G5#1:HEAD_TAIL:D-4    lịch sử n 326 48.8% vs nền 41.4% (z +2.71) | ĐO TIẾN n 26 · trúng 12/26 = 46.2% vs nền 42.3% · z +0.40
+  T7 MN:G2#1:LAST2:D-5        lịch sử n 325 61.5% vs nền 54.6% (z +2.51) | ĐO TIẾN n 26 · trúng 15/26 = 57.7% vs nền 55.1% · z +0.27
+  CN MN:G2#1:HEAD_TAIL:D-2    lịch sử n 328 64.3% vs nền 54.8% (z +3.49) | ĐO TIẾN n 26 · trúng 13/26 = 50.0% vs nền 55.2% · z -0.53
+  CN MT:G7#1:HEAD_TAIL:D-7    lịch sử n 324 51.9% vs nền 43.1% (z +3.20) | ĐO TIẾN n 26 · trúng 11/26 = 42.3% vs nền 55.2% · z -1.32
+  CN MB:G7#2:LAST2:D-7        lịch sử n 322 30.4% vs nền 23.8% (z +2.78) | ĐO TIẾN n 26 · trúng 1/26 = 3.8% vs nền 23.8% · z -2.39
+
+GỘP 9 ô ĐO TIẾN: n 234 · trúng 107 = 45.7% · kỳ vọng 109.1 = 46.6% · chênh -0.9 điểm · z -0.28
+  ô z ≥ +1,96: 1/9 · ô z ≤ −1,96: 1/9 · z > 0: 5/9
+  ô cao nhất T6 MN:G7#1:LAST2:D-4 z +2.29 — xác suất «may nhất trong 9» (1 − Φ(z)^9) = 0.095 · ô thấp nhất CN MB:G7#2:LAST2:D-7 z -2.39
+KQ_N15B8: 9 ô đã nạp · đo tiến n 234 · 45.7% vs nền 46.6% · z -0.28 · ô z≥1,96 1/9 (p may 0.095) · từng ô n 26 = CHƯA ĐƯỢC PHÉP KẾT LUẬN (RM-04)

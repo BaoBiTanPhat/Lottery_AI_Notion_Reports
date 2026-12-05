@@ -1,0 +1,7 @@
+FU-482 N15-B8 — thử hai chiều dấu hiệu RL-099 (cổng _v11085, sổ thật)
+  ✓ ĐẠT  T1 trích lậu «Tín hiệu CÓ thật…» ⇒ PHẢI bắt
+  ✓ ĐẠT  T2 trích lậu «STRONG (p<.01) candidates CÓ» ⇒ PHẢI bắt
+  ✓ ĐẠT  T3 trong «ngoặc» + BÁC ⇒ PHẢI cho qua
+  ✓ ĐẠT  T4 tệp công khai V10687 ĐÃ chèn ⇒ PHẢI sạch
+  · GHI NHẬN: bản HEAD chưa chèn của V10687_DIG_T6T7CN_STRONG_CANDIDATES_VN.md — cổng bắt 0 chỗ RL-099 (dòng :13 tự có «không phải», chữ khoá «KHÔNG PHẢI» của cổng ⇒ tha: điểm yếu sẵn có, không sửa cổng trong đợt này)
+THU_CHAN_N15B8=DAT · 4/4 phép
