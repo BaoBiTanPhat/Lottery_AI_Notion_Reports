@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-05 23:08:20",
- "tong_thu_muc": 560,
- "latest_version": "V11285",
+ "_sinh_luc_vn": "2026-12-06 00:03:10",
+ "tong_thu_muc": 561,
+ "latest_version": "V11286",
  "latest": {
-  "version": "V11285",
+  "version": "V11286",
   "ngay": "2026-12-05",
-  "chu_de": "RA PHAN TICH 2 BAN DO COMBO",
-  "thu_muc": "V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205",
+  "chu_de": "LO TRINH FINAL",
+  "thu_muc": "V11286_LO_TRINH_FINAL_20261205",
   "bao_cao": [
-   "V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205/REPORT_V11285.md"
+   "V11286_LO_TRINH_FINAL_20261205/REPORT_V11286.md"
   ],
   "ngu_canh": [
-   "V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205/CONVERSATION_CONTEXT_V11285_20261205.md"
+   "V11286_LO_TRINH_FINAL_20261205/CONVERSATION_CONTEXT_V11286_20261205.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11286",
+   "ngay": "2026-12-05",
+   "chu_de": "LO TRINH FINAL",
+   "thu_muc": "V11286_LO_TRINH_FINAL_20261205",
+   "bao_cao": [
+    "V11286_LO_TRINH_FINAL_20261205/REPORT_V11286.md"
+   ],
+   "ngu_canh": [
+    "V11286_LO_TRINH_FINAL_20261205/CONVERSATION_CONTEXT_V11286_20261205.md"
+   ]
+  },
   {
    "version": "V11285",
    "ngay": "2026-12-05",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11272_QD095_DUNG_JOB_LUAT_C1_20261204/CONVERSATION_CONTEXT_V11272_20261204.md"
-   ]
-  },
-  {
-   "version": "V11271",
-   "ngay": "2026-12-04",
-   "chu_de": "DU PHONG OFF FU300 DONG",
-   "thu_muc": "V11271_DU_PHONG_OFF_FU300_DONG_20261204",
-   "bao_cao": [
-    "V11271_DU_PHONG_OFF_FU300_DONG_20261204/REPORT_V11271.md"
-   ],
-   "ngu_canh": [
-    "V11271_DU_PHONG_OFF_FU300_DONG_20261204/CONVERSATION_CONTEXT_V11271_20261204.md"
    ]
   }
  ]

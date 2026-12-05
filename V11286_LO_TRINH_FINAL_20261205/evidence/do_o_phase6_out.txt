@@ -1,0 +1,48 @@
+Ô PHASE 6 THẬT SỰ DÙNG (ml_consensus → chi tiết ML · ai_confirm → chi tiết AI) — DB máy chủ, chỉ đọc
+trần bộ chấm hằng ngày theo thứ (lượt từ 27/03): T2 36 · T3 36 · T4 36 · T5 36 · T6 37 · T7 37 · CN 36
+
+miền thứ  yếu tố        dùng  đúng   WR%   w(PHASE6)  trần  vượt trần (đếm khác)  phần đếm khác
+MB   T2   ai_confirm       90    31   34.4    1.378     36       54                60.0%
+MB   T2   ml_consensus     96    36   37.5      1.5     36       60                62.5%
+MB   T3   ai_confirm       89    34   38.2    1.528     36       53                59.6%
+MB   T3   ml_consensus     96    39   40.6    1.625     36       60                62.5%
+MB   T4   ai_confirm       95    28   29.5    1.179     36       59                62.1%
+MB   T4   ml_consensus     97    34   35.0    1.402     36       61                62.9%
+MB   T5   ai_confirm       91    35   38.5    1.538     36       55                60.4%
+MB   T5   ml_consensus     96    38   39.6    1.583     36       60                62.5%
+MB   T6   ai_confirm       91    27   29.7    1.187     37       54                59.3%
+MB   T6   ml_consensus     98    32   32.6    1.306     37       61                62.2%
+MB   T7   ai_confirm       93    34   36.6    1.462     37       56                60.2%
+MB   T7   ml_consensus     98    39   39.8    1.592     37       61                62.2%
+MB   CN   ai_confirm       93    35   37.6    1.505     36       57                61.3%
+MB   CN   ml_consensus     98    38   38.8    1.551     36       62                63.3%
+MN   T2   ai_confirm       91    47   51.6      2.0     36       55                60.4%
+MN   T2   ml_consensus     97    53   54.6      2.0     36       61                62.9%
+MN   T3   ai_confirm       83    46   55.4      2.0     36       47                56.6%
+MN   T3   ml_consensus     95    54   56.8      2.0     36       59                62.1%
+MN   T4   ai_confirm       86    50   58.1      2.0     36       50                58.1%
+MN   T4   ml_consensus     95    54   56.8      2.0     36       59                62.1%
+MN   T5   ai_confirm       92    51   55.4      2.0     36       56                60.9%
+MN   T5   ml_consensus     95    56   59.0      2.0     36       59                62.1%
+MN   T6   ai_confirm       92    42   45.6    1.826     37       55                59.8%
+MN   T6   ml_consensus     96    51   53.1      2.0     37       59                61.5%
+MN   T7   ai_confirm       94    61   64.9      2.0     37       57                60.6%
+MN   T7   ml_consensus     99    69   69.7      2.0     37       62                62.6%
+MN   CN   ai_confirm       95    53   55.8      2.0     36       59                62.1%
+MN   CN   ml_consensus     97    59   60.8      2.0     36       61                62.9%
+MT   T2   ai_confirm       79    40   50.6      2.0     36       43                54.4%
+MT   T2   ml_consensus     98    50   51.0      2.0     36       62                63.3%
+MT   T3   ai_confirm       91    42   46.1    1.846     36       55                60.4%
+MT   T3   ml_consensus     97    48   49.5    1.979     36       61                62.9%
+MT   T4   ai_confirm       91    36   39.6    1.582     36       55                60.4%
+MT   T4   ml_consensus     99    43   43.4    1.737     36       63                63.6%
+MT   T5   ai_confirm       86    42   48.8    1.954     36       50                58.1%
+MT   T5   ml_consensus     97    56   57.7      2.0     36       61                62.9%
+MT   T6   ai_confirm       92    35   38.0    1.522     37       55                59.8%
+MT   T6   ml_consensus     98    44   44.9    1.796     37       61                62.2%
+MT   T7   ai_confirm       89    44   49.4    1.978     37       52                58.4%
+MT   T7   ml_consensus     99    53   53.5      2.0     37       62                62.6%
+MT   CN   ai_confirm       91    54   59.3      2.0     36       55                60.4%
+MT   CN   ml_consensus     98    64   65.3      2.0     36       62                63.3%
+
+⇒ tổng các ô PHASE 6 dùng: dùng 3933 · phần vượt trần bộ chấm hằng ngày 2409 (61.3%) — phần này đếm THEO TỪNG SỐ (backfill / huấn luyện); hệ số w của PHASE 6 tính trên tỉ lệ đã trộn.
