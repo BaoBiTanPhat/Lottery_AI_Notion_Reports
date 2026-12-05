@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-05 08:43:33 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-05 13:11:48 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -19,6 +19,7 @@
 | `FU-521` | `UI1012-1` | Giao diện luật đóng băng + nhãn «Manual Rules» (QD-095 khoản 3) — ảnh  | **10/12** | `OWNER_DECISION_NEEDED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-523` | `UI1312` | Ảnh đề xuất gộp 5 chỗ ngoài ảnh QD-096 (thẻ WR trang Cài đặt | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-516` | `KS1312-5` | Registry còn 3 model token ACTIVE không ai gọi (deepseek-reasoner | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-434` | `SC1312-3` | Nhánh hết giờ không ghi dòng chẩn đoán — PHÁT HIỆN: cố ý từ thiết kế ( | **13/12** | `MEASURED_ROOT_CAUSE_FOUND` |
 | `FU-494` | `DD1312-3` | Bảy lỗi nhỏ miền/thứ/đài — (3) ĐÃ CÀI (V11257, PID 2221289 → 2275463); | **13/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -50,7 +51,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11279` — FU508 DOT N RUT LAI MN AE BUDGET DONG FU508 (2026-12-05)
+**Báo cáo mới nhất:** `V11280` — FU523 DE XUAT GOP 5 CHO (2026-12-05)
 
 ---
 

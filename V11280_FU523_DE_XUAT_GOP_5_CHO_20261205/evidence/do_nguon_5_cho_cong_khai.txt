@@ -1,0 +1,48 @@
+ĐO NGUỒN 5 CHỖ (FU-523) — tóm tắt công khai · đo 2026-12-05 12:42:44 trên DB máy chủ (chỉ đọc) · bản đủ ở kho riêng
+
+(1) pattern_effectiveness (thẻ «… WR» trang Cài đặt — giá trị thẻ = Σđúng/Σdùng):
+   ai_confirm     ô  21 · dùng  1891 · đúng   865 · thẻ  45.7% · ô cập nhật mới nhất 2026-12-04T18:32
+   cross_region   ô  21 · dùng  1729 · đúng   740 · thẻ  42.8% · ô cập nhật mới nhất 2026-12-04T18:32
+   hot_cold       ô  21 · dùng  1015 · đúng   468 · thẻ  46.1% · ô cập nhật mới nhất 2026-12-04T18:32
+   hot_streak     ô   3 · dùng     3 · đúng     1 · thẻ  33.3% · ô cập nhật mới nhất 2026-02-20T01:48
+   manual_rule    ô   5 · dùng     5 · đúng     4 · thẻ  80.0% · ô cập nhật mới nhất 2026-02-20T01:48
+   ml_consensus   ô  21 · dùng  2036 · đúng  1008 · thẻ  49.5% · ô cập nhật mới nhất 2026-12-04T18:32
+   manual_rules: KHÔNG có dòng nào (thẻ «Manual Rules WR» hiện «-»)
+(1b) lần cuối từng loại yếu tố có trong lý giải combo:
+   combo-no-token|ai_confirm                    2026-12-05
+   combo-no-token|cross_region                  2026-12-05
+   combo-no-token|hot_cold                      2026-12-05
+   combo-no-token|ml_consensus                  2026-12-05
+   combo-super|__active_rules_applied__         2026-12-03
+   combo-super|ai_confirm                       2026-12-04
+   combo-super|cross_region                     2026-12-05
+   combo-super|hot_cold                         2026-12-05
+   combo-super|hot_streak                       2026-02-18
+   combo-super|manual_rule                      2026-02-19
+   combo-super|ml_consensus                     2026-12-05
+(2) bảng luật miền (MAX ngày · số dòng):
+   mined_rules_mb_daily   2026-12-04 · 6440
+   mined_rules_mn_daily   2026-11-27 · 5985
+   mined_rules_mt_daily   2026-11-27 · 5985
+   mb_rule_context        2026-12-04 · 184
+   mn_rule_context        2026-08-01 · 106
+   mt_rule_context        2026-07-30 · 102
+   lượt A/B doctrine cuối: MN 2026-08-01 (52 dòng) · MT 2026-07-30 (50 dòng)
+   khung doctrine MB ngày 04/12 (hàm đang phục vụ, chỉ đọc): official BT 57 · lose · bảng xếp hạng lượt T6 2026-12-04 · MANUAL đối chiếu 3
+   khung doctrine MT ngày 04/12: bảng xếp hạng lượt T6 2026-11-27
+(4) khung V98 — MAX ngày 13 bảng nguồn động:
+   v96_master_tracker_daily_snapshot              2026-12-01
+   v95_ai_context_completeness_shadow             2026-12-01
+   v94_cross_region_spillover_aware_shadow        2026-12-01
+   v93_mn_save_signal_per_method_shadow           2026-12-01
+   v94_cross_region_leakage_continuous_monitor    2026-12-01
+   v95_data_freshness_audit_shadow                2026-12-01
+   ai_region_specialist_provider_shadow_results   2026-05-30
+   v93_wr_gate_filter_audit_shadow                2026-12-01
+   lag1_adaptive_exploit_signal_shadow            2026-12-01
+   adaptive_exploit_v67_candidate_trace           2026-12-02
+   consensus_v1_trace                             2026-12-02
+   hybrid_v1_trace                                2026-12-02
+   test_lane_signal_drift_monitor                 2026-12-01
+   P3 Natural-Fire (hàm đang phục vụ): 10 «❌ NOT FIRED» · 1 «UNCLEAR»
+(5) lý giải combo MN (ô Trọng số nguồn): 2026-12-04: tạo 2026-12-04T05:15:39 · source_weights {'prompt': 0.37, 'ai_learned': 0.39, 'manual_rules': 0.23} · trang_thai_luat None · 2026-12-05: tạo 2026-12-05T05:15:41 · source_weights {'prompt': 0.34, 'ai_learned': 0.4, 'manual_rules': 0.26} · trang_thai_luat None

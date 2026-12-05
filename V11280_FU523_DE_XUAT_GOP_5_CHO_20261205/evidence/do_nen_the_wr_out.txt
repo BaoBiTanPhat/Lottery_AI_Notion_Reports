@@ -1,0 +1,43 @@
+NỀN THẺ WR — chạy 2026-12-05 12:37:45 trên DB máy chủ (mode=ro) · miền-ngày có lý giải + kết quả tới 2026-12-04: 902 (dòng chọn: {'combo-no-token': 3078, 'combo-super': 125})
+
+[tron_doi]  yếu tố · thẻ · n · THẬT · NỀN · chênh (điểm %) · z · k=1/k=2 · D trung bình · từ→đến
+   ai_confirm     AI Confirm WR     n  882 · THẬT  51.6% · NỀN  49.7% · +1.9 · z +1.16 · 288/547 · D 33.9 · 2026-02-04→2026-12-04
+   cross_region   Cross Region WR   n  712 · THẬT  45.4% · NỀN  44.0% · +1.4 · z +0.79 · 404/272 · D 33.7 · 2026-02-15→2026-12-04
+   hot_cold       Hot/Cold WR       n  709 · THẬT  45.3% · NỀN  40.8% · +4.5 · z +2.52 · 489/214 · D 33.9 · 2026-02-15→2026-12-04
+   hot_streak     (không có thẻ)    n    2 · THẬT   0.0% · NỀN  42.7% · -42.7 · z -1.22 · 1/1 · D 33.5 · 2026-02-15→2026-02-16
+   manual_rule    (không có thẻ)    n    1 · THẬT 100.0% · NỀN  89.9% · +10.1 · z +0.33 · 0/0 · D 43.0 · 2026-02-16→2026-02-16
+   ml_consensus   ML Consensus WR   n  897 · THẬT  59.6% · NỀN  58.2% · +1.4 · z +0.91 · 5/783 · D 34.0 · 2026-02-04→2026-12-04
+      ai_confirm|MN        n  289 · THẬT  61.9% · NỀN  59.8% · +2.1 · z +0.76
+      ai_confirm|MT        n  296 · THẬT  54.4% · NỀN  51.3% · +3.0 · z +1.09
+      ai_confirm|MB        n  297 · THẬT  38.7% · NỀN  38.3% · +0.4 · z +0.15
+      cross_region|MN      n  232 · THẬT  55.2% · NỀN  54.1% · +1.1 · z +0.34
+      cross_region|MT      n  234 · THẬT  51.3% · NỀN  46.2% · +5.1 · z +1.64
+      cross_region|MB      n  246 · THẬT  30.5% · NỀN  32.3% · -1.8 · z -0.62
+      hot_cold|MN          n  230 · THẬT  53.9% · NỀN  49.9% · +4.0 · z +1.24
+      hot_cold|MT          n  242 · THẬT  49.6% · NỀN  43.1% · +6.5 · z +2.10
+      hot_cold|MB          n  237 · THẬT  32.5% · NỀN  29.6% · +2.9 · z +0.99
+      hot_streak|MN        n    1 · THẬT   0.0% · NỀN  43.0% · -43.0 · z -0.87
+      hot_streak|MB        n    1 · THẬT   0.0% · NỀN  42.4% · -42.4 · z -0.86
+      manual_rule|MN       n    1 · THẬT 100.0% · NỀN  89.9% · +10.1 · z +0.33
+      ml_consensus|MN      n  296 · THẬT  72.0% · NỀN  69.4% · +2.6 · z +0.97
+      ml_consensus|MT      n  304 · THẬT  62.8% · NỀN  60.5% · +2.3 · z +0.84
+      ml_consensus|MB      n  297 · THẬT  44.1% · NỀN  44.7% · -0.6 · z -0.20
+
+[90_ngay]  yếu tố · thẻ · n · THẬT · NỀN · chênh (điểm %) · z · k=1/k=2 · D trung bình · từ→đến
+   ai_confirm     AI Confirm WR     n  267 · THẬT  55.4% · NỀN  48.2% · +7.2 · z +2.48 · 94/173 · D 34.0 · 2026-09-06→2026-12-04
+   cross_region   Cross Region WR   n  228 · THẬT  46.9% · NỀN  42.1% · +4.8 · z +1.54 · 140/88 · D 33.8 · 2026-09-06→2026-12-04
+   hot_cold       Hot/Cold WR       n  232 · THẬT  50.4% · NỀN  40.3% · +10.1 · z +3.28 · 170/62 · D 34.4 · 2026-09-06→2026-12-04
+   ml_consensus   ML Consensus WR   n  270 · THẬT  64.4% · NỀN  55.9% · +8.6 · z +2.92 · 0/270 · D 34.0 · 2026-09-06→2026-12-04
+      ai_confirm|MN        n   89 · THẬT  69.7% · NỀN  58.7% · +10.9 · z +2.18
+      ai_confirm|MT        n   90 · THẬT  57.8% · NỀN  49.2% · +8.6 · z +1.69
+      ai_confirm|MB        n   88 · THẬT  38.6% · NỀN  36.5% · +2.1 · z +0.42
+      cross_region|MN      n   75 · THẬT  61.3% · NỀN  52.2% · +9.1 · z +1.64
+      cross_region|MT      n   73 · THẬT  53.4% · NỀN  43.6% · +9.8 · z +1.73
+      cross_region|MB      n   80 · THẬT  27.5% · NỀN  31.3% · -3.8 · z -0.75
+      hot_cold|MN          n   82 · THẬT  56.1% · NỀN  48.1% · +8.0 · z +1.48
+      hot_cold|MT          n   77 · THẬT  57.1% · NỀN  43.4% · +13.8 · z +2.53
+      hot_cold|MB          n   73 · THẬT  37.0% · NỀN  28.3% · +8.7 · z +1.68
+      ml_consensus|MN      n   90 · THẬT  80.0% · NỀN  67.2% · +12.8 · z +2.60
+      ml_consensus|MT      n   90 · THẬT  67.8% · NỀN  58.3% · +9.5 · z +1.85
+      ml_consensus|MB      n   90 · THẬT  45.6% · NỀN  42.1% · +3.4 · z +0.66
+

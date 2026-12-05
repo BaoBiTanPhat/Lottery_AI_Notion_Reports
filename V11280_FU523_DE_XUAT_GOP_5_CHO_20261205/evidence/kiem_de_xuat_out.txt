@@ -1,0 +1,14 @@
+K1  web/frontend/settings.html         dòng mới  12
+K1  web/frontend/settings.js           dòng mới  27
+K1  web/frontend/du-doan-test.html     dòng mới  17
+K1  web/backend/main.py                dòng mới  24
+K1  web/frontend/monitoring.html       dòng mới   3
+K1  web/frontend/search.html           dòng mới   7
+K1  web/frontend/accuracy.js           dòng mới   7
+K1  web/frontend/pnl-tracker.html      dòng mới   2
+K1  chạy khô: 8 tệp · mọi mốc khớp đúng 1 lần · 99 dòng mới ⇒ ĐẠT
+K2  main.py đề xuất qua ast.parse · node --check 24 khối (cũ + đề xuất) · lỗi 0 ⇒ ĐẠT
+K3  8 tệp manifest QD-096 đúng sha «moi»: tất cả · de_xuat_sua.py mở-để-ghi: 0 ⇒ ĐẠT
+K4  ảnh dựng sau lần sửa cuối của 5 tệp nguồn ⇒ ĐẠT
+K5  a1 TẮT ✓ · a2 bỏ ngưỡng màu ✓ · a3 CSS chữ số ✓ · a2 chú giải ✓ · b nhãn QD-094 · QD-095 ✓ · b công tắc thật ✓ · d huy hiệu V98 ✓ · e _ngayVN ✓ · e hết ngày UTC ✓ ⇒ ĐẠT
+KIEM_DE_XUAT_FU523=DAT · K1 ĐẠT · K2 ĐẠT · K3 ĐẠT · K4 ĐẠT · K5 ĐẠT

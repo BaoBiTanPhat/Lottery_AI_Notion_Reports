@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-05 08:43:33 (giờ VN) · **554 thư mục báo cáo**
+**Sinh lúc:** 2026-12-05 13:11:48 (giờ VN) · **555 thư mục báo cáo**
 
-**Mới nhất: `V11279`** — FU508 DOT N RUT LAI MN AE BUDGET DONG FU508 · 2026-12-05
+**Mới nhất: `V11280`** — FU523 DE XUAT GOP 5 CHO · 2026-12-05
 
-- [REPORT_V11279.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205/REPORT_V11279.md)
-- [CONVERSATION_CONTEXT_V11279_20261205.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205/CONVERSATION_CONTEXT_V11279_20261205.md)
+- [REPORT_V11280.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11280_FU523_DE_XUAT_GOP_5_CHO_20261205/REPORT_V11280.md)
+- [CONVERSATION_CONTEXT_V11280_20261205.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11280_FU523_DE_XUAT_GOP_5_CHO_20261205/CONVERSATION_CONTEXT_V11280_20261205.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11280` | 2026-12-05 | FU523 DE XUAT GOP 5 CHO | [REPORT_V11280.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11280_FU523_DE_XUAT_GOP_5_CHO_20261205/REPORT_V11280.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11280_FU523_DE_XUAT_GOP_5_CHO_20261205/CONVERSATION_CONTEXT_V11280_20261205.md) | ✓ |
 | `V11279` | 2026-12-05 | FU508 DOT N RUT LAI MN AE BUDGET DONG FU508 | [REPORT_V11279.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205/REPORT_V11279.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205/CONVERSATION_CONTEXT_V11279_20261205.md) | ✓ |
 | `V11278` | 2026-12-05 | FU508 DOT M RUT LAI LANE AE EDGE MB | [REPORT_V11278.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205/REPORT_V11278.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205/CONVERSATION_CONTEXT_V11278_20261205.md) | ✓ |
 | `V11277` | 2026-12-05 | FU482 DOT L RUT LAI N10 SPILLOVER DONG FU482 | [REPORT_V11277.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11277_FU482_DOT_L_RUT_LAI_N10_SPILLOVER_DONG_FU482_20261205/REPORT_V11277.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11277_FU482_DOT_L_RUT_LAI_N10_SPILLOVER_DONG_FU482_20261205/CONVERSATION_CONTEXT_V11277_20261205.md) | ✓ |

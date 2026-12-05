@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-05 08:43:33",
- "tong_thu_muc": 554,
- "latest_version": "V11279",
+ "_sinh_luc_vn": "2026-12-05 13:11:48",
+ "tong_thu_muc": 555,
+ "latest_version": "V11280",
  "latest": {
-  "version": "V11279",
+  "version": "V11280",
   "ngay": "2026-12-05",
-  "chu_de": "FU508 DOT N RUT LAI MN AE BUDGET DONG FU508",
-  "thu_muc": "V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205",
+  "chu_de": "FU523 DE XUAT GOP 5 CHO",
+  "thu_muc": "V11280_FU523_DE_XUAT_GOP_5_CHO_20261205",
   "bao_cao": [
-   "V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205/REPORT_V11279.md"
+   "V11280_FU523_DE_XUAT_GOP_5_CHO_20261205/REPORT_V11280.md"
   ],
   "ngu_canh": [
-   "V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205/CONVERSATION_CONTEXT_V11279_20261205.md"
+   "V11280_FU523_DE_XUAT_GOP_5_CHO_20261205/CONVERSATION_CONTEXT_V11280_20261205.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11280",
+   "ngay": "2026-12-05",
+   "chu_de": "FU523 DE XUAT GOP 5 CHO",
+   "thu_muc": "V11280_FU523_DE_XUAT_GOP_5_CHO_20261205",
+   "bao_cao": [
+    "V11280_FU523_DE_XUAT_GOP_5_CHO_20261205/REPORT_V11280.md"
+   ],
+   "ngu_canh": [
+    "V11280_FU523_DE_XUAT_GOP_5_CHO_20261205/CONVERSATION_CONTEXT_V11280_20261205.md"
+   ]
+  },
   {
    "version": "V11279",
    "ngay": "2026-12-05",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11266_PROMPT_THUAN_NGU_CANH_FU519_QD094_20261203/CONVERSATION_CONTEXT_V11266_20261203.md"
-   ]
-  },
-  {
-   "version": "V11265",
-   "ngay": "2026-12-03",
-   "chu_de": "CAI DOT TOI 14B 14C FU337 FU461 FU497",
-   "thu_muc": "V11265_CAI_DOT_TOI_14B_14C_FU337_FU461_FU497_20261203",
-   "bao_cao": [
-    "V11265_CAI_DOT_TOI_14B_14C_FU337_FU461_FU497_20261203/REPORT_V11265.md"
-   ],
-   "ngu_canh": [
-    "V11265_CAI_DOT_TOI_14B_14C_FU337_FU461_FU497_20261203/CONVERSATION_CONTEXT_V11265_20261203.md"
    ]
   }
  ]

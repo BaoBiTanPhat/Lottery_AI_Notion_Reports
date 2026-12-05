@@ -1,0 +1,98 @@
+GIỜ TẠO DÒNG BỘ CHẤM CHỌN — chạy 2026-12-05 12:38:44 trên DB máy chủ (mode=ro) · hạn §55 MN 15:45 · MT 16:58 · MB 17:58
+
+(A) dòng bộ chấm chọn: model · miền · giờ tạo so với hạn · lane · run_source · số miền-ngày
+   combo-no-token · MB · SAU_HAN · OFFICIAL · rerun_after_verify · 1
+   combo-no-token · MB · TRUOC_HAN · OFFICIAL · auto_daily · 32
+   combo-no-token · MB · TRUOC_HAN · OFFICIAL · rerun_after_verify · 7
+   combo-no-token · MB · TRUOC_HAN · OFFICIAL · rerun_post_mn · 1
+   combo-no-token · MB · TRUOC_HAN · OFFICIAL · rerun_post_mt · 243
+   combo-no-token · MN · KHAC · OFFICIAL · auto_daily · 3
+   combo-no-token · MN · SAU_HAN · OFFICIAL · auto_daily · 2
+   combo-no-token · MN · TRUOC_HAN · OFFICIAL · auto_daily · 270
+   combo-no-token · MT · KHAC · OFFICIAL · auto_daily · 1
+   combo-no-token · MT · SAU_HAN · OFFICIAL · auto_daily · 3
+   combo-no-token · MT · SAU_HAN · OFFICIAL · rerun_after_verify · 1
+   combo-no-token · MT · SAU_HAN · OFFICIAL · rerun_post_mn · 1
+   combo-no-token · MT · TRUOC_HAN · OFFICIAL · auto_daily · 187
+   combo-no-token · MT · TRUOC_HAN · OFFICIAL · rerun_after_verify · 7
+   combo-no-token · MT · TRUOC_HAN · OFFICIAL · rerun_post_mn · 86
+   combo-super · MB · KHAC · OFFICIAL · auto_daily · 12
+   combo-super · MB · TRUOC_HAN · OFFICIAL · auto_daily · 4
+   combo-super · MN · KHAC · OFFICIAL · auto_daily · 12
+   combo-super · MN · TRUOC_HAN · OFFICIAL · auto_daily · 11
+   combo-super · MT · KHAC · OFFICIAL · auto_daily · 14
+   combo-super · MT · SAU_HAN · OFFICIAL · auto_daily · 2
+   combo-super · MT · TRUOC_HAN · OFFICIAL · auto_daily · 2
+   mẫu dòng tạo SAU hạn: [["2026-02-19", "MT", "combo-no-token", "2026-02-19T21:09:54", "auto_daily"], ["2026-02-20", "MN", "combo-no-token", "2026-02-20T18:36:04", "auto_daily"], ["2026-02-20", "MT", "combo-super", "2026-02-20T17:13:54", "auto_daily"], ["2026-02-21", "MN", "combo-no-token", "2026-02-21T18:36:04", "auto_daily"], ["2026-02-21", "MT", "combo-no-token", "2026-02-21T18:36:06", "auto_daily"], ["2026-03-21", "MT", "combo-no-token", "2026-03-21T17:22:17", "auto_daily"], ["2026-03-27", "MT", "combo-super", "2026-03-27T17:29:44", "auto_daily"], ["2026-03-28", "MB", "combo-no-token", "2026-03-28T18:33:16", "rerun_after_verify"], ["2026-03-28", "MT", "combo-no-token", "2026-03-28T17:18:45", "rerun_after_verify"], ["2026-04-12", "MT", "combo-no-token", "2026-04-12T17:32:53", "rerun_post_mn"]]
+
+[tron_doi]  yếu tố: THẬT · NỀN · chênh · z  (n)
+   cham_tat_ca:
+      ml_consensus  THẬT  59.6% · NỀN  58.2% · +1.4 · z +0.91 (n 897)
+      ai_confirm    THẬT  51.6% · NỀN  49.7% · +1.9 · z +1.16 (n 882)
+      cross_region  THẬT  45.4% · NỀN  44.0% · +1.4 · z +0.79 (n 712)
+      hot_cold      THẬT  45.3% · NỀN  40.8% · +4.5 · z +2.52 (n 709)
+   cham_chi_dong_sau_han:
+      ml_consensus  THẬT  90.0% · NỀN  69.4% · +20.6 · z +1.55 (n 10)
+      ai_confirm    THẬT  77.8% · NỀN  54.6% · +23.2 · z +1.53 (n 9)
+      cross_region  THẬT  70.0% · NỀN  50.9% · +19.1 · z +1.30 (n 10)
+      hot_cold      THẬT  33.3% · NỀN  43.1% · -9.8 · z -0.50 (n 6)
+   cham_chi_dong_truoc_han:
+      ml_consensus  THẬT  59.3% · NỀN  58.1% · +1.2 · z +0.77 (n 887)
+      ai_confirm    THẬT  51.3% · NỀN  49.7% · +1.6 · z +1.02 (n 873)
+      cross_region  THẬT  45.0% · NỀN  43.9% · +1.1 · z +0.65 (n 702)
+      hot_cold      THẬT  45.4% · NỀN  40.8% · +4.6 · z +2.58 (n 703)
+   loc_truoc_han_official:
+      ml_consensus  THẬT  59.1% · NỀN  57.7% · +1.5 · z +0.90 (n 849)
+      ai_confirm    THẬT  50.8% · NỀN  49.1% · +1.8 · z +1.07 (n 836)
+      cross_region  THẬT  44.6% · NỀN  43.6% · +1.0 · z +0.57 (n 697)
+      hot_cold      THẬT  45.3% · NỀN  40.8% · +4.5 · z +2.55 (n 702)
+   loc_truoc_han_official theo miền:
+      ml_consensus|MN      THẬT  71.5% · NỀN  69.0% · +2.6 · z +0.94 (n 281)
+      ml_consensus|MT      THẬT  62.0% · NỀN  59.9% · +2.1 · z +0.74 (n 284)
+      ml_consensus|MB      THẬT  44.0% · NỀN  44.2% · -0.2 · z -0.08 (n 284)
+      ai_confirm|MN        THẬT  61.3% · NỀN  59.1% · +2.3 · z +0.79 (n 274)
+      ai_confirm|MT        THẬT  53.2% · NỀN  50.7% · +2.5 · z +0.87 (n 278)
+      ai_confirm|MB        THẬT  38.4% · NỀN  37.8% · +0.6 · z +0.20 (n 284)
+      cross_region|MN      THẬT  54.4% · NỀN  53.7% · +0.7 · z +0.21 (n 228)
+      cross_region|MT      THẬT  49.8% · NỀN  45.7% · +4.0 · z +1.27 (n 225)
+      cross_region|MB      THẬT  30.7% · NỀN  32.2% · -1.4 · z -0.49 (n 244)
+      hot_cold|MN          THẬT  53.9% · NỀN  49.9% · +4.0 · z +1.26 (n 228)
+      hot_cold|MT          THẬT  49.6% · NỀN  43.0% · +6.6 · z +2.11 (n 238)
+      hot_cold|MB          THẬT  32.6% · NỀN  29.6% · +3.0 · z +1.02 (n 236)
+
+[90_ngay]  yếu tố: THẬT · NỀN · chênh · z  (n)
+   cham_tat_ca:
+      ml_consensus  THẬT  64.4% · NỀN  55.9% · +8.6 · z +2.92 (n 270)
+      ai_confirm    THẬT  55.4% · NỀN  48.2% · +7.2 · z +2.48 (n 267)
+      cross_region  THẬT  46.9% · NỀN  42.1% · +4.8 · z +1.54 (n 228)
+      hot_cold      THẬT  50.4% · NỀN  40.3% · +10.1 · z +3.28 (n 232)
+   cham_chi_dong_sau_han:
+      ml_consensus  —
+      ai_confirm    —
+      cross_region  —
+      hot_cold      —
+   cham_chi_dong_truoc_han:
+      ml_consensus  THẬT  64.4% · NỀN  55.9% · +8.6 · z +2.92 (n 270)
+      ai_confirm    THẬT  55.4% · NỀN  48.2% · +7.2 · z +2.48 (n 267)
+      cross_region  THẬT  46.9% · NỀN  42.1% · +4.8 · z +1.54 (n 228)
+      hot_cold      THẬT  50.4% · NỀN  40.3% · +10.1 · z +3.28 (n 232)
+   loc_truoc_han_official:
+      ml_consensus  THẬT  64.4% · NỀN  55.9% · +8.6 · z +2.92 (n 270)
+      ai_confirm    THẬT  55.4% · NỀN  48.2% · +7.2 · z +2.48 (n 267)
+      cross_region  THẬT  46.9% · NỀN  42.1% · +4.8 · z +1.54 (n 228)
+      hot_cold      THẬT  50.4% · NỀN  40.3% · +10.1 · z +3.28 (n 232)
+   loc_truoc_han_official theo miền:
+      ml_consensus|MN      THẬT  80.0% · NỀN  67.2% · +12.8 · z +2.60 (n 90)
+      ml_consensus|MT      THẬT  67.8% · NỀN  58.3% · +9.5 · z +1.85 (n 90)
+      ml_consensus|MB      THẬT  45.6% · NỀN  42.1% · +3.4 · z +0.66 (n 90)
+      ai_confirm|MN        THẬT  69.7% · NỀN  58.7% · +10.9 · z +2.18 (n 89)
+      ai_confirm|MT        THẬT  57.8% · NỀN  49.2% · +8.6 · z +1.69 (n 90)
+      ai_confirm|MB        THẬT  38.6% · NỀN  36.5% · +2.1 · z +0.42 (n 88)
+      cross_region|MN      THẬT  61.3% · NỀN  52.2% · +9.1 · z +1.64 (n 75)
+      cross_region|MT      THẬT  53.4% · NỀN  43.6% · +9.8 · z +1.73 (n 73)
+      cross_region|MB      THẬT  27.5% · NỀN  31.3% · -3.8 · z -0.75 (n 80)
+      hot_cold|MN          THẬT  56.1% · NỀN  48.1% · +8.0 · z +1.48 (n 82)
+      hot_cold|MT          THẬT  57.1% · NỀN  43.4% · +13.8 · z +2.53 (n 77)
+      hot_cold|MB          THẬT  37.0% · NỀN  28.3% · +8.7 · z +1.68 (n 73)
+
+dòng lọc chọn theo model (ml_consensus): {'combo-no-token': 833, 'combo-super': 16}
