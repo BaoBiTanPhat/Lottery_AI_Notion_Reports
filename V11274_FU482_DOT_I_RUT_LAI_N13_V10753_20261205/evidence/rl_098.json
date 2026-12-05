@@ -1,0 +1,19 @@
+[
+ {
+  "id": "RL-098",
+  "ngay_rut": "2026-12-05",
+  "cho_goc": "kho riêng CHANGELOG.md § V10753 (dòng «MT: GIỮ nt_consensus — bảo vệ cỗ máy song-thủ +105.7M», bảng MB prior_region ngay trên) · § V10753.2 (bảng Net 119d) · § V10753.4 («proven +45M/+102M/+30M/119d») · docs/CURRENT_TRUTH_SSOT.md § V10753 (bảng «Đo live 113d») + § V10753.2 (bảng «Backtest P&L 119d» · MONEY_VALIDATED) · docs/archive/FOLLOW_UP_TRACKER_LICH_SU.md FU-V10753-OFFICIAL-BT-PERMIEN · kho công khai V10753_OFFICIAL_BT_PERMIEN_PUBLIC_SAFE/ (V10753_2 bảng · V10753_3 · V10753_4 · NOTION_SYNC_PAYLOAD ×2). docs/AUTOMATION_STATE.json (JSON) không gắn được. Mã: `web/backend/main.py` PLAY_RECOMMENDATION — không hiển thị từ V11221 G4, gỡ ở cửa sổ bảo trì (QD-086 C12). Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md (mục N13 — V10753)",
+  "nguyen_van_cau_sai": "«| **MB** | 23.7% | **prior_region 31.2%** | **+7.5pp** | +19.4/+11.5/+12.1/+8.0 |» · «| **MT** | nt_consensus **song-thủ** (live) | **+102.1M** | +19.6% | +31.6M |» · «**MT: GIỮ `nt_consensus`** — **bảo vệ cỗ máy song-thủ +105.7M**» · «Hệ thống đã tối ưu gần hết phần ăn được (proven +45M/+102M/+30M/119d)» · «BT chooser deploy V10753 hôm nay là ĐÚNG — tiền xác nhận» · «\"warn\": \"MT song-thủ là cỗ máy lời (+102M); …\"» (main.py)",
+  "dieu_dung": "Số trong mẫu (chọn cách tốt nhất trên chính cửa sổ đo). Đo tiến theo nhãn ghi đè official: MB prior_region 36 ngày 13,9% vs nền 23,8%, z −1,40, −24,1tr · MN specialist 175 ngày 45,1% vs nền 43,0%, z +0,58, −14,8tr · MT nt_consensus 61 ngày 29,5% vs nền 35,1%, z −0,93, −45,0tr; song thủ official MT 24/06 → 28/11 (158 ngày) −59,1tr, ROI −8,6% (RL-059).",
+  "phep_do_tai_lap": "docs/tong_ket_20261129/phuong_phap/pp04_tinh.py (+ out_pp04.txt dòng «MB prior_region / MN specialist / MT nt_consensus») · docs/g2_20261129/dot2b/scripts/pq_v10737.py (+ out/out_pq_v10737_chot.txt dòng MT OFF_LO2)",
+  "quyet_dinh_da_dua_tren_so_sai": "V10753 đổi bộ chọn bạch thủ OFFICIAL: MB d_w06 → prior_region (tắt 01/08) · MN d_w06 → specialist (CÒN BẬT, không có lợi thế đo được — FU-183 đọc lại 26/02/2027) · MT giữ nt_consensus (tắt 01/08). V10753.2 PLAY_RECOMMENDATION + khung KHUYẾN NGHỊ CHƠI /du-doan (thôi gọi từ V11221 G4, QD-089).",
+  "dau_hieu": [
+   "cỗ máy song-thủ +105.7M",
+   "cỗ máy song-thủ đang lời (+105.7M)",
+   "proven +45M/+102M/+30M",
+   "tối ưu gần hết phần ăn được (+45M/+102M/+30M",
+   "prior_region 31.2%"
+  ],
+  "bao_cao": "V11274_* REPORT mục 3"
+ }
+]

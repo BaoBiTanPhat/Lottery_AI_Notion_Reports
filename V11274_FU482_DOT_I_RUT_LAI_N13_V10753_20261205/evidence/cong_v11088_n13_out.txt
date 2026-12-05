@@ -1,0 +1,12 @@
+================================================================================================
+  CỔNG `PRJ-SELECTION-WINDOW-001` — trích MỘT cửa sổ cho một tuyên bố hiệu quả
+================================================================================================
+  sổ cửa sổ chọn : docs\SO_CUA_SO_CHON.json · 3 thước (bản 2026-12-02 · V11227)
+  quét           : 4 tệp báo cáo mới
+  miễn trừ hẹp FU-511 (a): NOTION_SYNC_PAYLOAD_V10753.md — tệp cũ chỉ chèn 4 dòng rút lại ⇒ chỉ xét dòng thêm
+  miễn trừ hẹp FU-511 (a): V10753_2_ORACLE_GAP_PNL_PLAY_RECO.md — tệp cũ chỉ chèn 2 dòng rút lại ⇒ chỉ xét dòng thêm
+  miễn trừ hẹp FU-511 (a): V10753_3_CONDITIONAL_SONGTHU_DECLUTTER.md — tệp cũ chỉ chèn 3 dòng rút lại ⇒ chỉ xét dòng thêm
+  miễn trừ hẹp FU-511 (a): V10753_4_CACHE_FIX_AND_UPGRADE_BACKTESTS.md — tệp cũ chỉ chèn 2 dòng rút lại ⇒ chỉ xét dòng thêm
+================================================================================================
+  ✓ [cổng] PRJ_WINDOW=SACH — không chỗ nào trích một cửa sổ cho tuyên bố hiệu quả
+================================================================================================

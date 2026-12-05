@@ -1,0 +1,10 @@
+FU-482 N13 — thử hai chiều cổng `_v11085` với dấu hiệu RL-098 (4 tệp công khai)
+[chiều 1] bản HEAD — CHƯA chèn: thoát 1
+    sổ rút lại : docs\SO_RUT_LAI.json · 98 mục (bản 2026-12-05 · V11274)
+    quét       : 4 tệp báo cáo mới
+    ✗ 3_NOTION_SYNC_PAYLOAD_V10753.md:36 — trích «cỗ máy song-thủ đang lời (+105.7M)» (RL-098) KHÔNG kèm nhãn rút lại
+    ✗ [cổng] PRJ_RETRACTION_SILENT — 1 chỗ trích lại kết luận đã rút
+[chiều 2] bản ĐÃ chèn: thoát 0
+    quét       : 4 tệp báo cáo mới
+    ✓ [cổng] PRJ_RETRACTION=SACH — không chỗ nào trích lại kết luận đã rút
+THU_CHAN_N13=DAT · chiều 1 chặn 1 chỗ RL-098 (thoát 1) · chiều 2 thoát 0
