@@ -1,0 +1,21 @@
+[
+ {
+  "id": "RL-102",
+  "ngay_rut": "2026-12-05",
+  "cho_goc": "kho riêng CHANGELOG.md § V10787 Phần C («LANE AE có edge THẬT …») · § V10795 mục 4 («LANE: MB AE +57.5M mạnh nhất hệ») · docs/CURRENT_TRUTH_SSOT.md hàng V10787-C «Đoán mò?» · hàng V10795 «Tổng lực 30d» · hàng V10791 «Tuần 05-12/07» · docs/archive/FOLLOW_UP_TRACKER_LICH_SU.md (FU V10795) · kho công khai V10787 BAO_CAO_TONG (bảng + kết luận) · NOTION_SYNC_PAYLOAD_V10787 · V10788 BAO_CAO_TONG + CONTEXT · V10791 BAO_CAO · V10795 BAO_CAO + CONTEXT + NOTION_SYNC_PAYLOAD. Danh sách: docs/phien_20261202/rut_lai/fu473_b3_vi_tri_lane_thang6_11.md",
+  "nguyen_van_cau_sai": "«(2) **LANE AE có edge THẬT nhưng khiêm tốn** — MN 50.9% (z=+1.24) · MT 39.7% (z=+0.74) · MB 32.4% (z=+1.18), cùng chiều cả 3 miền → combined z=+1.78 …» · «| LANE AE | … | **z=+1.78, p≈0.038 — EDGE THẬT** |» · «3. AE/lane đang là mặt có edge thật (z=+1.78)» · «LANE: MB AE **+57.5M mạnh nhất hệ**» · «**MB AE +54.9M là dòng mạnh nhất hệ** — củng cố vai /choi MB = echo AE»",
+  "dieu_dung": "Đo tiến trọn đời từng lane (≤ hạn §55, nền từng ngày): MB AE 149 ngày bạch thủ 19,5% vs nền 23,7% (z −1,23), tiền −29,6tr (z −0,83) — đảo dấu; MN AE 59 ngày 52,5% vs 42,9% (z +1,50); MT AE 170 ngày 40,6% vs 35,1% (z +1,52), +110,3tr (z +2,81) nhưng p «may nhất trong 88 chuỗi» = 0,274 ⇒ may rủi; khối chưa ai nhìn 07/05 → 30/06 (V11214 [F]) MT AE bạch thủ z +0,33.",
+  "phep_do_tai_lap": "docs/tong_ket_20261129/lane_choi/s04_tinh.py (+ ket_qua_s04.json → lane_choi.md) · web/backend/_v11214_so_sanh_phuong_phap.py (+ kho công khai V11214 evidence/so_sanh_phuong_phap_V11214.txt mục [F])",
+  "quyet_dinh_da_dua_tren_so_sai": "/choi MB khoá số theo lane AE (V10791 «vai /choi MB = echo AE»); lane AE / HYBRID từng là thành phần /choi — từ 02/12 /choi dùng số official cố định (QD-086 C1 · FU-468), lane test dừng (G4 · QD-089).",
+  "dau_hieu": [
+   "LANE AE có edge THẬT",
+   "LANE-AE có edge THẬT",
+   "lane AE edge thật z=+1.78",
+   "mặt có edge thật (z=+1.78)",
+   "z=+1.78, p≈0.038 — EDGE THẬT",
+   "+57.5M mạnh nhất hệ",
+   "+54.9M là dòng mạnh nhất hệ"
+  ],
+  "bao_cao": "V11278_* REPORT mục 3"
+ }
+]

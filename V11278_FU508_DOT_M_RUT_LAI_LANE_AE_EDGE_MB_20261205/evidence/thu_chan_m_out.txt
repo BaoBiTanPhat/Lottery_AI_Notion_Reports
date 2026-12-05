@@ -1,0 +1,13 @@
+FU-508 đợt M — thử hai chiều cổng `_v11085` với dấu hiệu RL-102 (8 tệp công khai)
+[chiều 1] bản HEAD — CHƯA chèn: thoát 1
+    sổ rút lại : docs\SO_RUT_LAI.json · 102 mục (bản 2026-12-05 · V11278)
+    quét       : 8 tệp báo cáo mới
+    ✗ 2_BAO_CAO_TONG_V10788.md:98 — trích «mặt có edge thật (z=+1.78)» (RL-102) KHÔNG kèm nhãn rút lại
+    ✗ 3_CONVERSATION_CONTEXT_V10788_20260709.md:11 — trích «lane AE edge thật z=+1.78» (RL-102) KHÔNG kèm nhãn rút lại
+    ✗ 4_BAO_CAO_V10791.md:22 — trích «+54.9M là dòng mạnh nhất hệ» (RL-102) KHÔNG kèm nhãn rút lại
+    ✗ 5_BAO_CAO_V10795.md:55 — trích «+57.5M mạnh nhất hệ» (RL-102) KHÔNG kèm nhãn rút lại
+    ✗ [cổng] PRJ_RETRACTION_SILENT — 4 chỗ trích lại kết luận đã rút
+[chiều 2] bản ĐÃ chèn: thoát 0
+    quét       : 8 tệp báo cáo mới
+    ✓ [cổng] PRJ_RETRACTION=SACH — không chỗ nào trích lại kết luận đã rút
+THU_CHAN_FU508M=DAT · chiều 1 chặn 4 chỗ RL-102 (thoát 1) · chiều 2 thoát 0

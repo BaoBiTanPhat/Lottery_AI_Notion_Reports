@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-05 08:16:48",
- "tong_thu_muc": 552,
- "latest_version": "V11277",
+ "_sinh_luc_vn": "2026-12-05 08:33:38",
+ "tong_thu_muc": 553,
+ "latest_version": "V11278",
  "latest": {
-  "version": "V11277",
+  "version": "V11278",
   "ngay": "2026-12-05",
-  "chu_de": "FU482 DOT L RUT LAI N10 SPILLOVER DONG FU482",
-  "thu_muc": "V11277_FU482_DOT_L_RUT_LAI_N10_SPILLOVER_DONG_FU482_20261205",
+  "chu_de": "FU508 DOT M RUT LAI LANE AE EDGE MB",
+  "thu_muc": "V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205",
   "bao_cao": [
-   "V11277_FU482_DOT_L_RUT_LAI_N10_SPILLOVER_DONG_FU482_20261205/REPORT_V11277.md"
+   "V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205/REPORT_V11278.md"
   ],
   "ngu_canh": [
-   "V11277_FU482_DOT_L_RUT_LAI_N10_SPILLOVER_DONG_FU482_20261205/CONVERSATION_CONTEXT_V11277_20261205.md"
+   "V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205/CONVERSATION_CONTEXT_V11278_20261205.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11278",
+   "ngay": "2026-12-05",
+   "chu_de": "FU508 DOT M RUT LAI LANE AE EDGE MB",
+   "thu_muc": "V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205",
+   "bao_cao": [
+    "V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205/REPORT_V11278.md"
+   ],
+   "ngu_canh": [
+    "V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205/CONVERSATION_CONTEXT_V11278_20261205.md"
+   ]
+  },
   {
    "version": "V11277",
    "ngay": "2026-12-05",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11264_RA_NOTION_AI_PROMPT_THUAN_NGU_CANH_20261203/CONVERSATION_CONTEXT_V11264_20261203.md"
-   ]
-  },
-  {
-   "version": "V11263",
-   "ngay": "2026-12-03",
-   "chu_de": "BAN NGAY 0312 FU445 FU255 CHAY LUI 107 VI TRI",
-   "thu_muc": "V11263_BAN_NGAY_0312_FU445_FU255_CHAY_LUI_107_VI_TRI_20261203",
-   "bao_cao": [
-    "V11263_BAN_NGAY_0312_FU445_FU255_CHAY_LUI_107_VI_TRI_20261203/REPORT_V11263.md"
-   ],
-   "ngu_canh": [
-    "V11263_BAN_NGAY_0312_FU445_FU255_CHAY_LUI_107_VI_TRI_20261203/CONVERSATION_CONTEXT_V11263_20261203.md"
    ]
   }
  ]

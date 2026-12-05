@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-05 08:16:48 (giờ VN) · **552 thư mục báo cáo**
+**Sinh lúc:** 2026-12-05 08:33:38 (giờ VN) · **553 thư mục báo cáo**
 
-**Mới nhất: `V11277`** — FU482 DOT L RUT LAI N10 SPILLOVER DONG FU482 · 2026-12-05
+**Mới nhất: `V11278`** — FU508 DOT M RUT LAI LANE AE EDGE MB · 2026-12-05
 
-- [REPORT_V11277.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11277_FU482_DOT_L_RUT_LAI_N10_SPILLOVER_DONG_FU482_20261205/REPORT_V11277.md)
-- [CONVERSATION_CONTEXT_V11277_20261205.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11277_FU482_DOT_L_RUT_LAI_N10_SPILLOVER_DONG_FU482_20261205/CONVERSATION_CONTEXT_V11277_20261205.md)
+- [REPORT_V11278.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205/REPORT_V11278.md)
+- [CONVERSATION_CONTEXT_V11278_20261205.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205/CONVERSATION_CONTEXT_V11278_20261205.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11278` | 2026-12-05 | FU508 DOT M RUT LAI LANE AE EDGE MB | [REPORT_V11278.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205/REPORT_V11278.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205/CONVERSATION_CONTEXT_V11278_20261205.md) | ✓ |
 | `V11277` | 2026-12-05 | FU482 DOT L RUT LAI N10 SPILLOVER DONG FU482 | [REPORT_V11277.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11277_FU482_DOT_L_RUT_LAI_N10_SPILLOVER_DONG_FU482_20261205/REPORT_V11277.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11277_FU482_DOT_L_RUT_LAI_N10_SPILLOVER_DONG_FU482_20261205/CONVERSATION_CONTEXT_V11277_20261205.md) | ✓ |
 | `V11276` | 2026-12-05 | FU482 DOT K RUT LAI N9 KIEM KE | [REPORT_V11276.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11276_FU482_DOT_K_RUT_LAI_N9_KIEM_KE_20261205/REPORT_V11276.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11276_FU482_DOT_K_RUT_LAI_N9_KIEM_KE_20261205/CONVERSATION_CONTEXT_V11276_20261205.md) | ✓ |
 | `V11275` | 2026-12-05 | FU482 DOT J RUT LAI N15 B8 V10687 | [REPORT_V11275.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11275_FU482_DOT_J_RUT_LAI_N15_B8_V10687_20261205/REPORT_V11275.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11275_FU482_DOT_J_RUT_LAI_N15_B8_V10687_20261205/CONVERSATION_CONTEXT_V11275_20261205.md) | ✓ |
