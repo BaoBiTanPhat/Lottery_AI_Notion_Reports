@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-05 14:48:40 (giờ VN) · **556 thư mục báo cáo**
+**Sinh lúc:** 2026-12-05 17:45:25 (giờ VN) · **557 thư mục báo cáo**
 
-**Mới nhất: `V11281`** — RA PHAN TICH LOP AN COMBO · 2026-12-05
+**Mới nhất: `V11282`** — FU486 DONG LSTM HET DUNG YEN · 2026-12-05
 
-- [REPORT_V11281.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11281_RA_PHAN_TICH_LOP_AN_COMBO_20261205/REPORT_V11281.md)
-- [CONVERSATION_CONTEXT_V11281_20261205.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11281_RA_PHAN_TICH_LOP_AN_COMBO_20261205/CONVERSATION_CONTEXT_V11281_20261205.md)
+- [REPORT_V11282.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11282_FU486_DONG_LSTM_HET_DUNG_YEN_20261205/REPORT_V11282.md)
+- [CONVERSATION_CONTEXT_V11282_20261205.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11282_FU486_DONG_LSTM_HET_DUNG_YEN_20261205/CONVERSATION_CONTEXT_V11282_20261205.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11282` | 2026-12-05 | FU486 DONG LSTM HET DUNG YEN | [REPORT_V11282.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11282_FU486_DONG_LSTM_HET_DUNG_YEN_20261205/REPORT_V11282.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11282_FU486_DONG_LSTM_HET_DUNG_YEN_20261205/CONVERSATION_CONTEXT_V11282_20261205.md) | ✓ |
 | `V11281` | 2026-12-05 | RA PHAN TICH LOP AN COMBO | [REPORT_V11281.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11281_RA_PHAN_TICH_LOP_AN_COMBO_20261205/REPORT_V11281.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11281_RA_PHAN_TICH_LOP_AN_COMBO_20261205/CONVERSATION_CONTEXT_V11281_20261205.md) | ✓ |
 | `V11280` | 2026-12-05 | FU523 DE XUAT GOP 5 CHO | [REPORT_V11280.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11280_FU523_DE_XUAT_GOP_5_CHO_20261205/REPORT_V11280.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11280_FU523_DE_XUAT_GOP_5_CHO_20261205/CONVERSATION_CONTEXT_V11280_20261205.md) | ✓ |
 | `V11279` | 2026-12-05 | FU508 DOT N RUT LAI MN AE BUDGET DONG FU508 | [REPORT_V11279.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205/REPORT_V11279.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205/CONVERSATION_CONTEXT_V11279_20261205.md) | ✓ |

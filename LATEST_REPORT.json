@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-05 14:48:40",
- "tong_thu_muc": 556,
- "latest_version": "V11281",
+ "_sinh_luc_vn": "2026-12-05 17:45:25",
+ "tong_thu_muc": 557,
+ "latest_version": "V11282",
  "latest": {
-  "version": "V11281",
+  "version": "V11282",
   "ngay": "2026-12-05",
-  "chu_de": "RA PHAN TICH LOP AN COMBO",
-  "thu_muc": "V11281_RA_PHAN_TICH_LOP_AN_COMBO_20261205",
+  "chu_de": "FU486 DONG LSTM HET DUNG YEN",
+  "thu_muc": "V11282_FU486_DONG_LSTM_HET_DUNG_YEN_20261205",
   "bao_cao": [
-   "V11281_RA_PHAN_TICH_LOP_AN_COMBO_20261205/REPORT_V11281.md"
+   "V11282_FU486_DONG_LSTM_HET_DUNG_YEN_20261205/REPORT_V11282.md"
   ],
   "ngu_canh": [
-   "V11281_RA_PHAN_TICH_LOP_AN_COMBO_20261205/CONVERSATION_CONTEXT_V11281_20261205.md"
+   "V11282_FU486_DONG_LSTM_HET_DUNG_YEN_20261205/CONVERSATION_CONTEXT_V11282_20261205.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11282",
+   "ngay": "2026-12-05",
+   "chu_de": "FU486 DONG LSTM HET DUNG YEN",
+   "thu_muc": "V11282_FU486_DONG_LSTM_HET_DUNG_YEN_20261205",
+   "bao_cao": [
+    "V11282_FU486_DONG_LSTM_HET_DUNG_YEN_20261205/REPORT_V11282.md"
+   ],
+   "ngu_canh": [
+    "V11282_FU486_DONG_LSTM_HET_DUNG_YEN_20261205/CONVERSATION_CONTEXT_V11282_20261205.md"
+   ]
+  },
   {
    "version": "V11281",
    "ngay": "2026-12-05",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11268_QD046_UNG_VIEN_THEO_POOL_20261204/CONVERSATION_CONTEXT_V11268_20261204.md"
-   ]
-  },
-  {
-   "version": "V11267",
-   "ngay": "2026-12-03",
-   "chu_de": "FU474 LUOT 2045 PHASE3C LUAT TAY",
-   "thu_muc": "V11267_FU474_LUOT_2045_PHASE3C_LUAT_TAY_20261203",
-   "bao_cao": [
-    "V11267_FU474_LUOT_2045_PHASE3C_LUAT_TAY_20261203/REPORT_V11267.md"
-   ],
-   "ngu_canh": [
-    "V11267_FU474_LUOT_2045_PHASE3C_LUAT_TAY_20261203/CONVERSATION_CONTEXT_V11267_20261203.md"
    ]
   }
  ]
