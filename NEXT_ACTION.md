@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-05 21:53:56 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-05 23:08:20 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -17,8 +17,8 @@
 | `FU-500` | `UI0912` | Trang Cài đặt — phần đã rõ ĐÃ CÀI (V11224); còn «6 ô trọng số» + stati | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-524` | `QD1312-4` | Combo-super còn 3 lớp đổi điểm trước khi chọn số (trọng số học | **13/12** | `OWNER_DECISION_NEEDED` |
-| `FU-523` | `UI1312` | Ảnh đề xuất gộp 5 chỗ ngoài ảnh QD-096 (thẻ WR trang Cài đặt | **13/12** | `OWNER_DECISION_NEEDED` |
+| `FU-523` | `UI1312` | Ảnh đề xuất gộp — làm bản v2 theo rà soát owner dán 23:01 (nhãn theo b | **13/12** | `READY_TO_BUILD_UI_TEST_ONLY` |
+| `FU-524` | `QD1312-4` | Combo-super: 3 lớp chỉnh điểm SAU bước gộp có trọng số — mô tả lại the | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-516` | `KS1312-5` | Registry còn 3 model token ACTIVE không ai gọi (deepseek-reasoner | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-434` | `SC1312-3` | Nhánh hết giờ không ghi dòng chẩn đoán — PHÁT HIỆN: cố ý từ thiết kế ( | **13/12** | `MEASURED_ROOT_CAUSE_FOUND` |
 | `FU-494` | `DD1312-3` | Bảy lỗi nhỏ miền/thứ/đài — (3) ĐÃ CÀI (V11257, PID 2221289 → 2275463); | **13/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -50,7 +50,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11284` — QD096 FU521 FU522 PHASE20 DA CAI (2026-12-05)
+**Báo cáo mới nhất:** `V11285` — RA PHAN TICH 2 BAN DO COMBO (2026-12-05)
 
 ---
 

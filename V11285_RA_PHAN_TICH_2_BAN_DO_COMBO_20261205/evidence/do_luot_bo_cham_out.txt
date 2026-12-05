@@ -1,0 +1,10 @@
+BỘ GHI bảng pattern_effectiveness — DB máy chủ (chỉ đọc)
+bộ chấm hằng ngày: 254 lượt trong 254 ngày (tối đa 1 lượt/ngày) · đầu 2026-03-27 11:38:00 · cuối 2026-12-05 11:33:36 (scheduler_logs UTC — giờ VN = UTC + 7) · giờ chạy UTC {'11': 254}
+trần «dùng» của bộ chấm hằng ngày = 254 lượt × 3 miền = 762 cho mỗi yếu tố
+   ai_confirm     Σ dùng  1894 · Σ đúng   867 · thẻ 45.8% · vượt trần bộ chấm hằng ngày: 1132 ⇒ có bộ ghi KHÁC (đếm theo từng số)
+   cross_region   Σ dùng  1731 · Σ đúng   741 · thẻ 42.8% · vượt trần bộ chấm hằng ngày: 969 ⇒ có bộ ghi KHÁC (đếm theo từng số)
+   hot_cold       Σ dùng  1018 · Σ đúng   470 · thẻ 46.2% · vượt trần bộ chấm hằng ngày: 256 ⇒ có bộ ghi KHÁC (đếm theo từng số)
+   hot_streak     Σ dùng     3 · Σ đúng     1 · thẻ 33.3% · vượt trần bộ chấm hằng ngày: 0 ⇒ không vượt
+   manual_rule    Σ dùng     5 · Σ đúng     4 · thẻ 80.0% · vượt trần bộ chấm hằng ngày: 0 ⇒ không vượt
+   ml_consensus   Σ dùng  2039 · Σ đúng  1010 · thẻ 49.5% · vượt trần bộ chấm hằng ngày: 1277 ⇒ có bộ ghi KHÁC (đếm theo từng số)
+⇒ số trên thẻ trộn HAI cách đếm (theo miền-ngày «≥1 số trúng» + theo từng số) — không có một định nghĩa duy nhất, không so được với phép đo lại một-lượt-mỗi-miền-ngày (RM-11).

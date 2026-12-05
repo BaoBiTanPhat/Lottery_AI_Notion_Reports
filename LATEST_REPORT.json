@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-05 21:53:56",
- "tong_thu_muc": 559,
- "latest_version": "V11284",
+ "_sinh_luc_vn": "2026-12-05 23:08:20",
+ "tong_thu_muc": 560,
+ "latest_version": "V11285",
  "latest": {
-  "version": "V11284",
+  "version": "V11285",
   "ngay": "2026-12-05",
-  "chu_de": "QD096 FU521 FU522 PHASE20 DA CAI",
-  "thu_muc": "V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205",
+  "chu_de": "RA PHAN TICH 2 BAN DO COMBO",
+  "thu_muc": "V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205",
   "bao_cao": [
-   "V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/REPORT_V11284.md"
+   "V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205/REPORT_V11285.md"
   ],
   "ngu_canh": [
-   "V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/CONVERSATION_CONTEXT_V11284_20261205.md"
+   "V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205/CONVERSATION_CONTEXT_V11285_20261205.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11285",
+   "ngay": "2026-12-05",
+   "chu_de": "RA PHAN TICH 2 BAN DO COMBO",
+   "thu_muc": "V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205",
+   "bao_cao": [
+    "V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205/REPORT_V11285.md"
+   ],
+   "ngu_canh": [
+    "V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205/CONVERSATION_CONTEXT_V11285_20261205.md"
+   ]
+  },
   {
    "version": "V11284",
    "ngay": "2026-12-05",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11271_DU_PHONG_OFF_FU300_DONG_20261204/CONVERSATION_CONTEXT_V11271_20261204.md"
-   ]
-  },
-  {
-   "version": "V11270",
-   "ngay": "2026-12-04",
-   "chu_de": "FU504 DONG GPT OSS KHONG RONG",
-   "thu_muc": "V11270_FU504_DONG_GPT_OSS_KHONG_RONG_20261204",
-   "bao_cao": [
-    "V11270_FU504_DONG_GPT_OSS_KHONG_RONG_20261204/REPORT_V11270.md"
-   ],
-   "ngu_canh": [
-    "V11270_FU504_DONG_GPT_OSS_KHONG_RONG_20261204/CONVERSATION_CONTEXT_V11270_20261204.md"
    ]
   }
  ]

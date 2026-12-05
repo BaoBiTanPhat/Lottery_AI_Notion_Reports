@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-05 21:53:56 (giờ VN) · **559 thư mục báo cáo**
+**Sinh lúc:** 2026-12-05 23:08:20 (giờ VN) · **560 thư mục báo cáo**
 
-**Mới nhất: `V11284`** — QD096 FU521 FU522 PHASE20 DA CAI · 2026-12-05
+**Mới nhất: `V11285`** — RA PHAN TICH 2 BAN DO COMBO · 2026-12-05
 
-- [REPORT_V11284.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/REPORT_V11284.md)
-- [CONVERSATION_CONTEXT_V11284_20261205.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/CONVERSATION_CONTEXT_V11284_20261205.md)
+- [REPORT_V11285.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205/REPORT_V11285.md)
+- [CONVERSATION_CONTEXT_V11285_20261205.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205/CONVERSATION_CONTEXT_V11285_20261205.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11285` | 2026-12-05 | RA PHAN TICH 2 BAN DO COMBO | [REPORT_V11285.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205/REPORT_V11285.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205/CONVERSATION_CONTEXT_V11285_20261205.md) | ✓ |
 | `V11284` | 2026-12-05 | QD096 FU521 FU522 PHASE20 DA CAI | [REPORT_V11284.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/REPORT_V11284.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/CONVERSATION_CONTEXT_V11284_20261205.md) | ✓ |
 | `V11283` | 2026-12-05 | FU520 DONG KIEM SONG QD095 | [REPORT_V11283.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11283_FU520_DONG_KIEM_SONG_QD095_20261205/REPORT_V11283.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11283_FU520_DONG_KIEM_SONG_QD095_20261205/CONVERSATION_CONTEXT_V11283_20261205.md) | ✓ |
 | `V11282` | 2026-12-05 | FU486 DONG LSTM HET DUNG YEN | [REPORT_V11282.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11282_FU486_DONG_LSTM_HET_DUNG_YEN_20261205/REPORT_V11282.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11282_FU486_DONG_LSTM_HET_DUNG_YEN_20261205/CONVERSATION_CONTEXT_V11282_20261205.md) | ✓ |
