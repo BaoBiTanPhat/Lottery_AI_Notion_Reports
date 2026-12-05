@@ -2,13 +2,12 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-05 17:45:25 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-05 20:35:29 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-520` | `DD1012` | Dừng job luật + bộ canh _v10648 sau 14b — ĐÃ CÀI (QD-095 A + C1); chờ  | **05/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-454` | `KS0712-1` | Cổng tự kiểm `_v10800` hết đỏ (lượt 30/11 0 FAIL | **07/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
 | `FU-525` | `TK0812` | Ma trận đủ ngữ cảnh prompt AI chính thức theo yêu cầu A-10 + bản đồ đầ | **08/12** | `READY_TO_BUILD_MEASUREMENT_ONLY` |
@@ -52,7 +51,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11282` — FU486 DONG LSTM HET DUNG YEN (2026-12-05)
+**Báo cáo mới nhất:** `V11283` — FU520 DONG KIEM SONG QD095 (2026-12-05)
 
 ---
 

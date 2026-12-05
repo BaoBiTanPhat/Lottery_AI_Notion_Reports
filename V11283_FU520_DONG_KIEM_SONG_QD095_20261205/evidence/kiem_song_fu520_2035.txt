@@ -1,0 +1,13 @@
+Kiểm sống FU-520 (QD-095 A + C1) · đo lúc 2026-12-05 20:35:24 giờ VN · ngày kiểm 2026-12-05 · mốc cài 04/12 21:44:20
+✓ K1 dịch vụ PID 2536965 (khởi động Fri 2026-12-04 21:44:26 +07) · lần khởi động từ mốc cài: 04/12 21:44:32: Added job 19 · DỪNG QD-095 3 · «Added job» job luật 0
+✓ K2 lượt chạy job luật từ mốc cài: 0 · đối chứng dương 16:55–21:44 04/12 (mã cũ): 3 lượt ✓
+      đc  "🔵 MB Rule Guard (17:00) 
+      đc  "📏 Mined Rule Eval (20:15) 
+      đc  "🔵 MB Rule Re-rank (20:30) 
+✓ K3 combo từ mốc cài: 3 lượt — 05/12 05:15:41 MN @12-05 → 1 dòng TẮT · 05/12 16:40:57 MT @12-05 → 1 dòng TẮT · 05/12 17:33:01 MB @12-05 → 1 dòng TẮT · mốc ngày kiểm đã qua: MN 05:15 ✓ 1 lượt, MT 16:38 ✓ 1 lượt, MB 17:30 ✓ 1 lượt
+✓ K4 G4 crontab thật DAT (K5 QD-095 (A) bộ canh dừng — còn chạy (kể cả trong .sh): không còn dòng nào) · weekly_guard.log giờ sửa 04/12 07:00:01
+✓ K5 _v10647 máy chủ: 14 phép · không OK không · mined_rules ['OK', 'đóng băng (QD-095 A · job luật dừng 04/12) — mới nhất 2026-11-30; không chấm tuổi']
+✓ K6 bảng luật so mốc 21:59:23 04/12: 25 bảng · đổi 0
+✓ Traceback từ mốc cài: 0
+
+KQ_SONG_FU520=DAT · đủ mốc
