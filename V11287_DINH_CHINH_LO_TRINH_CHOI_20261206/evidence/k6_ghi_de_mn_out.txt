@@ -1,0 +1,122 @@
+K6 — phản biện lộ trình FINAL · CHỈ ĐỌC máy chủ + DB (mode=ro, query_only) · giờ máy chủ lúc đo 2026-12-06 00:22:46 (VN)
+
+[0] Mã đang phục vụ = mã đọc ở máy dev (RM-13) — sha256 bỏ CR, 16 ký tự
+    dịch vụ lottery khởi động: Sat 2026-12-05 21:41:55 +07
+    web/backend/main.py                                        máy chủ 849ae5250dea308a · máy dev 849ae5250dea308a · KHỚP · sửa lần cuối 2026-12-05 21:41:53
+    web/backend/_v10640_official_perslice_override.py          máy chủ 390de693c3e7fd77 · máy dev 390de693c3e7fd77 · KHỚP · sửa lần cuối 2026-08-01 09:49:35
+    web/backend/_materialize_experimental_preview_shadow.py    máy chủ c66a036f7328103c · máy dev c66a036f7328103c · KHỚP · sửa lần cuối 2026-09-01 10:06:39
+    web/backend/combo_super.py                                 máy chủ b1145f6a9bd05f7c · máy dev b1145f6a9bd05f7c · KHỚP · sửa lần cuối 2026-12-05 21:41:51
+    web/backend/scheduler.py                                   máy chủ 9dbf20941b62bb94 · máy dev 9dbf20941b62bb94 · KHỚP · sửa lần cuối 2026-12-04 21:44:22
+    web/backend/database.py                                    máy chủ 2279b9a538d4c51f · máy dev 2279b9a538d4c51f · KHỚP · sửa lần cuối 2026-12-02 11:07:09
+    web/frontend/du-doan.html                                  máy chủ 9d7e8c7d91db8521 · máy dev 9d7e8c7d91db8521 · KHỚP · sửa lần cuối 2026-12-03 18:46:34
+    web/frontend/settings.js                                   máy chủ 610552bfd1172c62 · máy dev 610552bfd1172c62 · KHỚP · sửa lần cuối 2026-12-05 21:41:53
+    ⇒ mọi tệp KHỚP
+
+[1] Cột thật final_bundles (PRAGMA table_info): id, date, region, bach_thu, lo2, lo3, xien2, xien3, policy_version_ref, source_predictions_json, generation_method, consensus_level, model_count, top_score, is_fallback, status, notes, created_at, updated_at, bach_thu_status, lo2_status, lo3_status, xien2_status, xien3_status, verified_at, bundle_version
+    Mẫu MN 2026-12-05: bach_thu 69 · generation_method weighted_voting_wr · created_at 2026-12-05 05:15:41 · updated_at 2026-12-05 16:39:40
+      ranked_numbers[0] {'number': '69', 'score': 0.3097, 'so_voters': 5} · số mục ranked_numbers 10
+      top1_reason «selected 69 because score=0.3097, voters=5, lane_votes={'auto_daily': 5}» · main_selection_reason «max_ranked_score_after_gate_and_lane_weight»
+      khóa source_predictions_json: bt_gate_threshold, diagnostic_empty_models, dominant_rule_group, dropped_main_candidate_reason, gate_diagnostics, gate_threshold_xien3, hard_timeout_models, incomplete_bundle, lane_fusion_policy, lo3_method, main_number_anti_trap, main_number_anti_trap_warning, main_selection_reason, model_bt, model_exclusion_reasons, model_wr, near_miss_anti_trap, output_eligible_row_count, partial_survival_reason, pp1_convergence_dampener, pp5_family_diversity_bonus, publish_readiness_semantic, quality_filtered_model_count, quality_filtered_models, ranked_numbers, score_breakdown, scoreable_model_count, selected_source_prizes, shadow_controls, source_prizes_reason, source_prizes_status, top1_reason, top2_reason, total_models, week_phase_score, week_slot, wr_gate_filtered, wr_gate_threshold
+
+[2] K6b — MN 2026-11-05 → 2026-12-05: 31 bundle · bạch thủ ≠ ranked_numbers[0]: 3/31 — ngày: 2026-11-07, 2026-11-11, 2026-11-14
+    ngày ghi đè cuối trong cửa sổ: 2026-11-14 · từ ngày sau đó tới 2026-12-05: 21 bundle, 0 ghi đè
+    bundle có khóa override_layer trong source_predictions_json: 0/93
+    generation_method (MN): {"weighted_voting_wr": 31}
+
+    Chi tiết NGÀY CÓ GHI ĐÈ (bản ghi FINAL nói gì):
+    · 2026-11-07: ranked[0] 65 (điểm 0.2582, 2 phiếu) → công bố 52 (hạng 2, điểm 0.2564, 4 phiếu) · cột top_score 0.2564 · kết quả BT WIN
+        top1_reason nói «selected 65» · main_selection_reason «max_ranked_score_after_gate_and_lane_weight» · generation_method «weighted_voting_wr»
+        dropped_main_candidate_reason ['52', '24', '13'] (có số công bố: True) · near_miss_anti_trap ['52', '24', '13'] (có số công bố: True)
+        lo2 ["52", "65"] · xien2 ["65", "52"] · xien3 ["65", "52", "24"] · consensus strong · bundle_version 2 · tạo 2026-11-07 05:17:59 · sửa 2026-11-07 16:48:45
+    · 2026-11-11: ranked[0] 92 (điểm 0.1622, 2 phiếu) → công bố 04 (hạng 4, điểm 0.1156, 3 phiếu) · cột top_score 0.1156 · kết quả BT LOSE
+        top1_reason nói «selected 92» · main_selection_reason «max_ranked_score_after_gate_and_lane_weight» · generation_method «weighted_voting_wr»
+        dropped_main_candidate_reason ['90', '23', '04'] (có số công bố: True) · near_miss_anti_trap ['90', '23', '04'] (có số công bố: True)
+        lo2 ["04", "92"] · xien2 ["92", "90"] · xien3 ["92", "90", "23"] · consensus moderate · bundle_version 2 · tạo 2026-11-11 05:17:28 · sửa 2026-11-11 16:35:36
+    · 2026-11-14: ranked[0] 85 (điểm 0.2645, 4 phiếu) → công bố 19 (hạng 2, điểm 0.2082, 5 phiếu) · cột top_score 0.2082 · kết quả BT WIN
+        top1_reason nói «selected 85» · main_selection_reason «max_ranked_score_after_gate_and_lane_weight» · generation_method «weighted_voting_wr»
+        dropped_main_candidate_reason ['19', '41', '34'] (có số công bố: True) · near_miss_anti_trap ['19', '41', '34'] (có số công bố: True)
+        lo2 ["19", "85"] · xien2 ["85", "19"] · xien3 ["85", "19", "41"] · consensus strong · bundle_version 2 · tạo 2026-11-14 05:15:39 · sửa 2026-11-14 16:38:44
+
+    Ngày KHÔNG ghi đè: top1_reason nói đúng số công bố? 28/28
+
+    Bảng từng ngày MN (ranked[0] → công bố · phát lại xấp xỉ specialist: số specialist · ứng viên có phiếu specialist · pick · basis):
+      2026-11-05  39 → 39          phát lại: 22 spec · 10 ứng viên · pick 39 · specialist_votes=3;rank=1  (khớp số công bố)
+      2026-11-06  53 → 53          phát lại: 22 spec · 10 ứng viên · pick 53 · specialist_votes=2;rank=1  (khớp số công bố)
+      2026-11-07  65 → 52  GHI ĐÈ  phát lại: 14 spec · 10 ứng viên · pick 52 · specialist_votes=4;rank=2  (khớp số công bố)
+      2026-11-08  88 → 88          phát lại: 21 spec · 9 ứng viên · pick 88 · specialist_votes=3;rank=1  (khớp số công bố)
+      2026-11-09  64 → 64          phát lại: 11 spec · 8 ứng viên · pick 64 · specialist_votes=2;rank=1  (khớp số công bố)
+      2026-11-10  72 → 72          phát lại: 11 spec · 8 ứng viên · pick 72 · specialist_votes=6;rank=1  (khớp số công bố)
+      2026-11-11  92 → 04  GHI ĐÈ  phát lại: 11 spec · 9 ứng viên · pick 04 · specialist_votes=3;rank=4  (khớp số công bố)
+      2026-11-12  26 → 26          phát lại: 11 spec · 8 ứng viên · pick 26 · specialist_votes=3;rank=1  (khớp số công bố)
+      2026-11-13  18 → 18          phát lại: 12 spec · 10 ứng viên · pick 18 · specialist_votes=5;rank=1  (khớp số công bố)
+      2026-11-14  85 → 19  GHI ĐÈ  phát lại: 12 spec · 10 ứng viên · pick 19 · specialist_votes=5;rank=2  (khớp số công bố)
+      2026-11-15  49 → 49          phát lại: 12 spec · 10 ứng viên · pick 49 · specialist_votes=4;rank=1  (khớp số công bố)
+      2026-11-16  87 → 87          phát lại: 12 spec · 10 ứng viên · pick 87 · specialist_votes=4;rank=1  (khớp số công bố)
+      2026-11-17  14 → 14          phát lại: 12 spec · 9 ứng viên · pick 14 · specialist_votes=5;rank=1  (khớp số công bố)
+      2026-11-18  16 → 16          phát lại: 12 spec · 10 ứng viên · pick 16 · specialist_votes=5;rank=1  (khớp số công bố)
+      2026-11-19  64 → 64          phát lại: 12 spec · 10 ứng viên · pick 64 · specialist_votes=4;rank=1  (khớp số công bố)
+      2026-11-20  16 → 16          phát lại: 12 spec · 10 ứng viên · pick 16 · specialist_votes=6;rank=1  (khớp số công bố)
+      2026-11-21  16 → 16          phát lại: 12 spec · 10 ứng viên · pick 16 · specialist_votes=3;rank=1  (khớp số công bố)
+      2026-11-22  71 → 71          phát lại: 12 spec · 7 ứng viên · pick 71 · specialist_votes=7;rank=1  (khớp số công bố)
+      2026-11-23  71 → 71          phát lại: 12 spec · 10 ứng viên · pick 71 · specialist_votes=4;rank=1  (khớp số công bố)
+      2026-11-24  18 → 18          phát lại: 12 spec · 10 ứng viên · pick 18 · specialist_votes=5;rank=1  (khớp số công bố)
+      2026-11-25  12 → 12          phát lại: 12 spec · 9 ứng viên · pick 12 · specialist_votes=4;rank=1  (khớp số công bố)
+      2026-11-26  92 → 92          phát lại: 12 spec · 10 ứng viên · pick 92 · specialist_votes=4;rank=1  (khớp số công bố)
+      2026-11-27  17 → 17          phát lại: 12 spec · 10 ứng viên · pick 17 · specialist_votes=6;rank=1  (khớp số công bố)
+      2026-11-28  79 → 79          phát lại: 12 spec · 10 ứng viên · pick 79 · specialist_votes=3;rank=1  (khớp số công bố)
+      2026-11-29  47 → 47          phát lại: 12 spec · 10 ứng viên · pick 47 · specialist_votes=6;rank=1  (khớp số công bố)
+      2026-11-30  83 → 83          phát lại: 12 spec · 10 ứng viên · pick 83 · specialist_votes=3;rank=1  (khớp số công bố)
+      2026-12-01  46 → 46          phát lại: 12 spec · 10 ứng viên · pick 46 · specialist_votes=5;rank=1  (khớp số công bố)
+      2026-12-02  94 → 94          phát lại: 12 spec · 10 ứng viên · pick 94 · specialist_votes=4;rank=1  (khớp số công bố)
+      2026-12-03  07 → 07          phát lại: 12 spec · 8 ứng viên · pick 07 · specialist_votes=6;rank=1  (khớp số công bố)
+      2026-12-04  73 → 73          phát lại: 12 spec · 8 ứng viên · pick 73 · specialist_votes=4;rank=1  (khớp số công bố)
+      2026-12-05  69 → 69          phát lại: 12 spec · 10 ứng viên · pick 69 · specialist_votes=5;rank=1  (khớp số công bố)
+      (phát lại xấp xỉ: model_daily_eval hiện tại, chỉ top-10 đã lưu — mã thật xét tới hạng 12 (_candidate_rows ranked[:12]))
+
+    MT cùng cửa sổ: bạch thủ ≠ ranked_numbers[0]: 0/31
+    MB cùng cửa sổ: bạch thủ ≠ ranked_numbers[0]: 0/31
+    Cấu hình V10640 đọc từ mô-đun máy chủ: {"MN": {"enabled": true, "chooser": "specialist"}, "MT": {"enabled": false, "chooser": "nt_consensus"}, "MB": {"enabled": false, "chooser": "prior_region"}}
+
+    Theo tháng (bundle · bạch thủ ≠ ranked[0]):
+      2026-08 MB: 31 · 0
+      2026-08 MN: 31 · 9
+      2026-08 MT: 31 · 0
+      2026-09 MB: 30 · 0
+      2026-09 MN: 30 · 4
+      2026-09 MT: 30 · 0
+      2026-10 MB: 31 · 0
+      2026-10 MN: 31 · 3
+      2026-10 MT: 31 · 0
+      2026-11 MB: 30 · 0
+      2026-11 MN: 30 · 3
+      2026-11 MT: 30 · 0
+      2026-12 MB: 5 · 0
+      2026-12 MN: 5 · 0
+      2026-12 MT: 5 · 0
+    Ngày MN có ghi đè từ 01/08: 2026-08-06, 2026-08-07, 2026-08-09, 2026-08-14, 2026-08-16, 2026-08-17, 2026-08-19, 2026-08-23, 2026-08-24, 2026-09-02, 2026-09-06, 2026-09-09, 2026-09-12, 2026-10-10, 2026-10-17, 2026-10-26, 2026-11-07, 2026-11-11, 2026-11-14
+
+    Nhật ký dịch vụ — dòng «V10640-OVERRIDE» từ 04/11 (nhật ký còn giữ từ 2026-11-29T13:00:00+0700):
+      (không có dòng nào)
+
+[3] K6c — giờ lịch thật (app_settings 'system'): {"ai_predict_mb_time": "17:42", "ai_predict_mn_time": "05:15", "ai_predict_mt_time": "16:42", "auto_scheduler": "1", "free_predict_time": "05:00", "schedule_mb": "18:30", "schedule_mn": "16:30", "schedule_mt": "17:30"}
+    Dòng combo-super 01–06/12 (id · ngày · miền · created_at · run_source · trang_thai_luat) — mốc cài QD-096: 2026-12-05 21:41:55
+      37560  2026-12-01  MB  2026-12-01T17:34:02.444066+07:00  ai_chain  không có trường
+      37516  2026-12-01  MN  2026-12-01T05:17:18.278632+07:00  auto_daily  không có trường
+      37538  2026-12-01  MT  2026-12-01T16:42:08.065904+07:00  ai_chain  không có trường
+      37645  2026-12-02  MB  2026-12-02T17:32:07.602707+07:00  ai_chain  không có trường
+      37603  2026-12-02  MN  2026-12-02T05:16:22.268960+07:00  auto_daily  không có trường
+      37624  2026-12-02  MT  2026-12-02T16:35:40.456264+07:00  ai_chain  không có trường
+      37730  2026-12-03  MB  2026-12-03T17:30:59.380115+07:00  ai_chain  không có trường
+      37688  2026-12-03  MN  2026-12-03T05:15:58.340280+07:00  auto_daily  không có trường
+      37709  2026-12-03  MT  2026-12-03T16:36:41.805290+07:00  ai_chain  không có trường
+      37815  2026-12-04  MB  2026-12-04T17:31:43.623733+07:00  ai_chain  không có trường
+      37773  2026-12-04  MN  2026-12-04T05:15:39.736114+07:00  auto_daily  không có trường
+      37794  2026-12-04  MT  2026-12-04T16:39:27.880447+07:00  ai_chain  không có trường
+      37900  2026-12-05  MB  2026-12-05T17:33:01.461401+07:00  ai_chain  không có trường
+      37858  2026-12-05  MN  2026-12-05T05:15:41.498219+07:00  auto_daily  không có trường
+      37879  2026-12-05  MT  2026-12-05T16:40:58.227056+07:00  ai_chain  không có trường
+    Dòng predictions tạo SAU mốc cài (miền · model · run_source · số dòng · tạo sớm nhất · muộn nhất):
+      (chưa có dòng nào)
+    ⇒ miền đã có trường trang_thai_luat trong DB lúc đo: chưa miền nào
+
+KQ_K6={"mn_bundle": 31, "mn_ghi_de": 3, "ngay": ["2026-11-07", "2026-11-11", "2026-11-14"], "mt_mb_ghi_de": 0, "sha_khop": true, "mien_co_trang_thai_luat": []}

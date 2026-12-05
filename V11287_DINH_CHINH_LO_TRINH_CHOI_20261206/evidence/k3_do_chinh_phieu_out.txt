@@ -1,0 +1,260 @@
+K3 — CÁC LỚP CHỈNH PHIẾU NGOÀI COMBO: PHÉP ĐO TRÊN DB MÁY CHỦ (chỉ đọc)
+giờ đo (đồng hồ máy chủ): 2026-12-06T00:27:13+07:00 · múi giờ tiến trình máy chủ: +07 +0700
+nguồn: DB production đọc thẳng (mode=ro + query_only) — KHÔNG dùng bản local; không chấm trúng/trượt (QD-085 G1).
+
+== 0. MÃ ĐANG CHẠY = MÃ ĐANG ĐỌC? (sha256 bỏ CR, máy chủ vs kho làm việc) ==
+  strength_calibrator.py   KHỚP  máy chủ 44226fe9cc29 · kho 44226fe9cc29
+  post_filter.py           KHỚP  máy chủ aa5483b50e68 · kho aa5483b50e68
+  prediction_guard.py      KHỚP  máy chủ 7314b4416675 · kho 7314b4416675
+  scheduler.py             KHỚP  máy chủ 9dbf20941b62 · kho 9dbf20941b62
+  main.py                  KHỚP  máy chủ 849ae5250dea · kho 849ae5250dea
+  database.py              KHỚP  máy chủ 2279b9a538d4 · kho 2279b9a538d4
+  combo_super.py           KHỚP  máy chủ b1145f6a9bd0 · kho b1145f6a9bd0
+
+== 1. SCHEMA + CÁCH ĐÁNH DẤU CHÍNH THỨC / SHADOW ==
+  predictions: id:INTEGER, date:TEXT, target_region:TEXT, source_regions:TEXT, ai_model:TEXT, main_numbers:TEXT, analysis_text:TEXT, phase_type:TEXT, cluster:TEXT, pivot:TEXT, strength:REAL, verdict:TEXT, verdict_reason:TEXT, status:TEXT, hit_numbers:TEXT, hit_level:TEXT, hit_details:TEXT, created_at:TEXT, verified_at:TEXT, pick_count:INTEGER, hit_count:INTEGER, reasoning_json:TEXT, pre_result_numbers:TEXT, pre_result_strength:REAL, pre_result_status:TEXT, pre_result_hit_count:INTEGER, repredict_verdict:TEXT, run_source:TEXT, convergence_flag:TEXT, prediction_before:TEXT, verified_station_count:INTEGER, policy_version_ref:TEXT, week_slot:INTEGER, context_integrity:TEXT, run_id:TEXT, late:INTEGER, reasoning_tokens:INTEGER
+  final_bundles: id:INTEGER, date:TEXT, region:TEXT, bach_thu:TEXT, lo2:TEXT, lo3:TEXT, xien2:TEXT, xien3:TEXT, policy_version_ref:TEXT, source_predictions_json:TEXT, generation_method:TEXT, consensus_level:TEXT, model_count:INTEGER, top_score:REAL, is_fallback:INTEGER, status:TEXT, notes:TEXT, created_at:TEXT, updated_at:TEXT, bach_thu_status:TEXT, lo2_status:TEXT, lo3_status:TEXT, xien2_status:TEXT, xien3_status:TEXT, verified_at:TEXT, bundle_version:INTEGER
+  scheduler_logs: id:INTEGER, log_time:TEXT, log_level:TEXT, message:TEXT, job_name:TEXT, region:TEXT, date_str:TEXT
+  chỉ mục predictions: UNIQUE(date, target_region, ai_model)
+  ⇒ mỗi (date, target_region, ai_model) chỉ MỘT dòng; lượt sau INSERT OR REPLACE ghi đè lượt trước (database.save_prediction).
+  Không có cột shadow riêng: lane đọc từ run_source (database._lane_cua_run_source — chứa shadow/du_doan_test/test/sandbox ⇒ TEST,
+  còn lại ⇒ OFFICIAL); bundle đọc surface='official' = run_source != 'shadow_auto_eval' (database.get_prediction_history).
+  Dòng AI chính thức ghi tại scheduler._process_ai_model_result: analysis_text = json.dumps(câu trả lời GỐC của model);
+  cột strength/verdict = SAU calibrate_strength → post_filter → prediction_guard (→ save_prediction chặn trần MB 6,0).
+  Phân bố run_source × late (10 phiếu, 2026-11-20…2026-12-05):
+    run_source='ai_chain'         late=0 lane=OFFICIAL  118 dòng
+    run_source='auto_daily'       late=0 lane=OFFICIAL  250 dòng
+    run_source='rerun_post_mt'    late=0 lane=OFFICIAL  96 dòng
+  Theo model × miền (run_source: số dòng):
+    claude-opus-4-6    MN auto_daily:10 | MT ai_chain:11 | MB ai_chain:11
+    gemini-2.5-flash   MN auto_daily:16 | MT ai_chain:16 | MB ai_chain:16
+    gpt-oss-120b       MN auto_daily:16 | MT ai_chain:16 | MB ai_chain:16
+    meta-learning      MN auto_daily:16 | MT auto_daily:16 | MB rerun_post_mt:16
+    lstm               MN auto_daily:16 | MT auto_daily:16 | MB rerun_post_mt:16
+    xgboost            MN auto_daily:16 | MT auto_daily:16 | MB rerun_post_mt:16
+    random-forest      MN auto_daily:16 | MT auto_daily:16 | MB rerun_post_mt:16
+    smart-ensemble     MN auto_daily:16 | MT auto_daily:16 | MB rerun_post_mt:16
+    smart-ml           MN auto_daily:16 | MT auto_daily:16 | MB rerun_post_mt:16
+    combo-super        MN auto_daily:16 | MT ai_chain:16 | MB ai_chain:16
+  Ngưỡng Fix7 trong DB (app_settings, nhóm rules): rule_min_strength_for_chot=5 · rule_min_strength_for_chot_MB=6 · rule_min_strength_for_chot_MN=5 · rule_min_strength_for_chot_MT=5
+  Fix5 (coverage backtest, nhóm weights backtest_*): KHÔNG có khoá nào ⇒ get_region_backtest_coverage trả None ⇒ Fix5 không bao giờ chạy
+
+  lọc lane OFFICIAL: giữ 464 / 464 dòng (bỏ 0)
+== K3a. 36 PHIẾU AI CHÍNH THỨC 02–05/12: GỐC (analysis_text) vs ĐÃ LƯU ==
+ĐỊNH NGHĨA: dòng predictions date 2026-12-02…05, ai_model ∈ {claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b}, lane OFFICIAL.
+  gốc = json.loads(analysis_text): strength.score (mặc định 0, ép float) · verdict.decision (đúng như scheduler.py đọc).
+  «khác strength» = |gốc − cột strength| > 0,05 (điểm ghi 1 chữ số thập phân; 0,05 chỉ để bỏ sai số float).
+  «khác verdict» = chuỗi verdict.decision ≠ cột verdict.
+  Dấu vết lớp (cột phải): log scheduler_logs của CHÍNH lượt đó (giờ UTC +7) — '📐 Strength calibrated a → b' (chỉ in khi |Δ| > 0,5),
+  '📉 CONV Guard' (−1,5), dòng '✅ … (strength=X, verdict=Y)' = giá trị TRƯỚC khi save_prediction chặn trần MB 6,0;
+  pf = X − b − CONV (Δ post_filter nóng/lạnh) khi có dòng calibrated; KHÔNG có dòng đó thì pf* = X − b(P2) − CONV với b(P2) = hệ số
+  tái dựng ở phụ lục P2 (P2 khớp log 100% ở các dòng CÓ log) — ghi dấu * để phân biệt suy với đọc thẳng. Dấu guard đọc từ verdict_reason.
+
+ngày  miền model             run_source    gốc → lưu  verdict gốc  → verdict lưu  dấu guard / dấu vết log
+12-02 MB   claude-opus-4-6   ai_chain        5 → 6    DE_XUAT      → DE_XUAT      cal 5→6.5 · pf -0.2 · log 6.3/DE_XUAT · TRẦN MB→6
+12-02 MB   gemini-2.5-flash  ai_chain        5 → 6    CHOT_HA      → CHOT_HA      cal 5→6.5 · pf +0.3 · log 6.8/CHOT_HA · TRẦN MB→6
+12-02 MB   gpt-oss-120b      ai_chain        6 → 6    CHOT_HA      → CHOT_HA      cal 6→7.8 · pf +0.0 · log 7.8/CHOT_HA · TRẦN MB→6
+12-02 MN   claude-opus-4-6   auto_daily    5.5 → 4.1  CHOT_HA      → SKIP         Fix7(str=4.1<5.0) · cal 5.5→4.1 · pf +0.0 · log 4.1/SKIP
+12-02 MN   gemini-2.5-flash  auto_daily      7 → 7.6  CHOT_HA      → CHOT_HA      cal |Δ|≤0,5 (không in; P2 hệ số 1) · pf* +0.6 · log 7.6/CHOT_HA
+12-02 MN   gpt-oss-120b      auto_daily      7 → 7.6  CHOT_HA      → CHOT_HA      cal |Δ|≤0,5 (không in; P2 hệ số 1) · pf* +0.6 · log 7.6/CHOT_HA
+12-02 MT   claude-opus-4-6   ai_chain      6.3 → 4.4  CHOT_HA      → SKIP         Fix7(str=4.4<5.0) · cal 6.3→4.7 · pf -0.3 · log 4.4/SKIP
+12-02 MT   gemini-2.5-flash  ai_chain      6.8 → 8.9  CHOT_HA      → CHOT_HA      cal 6.8→8.8 · pf +0.1 · log 8.9/CHOT_HA
+12-02 MT   gpt-oss-120b      ai_chain      7.1 → 5.3  CHOT_HA      → CHOT_HA      cal 7.1→5 · pf +0.3 · log 5.3/CHOT_HA
+12-03 MB   claude-opus-4-6   ai_chain        5 → 6    CHOT_HA      → SKIP         Fix1(WR=38%<40%) · cal 5→6.5 · pf +0.0 · log 6.5/SKIP · TRẦN MB→6
+12-03 MB   gemini-2.5-flash  ai_chain      5.2 → 6    CHOT_HA      → CHOT_HA      cal 5.2→6.8 · pf +0.2 · log 7/CHOT_HA · TRẦN MB→6
+12-03 MB   gpt-oss-120b      ai_chain        6 → 6    CHOT_HA      → CHOT_HA      cal 6→7.8 · pf -0.3 · log 7.5/CHOT_HA · TRẦN MB→6
+12-03 MN   claude-opus-4-6   auto_daily    7.5 → 5.6  CHOT_HA      → CHOT_HA      cal 7.5→5.6 · pf +0.0 · log 5.6/CHOT_HA
+12-03 MN   gemini-2.5-flash  auto_daily    7.5 → 6.9  CHOT_HA      → CHOT_HA      cal |Δ|≤0,5 (không in; P2 hệ số 1) · pf* -0.6 · log 6.9/CHOT_HA
+12-03 MN   gpt-oss-120b      auto_daily      9 → 8.7  CHOT_HA      → CHOT_HA      cal |Δ|≤0,5 (không in; P2 hệ số 1) · pf* -0.3 · log 8.7/CHOT_HA
+12-03 MT   claude-opus-4-6   ai_chain      6.5 → 5    CHOT_HA      → CHOT_HA      cal 6.5→4.9 · pf +0.1 · log 5/CHOT_HA
+12-03 MT   gemini-2.5-flash  ai_chain      7.9 → 9.8  CHOT_HA      → CHOT_HA      cal 7.9→10 · pf -0.2 · log 9.8/CHOT_HA
+12-03 MT   gpt-oss-120b      ai_chain        8 → 5.4  CHOT_HA      → CHOT_HA      cal 8→5.6 · pf -0.2 · log 5.4/CHOT_HA
+12-04 MB   claude-opus-4-6   ai_chain        5 → 6    CHOT_1_SO    → CHOT_1_SO    cal 5→6.5 · pf +0.0 · log 6.5/CHOT_1_SO · TRẦN MB→6
+12-04 MB   gemini-2.5-flash  ai_chain        5 → 6    CHOT_HA      → CHOT_HA      cal 5→6.5 · pf +0.0 · log 6.5/CHOT_HA · TRẦN MB→6
+12-04 MB   gpt-oss-120b      ai_chain        6 → 6    CHOT_HA      → CHOT_HA      cal 6→7.8 · pf +0.0 · log 7.8/CHOT_HA · TRẦN MB→6
+12-04 MN   claude-opus-4-6   auto_daily    5.5 → 4.2  CHOT_1_SO    → CHOT_1_SO    cal 5.5→4.1 · pf +0.1 · log 4.2/CHOT_1_SO
+12-04 MN   gemini-2.5-flash  auto_daily    6.5 → 6.7  CHOT_HA      → CHOT_HA      cal |Δ|≤0,5 (không in; P2 hệ số 1) · pf* +0.2 · log 6.7/CHOT_HA
+12-04 MN   gpt-oss-120b      auto_daily      5 → 5.1  CHOT_HA      → CHOT_HA      cal |Δ|≤0,5 (không in; P2 hệ số 1) · pf* +0.1 · log 5.1/CHOT_HA
+12-04 MT   claude-opus-4-6   ai_chain      5.5 → 3.8  CHOT_1_SO    → CHOT_1_SO    cal 5.5→4.1 · pf -0.3 · log 3.8/CHOT_1_SO
+12-04 MT   gemini-2.5-flash  ai_chain      6.5 → 6.6  CHOT_HA      → CHOT_HA      cal |Δ|≤0,5 (không in; P2 hệ số 1) · pf* +0.1 · log 6.6/CHOT_HA
+12-04 MT   gpt-oss-120b      ai_chain        5 → 3.8  CHOT_HA      → SKIP         Fix7(str=3.8<5.0) · cal 5→3.5 · pf +0.3 · log 3.8/SKIP
+12-05 MB   claude-opus-4-6   ai_chain        6 → 6    CHOT_HA      → SKIP         Fix1(WR=30%<40%) · cal 6→7.8 · pf +0.1 · log 7.9/SKIP · TRẦN MB→6
+12-05 MB   gemini-2.5-flash  ai_chain        6 → 6    CHOT_HA      → CHOT_HA      cal 6→7.8 · pf +0.1 · log 7.9/CHOT_HA · TRẦN MB→6
+12-05 MB   gpt-oss-120b      ai_chain        6 → 6    CHOT_HA      → CHOT_HA      cal 6→7.8 · pf +0.1 · log 7.9/CHOT_HA · TRẦN MB→6
+12-05 MN   claude-opus-4-6   auto_daily    5.5 → 4.4  CHOT_1_SO    → CHOT_1_SO    cal 5.5→4.1 · pf +0.3 · log 4.4/CHOT_1_SO
+12-05 MN   gemini-2.5-flash  auto_daily    6.5 → 6.8  CHOT_HA      → CHOT_HA      cal |Δ|≤0,5 (không in; P2 hệ số 1) · pf* +0.3 · log 6.8/CHOT_HA
+12-05 MN   gpt-oss-120b      auto_daily      8 → 7.7  CHOT_HA      → SKIP         Fix1(WR=36%<40%) · cal |Δ|≤0,5 (không in; P2 hệ số 1) · pf* -0.3 · log 7.7/SKIP
+12-05 MT   claude-opus-4-6   ai_chain        8 → 6.1  CHOT_HA      → CHOT_HA      cal 8→6 · pf +0.1 · log 6.1/CHOT_HA
+12-05 MT   gemini-2.5-flash  ai_chain      6.5 → 6.6  CHOT_HA      → SKIP         Fix1(WR=36%<40%) · cal |Δ|≤0,5 (không in; P2 hệ số 1) · pf* +0.1 · log 6.6/SKIP
+12-05 MT   gpt-oss-120b      ai_chain        7 → 5.1  CHOT_HA      → SKIP         Fix1(WR=36%<40%) · cal 7→4.9 · pf +0.2 · log 5.1/SKIP
+
+TỔNG HỢP K3a (theo miền):
+  miền    chỉ strength  chỉ verdict   cả hai  không khác   = khác   tổng    |Δstr|>0,5
+  MN                10            0        2           0       12     12             7
+  MT                 8            0        4           0       12     12            10
+  MB                 5            1        1           5        7     12             6
+  TONG              23            1        7           5       31     36            23
+  Số dòng bị TỪNG lớp chạm — chỉ đọc thẳng (log + dấu guard; một dòng có thể nhiều lớp): calibrate 26 · guard_verdict 8 · post_filter 19 · tran_MB_6 12
+  Số dòng bị TỪNG lớp chạm — kể cả pf*/calibrate suy từ P2 ở dòng không có log calibrated: calibrate 26 · guard_verdict 8 · post_filter 29 · tran_MB_6 12
+  Dòng KHÔNG có dấu vết lớp nào: đọc thẳng 8 · kể cả suy P2 0
+  Δ post_filter CÒN LẠI trong cột strength (MB bị trần 6,0 xoá hết Δ nên không tính): MN 10 · MT 12 · MB 0 · tổng 22
+
+== K3b. KẾT LUẬN GỐC CHOT_HA/CHOT → ĐÃ LƯU SKIP (3 AI, 02–05/12) ==
+ĐỊNH NGHĨA: trong 36 dòng K3a, verdict.decision gốc ∈ {CHOT_HA, CHOT} và cột verdict = SKIP. Lý do đọc từ verdict_reason (prediction_guard
+  ghi đè lý do): '[GUARD-SKIP] … WR=x% < 40%' = Fix1 (WR 14 ngày tính hit_count>0) · '[AUTO-SKIP] Strength=x < y' = Fix7 · '[AUTO-SKIP] Coverage' = Fix5.
+  12-02 MN claude-opus-4-6    CHOT_HA→SKIP  Fix7(str=4.1<5.0)
+  12-02 MT claude-opus-4-6    CHOT_HA→SKIP  Fix7(str=4.4<5.0)
+  12-03 MB claude-opus-4-6    CHOT_HA→SKIP  Fix1(WR=38%<40%)
+  12-04 MT gpt-oss-120b       CHOT_HA→SKIP  Fix7(str=3.8<5.0)
+  12-05 MB claude-opus-4-6    CHOT_HA→SKIP  Fix1(WR=30%<40%)
+  12-05 MN gpt-oss-120b       CHOT_HA→SKIP  Fix1(WR=36%<40%)
+  12-05 MT gemini-2.5-flash   CHOT_HA→SKIP  Fix1(WR=36%<40%)
+  12-05 MT gpt-oss-120b       CHOT_HA→SKIP  Fix1(WR=36%<40%)
+  ⇒ CHOT_HA→SKIP do Fix1: 5 · CHOT_HA→SKIP do Fix7: 3 · tổng 8
+  Đổi verdict khác (không phải CHOT_HA/CHOT→SKIP): 0
+  Phân bố verdict GỐC của 36 phiếu: CHOT_HA 31 · CHOT_1_SO 4 · DE_XUAT 1  (guard chỉ xét CHOT_HA/CHOT; CHOT_1_SO/DE_XUAT đi thẳng, bundle tính hệ số 1,0)
+
+== K3c. COMBO-SUPER 20/11–05/12: PHÂN BỐ VERDICT ĐÃ LƯU ==
+ĐỊNH NGHĨA: dòng predictions ai_model='combo-super', date 2026-11-20…12-05, lane OFFICIAL (mỗi (ngày, miền) đúng 1 dòng do UNIQUE).
+  combo-super được prediction_guard cho qua (COMBO_MODELS) ⇒ verdict lưu = verdict combo tự chấm (combo_super.py khối «Verdict»).
+  số dòng: 48 · số ngày có dòng: 16 (2026-11-20 … 2026-12-05)
+  MN    SKIP 16
+  MT    SKIP 16
+  MB    SKIP 16
+  TONG  SKIP 48
+  số model đồng thuận (đọc từ verdict_reason): 1/1: 5 · 1/2: 11 · 1/3: 10 · 2/2: 4 · 2/3: 17 · 3/3: 1
+  ngưỡng cần để CHOT_HA (đọc từ verdict_reason): ≥3 phiếu + ≥5.5 strength: 29 · ≥2 phiếu + ≥5.5 strength: 12 · ≥2 phiếu + ≥6.0 strength: 7
+  hệ số verdict của phiếu combo trong final_bundles 2026-11-20…2026-12-05 (48 bundle): 0.7: 39 · 0.4: 8 · không thấy trong components: 1 | theo miền: MN 0.7:15; MT 0.7:16; MB 0.4:8, 0.7:8
+
+== K3d. SMART-ENSEMBLE / SMART-ML BỊ FIX7 HẠ ==
+ĐỊNH NGHĨA (chính): dòng predictions còn lưu, lane OFFICIAL, verdict_reason chứa '[AUTO-SKIP] Strength=' (Fix7) hoặc '[GUARD-SKIP]' (Fix1).
+  Lưu ý: UNIQUE(date, region, model) ⇒ dòng MT/MB bị ghi đè qua các lượt (auto_daily → rerun_post_mn → rerun_post_mt); đây là bản CUỐI —
+  bản mà bundle đọc nếu bundle chạy sau lượt cuối. Phép phụ đếm SỰ KIỆN trong scheduler_logs (mọi lượt, kể cả lượt đã bị ghi đè).
+  02–05/12    smart-ensemble  dòng  12 · Fix7 2 (12-02 MB rerun_post_mt str=5.7, 12-03 MB rerun_post_mt str=5.6) · Fix1 0 · verdict lưu: SKIP 8 CHOT_HA 4
+  02–05/12    smart-ml        dòng  12 · Fix7 0  · Fix1 0 · verdict lưu: CHOT 8 CHOT_HA 4
+  20/11–05/12 smart-ensemble  dòng  48 · Fix7 3 (11-30 MB rerun_post_mt str=5.7, 12-02 MB rerun_post_mt str=5.7, 12-03 MB rerun_post_mt str=5.6) · Fix1 1 · verdict lưu: SKIP 35 CHOT_HA 12 CHOT 1
+  20/11–05/12 smart-ml        dòng  48 · Fix7 1 (11-30 MB rerun_post_mt str=5.9) · Fix1 17 · verdict lưu: CHOT 21 SKIP 18 CHOT_HA 9
+  PHỤ — sự kiện Fix7 trong scheduler_logs (gán theo đầu khối gần nhất phía trước, cách ≤ 40 id):
+    02–05/12     smart-ensemble 4
+    20/11–05/12  smart-ensemble 10 · smart-ml 3
+    không gán được model (không có đầu khối trong 40 id phía trước): 0
+      smart-ensemble  MB ngày 2026-11-25 · log 25/11 16:35 VN · Strength=5.6
+      smart-ensemble  MB ngày 2026-11-26 · log 26/11 16:37 VN · Strength=5.6
+      smart-ensemble  MB ngày 2026-11-27 · log 27/11 16:41 VN · Strength=5.7
+      smart-ensemble  MB ngày 2026-11-28 · log 28/11 16:40 VN · Strength=5.5
+      smart-ensemble  MB ngày 2026-11-29 · log 29/11 16:40 VN · Strength=5.6
+      smart-ensemble  MB ngày 2026-11-30 · log 30/11 17:30 VN · Strength=5.7
+      smart-ml        MB ngày 2026-11-30 · log 30/11 17:30 VN · Strength=5.9
+      smart-ml        MB ngày 2026-12-01 · log 01/12 05:00 VN · Strength=5.9
+      smart-ml        MB ngày 2026-12-01 · log 01/12 16:38 VN · Strength=5.9
+      smart-ensemble  MB ngày 2026-12-02 · log 02/12 17:31 VN · Strength=5.7
+      smart-ensemble  MB ngày 2026-12-03 · log 03/12 16:35 VN · Strength=5.6
+      smart-ensemble  MB ngày 2026-12-03 · log 03/12 17:30 VN · Strength=5.6
+      smart-ensemble  MB ngày 2026-12-04 · log 04/12 05:00 VN · Strength=5.6
+
+== K3e. 10 PHIẾU TRONG final_bundles 02–05/12 (chỉ đếm hệ số, không chấm) ==
+ĐỊNH NGHĨA: source_predictions_json.score_breakdown (top-10 số) → components (tối đa 8 phiếu/số) ghi verdict_weight, strength_weight
+  (= strength/10), effective_weight (BT/WR 30 ngày), lane_weight. Trọng số một phiếu = effective × strength_w × verdict_w × lane_w
+  (main.generate_final_bundle). Phiếu có cả hai số ngoài top-10 thì KHÔNG thấy trong bundle ⇒ lấy verdict từ dòng predictions còn lưu.
+  verdict_weight: CHOT/CHOT_HA 1,5 · SKIP/BO_QUA 0,7 (BT≥25% hoặc WR≥38%) hoặc 0,4 · verdict khác (CHOT_1_SO, DE_XUAT…) 1,0.
+  12-02 MB · thấy 9/10 phiếu · bundle_version 2 · model_count 10 · bị cổng BT/WR loại: []
+     verdict_w: 0.4×1 · 0.7×1 · 1.0×1 · 1.5×7 | trọng số phiếu min–max 0.0203–0.0936 (gấp 4.6) | strength_w×verdict_w 0.22–0.90 (gấp 4.0)
+     claude-opus-4-6=0.60×1.0 gemini-2.5-flash=0.60×1.5 gpt-oss-120b=0.60×1.5 meta-learning=0.57×1.5 lstm=0.52×1.5 xgboost=0.58×1.5 smart-ensemble=0.57×0.4 smart-ml=0.60×1.5 combo-super=0.32×0.7
+  12-02 MN · thấy 10/10 phiếu · bundle_version 2 · model_count 10 · bị cổng BT/WR loại: []
+     verdict_w: 0.7×3 · 1.5×7 | trọng số phiếu min–max 0.0199–0.0981 (gấp 4.9) | strength_w×verdict_w 0.25–1.14 (gấp 4.5)
+     claude-opus-4-6=0.41×0.7 gemini-2.5-flash=0.76×1.5 gpt-oss-120b=0.76×1.5 meta-learning=0.60×1.5 lstm=0.52×1.5 xgboost=0.63×1.5 random-forest=0.49×1.5 smart-ensemble=0.36×0.7 smart-ml=0.71×1.5 combo-super=0.37×0.7
+  12-02 MT · thấy 10/10 phiếu · bundle_version 2 · model_count 10 · bị cổng BT/WR loại: []
+     verdict_w: 0.4×1 · 0.7×1 · 1.5×8 | trọng số phiếu min–max 0.0070–0.0906 (gấp 12.9) | strength_w×verdict_w 0.18–1.33 (gấp 7.6)
+     claude-opus-4-6=0.44×0.4 gemini-2.5-flash=0.89×1.5 gpt-oss-120b=0.53×1.5 meta-learning=0.69×1.5 lstm=0.51×1.5 xgboost=0.64×1.5 random-forest=0.44×1.5 smart-ensemble=0.65×1.5 smart-ml=0.44×1.5 combo-super=0.50×0.7
+  12-03 MB · thấy 10/10 phiếu · bundle_version 2 · model_count 10 · bị cổng BT/WR loại: []
+     verdict_w: 0.4×1 · 0.7×2 · 1.5×7 | trọng số phiếu min–max 0.0109–0.0930 (gấp 8.5) | strength_w×verdict_w 0.22–0.90 (gấp 4.0)
+     claude-opus-4-6=0.60×0.7 gemini-2.5-flash=0.60×1.5 gpt-oss-120b=0.60×1.5 meta-learning=0.58×1.5 lstm=0.53×1.5 xgboost=0.60×1.5 random-forest=0.52×1.5 smart-ensemble=0.56×0.4 smart-ml=0.60×1.5 combo-super=0.32×0.7
+  12-03 MN · thấy 10/10 phiếu · bundle_version 2 · model_count 10 · bị cổng BT/WR loại: []
+     verdict_w: 0.7×1 · 1.5×9 | trọng số phiếu min–max 0.0288–0.1025 (gấp 3.6) | strength_w×verdict_w 0.36–1.30 (gấp 3.6)
+     claude-opus-4-6=0.56×1.5 gemini-2.5-flash=0.69×1.5 gpt-oss-120b=0.87×1.5 meta-learning=0.61×1.5 lstm=0.52×1.5 xgboost=0.63×1.5 random-forest=0.54×1.5 smart-ensemble=0.56×1.5 smart-ml=0.71×1.5 combo-super=0.52×0.7
+  12-03 MT · thấy 10/10 phiếu · bundle_version 2 · model_count 10 · bị cổng BT/WR loại: []
+     verdict_w: 0.7×2 · 1.5×8 | trọng số phiếu min–max 0.0194–0.0946 (gấp 4.9) | strength_w×verdict_w 0.22–1.47 (gấp 6.6)
+     claude-opus-4-6=0.50×1.5 gemini-2.5-flash=0.98×1.5 gpt-oss-120b=0.54×1.5 meta-learning=0.71×1.5 lstm=0.52×1.5 xgboost=0.69×1.5 random-forest=0.57×1.5 smart-ensemble=0.52×0.7 smart-ml=0.60×1.5 combo-super=0.32×0.7
+  12-04 MB · thấy 10/10 phiếu · bundle_version 2 · model_count 10 · bị cổng BT/WR loại: []
+     verdict_w: 0.4×1 · 0.7×1 · 1.0×1 · 1.5×7 | trọng số phiếu min–max 0.0146–0.0891 (gấp 6.1) | strength_w×verdict_w 0.17–0.90 (gấp 5.2)
+     claude-opus-4-6=0.60×1.0 gemini-2.5-flash=0.60×1.5 gpt-oss-120b=0.60×1.5 meta-learning=0.59×1.5 lstm=0.53×1.5 xgboost=0.56×1.5 random-forest=0.51×1.5 smart-ensemble=0.43×0.4 smart-ml=0.60×1.5 combo-super=0.35×0.7
+  12-04 MN · thấy 10/10 phiếu · bundle_version 2 · model_count 10 · bị cổng BT/WR loại: []
+     verdict_w: 0.7×1 · 1.0×1 · 1.5×8 | trọng số phiếu min–max 0.0190–0.1087 (gấp 5.7) | strength_w×verdict_w 0.22–1.06 (gấp 4.8)
+     claude-opus-4-6=0.42×1.0 gemini-2.5-flash=0.67×1.5 gpt-oss-120b=0.51×1.5 meta-learning=0.69×1.5 lstm=0.52×1.5 xgboost=0.63×1.5 random-forest=0.55×1.5 smart-ensemble=0.55×1.5 smart-ml=0.71×1.5 combo-super=0.32×0.7
+  12-04 MT · thấy 9/10 phiếu · bundle_version 2 · model_count 10 · bị cổng BT/WR loại: []
+     verdict_w: 0.7×2 · 1.0×1 · 1.5×7 | trọng số phiếu min–max 0.0276–0.0876 (gấp 3.2) | strength_w×verdict_w 0.27–0.99 (gấp 3.7)
+     gemini-2.5-flash=0.66×1.5 gpt-oss-120b=0.38×0.7 meta-learning=0.59×1.5 lstm=0.52×1.5 xgboost=0.63×1.5 random-forest=0.53×1.5 smart-ensemble=0.65×1.5 smart-ml=0.59×1.5 combo-super=0.50×0.7
+  12-05 MB · thấy 10/10 phiếu · bundle_version 2 · model_count 10 · bị cổng BT/WR loại: []
+     verdict_w: 0.4×1 · 0.7×2 · 1.5×7 | trọng số phiếu min–max 0.0146–0.0990 (gấp 6.8) | strength_w×verdict_w 0.18–0.90 (gấp 5.1)
+     claude-opus-4-6=0.60×0.7 gemini-2.5-flash=0.60×1.5 gpt-oss-120b=0.60×1.5 meta-learning=0.60×1.5 lstm=0.53×1.5 xgboost=0.60×1.5 random-forest=0.56×1.5 smart-ensemble=0.44×0.4 smart-ml=0.60×1.5 combo-super=0.50×0.7
+  12-05 MN · thấy 10/10 phiếu · bundle_version 2 · model_count 10 · bị cổng BT/WR loại: []
+     verdict_w: 0.7×3 · 1.0×1 · 1.5×6 | trọng số phiếu min–max 0.0283–0.1145 (gấp 4.0) | strength_w×verdict_w 0.29–1.08 (gấp 3.7)
+     claude-opus-4-6=0.44×1.0 gemini-2.5-flash=0.68×1.5 gpt-oss-120b=0.77×0.7 meta-learning=0.72×1.5 lstm=0.52×1.5 xgboost=0.70×1.5 random-forest=0.64×1.5 smart-ensemble=0.42×0.7 smart-ml=0.72×1.5 combo-super=0.47×0.7
+  12-05 MT · thấy 10/10 phiếu · bundle_version 2 · model_count 10 · bị cổng BT/WR loại: []
+     verdict_w: 0.4×1 · 0.7×3 · 1.5×6 | trọng số phiếu min–max 0.0140–0.0948 (gấp 6.7) | strength_w×verdict_w 0.22–1.06 (gấp 4.8)
+     claude-opus-4-6=0.61×1.5 gemini-2.5-flash=0.66×0.4 gpt-oss-120b=0.51×0.7 meta-learning=0.69×1.5 lstm=0.52×1.5 xgboost=0.71×1.5 random-forest=0.59×1.5 smart-ensemble=0.53×0.7 smart-ml=0.60×1.5 combo-super=0.32×0.7
+  hệ số lane (lane_weight) của phiếu thấy được, theo miền × model × run_source: MT/AI3/ai_chain=0.95:11 · MT/combo-super/ai_chain=0.95:4 | mọi phiếu khác lane_weight = 1.0
+  TỔNG 12 bundle × 10 phiếu — verdict_weight: 0.4: 6 · 0.7: 22 · 1.0: 5 · 1.5: 87
+  riêng 3 AI (36 phiếu): 0.4: 2 · 0.7: 6 · 1.0: 5 · 1.5: 23
+  độ chênh trọng số phiếu (max/min, phiếu thấy được) qua 12 bundle: trung vị 5.7 lần (từ 3.2 đến 12.9); riêng strength_w×verdict_w: trung vị 4.8 lần (từ 3.6 đến 7.6)
+  đối chiếu bundle ↔ dòng predictions còn lưu (phiếu thấy được): lệch 0
+  verdict đã lưu 02–05/12 theo model (dòng còn lưu, 12 dòng/model): 
+     claude-opus-4-6    SKIP 4 · CHOT_1_SO 4 · CHOT_HA 3 · DE_XUAT 1
+     gemini-2.5-flash   CHOT_HA 11 · SKIP 1
+     gpt-oss-120b       CHOT_HA 9 · SKIP 3
+     meta-learning      CHOT_HA 12
+     lstm               CHOT_HA 12
+     xgboost            CHOT_HA 12
+     random-forest      CHOT_HA 12
+     smart-ensemble     SKIP 8 · CHOT_HA 4
+     smart-ml           CHOT 8 · CHOT_HA 4
+     combo-super        SKIP 12
+  dấu prediction_guard trong verdict_reason của 10 phiếu (dòng còn lưu):
+     02–05/12     claude-opus-4-6 Fix1:2 · claude-opus-4-6 Fix7:2 · gemini-2.5-flash Fix1:1 · gpt-oss-120b Fix1:2 · gpt-oss-120b Fix7:1 · smart-ensemble Fix7:2 · smart-ml CONV:1
+     20/11–05/12  claude-opus-4-6 Fix1:3 · claude-opus-4-6 Fix7:7 · gemini-2.5-flash Fix1:11 · gemini-2.5-flash Fix7:8 · gpt-oss-120b Fix1:5 · gpt-oss-120b Fix7:5 · smart-ensemble Fix1:1 · smart-ensemble Fix7:3 · smart-ml CONV:5 · smart-ml Fix1:17 · smart-ml Fix7:1
+
+== P2 (phụ lục). HỆ SỐ calibrate_strength THẬT SỰ DÙNG — tái dựng _get_dynamic_calibration rồi đối chiếu log ==
+ĐỊNH NGHĨA: với mỗi phiếu AI, chạy lại đúng công thức strength_calibrator._get_dynamic_calibration: dòng cùng model+miền, date ≥ (giờ tạo
+  theo đồng hồ máy chủ − 14 ngày) và < ngày dự đoán, status != 'PENDING'; < 5 dòng ⇒ dùng bảng tĩnh (opus 0,75 · flash 0,55 · mặc định 0,70).
+  Kỳ vọng b = round(clamp(gốc × hệ số, 1, 10), 1). Dòng CÓ log calibrated: khớp khi a = gốc và b = log. Dòng KHÔNG có log: «nhất quán»
+  khi |b − gốc| ≤ 0,5 (đúng điều kiện scheduler.py bỏ in log) — phép này yếu hơn, chỉ nói không mâu thuẫn.
+  Chỉ in hệ số + số mẫu, KHÔNG in tỉ lệ trúng.
+  12-02 MB claude-opus-4-6    n=7   hệ số 1.3   [dong_tang] gốc 5 → b 6.5 · KHỚP
+  12-02 MB gemini-2.5-flash   n=14  hệ số 1.3   [dong_tang] gốc 5 → b 6.5 · KHỚP
+  12-02 MB gpt-oss-120b       n=14  hệ số 1.3   [dong_tang] gốc 6 → b 7.8 · KHỚP
+  12-02 MN claude-opus-4-6    n=6   hệ số 0.75  [bang_tinh_qua_nhanh_wh0] gốc 5.5 → b 4.1 · KHỚP
+  12-02 MN gemini-2.5-flash   n=14  hệ số 1     [dong_bang_1] gốc 7 → b 7 · nhất quán
+  12-02 MN gpt-oss-120b       n=14  hệ số 1     [dong_bang_1] gốc 7 → b 7 · nhất quán
+  12-02 MT claude-opus-4-6    n=7   hệ số 0.75  [bang_tinh_qua_nhanh_wh0] gốc 6.3 → b 4.7 · KHỚP
+  12-02 MT gemini-2.5-flash   n=14  hệ số 1.3   [dong_tang] gốc 6.8 → b 8.8 · KHỚP
+  12-02 MT gpt-oss-120b       n=14  hệ số 0.7   [bang_tinh_qua_nhanh_wh0] gốc 7.1 → b 5 · KHỚP
+  12-03 MB claude-opus-4-6    n=8   hệ số 1.3   [dong_tang] gốc 5 → b 6.5 · KHỚP
+  12-03 MB gemini-2.5-flash   n=14  hệ số 1.3   [dong_tang] gốc 5.2 → b 6.8 · KHỚP
+  12-03 MB gpt-oss-120b       n=14  hệ số 1.3   [dong_tang] gốc 6 → b 7.8 · KHỚP
+  12-03 MN claude-opus-4-6    n=7   hệ số 0.75  [bang_tinh_qua_nhanh_wh0] gốc 7.5 → b 5.6 · KHỚP
+  12-03 MN gemini-2.5-flash   n=14  hệ số 1     [dong_bang_1] gốc 7.5 → b 7.5 · nhất quán
+  12-03 MN gpt-oss-120b       n=14  hệ số 1     [dong_bang_1] gốc 9 → b 9 · nhất quán
+  12-03 MT claude-opus-4-6    n=8   hệ số 0.75  [bang_tinh_qua_nhanh_wh0] gốc 6.5 → b 4.9 · KHỚP
+  12-03 MT gemini-2.5-flash   n=14  hệ số 1.3   [dong_tang] gốc 7.9 → b 10 · KHỚP
+  12-03 MT gpt-oss-120b       n=14  hệ số 0.7   [bang_tinh_qua_nhanh_wh0] gốc 8 → b 5.6 · KHỚP
+  12-04 MB claude-opus-4-6    n=9   hệ số 1.3   [dong_tang] gốc 5 → b 6.5 · KHỚP
+  12-04 MB gemini-2.5-flash   n=14  hệ số 1.3   [dong_tang] gốc 5 → b 6.5 · KHỚP
+  12-04 MB gpt-oss-120b       n=14  hệ số 1.3   [dong_tang] gốc 6 → b 7.8 · KHỚP
+  12-04 MN claude-opus-4-6    n=8   hệ số 0.75  [bang_tinh_qua_nhanh_wh0] gốc 5.5 → b 4.1 · KHỚP
+  12-04 MN gemini-2.5-flash   n=14  hệ số 1     [dong_bang_1] gốc 6.5 → b 6.5 · nhất quán
+  12-04 MN gpt-oss-120b       n=14  hệ số 1     [dong_bang_1] gốc 5 → b 5 · nhất quán
+  12-04 MT claude-opus-4-6    n=9   hệ số 0.75  [bang_tinh_qua_nhanh_wh0] gốc 5.5 → b 4.1 · KHỚP
+  12-04 MT gemini-2.5-flash   n=14  hệ số 1     [dong_bang_1] gốc 6.5 → b 6.5 · nhất quán
+  12-04 MT gpt-oss-120b       n=14  hệ số 0.7   [bang_tinh_qua_nhanh_wh0] gốc 5 → b 3.5 · KHỚP
+  12-05 MB claude-opus-4-6    n=10  hệ số 1.3   [dong_tang] gốc 6 → b 7.8 · KHỚP
+  12-05 MB gemini-2.5-flash   n=14  hệ số 1.3   [dong_tang] gốc 6 → b 7.8 · KHỚP
+  12-05 MB gpt-oss-120b       n=14  hệ số 1.3   [dong_tang] gốc 6 → b 7.8 · KHỚP
+  12-05 MN claude-opus-4-6    n=9   hệ số 0.75  [bang_tinh_qua_nhanh_wh0] gốc 5.5 → b 4.1 · KHỚP
+  12-05 MN gemini-2.5-flash   n=14  hệ số 1     [dong_bang_1] gốc 6.5 → b 6.5 · nhất quán
+  12-05 MN gpt-oss-120b       n=14  hệ số 1     [dong_bang_1] gốc 8 → b 8 · nhất quán
+  12-05 MT claude-opus-4-6    n=10  hệ số 0.75  [bang_tinh_qua_nhanh_wh0] gốc 8 → b 6 · KHỚP
+  12-05 MT gemini-2.5-flash   n=14  hệ số 1     [dong_bang_1] gốc 6.5 → b 6.5 · nhất quán
+  12-05 MT gpt-oss-120b       n=14  hệ số 0.7   [bang_tinh_qua_nhanh_wh0] gốc 7 → b 4.9 · KHỚP
+  ⇒ dòng CÓ log calibrated: khớp 26/26 (so cả a lẫn b) · dòng KHÔNG có log: nhất quán 10
+  ⇒ đường hệ số: dong_tang 14 · bang_tinh_qua_nhanh_wh0 12 · dong_bang_1 10
+  ⇒ chi tiết (đường, hệ số, model, miền): bang_tinh_qua_nhanh_wh0/0.7/gpt-oss-120b/MT:4 · bang_tinh_qua_nhanh_wh0/0.75/claude-opus-4-6/MN:4 · bang_tinh_qua_nhanh_wh0/0.75/claude-opus-4-6/MT:4 · dong_bang_1/1/gemini-2.5-flash/MN:4 · dong_bang_1/1/gemini-2.5-flash/MT:2 · dong_bang_1/1/gpt-oss-120b/MN:4 · dong_tang/1.3/claude-opus-4-6/MB:4 · dong_tang/1.3/gemini-2.5-flash/MB:4 · dong_tang/1.3/gemini-2.5-flash/MT:2 · dong_tang/1.3/gpt-oss-120b/MB:4

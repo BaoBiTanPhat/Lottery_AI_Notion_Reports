@@ -1,0 +1,150 @@
+K4c — BUNDLE MB 02–05/12: MỖI PHIẾU LẤY TỪ DÒNG predictions NÀO (run_source) — DB máy chủ, chỉ đọc
+Nguồn phiếu trong bundle: final_bundles.source_predictions_json → score_breakdown[].components[] {model, run_source, position} (top-10 số × ≤8 phiếu/số) + lane_votes; đối chiếu dòng predictions (MB, cùng ngày).
+Cột final_bundles có source_predictions_json: True · predictions có run_source/created_at/late/reasoning_json: True · bảng/view tên chứa 'bundle': bundle_family_contribution_daily, bundle_readiness_gate_daily, bundle_replay_compare_daily, bundle_universe_coverage_daily, bundle_universe_coverage_shadow, du_doan_test_bundles, final_bundles, public_bundle_publish_audit_daily, v_bundle_family_contribution_daily_vn, v_bundle_readiness_gate_daily_vn, v_bundle_replay_compare_daily_vn, v_final_bundles, v_final_bundles_lam_bu, v_final_bundles_that, v_public_bundle_publish_audit_daily_vn
+
+======================================================================================================================
+2026-12-02 · bundle MB id 1362 · bạch thủ 39 · lô2 ['39', '74'] · model_count 10 · version 2 · tạo 2026-12-02 17:32:07 · sửa 2026-12-02 18:31:03 · chấm 2026-12-02 18:31:03
+  JSON: output_eligible_row_count 10 · scoreable_model_count 10 · total_models 10 · bị lọc [] · gate_diagnostics 0 model
+  KQ MT cùng ngày trong DB: 2 đài · lưu 17:31:02–17:31:02
+  lane_votes cộng trên top-10 số (mỗi số đếm theo phiếu, một model 2 số ⇒ có thể 2 lần): ai_chain 7 · rerun_post_mt 9
+
+  model              run_source THEO BUNDLE     số bỏ phiếu (JSON)      dòng predictions: run_source · tạo lúc · số · verdict · strength · v68 (cùng ngày chéo · số đuôi fresh)
+  claude-opus-4-6    ai_chain                   29(top1) 75(top2)       ai_chain · 17:32:06 · ['29', '75'] · DE_XUAT · 6.0 · —
+  gemini-2.5-flash   ai_chain                   39(top1) 04(top2)       ai_chain · 17:32:07 · ['39', '04'] · CHOT_HA · 6.0 · —
+  gpt-oss-120b       ai_chain                   39(top1) 59(top2)       ai_chain · 17:32:07 · ['39', '59'] · CHOT_HA · 6.0 · —
+  meta-learning      rerun_post_mt              74(top1) 20(top2)       rerun_post_mt · 17:31:06 · ['74', '20'] · CHOT_HA · 5.7 · cùng ngày=True · fresh=2 · nguồn=MT,MN
+  lstm               rerun_post_mt              24(top1) 95(top2)       rerun_post_mt · 17:31:06 · ['24', '95'] · CHOT_HA · 5.2 · cùng ngày=True · fresh=2 · nguồn=MT,MN
+  xgboost            rerun_post_mt              74(top2)                rerun_post_mt · 17:31:06 · ['43', '74'] · CHOT_HA · 5.8 · cùng ngày=True · fresh=2 · nguồn=MT,MN
+  random-forest      (không thấy trong top-10 JSON) —                       rerun_post_mt · 17:31:07 · ['21', '02'] · CHOT_HA · 5.3 · cùng ngày=True · fresh=2 · nguồn=MT,MN
+  smart-ensemble     rerun_post_mt              74(top2) 20(top1)       rerun_post_mt · 17:31:04 · ['20', '74'] · SKIP · 5.7 · —
+  smart-ml           rerun_post_mt              74(top2) 35(top1)       rerun_post_mt · 17:31:05 · ['35', '74'] · CHOT · 6.0 · —
+  combo-super        ai_chain                   24(top2)                ai_chain · 17:32:07 · ['92', '24'] · SKIP · 3.2 · —
+  trọng số bundle đã dùng (JSON) · cờ lớp guard trong verdict_reason của dòng predictions:
+    claude-opus-4-6    verdict DE_XUAT    verdict_w 1.0 · strength_w 0.6 · effective_w 0.111         cờ: —
+    gemini-2.5-flash   verdict CHOT_HA    verdict_w 1.5 · strength_w 0.6 · effective_w 0.104         cờ: —
+    gpt-oss-120b       verdict CHOT_HA    verdict_w 1.5 · strength_w 0.6 · effective_w 0.104         cờ: —
+    meta-learning      verdict CHOT_HA    verdict_w 1.5 · strength_w 0.57 · effective_w 0.104        cờ: —
+    lstm               verdict CHOT_HA    verdict_w 1.5 · strength_w 0.52 · effective_w 0.119        cờ: —
+    xgboost            verdict CHOT_HA    verdict_w 1.5 · strength_w 0.58 · effective_w 0.044        cờ: —
+    random-forest      verdict CHOT_HA    (không thấy trong top-10 JSON)                             cờ: —
+    smart-ensemble     verdict SKIP       verdict_w 0.4 · strength_w 0.57 · effective_w 0.089        cờ: AUTO-SKIP(Fix7 strength)
+    smart-ml           verdict CHOT       verdict_w 1.5 · strength_w 0.6 · effective_w 0.059         cờ: —
+    combo-super        verdict SKIP       verdict_w 0.7 · strength_w 0.32 · effective_w 0.133        cờ: —
+  combo-super (dòng ai_chain 17:32:07) gộp ['gpt-oss-120b', 'gemini-2.5-flash', 'lstm'] từ: gpt-oss-120b=ai_chain@17:32:07 · gemini-2.5-flash=ai_chain@17:32:07 · lstm=rerun_post_mt@17:31:06
+  ⇒ phiếu từ dòng rerun_post_mt THEO BUNDLE: 5/10 ['meta-learning', 'lstm', 'xgboost', 'smart-ensemble', 'smart-ml']
+  ⇒ dòng predictions run_source=rerun_post_mt trong đội 10: 6/10 ['meta-learning', 'lstm', 'xgboost', 'random-forest', 'smart-ensemble', 'smart-ml']
+======================================================================================================================
+2026-12-03 · bundle MB id 1368 · bạch thủ 34 · lô2 ['34', '54'] · model_count 10 · version 2 · tạo 2026-12-03 17:30:59 · sửa 2026-12-03 18:31:33 · chấm 2026-12-03 18:31:33
+  JSON: output_eligible_row_count 10 · scoreable_model_count 10 · total_models 10 · bị lọc [] · gate_diagnostics 0 model
+  KQ MT cùng ngày trong DB: 3 đài · lưu 17:30:00–17:30:00
+  lane_votes cộng trên top-10 số (mỗi số đếm theo phiếu, một model 2 số ⇒ có thể 2 lần): ai_chain 8 · rerun_post_mt 12
+
+  model              run_source THEO BUNDLE     số bỏ phiếu (JSON)      dòng predictions: run_source · tạo lúc · số · verdict · strength · v68 (cùng ngày chéo · số đuôi fresh)
+  claude-opus-4-6    ai_chain                   10(top1) 92(top2)       ai_chain · 17:30:58 · ['10', '92'] · SKIP · 6.0 · —
+  gemini-2.5-flash   ai_chain                   34(top2) 76(top1)       ai_chain · 17:30:58 · ['76', '34'] · CHOT_HA · 6.0 · —
+  gpt-oss-120b       ai_chain                   54(top2) 57(top1)       ai_chain · 17:30:58 · ['57', '54'] · CHOT_HA · 6.0 · —
+  meta-learning      rerun_post_mt              15(top2) 69(top1)       rerun_post_mt · 17:30:06 · ['69', '15'] · CHOT_HA · 5.8 · cùng ngày=True · fresh=3 · nguồn=MT,MN
+  lstm               rerun_post_mt              34(top1) 54(top2)       rerun_post_mt · 17:30:06 · ['34', '54'] · CHOT_HA · 5.3 · cùng ngày=True · fresh=3 · nguồn=MT,MN
+  xgboost            rerun_post_mt              34(top2) 15(top1)       rerun_post_mt · 17:30:06 · ['15', '34'] · CHOT_HA · 6.0 · cùng ngày=True · fresh=3 · nguồn=MT,MN
+  random-forest      rerun_post_mt              15(top1) 13(top2)       rerun_post_mt · 17:30:07 · ['15', '13'] · CHOT_HA · 5.2 · cùng ngày=True · fresh=3 · nguồn=MT,MN
+  smart-ensemble     rerun_post_mt              34(top1) 69(top2)       rerun_post_mt · 17:30:02 · ['34', '69'] · SKIP · 5.6 · —
+  smart-ml           rerun_post_mt              34(top2) 15(top1)       rerun_post_mt · 17:30:04 · ['15', '34'] · CHOT · 6.0 · —
+  combo-super        ai_chain                   54(top2) 14(top1)       ai_chain · 17:30:59 · ['14', '54'] · SKIP · 3.2 · —
+  trọng số bundle đã dùng (JSON) · cờ lớp guard trong verdict_reason của dòng predictions:
+    claude-opus-4-6    verdict SKIP       verdict_w 0.7 · strength_w 0.6 · effective_w 0.137         cờ: GUARD-SKIP(Fix1 WR<40)
+    gemini-2.5-flash   verdict CHOT_HA    verdict_w 1.5 · strength_w 0.6 · effective_w 0.102         cờ: —
+    gpt-oss-120b       verdict CHOT_HA    verdict_w 1.5 · strength_w 0.6 · effective_w 0.102         cờ: —
+    meta-learning      verdict CHOT_HA    verdict_w 1.5 · strength_w 0.58 · effective_w 0.102        cờ: —
+    lstm               verdict CHOT_HA    verdict_w 1.5 · strength_w 0.53 · effective_w 0.117        cờ: —
+    xgboost            verdict CHOT_HA    verdict_w 1.5 · strength_w 0.6 · effective_w 0.029         cờ: —
+    random-forest      verdict CHOT_HA    verdict_w 1.5 · strength_w 0.52 · effective_w 0.014        cờ: —
+    smart-ensemble     verdict SKIP       verdict_w 0.4 · strength_w 0.56 · effective_w 0.088        cờ: AUTO-SKIP(Fix7 strength)
+    smart-ml           verdict CHOT       verdict_w 1.5 · strength_w 0.6 · effective_w 0.058         cờ: —
+    combo-super        verdict SKIP       verdict_w 0.7 · strength_w 0.32 · effective_w 0.132        cờ: —
+  combo-super (dòng ai_chain 17:30:59) gộp ['gpt-oss-120b', 'claude-opus-4-6', 'lstm'] từ: gpt-oss-120b=ai_chain@17:30:58 · claude-opus-4-6=ai_chain@17:30:58 · lstm=rerun_post_mt@17:30:06
+  ⇒ phiếu từ dòng rerun_post_mt THEO BUNDLE: 6/10 ['meta-learning', 'lstm', 'xgboost', 'random-forest', 'smart-ensemble', 'smart-ml']
+  ⇒ dòng predictions run_source=rerun_post_mt trong đội 10: 6/10 ['meta-learning', 'lstm', 'xgboost', 'random-forest', 'smart-ensemble', 'smart-ml']
+======================================================================================================================
+2026-12-04 · bundle MB id 1374 · bạch thủ 57 · lô2 ['57', '42'] · model_count 10 · version 2 · tạo 2026-12-04 17:31:43 · sửa 2026-12-04 18:32:13 · chấm 2026-12-04 18:32:13
+  JSON: output_eligible_row_count 10 · scoreable_model_count 10 · total_models 10 · bị lọc [] · gate_diagnostics 0 model
+  KQ MT cùng ngày trong DB: 2 đài · lưu 17:30:31–17:30:31
+  lane_votes cộng trên top-10 số (mỗi số đếm theo phiếu, một model 2 số ⇒ có thể 2 lần): ai_chain 6 · rerun_post_mt 12
+
+  model              run_source THEO BUNDLE     số bỏ phiếu (JSON)      dòng predictions: run_source · tạo lúc · số · verdict · strength · v68 (cùng ngày chéo · số đuôi fresh)
+  claude-opus-4-6    ai_chain                   57(top1)                ai_chain · 17:31:42 · ['57'] · CHOT_1_SO · 6.0 · —
+  gemini-2.5-flash   ai_chain                   53(top1)                ai_chain · 17:31:42 · ['53'] · CHOT_HA · 6.0 · —
+  gpt-oss-120b       ai_chain                   57(top1) 27(top2)       ai_chain · 17:31:43 · ['57', '27'] · CHOT_HA · 6.0 · —
+  meta-learning      rerun_post_mt              42(top2) 74(top1)       rerun_post_mt · 17:30:37 · ['74', '42'] · CHOT_HA · 5.9 · cùng ngày=True · fresh=2 · nguồn=MT,MN
+  lstm               rerun_post_mt              53(top2) 40(top1)       rerun_post_mt · 17:30:37 · ['40', '53'] · CHOT_HA · 5.3 · cùng ngày=True · fresh=2 · nguồn=MT,MN
+  xgboost            rerun_post_mt              42(top1) 90(top2)       rerun_post_mt · 17:30:37 · ['42', '90'] · CHOT_HA · 5.6 · cùng ngày=True · fresh=2 · nguồn=MT,MN
+  random-forest      rerun_post_mt              42(top1) 90(top2)       rerun_post_mt · 17:30:38 · ['42', '90'] · CHOT_HA · 5.1 · cùng ngày=True · fresh=2 · nguồn=MT,MN
+  smart-ensemble     rerun_post_mt              74(top1) 40(top2)       rerun_post_mt · 17:30:33 · ['74', '40'] · SKIP · 4.3 · —
+  smart-ml           rerun_post_mt              42(top2) 90(top1)       rerun_post_mt · 17:30:34 · ['90', '42'] · CHOT · 6.0 · —
+  combo-super        ai_chain                   57(top2) 90(top1)       ai_chain · 17:31:43 · ['90', '57'] · SKIP · 3.5 · —
+  trọng số bundle đã dùng (JSON) · cờ lớp guard trong verdict_reason của dòng predictions:
+    claude-opus-4-6    verdict CHOT_1_SO  verdict_w 1.0 · strength_w 0.6 · effective_w 0.133         cờ: —
+    gemini-2.5-flash   verdict CHOT_HA    verdict_w 1.5 · strength_w 0.6 · effective_w 0.099         cờ: —
+    gpt-oss-120b       verdict CHOT_HA    verdict_w 1.5 · strength_w 0.6 · effective_w 0.099         cờ: —
+    meta-learning      verdict CHOT_HA    verdict_w 1.5 · strength_w 0.59 · effective_w 0.099        cờ: —
+    lstm               verdict CHOT_HA    verdict_w 1.5 · strength_w 0.53 · effective_w 0.099        cờ: —
+    xgboost            verdict CHOT_HA    verdict_w 1.5 · strength_w 0.56 · effective_w 0.043        cờ: —
+    random-forest      verdict CHOT_HA    verdict_w 1.5 · strength_w 0.51 · effective_w 0.028        cờ: —
+    smart-ensemble     verdict SKIP       verdict_w 0.4 · strength_w 0.43 · effective_w 0.085        cờ: —
+    smart-ml           verdict CHOT       verdict_w 1.5 · strength_w 0.6 · effective_w 0.071         cờ: —
+    combo-super        verdict SKIP       verdict_w 0.7 · strength_w 0.35 · effective_w 0.128        cờ: —
+  combo-super (dòng ai_chain 17:31:43) gộp ['gpt-oss-120b', 'claude-opus-4-6', 'meta-learning'] từ: gpt-oss-120b=ai_chain@17:31:43 · claude-opus-4-6=ai_chain@17:31:42 · meta-learning=rerun_post_mt@17:30:37
+  ⇒ phiếu từ dòng rerun_post_mt THEO BUNDLE: 6/10 ['meta-learning', 'lstm', 'xgboost', 'random-forest', 'smart-ensemble', 'smart-ml']
+  ⇒ dòng predictions run_source=rerun_post_mt trong đội 10: 6/10 ['meta-learning', 'lstm', 'xgboost', 'random-forest', 'smart-ensemble', 'smart-ml']
+======================================================================================================================
+2026-12-05 · bundle MB id 1380 · bạch thủ 34 · lô2 ['34', '60'] · model_count 10 · version 2 · tạo 2026-12-05 17:33:01 · sửa 2026-12-05 18:33:36 · chấm 2026-12-05 18:33:36
+  JSON: output_eligible_row_count 10 · scoreable_model_count 10 · total_models 10 · bị lọc [] · gate_diagnostics 0 model
+  KQ MT cùng ngày trong DB: 3 đài · lưu 17:31:33–17:31:33
+  lane_votes cộng trên top-10 số (mỗi số đếm theo phiếu, một model 2 số ⇒ có thể 2 lần): ai_chain 6 · rerun_post_mt 12
+
+  model              run_source THEO BUNDLE     số bỏ phiếu (JSON)      dòng predictions: run_source · tạo lúc · số · verdict · strength · v68 (cùng ngày chéo · số đuôi fresh)
+  claude-opus-4-6    ai_chain                   34(top1)                ai_chain · 17:33:00 · ['34'] · SKIP · 6.0 · —
+  gemini-2.5-flash   ai_chain                   34(top1) 43(top2)       ai_chain · 17:33:00 · ['34', '43'] · CHOT_HA · 6.0 · —
+  gpt-oss-120b       ai_chain                   34(top1)                ai_chain · 17:33:01 · ['34'] · CHOT_HA · 6.0 · —
+  meta-learning      rerun_post_mt              55(top1) 38(top2)       rerun_post_mt · 17:31:37 · ['55', '38'] · CHOT_HA · 6.0 · cùng ngày=True · fresh=3 · nguồn=MT,MN
+  lstm               rerun_post_mt              42(top1) 81(top2)       rerun_post_mt · 17:31:37 · ['42', '81'] · CHOT_HA · 5.3 · cùng ngày=True · fresh=3 · nguồn=MT,MN
+  xgboost            rerun_post_mt              60(top1) 18(top2)       rerun_post_mt · 17:31:37 · ['60', '18'] · CHOT_HA · 6.0 · cùng ngày=True · fresh=3 · nguồn=MT,MN
+  random-forest      rerun_post_mt              14(top2) 32(top1)       rerun_post_mt · 17:31:38 · ['32', '14'] · CHOT_HA · 5.6 · cùng ngày=True · fresh=3 · nguồn=MT,MN
+  smart-ensemble     rerun_post_mt              55(top1) 42(top2)       rerun_post_mt · 17:31:35 · ['55', '42'] · SKIP · 4.4 · —
+  smart-ml           rerun_post_mt              60(top2) 18(top1)       rerun_post_mt · 17:31:35 · ['18', '60'] · CHOT · 6.0 · —
+  combo-super        ai_chain                   60(top2) 14(top1)       ai_chain · 17:33:01 · ['14', '60'] · SKIP · 5.0 · —
+  trọng số bundle đã dùng (JSON) · cờ lớp guard trong verdict_reason của dòng predictions:
+    claude-opus-4-6    verdict SKIP       verdict_w 0.7 · strength_w 0.6 · effective_w 0.129         cờ: GUARD-SKIP(Fix1 WR<40)
+    gemini-2.5-flash   verdict CHOT_HA    verdict_w 1.5 · strength_w 0.6 · effective_w 0.11          cờ: —
+    gpt-oss-120b       verdict CHOT_HA    verdict_w 1.5 · strength_w 0.6 · effective_w 0.096         cờ: —
+    meta-learning      verdict CHOT_HA    verdict_w 1.5 · strength_w 0.6 · effective_w 0.096         cờ: —
+    lstm               verdict CHOT_HA    verdict_w 1.5 · strength_w 0.53 · effective_w 0.083        cờ: —
+    xgboost            verdict CHOT_HA    verdict_w 1.5 · strength_w 0.6 · effective_w 0.055         cờ: —
+    random-forest      verdict CHOT_HA    verdict_w 1.5 · strength_w 0.56 · effective_w 0.041        cờ: —
+    smart-ensemble     verdict SKIP       verdict_w 0.4 · strength_w 0.44 · effective_w 0.083        cờ: —
+    smart-ml           verdict CHOT       verdict_w 1.5 · strength_w 0.6 · effective_w 0.069         cờ: —
+    combo-super        verdict SKIP       verdict_w 0.7 · strength_w 0.5 · effective_w 0.124         cờ: —
+  combo-super (dòng ai_chain 17:33:01) gộp ['gemini-2.5-flash', 'xgboost', 'random-forest'] từ: gemini-2.5-flash=ai_chain@17:33:00 · xgboost=rerun_post_mt@17:31:37 · random-forest=rerun_post_mt@17:31:38
+  ⇒ phiếu từ dòng rerun_post_mt THEO BUNDLE: 6/10 ['meta-learning', 'lstm', 'xgboost', 'random-forest', 'smart-ensemble', 'smart-ml']
+  ⇒ dòng predictions run_source=rerun_post_mt trong đội 10: 6/10 ['meta-learning', 'lstm', 'xgboost', 'random-forest', 'smart-ensemble', 'smart-ml']
+======================================================================================================================
+SHA256 mã local vs máy chủ (so cả bản thô lẫn bản bỏ CR):
+  web/backend/prediction_guard.py          KHỚP · local 7314b4416675 · máy chủ 7314b4416675
+  web/backend/strength_calibrator.py       KHỚP · local 44226fe9cc29 · máy chủ 44226fe9cc29
+  web/backend/main.py                      KHỚP · local 849ae5250dea · máy chủ 849ae5250dea
+  web/backend/scheduler.py                 KHỚP · local 9dbf20941b62 · máy chủ 9dbf20941b62
+  web/backend/combo_super.py               KHỚP · local b1145f6a9bd0 · máy chủ b1145f6a9bd0
+  web/backend/database.py                  KHỚP · local 2279b9a538d4 · máy chủ 2279b9a538d4
+  web/backend/meta_data_collector.py       KHỚP · local 9118dbbe4657 · máy chủ 9118dbbe4657
+  web/backend/meta_predict.py              KHỚP · local bef7f4df0cf8 · máy chủ bef7f4df0cf8
+  web/backend/ml_predict.py                KHỚP · local d982806c3ffb · máy chủ d982806c3ffb
+  web/backend/lstm_predict.py              KHỚP · local 5851eabf98cd · máy chủ 5851eabf98cd
+  web/backend/lstm_data_builder.py         KHỚP · local d27bf54e28a6 · máy chủ d27bf54e28a6
+  web/backend/_retrain_all.py              KHỚP · local af3fbb69751a · máy chủ af3fbb69751a
+  web/frontend/app.js                      KHỚP · local cf0d5a484609 · máy chủ cf0d5a484609
+  web/frontend/index.html                  KHỚP · local 10cb552d3a06 · máy chủ 10cb552d3a06
+  web/frontend/accuracy.js                 KHỚP · local 49f9b64a9eeb · máy chủ 49f9b64a9eeb
+  web/frontend/accuracy.html               KHỚP · local 2a5447b02152 · máy chủ 2a5447b02152
+  web/frontend/settings.js                 KHỚP · local 610552bfd117 · máy chủ 610552bfd117
+  web/frontend/settings.html               KHỚP · local ae95b543884d · máy chủ ae95b543884d
+======================================================================================================================
+TÓM TẮT (theo bundle · theo dòng predictions): 02/12 5/10 · 6/10 · 03/12 6/10 · 6/10 · 04/12 6/10 · 6/10 · 05/12 6/10 · 6/10

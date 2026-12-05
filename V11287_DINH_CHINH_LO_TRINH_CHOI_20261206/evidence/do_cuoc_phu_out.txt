@@ -1,0 +1,30 @@
+CƯỢC PHỤ TRONG BUNDLE OFFICIAL 03–05/12 + TRẠNG THÁI DÒ — DB máy chủ, chỉ đọc
+cột có trong final_bundles (liên quan): id, date, region, status, bach_thu, lo2, lo3, xien2, xien3, bach_thu_status, lo2_status, lo3_status, xien2_status, xien3_status, verified_at, created_at
+
+2026-12-03 MB bundle 1368: BT 34 · lô2 34-54 · 3 càng (lo3) 434 · xiên2 34-54 · xiên3 34-54-15
+     trạng thái đã ghi: bach_thu_status=LOSE · lo2_status=PARTIAL · lo3_status=LOSE · xien2_status=LOSE · xien3_status=LOSE · verified_at=2026-12-03 18:31:33
+     dò lại theo luật _side_bets (1 đài): xiên2 TRẬT · xiên3 TRẬT · 3 càng TRẬT · bạch thủ có mặt ở 0 đài
+2026-12-03 MN bundle 1364: BT 07 · lô2 07-31 · 3 càng (lo3) 007 · xiên2 07-31 · xiên3 07-31-72
+     trạng thái đã ghi: bach_thu_status=WIN · lo2_status=PARTIAL · lo3_status=LOSE · xien2_status=LOSE · xien3_status=LOSE · verified_at=2026-12-03 16:35:37
+     dò lại theo luật _side_bets (3 đài): xiên2 TRẬT · xiên3 TRẬT · 3 càng TRẬT · bạch thủ có mặt ở 2 đài
+2026-12-03 MT bundle 1366: BT 63 · lô2 63-72 · 3 càng (lo3) 963 · xiên2 63-72 · xiên3 63-72-93
+     trạng thái đã ghi: bach_thu_status=LOSE · lo2_status=LOSE · lo3_status=LOSE · xien2_status=LOSE · xien3_status=LOSE · verified_at=2026-12-03 17:30:00
+     dò lại theo luật _side_bets (3 đài): xiên2 TRẬT · xiên3 TRẬT · 3 càng TRẬT · bạch thủ có mặt ở 0 đài
+2026-12-04 MB bundle 1374: BT 57 · lô2 57-42 · 3 càng (lo3) 657 · xiên2 57-42 · xiên3 57-42-53
+     trạng thái đã ghi: bach_thu_status=LOSE · lo2_status=PARTIAL · lo3_status=LOSE · xien2_status=LOSE · xien3_status=LOSE · verified_at=2026-12-04 18:32:13
+     dò lại theo luật _side_bets (1 đài): xiên2 TRẬT · xiên3 TRẬT · 3 càng TRẬT · bạch thủ có mặt ở 0 đài
+2026-12-04 MN bundle 1370: BT 73 · lô2 73-31 · 3 càng (lo3) 373 · xiên2 73-31 · xiên3 73-31-59
+     trạng thái đã ghi: bach_thu_status=LOSE · lo2_status=PARTIAL · lo3_status=LOSE · xien2_status=LOSE · xien3_status=LOSE · verified_at=2026-12-04 16:38:40
+     dò lại theo luật _side_bets (3 đài): xiên2 TRẬT · xiên3 TRẬT · 3 càng TRẬT · bạch thủ có mặt ở 0 đài
+2026-12-04 MT bundle 1372: BT 37 · lô2 37-19 · 3 càng (lo3) 737 · xiên2 37-19 · xiên3 37-19-23
+     trạng thái đã ghi: bach_thu_status=WIN · lo2_status=WIN · lo3_status=LOSE · xien2_status=WIN · xien3_status=LOSE · verified_at=2026-12-04 17:30:31
+     dò lại theo luật _side_bets (2 đài): xiên2 TRÚNG · xiên3 TRẬT · 3 càng TRẬT · bạch thủ có mặt ở 1 đài
+2026-12-05 MB bundle 1380: BT 34 · lô2 34-60 · 3 càng (lo3) 434 · xiên2 34-60 · xiên3 34-60-18
+     trạng thái đã ghi: bach_thu_status=LOSE · lo2_status=LOSE · lo3_status=LOSE · xien2_status=LOSE · xien3_status=LOSE · verified_at=2026-12-05 18:33:36
+     dò lại theo luật _side_bets (1 đài): xiên2 TRẬT · xiên3 TRẬT · 3 càng TRẬT · bạch thủ có mặt ở 0 đài
+2026-12-05 MN bundle 1376: BT 69 · lô2 69-54 · 3 càng (lo3) 469 · xiên2 69-54 · xiên3 —
+     trạng thái đã ghi: bach_thu_status=WIN · lo2_status=WIN · lo3_status=WIN · xien2_status=LOSE · xien3_status=N/A · verified_at=2026-12-05 16:39:40
+     dò lại theo luật _side_bets (4 đài): xiên2 TRẬT · xiên3 — · 3 càng TRÚNG · bạch thủ có mặt ở 1 đài
+2026-12-05 MT bundle 1378: BT 75 · lô2 75-15 · 3 càng (lo3) 075 · xiên2 75-15 · xiên3 75-15-23
+     trạng thái đã ghi: bach_thu_status=WIN · lo2_status=PARTIAL · lo3_status=WIN · xien2_status=LOSE · xien3_status=LOSE · verified_at=2026-12-05 17:31:33
+     dò lại theo luật _side_bets (3 đài): xiên2 TRẬT · xiên3 TRẬT · 3 càng TRÚNG · bạch thủ có mặt ở 1 đài

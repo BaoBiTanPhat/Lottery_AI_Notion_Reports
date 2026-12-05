@@ -19,12 +19,16 @@ Trả lời thẳng câu 23:17:47 *«em còn gì nữa dự kiến khi nào xong
 **Tiến độ (mẫu số ghi rõ):** đường ra số đã gọn xong và đã kiểm sống (QD-085 → QD-096). Còn **6/33 mục FU chặn final** (~37.5 giờ công
 agent, 2 mục cần anh), **27/33 mục không chặn final**. Sổ quyết định: **16/16 câu từng chờ anh đã được trả lời** — không còn câu treo.
 
+> ⚠ **RÚT LẠI — RL-104 (06/12/2026, V11287)** — «6/33 mục FU chặn final» · «27/33 mục không chặn final» · «~37,5 giờ công» là phân loại làm TRƯỚC khi tác nhân phản biện trả kết quả. Kiểm ngược 06/12 (6 tác nhân, số đo trên DB máy chủ) đổi nhóm FU-493 (không chặn), FU-233 · FU-500 (chặn), và thêm lớp chỉnh phiếu AI ngoài combo, lối hở trang Cài đặt, thiếu sót /choi ⇒ danh sách chặn mới ở báo cáo V11287 mục 4; không dùng tỉ số cũ. «16/16 câu … không còn câu treo» chỉ đúng với SỔ QUYẾT ĐỊNH; các câu thật đang chờ anh nằm ở sổ theo dõi (V11287 mục 4).
+
 **Dự kiến xong:**
 - **Đường chuẩn** (theo luật của anh QD-086 C12 — chỉ sửa mã trong cửa sổ bảo trì tháng 13/12): cài **13/12** → kiểm sống **14/12** → **tài liệu FINAL tối 14/12**;
   FU-493 kiểm ở lượt học **Chủ nhật 20/12** ⇒ đóng trọn hồ sơ **20/12**.
 - **Đường nhanh** (anh cấp một mã QD cho phép cài ngoài cửa sổ tháng): anh quyết trước **08/12** → cài tối **09/12** → kiểm sống **10/12** → **FINAL tối 10/12**;
   FU-493 kiểm lượt học **Chủ nhật 13/12**.
 - Em **khuyến nghị đường chuẩn**: giữ đúng luật anh đã đặt; phần vận hành chỉ chậm 4 ngày.
+
+> ⚠ **RÚT LẠI — RL-104 (06/12/2026, V11287)** — 13/12 KHÔNG phải luật của anh: QD-086 C12 không nêu ngày; 13/12 là ngày agent ĐỀ XUẤT (V11233, 02/12), anh chưa chốt. Các mốc «FINAL tối 14/12» · «hồ sơ 20/12» · «FINAL tối 10/12» RÚT LẠI — chưa cam kết ngày FINAL cho tới khi có bản đồ đầu-cuối + gói thay đổi để anh duyệt một lần. FU-493 không chặn FINAL (gia cố, rủi ro TB/THẤP, chưa xảy ra — tài liệu FINAL ghi rủi ro còn lại) ⇒ mốc 20/12 không còn căn cứ.
 
 **Bài phân tích 23:22 — đồng ý cả bốn ý** (mục 3.5), và đo xong ý (1)(2) của «báo cáo chốt» FU-524 ngay trong đêm. Kết quả đổi nhận định: hệ số học
 (`get_learned_weights`) **không chỉ** đi vào PHASE 6 của combo — còn đi vào ít nhất `ensemble_voting.run_ensemble_prediction`,
@@ -91,12 +95,16 @@ QD-091 · QD-092 · QD-093 và đã thi hành; trường «chờ» chỉ là ch�
 phần đếm KHÁC** (đếm theo từng số); tổng 2409/3933 = **61,3%**. Hệ số w PHASE 6 hiện là 1,18–2,0 (MN gần hết chạm trần 2,0). Nhật ký dịch vụ 02–05/12 in
 hệ số mỗi lượt (ví dụ MB thứ Bảy 05/12: ml_consensus 1,608 · ai_confirm 1,478).
 
+> ⚠ **RÚT LẠI — RL-104 (06/12/2026, V11287)** — «54–64% mỗi ô là phần đếm KHÁC (đếm theo từng số)» và «61,3%» nói QUÁ CHÍNH XÁC: 2409/3933 là phần VƯỢT trần bộ chấm hằng ngày tính theo log có được (từ 27/03) — một ƯỚC TÍNH phụ thuộc giả định (log trước 27/03 thiếu, bảng không giữ lịch sử từng lượt); không chứng minh phần vượt đó do bộ ghi nào, lúc nào. Không dùng số này làm căn cứ quyết định; căn cứ là điều thấy chắc trong mã: hai bộ ghi đếm theo hai đơn vị khác nhau cộng chung vào cùng ô (V11285 mục 3.2).
+
 **(1b) Xoá-ghi lại khi nào** (`do_lan_ghi_lai.py` ⇒ `do_lan_ghi_lai_out.txt`): bộ ghi «đếm theo từng số» chỉ nằm trong hai script **chạy tay**
 `run_backfill_training.py:241` · `run_full_training.py:195`, cả hai `DELETE FROM pattern_effectiveness` rồi ghi lại; không mô-đun nào import chúng; crontab
 gọi chúng **0 dòng**. Dấu vết lần ghi lại cuối: các yếu tố bộ chấm hằng ngày không chạm (`hot_streak` 3 ô · `manual_rule` 5 ô) còn giữ giờ
 **20/02/2026 01:48:42** ⇒ lần xoá-ghi lại cuối là **20/02/2026**; từ đó chỉ bộ chấm hằng ngày cộng dồn.
 **Giới hạn bằng chứng:** bảng không có lịch sử. Trần tính từ log 27/03; nếu bộ chấm chạy 20/02–26/03 mà không có log thì phần đếm khác mỗi ô giảm tối đa ~5
 lượt (~5 điểm %) — vẫn là phần lớn. 501 dòng `scheduler_logs` có chữ «backfill» **chưa phân loại — không dùng làm căn cứ** (RM-09).
+
+> ⚠ **RÚT LẠI — RL-104 (06/12/2026, V11287)** — «lần xoá-ghi lại cuối là 20/02/2026» CHƯA chứng minh: last_updated 20/02 của hot_streak / manual_rule chỉ là MANH MỐI; crontab 0 dòng không loại trừ mọi đường chạy khác.
 
 **(2) Knowledge Weights + lọc nóng/lạnh** (đọc mã 05/12 + phép phát lại V11281):
 - Knowledge Weights: điểm tiêu thụ **duy nhất** là `combo_super.py:2223` (+ `test_knowledge.py`). Lỗi ĐÃ CHỨNG MINH: `knowledge_weights.get_weeks_since_first_learn`
@@ -169,6 +177,8 @@ Khuyến nghị **giữ (A) làm hướng**, nhưng **chỉ chốt sau bảng (4
 | 4 | Đường cài: chuẩn 13/12 hay nhanh 09/12 (cần một mã QD ngoài cửa sổ tháng)? | **chuẩn 13/12** | trước 08/12 |
 | 5 | Đếm lặp phiếu (3.4): giữ 10 phiếu QD-087 và ghi rõ «3 bộ gộp đếm lặp nguồn» trong mô tả FINAL, hay đổi cách đếm (đổi đường ra số)? | **giữ + ghi rõ** — QD-085: không nguồn nào có lợi thế, đổi cách đếm không đổi kỳ vọng | trước 13/12 |
 
+> ⚠ **RÚT LẠI — RL-104 (06/12/2026, V11287)** — lý do câu 5 «QD-085: không nguồn nào có lợi thế, đổi cách đếm không đổi kỳ vọng» viết THIẾU: kỳ vọng bằng nhau chỉ là hệ quả CỦA GIẢ ĐỊNH nguồn xổ ngẫu nhiên (kiểm nguồn V11212 không thấy quy luật ≠ chứng minh không có); đổi cách đếm CÓ đổi số được chọn. Trước khi hỏi anh: sơ đồ 10 phiếu → nguồn gốc → phần dùng chung (bản đồ đầu-cuối). Trong lúc chờ: giữ QD-087.
+
 ## 5. Đã làm gì
 
 - Workflow 6 tác nhân (chỉ đọc) phân loại 33 mục FU + 16 câu sổ quyết định ⇒ `lo_trinh_final/phan_loai.json` · `dung_lo_trinh.py` ⇒ `lo_trinh_out.txt`.
@@ -205,6 +215,8 @@ Bản này chỉ tài liệu + phép đo chỉ đọc ⇒ gỡ = `git revert` co
 - 6 mục đóng được ngay (FU-155 · FU-285 · FU-318 · FU-387 · FU-505 · FU-516) — sáng 06/12, từng mục kèm bằng chứng.
 > *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
   FU-501 (G6 01/01/2027).
+
+> ⚠ **RÚT LẠI — RL-104 (06/12/2026, V11287)** — «6 mục đóng được ngay» SAI: FU-285 đóng ở lượt rà QD-038 (hạn 15/12 — QD-091 nhóm B), không đóng lẻ; FU-387 phải kiểm sha máy chủ trước; FU-516 KHÔNG đóng với lý do «để cửa khẩn cấp gọi được» (mở cửa đó sẽ gọi deepseek-reasoner + gemini-2.5-pro mà không thêm phiếu nào). Còn đóng được kèm bằng chứng: FU-155 · FU-318 · FU-505.
 
 ## Ba lớp nguồn (§62)
 

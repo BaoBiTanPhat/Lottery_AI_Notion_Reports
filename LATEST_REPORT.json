@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-06 00:03:10",
- "tong_thu_muc": 561,
- "latest_version": "V11286",
+ "_sinh_luc_vn": "2026-12-06 00:48:12",
+ "tong_thu_muc": 562,
+ "latest_version": "V11287",
  "latest": {
-  "version": "V11286",
-  "ngay": "2026-12-05",
-  "chu_de": "LO TRINH FINAL",
-  "thu_muc": "V11286_LO_TRINH_FINAL_20261205",
+  "version": "V11287",
+  "ngay": "2026-12-06",
+  "chu_de": "DINH CHINH LO TRINH CHOI",
+  "thu_muc": "V11287_DINH_CHINH_LO_TRINH_CHOI_20261206",
   "bao_cao": [
-   "V11286_LO_TRINH_FINAL_20261205/REPORT_V11286.md"
+   "V11287_DINH_CHINH_LO_TRINH_CHOI_20261206/REPORT_V11287.md"
   ],
   "ngu_canh": [
-   "V11286_LO_TRINH_FINAL_20261205/CONVERSATION_CONTEXT_V11286_20261205.md"
+   "V11287_DINH_CHINH_LO_TRINH_CHOI_20261206/CONVERSATION_CONTEXT_V11287_20261206.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11287",
+   "ngay": "2026-12-06",
+   "chu_de": "DINH CHINH LO TRINH CHOI",
+   "thu_muc": "V11287_DINH_CHINH_LO_TRINH_CHOI_20261206",
+   "bao_cao": [
+    "V11287_DINH_CHINH_LO_TRINH_CHOI_20261206/REPORT_V11287.md"
+   ],
+   "ngu_canh": [
+    "V11287_DINH_CHINH_LO_TRINH_CHOI_20261206/CONVERSATION_CONTEXT_V11287_20261206.md"
+   ]
+  },
   {
    "version": "V11286",
    "ngay": "2026-12-05",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11273_FU482_DOT_H_RUT_LAI_N5_MB_FREQ_20261205/CONVERSATION_CONTEXT_V11273_20261205.md"
-   ]
-  },
-  {
-   "version": "V11272",
-   "ngay": "2026-12-04",
-   "chu_de": "QD095 DUNG JOB LUAT C1",
-   "thu_muc": "V11272_QD095_DUNG_JOB_LUAT_C1_20261204",
-   "bao_cao": [
-    "V11272_QD095_DUNG_JOB_LUAT_C1_20261204/REPORT_V11272.md"
-   ],
-   "ngu_canh": [
-    "V11272_QD095_DUNG_JOB_LUAT_C1_20261204/CONVERSATION_CONTEXT_V11272_20261204.md"
    ]
   }
  ]

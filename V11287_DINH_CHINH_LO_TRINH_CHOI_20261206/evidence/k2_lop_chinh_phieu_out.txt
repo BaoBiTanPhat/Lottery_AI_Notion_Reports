@@ -1,0 +1,294 @@
+K2 — CÁC LỚP CHỈNH PHIẾU AI NGOÀI COMBO · DB máy chủ (mode=ro, query_only) + journal dịch vụ + sha mã — CHỈ ĐỌC
+
+[A] sha256 mã máy chủ so với kho local (web/backend) — băm BỎ CR: cây làm việc Windows ghi CRLF (git ls-files --eol: i/lf w/crlf),
+    máy chủ LF; băm thô sẽ báo lệch giả ở tệp nào checkout ra CRLF:
+    strength_calibrator.py   KHỚP  local 44226fe9cc29 · máy chủ 44226fe9cc29
+    post_filter.py           KHỚP  local aa5483b50e68 · máy chủ aa5483b50e68
+    prediction_guard.py      KHỚP  local 7314b4416675 · máy chủ 7314b4416675
+    scheduler.py             KHỚP  local 9dbf20941b62 · máy chủ 9dbf20941b62
+    main.py                  KHỚP  local 849ae5250dea · máy chủ 849ae5250dea
+    combo_super.py           KHỚP  local b1145f6a9bd0 · máy chủ b1145f6a9bd0
+    statistical_analyzer.py  KHỚP  local 94ac97ed0084 · máy chủ 94ac97ed0084
+    database.py              KHỚP  local 2279b9a538d4 · máy chủ 2279b9a538d4
+    model_registry.py        KHỚP  local 4d421b4dedbf · máy chủ 4d421b4dedbf
+    múi giờ tiến trình máy chủ (time.strftime %z): +0700  ⇒ datetime.now() trong strength_calibrator theo múi này
+
+[B] cài đặt (app_settings):
+    rules.rule_confirm_threshold = 8
+    rules.rule_min_strength_for_chot = 5
+    rules.rule_min_strength_for_chot_MB = 6
+    rules.rule_min_strength_for_chot_MN = 5
+    rules.rule_min_strength_for_chot_MT = 5
+    rules.rule_skip_threshold = 6
+    system.ai_predict_mb_time = 17:42
+    system.ai_predict_mn_time = 05:15
+    system.ai_predict_mt_time = 16:42
+    system.prediction_mode = HYBRID
+    system.schedule_mb = 18:30
+    system.schedule_mn = 16:30
+    system.schedule_mt = 17:30
+    system.statistical_depth = 60
+    backtest (Fix5 coverage / Fix6 ev): {}
+
+[C] dòng AI chính thức 20/11–05/12 (3 AI roster, không shadow): 128 dòng
+    02–05/12: phiếu có câu trả lời 36 / 36 dòng · strength HOẶC verdict lưu ≠ gốc: 31 · strength ≠: 30 · verdict ≠: 8
+      CHOT_HA/CHOT gốc → SKIP lưu: 8 · theo dấu: {'FIX7': 3, 'FIX1': 5}
+      verdict GỐC của model: {'DE_XUAT': 1, 'CHOT_HA': 31, 'CHOT_1_SO': 4}
+      dấu trong verdict_reason (đếm dòng): {'FIX7': 3, 'FIX1': 5}
+      theo miền: {'MB': {'n': 12, 'khac': 7, 'conv': 0, 'fix1': 2, 'fix7': 0}, 'MN': {'n': 12, 'khac': 12, 'conv': 0, 'fix1': 1, 'fix7': 1}, 'MT': {'n': 12, 'khac': 12, 'conv': 0, 'fix1': 2, 'fix7': 2}}
+    20/11–05/12: phiếu có câu trả lời 124 / 128 dòng · strength HOẶC verdict lưu ≠ gốc: 107 · strength ≠: 95 · verdict ≠: 40
+      CHOT_HA/CHOT gốc → SKIP lưu: 39 · theo dấu: {'FIX1': 19, 'FIX7': 20}
+      verdict GỐC của model: {'CHOT_HA': 113, 'DE_XUAT': 6, 'None': 1, 'CHOT_1_SO': 4}
+      dấu trong verdict_reason (đếm dòng): {'FIX1': 19, 'FIX7': 20}
+      theo miền: {'MB': {'n': 42, 'khac': 27, 'conv': 0, 'fix1': 12, 'fix7': 1}, 'MN': {'n': 41, 'khac': 39, 'conv': 0, 'fix1': 5, 'fix7': 2}, 'MT': {'n': 41, 'khac': 41, 'conv': 0, 'fix1': 2, 'fix7': 17}}
+
+[D] phát lại 02–05/12 (mỗi dòng): miền · ngày · giờ · run_source · model · verdict gốc→lưu · str gốc→lưu · hệ số động (nhánh) · hiệu chỉnh dự đoán · phần dư (đã cộng lại 1,5 nếu CONV) · WR guard 14 ngày · dấu
+    Kiểm khớp: lưu phải nằm trong [hiệu chỉnh − 0,6 ; hiệu chỉnh + 0,6] (biên hậu lọc nóng/lạnh, 2 số × ±0,3), trừ 1,5 nếu có CONV;
+    riêng MB thêm trần lúc ghi min(6,0; ·) — database.save_prediction:2467-2473 «V21: MB HARD CAP».
+    MB 12-02 17:32:06 ai_chain   claude-opus-4-6   DE_XUAT→DE_XUAT  5.0→6.0  f=1.3 (cao>1,3tb n=7 cao=0 WIN=0) ⇒ 6.5 dư -0.5 [khớp có trần MB] | bảng tĩnh ×0.75 ⇒ 3.8 dư 2.2 [KHÔNG khớp] | WR guard 28.6% (n=7) | dấu []
+    MB 12-02 17:32:07 ai_chain   gemini-2.5-flash  CHOT_HA→CHOT_HA  5.0→6.0  f=1.3 (cao>1,3tb n=14 cao=0 WIN=0) ⇒ 6.5 dư -0.5 [khớp có trần MB] | bảng tĩnh ×0.55 ⇒ 2.8 dư 3.2 [KHÔNG khớp] | WR guard 50.0% (n=14) | dấu []
+    MB 12-02 17:32:07 ai_chain   gpt-oss-120b      CHOT_HA→CHOT_HA  6.0→6.0  f=1.3 (cao>1,3tb n=14 cao=0 WIN=0) ⇒ 7.8 dư -1.8 [khớp có trần MB] | bảng tĩnh ×0.7 ⇒ 4.2 dư 1.8 [KHÔNG khớp] | WR guard 42.9% (n=14) | dấu []
+    MN 12-02 05:16:00 auto_daily claude-opus-4-6   CHOT_HA→SKIP  5.5→4.1  f=0.75 (wr_cao=0=>bang_tinh n=6 cao=1 WIN=0) ⇒ 4.1 dư 0.0 [khớp] | bảng tĩnh ×0.75 ⇒ 4.1 dư 0.0 [khớp] | WR guard 66.7% (n=6) | dấu ['FIX7'] · Fix7 str_truoc_CONV=4.1<5.0
+    MN 12-02 05:16:01 auto_daily gemini-2.5-flash  CHOT_HA→CHOT_HA  7.0→7.6  f=1.0 (xap_xi=1 n=14 cao=13 WIN=2) ⇒ 7.0 dư 0.6 [khớp] | bảng tĩnh ×0.55 ⇒ 3.9 dư 3.7 [KHÔNG khớp] | WR guard 64.3% (n=14) | dấu []
+    MN 12-02 05:16:01 auto_daily gpt-oss-120b      CHOT_HA→CHOT_HA  7.0→7.6  f=1.0 (xap_xi=1 n=14 cao=4 WIN=3) ⇒ 7.0 dư 0.6 [khớp] | bảng tĩnh ×0.7 ⇒ 4.9 dư 2.7 [KHÔNG khớp] | WR guard 42.9% (n=14) | dấu []
+    MT 12-02 16:35:39 ai_chain   claude-opus-4-6   CHOT_HA→SKIP  6.3→4.4  f=0.75 (wr_cao=0=>bang_tinh n=7 cao=1 WIN=0) ⇒ 4.7 dư -0.3 [khớp] | bảng tĩnh ×0.75 ⇒ 4.7 dư -0.3 [khớp] | WR guard 57.1% (n=7) | dấu ['FIX7'] · Fix7 str_truoc_CONV=4.4<5.0
+    MT 12-02 16:35:39 ai_chain   gemini-2.5-flash  CHOT_HA→CHOT_HA  6.8→8.9  f=1.3 (cao>1,3tb n=14 cao=4 WIN=2) ⇒ 8.8 dư 0.1 [khớp] | bảng tĩnh ×0.55 ⇒ 3.7 dư 5.2 [KHÔNG khớp] | WR guard 50.0% (n=14) | dấu []
+    MT 12-02 16:35:40 ai_chain   gpt-oss-120b      CHOT_HA→CHOT_HA  7.1→5.3  f=0.7 (wr_cao=0=>bang_tinh n=14 cao=1 WIN=1) ⇒ 5.0 dư 0.3 [khớp] | bảng tĩnh ×0.7 ⇒ 5.0 dư 0.3 [khớp] | WR guard 50.0% (n=14) | dấu []
+    MB 12-03 17:30:58 ai_chain   claude-opus-4-6   CHOT_HA→SKIP  5.0→6.0  f=1.3 (cao>1,3tb n=8 cao=0 WIN=0) ⇒ 6.5 dư -0.5 [khớp có trần MB] | bảng tĩnh ×0.75 ⇒ 3.8 dư 2.2 [KHÔNG khớp] | WR guard 37.5% (n=8) | dấu ['FIX1'] · Fix1 WR ghi=38.0%
+    MB 12-03 17:30:58 ai_chain   gemini-2.5-flash  CHOT_HA→CHOT_HA  5.2→6.0  f=1.3 (cao>1,3tb n=14 cao=0 WIN=0) ⇒ 6.8 dư -0.8 [khớp có trần MB] | bảng tĩnh ×0.55 ⇒ 2.9 dư 3.1 [KHÔNG khớp] | WR guard 57.1% (n=14) | dấu []
+    MB 12-03 17:30:58 ai_chain   gpt-oss-120b      CHOT_HA→CHOT_HA  6.0→6.0  f=1.3 (cao>1,3tb n=14 cao=0 WIN=0) ⇒ 7.8 dư -1.8 [khớp có trần MB] | bảng tĩnh ×0.7 ⇒ 4.2 dư 1.8 [KHÔNG khớp] | WR guard 42.9% (n=14) | dấu []
+    MN 12-03 05:15:57 auto_daily claude-opus-4-6   CHOT_HA→CHOT_HA  7.5→5.6  f=0.75 (wr_cao=0=>bang_tinh n=7 cao=1 WIN=0) ⇒ 5.6 dư 0.0 [khớp] | bảng tĩnh ×0.75 ⇒ 5.6 dư 0.0 [khớp] | WR guard 71.4% (n=7) | dấu []
+    MN 12-03 05:15:57 auto_daily gemini-2.5-flash  CHOT_HA→CHOT_HA  7.5→6.9  f=1.0 (xap_xi=1 n=14 cao=13 WIN=2) ⇒ 7.5 dư -0.6 [khớp] | bảng tĩnh ×0.55 ⇒ 4.1 dư 2.8 [KHÔNG khớp] | WR guard 57.1% (n=14) | dấu []
+    MN 12-03 05:15:57 auto_daily gpt-oss-120b      CHOT_HA→CHOT_HA  9.0→8.7  f=1.0 (xap_xi=1 n=14 cao=5 WIN=3) ⇒ 9.0 dư -0.3 [khớp] | bảng tĩnh ×0.7 ⇒ 6.3 dư 2.4 [KHÔNG khớp] | WR guard 42.9% (n=14) | dấu []
+    MT 12-03 16:36:41 ai_chain   claude-opus-4-6   CHOT_HA→CHOT_HA  6.5→5.0  f=0.75 (wr_cao=0=>bang_tinh n=8 cao=1 WIN=0) ⇒ 4.9 dư 0.1 [khớp] | bảng tĩnh ×0.75 ⇒ 4.9 dư 0.1 [khớp] | WR guard 50.0% (n=8) | dấu []
+    MT 12-03 16:36:41 ai_chain   gemini-2.5-flash  CHOT_HA→CHOT_HA  7.9→9.8  f=1.3 (cao>1,3tb n=14 cao=5 WIN=2) ⇒ 10.0 dư -0.2 [khớp] | bảng tĩnh ×0.55 ⇒ 4.3 dư 5.5 [KHÔNG khớp] | WR guard 50.0% (n=14) | dấu []
+    MT 12-03 16:36:41 ai_chain   gpt-oss-120b      CHOT_HA→CHOT_HA  8.0→5.4  f=0.7 (wr_cao=0=>bang_tinh n=14 cao=1 WIN=1) ⇒ 5.6 dư -0.2 [khớp] | bảng tĩnh ×0.7 ⇒ 5.6 dư -0.2 [khớp] | WR guard 42.9% (n=14) | dấu []
+    MB 12-04 17:31:42 ai_chain   claude-opus-4-6   CHOT_1_SO→CHOT_1_SO  5.0→6.0  f=1.3 (cao>1,3tb n=9 cao=0 WIN=0) ⇒ 6.5 dư -0.5 [khớp có trần MB] | bảng tĩnh ×0.75 ⇒ 3.8 dư 2.2 [KHÔNG khớp] | WR guard 33.3% (n=9) | dấu []
+    MB 12-04 17:31:42 ai_chain   gemini-2.5-flash  CHOT_HA→CHOT_HA  5.0→6.0  f=1.3 (cao>1,3tb n=14 cao=0 WIN=0) ⇒ 6.5 dư -0.5 [khớp có trần MB] | bảng tĩnh ×0.55 ⇒ 2.8 dư 3.2 [KHÔNG khớp] | WR guard 57.1% (n=14) | dấu []
+    MB 12-04 17:31:43 ai_chain   gpt-oss-120b      CHOT_HA→CHOT_HA  6.0→6.0  f=1.3 (cao>1,3tb n=14 cao=0 WIN=0) ⇒ 7.8 dư -1.8 [khớp có trần MB] | bảng tĩnh ×0.7 ⇒ 4.2 dư 1.8 [KHÔNG khớp] | WR guard 50.0% (n=14) | dấu []
+    MN 12-04 05:15:39 auto_daily claude-opus-4-6   CHOT_1_SO→CHOT_1_SO  5.5→4.2  f=0.75 (wr_cao=0=>bang_tinh n=8 cao=1 WIN=0) ⇒ 4.1 dư 0.1 [khớp] | bảng tĩnh ×0.75 ⇒ 4.1 dư 0.1 [khớp] | WR guard 62.5% (n=8) | dấu []
+    MN 12-04 05:15:39 auto_daily gemini-2.5-flash  CHOT_HA→CHOT_HA  6.5→6.7  f=1.0 (xap_xi=1 n=14 cao=12 WIN=2) ⇒ 6.5 dư 0.2 [khớp] | bảng tĩnh ×0.55 ⇒ 3.6 dư 3.1 [KHÔNG khớp] | WR guard 64.3% (n=14) | dấu []
+    MN 12-04 05:15:39 auto_daily gpt-oss-120b      CHOT_HA→CHOT_HA  5.0→5.1  f=1.0 (xap_xi=1 n=14 cao=6 WIN=3) ⇒ 5.0 dư 0.1 [khớp] | bảng tĩnh ×0.7 ⇒ 3.5 dư 1.6 [KHÔNG khớp] | WR guard 42.9% (n=14) | dấu []
+    MT 12-04 16:39:27 ai_chain   claude-opus-4-6   CHOT_1_SO→CHOT_1_SO  5.5→3.8  f=0.75 (wr_cao=0=>bang_tinh n=9 cao=1 WIN=0) ⇒ 4.1 dư -0.3 [khớp] | bảng tĩnh ×0.75 ⇒ 4.1 dư -0.3 [khớp] | WR guard 55.6% (n=9) | dấu []
+    MT 12-04 16:39:27 ai_chain   gemini-2.5-flash  CHOT_HA→CHOT_HA  6.5→6.6  f=1.0 (xap_xi=1 n=14 cao=6 WIN=2) ⇒ 6.5 dư 0.1 [khớp] | bảng tĩnh ×0.55 ⇒ 3.6 dư 3.0 [KHÔNG khớp] | WR guard 42.9% (n=14) | dấu []
+    MT 12-04 16:39:27 ai_chain   gpt-oss-120b      CHOT_HA→SKIP  5.0→3.8  f=0.7 (wr_cao=0=>bang_tinh n=14 cao=1 WIN=0) ⇒ 3.5 dư 0.3 [khớp] | bảng tĩnh ×0.7 ⇒ 3.5 dư 0.3 [khớp] | WR guard 42.9% (n=14) | dấu ['FIX7'] · Fix7 str_truoc_CONV=3.8<5.0
+    MB 12-05 17:33:00 ai_chain   claude-opus-4-6   CHOT_HA→SKIP  6.0→6.0  f=1.3 (cao>1,3tb n=10 cao=0 WIN=0) ⇒ 7.8 dư -1.8 [khớp có trần MB] | bảng tĩnh ×0.75 ⇒ 4.5 dư 1.5 [KHÔNG khớp] | WR guard 30.0% (n=10) | dấu ['FIX1'] · Fix1 WR ghi=30.0%
+    MB 12-05 17:33:00 ai_chain   gemini-2.5-flash  CHOT_HA→CHOT_HA  6.0→6.0  f=1.3 (cao>1,3tb n=14 cao=0 WIN=1) ⇒ 7.8 dư -1.8 [khớp có trần MB] | bảng tĩnh ×0.55 ⇒ 3.3 dư 2.7 [KHÔNG khớp] | WR guard 64.3% (n=14) | dấu []
+    MB 12-05 17:33:01 ai_chain   gpt-oss-120b      CHOT_HA→CHOT_HA  6.0→6.0  f=1.3 (cao>1,3tb n=14 cao=0 WIN=0) ⇒ 7.8 dư -1.8 [khớp có trần MB] | bảng tĩnh ×0.7 ⇒ 4.2 dư 1.8 [KHÔNG khớp] | WR guard 50.0% (n=14) | dấu []
+    MN 12-05 05:15:40 auto_daily claude-opus-4-6   CHOT_1_SO→CHOT_1_SO  5.5→4.4  f=0.75 (wr_cao=0=>bang_tinh n=9 cao=1 WIN=0) ⇒ 4.1 dư 0.3 [khớp] | bảng tĩnh ×0.75 ⇒ 4.1 dư 0.3 [khớp] | WR guard 55.6% (n=9) | dấu []
+    MN 12-05 05:15:41 auto_daily gemini-2.5-flash  CHOT_HA→CHOT_HA  6.5→6.8  f=1.0 (xap_xi=1 n=14 cao=11 WIN=2) ⇒ 6.5 dư 0.3 [khớp] | bảng tĩnh ×0.55 ⇒ 3.6 dư 3.2 [KHÔNG khớp] | WR guard 57.1% (n=14) | dấu []
+    MN 12-05 05:15:41 auto_daily gpt-oss-120b      CHOT_HA→SKIP  8.0→7.7  f=1.0 (xap_xi=1 n=14 cao=6 WIN=2) ⇒ 8.0 dư -0.3 [khớp] | bảng tĩnh ×0.7 ⇒ 5.6 dư 2.1 [KHÔNG khớp] | WR guard 35.7% (n=14) | dấu ['FIX1'] · Fix1 WR ghi=36.0%
+    MT 12-05 16:40:57 ai_chain   claude-opus-4-6   CHOT_HA→CHOT_HA  8.0→6.1  f=0.75 (wr_cao=0=>bang_tinh n=10 cao=1 WIN=1) ⇒ 6.0 dư 0.1 [khớp] | bảng tĩnh ×0.75 ⇒ 6.0 dư 0.1 [khớp] | WR guard 60.0% (n=10) | dấu []
+    MT 12-05 16:40:57 ai_chain   gemini-2.5-flash  CHOT_HA→SKIP  6.5→6.6  f=1.0 (xap_xi=1 n=14 cao=6 WIN=2) ⇒ 6.5 dư 0.1 [khớp] | bảng tĩnh ×0.55 ⇒ 3.6 dư 3.0 [KHÔNG khớp] | WR guard 35.7% (n=14) | dấu ['FIX1'] · Fix1 WR ghi=36.0%
+    MT 12-05 16:40:57 ai_chain   gpt-oss-120b      CHOT_HA→SKIP  7.0→5.1  f=0.7 (wr_cao=0=>bang_tinh n=14 cao=1 WIN=0) ⇒ 4.9 dư 0.2 [khớp] | bảng tĩnh ×0.7 ⇒ 4.9 dư 0.2 [khớp] | WR guard 35.7% (n=14) | dấu ['FIX1'] · Fix1 WR ghi=36.0%
+    ⇒ phần dư trong [−0,6; +0,6] (CHƯA tính trần MB): mô hình HỆ SỐ ĐỘNG 29/36 · mô hình BẢNG TĨNH 12/36
+    ⇒ CÓ tính trần MB 6,0 lúc ghi: mô hình HỆ SỐ ĐỘNG 36/36 · mô hình BẢNG TĨNH 12/36
+
+    V9.3b (dấu «V9.3b-repredict-after-MT» toàn bảng predictions): số dòng 0 · ngày đầu None · ngày cuối None
+    run_source theo miền 20/11–05/12 (mọi model): MB:ai_chain=71 · MB:rerun_post_mt=112 · MN:auto_daily=176 · MT:ai_chain=71 · MT:auto_daily=112
+
+    giờ + run_source dòng AI theo miền-ngày 02–05/12:
+      12-02 MB: claude@17:32:06/ai_chain · gemini@17:32:07/ai_chain · gpt@17:32:07/ai_chain
+      12-02 MN: claude@05:16:00/auto_daily · gemini@05:16:01/auto_daily · gpt@05:16:01/auto_daily
+      12-02 MT: claude@16:35:39/ai_chain · gemini@16:35:39/ai_chain · gpt@16:35:40/ai_chain
+      12-03 MB: claude@17:30:58/ai_chain · gemini@17:30:58/ai_chain · gpt@17:30:58/ai_chain
+      12-03 MN: claude@05:15:57/auto_daily · gemini@05:15:57/auto_daily · gpt@05:15:57/auto_daily
+      12-03 MT: claude@16:36:41/ai_chain · gemini@16:36:41/ai_chain · gpt@16:36:41/ai_chain
+      12-04 MB: claude@17:31:42/ai_chain · gemini@17:31:42/ai_chain · gpt@17:31:43/ai_chain
+      12-04 MN: claude@05:15:39/auto_daily · gemini@05:15:39/auto_daily · gpt@05:15:39/auto_daily
+      12-04 MT: claude@16:39:27/ai_chain · gemini@16:39:27/ai_chain · gpt@16:39:27/ai_chain
+      12-05 MB: claude@17:33:00/ai_chain · gemini@17:33:00/ai_chain · gpt@17:33:01/ai_chain
+      12-05 MN: claude@05:15:40/auto_daily · gemini@05:15:41/auto_daily · gpt@05:15:41/auto_daily
+      12-05 MT: claude@16:40:57/ai_chain · gemini@16:40:57/ai_chain · gpt@16:40:57/ai_chain
+
+[E] combo-super 01/10–05/12: 198 dòng
+    verdict 20/11–05/12: {'SKIP': 48}
+    verdict 02–05/12: {'SKIP': 12}
+    verdict 01/10–05/12: {'SKIP': 198}
+    verdict combo-super toàn bảng (verdict, ngày cuối, số dòng): [['SKIP', '2026-12-05', 878], ['CHOT_HA', '2026-07-25', 35], ['CHOT', '2026-02-15', 1]]
+    status combo-super 21/11–05/12 theo miền (ngưỡng thích nghi đọc WIN/(WIN+LOSE) 14 ngày): [['MB', 'LOSE', 9], ['MB', 'PARTIAL', 6], ['MN', 'LOSE', 6], ['MN', 'PARTIAL', 5], ['MN', 'WIN', 4], ['MT', 'LOSE', 10], ['MT', 'PARTIAL', 4], ['MT', 'WIN', 1]]
+    12-02 MB ai_chain 17:32 str=3.2 SKIP · ⚡ SUPER: Chỉ 1/3 models đồng thuận, strength=3.2 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+    12-02 MN auto_daily 05:16 str=3.7 SKIP · ⚡ SUPER: Chỉ 2/3 models đồng thuận, strength=3.7 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+    12-02 MT ai_chain 16:35 str=5.0 SKIP · ⚡ SUPER: Chỉ 2/3 models đồng thuận, strength=5.0 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+    12-03 MB ai_chain 17:30 str=3.2 SKIP · ⚡ SUPER: Chỉ 1/3 models đồng thuận, strength=3.2 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+    12-03 MN auto_daily 05:15 str=5.2 SKIP · ⚡ SUPER: Chỉ 3/3 models đồng thuận, strength=5.2 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+    12-03 MT ai_chain 16:36 str=3.2 SKIP · ⚡ SUPER: Chỉ 1/3 models đồng thuận, strength=3.2 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+    12-04 MB ai_chain 17:31 str=3.5 SKIP · ⚡ SUPER: Chỉ 1/3 models đồng thuận, strength=3.5 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+    12-04 MN auto_daily 05:15 str=3.2 SKIP · ⚡ SUPER: Chỉ 1/3 models đồng thuận, strength=3.2 — không đủ tín hiệu [need ≥2votes+≥6.0str]
+    12-04 MT ai_chain 16:39 str=5.0 SKIP · ⚡ SUPER: Chỉ 2/3 models đồng thuận, strength=5.0 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+    12-05 MB ai_chain 17:33 str=5.0 SKIP · ⚡ SUPER: Chỉ 2/3 models đồng thuận, strength=5.0 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+    12-05 MN auto_daily 05:15 str=4.7 SKIP · ⚡ SUPER: Chỉ 2/3 models đồng thuận, strength=4.7 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+    12-05 MT ai_chain 16:40 str=3.2 SKIP · ⚡ SUPER: Chỉ 1/3 models đồng thuận, strength=3.2 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+
+[F] bundle 02–05/12 — hệ số GHI TRONG source_predictions_json (miền|model|run_source ⇒ {verdict_weight lane_weight: số bundle}):
+    MB|claude-opus-4-6|ai_chain                  {'vw=1.0 lw=1.0': 2, 'vw=0.7 lw=1.0': 2}
+    MB|combo-super|ai_chain                      {'vw=0.7 lw=1.0': 4}
+    MB|gemini-2.5-flash|ai_chain                 {'vw=1.5 lw=1.0': 4}
+    MB|gpt-oss-120b|ai_chain                     {'vw=1.5 lw=1.0': 4}
+    MB|lstm|rerun_post_mt                        {'vw=1.5 lw=1.0': 4}
+    MB|meta-learning|rerun_post_mt               {'vw=1.5 lw=1.0': 4}
+    MB|random-forest|rerun_post_mt               {'vw=1.5 lw=1.0': 3}
+    MB|smart-ensemble|rerun_post_mt              {'vw=0.4 lw=1.0': 4}
+    MB|smart-ml|rerun_post_mt                    {'vw=1.5 lw=1.0': 4}
+    MB|xgboost|rerun_post_mt                     {'vw=1.5 lw=1.0': 4}
+    MN|claude-opus-4-6|auto_daily                {'vw=0.7 lw=1.0': 1, 'vw=1.5 lw=1.0': 1, 'vw=1.0 lw=1.0': 2}
+    MN|combo-super|auto_daily                    {'vw=0.7 lw=1.0': 4}
+    MN|gemini-2.5-flash|auto_daily               {'vw=1.5 lw=1.0': 4}
+    MN|gpt-oss-120b|auto_daily                   {'vw=1.5 lw=1.0': 3, 'vw=0.7 lw=1.0': 1}
+    MN|lstm|auto_daily                           {'vw=1.5 lw=1.0': 4}
+    MN|meta-learning|auto_daily                  {'vw=1.5 lw=1.0': 4}
+    MN|random-forest|auto_daily                  {'vw=1.5 lw=1.0': 4}
+    MN|smart-ensemble|auto_daily                 {'vw=0.7 lw=1.0': 2, 'vw=1.5 lw=1.0': 2}
+    MN|smart-ml|auto_daily                       {'vw=1.5 lw=1.0': 4}
+    MN|xgboost|auto_daily                        {'vw=1.5 lw=1.0': 4}
+    MT|claude-opus-4-6|ai_chain                  {'vw=0.4 lw=0.95': 1, 'vw=1.5 lw=0.95': 2}
+    MT|combo-super|ai_chain                      {'vw=0.7 lw=0.95': 4}
+    MT|gemini-2.5-flash|ai_chain                 {'vw=1.5 lw=0.95': 3, 'vw=0.4 lw=0.95': 1}
+    MT|gpt-oss-120b|ai_chain                     {'vw=1.5 lw=0.95': 2, 'vw=0.7 lw=0.95': 2}
+    MT|lstm|auto_daily                           {'vw=1.5 lw=1.0': 4}
+    MT|meta-learning|auto_daily                  {'vw=1.5 lw=1.0': 4}
+    MT|random-forest|auto_daily                  {'vw=1.5 lw=1.0': 4}
+    MT|smart-ensemble|auto_daily                 {'vw=1.5 lw=1.0': 2, 'vw=0.7 lw=1.0': 2}
+    MT|smart-ml|auto_daily                       {'vw=1.5 lw=1.0': 4}
+    MT|xgboost|auto_daily                        {'vw=1.5 lw=1.0': 4}
+    PP-1 dampener (sự kiện theo bundle): {}
+
+[G] smart-ml · smart-ensemble · 4 ML 20/11–05/12 (verdict · dấu guard):
+    lstm            n=48 verdict {'CHOT_HA': 48} dấu {}
+    meta-learning   n=48 verdict {'CHOT_HA': 42, 'SKIP': 6} dấu {}
+    random-forest   n=48 verdict {'CHOT_HA': 48} dấu {}
+    smart-ensemble  n=48 verdict {'SKIP': 35, 'CHOT_HA': 12, 'CHOT': 1} dấu {'FIX1': 1, 'FIX7': 3}
+    smart-ml        n=48 verdict {'SKIP': 18, 'CHOT': 21, 'CHOT_HA': 9} dấu {'FIX1': 17, 'CONV': 5, 'FIX7': 1}
+    xgboost         n=48 verdict {'CHOT_HA': 41, 'SKIP': 7} dấu {}
+    smart có dấu guard 02–05/12: {"smart-ensemble": [["2026-12-02", "MB", "rerun_post_mt", "SKIP", ["FIX7"]], ["2026-12-03", "MB", "rerun_post_mt", "SKIP", ["FIX7"]]], "smart-ml": [["2026-12-02", "MT", "auto_daily", "CHOT_HA", ["CONV"]]]}
+
+[H] scheduler_logs 02–05/12 (giờ VN = log_time + 7): 38 dòng
+    02/12 05:15:02  [TOKEN_ROSTER] region=MN version=token_call_roster/2026.12.01-1 core=['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'] challenger=[] loai_bo=[] quarantined=['gpt-5-mini', 'gpt-5.4']
+    02/12 05:16:00    📐 Strength calibrated: 5.5 → 4.1 (claude-opus-4-6)
+    02/12 16:34:46  [TOKEN_ROSTER] region=MT version=token_call_roster/2026.12.01-1 core=['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'] challenger=[] loai_bo=[] quarantined=['gpt-5-mini', 'gpt-5.4']
+    02/12 16:35:39    📐 Strength calibrated: 6.3 → 4.7 (claude-opus-4-6)
+    02/12 16:35:39    📐 Strength calibrated: 6.8 → 8.8 (gemini-2.5-flash)
+    02/12 16:35:40    📐 Strength calibrated: 7.1 → 5.0 (gpt-oss-120b)
+    02/12 17:31:07  [TOKEN_ROSTER] region=MB version=token_call_roster/2026.12.01-1 core=['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'] challenger=[] loai_bo=[] quarantined=['gpt-5-mini', 'gpt-5.4']
+    02/12 17:32:06    📐 Strength calibrated: 5.0 → 6.5 (claude-opus-4-6)
+    02/12 17:32:06    📐 Strength calibrated: 5.0 → 6.5 (gemini-2.5-flash)
+    02/12 17:32:07    📐 Strength calibrated: 6.0 → 7.8 (gpt-oss-120b)
+    03/12 05:15:00  [TOKEN_ROSTER] region=MN version=token_call_roster/2026.12.01-1 core=['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'] challenger=[] loai_bo=[] quarantined=['gpt-5-mini', 'gpt-5.4']
+    03/12 05:15:57    📐 Strength calibrated: 7.5 → 5.6 (claude-opus-4-6)
+    03/12 16:35:48  [TOKEN_ROSTER] region=MT version=token_call_roster/2026.12.01-1 core=['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'] challenger=[] loai_bo=[] quarantined=['gpt-5-mini', 'gpt-5.4']
+    03/12 16:36:40    📐 Strength calibrated: 6.5 → 4.9 (claude-opus-4-6)
+    03/12 16:36:41    📐 Strength calibrated: 7.9 → 10.0 (gemini-2.5-flash)
+    03/12 16:36:41    📐 Strength calibrated: 8.0 → 5.6 (gpt-oss-120b)
+    03/12 17:30:07  [TOKEN_ROSTER] region=MB version=token_call_roster/2026.12.01-1 core=['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'] challenger=[] loai_bo=[] quarantined=['gpt-5-mini', 'gpt-5.4']
+    03/12 17:30:58    📐 Strength calibrated: 5.0 → 6.5 (claude-opus-4-6)
+    03/12 17:30:58    📐 Strength calibrated: 5.2 → 6.8 (gemini-2.5-flash)
+    03/12 17:30:58    📐 Strength calibrated: 6.0 → 7.8 (gpt-oss-120b)
+    04/12 05:15:00  [TOKEN_ROSTER] region=MN version=token_call_roster/2026.12.01-1 core=['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'] challenger=[] loai_bo=[] quarantined=['gpt-5-mini', 'gpt-5.4']
+    04/12 05:15:38    📐 Strength calibrated: 5.5 → 4.1 (claude-opus-4-6)
+    04/12 16:38:46  [TOKEN_ROSTER] region=MT version=token_call_roster/2026.12.01-1 core=['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'] challenger=[] loai_bo=[] quarantined=['gpt-5-mini', 'gpt-5.4']
+    04/12 16:39:27    📐 Strength calibrated: 5.5 → 4.1 (claude-opus-4-6)
+    04/12 16:39:27    📐 Strength calibrated: 5.0 → 3.5 (gpt-oss-120b)
+    04/12 17:30:38  [TOKEN_ROSTER] region=MB version=token_call_roster/2026.12.01-1 core=['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'] challenger=[] loai_bo=[] quarantined=['gpt-5-mini', 'gpt-5.4']
+    04/12 17:31:42    📐 Strength calibrated: 5.0 → 6.5 (claude-opus-4-6)
+    04/12 17:31:42    📐 Strength calibrated: 5.0 → 6.5 (gemini-2.5-flash)
+    04/12 17:31:43    📐 Strength calibrated: 6.0 → 7.8 (gpt-oss-120b)
+    05/12 05:15:00  [TOKEN_ROSTER] region=MN version=token_call_roster/2026.12.01-1 core=['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'] challenger=[] loai_bo=[] quarantined=['gpt-5-mini', 'gpt-5.4']
+    05/12 05:15:40    📐 Strength calibrated: 5.5 → 4.1 (claude-opus-4-6)
+    05/12 16:39:48  [TOKEN_ROSTER] region=MT version=token_call_roster/2026.12.01-1 core=['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'] challenger=[] loai_bo=[] quarantined=['gpt-5-mini', 'gpt-5.4']
+    05/12 16:40:57    📐 Strength calibrated: 8.0 → 6.0 (claude-opus-4-6)
+    05/12 16:40:57    📐 Strength calibrated: 7.0 → 4.9 (gpt-oss-120b)
+    05/12 17:31:39  [TOKEN_ROSTER] region=MB version=token_call_roster/2026.12.01-1 core=['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-oss-120b'] challenger=[] loai_bo=[] quarantined=['gpt-5-mini', 'gpt-5.4']
+    05/12 17:33:00    📐 Strength calibrated: 6.0 → 7.8 (claude-opus-4-6)
+    05/12 17:33:00    📐 Strength calibrated: 6.0 → 7.8 (gemini-2.5-flash)
+    05/12 17:33:01    📐 Strength calibrated: 6.0 → 7.8 (gpt-oss-120b)
+
+[I] journal dịch vụ ngày 05/12 (giờ VN): tổng 3838 dòng, lọc 86 dòng (POST-FILTER · GUARD · ngưỡng/strength combo) · rc=0
+    05:00:07  [GUARD] Fix3-V2: Moderate convergence — '75' chosen by 3 models (OK — positive signal)
+    05:00:07  [SCHEDULER]   [GUARD] ℹ️ Fix3-V2: Moderate convergence — '75' đã được 3 model chọn. V5.9.11: herding ở mức này = tín hiệu tích cực.
+    05:00:08  [GUARD] smart-ml@MT WR=85.7% → PASS
+    05:00:08  [GUARD] Fix3-V2: Moderate convergence — '75' chosen by 3 models (OK — positive signal)
+    05:00:08  [SCHEDULER]   [GUARD] ℹ️ Fix3-V2: Moderate convergence — '75' đã được 3 model chọn. V5.9.11: herding ở mức này = tín hiệu tích cực.
+    05:00:11  [GUARD] Fix3-V2: Moderate convergence — '69' chosen by 2 models (OK — positive signal)
+    05:00:11  [SCHEDULER]   [GUARD] ℹ️ Fix3-V2: Moderate convergence — '69' đã được 2 model chọn. V5.9.11: herding ở mức này = tín hiệu tích cực.
+    05:00:12  [GUARD] smart-ml@MN WR=78.6% → PASS
+    05:00:12  [GUARD] Fix3-V2: Moderate convergence — '69' chosen by 2 models (OK — positive signal)
+    05:00:12  [SCHEDULER]   [GUARD] ℹ️ Fix3-V2: Moderate convergence — '69' đã được 2 model chọn. V5.9.11: herding ở mức này = tín hiệu tích cực.
+    05:00:15  [MB_CAP] 2026-12-05 meta-learning: strength 6.5 → 6.0 (hard cap)
+    05:00:15  [MB_CAP] 2026-12-05 xgboost: strength 6.5 → 6.0 (hard cap)
+    05:00:16  [GUARD] Fix3-V2: Moderate convergence — '55' chosen by 2 models (OK — positive signal)
+    05:00:16  [SCHEDULER]   [GUARD] ℹ️ Fix3-V2: Moderate convergence — '55' đã được 2 model chọn. V5.9.11: herding ở mức này = tín hiệu tích cực.
+    05:00:16  [MB_CAP] 2026-12-05 xgboost: strength 6.5 → 6.0 (hard cap)
+    05:00:17  [GUARD] smart-ml@MB WR=57.1% → PASS
+    05:00:17  [MB_CAP] 2026-12-05 smart-ml: strength 7.9 → 6.0 (hard cap)
+    05:00:17  [MB_CAP] 2026-12-05 meta-learning: strength 6.5 → 6.0 (hard cap)
+    05:00:18  [MB_CAP] 2026-12-05 xgboost: strength 6.5 → 6.0 (hard cap)
+    05:15:40  [POST-FILTER] ✅ 57 → HOT zone, bonus +0.3
+    05:15:40  [POST-FILTER] 📊 Kết quả: ['57'] → ['57'] (adj: +0.3)
+    05:15:40  [POST-FILTER] ✅ 57 → HOT zone, bonus +0.3
+    05:15:40  [POST-FILTER] ▪️ 16 → NEUTRAL zone
+    05:15:40  [POST-FILTER] 📊 Kết quả: ['57', '16'] → ['57', '16'] (adj: +0.3)
+    05:15:40  [GUARD] gemini-2.5-flash@MN WR=57.1% → PASS
+    05:15:41  [POST-FILTER] ▪️ 16 → NEUTRAL zone
+    05:15:41  [POST-FILTER] ⚠️ 63 → COOL zone, penalty -0.3
+    05:15:41  [POST-FILTER] 📊 Kết quả: ['16', '63'] → ['16', '63'] (adj: -0.3)
+    05:15:41  [GUARD] gpt-oss-120b@MN WR=35.7% → SKIP
+    05:15:41    🎛️ [UNIFIED] MN: 2 ML + 1 AI = 3 models (GOP_TRA_LOI_CHINH_THUC)
+    05:15:41    🏆 Selected: ['meta-learning', 'xgboost', 'gpt-oss-120b']
+    05:15:41    📊 Strength breakdown: base=5.0(ML×2) + wr_mod=-0.3(avg_wr=52%) + ai=0.0 + cr=0 + div=0 = 4.7
+    05:15:41    📐 Adaptive thresholds: 10 samples, LOW (30%) → moderate increase (V5.8 anti-cycle)
+    16:39:42  [MB_CAP] 2026-12-05 meta-learning: strength 6.5 → 6.0 (hard cap)
+    16:39:42  [MB_CAP] 2026-12-05 xgboost: strength 6.5 → 6.0 (hard cap)
+    16:39:43  [GUARD] Fix3-V2: Moderate convergence — '55' chosen by 2 models (OK — positive signal)
+    16:39:43  [SCHEDULER]   [GUARD] ℹ️ Fix3-V2: Moderate convergence — '55' đã được 2 model chọn. V5.9.11: herding ở mức này = tín hiệu tích cực.
+    16:39:43  [MB_CAP] 2026-12-05 xgboost: strength 6.5 → 6.0 (hard cap)
+    16:39:44  [GUARD] smart-ml@MB WR=57.1% → PASS
+    16:39:44  [MB_CAP] 2026-12-05 smart-ml: strength 7.9 → 6.0 (hard cap)
+    16:39:44  [MB_CAP] 2026-12-05 meta-learning: strength 6.5 → 6.0 (hard cap)
+    16:39:45  [MB_CAP] 2026-12-05 xgboost: strength 6.5 → 6.0 (hard cap)
+    16:39:46  [MB_CAP] 2026-12-05 meta-learning: strength 6.5 → 6.0 (hard cap)
+    16:39:47  [MB_CAP] 2026-12-05 xgboost: strength 6.5 → 6.0 (hard cap)
+    16:40:57  [POST-FILTER] ✅ 43 → WARM zone, bonus +0.1
+    16:40:57  [POST-FILTER] 📊 Kết quả: ['43'] → ['43'] (adj: +0.1)
+    16:40:57  [GUARD] claude-opus-4-6@MT WR=60.0% → PASS
+    16:40:57  [POST-FILTER] ✅ 43 → WARM zone, bonus +0.1
+    16:40:57  [POST-FILTER] ▪️ 54 → NEUTRAL zone
+    16:40:57  [POST-FILTER] 📊 Kết quả: ['43', '54'] → ['43', '54'] (adj: +0.1)
+    16:40:57  [GUARD] gemini-2.5-flash@MT WR=35.7% → SKIP
+    16:40:57  [POST-FILTER] ✅ 43 → WARM zone, bonus +0.1
+    16:40:57  [POST-FILTER] ✅ 20 → WARM zone, bonus +0.1
+    16:40:57  [POST-FILTER] 📊 Kết quả: ['43', '20'] → ['43', '20'] (adj: +0.2)
+    16:40:57  [GUARD] gpt-oss-120b@MT WR=35.7% → SKIP
+    16:40:57    🎛️ [UNIFIED] MT: 2 ML + 1 AI = 3 models (GOP_TRA_LOI_CHINH_THUC)
+    16:40:57    🏆 Selected: ['random-forest', 'lstm', 'claude-opus-4-6']
+    16:40:58    📊 Strength breakdown: base=3.5(ML×1) + wr_mod=-0.3(avg_wr=47%) + ai=0.0 + cr=0 + div=0 = 3.2
+    16:40:58    📐 Adaptive thresholds: 10 samples, LOW (0%) → moderate increase (V5.8 anti-cycle)
+    17:31:33  [MB_CAP] 2026-12-05 meta-learning: strength 6.4 → 6.0 (hard cap)
+    17:31:34  [MB_CAP] 2026-12-05 xgboost: strength 6.5 → 6.0 (hard cap)
+    17:31:35  [MB_CAP] 2026-12-05 xgboost: strength 6.5 → 6.0 (hard cap)
+    17:31:35  [GUARD] smart-ml@MB WR=57.1% → PASS
+    17:31:35  [MB_CAP] 2026-12-05 smart-ml: strength 7.9 → 6.0 (hard cap)
+    17:31:36  [MB_CAP] 2026-12-05 meta-learning: strength 6.4 → 6.0 (hard cap)
+    17:31:36  [MB_CAP] 2026-12-05 xgboost: strength 6.5 → 6.0 (hard cap)
+    17:31:37  [MB_CAP] 2026-12-05 combo-no-token: strength 7.1 → 6.0 (hard cap)
+    17:31:37  [MB_CAP] 2026-12-05 meta-learning: strength 6.4 → 6.0 (hard cap)
+    17:31:37  [MB_CAP] 2026-12-05 xgboost: strength 6.5 → 6.0 (hard cap)
+    17:33:00  [POST-FILTER] ✅ 34 → WARM zone, bonus +0.1
+    17:33:00  [POST-FILTER] 📊 Kết quả: ['34'] → ['34'] (adj: +0.1)
+    17:33:00  [GUARD] claude-opus-4-6@MB WR=30.0% → SKIP
+    17:33:00  [MB_CAP] 2026-12-05 claude-opus-4-6: strength 7.9 → 6.0 (hard cap)
+    17:33:00  [POST-FILTER] ✅ 34 → WARM zone, bonus +0.1
+    17:33:00  [POST-FILTER] ▪️ 43 → NEUTRAL zone
+    17:33:00  [POST-FILTER] 📊 Kết quả: ['34', '43'] → ['34', '43'] (adj: +0.1)
+    17:33:00  [GUARD] gemini-2.5-flash@MB WR=64.3% → PASS
+    17:33:00  [MB_CAP] 2026-12-05 gemini-2.5-flash: strength 7.9 → 6.0 (hard cap)
+    17:33:01  [POST-FILTER] ✅ 34 → WARM zone, bonus +0.1
+    17:33:01  [POST-FILTER] 📊 Kết quả: ['34'] → ['34'] (adj: +0.1)
+    17:33:01  [GUARD] gpt-oss-120b@MB WR=50.0% → PASS
+    17:33:01  [MB_CAP] 2026-12-05 gpt-oss-120b: strength 7.9 → 6.0 (hard cap)
+    17:33:01    🎛️ [UNIFIED] MB: 2 ML + 1 AI = 3 models (GOP_TRA_LOI_CHINH_THUC)
+    17:33:01    🏆 Selected: ['gemini-2.5-flash', 'xgboost', 'random-forest']
+    17:33:01    📊 Strength breakdown: base=5.0(ML×2) + wr_mod=-0.3(avg_wr=27%) + ai=0.0 + cr=0.3 + div=0 = 5.0
+    17:33:01    📐 Adaptive thresholds: 8 samples, LOW (0%) → moderate increase (V5.8 anti-cycle)
+
+Cột predictions: id, date, target_region, source_regions, ai_model, main_numbers, analysis_text, phase_type, cluster, pivot, strength, verdict, verdict_reason, status, hit_numbers, hit_level, hit_details, created_at, verified_at, pick_count, hit_count, reasoning_json, pre_result_numbers, pre_result_strength, pre_result_status, pre_result_hit_count, repredict_verdict, run_source, convergence_flag, prediction_before, verified_station_count, policy_version_ref, week_slot, context_integrity, run_id, late, reasoning_tokens
+Cột final_bundles: id, date, region, bach_thu, lo2, lo3, xien2, xien3, policy_version_ref, source_predictions_json, generation_method, consensus_level, model_count, top_score, is_fallback, status, notes, created_at, updated_at, bach_thu_status, lo2_status, lo3_status, xien2_status, xien3_status, verified_at, bundle_version

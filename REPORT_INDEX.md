@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-06 00:03:10 (giờ VN) · **561 thư mục báo cáo**
+**Sinh lúc:** 2026-12-06 00:48:12 (giờ VN) · **562 thư mục báo cáo**
 
-**Mới nhất: `V11286`** — LO TRINH FINAL · 2026-12-05
+**Mới nhất: `V11287`** — DINH CHINH LO TRINH CHOI · 2026-12-06
 
-- [REPORT_V11286.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11286_LO_TRINH_FINAL_20261205/REPORT_V11286.md)
-- [CONVERSATION_CONTEXT_V11286_20261205.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11286_LO_TRINH_FINAL_20261205/CONVERSATION_CONTEXT_V11286_20261205.md)
+- [REPORT_V11287.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11287_DINH_CHINH_LO_TRINH_CHOI_20261206/REPORT_V11287.md)
+- [CONVERSATION_CONTEXT_V11287_20261206.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11287_DINH_CHINH_LO_TRINH_CHOI_20261206/CONVERSATION_CONTEXT_V11287_20261206.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11287` | 2026-12-06 | DINH CHINH LO TRINH CHOI | [REPORT_V11287.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11287_DINH_CHINH_LO_TRINH_CHOI_20261206/REPORT_V11287.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11287_DINH_CHINH_LO_TRINH_CHOI_20261206/CONVERSATION_CONTEXT_V11287_20261206.md) | ✓ |
 | `V11286` | 2026-12-05 | LO TRINH FINAL | [REPORT_V11286.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11286_LO_TRINH_FINAL_20261205/REPORT_V11286.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11286_LO_TRINH_FINAL_20261205/CONVERSATION_CONTEXT_V11286_20261205.md) | ✓ |
 | `V11285` | 2026-12-05 | RA PHAN TICH 2 BAN DO COMBO | [REPORT_V11285.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205/REPORT_V11285.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205/CONVERSATION_CONTEXT_V11285_20261205.md) | ✓ |
 | `V11284` | 2026-12-05 | QD096 FU521 FU522 PHASE20 DA CAI | [REPORT_V11284.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/REPORT_V11284.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/CONVERSATION_CONTEXT_V11284_20261205.md) | ✓ |
