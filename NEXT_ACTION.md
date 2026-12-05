@@ -2,14 +2,14 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-05 07:55:00 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-05 08:04:19 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
 | `FU-520` | `DD1012` | Dừng job luật + bộ canh _v10648 sau 14b — ĐÃ CÀI (QD-095 A + C1); chờ  | **05/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-482` | `TK0612` | 17 đề xuất rút lại MỚI (N1–N17) — ĐỢT A → J XONG (RL-079 → RL-090 | **06/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-482` | `TK0612` | 17 đề xuất rút lại MỚI (N1–N17) — ĐỢT A → K XONG (RL-079 → RL-090 | **06/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-486` | `TD0312` | LSTM «đứng yên» — ngày đầu sau Câu D-3 top-10 đổi hẳn; ĐĂNG KÝ NGƯỠNG  | **06/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-454` | `KS0712-1` | Cổng tự kiểm `_v10800` hết đỏ (lượt 30/11 0 FAIL | **07/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-233` | `HT0712` | Dừng job tối ưu trọng số Chủ nhật 03:00 — owner duyệt (QD-086 C6); thi | **07/12** | `OWNER_LOCK` |
@@ -51,7 +51,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11275` — FU482 DOT J RUT LAI N15 B8 V10687 (2026-12-05)
+**Báo cáo mới nhất:** `V11276` — FU482 DOT K RUT LAI N9 KIEM KE (2026-12-05)
 
 ---
 

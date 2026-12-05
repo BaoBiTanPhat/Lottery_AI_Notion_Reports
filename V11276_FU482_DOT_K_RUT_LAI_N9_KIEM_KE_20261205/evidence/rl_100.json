@@ -1,0 +1,20 @@
+[
+ {
+  "id": "RL-100",
+  "ngay_rut": "2026-12-05",
+  "cho_goc": "kho riêng docs/KIEM_KE_DON_DEP_20260821.md (tóm tắt «21 bảng, tổng 6,5 MB» · bảng phân loại + «424 job» · tiêu đề Nhóm 2 «16 bảng» · «Tổng thu về 6,5 MB» · bảng câu hỏi) · docs/CAT_GIAM_MODEL_VA_TON_DONG_20260821.md (bảng tài liệu) · docs/KE_HOACH_DON_DEP_20261126.md mục 0a (bộ số thay thế 26/11) · kho công khai V11098_FU416_KIEM_KE_DUYET_GOP_20260821/ (REPORT ×4 · CONVERSATION_CONTEXT ×1) · V11200_PHUONG_AN_DON_DEP_DAY_DU_20261126/evidence/KE_HOACH_DON_DEP_20261126_ban_cong_khai.md (bộ số thay thế). Danh sách: docs/phien_20261202/fu482/ra_soat_IVb_N1_N17.md (mục N9)",
+  "nguyen_van_cau_sai": "«Nhịp chạy: **91 dòng crontab** trên máy chủ + **424 job** khác nhau trong tiến trình» · «> **thật sự không ai đọc** chỉ có **21 bảng, tổng 6,5 MB — bằng 0,9%**.» · «## Nhóm 2 — 16 bảng NGỪNG GHI >90 ngày NHƯNG CÒN NGƯỜI ĐỌC» · «| 251 bảng · 741 MB · **21 bảng/6,5 MB** không ai đọc |» · «| 91 dòng crontab · 424 job APScheduler |» · (26/11) «(2) «16 bảng ngừng ghi còn người đọc», đúng là 27 bảng (131,1 MB), có 13 bảng bị sót; (3) «6,5 MB», đúng là 8,17 MB khi tính cả chỉ mục»",
+  "dieu_dung": "«424» là lượt chạy mỗi ngày (nhật ký 24–28/11: 425 · 424 · 425 · 424 · 420 lượt của 43 · 42 · 43 · 42 · 38 job), không phải số job. Số bảng / dung lượng 21/08 và bộ số thay thế 26/11 không tái lập được (không có kết quả đã commit) — rút cả hai. Số tái lập được gần nhất 29/11, cùng định nghĩa >90 ngày: 72 bảng — còn đọc 43 (144,5 MB) · không ai đọc 29 (28,0 MB); thước 7 ngày: 47 (144,7 MB) · 33 (28,2 MB).",
+  "phep_do_tai_lap": "docs/phien_20261205/fu482/n9_dem_lai.py (+ n9_dem_lai_out.txt) — đọc docs/tong_ket_20261129/ma_nguon/c_journal.json (c_journal.py) + d_tong_hop.json (d_tong_hop.py)",
+  "quyet_dinh_da_dua_tren_so_sai": "Không có — QD-070 (21/08) mục (2) «kiểm kê read-only, không cắt gì»; chưa bảng nào bị xoá theo các số này.",
+  "dau_hieu": [
+   "424 job APScheduler",
+   "**424 job** khác nhau",
+   "21 bảng/6,5 MB",
+   "21 bảng, tổng 6,5 MB",
+   "16 bảng ngừng ghi >90 ngày NHƯNG còn người đọc",
+   "27 bảng (131,1 MB)"
+  ],
+  "bao_cao": "V11276_* REPORT mục 3"
+ }
+]

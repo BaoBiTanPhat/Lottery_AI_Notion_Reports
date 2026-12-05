@@ -1,0 +1,12 @@
+FU-482 N9 — thử hai chiều cổng `_v11085` với dấu hiệu RL-100 (3 tệp công khai)
+[chiều 1] bản HEAD — CHƯA chèn: thoát 1
+    sổ rút lại : docs\SO_RUT_LAI.json · 100 mục (bản 2026-12-05 · V11276)
+    quét       : 3 tệp báo cáo mới
+    ✗ 0_REPORT_V11098.md:223 — trích «424 job APScheduler» (RL-100) KHÔNG kèm nhãn rút lại
+    ✗ 0_REPORT_V11098.md:222 — trích «21 bảng/6,5 MB» (RL-100) KHÔNG kèm nhãn rút lại
+    dòng   : | 251 bảng · 741 MB · **21 bảng/6,5 MB** không ai đọc | `dbstat` + quét điểm đọc |
+    ✗ [cổng] PRJ_RETRACTION_SILENT — 2 chỗ trích lại kết luận đã rút
+[chiều 2] bản ĐÃ chèn: thoát 0
+    quét       : 3 tệp báo cáo mới
+    ✓ [cổng] PRJ_RETRACTION=SACH — không chỗ nào trích lại kết luận đã rút
+THU_CHAN_N9=DAT · chiều 1 chặn 2 chỗ RL-100 (thoát 1) · chiều 2 thoát 0

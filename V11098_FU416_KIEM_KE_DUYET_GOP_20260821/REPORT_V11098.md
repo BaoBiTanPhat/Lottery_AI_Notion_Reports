@@ -134,6 +134,9 @@ Dựng lại bằng **đóng bao từ `main.py` + `scheduler.py` + 60 script tro
 > dữ liệu cũ tới đâu.
 
 **16 bảng ngừng ghi >90 ngày NHƯNG còn người đọc** ⇒ `RETIRED`, **không** `DROP` (tiền lệ
+
+> ⚠ **RÚT LẠI — RL-100 (05/12/2026, V11276 · FU-482 N9):** sổ kiểm kê 21/08 «424 job khác nhau trong tiến trình» · «thật sự không ai đọc chỉ có 21 bảng, tổng 6,5 MB» · «16 bảng ngừng ghi >90 ngày nhưng còn người đọc» và bộ số thay thế ghi 26/11 «27 bảng (131,1 MB) · 13 bảng bị sót · 8,17 MB» — (1) «424» là **LƯỢT chạy mỗi ngày**, không phải số job: nhật ký 24–28/11 (`docs/tong_ket_20261129/ma_nguon/c_journal.py` → `c_journal.json`) 425 · 424 · 425 · 424 · 420 lượt/ngày của 43 · 42 · 43 · 42 · 38 job; (2)(3) số bảng / dung lượng 21/08 và bộ số thay thế 26/11 đều **KHÔNG tái lập được** (không có phép đo hay kết quả đã commit) ⇒ rút cả hai, không dùng làm căn cứ (RM-17). Số tái lập được gần nhất — 29/11 (`d_tong_hop.py` → `d_tong_hop.json`, 260 bảng), CÙNG định nghĩa «ngừng ghi >90 ngày» (lần ghi cuối trước 31/08): **72 bảng — mã sống còn đọc 43 (144,5 MB) · không mã sống nào đọc 29 (28,0 MB)**; theo thước 7 ngày của chính bản 29/11: 47 (144,7 MB) · 33 (28,2 MB). Khác ngày, khác số bảng (251 → 260) — không phải số thay thẳng cho 21/08. Đo lại: `docs/phien_20261205/fu482/n9_dem_lai.py`. Quyết định đã dựa vào: không có — QD-070 (21/08) mục (2) «kiểm kê read-only, không cắt gì»; chưa bảng nào bị xoá theo các số này. Chi tiết: sổ rút lại (kho riêng) RL-100.
+
 `FU-391`). Nặng nhất: `users` im **193 ngày / 45 điểm đọc** · `pattern_rules` im **176 ngày /
 35 điểm đọc** — cắt là hỏng thật.
 
@@ -222,6 +225,8 @@ nhật ký           0 dòng lỗi
 | 251 bảng · 741 MB · **21 bảng/6,5 MB** không ai đọc | `dbstat` + quét điểm đọc |
 | 91 dòng crontab · 424 job APScheduler | `crontab -l` · `journalctl` |
 
+> ⚠ **RÚT LẠI — RL-100 (05/12/2026, V11276 · FU-482 N9):** sổ kiểm kê 21/08 «424 job khác nhau trong tiến trình» · «thật sự không ai đọc chỉ có 21 bảng, tổng 6,5 MB» · «16 bảng ngừng ghi >90 ngày nhưng còn người đọc» và bộ số thay thế ghi 26/11 «27 bảng (131,1 MB) · 13 bảng bị sót · 8,17 MB» — (1) «424» là **LƯỢT chạy mỗi ngày**, không phải số job: nhật ký 24–28/11 (`docs/tong_ket_20261129/ma_nguon/c_journal.py` → `c_journal.json`) 425 · 424 · 425 · 424 · 420 lượt/ngày của 43 · 42 · 43 · 42 · 38 job; (2)(3) số bảng / dung lượng 21/08 và bộ số thay thế 26/11 đều **KHÔNG tái lập được** (không có phép đo hay kết quả đã commit) ⇒ rút cả hai, không dùng làm căn cứ (RM-17). Số tái lập được gần nhất — 29/11 (`d_tong_hop.py` → `d_tong_hop.json`, 260 bảng), CÙNG định nghĩa «ngừng ghi >90 ngày» (lần ghi cuối trước 31/08): **72 bảng — mã sống còn đọc 43 (144,5 MB) · không mã sống nào đọc 29 (28,0 MB)**; theo thước 7 ngày của chính bản 29/11: 47 (144,7 MB) · 33 (28,2 MB). Khác ngày, khác số bảng (251 → 260) — không phải số thay thẳng cho 21/08. Đo lại: `docs/phien_20261205/fu482/n9_dem_lai.py`. Quyết định đã dựa vào: không có — QD-070 (21/08) mục (2) «kiểm kê read-only, không cắt gì»; chưa bảng nào bị xoá theo các số này. Chi tiết: sổ rút lại (kho riêng) RL-100.
+
 ### `DOC_SAID`
 
 | tài liệu ghi gì | lệch? |
@@ -292,6 +297,8 @@ GĐ-2 và GĐ-3 **không có gì để gỡ** (chỉ thêm hai tài liệu).
 | 3 | `scheduler_logs` 261.650 dòng · `gan_signal_shadow_v100` 246.000 dòng | **hỏi riêng: giữ nhật ký bao nhiêu ngày** — 59% dung lượng nằm ở đây |
 | 4 | 18 chỗ còn lại của lỗi thứ-tự-ngẫu-nhiên | **ĐO trước** ở `/du-doan`, rồi mới bàn vá |
 
+> ⚠ **RÚT LẠI — RL-100 (05/12/2026, V11276 · FU-482 N9):** sổ kiểm kê 21/08 «424 job khác nhau trong tiến trình» · «thật sự không ai đọc chỉ có 21 bảng, tổng 6,5 MB» · «16 bảng ngừng ghi >90 ngày nhưng còn người đọc» và bộ số thay thế ghi 26/11 «27 bảng (131,1 MB) · 13 bảng bị sót · 8,17 MB» — (1) «424» là **LƯỢT chạy mỗi ngày**, không phải số job: nhật ký 24–28/11 (`docs/tong_ket_20261129/ma_nguon/c_journal.py` → `c_journal.json`) 425 · 424 · 425 · 424 · 420 lượt/ngày của 43 · 42 · 43 · 42 · 38 job; (2)(3) số bảng / dung lượng 21/08 và bộ số thay thế 26/11 đều **KHÔNG tái lập được** (không có phép đo hay kết quả đã commit) ⇒ rút cả hai, không dùng làm căn cứ (RM-17). Số tái lập được gần nhất — 29/11 (`d_tong_hop.py` → `d_tong_hop.json`, 260 bảng), CÙNG định nghĩa «ngừng ghi >90 ngày» (lần ghi cuối trước 31/08): **72 bảng — mã sống còn đọc 43 (144,5 MB) · không mã sống nào đọc 29 (28,0 MB)**; theo thước 7 ngày của chính bản 29/11: 47 (144,7 MB) · 33 (28,2 MB). Khác ngày, khác số bảng (251 → 260) — không phải số thay thẳng cho 21/08. Đo lại: `docs/phien_20261205/fu482/n9_dem_lai.py`. Quyết định đã dựa vào: không có — QD-070 (21/08) mục (2) «kiểm kê read-only, không cắt gì»; chưa bảng nào bị xoá theo các số này. Chi tiết: sổ rút lại (kho riêng) RL-100.
+
 ### Cảnh báo giữ nguyên
 
 > **22/08 là ngày SẠCH ĐẦU TIÊN của `CTX-18.4`** — và nay còn thêm một điều: **prompt đã ổn định**,
@@ -320,3 +327,5 @@ dẹp chỉ thu được 6,5 MB / 741 MB = 0,9%** — **12 bảng lớn nhất c
 hỏi lộ ra khi đếm**: `system_alerts` im 102 ngày · `pnl_daily_*` im 93 ngày; ⑨ ghi **còn 18 chỗ**
 cùng lỗi thứ-tự-ngẫu-nhiên, **4 chỗ nặng nhất xếp hạng chính bộ số công bố** — phải **ĐO trước**;
 ⑩ ghi **bảy mục chờ owner duyệt gộp sáng 22/08** tại `docs/DUYET_GOP_2208.md`.
+
+> ⚠ **RÚT LẠI — RL-100 (05/12/2026, V11276 · FU-482 N9):** sổ kiểm kê 21/08 «424 job khác nhau trong tiến trình» · «thật sự không ai đọc chỉ có 21 bảng, tổng 6,5 MB» · «16 bảng ngừng ghi >90 ngày nhưng còn người đọc» và bộ số thay thế ghi 26/11 «27 bảng (131,1 MB) · 13 bảng bị sót · 8,17 MB» — (1) «424» là **LƯỢT chạy mỗi ngày**, không phải số job: nhật ký 24–28/11 (`docs/tong_ket_20261129/ma_nguon/c_journal.py` → `c_journal.json`) 425 · 424 · 425 · 424 · 420 lượt/ngày của 43 · 42 · 43 · 42 · 38 job; (2)(3) số bảng / dung lượng 21/08 và bộ số thay thế 26/11 đều **KHÔNG tái lập được** (không có phép đo hay kết quả đã commit) ⇒ rút cả hai, không dùng làm căn cứ (RM-17). Số tái lập được gần nhất — 29/11 (`d_tong_hop.py` → `d_tong_hop.json`, 260 bảng), CÙNG định nghĩa «ngừng ghi >90 ngày» (lần ghi cuối trước 31/08): **72 bảng — mã sống còn đọc 43 (144,5 MB) · không mã sống nào đọc 29 (28,0 MB)**; theo thước 7 ngày của chính bản 29/11: 47 (144,7 MB) · 33 (28,2 MB). Khác ngày, khác số bảng (251 → 260) — không phải số thay thẳng cho 21/08. Đo lại: `docs/phien_20261205/fu482/n9_dem_lai.py`. Quyết định đã dựa vào: không có — QD-070 (21/08) mục (2) «kiểm kê read-only, không cắt gì»; chưa bảng nào bị xoá theo các số này. Chi tiết: sổ rút lại (kho riêng) RL-100.

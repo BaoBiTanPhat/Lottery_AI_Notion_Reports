@@ -129,6 +129,8 @@ người đọc**.
   không ai đọc     :  21 bảng ·   6,5 MB  = 0,9%
 ```
 
+> ⚠ **RÚT LẠI — RL-100 (05/12/2026, V11276 · FU-482 N9):** sổ kiểm kê 21/08 «424 job khác nhau trong tiến trình» · «thật sự không ai đọc chỉ có 21 bảng, tổng 6,5 MB» · «16 bảng ngừng ghi >90 ngày nhưng còn người đọc» và bộ số thay thế ghi 26/11 «27 bảng (131,1 MB) · 13 bảng bị sót · 8,17 MB» — (1) «424» là **LƯỢT chạy mỗi ngày**, không phải số job: nhật ký 24–28/11 (`docs/tong_ket_20261129/ma_nguon/c_journal.py` → `c_journal.json`) 425 · 424 · 425 · 424 · 420 lượt/ngày của 43 · 42 · 43 · 42 · 38 job; (2)(3) số bảng / dung lượng 21/08 và bộ số thay thế 26/11 đều **KHÔNG tái lập được** (không có phép đo hay kết quả đã commit) ⇒ rút cả hai, không dùng làm căn cứ (RM-17). Số tái lập được gần nhất — 29/11 (`d_tong_hop.py` → `d_tong_hop.json`, 260 bảng), CÙNG định nghĩa «ngừng ghi >90 ngày» (lần ghi cuối trước 31/08): **72 bảng — mã sống còn đọc 43 (144,5 MB) · không mã sống nào đọc 29 (28,0 MB)**; theo thước 7 ngày của chính bản 29/11: 47 (144,7 MB) · 33 (28,2 MB). Khác ngày, khác số bảng (251 → 260) — không phải số thay thẳng cho 21/08. Đo lại: `docs/phien_20261205/fu482/n9_dem_lai.py`. Quyết định đã dựa vào: không có — QD-070 (21/08) mục (2) «kiểm kê read-only, không cắt gì»; chưa bảng nào bị xoá theo các số này. Chi tiết: sổ rút lại (kho riêng) RL-100.
+
 **12 bảng lớn nhất chiếm 437 MB = 59% — và cả 12 đều đang được đọc.**
 
 Nên câu trả lời trung thực cho *«dọn dẹp app»* là: **dọn bảng chết không phải chỗ có tiền.**

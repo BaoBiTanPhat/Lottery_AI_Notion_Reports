@@ -1,0 +1,16 @@
+FU-482 N9 — đếm lại từ kết quả đã commit (đúc kết 29/11) · chỉ đọc
+
+[1] Nhật ký dịch vụ 2026-11-23T20:10:00+0700 → 2026-11-29T19:40:00+0700 — ngày đủ 24 giờ:
+    2026-11-24: 425 lượt chạy · 43 job khác nhau
+    2026-11-25: 424 lượt chạy · 42 job khác nhau
+    2026-11-26: 425 lượt chạy · 43 job khác nhau
+    2026-11-27: 424 lượt chạy · 42 job khác nhau
+    2026-11-28: 420 lượt chạy · 38 job khác nhau
+    ⇒ «424» khớp SỐ LƯỢT mỗi ngày (420–425), không phải số job (38–43)
+
+[2] Bảng DB 29/11: 260 bảng · có ngày ghi cuối 246 · không có 14
+    thước 7 ngày (chính bản 29/11): GHI_7N 165 (725.0 MB) · KHOA 4 (216.3 MB) · NGUNG_GHI_CON_DOC 47 (144.7 MB) · NGUNG_GHI_KHONG_AI_DOC 33 (28.2 MB) · RONG 11 (0.1 MB)
+    thước >90 ngày (lần ghi cuối trước 31/08 — định nghĩa sổ 21/08, đo tại 29/11): 72 bảng · mã sống còn đọc 43 (144.5 MB) · không mã sống nào đọc 29 (27.97 MB)
+
+[3] Trạng thái 21/08: KHÔNG có kết quả đã commit (bản 29/11 so với nền nen_2108.json ở scratchpad — chưa commit) ⇒ ba số 21/08 và bộ số thay thế 26/11 («27 bảng (131,1 MB) · 13 bảng bị sót · 8,17 MB» — chỉ có câu khẳng định ở KE_HOACH_DON_DEP_20261126.md) KHÔNG tái lập được.
+KQ_N9: 424 = lượt/ngày (420–425 lượt · 38–43 job) | 29/11 >90 ngày: 72 bảng · còn đọc 43 (144.5 MB) · không ai đọc 29 (28.0 MB) | 29/11 7 ngày: còn đọc 47 (144.7 MB) · không ai đọc 33 (28.2 MB) | 21/08 + 26/11 = KHÔNG TÁI LẬP
