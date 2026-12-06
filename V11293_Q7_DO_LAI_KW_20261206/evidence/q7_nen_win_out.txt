@@ -1,0 +1,26 @@
+Q7 · CÔNG TẮC KNOWLEDGE WEIGHTS — NỀN «TRÚNG CẢ HAI SỐ» VÀ CHẾ ĐỘ KW (chỉ đọc ảnh chụp DB; không chấm model)
+ảnh chụp: đồng bộ 2026-12-06T07:19:35.392916+07:00 · tuổi 0.12 giờ · sha khớp manifest: True
+
+(1) NỀN một ngày = P(2 số khác nhau chọn ngẫu nhiên CÙNG có mặt trong đuôi đã xổ) — kết quả 2026-06-01 → 2026-12-05
+   MN: 188 ngày · nền trung bình 18.3%/ngày · theo số đài: 3 đài 17.1% (161 ngày) · 4 đài 26.0% (27 ngày)
+   MT: 188 ngày · nền trung bình 12.6%/ngày · theo số đài: 2 đài 9.1% (108 ngày) · 3 đài 17.2% (80 ngày)
+   MB: 188 ngày · nền trung bình 5.5%/ngày · theo số đài: 1 đài 5.5% (188 ngày)
+
+(2) Nếu WIN chỉ là may rủi: khả năng một lượt có ≥ 2 ngày WIN trong 7 ngày (⇒ KW LỆCH ở miền tuần học ≥ 3)
+   MN: P(≥ 2/7) = 38% · P(≥ 4/7) = 2.5%
+   MT: P(≥ 2/7) = 22% · P(≥ 4/7) = 0.6%
+   MB: P(≥ 2/7) = 5% · P(≥ 4/7) = 0.0%
+   (MN · MB tuần học 42 ⇒ ≥ 2/7 là LỆCH; MT tuần 2 ⇒ pw > aw ⇒ chỉ LỆCH khi ≥ 4/7 «ai_boosted» — xem (3).)
+
+(3) Chế độ KW dựng lại từ tham số ĐÃ LƯU trong dòng combo 2026-10-01 → 2026-12-06 (RM-11 — tái lập bản đồ 3.17)
+   MN: 67 dòng có KW · LỆCH 50 (cuối 2026-12-06) · ĐỒNG DẠNG 0 · TRUNG TÍNH 17 · không có KW 0 · tuần học {32: 1, 33: 7, 34: 7, 35: 7, 36: 7, 37: 7, 38: 7, 39: 7, 40: 7, 41: 7, 42: 3}
+   MT: 66 dòng có KW · LỆCH 14 (cuối 2026-11-21) · ĐỒNG DẠNG 39 · TRUNG TÍNH 13 · không có KW 0 · tuần học {1: 2, 2: 37, 3: 20, 4: 7}
+   MB: 66 dòng có KW · LỆCH 7 (cuối 2026-11-16) · ĐỒNG DẠNG 0 · TRUNG TÍNH 59 · không có KW 0 · tuần học {32: 1, 33: 7, 34: 7, 35: 7, 36: 7, 37: 7, 38: 7, 39: 7, 40: 7, 41: 7, 42: 2}
+
+(4) Cửa sổ 7 ngày đang dùng (lượt 06/12: date ≥ 29/11, đã dò) — status từng ngày của dòng combo-super
+   MN: 29/11 LOSE · 30/11 LOSE · 01/12 LOSE · 02/12 PARTIAL · 03/12 WIN · 04/12 LOSE · 05/12 WIN ⇒ WIN 2/7
+      ⇒ hai ngày WIN gần nhất ['2026-12-03', '2026-12-05'] còn trong cửa sổ tới hết lượt 2026-12-10: KW MN còn LỆCH ít nhất tới lượt đó (sớm nhất về trung tính ở lượt kế tiếp, nếu không có WIN mới)
+   MT: 29/11 LOSE · 30/11 PARTIAL · 01/12 LOSE · 02/12 LOSE · 03/12 LOSE · 04/12 PARTIAL · 05/12 WIN ⇒ WIN 1/7
+   MB: 29/11 PARTIAL · 30/11 PARTIAL · 01/12 LOSE · 02/12 LOSE · 03/12 PARTIAL · 04/12 LOSE · 05/12 LOSE ⇒ WIN 0/7
+
+Q7_NEN_WIN=DAT

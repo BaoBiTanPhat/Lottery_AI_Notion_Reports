@@ -1,0 +1,10 @@
+TRÍCH HỆ SỐ PHASE 6 + KW LƯỢT COMBO 2026-12-06 TỪ NHẬT KÝ DỊCH VỤ (chỉ đọc)
+
+MN: bắt đầu lượt combo 05:15:39 · 127 dòng sau mốc
+   PHASE 6: 05:15:40 dow=6 {'ml_consensus': 2.0, 'ai_confirm': 2.0, 'cross_region': 2.0, 'hot_cold': 2.0}
+   KW     : 05:15:40 Knowledge Weights (W42): PROMPT=25% · AI=45% · RULE=30% [ai_slightly_penalized] + optimizer=['convergence', 'trend', 'gan', 'recency']
+MT: chưa có lượt combo 2026-12-06 trong khung 15:55–17:10 (0 dòng nhật ký)
+MB: chưa có lượt combo 2026-12-06 trong khung 16:55–18:10 (0 dòng nhật ký)
+
+⇒ thêm 1 lượt vào c3 bổ sung · có hệ số PHASE 6: ['MN']
+TRICH_LW=DAT
