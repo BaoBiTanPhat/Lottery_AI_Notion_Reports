@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-06 16:30:24",
- "tong_thu_muc": 572,
- "latest_version": "V11297",
+ "_sinh_luc_vn": "2026-12-06 18:49:17",
+ "tong_thu_muc": 573,
+ "latest_version": "V11298",
  "latest": {
-  "version": "V11297",
+  "version": "V11298",
   "ngay": "2026-12-06",
-  "chu_de": "RA PHAN TICH 4 CHUAN BI CAI CHOI",
-  "thu_muc": "V11297_RA_PHAN_TICH_4_CHUAN_BI_CAI_CHOI_20261206",
+  "chu_de": "CAI CHOI V2 KIEM TRANG THAT",
+  "thu_muc": "V11298_CAI_CHOI_V2_KIEM_TRANG_THAT_20261206",
   "bao_cao": [
-   "V11297_RA_PHAN_TICH_4_CHUAN_BI_CAI_CHOI_20261206/REPORT_V11297.md"
+   "V11298_CAI_CHOI_V2_KIEM_TRANG_THAT_20261206/REPORT_V11298.md"
   ],
   "ngu_canh": [
-   "V11297_RA_PHAN_TICH_4_CHUAN_BI_CAI_CHOI_20261206/CONVERSATION_CONTEXT_V11297_20261206.md"
+   "V11298_CAI_CHOI_V2_KIEM_TRANG_THAT_20261206/CONVERSATION_CONTEXT_V11298_20261206.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11298",
+   "ngay": "2026-12-06",
+   "chu_de": "CAI CHOI V2 KIEM TRANG THAT",
+   "thu_muc": "V11298_CAI_CHOI_V2_KIEM_TRANG_THAT_20261206",
+   "bao_cao": [
+    "V11298_CAI_CHOI_V2_KIEM_TRANG_THAT_20261206/REPORT_V11298.md"
+   ],
+   "ngu_canh": [
+    "V11298_CAI_CHOI_V2_KIEM_TRANG_THAT_20261206/CONVERSATION_CONTEXT_V11298_20261206.md"
+   ]
+  },
   {
    "version": "V11297",
    "ngay": "2026-12-06",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/CONVERSATION_CONTEXT_V11284_20261205.md"
-   ]
-  },
-  {
-   "version": "V11283",
-   "ngay": "2026-12-05",
-   "chu_de": "FU520 DONG KIEM SONG QD095",
-   "thu_muc": "V11283_FU520_DONG_KIEM_SONG_QD095_20261205",
-   "bao_cao": [
-    "V11283_FU520_DONG_KIEM_SONG_QD095_20261205/REPORT_V11283.md"
-   ],
-   "ngu_canh": [
-    "V11283_FU520_DONG_KIEM_SONG_QD095_20261205/CONVERSATION_CONTEXT_V11283_20261205.md"
    ]
   }
  ]

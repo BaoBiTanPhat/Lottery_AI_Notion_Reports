@@ -1,0 +1,19 @@
+FU-526 cài /choi — chế độ cai · giờ máy 06/12 18:46:45
+  sha_de_xuat: 9788240ac71f83f6
+  sha_kho: 71814e721927ee24
+  sha_may_chu: 71814e721927ee24
+  kiem_choi: DAT
+  khach_choi: 401
+  khach_money_board: 401
+  khach_bundle_history: 401
+  bang: {'predictions': ['17883', '37985'], 'final_bundles': ['846', '1386'], 'lottery_results': ['16029', '16133'], 'model_daily_eval': ['17747', '26322']}
+  sau · sha_de_xuat: 9788240ac71f83f6
+  sau · sha_kho: 71814e721927ee24
+  sau · sha_may_chu: 9788240ac71f83f6
+  sau · kiem_choi: (không xét — K1 so tệp kho với máy chủ; kho chép bản mới ngay sau bước này)
+  sau · khach_choi: 401
+  sau · khach_money_board: 401
+  sau · khach_bundle_history: 401
+  sau · bang: {'predictions': ['17883', '37985'], 'final_bundles': ['846', '1386'], 'lottery_results': ['16029', '16133'], 'model_daily_eval': ['17747', '26322']}
+  kho: web/frontend/choi.html ← bản đề xuất (để kho = máy chủ; commit cùng báo cáo)
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*

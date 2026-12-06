@@ -1,0 +1,8 @@
+[FU-521 kiểm sống] ngày 2026-12-06 · giờ chạy 1746 · mốc cài 2026-12-05 21:41:55
+✓ S1 /api/reasoning MT 2026-12-06: trang_thai_luat {'trang_thai': 'TAT', 'mined_rules_mode': 'off', 'pham_vi': 'all', 'can_cu': 'QD-091 14b · QD-095'} · dòng id 37964 tạo 2026-12-06T16:39:29.738089+07:00 (sau mốc cài True) · source_weights {'prompt': 0.36, 'ai_learned': 0.4, 'manual_rules': 0.24}
+✓ S2 phục vụ /settings.js?v=20261205-qd096 sha 610552bfd1172c62 · manifest mới 610552bfd1172c62
+✓ S2 phục vụ /settings sha ae95b543884da255 · manifest mới ae95b543884da255
+✓ S3 DOM (Edge --dump-dom): ô «TẮT» · nhãn «Luật» · lớp «o-luat-tat» · khung Lý giải có dòng «Luật: TẮT …» True
+   ảnh: docs\phien_20261206\kiem_song\kiem_song_fu521_MT_1746.png
+✓ S4 journal 2026-12-06: «PHASE 3c luật tay TẮT» 3 · «[Phase 20] ⏸️ luật tay TẮT» 0 (mong 0) · «[Phase 20][THUẦN NGỮ CẢNH]» 9
+KQ_SONG_FU521=DAT

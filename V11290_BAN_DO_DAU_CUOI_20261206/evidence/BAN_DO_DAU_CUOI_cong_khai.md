@@ -39,6 +39,8 @@
 
 > **CẬP NHẬT V11297 (06/12/2026 16:30):** /choi v2 ảnh đã duyệt (theo bài TanPhatAI owner chuyển) — kiểm trước cài ĐẠT + phép kiểm trang thật chạy thử ĐẠT, cài sau 18:45 · Q12 bản 2 (bộ đọc · QD-094 · phản biện độc lập: A1 đổi đầu vào máy ⇒ duyệt như nhóm D; rút lại gốc tập giải «⭐ V6.1») · Q3 K1b thử 5 khoá ĐẠT · Q2 tên đài theo lịch chuẩn 90/90 + kế hoạch học bản chép chờ quyền · Q10/Q11 trình ngắn (`docs/phien_20261206/q10_q11/Q10_Q11_NGAN.md`).
 
+> **CẬP NHẬT V11298 (06/12/2026 18:48):** /choi v2 **ĐÃ CÀI** 06/12 18:46:45 (sha phục vụ `9788240ac71f83f6`) + **đã kiểm trên trang thật** (T1–T6 · thử chặn 5/5) — chưa nghiệm thu (anh mở trang) · FU-521 đạt đủ 3 miền (đóng) · FU-532 bảng lịch sử /choi hiện ✗ cho ngày chưa xổ.
+
 > ⚠ **RÚT LẠI — RL-108 (06/12/2026, V11291)** — «bạch thủ / BT official đổi 7/90 · lô 16/90» KHÔNG phải số FINAL đã công bố bị đổi — đó là số PHẢN THỰC TẾ (combo chạy mã hiện tại trên câu trả lời đã lưu cho cả 30 ngày rồi bỏ phiếu lại); chữ «official» làm đọc nhầm. Trên FINAL đã công bố tái tạo đúng (02/12 MT → 05/12 MB, 11 miền-ngày): tắt cả ba lớp ⇒ **BT 0/11** (tắt riêng nóng/lạnh 1/11). Phản thực tế đo lại 06/12 (bước 0 tái tạo FINAL 90/90, đội bỏ phiếu đúng từng ngày): BT 6/90 · lô 13/90 · ≥ 1 thẻ 25/90 (dựng theo cách V11281 vẫn ra 7/90, khác 2/7 ngày) — docs/phien_20261206/phat_lai/TAC_DONG_FINAL.md. «2 số combo đổi 60/90» cũng là phản thực tế.
 
 ## Cách đọc
