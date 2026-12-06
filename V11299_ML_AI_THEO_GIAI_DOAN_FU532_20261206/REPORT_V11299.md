@@ -27,11 +27,11 @@ Bản đầy đủ: `evidence/PHAN_TICH_ML_AI_GIAI_DOAN.md` (+ 4 hình). Trích 
   trước 02/12 đặc trưng lúc dự đoán lệch lúc học (V11222 đã sửa).
 - **FU-532 (/choi ✗ trước khi có kết quả):** gốc ở panel «Lịch sử /choi» — dấu vẽ `hit ? ✓ : ✗` không xét đã xổ chưa. Đề xuất đổi **3 dòng hiển thị**: ngày chưa xổ ⇒
   «⏳ CHỜ KẾT QUẢ», số «⏳», Nháy/Đài «—». Kiểm hai chiều trên dữ liệu thật đã lưu: bản đang chạy tái hiện lỗi 2 chỗ · bản đề xuất 0 lỗi · lỗi API vẫn báo đúng.
-  Kết quả về dở dang (thiếu đài) có thể làm ✗ sớm — 128 ngày gần nhất **0 lần** xảy ra. **Chờ anh duyệt ảnh, chưa cài.**
+  Kết quả về dở dang (thiếu đài) có thể làm ✗ sớm — 128 ngày gần nhất **0 lần** xảy ra. **[ĐÍNH CHÍNH V11300: đúng chữ là «chưa thấy dấu vết» — bằng chứng là lượt cào chính chỉ ghi khi đủ đài (307 lần) + các đài ghi cùng giây; «RESCRAPE 0» không chứng minh gì vì đường đó đóng băng]** **Chờ anh duyệt ảnh, chưa cài.**
 - **4 bảng khoá — đính chính phạm vi (TanPhatAI chỉ ra):** bộ cài /choi v2 chỉ so số dòng + id lớn nhất. Bổ sung so **NỘI DUNG** từng dòng có trước cài (ảnh chụp
   18:40:21 ↔ máy chủ): predictions 17.883 · final_bundles 846 · lottery_results 16.029 · model_daily_eval 17.736 khoá — **mất 0 · đổi 0**; thử chặn 2 sửa giả ⇒ báo.
 - **P2-H1 («Owner SSOT có G5»):** chú thích vào git ở `b43ebc9` (16/03); gốc là trang Notion «18_CODE_VS_OWNER_ALIGNMENT» do agent viết ~15/03 (*«owner wants
-  [ĐB,G8,G7,G5,G1,G2]»*) — không có nguyên văn lời anh; trang học thuyết «Hệ Thống Quy Luật Cross-Region» ghi MT-set 5 góc **G8/G7/G2/G1/ĐB** (không G5) ⇒ **chưa xác
+  [ĐB,G8,G7,G5,G1,G2]»*) — không có nguyên văn lời anh; trang học thuyết «Hệ Thống Quy Luật Cross-Region» ghi MT-set 5 góc **G8/G7/G2/G1/ĐB** (không G5) **[ĐÍNH CHÍNH V11300 — câu này NÓI QUÁ: trong trang đó tập 5 góc G8/G7/G2/G1/ĐB là tập dùng cho phép ĐỐI CHIẾU liên miền cùng ngày (match_check), không phải tập giải nguồn dự đoán; cùng trang có luật dự đoán MN-02 dùng **G5 đài Đắk Lắk** → MN D+1; trang do «TanPhatERP Team» soạn 12/02/2026, không phải nguyên văn owner. Kết luận giữ nguyên: chưa có nguyên văn owner yêu cầu G5 trong tập giải nguồn chung MN/MT ⇒ chưa xác minh nguồn]** ⇒ **chưa xác
   minh nguồn**, không quy cho anh.
 - **Đính chính của em:** V11296 «model MB đọc toàn bộ giải MN+MT ngày D» — **sai**, MB chỉ đọc **MT** (`meta_data_collector.py:133-137`); chèn tại chỗ (kho riêng +
   công khai); Q2 thu lại còn MT(D).
@@ -58,7 +58,7 @@ Bản đầy đủ: `evidence/PHAN_TICH_ML_AI_GIAI_DOAN.md` (+ 4 hình). Trích 
 | 42 model AI (chính thức + bóng) · so cặp · độ tin · hợp đồng (`trich_du_lieu_ai.py` · `phan_tich_ai.py`) | mục 1 · `phan_tich_ai_out.txt` |
 | AI theo 12 đời prompt (`do_ai_theo_doi_prompt.py`) | mục 1 · `do_ai_theo_doi_prompt_out.txt` |
 | dòng thời gian phương pháp ML · prompt (2 lượt đọc mã/CHANGELOG/trace, tác nhân phụ chỉ đọc; em kiểm lại tận mã các điểm dùng kết luận) | `DONG_THOI_GIAN_PHUONG_PHAP_ML.md` · `DONG_THOI_GIAN_PROMPT.md` |
-| FU-532: mọi chỗ /choi vẽ ✓/✗ + kết quả về dở dang (`do_ket_qua_do_dang.py` · `de_xuat_fu532.py`) | chỉ panel lịch sử sai; dở dang 0 lần / 128 ngày |
+| FU-532: mọi chỗ /choi vẽ ✓/✗ + kết quả về dở dang (`do_ket_qua_do_dang.py` · `de_xuat_fu532.py`) | chỉ panel lịch sử sai; dở dang 0 lần / 128 ngày **[ĐÍNH CHÍNH V11300: đúng chữ là «chưa thấy dấu vết» — bằng chứng là lượt cào chính chỉ ghi khi đủ đài (307 lần) + các đài ghi cùng giây; «RESCRAPE 0» không chứng minh gì vì đường đó đóng băng]** |
 | 4 bảng nội dung (`choi/kiem_noi_dung_4_bang.py` + `--thu-chan`) | mất 0 · đổi 0; thử chặn bắt cả 2 sửa giả |
 | P2-H1 (`git log -S` · Notion chỉ đọc) | mục 1 |
 | tài liệu lệch mã (§62) | `CHANGELOG` V11150 dòng 5423-5424 «production không truyền include_same_day_cross» ≠ mã `scheduler.py:6320-6333` (truyền `True`); `docs/CURRENT_TRUTH_SSOT.md:6185` «với MN+MT cùng ngày» ≠ mã (MB chỉ MT) |

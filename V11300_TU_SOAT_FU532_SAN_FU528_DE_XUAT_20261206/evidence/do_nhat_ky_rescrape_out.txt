@@ -1,0 +1,28 @@
+scheduler_logs phạm vi: ('2026-03-27 07:23:21', '2026-12-06 16:00:00', 386890)
+số dòng theo tháng (UTC): {'2026-05': 39283, '2026-06': 39900, '2026-07': 43663, '2026-08': 41624, '2026-09': 37043, '2026-10': 35935, '2026-11': 34464, '2026-12': 4264}
+  «RESCRAPE_SKIP» từ 01/08 VN: 0 dòng · None → None
+  «RESCRAPE_INSERTED» từ 01/08 VN: 0 dòng · None → None
+  «RESCRAPE_FAIL» từ 01/08 VN: 0 dòng · None → None
+  «RESCRAPE_NO_NEW» từ 01/08 VN: 0 dòng · None → None
+  «RESCRAPE_D2» từ 01/08 VN: 0 dòng · None → None
+  «REGION_FROZEN» từ 01/08 VN: 384 dòng · 2026-08-01 09:39:54 → 2026-12-06 11:30:31
+  «D2=INCOMPLETE» từ 01/08 VN: 0 dòng · None → None
+  «prize-card incomplete» từ 01/08 VN: 0 dòng · None → None
+  «INCOMPLETE» từ 01/08 VN: 126 dòng · 2026-08-01 07:20:54 → 2026-11-27 10:55:00
+  «thiếu đài» từ 01/08 VN: 0 dòng · None → None
+  «missing station» từ 01/08 VN: 0 dòng · None → None
+  «PARTIAL_SCRAPE» từ 01/08 VN: 0 dòng · None → None
+  «stations_found» từ 01/08 VN: 0 dòng · None → None
+mẫu dòng có chữ 'đài' / 'station' gần nhất từ job cào kết quả:
+   2026-12-06 11:30:31 · None · 🔒 [REGION_FROZEN_H2_ONLY] MB 2026-12-06: verify complete, H2 rescrape path frozen. ⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).
+   2026-12-06 11:30:31 · None · [SCRAPE_COMPLETE] MB: 1/1 stations OK, 1 retries (31s)
+   2026-12-06 11:30:00 · None · [SCRAPE_WAIT] MB no data (retry 1/30) -- waiting 30s...
+   2026-12-06 10:30:07 · None · 🤖 V10.3: Chaining AI predict MB sau MT scrape...
+   2026-12-06 10:30:01 · None · 🔒 [REGION_FROZEN_H2_ONLY] MT 2026-12-06: verify complete, H2 rescrape path frozen. ⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).
+   2026-12-06 09:38:45 · None · 🤖 V10.3: Chaining AI predict MT sau MN scrape...
+   2026-12-06 09:38:39 · None · 🔒 [REGION_FROZEN_H2_ONLY] MN 2026-12-06: verify complete, H2 rescrape path frozen. ⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).
+   2026-12-06 09:38:38 · None · [SCRAPE_COMPLETE] MN: 3/3 stations OK, 11 retries (518s)
+   2026-12-06 09:37:37 · None · [SCRAPE_WAIT] MN no data (retry 11/30) -- waiting 60s...
+   2026-12-06 09:36:37 · None · [SCRAPE_WAIT] MN no data (retry 10/30) -- waiting 60s...
+   2026-12-06 09:35:36 · None · [SCRAPE_WAIT] MN no data (retry 9/30) -- waiting 60s...
+   2026-12-06 09:34:35 · None · [SCRAPE_WAIT] MN no data (retry 8/30) -- waiting 60s...

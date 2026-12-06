@@ -1,0 +1,5 @@
+75 · 2026-09-14 10:55:00 · 🚑 [MB_WATCHDOG] 2026-09-14: MB prediction incomplete (ai_chain=5, rerun=7, bundle=1, holiday_advisory=0). Running AI chain now. Upstream: MN:3/3,D2=OK | MT:2/2,D2=OK
+22 · 2026-08-01 07:20:54 · 🚫 [SHADOW_CATCH_UP_BLOCKED_OWNER_LOCK] [MN] incomplete shadow eval 11/12; startup provider catch-up disabled to protect token cost.
+21 · 2026-08-01 10:44:45 · 🚫 [SHADOW_CATCH_UP_BLOCKED_OWNER_LOCK] [MB] incomplete shadow eval 3/11; startup provider catch-up disabled to protect token cost.
+8 · 2026-08-23 12:50:50 · 🚫 [SHADOW_CATCH_UP_BLOCKED_OWNER_LOCK] [MT] incomplete shadow eval 10/11; startup provider catch-up disabled to protect token cost.
+SCRAPE_COMPLETE từ 01/08: 307

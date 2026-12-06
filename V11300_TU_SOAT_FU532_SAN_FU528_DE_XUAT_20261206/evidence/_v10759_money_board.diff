@@ -1,0 +1,27 @@
+--- web/backend/_v10759_money_board.py (đang chạy)
++++ staging/_v10759_money_board.py (FU-528)
+@@ -1150,6 +1150,24 @@
+                     (today, _v11210_mien, _v11210_r.get("verdict"), _v11210_r.get("stake"),
+                      _v11210_r.get("method"), _now())))
+ 
++        # ═══ FU-528 (V11300 · đề xuất, chờ owner): QUA MỐC thì trang hiện NHÃN + MỨC VỐN ĐÃ KHOÁ trước giờ xổ ═══
++        # TRƯỚC: sau CUTOFF compute_board vẫn tính lại verdict/stake với chuỗi đã gồm kết quả HÔM NAY ⇒ /choi buổi tối nói khác sổ khoá
++        # (đo 28/11–06/12: 13/27 miền-ngày MT/MB — docs/phien_20261206/fu528/do_fu528_out.txt). NAY: có dòng khoá thì trả dòng khoá.
++        for _fu528_mien, _fu528_r in (out.get("regions") or {}).items():
++            if _fu528_mien not in CUTOFF or _v11210_gio < CUTOFF[_fu528_mien] or not isinstance(_fu528_r, dict):
++                continue
++            try:
++                _fu528_k = cur.execute("SELECT verdict, stake, verdict_at FROM money_board_verdict_lock WHERE date=? AND region=?",
++                                       (today, _fu528_mien)).fetchone()
++            except Exception:
++                _fu528_k = None
++            if _fu528_k and _fu528_k["verdict"]:
++                if (_fu528_k["verdict"], _fu528_k["stake"]) != (_fu528_r.get("verdict"), _fu528_r.get("stake")):
++                    _fu528_r["verdict_tinh_lai_sau_xo"] = {"verdict": _fu528_r.get("verdict"), "stake": _fu528_r.get("stake")}
++                _fu528_r["verdict"] = _fu528_k["verdict"]
++                _fu528_r["stake"] = _fu528_k["stake"]
++                _fu528_r["verdict_khoa_luc"] = _fu528_k["verdict_at"]
++
+         for _sql, _args in pending_writes:
+             try: cur.execute(_sql, _args)
+             except Exception: pass

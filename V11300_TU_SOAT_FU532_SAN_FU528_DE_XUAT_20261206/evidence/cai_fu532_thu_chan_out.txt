@@ -1,0 +1,7 @@
+  bản sạch (băm hai lần liền): ĐẠT — 0 lệch
+  giả lập predictions đổi nội dung ⇒ BẮT
+  giả lập final_bundles đổi nội dung ⇒ BẮT
+  giả lập lottery_results đổi nội dung ⇒ BẮT
+  giả lập model_daily_eval đổi nội dung ⇒ BẮT
+  giờ cấm [('05:30', True), ('06:29', True), ('15:00', True), ('18:44', True), ('19:05', True), ('18:45', False), ('23:10', False), ('06:30', False)] ⇒ ĐÚNG
+THU_CHAN_CAI_FU532=DAT · bắt 4/4

@@ -13,7 +13,7 @@
   (WIN ✓ · LOSE ✗ · trống/PENDING ⏳ · N/A «—»); không đọc được ⇒ «?».
 - **«Đã xổ» = có ít nhất MỘT dòng kết quả của miền-ngày** (`drawn = bool(stations)`). Nếu kết quả về dở dang (thiếu đài, phiếu giải chưa đủ) thì trang có thể
   vẽ ✗ sớm. Đo máy chủ (chỉ đọc, `do_ket_qua_do_dang_out.txt`): từ 01/08 **0 lần** bổ sung đài muộn (`RESCRAPE_INSERTED` 0), mọi đài cùng ngày ghi trong
-  **cùng một giây** ⇒ chưa từng xảy ra trong 128 ngày gần nhất; đường mã thì vẫn có.
+  **cùng một giây** ⇒ chưa từng xảy ra trong 128 ngày gần nhất; đường mã thì vẫn có. **[ĐÍNH CHÍNH V11300 — bằng chứng «RESCRAPE_INSERTED 0» SAI CHỖ: đường bổ sung đài bị đóng băng sau khi dò xong mỗi ngày (`REGION_FROZEN_H2_ONLY` 384 dòng từ 01/08) nên không thể ghi. Bằng chứng đúng: lượt cào chính chỉ ghi khi đủ n/n đài (`[SCRAPE_COMPLETE] … stations OK` 307 dòng từ 01/08, không dòng nào thiếu đài) + mọi đài cùng ngày ghi trong cùng một giây; nhật ký giữ từ 27/03 (`docs/phien_20261206/ml_giai_doan/do_nhat_ky_rescrape_out.txt` · `do_nhat_ky_incomplete_out.txt`). Kết luận đúng chữ: chưa thấy dấu vết kết quả dở dang]**
 
 ## Đề xuất (CHỈ đổi hiển thị — không đổi số, không đổi cách chấm, không đụng API)
 

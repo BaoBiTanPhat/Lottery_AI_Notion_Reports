@@ -32,7 +32,7 @@ nhãn luật trung thực · dấu vân tay · PB-21.0.
 **Quyết định còn mở về prompt hiện tại:** FU-531 / Q12 (gói sửa theo ma trận A-10: đạt 9 · thiếu 7 · trái 10 · chưa kiểm 1) — từng mục cần mã QD; không nhằm trúng hơn.
 Trong đó «giải nguồn MN/MT có G5»: chú thích mã `P2-H1: Owner SSOT includes G5 for MN/MT` (`gpt_analyzer.py:2558`) vào git ở `b43ebc9` (16/03); gốc là trang Notion
 «18_CODE_VS_OWNER_ALIGNMENT» (agent viết ~15/03: *«owner wants [ĐB,G8,G7,G5,G1,G2] but code PRIORITY_PRIZES missing G5»* → «PHASE 2 UPDATE. G5 gap FIXED») —
-**không có nguyên văn lời anh**; trang học thuyết «🎯 Hệ Thống Quy Luật Cross-Region» mô tả MT-set theo **5 góc G8/G7/G2/G1/ĐB** (không có G5). ⇒ **chưa xác minh
+**không có nguyên văn lời anh**; trang học thuyết «🎯 Hệ Thống Quy Luật Cross-Region» mô tả MT-set theo **5 góc G8/G7/G2/G1/ĐB** (không có G5). **[ĐÍNH CHÍNH V11300 — câu này NÓI QUÁ: trong trang đó tập 5 góc G8/G7/G2/G1/ĐB là tập dùng cho phép ĐỐI CHIẾU liên miền cùng ngày (match_check), không phải tập giải nguồn dự đoán; cùng trang có luật dự đoán MN-02 dùng **G5 đài Đắk Lắk** → MN D+1; trang do «TanPhatERP Team» soạn 12/02/2026, không phải nguyên văn owner. Kết luận giữ nguyên: chưa có nguyên văn owner yêu cầu G5 trong tập giải nguồn chung MN/MT ⇒ chưa xác minh nguồn]** ⇒ **chưa xác minh
 nguồn** — không quy cho anh.
 
 **Còn mở:** 18/01 → 16/03 không commit (chỉ có `WORK_LOG.md` trong `10a0bb5`); không có trace trước 03/04; trước 03/12 băm prompt không phủ gói ngữ cảnh + rulebook;

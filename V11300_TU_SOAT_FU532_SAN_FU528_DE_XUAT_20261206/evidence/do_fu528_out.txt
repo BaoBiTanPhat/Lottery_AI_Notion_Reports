@@ -1,0 +1,20 @@
+bản chép DB đồng bộ 06/12 18:40 (tuổi 4.6 giờ) · chép 6 giây
+bảng × cột ngày sẽ cắt theo D: 193
+FU-528 · 2026-11-07 → 2026-12-06 · 90 miền-ngày phát lại (0 lỗi) · có nhãn khoá 27
+  nhãn trang lúc 21:00 KHÁC nhãn đã khoá: 13/27 = 48% · theo miền {'MT': 9, 'MB': 4}
+  kiểu đổi: {'CÂN NHẮC → NGHỈ': 4, 'NGHỈ → CÂN NHẮC': 4, 'CHƠI → CÂN NHẮC': 3, 'CHƠI → NGHỈ': 2}
+  mức vốn khác: 13/27
+  kiểm chuẩn MT 05/12 (khoá CÂN NHẮC · trang NGHỈ): TÁI HIỆN — {'ngay': '2026-12-05', 'mien': 'MT', 'nhan_21h': 'NGHỈ', 'von_21h': 'Nghỉ hôm nay', 'pp_21h': 'MT_ST_OFFICIAL_V1', 'nhan_khoa': 'CÂN NHẮC', 'von_khoa': 'Nửa (25 điểm)', 'pp_khoa': 'MT_ST_OFFICIAL_V1', 'khoa_luc': '2026-12-05T16:56:02+07:00'}
+    2026-11-28 MT: khoá CHƠI (2026-11-28T16:56:02+07:00) · 21:00 CÂN NHẮC · vốn Full (50 điểm/số/đài) → Nửa (25 điểm)
+    2026-11-29 MT: khoá CHƠI (2026-11-29T16:56:01+07:00) · 21:00 CÂN NHẮC · vốn Full (50 điểm/số/đài) → Nửa (25 điểm)
+    2026-11-29 MB: khoá CÂN NHẮC (2026-11-29T17:56:01+07:00) · 21:00 NGHỈ · vốn Nửa (25 điểm) → Nghỉ hôm nay
+    2026-11-30 MT: khoá CHƠI (2026-11-30T16:56:02+07:00) · 21:00 CÂN NHẮC · vốn Full (50 điểm/số/đài) → Nửa (25 điểm)
+    2026-11-30 MB: khoá CHƠI (2026-11-30T17:56:02+07:00) · 21:00 NGHỈ · vốn Full (50 điểm/số/đài) → Nghỉ hôm nay
+    2026-12-01 MT: khoá CHƠI (2026-12-01T16:56:01+07:00) · 21:00 NGHỈ · vốn Full (50 điểm/số/đài) → Nghỉ hôm nay
+    2026-12-01 MB: khoá CÂN NHẮC (2026-12-01T17:56:01+07:00) · 21:00 NGHỈ · vốn Nửa (25 điểm) → Nghỉ hôm nay
+    2026-12-02 MT: khoá NGHỈ (2026-12-02T16:56:01+07:00) · 21:00 CÂN NHẮC · vốn Nghỉ hôm nay → Nửa (25 điểm)
+    2026-12-03 MT: khoá CÂN NHẮC (2026-12-03T16:58:23+07:00) · 21:00 NGHỈ · vốn Nửa (25 điểm) → Nghỉ hôm nay
+    2026-12-04 MT: khoá NGHỈ (2026-12-04T16:56:01+07:00) · 21:00 CÂN NHẮC · vốn Nghỉ hôm nay → Nửa (25 điểm)
+    2026-12-04 MB: khoá NGHỈ (2026-12-04T17:56:01+07:00) · 21:00 CÂN NHẮC · vốn Nghỉ hôm nay → Nửa (25 điểm)
+    2026-12-05 MT: khoá CÂN NHẮC (2026-12-05T16:56:02+07:00) · 21:00 NGHỈ · vốn Nửa (25 điểm) → Nghỉ hôm nay
+DO_FU528=DAT
