@@ -1,0 +1,10 @@
+phát lại bằng BẢN SỬA staging/_v10759_money_board.py
+phát lại bằng MÔ-ĐUN ĐANG PHỤC VỤ (tải từ máy chủ) · sha 6b7d94ec5429ad07
+bản chép DB đồng bộ 06/12 18:40 (tuổi 5.6 giờ) · chép 6 giây
+bảng × cột ngày sẽ cắt theo D: 193
+FU-528 · 2026-11-28 → 2026-12-06 · 27 miền-ngày phát lại (0 lỗi) · có nhãn khoá 27
+  nhãn trang lúc 21:00 KHÁC nhãn đã khoá: 0/27 = 0% · theo miền {}
+  kiểu đổi: {}
+  mức vốn khác: 0/27
+  kiểm chuẩn MT 05/12 (khoá CÂN NHẮC · trang NGHỈ): TÁI HIỆN — {'ngay': '2026-12-05', 'mien': 'MT', 'nhan_21h': 'CÂN NHẮC', 'von_21h': 'Nửa (25 điểm)', 'pp_21h': 'MT_ST_OFFICIAL_V1', 'nhan_khoa': 'CÂN NHẮC', 'von_khoa': 'Nửa (25 điểm)', 'pp_khoa': 'MT_ST_OFFICIAL_V1', 'khoa_luc': '2026-12-05T16:56:02+07:00'}
+DO_FU528=DAT

@@ -1,0 +1,19 @@
+FU-532 cài /choi lịch sử — chế độ cai · giờ máy 07/12 00:02:04
+  sha_de_xuat: 1f5d8252a3187fe3
+  sha_kho: 9788240ac71f83f6
+  sha_may_chu: 9788240ac71f83f6
+  khach_choi: 401
+  khach_money_board: 401
+  khach_choi_history: 401
+  bang: {'predictions': {'dong': 17883, 'id_max': 37985, 'moc': 37985, 'bam_dong_cu': '93d88041c3daf65f'}, 'final_bundles': {'dong': 846, 'id_max': 1386, 'moc': 1386, 'bam_dong_cu': '9d7870dcd239fa05'}, 'lottery_results': {'dong': 16029, 'id_max': 16133, 'moc': 16133, 'bam_dong_cu': 'c37e25135f903397'}, 'model_daily_eval': {'dong': 17747, 'bam_noi_dung_truoc_ngay': 'f85243c3b90f0749', 'so_dong_so': 17747}}
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+  sau · sha_de_xuat: 1f5d8252a3187fe3
+  sau · sha_kho: 9788240ac71f83f6
+  sau · sha_may_chu: 1f5d8252a3187fe3
+  sau · khach_choi: 401
+  sau · khach_money_board: 401
+  sau · khach_choi_history: 401
+  sau · bang: {'predictions': {'dong': 17883, 'id_max': 37985, 'moc': 37985, 'bam_dong_cu': '93d88041c3daf65f'}, 'final_bundles': {'dong': 846, 'id_max': 1386, 'moc': 1386, 'bam_dong_cu': '9d7870dcd239fa05'}, 'lottery_results': {'dong': 16029, 'id_max': 16133, 'moc': 16133, 'bam_dong_cu': 'c37e25135f903397'}, 'model_daily_eval': {'dong': 17747, 'bam_noi_dung_truoc_ngay': 'f85243c3b90f0749', 'so_dong_so': 17747}}
+  4 bảng khoá: nội dung dòng cũ GIỮ NGUYÊN (predictions 93d88041c3daf65f, final_bundles 9d7870dcd239fa05, lottery_results c37e25135f903397 · model_daily_eval f85243c3b90f0749)
+  kho: web/frontend/choi.html ← bản đề xuất (để kho = máy chủ; commit cùng báo cáo)
+CAI_FU532=DAT · gỡ về: python docs/phien_20261206/fu532/cai_fu532.py --go-ve (< 1 phút, không khởi động lại)

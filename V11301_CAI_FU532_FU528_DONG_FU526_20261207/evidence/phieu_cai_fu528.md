@@ -1,0 +1,13 @@
+# PHIẾU CÀI — FU-528 · /choi sau giờ xổ hiện nhãn + mức vốn ĐÃ KHOÁ trước giờ xổ (không tính lại với kết quả hôm nay)
+
+> Luật `PRJ-INSTALL-CHECKLIST-001` (QD-097). Owner duyệt 06/12 ~23:55 «mục cần anh đồng ý xử lý hết đi em» (trả lời mục «Cần anh» số 2 của tin V11300) ⇒ QD-098.
+> Viết 07/12/2026 00:10, TRƯỚC khi cài.
+
+| # | mục | nội dung |
+|---|---|---|
+| 1 | **Quyền** | Đổi đúng MỘT mô-đun máy chủ `web/backend/_v10759_money_board.py` (bản đang chạy = kho, sha bỏ CR `d2d6b52b2f68ae5a` → bản sửa `6b7d94ec5429ad07`, +18 dòng trong `compute_board`). Khối mới chỉ ĐỌC `money_board_verdict_lock` (SELECT) — không thêm câu ghi nào; route `/api/admin/money-board` giữ `require_admin`. Kiểm: khách chưa đăng nhập ⇒ `/choi` 401 · `/api/admin/money-board` 401 trước và sau. |
+| 2 | **Giờ cấm (QD-086 C7)** | Không cài 05:00–06:30 · 15:00–18:45 giờ VN, tránh phút :04–:06 (cron mỗi giờ phút :05) và phút 16 lúc 00:xx (cron máy 00:16) — `cai_fu528.py --cai` TỰ TỪ CHỐI. Không đổi số ⇒ không bắt buộc sau 18:45. Một lần khởi động lại; không trùng job nội bộ (job gần nhất 05:00). |
+| 3 | **Phép kiểm riêng từng thay đổi** | `do_fu528.py` (mã đang chạy, phát lại 21:00 từng ngày trên bản chép đã cắt dữ liệu sau D, kiểm chuẩn MT 05/12 tái hiện): nhãn tối ≠ nhãn khoá **13/27** · `do_fu528.py --ban-sua`: **0/27** · diff `staging/_v10759_money_board.diff` +18 dòng · bản sửa biên dịch được (máy dev + `py_compile` trên máy chủ trước khi thay). |
+| 4 | **Điểm dừng** | Không cài nếu: mô-đun máy chủ ≠ `d2d6b52b…` (có người sửa khác) · bản sửa ≠ `6b7d94ec…` · `py_compile` lỗi · khách không còn 401 · dịch vụ không `active`/health ≠ 200 trước cài. Gỡ ngay nếu sau khởi động lại: không lên `active` + health 200 trong 3 phút · PID không đổi · journal có Traceback · «Added job» ≠ 19 · khách không còn 401 · NỘI DUNG dòng cũ 4 bảng khoá đổi. |
+| 5 | **Gỡ về** | Bộ cài giữ lại mô-đun cũ trên máy chủ TRƯỚC khi thay (tên có giờ cài). Gỡ: `python docs/phien_20261206/fu528/cai_fu528.py --go-ve` (chép bản cũ về · so sha = `d2d6b52b…` · khởi động lại `lottery` · so PID) — dưới 2 phút; kho: `git revert`. |
+| 6 | **Kiểm sau cài** | Trên thứ ĐANG PHỤC VỤ: sha mô-đun máy chủ = `6b7d94ec…` · PID đổi · 19 «Added job» · 0 Traceback · health 200 · khách 401 · nội dung dòng cũ 4 bảng giữ nguyên (bộ cài tự so) · **phát lại bằng CHÍNH tệp tải về từ máy chủ** trên bản chép lúc 06/12 21:00 (`do_fu528.py --ban-sua` với tệp phục vụ): nhãn = dòng khoá · kiểm sống sau các mốc chốt 07/12 (MN 16:00 · MT 17:00 · MB 18:00): nhãn trang = dòng khoá. Báo riêng **đã cài** · **đã kiểm** · **nghiệm thu** (owner mở /choi buổi tối). |

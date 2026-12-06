@@ -1,0 +1,14 @@
+FU-528 cài /choi nhãn đã khoá — chế độ cai · giờ máy 07/12 00:07:21
+  sha_may_chu: d2d6b52b2f68ae5a
+  pid: 2670665
+  active: active
+  health: 200
+  khach_choi: 401
+  khach_money_board: 401
+  sha_ban_sua: 6b7d94ec5429ad07
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+  khởi động lại lúc 2026-12-07 00:07:33
+  sau · sha 6b7d94ec5429ad07 · PID 2670665 → 2848636 · Added job 19 · Traceback 0 · health 200 · khách /choi 401 · bảng vốn 401
+  4 bảng khoá: nội dung dòng cũ GIỮ NGUYÊN (predictions 93d88041c3daf65f, final_bundles 9d7870dcd239fa05, lottery_results c37e25135f903397 · model_daily_eval f85243c3b90f0749)
+  kho: web/backend/_v10759_money_board.py ← bản sửa (kho = máy chủ; commit cùng báo cáo)
+CAI_FU528=DAT · gỡ về: python docs/phien_20261206/fu528/cai_fu528.py --go-ve

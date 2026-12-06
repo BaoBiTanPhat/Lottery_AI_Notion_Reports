@@ -1,0 +1,9 @@
+FU-528 cài /choi nhãn đã khoá — chế độ kiem_truoc · giờ máy 07/12 00:04:07
+  sha_may_chu: d2d6b52b2f68ae5a
+  pid: 2670665
+  active: active
+  health: 200
+  khach_choi: 401
+  khach_money_board: 401
+  sha_ban_sua: 6b7d94ec5429ad07
+KIEM_TRUOC_FU528=DAT — thêm --cai (owner đã duyệt QD-098), ngoài giờ cấm

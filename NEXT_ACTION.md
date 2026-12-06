@@ -2,21 +2,20 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-06 23:27:13 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-07 00:17:49 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-526` | `UI0712-1` | /choi v2 — ĐÃ CÀI 06/12 18:46:45; TanPhatAI ghi owner duyệt phần còn l | **07/12** | `DEPLOYED_PENDING_OWNER_VERIFY` |
 | `FU-454` | `KS0712-1` | Cổng tự kiểm `_v10800` hết đỏ (lượt 30/11 0 FAIL | **07/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-532` | `UI1312-1` | /choi bảng lịch sử — ngày chưa xổ hiện «⏳ CHỜ KẾT QUẢ» — ĐÃ CÀI 07/12  | **08/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-528` | `SC1312-6` | /choi sau giờ chốt hiện nhãn + mức vốn ĐÃ KHOÁ — ĐÃ CÀI 07/12 00:07:33 | **08/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-441` | `KS0912-2` | Chặn cài cho Claude Code + thống nhất khung giờ QD-086 C7 ở ba công cụ | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD mọi khoá đổi được đường official + ô Fix  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-528` | `SC1312-6` | /choi sau giờ xổ hiện nhãn TÍNH LẠI ≠ nhãn ĐÃ KHOÁ — đo 13/27 miền-ngà | **13/12** | `AWAITING_OWNER_OK` |
-| `FU-532` | `UI1312-1` | /choi bảng «Lịch sử /choi» hiện ✗ cho số của ngày CHƯA XỔ — bộ cài SẴN | **13/12** | `AWAITING_OWNER_OK` |
 | `FU-531` | `QD1312-6` | Q12 bản 2 — duyệt từng mục (cột hành vi/bộ đọc | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-530` | `SC1312-7` | Q3 hồ sơ chọn khoá (K1b khuyến nghị | **13/12** | `READY_NOT_DEPLOYED` |
 | `FU-524` | `QD1312-4` | Q7 đo lại lượt MN 06/12 (KW lệch): tắt KW ⇒ combo + FINAL không đổi; đ | **13/12** | `OWNER_DECISION_NEEDED` |
@@ -55,7 +54,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11300` — TU SOAT FU532 SAN FU528 DE XUAT (2026-12-06)
+**Báo cáo mới nhất:** `V11301` — CAI FU532 FU528 DONG FU526 (2026-12-07)
 
 ---
 

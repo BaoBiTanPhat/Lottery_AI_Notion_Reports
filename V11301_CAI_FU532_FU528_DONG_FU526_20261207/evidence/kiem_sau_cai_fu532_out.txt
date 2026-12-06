@@ -1,0 +1,6 @@
+tệp ĐANG PHỤC VỤ: sha 1f5d8252a3187fe3 (= bản đã duyệt)
+  payload 16:45: 90 dòng · chưa xổ 2 · đã xổ 88 · lỗi 0
+  payload 18:40: 90 dòng · chưa xổ 0 · đã xổ 90 · lỗi 0
+  lỗi mạng: panel hiện «Chưa tải được (offline?)»
+  ảnh: docs\phien_20261206\fu532\anh_fu532_sau_cai_dang_phuc_vu_1645.png
+KIEM_SAU_CAI_FU532=DAT

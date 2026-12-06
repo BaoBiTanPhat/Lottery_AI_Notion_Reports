@@ -45,6 +45,8 @@
 
 > **CẬP NHẬT V11300 (06/12/2026 23:26):** tự soát V11299 — 2 câu nói quá đính chính tại chỗ (G5 · bằng chứng «dở dang») + 2 dòng tài liệu cũ lệch mã (CHANGELOG V11150 · SSOT); FU-532 bộ cài sẵn (chưa cài, chờ ảnh duyệt); FU-528 đo: nhãn /choi buổi tối khác nhãn đã khoá 13/27 miền-ngày, bản sửa phát lại 0/27 — chờ anh duyệt (cần khởi động lại).
 
+> **CẬP NHẬT V11301 (07/12/2026 00:17):** owner duyệt (QD-098) ⇒ FU-532 ĐÃ CÀI 00:02:16 (bảng lịch sử /choi: ngày chưa xổ «⏳ CHỜ KẾT QUẢ») · FU-528 ĐÃ CÀI 00:07:33 (sau giờ chốt /choi hiện nhãn + mức vốn đã khoá; PID 2670665 → 2848636) · FU-526 đóng (nghiệm thu /choi v2) — kiểm sống sau lượt xổ 07/12.
+
 > ⚠ **RÚT LẠI — RL-108 (06/12/2026, V11291)** — «bạch thủ / BT official đổi 7/90 · lô 16/90» KHÔNG phải số FINAL đã công bố bị đổi — đó là số PHẢN THỰC TẾ (combo chạy mã hiện tại trên câu trả lời đã lưu cho cả 30 ngày rồi bỏ phiếu lại); chữ «official» làm đọc nhầm. Trên FINAL đã công bố tái tạo đúng (02/12 MT → 05/12 MB, 11 miền-ngày): tắt cả ba lớp ⇒ **BT 0/11** (tắt riêng nóng/lạnh 1/11). Phản thực tế đo lại 06/12 (bước 0 tái tạo FINAL 90/90, đội bỏ phiếu đúng từng ngày): BT 6/90 · lô 13/90 · ≥ 1 thẻ 25/90 (dựng theo cách V11281 vẫn ra 7/90, khác 2/7 ngày) — docs/phien_20261206/phat_lai/TAC_DONG_FINAL.md. «2 số combo đổi 60/90» cũng là phản thực tế.
 
 ## Cách đọc
