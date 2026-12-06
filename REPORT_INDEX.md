@@ -2,7 +2,7 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-06 22:28:24 (giờ VN) · **574 thư mục báo cáo**
+**Sinh lúc:** 2026-12-06 22:35:32 (giờ VN) · **574 thư mục báo cáo**
 
 **Mới nhất: `V11299`** — ML AI THEO GIAI DOAN FU532 · 2026-12-06
 

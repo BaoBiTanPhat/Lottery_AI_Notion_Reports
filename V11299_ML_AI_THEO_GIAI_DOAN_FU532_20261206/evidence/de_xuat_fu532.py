@@ -50,6 +50,18 @@ def sha(b: bytes) -> str:
     return hashlib.sha256(b.replace(b"\r", b"")).hexdigest()[:16]
 
 
+def ghi_an_toan(p: str, t: str, newline: str = "\n") -> None:
+    """Ghi .tmp → flush → fsync → os.replace → đọc lại so (cổng _v11019)."""
+    tmp = p + ".tmp"
+    with open(tmp, "w", encoding="utf-8", newline=newline) as fh:
+        fh.write(t)
+        fh.flush()
+        os.fsync(fh.fileno())
+    os.replace(tmp, p)
+    with open(p, encoding="utf-8", newline="") as fh:
+        assert len(fh.read()) >= len(t.replace("\r", "")), p
+
+
 def dong_ho(iso_utc):
     return ("(function(){const T=Date.parse('" + iso_utc + "');const _D=Date;"
             "function FD(...a){if(!(this instanceof FD))return new _D(T).toString();return a.length?new _D(...a):new _D(T);}"
@@ -89,7 +101,7 @@ def tai_lieu(src, P, bo_lich_su=False, chi_panel=False):
 
 def edge_dom(ten, src, P, bo=False):
     p = os.path.join(TAM, ten + ".html")
-    open(p, "w", encoding="utf-8", newline="\n").write(tai_lieu(src, P, bo))
+    ghi_an_toan(p, tai_lieu(src, P, bo))
     r = subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--no-first-run", "--virtual-time-budget=15000",
                         "--window-size=1280,900", "--dump-dom", "file:///" + p.replace("\\", "/")], capture_output=True, timeout=240)
     s = r.stdout.decode("utf-8", "replace")
@@ -100,7 +112,7 @@ def edge_dom(ten, src, P, bo=False):
 def chup(ten, src, P, rong=1280, cao=760):
     # chụp RIÊNG panel lịch sử: trang tự ẩn mọi khối khác và đưa panel lên đầu (lượt đầu cắt theo toạ độ bị lệch vì bố cục đổi theo cửa sổ)
     p = os.path.join(TAM, ten + "_panel.html")
-    open(p, "w", encoding="utf-8", newline="\n").write(tai_lieu(src, P, chi_panel=True))
+    ghi_an_toan(p, tai_lieu(src, P, chi_panel=True))
     png = os.path.join(TAM, ten + "_panel.png")
     subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--no-first-run", "--virtual-time-budget=15000",
                     f"--window-size={rong},{cao}", f"--screenshot={png}", "file:///" + p.replace("\\", "/")], capture_output=True, timeout=240)
@@ -150,7 +162,7 @@ def main() -> int:
     for a, b in SUA:
         assert moi.count(a) == 1, a[:50]
         moi = moi.replace(a, b)
-    open(DE_XUAT, "w", encoding="utf-8", newline="\n").write(moi)
+    ghi_an_toan(DE_XUAT, moi)
     print(f"bản đề xuất: {os.path.relpath(DE_XUAT, REPO)} · sha {sha(moi.encode())} · đổi đúng {len(SUA)} dòng (chỉ hiển thị)")
     ket = {"sha_dang_chay": sha(src.encode()), "sha_de_xuat": sha(moi.encode()), "luot": []}
     tong_loi_moi, lo_cu = [], 0
@@ -181,7 +193,8 @@ def main() -> int:
     ket["loi_api"] = chu_loi
     # cắt ảnh panel lịch sử (bản đang chạy | bản đề xuất), dựng bằng PIL qua uv
     cat = os.path.join(TAM, "cat.py")
-    open(cat, "w", encoding="utf-8").write(
+    ghi_an_toan(
+        cat,
         "import sys, json\nfrom PIL import Image, ImageDraw, ImageFont\n"
         "a = json.loads(sys.argv[1]); out = sys.argv[2]\n"
         "ims = []\n"
@@ -203,7 +216,7 @@ def main() -> int:
     print("  ảnh:", os.path.relpath(out_png, REPO) if os.path.exists(out_png) else "KHÔNG DỰNG ĐƯỢC " + r.stderr.decode("utf-8", "replace")[-300:])
     dat = not tong_loi_moi and lo_cu > 0
     ket["ket_luan"] = "DAT" if dat else "TRUOT"
-    json.dump(ket, open(os.path.join(HERE, "de_xuat_fu532_out.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
+    ghi_an_toan(os.path.join(HERE, "de_xuat_fu532_out.json"), json.dumps(ket, ensure_ascii=False, indent=1))
     print(f"FU532_DE_XUAT={'DAT' if dat else 'TRUOT'} · bản đang chạy tái hiện lỗi {lo_cu} chỗ · bản đề xuất lỗi {len(tong_loi_moi)} — CHƯA CÀI, chờ owner duyệt ảnh")
     return 0 if dat else 1
 
