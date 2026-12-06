@@ -1,21 +1,45 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-06 07:09:39",
- "tong_thu_muc": 567,
- "latest_version": "V11292",
+ "_sinh_luc_vn": "2026-12-06 13:45:08",
+ "tong_thu_muc": 569,
+ "latest_version": "V11294",
  "latest": {
-  "version": "V11292",
+  "version": "V11294",
   "ngay": "2026-12-06",
-  "chu_de": "KIEM SONG SANG",
-  "thu_muc": "V11292_KIEM_SONG_SANG_20261206",
+  "chu_de": "FU525 MA TRAN A10",
+  "thu_muc": "V11294_FU525_MA_TRAN_A10_20261206",
   "bao_cao": [
-   "V11292_KIEM_SONG_SANG_20261206/REPORT_V11292.md"
+   "V11294_FU525_MA_TRAN_A10_20261206/REPORT_V11294.md"
   ],
   "ngu_canh": [
-   "V11292_KIEM_SONG_SANG_20261206/CONVERSATION_CONTEXT_V11292_20261206.md"
+   "V11294_FU525_MA_TRAN_A10_20261206/CONVERSATION_CONTEXT_V11294_20261206.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11294",
+   "ngay": "2026-12-06",
+   "chu_de": "FU525 MA TRAN A10",
+   "thu_muc": "V11294_FU525_MA_TRAN_A10_20261206",
+   "bao_cao": [
+    "V11294_FU525_MA_TRAN_A10_20261206/REPORT_V11294.md"
+   ],
+   "ngu_canh": [
+    "V11294_FU525_MA_TRAN_A10_20261206/CONVERSATION_CONTEXT_V11294_20261206.md"
+   ]
+  },
+  {
+   "version": "V11293",
+   "ngay": "2026-12-06",
+   "chu_de": "Q7 DO LAI KW",
+   "thu_muc": "V11293_Q7_DO_LAI_KW_20261206",
+   "bao_cao": [
+    "V11293_Q7_DO_LAI_KW_20261206/REPORT_V11293.md"
+   ],
+   "ngu_canh": [
+    "V11293_Q7_DO_LAI_KW_20261206/CONVERSATION_CONTEXT_V11293_20261206.md"
+   ]
+  },
   {
    "version": "V11292",
    "ngay": "2026-12-06",
@@ -170,30 +194,6 @@
    ],
    "ngu_canh": [
     "V11280_FU523_DE_XUAT_GOP_5_CHO_20261205/CONVERSATION_CONTEXT_V11280_20261205.md"
-   ]
-  },
-  {
-   "version": "V11279",
-   "ngay": "2026-12-05",
-   "chu_de": "FU508 DOT N RUT LAI MN AE BUDGET DONG FU508",
-   "thu_muc": "V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205",
-   "bao_cao": [
-    "V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205/REPORT_V11279.md"
-   ],
-   "ngu_canh": [
-    "V11279_FU508_DOT_N_RUT_LAI_MN_AE_BUDGET_DONG_FU508_20261205/CONVERSATION_CONTEXT_V11279_20261205.md"
-   ]
-  },
-  {
-   "version": "V11278",
-   "ngay": "2026-12-05",
-   "chu_de": "FU508 DOT M RUT LAI LANE AE EDGE MB",
-   "thu_muc": "V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205",
-   "bao_cao": [
-    "V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205/REPORT_V11278.md"
-   ],
-   "ngu_canh": [
-    "V11278_FU508_DOT_M_RUT_LAI_LANE_AE_EDGE_MB_20261205/CONVERSATION_CONTEXT_V11278_20261205.md"
    ]
   }
  ]

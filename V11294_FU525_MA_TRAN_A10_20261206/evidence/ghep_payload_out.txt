@@ -1,0 +1,8 @@
+FU-525 — GHÉP PAYLOAD ĐÚNG CHUỖI ĐÃ BĂM (system + «\n<<<USER>>>\n» + user)
+
+2026-12-05 MN: 14922 ký tự · 335 dòng · dòng <<<USER>>> = 122 · 3 model cùng chuỗi: True · băm 1a47e9f908a27845… = trace: True · đọc lại tệp ghép đúng băm: True ⇒ dump\2026-12-05\payload_MN_2026-12-05.txt
+2026-12-05 MT: 15355 ký tự · 363 dòng · dòng <<<USER>>> = 122 · 3 model cùng chuỗi: True · băm 70b30bef7b788ef2… = trace: True · đọc lại tệp ghép đúng băm: True ⇒ dump\2026-12-05\payload_MT_2026-12-05.txt
+2026-12-05 MB: 15499 ký tự · 379 dòng · dòng <<<USER>>> = 122 · 3 model cùng chuỗi: True · băm c93d36a5972906c7… = trace: True · đọc lại tệp ghép đúng băm: True ⇒ dump\2026-12-05\payload_MB_2026-12-05.txt
+2026-12-06 MN: 15010 ký tự · 346 dòng · dòng <<<USER>>> = 122 · 3 model cùng chuỗi: True · băm 55c24fef120a5d96… = trace: True · đọc lại tệp ghép đúng băm: True ⇒ dump\2026-12-06\payload_MN_2026-12-06.txt
+
+GHEP_PAYLOAD=DAT

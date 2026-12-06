@@ -31,6 +31,8 @@
   cần anh quyết. Nên trả lời trước: **Q10** (3 càng / xiên) và **Q11** (gói sửa không đổi số, nay 15 mục). Các câu đổi số (Q1–Q7) nên quyết khi
   có số đo tác động FINAL: phát lại bundle lúc 20:00 (Q3 đã có số đo; Q2 chỉ đo được sau một lượt học). Q6 + Q7 chính là câu FU-524 đang chờ.
 
+> **CẬP NHẬT V11294 (06/12/2026 13:45) — thêm Q12:** gói sửa prompt AI theo ma trận A-10 (FU-525 xong → FU-531; `docs/phien_20261206/fu525/MA_TRAN_A10.md`): nhóm A 11 sửa chữ (gỡ mâu thuẫn «chốt hạ» · confidence · ví dụ số phụ đảo vị trí · mệnh lệnh treo · câu «giới hạn của dữ liệu» sai · khối «KẾT QUẢ NGÀY TRƯỚC» cắt 3 đài · lịch sử đài không lọc thứ · luật MB in cho MN/MT) · nhóm B 4 sửa đụng cách chấm/dữ kiện (thang Strength · 18 giải · NO_VERIFIED_WINDOW · 5 trường) · nhóm C 4 cổng/vận hành. Sửa prompt là đổi đầu vào AI ⇒ có thể đổi số; tác động chỉ đo được tiến.
+
 > ⚠ **RÚT LẠI — RL-108 (06/12/2026, V11291)** — «bạch thủ / BT official đổi 7/90 · lô 16/90» KHÔNG phải số FINAL đã công bố bị đổi — đó là số PHẢN THỰC TẾ (combo chạy mã hiện tại trên câu trả lời đã lưu cho cả 30 ngày rồi bỏ phiếu lại); chữ «official» làm đọc nhầm. Trên FINAL đã công bố tái tạo đúng (02/12 MT → 05/12 MB, 11 miền-ngày): tắt cả ba lớp ⇒ **BT 0/11** (tắt riêng nóng/lạnh 1/11). Phản thực tế đo lại 06/12 (bước 0 tái tạo FINAL 90/90, đội bỏ phiếu đúng từng ngày): BT 6/90 · lô 13/90 · ≥ 1 thẻ 25/90 (dựng theo cách V11281 vẫn ra 7/90, khác 2/7 ngày) — docs/phien_20261206/phat_lai/TAC_DONG_FINAL.md. «2 số combo đổi 60/90» cũng là phản thực tế.
 
 ## Cách đọc
