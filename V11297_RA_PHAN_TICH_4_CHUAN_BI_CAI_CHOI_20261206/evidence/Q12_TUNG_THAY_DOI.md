@@ -1,0 +1,66 @@
+# Q12 · FU-531 — GÓI SỬA PROMPT AI THEO A-10, TRÌNH TỪNG THAY ĐỔI (bản 2 · 06/12/2026 — đã sửa theo phản biện độc lập)
+
+> Bản 2 theo bài TanPhatAI owner chuyển 06/12 ~15:55: **«không thêm/bớt dữ kiện» không có nghĩa «không đổi hành vi AI»** — mỗi mục nay có thêm cột tác động lên
+> hành vi AI và BỘ ĐỌC câu trả lời, cột quyết định owner liên quan; **không còn khuyến nghị duyệt trọn nhóm A** — duyệt từng mục. **CHƯA SỬA GÌ** — prompt
+> đóng băng (QD-084 · QD-094), mọi mục cần mã QD; trước khi cài: dump lại prompt từng miền + so trước–sau.
+>
+> **Đã sửa theo phản biện độc lập** (`PHAN_BIEN_DOC_LAP.md`, 2 tác nhân chỉ đọc + agent tự kiểm bằng lệnh): **A1 duyệt như nhóm D** (nhãn `decision` là đầu
+> vào máy — guard + hệ số phiếu FINAL) · A3/A4 chạm «hợp đồng đầu ra» anh GIỮ ⇒ chỉ đổi số ví dụ / trỏ trường, giữ cấu trúc · **A5 khuyến nghị GIỮ nguyên câu
+> GAN** (cả dòng thuộc QD-037 G3) · A8 nền thiếu thước chỉ 41 · 134 · D3 sửa gốc tập giải · D4 thêm P32 + tên đúng · **D6 bỏ 133/134** (chữ anh THÊM nguyên văn
+> ở QD-094) · thêm A12–A14 · D7 · C5–C7. Mọi mục ghi «[PB]» là chỗ sửa theo phản biện.
+>
+> Số dòng theo payload thật MN 06/12 (`dump/2026-12-06/payload_MN_2026-12-06.txt`, khớp băm trace). Phép đo bộ đọc: `do_bo_doc.py` (232 câu trả lời AI chính thức
+> 06/11–06/12): **0/232** câu có danh sách số cấp đỉnh ⇒ bộ đọc luôn lấy `prediction.main_number / secondary_number`; nhãn `decision`: CHOT_HA 211 · DE_XUAT 9 ·
+> trống 7 · CHOT_1_SO 5; nhãn `confidence` lộn xộn (TRUNG BÌNH 98 · CAO 92 · THẤP 22 + 6 biến thể lạ). `confidence` của AI chỉ vào vết / hiển thị, không vào
+> điểm, trọng số hay guard. **`decision` thì VÀO MÁY**: `scheduler.py:4647` → guard xét WR / độ phủ / strength chỉ khi CHOT/CHOT_HA (`prediction_guard.py:204 · 297 ·
+> 330`) → hệ số phiếu FINAL CHOT/CHOT_HA ×1,5 · SKIP ×0,7/×0,4 · nhãn khác ×1,0 (`main.py:10144-10153`). Sửa prompt để đúng A-10 **không** tự chứng minh tăng tỉ lệ
+> trúng (QD-085 G1).
+
+## Nhóm A — sửa chữ (không thêm/bớt dữ kiện) — DUYỆT TỪNG MỤC
+
+| mã | TRƯỚC (nguyên văn · dòng) | SAU (đề xuất) | hành vi AI / bộ đọc | QD liên quan |
+|---|---|---|---|---|
+| A1 **[PB: duyệt như nhóm D]** | «CHỐT HẠ 1 SỐ / 1-2 SỐ» (51-52) · ví dụ «→ CHỐT HẠ: …» (68, 74) · «6. Đưa ra CHỐT HẠ rõ ràng» (240) | «CHỌN 1 SỐ / 1–2 SỐ» · «→ CHỌN: …» · «6. Đưa ra lựa chọn rõ ràng»; giữ nhãn máy `CHOT_HA` trong JSON và **liệt kê nhãn hợp lệ** `CHOT_HA | SKIP` | **[PB] nhãn `decision` là đầu vào máy** (chuỗi ở đầu bảng) ⇒ chữ ra lệnh đổi có thể đổi tỉ lệ nhãn ⇒ đổi guard + hệ số phiếu FINAL; hiện đã 21/232 nhãn ngoài từ vựng / trống ⇒ đi kèm Q5 (chuẩn hoá ở mã); **kiểm sau cài: tỉ lệ nhãn trước/sau** (`do_bo_doc.py`) | QD-094 GIỮ «không nói quá» — vế cấm (248 · 339) giữ, chỉ sửa vế ra lệnh |
+| A2 | ba thang confidence (116 · 272-275 · 312 · 339) | một thang CAO / TRUNG BÌNH / THẤP; bỏ câu 312; 339 giữ cấm nói quá | chỉ vết/hiển thị (không vào điểm, trọng số, guard — 0 chỗ); AI có thể đổi mức khai | QD-094 GIỮ «không nói quá» + **trần confidence MB** — thang thống nhất phải giữ trần MB **[PB]** |
+| A3 | ví dụ 1 số phụ 46 = đảo của 64 (68) · JSON mẫu 64/46 (96-97) | số phụ không là biến thể (đổi SỐ ví dụ); **[PB]** giữ nguyên cấu trúc/trường JSON mẫu | **có thể đổi cách AI chọn số phụ** (ví dụ dạy bằng mẫu); bộ đọc không đổi. **[PB]** «mọi số ví dụ ghi giả định» KHÔNG phải đòi hỏi A-10 — đó là lệch chú thích ↔ mã (`gpt_analyzer.py:685-686` nói số ví dụ đều ghi GIẢ ĐỊNH, JSON mẫu không ghi) ⇒ tuỳ chọn. Câu LÝ GIẢI của luật 254 trái câu 131 (đuôi độc lập: hai số khác nhau bất kỳ cùng xác suất «ít nhất một trúng») — luật GIỮ, câu lý giải để anh xét | QD-094 GIỮ «kỷ luật hình thức» + **«hợp đồng đầu ra» (JSON mẫu) [PB]** |
+| A4 | «Diversity · Recency» (287) · `numbers[0]` / `numbers[1]` (310, 313) · `main_numbers[1]` (327) · «BẮT BUỘC … parser bỏ qua» (322) | «Width > Caution» (hoặc định nghĩa) · `prediction.main_number` / `secondary_number` · đưa 3 trường mục 13 vào JSON mẫu **hoặc** giữ vế «bỏ qua nếu thiếu» | đo: 0/232 câu dùng danh sách cấp đỉnh ⇒ không chuyển nhánh bộ đọc trên dữ liệu đã có; 3 trường chỉ vào vết. **[PB]** không model nào bị kiểm 3 trường đó (`PHASE_FIRST_CONTRACT_MODELS = set()`, `gpt_analyzer.py:1236`) ⇒ vế «bỏ qua nếu thiếu» mới đúng mã; «Diversity / Recency» trỏ §3 / §6 cũ đã gỡ | QD-094 GIỮ «hợp đồng đầu ra» ⇒ chỉ sửa trỏ trường cho đúng mã, không đổi hợp đồng **[PB]** |
+| A6 | «số mạnh phổ biến» (331) | bỏ câu | rất nhỏ (câu cấm, không nêu bộ số) | — |
+| A7 | «xác suất trúng lô CAO NHẤT» (309) · «pattern riêng của từng đài» (237) | «lập luận mạnh nhất từ dữ kiện» · «mọi pattern ghi rõ là giả thuyết» | có thể đổi giọng lập luận | — |
+| A8 | nền không ghi thước (41 · 134 — **[PB]** 131 đã ghi thước) · «WIN» (334) · «G8 TẤT CẢ đài» (15) · «không chứa tỉ lệ thắng» (9, 245) | ghi thước từng nền · «tiêu chí đạt chuẩn định dạng» · «G8 (MN/MT)» · sửa 9 + 245 thành «không chứa thành tích model» — **[PB]** không gỡ 134 / 342 (anh duyệt / GIỮ) | rất nhỏ | QD-094 THÊM câu 133-134 nguyên chữ |
+| A9 | 4 lệnh riêng MB + «nhóm no-token» trong prompt MN/MT (260 · 275 · 283 · 342-343) **[PB]** + công thức nguồn MT/MB (292-293) in trong prompt MN | luật MB chỉ in ở prompt MB | prompt MN/MT ngắn hơn; MB không đổi. **[PB]** các dòng có tiền tố «MB» nên không làm sai luật MN/MT — đây là nhiễu, mức thấp | QD-094 GIỮ «ràng buộc miền» |
+| A10 | «BẮT BUỘC ghi reasoning "🎯 BT pick…" TRƯỚC khi format output» (315) ↔ câu đuôi «chỉ JSON» | đưa «BT pick — lý do» vào trường JSON | bộ đọc bỏ qua trường thừa; câu trả lời dài hơn chút | — |
+| A11 | dòng 8 + YÊU CẦU 2 nói ĐIỀU KIỆN có «giải nguồn» — khối không có | thêm dòng «Giải nguồn: …» vào ĐIỀU KIỆN (cùng nội dung dòng 47) | rất nhỏ | QD-094 THÊM «giải nguồn» vào ĐIỀU KIỆN — đang thiếu (OWNER_SAID ≠ CODE_DID); cổng QD-094 không bắt — C5 |
+| A12 **[PB mới]** | «nguồn evidence» (40-41) không còn định nghĩa trong prompt thuần (định nghĩa 5 nguồn cũ thuộc bản cũ) trong khi «NGUỒN 1..N» (45 · 130) = nguồn miền-ngày | định nghĩa rõ hoặc đổi chữ ở 40-41 | «ô 3 nguồn thấp hơn nền» dễ đọc thành «có mặt ở cả 3 miền nguồn» — thước chưa từng đo (RM-21) ⇒ có thể đổi cách AI né số | — |
+| A13 **[PB mới]** | `near_miss_shortlist` 1–3 số «evidence mạnh» (325) ↔ «không bao giờ 3 số» (3 · 56 · 265) · «Lô 3, Xiên 3» (314) | 1–2 số; bỏ «Lô 3, Xiên 3» | trường vết; rất nhỏ | — |
+| A14 **[PB mới]** | nhãn gói ngữ cảnh «chỉ còn nguyên tắc trình bày» (245) · «KHÔNG đụng cách chọn số» (345) · «Prompt chỉ gồm DỮ KIỆN và ĐIỀU KIỆN» (8) — gói có luật chọn số (254 · 278-280 · 301-306 · 309-316) | sửa nhãn đúng nội dung | rất nhỏ | — |
+
+## Nhóm D — ĐỔI DỮ KIỆN AI NHẬN / ĐỔI ĐẦU VÀO MÁY — quyết riêng từng mục (đã đối chiếu QD-094)
+
+| mã | TRƯỚC | phương án | dữ kiện / hành vi | QD liên quan |
+|---|---|---|---|---|
+| D1 | «KẾT QUẢ NGÀY TRƯỚC» cắt 3 đài (`gpt_analyzer.py:2946`) — thiếu TP. HCM ngày MN Chủ Nhật (chỉ ô MN×CN; dữ kiện còn ở NGUỒN 3); lặp ĐB/G8 đã có ở NGUỒN và **[PB]** cộng thêm cho tiêu chí «Có mặt ở ĐB/G8» (31) | **(a) lấy đủ đài, ghi rõ «cùng gốc với NGUỒN — không phải bằng chứng thứ hai»** (khuyến nghị — trong phạm vi QD-094 GIỮ) · (b) bỏ khối | (a) thêm đài thiếu · (b) bớt khối lặp | **QD-094 GIỮ «kết quả ngày trước»** ⇒ (b) cần anh đổi QD-094; em không tự bỏ |
+| D2 | «LỊCH SỬ ĐÀI XỔ HÔM NAY (MN, Chủ Nhật)» + «FOCUS VÀO THỨ» — truy vấn không lọc thứ (`:3107-3112`) | **(a) lọc đúng thứ** cho khối «theo thứ» (khuyến nghị) · **(c)** thêm khối RIÊNG «kỳ gần nhất mọi thứ» có nhãn rõ (nếu anh muốn giữ thông tin đó) · (b) giữ dữ kiện, đổi tiêu đề, bỏ «FOCUS VÀO THỨ» | (a) đổi dữ kiện ở đài xổ 2 buổi/tuần · (c) thêm khối | QD-094 GIỮ «lịch sử đài hôm nay» — (a)(c) sửa trong phạm vi giữ |
+| D3 | 6/18 giải MN/MT · 11/27 số MB (47); câu «giới hạn của dữ liệu» sai sự thật. **[PB — sửa gốc]** tập MN/MT = `PRIORITY_PRIZES` V2.5b (`gpt_analyzer.py:2546-2561`: ĐB · G8 · G7 · **G5** · G1 · G2) — G5 thêm theo chú thích «P2-H1: Owner SSOT includes G5 for MN/MT» (`:2558`; tìm trong tài liệu: 0 — không tra được nguồn); KHÔNG trùng tập ⭐ V6.1 (ĐB·G8·G7·G1·G2, «G3-G6 KHÔNG soi», `:379-381`); MB trùng tập ⭐ | **(a) đưa đủ giải hợp lệ** (dữ liệu trước cutoff, đúng miền/đài) — khuyến nghị nghiêng như TanPhatAI · (b) giữ 6 giải, sửa câu cho đúng sự thật. **[PB]** anh xác nhận «P2-H1 Owner SSOT có G5» có phải lời anh không | (a) thêm 12 số mỗi đài MN/MT, 16 số MB (prompt dài thêm ~2–3 nghìn ký tự) — phải dump đo độ dài, chống lặp; **không** giả định tăng tỉ lệ trúng | QD-094 GIỮ «dữ liệu nguồn» (không nói giới hạn 6 giải) · P2-H1 (chưa tra được) |
+| D4 | thang Strength 5 tiêu chí (28-33): trùng pha nhiều đài · độ dày đuôi · có ở ĐB/G8 · nhịp liên tiếp · ảnh đối — **cả 5 đều cộng điểm theo tính chất số**; **[PB] tên đúng: «luật tự chấm chưa kiểm chứng, trái mục 6»** (không phải rổ số chọn sẵn); 2 tiêu chí ngược mục 6 và mục 5 ngay trong prompt; **[PB]** P32 · P107 «nhịp chu kỳ» cùng họ khối «SỐ SẮP ĐẾN CHU KỲ VỀ» QD-037 G5 đã gỡ, và trái câu 36 «mỗi lượt xổ độc lập» | (a) thay thang bằng tự chấm **chất lượng bằng chứng** trung lập (độc lập nguồn · đúng ô · đủ dữ kiện), không cộng điểm theo tần suất/nhiều đài/nhịp · (b) giữ, ghi rõ «quy ước chưa kiểm chứng» | đổi CÁCH AI tự chấm ⇒ strength/verdict phiếu AI đổi ⇒ hệ số phiếu trong FINAL đổi (strength vào trọng số và ngưỡng 6/8) — **tác động lớn nhất nhóm D** | QD-037 G5 (đã gỡ khối chu kỳ) |
+| D5 | một câu toàn hệ «CHƯA có quy luật nào được kiểm chứng…» (132) | rà **từng ô** trong 21 ô miền × thứ (backtest gốc trong mẫu hr_4w…hr_16w + bằng chứng ngoài thời gian theo chiều phủ định — **[PB]** đều CÓ, chưa lắp theo ô); ô đã rà mà chưa đủ ⇒ `NO_VERIFIED_WINDOW` cho ô đó; ô chưa rà ⇒ chưa ghi | thêm một nhãn mỗi ô | **[PB] xung đột hai quyết định**: A-10 câu 3 (nhãn theo ô) ↔ QD-094 (anh duyệt NGUYÊN câu chung 132-134) ⇒ anh chọn |
+| D6 | tuyên bố thiếu trường: hội tụ «3 nguồn» (41 — n = 302, thước «nguồn» lúc đo là 5 nguồn, nay chỉ cụm/pha) · **KỶ LUẬT HÌNH THỨC «đã đo riêng»** (253-254) · **trần MB 52% / 60%** (342) · «MB mỏng 3-4 lần» (MB05:284 — **[PB]** phép so chỉ đúng MN; MT 1,3–2 lần; nguồn MB lại dày nhất, 13 đài). **[PB] BỎ khỏi D6: «0/42» (133) · luật đào 60,0/60,4 (134)** — đó là trường trạng thái bằng chứng anh THÊM nguyên chữ (QD-094 `danh_gia_0312_1100.md:68`) | mỗi câu bổ sung đủ nguồn · nền (thước) · mẫu · độ bất định · trạng thái, câu không chuyển sạch được thì trình anh. **Kỷ luật hình thức:** GIỮ (QD-094), bổ sung nguồn đo (V10818 — MB 33,6% vs 40,3%, chú thích `gpt_analyzer.py:636-639`). **Trần MB:** GIỮ trần (QD-094 «GIỮ kỷ luật chung — trần confidence»), nhưng thay con số 52% / 60% — gốc «ceiling 52% cho best AI, 60% cho best no-token» (CP-7.9) là thành tích nhóm model, đúng phần QD-094 ghi **BỎ** — bằng trần theo nhãn (vd «MB tối đa TRUNG BÌNH») | thêm/bớt câu thông tin, không thêm số dự đoán | **QD-094 (bảng duyệt `danh_gia_0312_1100.md:65` · :67 · :68)**: BỎ phần thành tích · GIỮ trần confidence · không nói quá · kỷ luật hình thức · THÊM câu trạng thái 133-134 |
+| D7 **[PB mới]** | mã CẮT Strength MB ≤ 6,0 sau câu trả lời (`gpt_analyzer.py:6502-6516`, V14 MB-HARD) trong khi prompt MB vẫn nói «Strength ≥ 8: CHỐT HẠ» (51) — ở MB dải đó không bao giờ áp, model không được biết | (a) prompt MB ghi rõ trần Strength 6,0 (ràng buộc miền) · (b) giữ | (a) thêm một câu dữ kiện ⇒ AI MB có thể đổi cách tự chấm/nhãn ⇒ guard + trọng số | QD-094 GIỮ «ràng buộc miền» · trần MB |
+
+## Nhóm C — cổng / vận hành (không đổi số)
+
+C1 cổng máy kiểm A-10 câu 2 theo nghĩa — **[PB]** cổng `CONTAMINATION_GATE_V2` (nhóm BOOST_PREFER_AVOID, chạy mỗi phiên qua `kiem_qd094.py`) vẫn ĐẠT khi M1–M3 tồn tại vì
+chỉ dò 3 cặp mâu thuẫn cố định · C2 `_HAN_CHOT_THUAN` vào bộ tự kiểm giờ chốt (**[PB]** bảng hạn chốt có ít nhất 8 bản chép: thêm `main.py:705` · `scheduler.py:6924` ·
+`_v10979_early_block.py:72`) · C3 sửa chú thích «phủ trọn payload» + băm thêm câu đuôi theo hãng (**[PB]** băm cũng không phủ tham số gọi hãng) · C4 ngưỡng Strength 6/8
+sửa được trên trang Cài đặt không qua QD — gộp FU-500 · **C5 [PB mới]** cổng QD-094 (`kiem_qd094.py:52-56`) dựng khối ĐIỀU KIỆN với nguồn rỗng ⇒ không soi vế
+«giải nguồn» anh duyệt — thêm phép soi đủ vế · **C6 [PB mới]** Gemini: chú thích nói `thinking_budget=0` tắt suy nghĩ (`gpt_analyzer.py:3516-3520`) nhưng cấu hình gọi
+không đặt (`:3539-3546`) — sửa chú thích cho đúng (đặt thật `thinking_budget=0` là đổi hành vi AI ⇒ thuộc nhóm D, cần anh) · **C7 [PB mới]** trạng thái cũ «REGION_WEEKDAY_WINDOW_MATRIX
+21 ô — PARTIAL» (`artifacts/v11166_s3_ke_hoach.json:145-146`) trong khi chưa có mã ma trận ⇒ ghi rút lại.
+
+## Kiểm sau cài (cho mọi mục được duyệt)
+
+1. Dump lại prompt từng miền bằng `dump_khop_bam.py` sau lượt thật đầu tiên có mã mới ⇒ băm khớp trace lượt đó; đối chiếu câu đuôi theo hãng. **[PB]** băm chỉ khớp
+   chừng nào mã + Cài đặt (`rules`) + .env + DB các ngày đó chưa đổi.
+2. Chạy lại ma trận A-10 (27 vế) trên payload mới — mục duyệt phải chuyển sang CO; phản biện độc lập.
+3. So trước–sau payload từng mục (diff chữ) + độ dài; chạy lại `do_bo_doc.py` trên câu trả lời mới (nhãn decision/confidence, nhánh bộ đọc) — **[PB] A1 · D4 · D7: so
+   tỉ lệ nhãn `decision` và phân bố strength trước/sau** (đổi guard + hệ số phiếu FINAL).
+4. Báo riêng **đã cài** (sha tệp phục vụ, PID) và **đã chạy tự nhiên** (lượt AI thật có băm khớp bản dump mới).

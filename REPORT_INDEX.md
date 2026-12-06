@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-06 15:35:01 (giờ VN) · **571 thư mục báo cáo**
+**Sinh lúc:** 2026-12-06 16:30:24 (giờ VN) · **572 thư mục báo cáo**
 
-**Mới nhất: `V11296`** — RA PHAN TICH 3 HO SO Q3 Q12 · 2026-12-06
+**Mới nhất: `V11297`** — RA PHAN TICH 4 CHUAN BI CAI CHOI · 2026-12-06
 
-- [REPORT_V11296.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11296_RA_PHAN_TICH_3_HO_SO_Q3_Q12_20261206/REPORT_V11296.md)
-- [CONVERSATION_CONTEXT_V11296_20261206.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11296_RA_PHAN_TICH_3_HO_SO_Q3_Q12_20261206/CONVERSATION_CONTEXT_V11296_20261206.md)
+- [REPORT_V11297.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11297_RA_PHAN_TICH_4_CHUAN_BI_CAI_CHOI_20261206/REPORT_V11297.md)
+- [CONVERSATION_CONTEXT_V11297_20261206.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11297_RA_PHAN_TICH_4_CHUAN_BI_CAI_CHOI_20261206/CONVERSATION_CONTEXT_V11297_20261206.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11297` | 2026-12-06 | RA PHAN TICH 4 CHUAN BI CAI CHOI | [REPORT_V11297.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11297_RA_PHAN_TICH_4_CHUAN_BI_CAI_CHOI_20261206/REPORT_V11297.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11297_RA_PHAN_TICH_4_CHUAN_BI_CAI_CHOI_20261206/CONVERSATION_CONTEXT_V11297_20261206.md) | ✓ |
 | `V11296` | 2026-12-06 | RA PHAN TICH 3 HO SO Q3 Q12 | [REPORT_V11296.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11296_RA_PHAN_TICH_3_HO_SO_Q3_Q12_20261206/REPORT_V11296.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11296_RA_PHAN_TICH_3_HO_SO_Q3_Q12_20261206/CONVERSATION_CONTEXT_V11296_20261206.md) | ✓ |
 | `V11295` | 2026-12-06 | Q3 XAC DINH Q2 BANG Q1Q7 | [REPORT_V11295.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11295_Q3_XAC_DINH_Q2_BANG_Q1Q7_20261206/REPORT_V11295.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11295_Q3_XAC_DINH_Q2_BANG_Q1Q7_20261206/CONVERSATION_CONTEXT_V11295_20261206.md) | ✓ |
 | `V11294` | 2026-12-06 | FU525 MA TRAN A10 | [REPORT_V11294.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11294_FU525_MA_TRAN_A10_20261206/REPORT_V11294.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11294_FU525_MA_TRAN_A10_20261206/CONVERSATION_CONTEXT_V11294_20261206.md) | ✓ |

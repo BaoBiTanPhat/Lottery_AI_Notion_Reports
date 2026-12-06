@@ -24,7 +24,7 @@
 - **Q2 — dữ liệu MB đọc (đủ · đúng · kịp):** model MB đọc **toàn bộ giải của mọi đài MN và MT ngày D** (`meta_data_collector.py:205-260`, chốt thứ tự xổ V10667);
   90/90 ngày: số đài khớp lịch từng thứ · mỗi đài đủ 18 giải · mọi dòng ghi trước lượt ML MB (bảng chỉ ghi bằng INSERT OR REPLACE ⇒ created_at là giờ ghi
   cuối). MT không về ⇒ MB giữ phiếu lượt `rerun_post_mn`; MT về sau 17:58 ⇒ FINAL đã khoá (0 lần trong 90 ngày). **Học lại trên bản chép: chờ anh xác nhận quyền.**
-- **Q12 trình từng thay đổi** (`evidence/Q12_TUNG_THAY_DOI.md`): A 11 sửa chữ (khuyến nghị duyệt trọn nhóm) · **D 6 đổi dữ kiện (quyết riêng từng mục)** ·
+- **Q12 trình từng thay đổi** (`evidence/Q12_TUNG_THAY_DOI.md`): A 11 sửa chữ (khuyến nghị duyệt trọn nhóm **[ĐÍNH CHÍNH V11297: duyệt TỪNG MỤC — bảng Q12 bản 2]**) · **D 6 đổi dữ kiện (quyết riêng từng mục)** ·
   C 4 cổng. Mỗi dòng: TRƯỚC nguyên văn + dòng payload · SAU đề xuất · dữ kiện thêm/bớt · kiểm sau cài.
 - **Q6 · lớp 3.13 (liên miền +0,3 strength combo) — đã đo:** tầng S (FINAL đã công bố, combo mã V11222; chỉ lượt qua bước 0 combo + bundle): 12 miền-ngày · tắt 3.13 ⇒ 2 số combo đổi 0 · strength combo đổi 5 · FINAL đổi theo thẻ không thẻ nào · tắt nóng/lạnh + 3.13 ⇒ {'bt': 1, 'lo3': 1, 'xien3': 1} · tầng R (phản thực tế, mã hiện tại cho mọi ngày; so với R0 cùng mã): 63 miền-ngày · strength combo đổi 33 · FINAL đổi theo thẻ {'xien3': 1}.
 - **Đọc đúng các số trước:** 12/12 băm = 4 NỘI DUNG khác nhau × 3 model (không phải 12 mẫu độc lập); ma trận A-10 là audit + agent tự soát, **chưa qua phản

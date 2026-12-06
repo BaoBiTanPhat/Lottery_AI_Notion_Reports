@@ -1,0 +1,14 @@
+Q12 · BỘ ĐỌC CÂU TRẢ LỜI AI — 2026-11-06 → 2026-12-06 · 3 model đội AI · lượt chính thức (chỉ đọc ảnh chụp 2026-12-06T15:27:13.671446+07:00)
+
+232 câu trả lời đọc được (JSON không đọc được 0)
+có danh sách số cấp đỉnh (bộ đọc ưu tiên nhánh này): 0/232 — khoá: 
+danh sách cấp đỉnh KHÁC prediction.main/secondary: 0/232
+
+nhãn verdict.decision: CHOT_HA 211, DE_XUAT 9, — 7, CHOT_1_SO 5
+nhãn verdict.confidence: TRUNG BÌNH 98, CAO 92, THẤP 22, — 7, TRUNG_BÌNH 6, TRUNG BÌNH-CAO 2, TRUNG_BINH 2, THẤP-TRUNG BÌNH (ước ~35 1, TRUNG_BINH_CAO 1, MEDIUM 1
+
+ví dụ danh sách khác prediction:
+
+Đọc: nếu «danh sách khác prediction» = 0 thì việc sửa chữ `numbers[0]` → `prediction.main_number` (A4) không đổi số bộ đọc lấy trên dữ liệu đã có;
+nhãn decision ngoài CHOT / CHOT_HA / SKIP đi qua đường ×1,0 (Q5). Phép này không dự báo AI sẽ trả khác thế nào sau khi sửa chữ — chỉ đo được tiến.
+DO_BO_DOC=DAT

@@ -1,0 +1,10 @@
+Q2 · TÊN ĐÀI MN · MT NGÀY D SO VỚI LỊCH ĐÀI CHUẨN — 2026-09-07 → 2026-12-05 (chỉ đọc ảnh chụp 2026-12-06T15:27:13.671446+07:00)
+lịch: lottery_station_schedule/2026.09.11-1 · sha ea1160cd9c76d646 · hiệu lực từ 2026-03-01 · nguồn MN/MT = AST scheduler.py
+
+MN: 90/90 ngày đúng tên và đủ đài theo lịch (sau chuẩn hoá tên như production) · lệch 0 · ngày lịch ghi tên khác tên chuẩn DB nhưng cùng đài 13
+MT: 90/90 ngày đúng tên và đủ đài theo lịch (sau chuẩn hoá tên như production) · lệch 0 · ngày lịch ghi tên khác tên chuẩn DB nhưng cùng đài 0
+(«Bà Rịa - Vũng Tàu» ↔ «Vũng Tàu»: station_identity.py:75-80 quy về tên DB «Vũng Tàu»; scheduler.py:1686-1688 so sau chuẩn hoá ⇒ không báo sai)
+
+chi tiết lệch:
+
+TEN_DAI_THEO_LICH=DAT

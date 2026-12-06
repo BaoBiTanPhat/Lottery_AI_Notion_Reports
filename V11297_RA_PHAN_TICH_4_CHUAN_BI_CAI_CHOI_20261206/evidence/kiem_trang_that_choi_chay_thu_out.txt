@@ -1,0 +1,24 @@
+KIỂM TRÊN TRANG THẬT /choi v2 (FU-526) — CHẠY THỬ TRƯỚC CÀI · chạy 06/12/2026 16:22:21 · chỉ đọc máy chủ
+T1 DAT · máy chủ phục vụ 71814e721927ee24 (70522 byte) · bản mới 9788240ac71f83f6 · bản cũ 71814e721927ee24 (git 6682cd5) · chế độ CHẠY THỬ TRƯỚC CÀI: bản cũ = tệp đang phục vụ, bản mới = choi_de_xuat.html
+T2 DAT · 15/15 mô-đun trùng sha (3 route đóng gói theo import: 14 + main.py)
+   sao DB local 1.12 GB trong 11 giây · đồng bộ 06/12 15:27:13 (tuổi 0.9 giờ)
+   bản sao: <đường dẫn máy dev> · DB: <đường dẫn máy dev>
+   [D] 2026-12-06T15:27+07:00 · MN NGHỈ số ['81'] · bundle 2026-12-06 xiên2 ['81', '50'] PENDING | MT NGHỈ số ['75', '15'] · bundle 2026-12-05 xiên2 ['75', '15'] LOSE | MB CÂN NHẮC số ['34', '60'] · bundle 2026-12-05 xiên2 ['34', '60'] LOSE
+   PHAT_LAI_D=XONG · kiểu lạ phải str(): không có
+T3 DAT · payload phát lại ở 2026-12-06T15:27 (= giờ đồng bộ) · đối chiếu DB máy chủ: kết quả xổ 6 miền-ngày (8 đài) + bundle 3 miền (số + trạng thái dò) · lưu kiem_trang_that_choi_payload_20261206_1527.json
+T4 DAT · bản mới vs bản cũ cùng payload — 3 miền: số chính · nhãn · tiền · dòng kết quả · 9 dòng cược phụ (% trúng/nền; số ở mọi dòng bản cũ có số) giống hệt · 6 dòng bản cũ «⏳/—» nay hiện số bundle gần nhất kèm nhãn ngày (thay đổi (c) đã duyệt; T5 soát với bundle): MT Xiên 2 75-15 (cũ «⏳») · MT Xiên 3 75-15-23 (cũ «⏳») · MT 3 càng 075 (cũ «⏳») · MB Xiên 2 34-60 (cũ «⏳») · MB Xiên 3 34-60-18 (cũ «⏳») · MB 3 càng 434 (cũ «⏳»)
+T5 DAT · 14 dấu (số chính + cược phụ) khớp dò độc lập trên prizes_json máy chủ + trạng thái bộ dò final_bundles
+     · MN (2026-12-06): 81⏳ Xiên 2 81-50⏳ Xiên 3 — 3 càng 781⏳
+     · MT (2026-12-05): 75✓ 15✗ Xiên 2 75-15✗ Xiên 3 75-15-23✗ 3 càng 075✓
+     · MB (2026-12-05): 34✗ 60✗ Xiên 2 34-60✗ Xiên 3 34-60-18✗ 3 càng 434✗
+T6 DAT · bản mới gọi thêm 4 lệnh: ['GET /api/admin/choi-history?days=7', 'GET /api/final-bundle/history?region=MB&limit=1', 'GET /api/final-bundle/history?region=MN&limit=1', 'GET /api/final-bundle/history?region=MT&limit=1'] — toàn GET, đúng 4 đường admin đã duyệt
+THỬ CHẶN (RM-15) — cấy lỗi vào bản mới (chỉ trong bộ nhớ), phép tương ứng phải TRƯỢT (chỉ tính khi phép đó ĐẠT ở bản sạch):
+     bắt · đổi số chính hiển thị (đảo 2 chữ số) ⇒ T4 TRƯỢT (đúng) [3 lỗi, đầu: MN: số chính mới ['18'] ≠ cũ ['81']]
+     bắt · đảo dấu trúng/trật từng số ⇒ T5 TRƯỢT (đúng) [4 lỗi, đầu: MT 2026-12-05 số 75: trang «✗» (dau-trat) ≠ dò độc lập «✓» (dau-trung)]
+     bắt · đảo WIN↔LOSE ở dấu cược phụ ⇒ T5 TRƯỢT (đúng) [6 lỗi, đầu: MT Xiên 2: trang ('75-15', 'dau-trung') ≠ bundle 2026-12-05 (75-15, dau-trat ← LOSE)]
+     bắt · đổi tiền hiển thị ⇒ T4 TRƯỢT (đúng) [1 lỗi, đầu: MB: stake mới «Nửa (95 điểm)» ≠ cũ «Nửa (25 điểm)»]
+     bắt · gọi thêm một đường KHÔNG admin ⇒ T6 TRƯỢT (đúng) [1 lỗi, đầu: lệnh ngoài danh sách duyệt: GET /api/predictions?limit=1]
+THU_CHAN DAT · bắt 5/5 đột biến
+ẢNH nguyên trang (bản mới, payload trên): may_tinh 2718 px ⇒ <đường dẫn máy dev> · dien_thoai 2993 px ⇒ <đường dẫn máy dev>
+KIEM_TRANG_THAT_CHOI=DAT T1 DAT · T2 DAT · T3 DAT · T4 DAT · T5 DAT · T6 DAT · THU_CHAN DAT
+Ghi chú: đây là kiểm KỸ THUẬT trên tệp đang phục vụ + dữ liệu thật phát lại; NGHIỆM THU = owner mở /choi đăng nhập admin (phiếu cài mục 6).

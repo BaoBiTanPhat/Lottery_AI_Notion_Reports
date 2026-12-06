@@ -18,6 +18,7 @@
 | **giữ** | không | — | phiếu mang tên LSTM thực chất là luật tay: 13/14 ngày cả hai số LSTM MB = đuôi ĐB MT(D) |
 | **sửa (khuyến nghị a): bỏ phần cộng** | LSTM MB trả số của chính mô hình | BT **0–1/4** · lô 2 1/4 · ≥ 1 thẻ 3/4 (02–05/12) | **n = 4 — chưa được phép kết luận** (RM-04); 26 ngày tham khảo không qua bước 0 |
 | giữ nhưng đổi tên | ghi «luật tay đuôi ĐB MT(D)» trong mô tả FINAL | 0 | — |
+| **(c) tách tín hiệu [bổ sung V11297 — theo TanPhatAI]** | LSTM MB trả số của chính mô hình; đuôi ĐB MT(D) ghi thành một tín hiệu RIÊNG có tên (vết + bảng đo) để còn đo được giá trị — không trộn vào xác suất LSTM | phiếu LSTM như (a) | giữ khả năng kiểm tín hiệu; cần thêm chỗ ghi |
 
 Đường ngoài combo: phiếu LSTM MB vào FINAL trực tiếp (1/10 phiếu) + smart-ensemble khi LSTM được chọn + combo khi LSTM lọt top-3. Gỡ về: `lstm_predict.py` bản trước + restart, so PID.
 
@@ -54,14 +55,14 @@ Phép thử «hai tiến trình khác khoá băm ra cùng phiếu» trên đúng
 | (c) tắt riêng MB | — | chưa đo riêng | để nguyên lỗi tự phản hồi ở MN/MT |
 | tắt cả gói | bỏ 5 lớp chỉnh | BT 26/90 · lô 2 36/90 · ≥ 1 thẻ 64/90 | — |
 
-Đường ngoài combo: chỉnh strength/verdict phiếu AI + smart-* ⇒ hệ số phiếu trong FINAL. Gỡ về: `strength_calibrator.py` / `prediction_guard.py` bản trước.
+**Chứng minh nhánh lỗi [V11297]:** `strength_calibrator.py:152-155` trả **0,5 khi nhóm rỗng**; MB nhóm strength ≥ 7 luôn rỗng (trần 6,0) ⇒ 0,5 so với tỉ lệ WIN chung thấp ⇒ nhánh `min(1.3, …)` = ×1,3 (`:170-172`) không dựa dữ liệu nào. Đường ngoài combo: chỉnh strength/verdict phiếu AI + smart-* ⇒ hệ số phiếu trong FINAL. Gỡ về: `strength_calibrator.py` / `prediction_guard.py` bản trước.
 
 ## Q5 · Nhãn verdict ngoài từ vựng (2B.08)
 
 | phương án | đổi gì | FINAL đã đo | giới hạn |
 |---|---|---|---|
 | giữ | CHOT_1_SO ×1,0 và thoát guard | — | — |
-| **(1) chuẩn hoá ở mã (khuyến nghị)** | CHOT_1_SO = CHOT_HA (qua guard); nhãn khác ×1,0 ghi «trung tính» | **BT 1/90** (MB 04/12) · lô 2 0/90 | n = 4 phiếu có nhãn lạ |
+| **(1) chuẩn hoá ở mã (khuyến nghị)** | CHOT_1_SO = CHOT_HA (qua guard); nhãn khác ×1,0 ghi «trung tính» | **BT 1/90** (MB 04/12) · lô 2 0/90 | n = 4 phiếu có nhãn lạ · **[V11297] cả 4 phiếu bị guard hạ SKIP ⇒ hệ số ×1,0 → ×0,7 hoặc ×0,4** (`main.py:10143-10153`: CHOT/CHOT_HA ×1,5 · SKIP ×0,7/×0,4 · nhãn khác ×1,0) — sửa nhãn làm phiếu NHẸ ĐI, đúng rủi ro TanPhatAI nêu; 30 ngày: 21/232 câu trả lời có nhãn ngoài từ vựng hoặc trống (`docs/phien_20261206/fu525/do_bo_doc.py`) |
 | sửa ở prompt | gỡ mâu thuẫn «chốt hạ» — thuộc **Q12** (FU-531) | không đo ngoại tuyến được | cần mã QD (prompt đóng băng) |
 
 ## Q6 · Nóng/lạnh sau khi trả lời (2B.02 · 3.18 · 3.13)
@@ -71,7 +72,7 @@ Phép thử «hai tiến trình khác khoá băm ra cùng phiếu» trên đúng
 | giữ, ghi «chưa xác minh» | — | — | mã làm khác lời anh 06/08 («gan , cold , hot nó chả tích sự gì») — QD-037 chỉ ghi gỡ khỏi prompt |
 | **tắt 3 lớp (khuyến nghị nghiêng «có phủ»)** | (1) ± strength phiếu AI · (2) lọc combo · (3) +0,3 liên miền | (1) **BT 1/90** · (2) **BT 1/11** (FINAL công bố) · phản thực tế BT 6/90 | lớp (3) 3.13 **[CẬP NHẬT V11296 — đã đo]** FINAL công bố 0/12 (2 số combo đổi 0, strength combo đổi 5/12) · phản thực tế xiên 3 1/63 (strength đổi 33/63) — `docs/phien_20261206/q6/q6_313_tom_tat.txt`; lượt MN 06/12: tắt (2) đổi số 2 combo 57→81, FINAL không đổi |
 
-Đường ngoài combo: lớp (1) ở phiếu AI (ngoài combo). Gỡ về: `combo_super.py` / `scheduler.py` bản trước.
+**[Bổ sung V11297 — theo TanPhatAI]** Không số đo nào ở đây nói lớp nóng/lạnh có ích hay vô ích: QD-085 G1 không cho chấm theo trúng/trượt; số «đổi» chỉ là mức xê dịch số công bố. Tương tác đã đo: tắt (2) lọc combo + (3) 3.13 cùng lúc trên FINAL công bố 12 miền-ngày ⇒ BT 1 · 3 càng 1 · xiên 3 1 (`docs/phien_20261206/q6/q6_313_tom_tat.txt`). Câu Q6 là câu NGHĨA: lời anh 06/08 có phủ 3 lớp này không — anh có thể quyết từng lớp. Đường ngoài combo: lớp (1) ở phiếu AI (ngoài combo). Gỡ về: `combo_super.py` / `scheduler.py` bản trước.
 
 ## Q7 · PHASE 6 và Knowledge Weights trong combo (3.16 · 3.17)
 

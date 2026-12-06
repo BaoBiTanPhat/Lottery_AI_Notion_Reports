@@ -14,7 +14,7 @@
   **trái 10** (9 vấn đề riêng) · chưa kiểm được 1. Mạch lạc prompt: **16 chỗ** mâu thuẫn / treo / nhãn sai, 4 mức cao.
 - **Những điểm nặng nhất (agent đã tự chạy lệnh kiểm lại từng điểm):**
   1. Prompt ghi «Giải khác không đưa vào — **giới hạn của dữ liệu**» — **sai**: DB có đủ 18/18 giải mỗi đài; prompt chỉ đưa 6 giải MN/MT theo hằng `_GIAI_THUAN`,
-     đúng tập ⭐ của học thuyết V6.1 «**G3-G6 KHÔNG soi — không có pattern đặc biệt**» — một quy luật chưa kiểm chứng đội lốt giới hạn dữ liệu (A-10 câu 2).
+     đúng tập ⭐ của học thuyết V6.1 «**G3-G6 KHÔNG soi — không có pattern đặc biệt**» — một quy luật chưa kiểm chứng đội lốt giới hạn dữ liệu (A-10 câu 2). **[RÚT LẠI V11297 — phản biện độc lập · chỗ gốc: báo cáo + ma trận V11294 (06/12) · câu sai: «đúng tập ⭐ của học thuyết V6.1 "G3-G6 KHÔNG soi" (b43ebc9)» · điều đúng: tập ⭐ V6.1 của MN/MT là ĐB·G8·G7·G1·G2 — KHÔNG có G5 (`gpt_analyzer.py:379-381`) mà `_GIAI_THUAN` MN/MT có G5; gốc thật = `PRIORITY_PRIZES` V2.5b (`gpt_analyzer.py:2546-2561`) + G5 theo chú thích «P2-H1: Owner SSOT includes G5 for MN/MT» (`:2558`; tìm trong tài liệu: 0 — chưa tra được nguồn owner); MB khớp tập ⭐. Kiểm: `sed -n '377,386p;2544,2562p' web/backend/gpt_analyzer.py` · quyết định đã dựa trên câu sai: không có (Q12 D3 chờ anh; khuyến nghị (a) không phụ thuộc gốc). Kết luận «câu 47 "giới hạn của dữ liệu" sai sự thật — tập con do mã chọn, chưa kiểm chứng» GIỮ.]**
   2. Lịch sử đài gắn nhãn «theo thứ» + YÊU CẦU «FOCUS VÀO THỨ» nhưng lấy 3 kỳ gần nhất **không lọc thứ** (MN 05/12: TP. HCM 2/3 kỳ là Thứ Hai).
   3. «KẾT QUẢ NGÀY TRƯỚC» cắt cứng 3 đài (MN Chủ Nhật mất TP. HCM) và lặp lại dữ kiện đã có ⇒ cùng gốc tính hai lần.
   4. Thang Strength **cộng điểm** cho độ dày / nhiều đài cùng báo — ngược chính câu «độ dày bằng chứng — KHÔNG có điểm thưởng» (boost trá hình, A-10 câu 2).
@@ -56,7 +56,7 @@
 **Audit A-10 (chi tiết ở ma trận):**
 - 5 tác nhân audit độc lập (không được gợi ý kết luận) đọc payload + mã; **4 tác nhân phản biện bị ngắt vì hết hạn mức** (~08:50). Thay phản biện, agent đọc lại trọn
   payload MN 06/12 và chạy lệnh kiểm cho mọi khẳng định tầng mã: câu đuôi gửi hãng · `last_results[:3]` · `LIMIT 3` không lọc thứ (đối chiếu payload MN · MT 05/12)
-  · DB đủ 18 giải (ảnh chụp 06/12) · gốc ⭐ V6.1 (commit `b43ebc9`) · gốc trần MB (`docs/CP_7_9_LUU_TRU.md:67`) · KW chỉ trong combo · giờ gửi (trace = giờ VN =
+  · DB đủ 18 giải (ảnh chụp 06/12) · gốc ⭐ V6.1 (commit `b43ebc9`) · **[RÚT LẠI V11297: gốc ⭐ V6.1 sai cho MN/MT — xem điểm nặng 1 phía trên]** · gốc trần MB (`docs/CP_7_9_LUU_TRU.md:67`) · KW chỉ trong combo · giờ gửi (trace = giờ VN =
   `predictions.created_at`) · dòng riêng MB «3-4 lần» (MB05:284). Hai mục chưa soát độc lập ⇒ để CHUA_KIEM_DUOC / ghi «theo tác nhân».
 - Phần system (dòng 1–121) giống hệt từng byte ở 4 payload; bộ luật 14 mục giống hệt; chỉ MB thêm 1 dòng ⇒ «quy luật riêng của ô» THIẾU (A-10 câu 1).
 - Giờ chốt `_HAN_CHOT_THUAN` là bản chép thứ 5 viết cứng ngoài 4 mô-đun §55 và ngoài bộ tự kiểm 18:05 — rủi ro trôi (đề xuất C2).
