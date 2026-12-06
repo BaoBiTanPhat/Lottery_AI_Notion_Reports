@@ -1,0 +1,11 @@
+bản đang chạy (kho = máy chủ sau V11298): sha 9788240ac71f83f6
+bản đề xuất: docs\phien_20261206\fu532\choi_fu532_de_xuat.html · sha 1f5d8252a3187fe3 · đổi đúng 3 dòng (chỉ hiển thị)
+  payload 15:27 · dang_chay: 90 dòng bảng · chưa xổ 3 · đã xổ 87 · lỗi 1
+      dang_chay 1527: 2026-12-06 MN CHƯA XỔ mà ô số hiện «81 ✗»
+  payload 15:27 · de_xuat  : 90 dòng bảng · chưa xổ 3 · đã xổ 87 · lỗi 0
+  payload 16:45 · dang_chay: 90 dòng bảng · chưa xổ 2 · đã xổ 88 · lỗi 1
+      dang_chay 1645: 2026-12-06 MT CHƯA XỔ mà ô số hiện «64 ✗ · 65 ✗»
+  payload 16:45 · de_xuat  : 90 dòng bảng · chưa xổ 2 · đã xổ 88 · lỗi 0
+  lỗi API (bản đề xuất): panel hiện «Chưa tải được (offline?)» — không vẽ dấu nào
+  ảnh: docs\phien_20261206\fu532\anh_fu532_lich_su_truoc_sau_1645.png
+FU532_DE_XUAT=DAT · bản đang chạy tái hiện lỗi 2 chỗ · bản đề xuất lỗi 0 — CHƯA CÀI, chờ owner duyệt ảnh

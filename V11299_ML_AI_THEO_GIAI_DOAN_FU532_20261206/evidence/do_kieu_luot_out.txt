@@ -1,0 +1,215 @@
+
+######## MN
+2026-02 run_source={'auto_daily': 242} late=0
+        ML_pick_count={10: 4, 5: 6, 2: 64}
+        models={'claude-haiku-4-5-20251001': 17, 'claude-sonnet-4-6': 8, 'combo-ai-3models': 3, 'combo-no-token': 21, 'combo-super': 25, 'ensemble-3models': 4, 'gemini-2.0-flash': 11, 'gemini-2.5-flash': 8, 'gpt-4o-mini': 8, 'gpt-5-mini': 17, 'lstm': 18, 'meta-learning': 20, 'o4-mini': 8, 'random-forest': 18, 'smart-ensemble': 19, 'smart-ml': 19, 'xgboost': 18}
+2026-03 run_source={'auto_daily': 459} late=0
+        ML_pick_count={2: 122, 5: 1}
+        models={'claude-haiku-4-5-20251001': 8, 'claude-opus-4-20250514': 27, 'claude-sonnet-4-6': 29, 'combo-no-token': 31, 'combo-super': 31, 'deepseek-chat': 14, 'deepseek-reasoner': 23, 'gemini-2.5-flash': 31, 'gemini-2.5-pro': 29, 'gpt-4.1': 1, 'gpt-5-mini': 26, 'gpt-5.1': 7, 'gpt-5.4': 8, 'lstm': 31, 'meta-learning': 30, 'o4-mini': 9, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-04 run_source={'auto_daily': 428, 'manual': 30, 'shadow_auto_eval': 134, 'hotfix_rerun': 2} late=0
+        ML_pick_count={2: 120}
+        models={'arcee-trinity': 4, 'claude-opus-4-20250514': 29, 'claude-sonnet-4-6': 29, 'combo-no-token': 30, 'combo-super': 30, 'deepseek-reasoner': 26, 'deepseek-v4-flash': 4, 'deepseek-v4-pro': 4, 'gemini-2.5-flash': 30, 'gemini-2.5-pro': 30, 'glm-5.1': 19, 'gpt-5-mini': 30, 'gpt-5.4': 30, 'gpt-5.5': 4, 'gpt-oss-120b': 12, 'grok-4.20-multi-agent': 18, 'kimi-k2.5': 15, 'kimi-k2.6': 3, 'llama-4-maverick': 4, 'lstm': 30, 'meta-learning': 30, 'minimax-m2.7': 12, 'mistral-large-3': 4, 'mistral-nemo': 4, 'nemotron-3-super': 3, 'qwen3-coder': 18, 'qwen3-max-thinking': 15, 'qwen3.6-plus': 7, 'random-forest': 30, 'smart-ensemble': 30, 'smart-ml': 30, 'xgboost': 30}
+2026-05 run_source={'auto_daily': 465, 'shadow_auto_eval': 386} late=0
+        ML_pick_count={2: 124}
+        models={'claude-opus-4-20250514': 31, 'claude-sonnet-4-6': 31, 'combo-no-token': 31, 'combo-super': 31, 'deepseek-reasoner': 31, 'deepseek-v4-flash': 31, 'deepseek-v4-pro': 31, 'gemini-2.5-flash': 31, 'gemini-2.5-pro': 31, 'gemini-3-flash': 27, 'gemini-3.1-pro': 27, 'gemma-4-31b': 27, 'glm-5.1': 28, 'gpt-5-mini': 31, 'gpt-5.4': 31, 'gpt-5.5': 31, 'gpt-oss-120b': 31, 'grok-4.20-multi-agent': 31, 'kimi-k2.5': 29, 'lstm': 31, 'meta-learning': 31, 'qwen3-coder': 31, 'qwen3-max-thinking': 31, 'qwen3.6-plus': 31, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-06 run_source={'auto_daily': 450, 'shadow_auto_eval': 382} late=0
+        ML_pick_count={2: 120}
+        models={'claude-opus-4-20250514': 16, 'claude-opus-4-6': 14, 'claude-sonnet-4-6': 30, 'combo-no-token': 30, 'combo-super': 30, 'deepseek-reasoner': 30, 'deepseek-v4-flash': 30, 'deepseek-v4-pro': 30, 'gemini-2.5-flash': 30, 'gemini-2.5-pro': 30, 'gemini-3-flash': 30, 'gemini-3.1-pro': 30, 'gemma-4-31b': 30, 'glm-5.1': 26, 'gpt-5-mini': 30, 'gpt-5.4': 30, 'gpt-5.5': 30, 'gpt-oss-120b': 30, 'grok-4.20-multi-agent': 30, 'kimi-k2.5': 26, 'lstm': 30, 'meta-learning': 30, 'qwen3-coder': 30, 'qwen3-max-thinking': 30, 'qwen3.6-plus': 30, 'random-forest': 30, 'smart-ensemble': 30, 'smart-ml': 30, 'xgboost': 30}
+2026-07 run_source={'auto_daily': 465, 'shadow_auto_eval': 358} late=7
+        ML_pick_count={2: 124}
+        models={'claude-opus-4-6': 31, 'claude-opus-5-fast': 2, 'claude-sonnet-4-6': 31, 'combo-no-token': 31, 'combo-super': 31, 'deepseek-reasoner': 31, 'deepseek-v4-flash': 4, 'deepseek-v4-pro': 4, 'deepseek-v4-pro-real': 27, 'gemini-2.5-flash': 31, 'gemini-2.5-pro': 31, 'gemini-3-flash': 4, 'gemini-3.1-pro': 4, 'gemini-3.5-flash': 26, 'gemma-4-31b': 28, 'glm-5.1': 31, 'glm-5.2': 27, 'gpt-5-mini': 31, 'gpt-5.4': 31, 'gpt-5.5': 31, 'gpt-5.6-sol-pro': 2, 'gpt-oss-120b': 31, 'grok-4.20-multi-agent': 29, 'grok-4.3': 14, 'kimi-k2.5': 28, 'lstm': 31, 'meta-learning': 31, 'qwen3-coder': 4, 'qwen3-max-thinking': 31, 'qwen3.6-plus': 4, 'qwen3.7-max': 27, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-08 run_source={'auto_daily': 493, 'shadow_auto_eval': 341} late=3
+        ML_pick_count={2: 124}
+        models={'claude-opus-4-6': 31, 'claude-opus-5-fast': 31, 'claude-sonnet-4-6': 31, 'combo-no-token': 31, 'combo-super': 31, 'deepseek-reasoner': 30, 'deepseek-v4-pro-real': 31, 'gemini-2.5-flash': 31, 'gemini-2.5-pro': 31, 'gemini-3.5-flash': 30, 'gemini-3.6-flash': 31, 'glm-5.1': 30, 'glm-5.2': 31, 'gpt-5-mini': 31, 'gpt-5.4': 31, 'gpt-5.5': 31, 'gpt-5.6-sol-pro': 31, 'gpt-oss-120b': 31, 'grok-4.3': 31, 'lstm': 31, 'meta-learning': 31, 'qwen3-max-thinking': 31, 'qwen3.7-max': 31, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-09 run_source={'auto_daily': 412, 'shadow_auto_eval': 143} late=1
+        ML_pick_count={2: 120}
+        models={'claude-opus-4-6': 30, 'claude-opus-5-fast': 13, 'claude-sonnet-4-6': 30, 'combo-no-token': 30, 'combo-super': 30, 'deepseek-reasoner': 13, 'deepseek-v4-pro-real': 13, 'gemini-2.5-flash': 30, 'gemini-2.5-pro': 13, 'gemini-3.5-flash': 13, 'gemini-3.6-flash': 13, 'glm-5.1': 13, 'glm-5.2': 13, 'gpt-5-mini': 13, 'gpt-5.4': 13, 'gpt-5.5': 13, 'gpt-5.6-sol-pro': 13, 'gpt-oss-120b': 30, 'grok-4.3': 13, 'lstm': 30, 'meta-learning': 30, 'qwen3-max-thinking': 13, 'qwen3.7-max': 13, 'random-forest': 30, 'smart-ensemble': 30, 'smart-ml': 30, 'xgboost': 30}
+2026-10 run_source={'auto_daily': 372} late=0
+        ML_pick_count={2: 124}
+        models={'claude-opus-4-6': 31, 'claude-sonnet-4-6': 31, 'combo-no-token': 31, 'combo-super': 31, 'gemini-2.5-flash': 31, 'gpt-oss-120b': 31, 'lstm': 31, 'meta-learning': 31, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-11 run_source={'auto_daily': 333} late=0
+        ML_pick_count={2: 120}
+        models={'claude-opus-4-6': 16, 'claude-sonnet-4-6': 17, 'combo-no-token': 30, 'combo-super': 30, 'gemini-2.5-flash': 30, 'gpt-oss-120b': 30, 'lstm': 30, 'meta-learning': 30, 'random-forest': 30, 'smart-ensemble': 30, 'smart-ml': 30, 'xgboost': 30}
+2026-12 run_source={'auto_daily': 67} late=0
+        ML_pick_count={2: 24}
+        models={'claude-opus-4-6': 6, 'claude-sonnet-4-6': 1, 'combo-no-token': 6, 'combo-super': 6, 'gemini-2.5-flash': 6, 'gpt-oss-120b': 6, 'lstm': 6, 'meta-learning': 6, 'random-forest': 6, 'smart-ensemble': 6, 'smart-ml': 6, 'xgboost': 6}
+
+######## MT
+2026-01 run_source={'auto_daily': 3} late=0
+        ML_pick_count={}
+        models={'ensemble-2models': 2, 'ensemble-3models': 1}
+2026-02 run_source={'auto_daily': 266} late=0
+        ML_pick_count={10: 4, 5: 6, 2: 68}
+        models={'claude-3-haiku-20240307': 6, 'claude-haiku-4-5-20251001': 24, 'claude-sonnet-4-6': 8, 'combo-ai-3models': 3, 'combo-no-token': 21, 'combo-super': 25, 'ensemble-2models': 1, 'ensemble-3models': 3, 'gemini-2.0-flash': 9, 'gemini-2.5-flash': 8, 'gpt-3.5-turbo': 2, 'gpt-4o-mini': 12, 'gpt-5-mini': 20, 'gpt-5.2': 1, 'lstm': 19, 'meta-learning': 21, 'o4-mini': 6, 'random-forest': 19, 'smart-ensemble': 20, 'smart-ml': 19, 'xgboost': 19}
+2026-03 run_source={'auto_daily': 402, 'ai_chain': 7, 'rerun_after_verify': 28, 'fallback': 20} late=0
+        ML_pick_count={2: 124}
+        models={'claude-haiku-4-5-20251001': 9, 'claude-opus-4-20250514': 27, 'claude-sonnet-4-6': 29, 'combo-no-token': 31, 'combo-super': 31, 'deepseek-chat': 14, 'deepseek-reasoner': 21, 'gemini-2.5-flash': 31, 'gemini-2.5-pro': 28, 'gpt-5-mini': 26, 'gpt-5.1': 7, 'gpt-5.4': 8, 'lstm': 31, 'meta-learning': 31, 'o4-mini': 9, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-04 run_source={'rerun_after_verify': 28, 'fallback': 23, 'auto_daily': 12, 'ai_chain': 203, 'rerun_post_mn': 182, 'manual': 7, 'shadow_auto_eval': 136} late=0
+        ML_pick_count={2: 120}
+        models={'arcee-trinity': 3, 'claude-opus-4-20250514': 29, 'claude-sonnet-4-6': 29, 'combo-no-token': 30, 'combo-super': 30, 'deepseek-reasoner': 30, 'deepseek-v4-flash': 4, 'deepseek-v4-pro': 4, 'gemini-2.5-flash': 30, 'gemini-2.5-pro': 30, 'glm-5.1': 18, 'gpt-5-mini': 30, 'gpt-5.4': 30, 'gpt-5.5': 4, 'gpt-oss-120b': 10, 'grok-4.20-multi-agent': 18, 'kimi-k2.5': 15, 'kimi-k2.6': 3, 'llama-4-maverick': 4, 'lstm': 30, 'meta-learning': 30, 'minimax-m2.7': 12, 'mistral-large-3': 3, 'mistral-nemo': 4, 'nemotron-3-super': 1, 'qwen3-coder': 18, 'qwen3-max-thinking': 15, 'qwen3.6-plus': 7, 'random-forest': 30, 'smart-ensemble': 30, 'smart-ml': 30, 'xgboost': 30}
+2026-05 run_source={'rerun_post_mn': 210, 'ai_chain': 241, 'shadow_auto_eval': 386, 'auto_daily': 7} late=0
+        ML_pick_count={2: 124}
+        models={'claude-opus-4-20250514': 29, 'claude-sonnet-4-6': 29, 'combo-no-token': 31, 'combo-super': 31, 'deepseek-reasoner': 30, 'deepseek-v4-flash': 31, 'deepseek-v4-pro': 31, 'gemini-2.5-flash': 30, 'gemini-2.5-pro': 31, 'gemini-3-flash': 27, 'gemini-3.1-pro': 27, 'gemma-4-31b': 26, 'glm-5.1': 30, 'gpt-5-mini': 30, 'gpt-5.4': 31, 'gpt-5.5': 31, 'gpt-oss-120b': 31, 'grok-4.20-multi-agent': 31, 'kimi-k2.5': 28, 'lstm': 31, 'meta-learning': 31, 'qwen3-coder': 31, 'qwen3-max-thinking': 31, 'qwen3.6-plus': 31, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-06 run_source={'rerun_post_mn': 210, 'ai_chain': 240, 'shadow_auto_eval': 381} late=0
+        ML_pick_count={2: 120}
+        models={'claude-opus-4-20250514': 16, 'claude-opus-4-6': 14, 'claude-sonnet-4-6': 30, 'combo-no-token': 30, 'combo-super': 30, 'deepseek-reasoner': 30, 'deepseek-v4-flash': 30, 'deepseek-v4-pro': 30, 'gemini-2.5-flash': 30, 'gemini-2.5-pro': 30, 'gemini-3-flash': 30, 'gemini-3.1-pro': 30, 'gemma-4-31b': 29, 'glm-5.1': 30, 'gpt-5-mini': 30, 'gpt-5.4': 30, 'gpt-5.5': 30, 'gpt-oss-120b': 30, 'grok-4.20-multi-agent': 30, 'kimi-k2.5': 22, 'lstm': 30, 'meta-learning': 30, 'qwen3-coder': 30, 'qwen3-max-thinking': 30, 'qwen3.6-plus': 30, 'random-forest': 30, 'smart-ensemble': 30, 'smart-ml': 30, 'xgboost': 30}
+2026-07 run_source={'rerun_post_mn': 7, 'ai_chain': 248, 'shadow_auto_eval': 354, 'auto_daily': 210} late=5
+        ML_pick_count={2: 124}
+        models={'claude-opus-4-6': 31, 'claude-opus-5-fast': 2, 'claude-sonnet-4-6': 31, 'combo-no-token': 31, 'combo-super': 31, 'deepseek-reasoner': 31, 'deepseek-v4-flash': 4, 'deepseek-v4-pro': 4, 'deepseek-v4-pro-real': 26, 'gemini-2.5-flash': 31, 'gemini-2.5-pro': 31, 'gemini-3-flash': 4, 'gemini-3.1-pro': 4, 'gemini-3.5-flash': 25, 'gemma-4-31b': 28, 'glm-5.1': 30, 'glm-5.2': 27, 'gpt-5-mini': 31, 'gpt-5.4': 31, 'gpt-5.5': 31, 'gpt-5.6-sol-pro': 2, 'gpt-oss-120b': 31, 'grok-4.20-multi-agent': 29, 'grok-4.3': 15, 'kimi-k2.5': 27, 'lstm': 31, 'meta-learning': 31, 'qwen3-coder': 4, 'qwen3-max-thinking': 31, 'qwen3.6-plus': 4, 'qwen3.7-max': 26, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-08 run_source={'auto_daily': 217, 'ai_chain': 259, 'shadow_auto_eval': 331, 'fallback': 9} late=6
+        ML_pick_count={2: 124}
+        models={'claude-opus-4-6': 30, 'claude-opus-5-fast': 30, 'claude-sonnet-4-6': 30, 'combo-no-token': 31, 'combo-super': 30, 'deepseek-reasoner': 30, 'deepseek-v4-pro-real': 30, 'gemini-2.5-flash': 30, 'gemini-2.5-pro': 30, 'gemini-3.5-flash': 30, 'gemini-3.6-flash': 30, 'glm-5.1': 29, 'glm-5.2': 30, 'gpt-5-mini': 30, 'gpt-5.4': 30, 'gpt-5.5': 30, 'gpt-5.6-sol-pro': 30, 'gpt-oss-120b': 30, 'grok-4.3': 30, 'lstm': 31, 'meta-learning': 31, 'qwen3-max-thinking': 30, 'qwen3.7-max': 30, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-09 run_source={'auto_daily': 210, 'ai_chain': 201, 'shadow_auto_eval': 143} late=2
+        ML_pick_count={2: 120}
+        models={'claude-opus-4-6': 30, 'claude-opus-5-fast': 13, 'claude-sonnet-4-6': 13, 'combo-no-token': 30, 'combo-super': 30, 'deepseek-reasoner': 13, 'deepseek-v4-pro-real': 13, 'gemini-2.5-flash': 30, 'gemini-2.5-pro': 13, 'gemini-3.5-flash': 13, 'gemini-3.6-flash': 13, 'glm-5.1': 29, 'glm-5.2': 13, 'gpt-5-mini': 13, 'gpt-5.4': 13, 'gpt-5.5': 13, 'gpt-5.6-sol-pro': 13, 'gpt-oss-120b': 30, 'grok-4.3': 13, 'lstm': 30, 'meta-learning': 30, 'qwen3-max-thinking': 13, 'qwen3.7-max': 13, 'random-forest': 30, 'smart-ensemble': 30, 'smart-ml': 30, 'xgboost': 30}
+2026-10 run_source={'auto_daily': 217, 'ai_chain': 155} late=0
+        ML_pick_count={2: 124}
+        models={'claude-opus-4-6': 31, 'combo-no-token': 31, 'combo-super': 31, 'gemini-2.5-flash': 31, 'glm-5.1': 31, 'gpt-oss-120b': 31, 'lstm': 31, 'meta-learning': 31, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-11 run_source={'auto_daily': 210, 'ai_chain': 132, 'fallback': 5} late=0
+        ML_pick_count={2: 120}
+        models={'claude-opus-4-6': 17, 'combo-no-token': 30, 'combo-super': 30, 'gemini-2.5-flash': 30, 'glm-5.1': 30, 'gpt-oss-120b': 30, 'lstm': 30, 'meta-learning': 30, 'random-forest': 30, 'smart-ensemble': 30, 'smart-ml': 30, 'xgboost': 30}
+2026-12 run_source={'auto_daily': 42, 'ai_chain': 25} late=0
+        ML_pick_count={2: 24}
+        models={'claude-opus-4-6': 6, 'combo-no-token': 6, 'combo-super': 6, 'gemini-2.5-flash': 6, 'glm-5.1': 1, 'gpt-oss-120b': 6, 'lstm': 6, 'meta-learning': 6, 'random-forest': 6, 'smart-ensemble': 6, 'smart-ml': 6, 'xgboost': 6}
+
+######## MB
+2026-01 run_source={'auto_daily': 3} late=0
+        ML_pick_count={}
+        models={'ensemble-3models': 3}
+2026-02 run_source={'auto_daily': 244} late=0
+        ML_pick_count={10: 5, 5: 8, 2: 62}
+        models={'claude-3-haiku-20240307': 3, 'claude-haiku-4-5-20251001': 19, 'claude-sonnet-4-6': 8, 'combo-ai-3models': 3, 'combo-no-token': 21, 'combo-super': 25, 'ensemble-2models': 1, 'ensemble-3models': 2, 'gemini-2.0-flash': 4, 'gemini-2.5-flash': 7, 'gpt-3.5-turbo': 2, 'gpt-4o-mini': 10, 'gpt-5-mini': 18, 'gpt-5.2': 1, 'lstm': 20, 'meta-learning': 19, 'o4-mini': 6, 'random-forest': 18, 'smart-ensemble': 20, 'smart-ml': 19, 'xgboost': 18}
+2026-03 run_source={'auto_daily': 390, 'fallback': 35, 'rerun_after_verify': 28} late=0
+        ML_pick_count={5: 31, 2: 93}
+        models={'claude-haiku-4-5-20251001': 9, 'claude-opus-4-20250514': 26, 'claude-sonnet-4-6': 28, 'combo-no-token': 31, 'combo-super': 31, 'deepseek-chat': 13, 'deepseek-reasoner': 21, 'gemini-2.5-flash': 31, 'gemini-2.5-pro': 28, 'gpt-5-mini': 26, 'gpt-5.1': 6, 'gpt-5.4': 8, 'lstm': 31, 'meta-learning': 31, 'o4-mini': 9, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-04 run_source={'rerun_after_verify': 28, 'fallback': 28, 'auto_daily': 12, 'rerun_post_mt': 182, 'ai_chain': 198, 'manual': 9, 'shadow_auto_eval': 140} late=0
+        ML_pick_count={2: 120}
+        models={'arcee-trinity': 6, 'claude-opus-4-20250514': 29, 'claude-sonnet-4-6': 29, 'combo-no-token': 30, 'combo-super': 30, 'deepseek-reasoner': 30, 'deepseek-v4-flash': 4, 'deepseek-v4-pro': 4, 'gemini-2.5-flash': 30, 'gemini-2.5-pro': 30, 'glm-5.1': 19, 'gpt-5-mini': 30, 'gpt-5.4': 30, 'gpt-5.5': 4, 'gpt-oss-120b': 11, 'grok-4.20-multi-agent': 18, 'kimi-k2.5': 14, 'kimi-k2.6': 4, 'llama-4-maverick': 4, 'lstm': 30, 'meta-learning': 30, 'minimax-m2.7': 11, 'mistral-large-3': 4, 'mistral-nemo': 4, 'nemotron-3-super': 2, 'qwen3-coder': 18, 'qwen3-max-thinking': 15, 'qwen3.6-plus': 7, 'random-forest': 30, 'smart-ensemble': 30, 'smart-ml': 30, 'xgboost': 30}
+2026-05 run_source={'rerun_post_mt': 210, 'ai_chain': 248, 'shadow_auto_eval': 379, 'rerun_post_mn': 7} late=0
+        ML_pick_count={2: 124}
+        models={'claude-opus-4-20250514': 31, 'claude-sonnet-4-6': 31, 'combo-no-token': 31, 'combo-super': 31, 'deepseek-reasoner': 31, 'deepseek-v4-flash': 31, 'deepseek-v4-pro': 31, 'gemini-2.5-flash': 31, 'gemini-2.5-pro': 31, 'gemini-3-flash': 27, 'gemini-3.1-pro': 27, 'gemma-4-31b': 23, 'glm-5.1': 30, 'gpt-5-mini': 31, 'gpt-5.4': 31, 'gpt-5.5': 31, 'gpt-oss-120b': 30, 'grok-4.20-multi-agent': 31, 'kimi-k2.5': 25, 'lstm': 31, 'meta-learning': 31, 'qwen3-coder': 31, 'qwen3-max-thinking': 31, 'qwen3.6-plus': 31, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-06 run_source={'rerun_post_mt': 210, 'ai_chain': 240, 'shadow_auto_eval': 375} late=0
+        ML_pick_count={2: 120}
+        models={'claude-opus-4-20250514': 16, 'claude-opus-4-6': 14, 'claude-sonnet-4-6': 30, 'combo-no-token': 30, 'combo-super': 30, 'deepseek-reasoner': 30, 'deepseek-v4-flash': 30, 'deepseek-v4-pro': 30, 'gemini-2.5-flash': 30, 'gemini-2.5-pro': 30, 'gemini-3-flash': 30, 'gemini-3.1-pro': 30, 'gemma-4-31b': 30, 'glm-5.1': 23, 'gpt-5-mini': 30, 'gpt-5.4': 30, 'gpt-5.5': 30, 'gpt-oss-120b': 28, 'grok-4.20-multi-agent': 30, 'kimi-k2.5': 24, 'lstm': 30, 'meta-learning': 30, 'qwen3-coder': 30, 'qwen3-max-thinking': 30, 'qwen3.6-plus': 30, 'random-forest': 30, 'smart-ensemble': 30, 'smart-ml': 30, 'xgboost': 30}
+2026-07 run_source={'rerun_post_mt': 217, 'ai_chain': 248, 'shadow_auto_eval': 356} late=8
+        ML_pick_count={2: 124}
+        models={'claude-opus-4-6': 31, 'claude-opus-5-fast': 2, 'claude-sonnet-4-6': 31, 'combo-no-token': 31, 'combo-super': 31, 'deepseek-reasoner': 31, 'deepseek-v4-flash': 4, 'deepseek-v4-pro': 4, 'deepseek-v4-pro-real': 27, 'gemini-2.5-flash': 31, 'gemini-2.5-pro': 31, 'gemini-3-flash': 4, 'gemini-3.1-pro': 4, 'gemini-3.5-flash': 25, 'gemma-4-31b': 28, 'glm-5.1': 31, 'glm-5.2': 27, 'gpt-5-mini': 31, 'gpt-5.4': 31, 'gpt-5.5': 31, 'gpt-5.6-sol-pro': 2, 'gpt-oss-120b': 31, 'grok-4.20-multi-agent': 29, 'grok-4.3': 15, 'kimi-k2.5': 27, 'lstm': 31, 'meta-learning': 31, 'qwen3-coder': 4, 'qwen3-max-thinking': 31, 'qwen3.6-plus': 4, 'qwen3.7-max': 26, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-08 run_source={'rerun_post_mt': 217, 'ai_chain': 278, 'shadow_auto_eval': 333} late=6
+        ML_pick_count={2: 124}
+        models={'claude-opus-4-6': 31, 'claude-opus-5-fast': 30, 'claude-sonnet-4-6': 31, 'combo-no-token': 31, 'combo-super': 31, 'deepseek-reasoner': 31, 'deepseek-v4-pro-real': 30, 'gemini-2.5-flash': 31, 'gemini-2.5-pro': 31, 'gemini-3.5-flash': 30, 'gemini-3.6-flash': 30, 'glm-5.1': 31, 'glm-5.2': 30, 'gpt-5-mini': 31, 'gpt-5.4': 31, 'gpt-5.5': 30, 'gpt-5.6-sol-pro': 30, 'gpt-oss-120b': 31, 'grok-4.3': 30, 'lstm': 31, 'meta-learning': 31, 'qwen3-max-thinking': 31, 'qwen3.7-max': 30, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-09 run_source={'rerun_post_mt': 210, 'ai_chain': 202, 'shadow_auto_eval': 143} late=0
+        ML_pick_count={2: 120}
+        models={'claude-opus-4-6': 30, 'claude-opus-5-fast': 13, 'claude-sonnet-4-6': 13, 'combo-no-token': 30, 'combo-super': 30, 'deepseek-reasoner': 13, 'deepseek-v4-pro-real': 13, 'gemini-2.5-flash': 30, 'gemini-2.5-pro': 13, 'gemini-3.5-flash': 13, 'gemini-3.6-flash': 13, 'glm-5.1': 30, 'glm-5.2': 13, 'gpt-5-mini': 13, 'gpt-5.4': 13, 'gpt-5.5': 13, 'gpt-5.6-sol-pro': 13, 'gpt-oss-120b': 30, 'grok-4.3': 13, 'lstm': 30, 'meta-learning': 30, 'qwen3-max-thinking': 13, 'qwen3.7-max': 13, 'random-forest': 30, 'smart-ensemble': 30, 'smart-ml': 30, 'xgboost': 30}
+2026-10 run_source={'rerun_post_mt': 217, 'ai_chain': 154} late=0
+        ML_pick_count={2: 124}
+        models={'claude-opus-4-6': 31, 'combo-no-token': 31, 'combo-super': 31, 'gemini-2.5-flash': 31, 'glm-5.1': 30, 'gpt-oss-120b': 31, 'lstm': 31, 'meta-learning': 31, 'random-forest': 31, 'smart-ensemble': 31, 'smart-ml': 31, 'xgboost': 31}
+2026-11 run_source={'rerun_post_mt': 210, 'ai_chain': 136} late=0
+        ML_pick_count={2: 120}
+        models={'claude-opus-4-6': 16, 'combo-no-token': 30, 'combo-super': 30, 'gemini-2.5-flash': 30, 'glm-5.1': 30, 'gpt-oss-120b': 30, 'lstm': 30, 'meta-learning': 30, 'random-forest': 30, 'smart-ensemble': 30, 'smart-ml': 30, 'xgboost': 30}
+2026-12 run_source={'rerun_post_mt': 42, 'ai_chain': 25} late=0
+        ML_pick_count={2: 24}
+        models={'claude-opus-4-6': 6, 'combo-no-token': 6, 'combo-super': 6, 'gemini-2.5-flash': 6, 'glm-5.1': 1, 'gpt-oss-120b': 6, 'lstm': 6, 'meta-learning': 6, 'random-forest': 6, 'smart-ensemble': 6, 'smart-ml': 6, 'xgboost': 6}
+
+######## model_daily_eval theo tháng (run_source · context_integrity)
+  MN 2026-02 auto_daily unknown 242
+  MN 2026-03 auto_daily unknown 459
+  MN 2026-04 auto_daily provisional 258
+  MN 2026-04 auto_daily unknown 170
+  MN 2026-04 hotfix_rerun unknown 2
+  MN 2026-04 manual unknown 30
+  MN 2026-04 shadow_auto_eval ok 1
+  MN 2026-04 shadow_auto_eval provisional 133
+  MN 2026-05 auto_daily provisional 450
+  MN 2026-05 shadow_auto_eval provisional 372
+  MN 2026-06 auto_daily provisional 450
+  MN 2026-06 shadow_auto_eval provisional 382
+  MN 2026-07 auto_daily clean 7
+  MN 2026-07 auto_daily provisional 458
+  MN 2026-07 shadow_auto_eval provisional 358
+  MN 2026-08 auto_daily provisional 493
+  MN 2026-08 shadow_auto_eval provisional 341
+  MN 2026-09 auto_daily provisional 412
+  MN 2026-09 shadow_auto_eval provisional 143
+  MN 2026-10 auto_daily provisional 372
+  MN 2026-11 auto_daily provisional 333
+  MN 2026-12 auto_daily provisional 67
+  MT 2026-01 auto_daily unknown 3
+  MT 2026-02 auto_daily unknown 266
+  MT 2026-03 ai_chain unknown 7
+  MT 2026-03 auto_daily unknown 402
+  MT 2026-03 fallback unknown 20
+  MT 2026-03 rerun_after_verify unknown 28
+  MT 2026-04 ai_chain clean 147
+  MT 2026-04 ai_chain unknown 56
+  MT 2026-04 auto_daily unknown 12
+  MT 2026-04 fallback clean 2
+  MT 2026-04 fallback unknown 21
+  MT 2026-04 manual unknown 7
+  MT 2026-04 rerun_after_verify unknown 28
+  MT 2026-04 rerun_post_mn clean 133
+  MT 2026-04 rerun_post_mn unknown 49
+  MT 2026-04 shadow_auto_eval provisional 133
+  MT 2026-05 ai_chain clean 233
+  MT 2026-05 auto_daily provisional 7
+  MT 2026-05 rerun_post_mn clean 203
+  MT 2026-05 shadow_auto_eval provisional 371
+  MT 2026-06 ai_chain clean 240
+  MT 2026-06 rerun_post_mn clean 210
+  MT 2026-06 shadow_auto_eval provisional 381
+  MT 2026-07 ai_chain clean 248
+  MT 2026-07 auto_daily provisional 210
+  MT 2026-07 rerun_post_mn clean 7
+  MT 2026-07 shadow_auto_eval provisional 354
+  MT 2026-08 ai_chain clean 259
+  MT 2026-08 auto_daily provisional 217
+  MT 2026-08 fallback clean 9
+  MT 2026-08 shadow_auto_eval provisional 331
+  MT 2026-09 ai_chain clean 201
+  MT 2026-09 auto_daily provisional 210
+  MT 2026-09 shadow_auto_eval provisional 143
+  MT 2026-10 ai_chain clean 155
+  MT 2026-10 auto_daily provisional 217
+  MT 2026-11 ai_chain clean 132
+  MT 2026-11 auto_daily provisional 210
+  MT 2026-11 fallback clean 5
+  MT 2026-12 ai_chain clean 25
+  MT 2026-12 auto_daily provisional 42
+  MB 2026-01 auto_daily unknown 3
+  MB 2026-02 auto_daily unknown 205
+  MB 2026-03 auto_daily unknown 390
+  MB 2026-03 fallback unknown 35
+  MB 2026-03 rerun_after_verify unknown 28
+  MB 2026-04 ai_chain clean 149
+  MB 2026-04 ai_chain unknown 49
+  MB 2026-04 auto_daily unknown 12
+  MB 2026-04 fallback unknown 28
+  MB 2026-04 manual unknown 9
+  MB 2026-04 rerun_after_verify unknown 28
+  MB 2026-04 rerun_post_mt clean 133
+  MB 2026-04 rerun_post_mt unknown 49
+  MB 2026-04 shadow_auto_eval provisional 137
+  MB 2026-05 ai_chain clean 240
+  MB 2026-05 rerun_post_mn clean 7
+  MB 2026-05 rerun_post_mt clean 203
+  MB 2026-05 shadow_auto_eval provisional 362
+  MB 2026-06 ai_chain clean 240
+  MB 2026-06 rerun_post_mt clean 210
+  MB 2026-06 shadow_auto_eval provisional 375
+  MB 2026-07 ai_chain clean 248
+  MB 2026-07 rerun_post_mt clean 217
+  MB 2026-07 shadow_auto_eval provisional 356
+  MB 2026-08 ai_chain clean 278
+  MB 2026-08 rerun_post_mt clean 217
+  MB 2026-08 shadow_auto_eval provisional 333
+  MB 2026-09 ai_chain clean 202
+  MB 2026-09 rerun_post_mt clean 210
+  MB 2026-09 shadow_auto_eval provisional 143
+  MB 2026-10 ai_chain clean 154
+  MB 2026-10 rerun_post_mt clean 217
+  MB 2026-11 ai_chain clean 136
+  MB 2026-11 rerun_post_mt clean 210
+  MB 2026-12 ai_chain clean 25
+  MB 2026-12 rerun_post_mt clean 42
+
+mde phạm vi: ('2026-01-29', '2026-12-06', 17747)
+lottery_results phạm vi: [('MB', '2020-01-01', '2026-12-06', 2482), ('MN', '2020-01-01', '2026-12-06', 2503), ('MT', '2020-01-01', '2026-12-06', 2503)]

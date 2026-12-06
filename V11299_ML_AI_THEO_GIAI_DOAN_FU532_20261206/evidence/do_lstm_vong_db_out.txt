@@ -1,0 +1,23 @@
+## MB: số của model ∩ đuôi giải ĐB MT cùng ngày — theo tháng (ngày có ≥1 số trùng · ngày CẢ HAI số trùng / số ngày)
+  2026-03  lstm: 13/30 ≥1, 11/30 cả 2 · xgboost: 0/30 ≥1, 0/30 cả 2 · random-forest: 2/30 ≥1, 0/30 cả 2 · meta-learning: 0/30 ≥1, 0/30 cả 2
+  2026-04  lstm: 29/30 ≥1, 29/30 cả 2 · xgboost: 2/30 ≥1, 0/30 cả 2 · random-forest: 3/30 ≥1, 1/30 cả 2 · meta-learning: 1/30 ≥1, 0/30 cả 2
+  2026-05  lstm: 30/31 ≥1, 27/31 cả 2 · xgboost: 1/31 ≥1, 0/31 cả 2 · random-forest: 1/31 ≥1, 0/31 cả 2 · meta-learning: 1/31 ≥1, 0/31 cả 2
+  2026-06  lstm: 30/30 ≥1, 28/30 cả 2 · xgboost: 2/30 ≥1, 0/30 cả 2 · random-forest: 4/30 ≥1, 0/30 cả 2 · meta-learning: 2/30 ≥1, 0/30 cả 2
+  2026-07  lstm: 31/31 ≥1, 28/31 cả 2 · xgboost: 2/31 ≥1, 0/31 cả 2 · random-forest: 0/31 ≥1, 0/31 cả 2 · meta-learning: 3/31 ≥1, 0/31 cả 2
+  2026-08  lstm: 31/31 ≥1, 29/31 cả 2 · xgboost: 0/31 ≥1, 0/31 cả 2 · random-forest: 0/31 ≥1, 0/31 cả 2 · meta-learning: 1/31 ≥1, 0/31 cả 2
+  2026-09  lstm: 30/30 ≥1, 26/30 cả 2 · xgboost: 1/30 ≥1, 0/30 cả 2 · random-forest: 1/30 ≥1, 0/30 cả 2 · meta-learning: 3/30 ≥1, 0/30 cả 2
+  2026-10  lstm: 31/31 ≥1, 28/31 cả 2 · xgboost: 1/31 ≥1, 0/31 cả 2 · random-forest: 2/31 ≥1, 0/31 cả 2 · meta-learning: 1/31 ≥1, 0/31 cả 2
+  2026-11  lstm: 30/30 ≥1, 30/30 cả 2 · xgboost: 0/30 ≥1, 0/30 cả 2 · random-forest: 1/30 ≥1, 0/30 cả 2 · meta-learning: 0/30 ≥1, 0/30 cả 2
+  2026-12  lstm: 6/6 ≥1, 5/6 cả 2 · xgboost: 1/6 ≥1, 0/6 cả 2 · random-forest: 0/6 ≥1, 0/6 cả 2 · meta-learning: 1/6 ≥1, 0/6 cả 2
+## MT: số của model ∩ đuôi giải ĐB MN cùng ngày — theo tháng (ngày có ≥1 số trùng · ngày CẢ HAI số trùng / số ngày)
+  2026-03  lstm: 12/28 ≥1, 10/28 cả 2 · xgboost: 3/28 ≥1, 0/28 cả 2 · random-forest: 3/28 ≥1, 0/28 cả 2 · meta-learning: 1/28 ≥1, 0/28 cả 2
+  2026-04  lstm: 29/29 ≥1, 26/29 cả 2 · xgboost: 5/29 ≥1, 0/29 cả 2 · random-forest: 1/29 ≥1, 0/29 cả 2 · meta-learning: 2/29 ≥1, 0/29 cả 2
+  2026-05  lstm: 30/31 ≥1, 29/31 cả 2 · xgboost: 0/31 ≥1, 0/31 cả 2 · random-forest: 1/31 ≥1, 0/31 cả 2 · meta-learning: 2/31 ≥1, 0/31 cả 2
+  2026-06  lstm: 30/30 ≥1, 30/30 cả 2 · xgboost: 1/30 ≥1, 0/30 cả 2 · random-forest: 1/30 ≥1, 0/30 cả 2 · meta-learning: 1/30 ≥1, 0/30 cả 2
+  2026-07  lstm: 3/31 ≥1, 1/31 cả 2 · xgboost: 0/31 ≥1, 0/31 cả 2 · random-forest: 0/31 ≥1, 0/31 cả 2 · meta-learning: 2/31 ≥1, 0/31 cả 2
+  2026-08  lstm: 0/31 ≥1, 0/31 cả 2 · xgboost: 1/31 ≥1, 0/31 cả 2 · random-forest: 2/31 ≥1, 0/31 cả 2 · meta-learning: 3/31 ≥1, 0/31 cả 2
+  2026-09  lstm: 1/30 ≥1, 0/30 cả 2 · xgboost: 1/30 ≥1, 0/30 cả 2 · random-forest: 3/30 ≥1, 0/30 cả 2 · meta-learning: 0/30 ≥1, 0/30 cả 2
+  2026-10  lstm: 0/31 ≥1, 0/31 cả 2 · xgboost: 1/31 ≥1, 0/31 cả 2 · random-forest: 2/31 ≥1, 0/31 cả 2 · meta-learning: 2/31 ≥1, 0/31 cả 2
+  2026-11  lstm: 1/30 ≥1, 0/30 cả 2 · xgboost: 1/30 ≥1, 0/30 cả 2 · random-forest: 1/30 ≥1, 0/30 cả 2 · meta-learning: 4/30 ≥1, 0/30 cả 2
+  2026-12  lstm: 1/6 ≥1, 0/6 cả 2 · xgboost: 0/6 ≥1, 0/6 cả 2 · random-forest: 0/6 ≥1, 0/6 cả 2 · meta-learning: 0/6 ≥1, 0/6 cả 2
+ghi chú: đuôi ĐB miền nguồn có 2 số (MT, 2 đài) – 4 số (MN, 4 đài); chọn ngẫu nhiên 2 số thì P(≥1 trùng) ≈ 4–8%, P(cả 2) ≈ 0,1–1,2%.

@@ -1,0 +1,131 @@
+Trích DB máy chủ 2026-12-06 22:01:09 · 42 model AI · 30 model có ≥ 60 miền-ngày
+
+TỪNG MODEL (≥ 60 miền-ngày) — #1 trúng vs nền đúng ngày · LÔ2 ≥1/2 · (bóng = số miền-ngày chỉ có dòng chạy bóng)
+  gemini-2.5-pro               n  561 (bóng    0) 2026-03-04→2026-09-13 · #1 37.6% vs 34.2%  +3.4 điểm (±3.9) z +1.74 · LÔ2  +0.6 điểm z +0.30
+  claude-opus-4-6              n  476 (bóng    0) 2026-06-17→2026-12-06 · #1 35.9% vs 34.1%  +1.9 điểm (±4.2) z +0.87 · LÔ2  +2.6 điểm z +1.08 ◀ đang dùng
+  deepseek-reasoner            n  519 (bóng    0) 2026-03-04→2026-09-11 · #1 35.6% vs 34.0%  +1.7 điểm (±4.0) z +0.81 · LÔ2  +3.7 điểm z +1.72
+  gemini-3.5-flash             n  179 (bóng  179) 2026-07-06→2026-09-13 · #1 36.3% vs 34.0%  +2.3 điểm (±6.8) z +0.66 · LÔ2  -2.2 điểm z -0.60
+  gpt-5.5                      n  367 (bóng  367) 2026-04-27→2026-09-13 · #1 35.4% vs 34.0%  +1.4 điểm (±4.8) z +0.57 · LÔ2  -1.8 điểm z -0.71
+  gpt-5.6-sol-pro              n  119 (bóng  119) 2026-07-30→2026-09-13 · #1 36.1% vs 34.3%  +1.8 điểm (±8.4) z +0.43 · LÔ2  +2.9 điểm z +0.63
+  claude-opus-4-20250514       n  281 (bóng    0) 2026-03-04→2026-06-15 · #1 35.2% vs 34.5%  +0.7 điểm (±5.5) z +0.27 · LÔ2  -0.8 điểm z -0.26
+  gpt-oss-120b                 n  648 (bóng  275) 2026-04-19→2026-12-06 · #1 34.4% vs 34.0%  +0.4 điểm (±3.6) z +0.21 · LÔ2  -0.2 điểm z -0.10 ◀ đang dùng
+  glm-5.1                      n  545 (bóng  269) 2026-04-13→2026-12-01 · #1 33.2% vs 32.9%  +0.3 điểm (±3.9) z +0.13 · LÔ2  +1.1 điểm z +0.54
+  grok-4.20-multi-agent        n  316 (bóng  312) 2026-04-13→2026-07-29 · #1 34.2% vs 33.9%  +0.3 điểm (±5.1) z +0.10 · LÔ2  -0.4 điểm z -0.11
+  qwen3.6-plus                 n  194 (bóng  190) 2026-04-13→2026-07-04 · #1 34.0% vs 33.7%  +0.3 điểm (±6.5) z +0.10 · LÔ2  -1.0 điểm z -0.28
+  gemini-3.1-pro               n  171 (bóng  171) 2026-05-05→2026-07-04 · #1 33.9% vs 33.9%  -0.0 điểm (±7.0) z -0.01 · LÔ2  -3.7 điểm z -1.01
+  claude-haiku-4-5-20251001    n   64 (bóng    0) 2026-02-10→2026-03-09 · #1 34.4% vs 34.7%  -0.3 điểm (±11.4) z -0.05 · LÔ2  -3.6 điểm z -0.60
+  deepseek-v4-pro              n  176 (bóng  176) 2026-04-27→2026-07-04 · #1 33.5% vs 33.7%  -0.2 điểm (±6.9) z -0.06 · LÔ2  -1.8 điểm z -0.47
+  claude-sonnet-4-6            n  646 (bóng    0) 2026-02-21→2026-12-01 · #1 34.8% vs 35.0%  -0.2 điểm (±3.6) z -0.12 · LÔ2  +1.6 điểm z +0.80
+  qwen3.7-max                  n  184 (bóng  184) 2026-07-05→2026-09-13 · #1 33.7% vs 34.1%  -0.5 điểm (±6.7) z -0.13 · LÔ2  +1.9 điểm z +0.52
+  glm-5.2                      n  173 (bóng  173) 2026-07-05→2026-09-13 · #1 33.5% vs 34.2%  -0.7 điểm (±6.9) z -0.19 · LÔ2  +2.7 điểm z +0.74
+  deepseek-v4-flash            n  194 (bóng  194) 2026-04-27→2026-07-04 · #1 32.5% vs 33.9%  -1.4 điểm (±6.5) z -0.42 · LÔ2  -1.6 điểm z -0.42
+  grok-4.3                     n  170 (bóng  170) 2026-07-17→2026-09-13 · #1 31.8% vs 33.8%  -2.0 điểm (±7.0) z -0.57 · LÔ2  -3.6 điểm z -0.96
+  gemini-2.5-flash             n  842 (bóng    0) 2026-02-21→2026-12-06 · #1 33.0% vs 34.1%  -1.1 điểm (±3.1) z -0.69 · LÔ2  -1.1 điểm z -0.66 ◀ đang dùng
+  qwen3-max-thinking           n  417 (bóng  417) 2026-04-16→2026-09-13 · #1 32.4% vs 34.0%  -1.6 điểm (±4.5) z -0.71 · LÔ2  -1.7 điểm z -0.72
+  gemma-4-31b                  n  166 (bóng  166) 2026-05-06→2026-07-28 · #1 33.7% vs 36.4%  -2.6 điểm (±7.2) z -0.72 · LÔ2  -2.3 điểm z -0.63
+  gpt-5-mini                   n  586 (bóng  124) 2026-02-10→2026-09-13 · #1 32.8% vs 34.2%  -1.4 điểm (±3.8) z -0.74 · LÔ2  -0.2 điểm z -0.10
+  gpt-5.4                      n  499 (bóng    2) 2026-03-24→2026-09-13 · #1 32.3% vs 34.2%  -1.9 điểm (±4.1) z -0.93 · LÔ2  -0.3 điểm z -0.15
+  deepseek-v4-pro-real         n  163 (bóng  163) 2026-07-05→2026-09-11 · #1 30.7% vs 34.1%  -3.4 điểm (±7.1) z -0.94 · LÔ2  +2.0 điểm z +0.52
+  gemini-3-flash               n  164 (bóng  164) 2026-05-05→2026-07-04 · #1 28.7% vs 33.8%  -5.1 điểm (±7.1) z -1.41 · LÔ2  -2.5 điểm z -0.66
+  kimi-k2.5                    n  248 (bóng  248) 2026-04-16→2026-07-29 · #1 30.2% vs 34.6%  -4.3 điểm (±5.8) z -1.46 · LÔ2  -1.7 điểm z -0.52
+  claude-opus-5-fast           n  133 (bóng  133) 2026-07-30→2026-09-13 · #1 27.8% vs 34.1%  -6.3 điểm (±7.9) z -1.55 · LÔ2  -2.9 điểm z -0.70
+  gemini-3.6-flash             n  112 (bóng  112) 2026-08-01→2026-09-13 · #1 27.7% vs 34.6%  -6.9 điểm (±8.6) z -1.56 · LÔ2  -2.1 điểm z -0.45
+  qwen3-coder                  n  239 (bóng  235) 2026-04-13→2026-07-04 · #1 27.2% vs 33.9%  -6.8 điểm (±5.9) z -2.25 · LÔ2  -4.4 điểm z -1.39
+  ⇒ 1 / 30 model có |z| > 1,96: ['qwen3-coder'] (nếu không model nào hơn ngẫu nhiên, kỳ vọng ~1.5)
+
+SO CẶP CÙNG NGÀY — model đời mới / mạnh hơn (B) trừ model đang dùng (A), #1 trúng
+  claude-opus-5-fast       − claude-opus-4-6    · 133 miền-ngày 2026-07-30→2026-09-13 · B 27.8% · A 33.1% · nền 34.1% · B−A -5.3 điểm · z -1.04
+  claude-sonnet-4-6        − claude-opus-4-6    · 331 miền-ngày 2026-06-17→2026-09-13 · B 35.6% · A 36.6% · nền 35.7% · B−A -0.9 điểm · z -0.29
+  claude-opus-4-6 ↔ claude-opus-4-20250514: chỉ 0 ngày chung — không so
+  gpt-5.6-sol-pro          − gpt-oss-120b       · 117 miền-ngày 2026-07-30→2026-09-13 · B 35.0% · A 27.4% · nền 34.2% · B−A +7.7 điểm · z +1.35
+  gpt-5.5                  − gpt-oss-120b       · 356 miền-ngày 2026-04-27→2026-09-13 · B 35.4% · A 34.0% · nền 34.0% · B−A +1.4 điểm · z +0.46
+  gpt-5.4                  − gpt-oss-120b       · 401 miền-ngày 2026-04-20→2026-09-13 · B 32.4% · A 33.4% · nền 34.0% · B−A -1.0 điểm · z -0.35
+  gemini-3.6-flash         − gemini-2.5-flash   · 112 miền-ngày 2026-08-02→2026-09-13 · B 27.7% · A 28.6% · nền 34.6% · B−A -0.9 điểm · z -0.16
+  gemini-3.5-flash         − gemini-2.5-flash   · 179 miền-ngày 2026-07-06→2026-09-13 · B 36.3% · A 34.1% · nền 34.0% · B−A +2.2 điểm · z +0.46
+  gemini-3.1-pro           − gemini-2.5-flash   · 171 miền-ngày 2026-05-05→2026-07-04 · B 33.9% · A 33.3% · nền 33.9% · B−A +0.6 điểm · z +0.13
+  gemini-2.5-pro           − gemini-2.5-flash   · 559 miền-ngày 2026-03-04→2026-09-13 · B 37.6% · A 34.7% · nền 34.2% · B−A +2.9 điểm · z +1.24
+
+claude-opus-4-6 THEO THÁNG (#1):
+  2026-06 n  42 · 33.3% vs nền 34.0% · -0.7 điểm · z -0.10
+  2026-07 n  93 · 33.3% vs nền 33.8% · -0.5 điểm · z -0.10
+  2026-08 n  92 · 39.1% vs nền 34.1% · +5.0 điểm · z +1.03
+  2026-09 n  90 · 36.7% vs nền 33.7% · +3.0 điểm · z +0.62
+  2026-10 n  93 · 40.9% vs nền 34.5% · +6.3 điểm · z +1.31
+  2026-11 n  48 · 31.2% vs nền 34.5% · -3.2 điểm · z -0.48
+  2026-12 n  18 · 22.2% vs nền 33.7% · -11.4 điểm · z -1.05
+
+ĐỘI AI HIỆN TẠI THEO MIỀN (cả đời model):
+  claude-opus-4-6 · MN n 159 +4.9 điểm z +1.26 · MT n 158 -1.4 điểm z -0.37 · MB n 159 +2.0 điểm z +0.61
+  gemini-2.5-flash · MN n 288 -3.1 điểm z -1.05 · MT n 275 +1.8 điểm z +0.62 · MB n 279 -1.9 điểm z -0.75
+  gpt-oss-120b · MN n 227 +0.4 điểm z +0.11 · MT n 201 +2.9 điểm z +0.87 · MB n 220 -1.9 điểm z -0.67
+
+ĐỘ TIN CỦA CHÍNH MODEL — ngày model tự chấm strength CAO có trúng hơn ngày THẤP không (#1, trừ nền):
+  qwen3.6-plus                 trung vị 7.5 · cao 57 / thấp 137 · cao−thấp +23.1 điểm · z +3.07
+  deepseek-v4-pro              trung vị 6.3 · cao 88 / thấp 88 · cao−thấp +14.9 điểm · z +2.13
+  glm-5.1                      trung vị 6.0 · cao 254 / thấp 291 · cao−thấp +7.4 điểm · z +1.86
+  claude-opus-4-6              trung vị 5.1 · cao 236 / thấp 240 · cao−thấp +6.2 điểm · z +1.46
+  gpt-5-mini                   trung vị 6.0 · cao 274 / thấp 312 · cao−thấp +4.5 điểm · z +1.17
+  claude-haiku-4-5-20251001    trung vị 8.2 · cao 32 / thấp 32 · cao−thấp +13.3 điểm · z +1.14
+  gemini-2.5-pro               trung vị 6.0 · cao 220 / thấp 341 · cao−thấp +3.9 điểm · z +0.97
+  gemini-3.5-flash             trung vị 7.1 · cao 86 / thấp 93 · cao−thấp +6.5 điểm · z +0.93
+  claude-opus-5-fast           trung vị 6.2 · cao 65 / thấp 68 · cao−thấp +6.5 điểm · z +0.81
+  gemini-3.1-pro               trung vị 7.5 · cao 79 / thấp 92 · cao−thấp +4.7 điểm · z +0.65
+  claude-sonnet-4-6            trung vị 6.0 · cao 301 / thấp 345 · cao−thấp +2.3 điểm · z +0.63
+  gpt-5.6-sol-pro              trung vị 6.5 · cao 59 / thấp 60 · cao−thấp +4.6 điểm · z +0.54
+  glm-5.2                      trung vị 6.0 · cao 78 / thấp 95 · cao−thấp +2.5 điểm · z +0.35
+  qwen3-max-thinking           trung vị 7.2 · cao 168 / thấp 249 · cao−thấp +1.6 điểm · z +0.33
+  gpt-5.5                      trung vị 7.0 · cao 176 / thấp 191 · cao−thấp +1.3 điểm · z +0.26
+  gemini-3.6-flash             trung vị 7.1 · cao 55 / thấp 57 · cao−thấp +2.3 điểm · z +0.26
+  kimi-k2.5                    trung vị 7.2 · cao 122 / thấp 126 · cao−thấp +1.0 điểm · z +0.18
+  deepseek-reasoner            trung vị 5.0 · cao 242 / thấp 277 · cao−thấp +0.5 điểm · z +0.13
+  qwen3-coder                  trung vị 7.5 · cao 109 / thấp 130 · cao−thấp -0.0 điểm · z -0.01
+  gemini-3-flash               trung vị 7.5 · cao 52 / thấp 112 · cao−thấp -0.9 điểm · z -0.12
+  claude-opus-4-20250514       trung vị 6.0 · cao 112 / thấp 169 · cao−thấp -0.9 điểm · z -0.16
+  qwen3.7-max                  trung vị 6.5 · cao 90 / thấp 94 · cao−thấp -1.5 điểm · z -0.21
+  grok-4.20-multi-agent        trung vị 7.1 · cao 152 / thấp 164 · cao−thấp -2.0 điểm · z -0.38
+  gemma-4-31b                  trung vị 7.5 · cao 59 / thấp 107 · cao−thấp -3.9 điểm · z -0.51
+  deepseek-v4-pro-real         trung vị 6.0 · cao 64 / thấp 99 · cao−thấp -4.7 điểm · z -0.62
+  grok-4.3                     trung vị 7.1 · cao 66 / thấp 104 · cao−thấp -6.2 điểm · z -0.83
+  gemini-2.5-flash             trung vị 6.0 · cao 302 / thấp 540 · cao−thấp -3.7 điểm · z -1.09
+  deepseek-v4-flash            trung vị 7.5 · cao 48 / thấp 146 · cao−thấp -9.7 điểm · z -1.21
+  gpt-oss-120b                 trung vị 4.9 · cao 322 / thấp 326 · cao−thấp -4.8 điểm · z -1.30
+  gpt-5.4                      trung vị 6.0 · cao 164 / thấp 335 · cao−thấp -8.2 điểm · z -1.80
+
+HỢP ĐỒNG ĐẦU RA (phase-first gate) — số lượt có lỗi hợp đồng > 0:
+  grok-4.3                        8/ 170 = 5% · gate {'NEVER_MEMBER': 170}
+  kimi-k2.5                       2/  66 = 3% · gate {'NEVER_MEMBER': 66}
+  gemma-4-31b                     1/  45 = 2% · gate {'CURRENT': 45}
+  deepseek-v4-pro-real            3/ 162 = 2% · gate {'NEVER_MEMBER': 162}
+  qwen3.7-max                     3/ 183 = 2% · gate {'NEVER_MEMBER': 183}
+  qwen3-max-thinking              1/ 192 = 1% · gate {'NEVER_MEMBER': 192}
+  gpt-oss-120b                    1/ 449 = 0% · gate {'CURRENT': 449}
+  gpt-5-mini                      0/ 414 = 0% · gate {'NEVER_MEMBER': 414}
+  claude-sonnet-4-6               0/ 485 = 0% · gate {'NEVER_MEMBER': 485}
+  gemini-2.5-flash                0/ 672 = 0% · gate {'FORMER_MEMBER': 672}
+  claude-opus-4-20250514          0/ 149 = 0% · gate {'NEVER_MEMBER': 149}
+  gemini-2.5-pro                  0/ 420 = 0% · gate {'NEVER_MEMBER': 420}
+  deepseek-reasoner               0/ 404 = 0% · gate {'NEVER_MEMBER': 404}
+  gpt-5.4                         0/ 418 = 0% · gate {'FORMER_MEMBER': 418}
+  grok-4.20-multi-agent           0/  71 = 0% · gate {'NEVER_MEMBER': 71}
+  glm-5.1                         0/ 341 = 0% · gate {'NEVER_MEMBER': 341}
+  gpt-5.5                         0/ 187 = 0% · gate {'CURRENT': 187}
+  claude-opus-4-6                 0/ 476 = 0% · gate {'NEVER_MEMBER': 476}
+  glm-5.2                         0/ 172 = 0% · gate {'NEVER_MEMBER': 172}
+  gemini-3.5-flash                0/ 179 = 0% · gate {'NEVER_MEMBER': 179}
+  claude-opus-5-fast              0/ 133 = 0% · gate {'NEVER_MEMBER': 133}
+  gpt-5.6-sol-pro                 0/ 119 = 0% · gate {'NEVER_MEMBER': 119}
+  gemini-3.6-flash                0/ 106 = 0% · gate {'NEVER_MEMBER': 106}
+
+AI GỘP THEO THÁNG — chính thức · bóng (#1):
+  2026-02 chinh_thuc n 164 +2.8 điểm z +0.77
+  2026-03 chinh_thuc n 545 +4.1 điểm z +2.04
+  2026-04 chinh_thuc n 580 -2.1 điểm z -1.06 · bong n 349 -0.6 điểm z -0.24
+  2026-05 chinh_thuc n 639 +1.4 điểm z +0.77 · bong n 972 -1.1 điểm z -0.76
+  2026-06 chinh_thuc n 627 -0.7 điểm z -0.35 · bong n 1077 -1.5 điểm z -1.07
+  2026-07 chinh_thuc n 648 -1.2 điểm z -0.67 · bong n 946 +0.3 điểm z +0.19
+  2026-08 chinh_thuc n 723 +0.3 điểm z +0.18 · bong n 905 -3.4 điểm z -2.19
+  2026-09 chinh_thuc n 500 -1.4 điểm z -0.68 · bong n 369 +0.3 điểm z +0.14
+  2026-10 chinh_thuc n 367 +5.2 điểm z +2.15
+  2026-11 chinh_thuc n 295 -2.7 điểm z -1.01
+  2026-12 chinh_thuc n 56 -13.9 điểm z -2.25
+PHAN_TICH_AI=XONG

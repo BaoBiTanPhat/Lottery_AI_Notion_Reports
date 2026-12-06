@@ -21,7 +21,7 @@
   - Kiểm biên trên hai hàm thật: K1 và K1b **đúng đáp án 16/16**, cùng phiếu ở mọi khoá băm; mã đang chạy đổi theo khoá 6/8 ca.
   - `scheduler.py` máy chủ = `9dbf20941b62bb94` = bản gốc của cả hai bản sửa; phiếu smart-* 30 ngày **0 dòng ghi sau hạn chốt** ⇒ cài sau 18:45 không chạm
     FINAL đã chốt, hiệu lực từ lượt sáng hôm sau; phiếu cài tách **đã cài** / **đã chạy tự nhiên**.
-- **Q2 — dữ liệu MB đọc (đủ · đúng · kịp):** model MB đọc **toàn bộ giải của mọi đài MN và MT ngày D** (`meta_data_collector.py:205-260`, chốt thứ tự xổ V10667);
+- **Q2 — dữ liệu MB đọc (đủ · đúng · kịp):** model MB đọc **toàn bộ giải của mọi đài MN và MT ngày D** (`meta_data_collector.py:205-260`, chốt thứ tự xổ V10667); **[ĐÍNH CHÍNH V11299 — câu trên SAI: ba model cây của MB chỉ đọc giải **MT** ngày D (`_ADJACENT_REGIONS['MB'] = ['MT']`, `meta_data_collector.py:133-137`) qua MỘT đặc trưng `cross_region_momentum` trên 28 (lượt chạy lại MB truyền `include_same_day_cross=True`, `scheduler.py:6320-6333`); LSTM MB cộng +0,05 cho đuôi giải ĐB MT (`lstm_predict.py:188-203`) — cả hai số LSTM MB trùng đuôi ĐB MT 26–30/30 ngày mỗi tháng từ 04/2026 (`docs/phien_20261206/ml_giai_doan/do_lstm_vong_db_out.txt`); MN ngày D KHÔNG vào lượt cuối của MB. Quyết định đã dựa vào: không có (Q2 còn chờ anh) — phạm vi Q2 thu lại chỉ còn MT(D)]**
   90/90 ngày: số đài khớp lịch từng thứ · mỗi đài đủ 18 giải · mọi dòng ghi trước lượt ML MB (bảng chỉ ghi bằng INSERT OR REPLACE ⇒ created_at là giờ ghi
   cuối). MT không về ⇒ MB giữ phiếu lượt `rerun_post_mn`; MT về sau 17:58 ⇒ FINAL đã khoá (0 lần trong 90 ngày). **Học lại trên bản chép: chờ anh xác nhận quyền.**
 - **Q12 trình từng thay đổi** (`evidence/Q12_TUNG_THAY_DOI.md`): A 11 sửa chữ (khuyến nghị duyệt trọn nhóm **[ĐÍNH CHÍNH V11297: duyệt TỪNG MỤC — bảng Q12 bản 2]**) · **D 6 đổi dữ kiện (quyết riêng từng mục)** ·
@@ -48,7 +48,7 @@
 | ma trận chưa phản biện độc lập đầy đủ | **Đúng** | ghi rõ; phản biện độc lập trước khi cài Q12 |
 | nhóm A không thuần «sửa chữ» | **Đúng — lỗi của em** | đính chính tại chỗ; tách nhóm D |
 | Q3 là chính sách xếp hạng mới, cần lý do + so cách phá hoà + kiểm biên + đúng bản + tách đã cài/đã chạy | **Đúng** | hồ sơ Q3 đủ 4 mục; khuyến nghị đổi K1 → K1b |
-| Q2: 90/90 mới là bằng chứng thời điểm | **Đúng** | đo đủ đài · đủ giải · ghi trước lượt MB; đọc mã: model đọc toàn bộ giải MN+MT ngày D; đường MT thiếu/muộn |
+| Q2: 90/90 mới là bằng chứng thời điểm | **Đúng** | đo đủ đài · đủ giải · ghi trước lượt MB; đọc mã: model đọc toàn bộ giải MN+MT ngày D; **[ĐÍNH CHÍNH V11299: chỉ MT ngày D, không có MN — `meta_data_collector.py:133-137`; xem mục 1]** đường MT thiếu/muộn |
 | Q2: xác nhận quyền học trên bản chép | **Đúng** | KHÔNG chạy — chờ anh |
 | Q6: chưa gỡ cả ba lớp khi một lớp chưa đo | **Đúng** | đã đo lớp 3.13 (mục 1) |
 | Q7: KW chỉ trong combo không chứng minh hệ số học khác cũng vậy | **Đúng — câu của em sai một phần** | đính chính tại chỗ (quét đủ đường đọc PHASE 6) |
@@ -98,7 +98,7 @@ Tài liệu + phép đo trên bản chép + đính chính chữ ⇒ `git revert`
 | lớp | nội dung | bằng chứng |
 |---|---|---|
 | `OWNER_SAID` | ~15:15 *"Xem tiếp phân tích bên dưới , em còn thiếu sót gì chưa xem, chưa xử lý , có gì sai sót, mâu thuẫn kiểm tra và tiến hành xử lý tiếp nha em . vấn đề về ảnh /choi v2 anh chưa thấy nha em."* | `docs/SO_TUONG_TAC_OWNER.md` |
-| `CODE_DID` | phiếu smart-* đổi theo khoá băm (mã đang chạy); K1/K1b tất định 16/16; model MB đọc toàn bộ giải MN+MT ngày D; PHASE 6 đọc ở nhiều đường | `thu_bien_out.txt` · `du_dai_mt_out.txt` · `scheduler.py:4342-4357 · 5925-5936` |
+| `CODE_DID` | phiếu smart-* đổi theo khoá băm (mã đang chạy); K1/K1b tất định 16/16; model MB đọc toàn bộ giải MN+MT ngày D; **[ĐÍNH CHÍNH V11299: chỉ MT ngày D, không có MN — `meta_data_collector.py:133-137`; xem mục 1]** PHASE 6 đọc ở nhiều đường | `thu_bien_out.txt` · `du_dai_mt_out.txt` · `scheduler.py:4342-4357 · 5925-5936` |
 | `DOC_SAID` | V11294 «nhóm A 11 sửa chữ» · V11295 Q7 «không có đường ngoài combo» · Q2 «ĐẠT 90/90» | REPORT_V11294 · BANG_Q1_Q7 |
 
 **Lệch:** `DOC_SAID` (ba câu trên) ≠ `CODE_DID` ⇒ đính chính tại chỗ ở bản riêng và công khai.

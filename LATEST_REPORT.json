@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-06 18:49:17",
- "tong_thu_muc": 573,
- "latest_version": "V11298",
+ "_sinh_luc_vn": "2026-12-06 22:28:24",
+ "tong_thu_muc": 574,
+ "latest_version": "V11299",
  "latest": {
-  "version": "V11298",
+  "version": "V11299",
   "ngay": "2026-12-06",
-  "chu_de": "CAI CHOI V2 KIEM TRANG THAT",
-  "thu_muc": "V11298_CAI_CHOI_V2_KIEM_TRANG_THAT_20261206",
+  "chu_de": "ML AI THEO GIAI DOAN FU532",
+  "thu_muc": "V11299_ML_AI_THEO_GIAI_DOAN_FU532_20261206",
   "bao_cao": [
-   "V11298_CAI_CHOI_V2_KIEM_TRANG_THAT_20261206/REPORT_V11298.md"
+   "V11299_ML_AI_THEO_GIAI_DOAN_FU532_20261206/REPORT_V11299.md"
   ],
   "ngu_canh": [
-   "V11298_CAI_CHOI_V2_KIEM_TRANG_THAT_20261206/CONVERSATION_CONTEXT_V11298_20261206.md"
+   "V11299_ML_AI_THEO_GIAI_DOAN_FU532_20261206/CONVERSATION_CONTEXT_V11299_20261206.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11299",
+   "ngay": "2026-12-06",
+   "chu_de": "ML AI THEO GIAI DOAN FU532",
+   "thu_muc": "V11299_ML_AI_THEO_GIAI_DOAN_FU532_20261206",
+   "bao_cao": [
+    "V11299_ML_AI_THEO_GIAI_DOAN_FU532_20261206/REPORT_V11299.md"
+   ],
+   "ngu_canh": [
+    "V11299_ML_AI_THEO_GIAI_DOAN_FU532_20261206/CONVERSATION_CONTEXT_V11299_20261206.md"
+   ]
+  },
   {
    "version": "V11298",
    "ngay": "2026-12-06",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11285_RA_PHAN_TICH_2_BAN_DO_COMBO_20261205/CONVERSATION_CONTEXT_V11285_20261205.md"
-   ]
-  },
-  {
-   "version": "V11284",
-   "ngay": "2026-12-05",
-   "chu_de": "QD096 FU521 FU522 PHASE20 DA CAI",
-   "thu_muc": "V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205",
-   "bao_cao": [
-    "V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/REPORT_V11284.md"
-   ],
-   "ngu_canh": [
-    "V11284_QD096_FU521_FU522_PHASE20_DA_CAI_20261205/CONVERSATION_CONTEXT_V11284_20261205.md"
    ]
   }
  ]

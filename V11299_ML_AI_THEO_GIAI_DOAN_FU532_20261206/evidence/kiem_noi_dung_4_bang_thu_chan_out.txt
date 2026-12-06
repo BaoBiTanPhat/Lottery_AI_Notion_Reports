@@ -1,0 +1,7 @@
+ảnh chụp trước cài: đồng bộ 2026-12-06T18:40:21.934176+07:00 (giờ cài /choi v2: 2026-12-06 18:46:45)
+  [thử chặn] sửa giả dòng predictions rowid 77 cột 1 + khoá model_daily_eval 2026-04-14|MB|claude-opus-4-20250514|ai_chain
+  predictions       17883 dòng có trước cài: mất 0 · đổi nội dung 1 · ví dụ [('77', ['id'])]
+  final_bundles       846 dòng có trước cài: mất 0 · đổi nội dung 0
+  lottery_results   16029 dòng có trước cài: mất 0 · đổi nội dung 0
+  model_daily_eval  17736 khoá (date·region·model·run_source) có trước cài: mất 0 · đổi nội dung 1 · ngày của các dòng khác: ['2026-04-14']
+NOI_DUNG_4_BANG=CAN_XEM — có dòng cũ đổi/mất NGOÀI ngày 06/12: đọc danh sách ví dụ ở trên trước khi kết luận
