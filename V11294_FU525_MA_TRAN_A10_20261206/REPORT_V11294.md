@@ -22,7 +22,7 @@
   6. Ví dụ 1 + JSON mẫu dạy **số phụ là đảo vị trí số chính** — đúng điều luật KỶ LUẬT HÌNH THỨC cấm.
   7. Không có nhãn `NO_VERIFIED_WINDOW` theo ô, không có ma trận 21 ô (A-10 câu 3–4); mọi cửa sổ là mặc định toàn hệ.
   8. Trần MB «52% / 60%» gốc là «ceiling 52% cho best AI, 60% cho best no-token» (CP-7.9) = trần thành tích nhóm model đội lốt trần confidence.
-- **Q12 — đề xuất sửa (chưa làm, cần anh quyết):** nhóm A 11 sửa chữ gỡ mâu thuẫn/treo/sai sự thật (khuyến nghị làm trọn một gói) · nhóm B 4 sửa đụng
+- **Q12 — đề xuất sửa (chưa làm, cần anh quyết):** nhóm A 11 sửa chữ gỡ mâu thuẫn/treo/sai sự thật (khuyến nghị làm trọn một gói) **[ĐÍNH CHÍNH V11296: «11 sửa chữ» sai một phần — bỏ khối «KẾT QUẢ NGÀY TRƯỚC» và lọc lịch sử đài theo thứ ĐỔI DỮ KIỆN AI nhận ⇒ chuyển nhóm D; bảng từng thay đổi: A 11 sửa chữ · D 6 đổi dữ kiện · C 4 cổng]** · nhóm B 4 sửa đụng
   cách chấm/dữ kiện (quyết riêng) · nhóm C 4 cổng/vận hành. Sửa prompt là đổi đầu vào AI ⇒ có thể đổi số AI và FINAL; **tác động chỉ đo được tiến**, không phải
   thử nghiệm nâng tỉ lệ trúng. Mở **FU-531** · QD1312-6; FU-525 (việc đo) đóng.
 - **Chỉ mục công khai:** V11293 quên bước sinh điều hướng ⇒ `LATEST_REPORT.json` đứng ở V11292 (TanPhatAI phát hiện) — đã sinh lại ở bản này và **gắn bước

@@ -1,0 +1,20 @@
+Q3 · KIỂM BIÊN bản sửa — hai hàm thật smart-ensemble / smart-ml · ca dựng sẵn · 3 biến thể × 3 khoá băm (bản chép; không ghi DB thật, không mạng)
+
+  hoa_BT_cung_min    smart-ensemble | goc: ĐỔI theo khoá [['10', '20'], ['20', '10'], ['20', '10']] | k1: ['10', '20'] ✓ đáp án ['10', '20'] | k1b: ['10', '20'] ✓ đáp án ['10', '20']
+  hoa_BT_cung_min    smart-ml       | goc: ĐỔI theo khoá [['10', '20'], ['20', '10'], ['20', '10']] | k1: ['10', '20'] ✓ đáp án ['10', '20'] | k1b: ['10', '20'] ✓ đáp án ['10', '20']
+  hoa_tong_khac_min  smart-ensemble | goc: ĐỔI theo khoá [['60', '69'], ['69', '60'], ['92', '34']] | k1: ['34', '69'] ✓ đáp án ['34', '69'] | k1b: ['69', '34'] ✓ đáp án ['69', '34']
+  hoa_tong_khac_min  smart-ml       | goc: ĐỔI theo khoá [['60', '69'], ['69', '60'], ['92', '34']] | k1: ['34', '69'] ✓ đáp án ['34', '69'] | k1b: ['69', '34'] ✓ đáp án ['69', '34']
+  so_00              smart-ensemble | goc: ĐỔI theo khoá [['00', '07'], ['07', '00'], ['07', '00']] | k1: ['00', '07'] ✓ đáp án ['00', '07'] | k1b: ['00', '07'] ✓ đáp án ['00', '07']
+  so_00              smart-ml       | goc: ĐỔI theo khoá [['00', '07'], ['07', '00'], ['07', '00']] | k1: ['00', '07'] ✓ đáp án ['00', '07'] | k1b: ['00', '07'] ✓ đáp án ['00', '07']
+  trung_trong_ds     smart-ensemble | goc: ĐỔI theo khoá [['22', '11'], ['11', '22'], ['22', '11']] | k1: ['11', '22'] ✓ đáp án ['11', '22'] | k1b: ['11', '22'] ✓ đáp án ['11', '22']
+  trung_trong_ds     smart-ml       | goc: ĐỔI theo khoá [['22', '11'], ['11', '22'], ['22', '11']] | k1: ['11', '22'] ✓ đáp án ['11', '22'] | k1b: ['11', '22'] ✓ đáp án ['11', '22']
+  giao_tron_5        smart-ensemble | goc: ĐỔI theo khoá [['03', '02'], ['04', '03'], ['04', '02']] | k1: ['01', '02'] ✓ đáp án ['01', '02'] | k1b: ['01', '05'] ✓ đáp án ['01', '05']
+  giao_tron_5        smart-ml       | goc: ĐỔI theo khoá [['03', '02'], ['04', '03'], ['04', '02']] | k1: ['01', '02'] ✓ đáp án ['01', '02'] | k1b: ['01', '05'] ✓ đáp án ['01', '05']
+  giao_1_so          smart-ensemble | goc: cùng phiếu | k1: ['92', '90'] ✓ số giao 92 đứng đầu | k1b: ['92', '90'] ✓ số giao 92 đứng đầu
+  giao_1_so          smart-ml       | goc: cùng phiếu | k1: ['92', '90'] ✓ số giao 92 đứng đầu | k1b: ['92', '90'] ✓ số giao 92 đứng đầu
+  B_rong             smart-ensemble | goc: cùng phiếu | k1: ['40', '41'] ✓ (không vùng giao) | k1b: ['40', '41'] ✓ (không vùng giao)
+  B_rong             smart-ml       | goc: cùng phiếu | k1: ['40', '41'] ✓ (không vùng giao) | k1b: ['40', '41'] ✓ (không vùng giao)
+  tong_khac_nhau     smart-ensemble | goc: ĐỔI theo khoá [['32', '31'], ['31', '32'], ['30', '31']] | k1: ['30', '32'] ✓ đáp án ['30', '32'] | k1b: ['30', '32'] ✓ đáp án ['30', '32']
+  tong_khac_nhau     smart-ml       | goc: ĐỔI theo khoá [['32', '31'], ['31', '32'], ['30', '31']] | k1: ['30', '32'] ✓ đáp án ['30', '32'] | k1b: ['30', '32'] ✓ đáp án ['30', '32']
+
+Q3_THU_BIEN=DAT

@@ -1,0 +1,307 @@
+[BẢN K1b — chạy bằng docs/phien_20261206/q3/p3_k1b.py: mọi chỗ ghi «K1» dưới đây là K1b = tổng hạng, hoà ⇒ hạng tốt nhất của hai model, rồi theo số; «K1c» = K1b + chỉnh CONV proxy; «K2» giữ nguyên]
+
+P3 · Q3 — smart-* chọn 2 số trong vùng giao theo THỨ TỰ BĂM: cố định thứ tự thì số FINAL đổi bao nhiêu (QD-097; không chấm trúng/trượt)
+cửa sổ 2026-11-06 → 2026-12-05 × 3 miền · DB: bản chép của ảnh chụp đồng bộ 2026-12-06T13:49:26.389044+07:00 (tuổi 1.52 giờ ≤ 6 — RM-01)
+
+[0] Mã đọc (sha256 bỏ CR, 16 ký tự — cùng giá trị máy chủ ở c5_phieu_goc_out.txt [0] cho các tệp có mặt ở đó): main.py 849ae5250dea308a · scheduler.py 9dbf20941b62bb94 · lstm_predict.py 5851eabf98cd4639 · meta_predict.py bef7f4df0cf812f0 · ml_predict.py d982806c3ffb21e3 · meta_data_collector.py 9118dbbe4657d92d · _v10640_official_perslice_override.py 390de693c3e7fd77 · _v10767_mb_prevday_override.py cb32d741e428bb1a · _v10789_mb_lane_promote.py 4fd7deefe1e6ce93 · _v10790_mt_lane_promote.py 6975dd058c1e82fc
+    cờ ghi đè (phải False): {'_V10767_MB_PREVDAY_ENABLED': 'False', '_V10789_MB_LANE_PROMOTE_ENABLED': 'False', '_V10790_MT_LANE_PROMOTE_ENABLED': 'False'}
+    BƯỚC 0 (a) bundle — dựng lại bảng điểm (điểm top-10 ±1,5e-4) + 5 thẻ (bạch thủ · lô 2 · 3 càng · xiên 2 · xiên 3, đúng cả thứ tự) = bản đã lưu: MN 30/30 · MT 30/30 · MB 30/30
+    BƯỚC 0 (b) phiếu smart-* — phép gộp dựng lại (giao lưu + WR nhật ký + điểm luật nhật ký) = phiếu + final_ranking lưu; giao ≥ 2: thứ tự giao lưu tái tạo được dưới ≥ 1 khoá băm. Lượt nhật ký gắn được 180/180 dòng smart-*; lượt có điểm luật đào 60:
+      smart-ensemble: 90 lượt · giao ≥ 2 số 14 (tái tạo đúng 13/14) · giao 0–1 số 76
+      smart-ml: 90 lượt · giao ≥ 2 số 86 (tái tạo đúng 86/86) · giao 0–1 số 4
+      KHÔNG TÁI TẠO (giữ phiếu lưu, không áp cách sửa): 2026-11-14 MT smart-ensemble: giao 0 số · phép gộp dựng lại ≠ phiếu/final_ranking lưu · A=['64', '93', '50', '33', '68', '82', '55', '19', '34', '92'] B=['27', '84', '61', '49', '30'] giao lưu=[] phiếu lưu=['64', '27']
+      KHÔNG TÁI TẠO (giữ phiếu lưu, không áp cách sửa): 2026-11-15 MT smart-ensemble: giao 1 số · phép gộp dựng lại ≠ phiếu/final_ranking lưu · A=['93', '01', '61', '91', '46', '27', '32', '11', '16', '52'] B=['61', '71', '18', '58', '07'] giao lưu=['61'] phiếu lưu=['61', '93']
+      KHÔNG TÁI TẠO (giữ phiếu lưu, không áp cách sửa): 2026-11-21 MN smart-ensemble: giao 2 số · phép gộp dựng lại ≠ phiếu/final_ranking lưu · A=['28', '52', '30', '13', '73', '12', '20', '11', '47', '90'] B=['47', '16', '28', '14', '67'] giao lưu=['28', '47'] phiếu lưu=['28', '47']
+      KHÔNG TÁI TẠO (giữ phiếu lưu, không áp cách sửa): 2026-11-29 MT smart-ensemble: giao 1 số · phép gộp dựng lại ≠ phiếu/final_ranking lưu · A=['44', '93', '14', '16', '78', '13', '76', '82', '28', '27'] B=['10', '27', '77', '75', '30'] giao lưu=['27'] phiếu lưu=['27', '44']
+
+[1] CỐ ĐỊNH THỨ TỰ vùng giao — phiếu smart-* và 5 thẻ FINAL so với bản đã lưu (chỉ miền-ngày qua BƯỚC 0 (a))
+  K1 «tổng hạng» (khuyến nghị Q3 (a)):
+    miền | miền-ngày đo | ngày phiếu smart-* đổi (smart-ensemble · smart-ml) | bạch thủ | lô 2 số | 3 càng | xiên 2 | xiên 3 | ≥ 1 thẻ | thiếu dữ liệu khoá | cờ CONV
+    MN   | 30 | 25 (6 · 24) | 7 | 9 | 7 | 9 | 10 | 15 | 0 | 3
+    MT   | 30 | 23 (0 · 23) | 7 | 7 | 7 | 7 | 8 | 12 | 0 | 6
+    MB   | 30 | 19 (2 · 18) | 1 | 2 | 1 | 2 | 3 | 3 | 0 | 1
+    CỘNG | 90 | 67 (8 · 65) | 15 | 18 | 15 | 18 | 21 | 30 | 0 | 10
+    chi tiết (miền-ngày có phiếu hoặc thẻ đổi):
+      2026-11-06 MN: phiếu smart-ml ['71', '51']→['69', '51'] · FINAL: xiên 3 ['53', '03', '71']→['53', '03', '51']
+      2026-11-06 MT: phiếu smart-ml ['89', '39']→['89', '19'] · FINAL không đổi
+      2026-11-07 MB: phiếu smart-ml ['51', '17']→['17', '51'] · FINAL không đổi
+      2026-11-07 MN: phiếu smart-ml ['24', '52']→['24', '69'] · FINAL: bạch thủ 52→24 · lô 2 số ['52', '65']→['24', '65'] · 3 càng 752→924 · xiên 2 ['65', '52']→['65', '24']
+      2026-11-07 MT: phiếu smart-ml ['91', '02']→['02', '58'] · FINAL không đổi
+      2026-11-08 MT: phiếu smart-ml ['91', '96']→['12', '09'] · FINAL: lô 2 số ['12', '91']→['12', '64'] · xiên 2 ['12', '91']→['12', '64'] · xiên 3 ['12', '91', '96']→['12', '64', '09']
+      2026-11-09 MB: phiếu smart-ml ['33', '02']→['95', '02'] · FINAL không đổi
+      2026-11-09 MN: phiếu smart-ml ['96', '92']→['92', '19'] · FINAL: bạch thủ 64→92 · lô 2 số ['64', '96']→['92', '64'] · 3 càng 864→492 · xiên 2 ['64', '96']→['92', '64'] · xiên 3 ['64', '96', '92']→['92', '64', '19']
+      2026-11-09 MT: phiếu smart-ml ['36', '72']→['72', '36'] · FINAL không đổi
+      2026-11-10 MB: phiếu smart-ml ['84', '82']→['82', '44'] · FINAL không đổi
+      2026-11-10 MN: phiếu smart-ml ['29', '72']→['72', '29'] · FINAL không đổi
+      2026-11-10 MT: phiếu smart-ml ['54', '12']→['19', '54'] · FINAL: xiên 3 ['19', '54', '64']→None · cờ CONV ['smart-ml']
+      2026-11-11 MB: phiếu smart-ml ['44', '77']→['38', '77'] · FINAL không đổi
+      2026-11-11 MN: phiếu smart-ml ['76', '90']→['95', '90'] · FINAL: bạch thủ 04→95 · lô 2 số ['04', '92']→['95', '92'] · 3 càng 404→695 · xiên 2 ['92', '90']→['95', '92'] · xiên 3 ['92', '90', '23']→['95', '92', '90']
+      2026-11-11 MT: phiếu smart-ml ['96', '71']→['71', '96'] · FINAL không đổi
+      2026-11-12 MB: phiếu smart-ensemble ['12', '77']→['77', '12']; smart-ml ['41', '12']→['12', '41'] · FINAL không đổi
+      2026-11-12 MN: phiếu smart-ml ['68', '26']→['26', '68'] · FINAL không đổi
+      2026-11-12 MT: phiếu smart-ml ['67', '93']→['67', '53'] · FINAL: bạch thủ 93→67 · lô 2 số ['93', '67']→['67', '53'] · 3 càng 893→967 · xiên 2 ['93', '67']→['67', '53'] · xiên 3 ['93', '67', '64']→['67', '53', '93']
+      2026-11-13 MB: phiếu smart-ml ['29', '41']→['41', '01'] · FINAL: bạch thủ 93→01 · lô 2 số ['93', '73']→['01', '93'] · 3 càng 293→901 · xiên 2 ['93', '73']→['01', '93'] · xiên 3 ['93', '73', '61']→['01', '93', '73']
+      2026-11-13 MN: phiếu smart-ensemble ['02', '18']→['18', '47'] · FINAL: xiên 3 None→['18', '04', '47']
+      2026-11-13 MT: phiếu smart-ml ['46', '09']→['84', '09'] · FINAL: bạch thủ 46→84 · lô 2 số ['46', '09']→['84', '09'] · 3 càng 446→884 · xiên 2 ['46', '09']→['84', '09'] · xiên 3 ['46', '09', '64']→['84', '09', '64']
+      2026-11-14 MB: phiếu smart-ml ['43', '80']→['80', '43'] · FINAL không đổi
+      2026-11-14 MN: phiếu smart-ensemble ['13', '19']→['19', '13']; smart-ml ['34', '85']→['85', '19'] · FINAL không đổi
+      2026-11-14 MT: phiếu smart-ml ['30', '61']→['27', '61'] · FINAL: lô 2 số ['27', '30']→['27', '64'] · xiên 2 ['27', '30']→['27', '64'] · xiên 3 ['27', '30', '64']→None · cờ CONV ['smart-ml']
+      2026-11-15 MB: phiếu smart-ensemble ['92', '48']→['27', '48'] · FINAL không đổi
+      2026-11-15 MN: phiếu smart-ml ['41', '49']→['49', '55'] · FINAL: xiên 3 ['49', '82', '41']→['49', '82', '55']
+      2026-11-15 MT: phiếu smart-ml ['71', '18']→['61', '71'] · FINAL không đổi · cờ CONV ['smart-ml']
+      2026-11-16 MN: phiếu smart-ml ['41', '87']→['55', '87'] · FINAL không đổi
+      2026-11-16 MT: phiếu smart-ml ['68', '14']→['43', '68'] · FINAL: bạch thủ 68→43 · 3 càng 668→143 · cờ CONV ['smart-ml']
+      2026-11-17 MT: phiếu smart-ml ['33', '66']→['20', '33'] · FINAL: bạch thủ 33→20 · 3 càng 833→620
+      2026-11-19 MB: phiếu smart-ml ['85', '79']→['50', '85'] · FINAL không đổi
+      2026-11-20 MB: phiếu smart-ml ['02', '67']→['15', '02'] · FINAL không đổi
+      2026-11-20 MN: phiếu smart-ensemble ['73', '16']→['16', '73']; smart-ml ['91', '16']→['16', '91'] · FINAL không đổi
+      2026-11-21 MB: phiếu smart-ml ['58', '15']→['15', '42'] · FINAL không đổi
+      2026-11-21 MN: phiếu smart-ml ['16', '67']→['16', '28'] · FINAL: bạch thủ 16→28 · 3 càng 016→328 · cờ CONV ['smart-ml']
+      2026-11-21 MT: phiếu smart-ml ['54', '13']→['80', '98'] · FINAL: bạch thủ 79→80 · lô 2 số ['79', '57']→['80', '98'] · 3 càng 379→580 · xiên 2 ['79', '57']→['80', '98'] · xiên 3 ['79', '57', '98']→['80', '98', '79'] · cờ CONV ['smart-ml']
+      2026-11-22 MN: phiếu smart-ml ['71', '41']→['71', '77'] · FINAL không đổi
+      2026-11-22 MT: phiếu smart-ml ['39', '21']→['27', '21'] · FINAL không đổi
+      2026-11-23 MN: phiếu smart-ml ['89', '71']→['71', '46'] · FINAL: lô 2 số ['71', '89']→['71', '46'] · xiên 2 ['71', '89']→['71', '46'] · xiên 3 ['71', '89', '21']→['71', '46', '21']
+      2026-11-23 MT: phiếu smart-ml ['39', '25']→['39', '29'] · FINAL không đổi
+      2026-11-24 MN: phiếu smart-ml ['71', '18']→['18', '02'] · FINAL: lô 2 số ['18', '71']→['18', '02'] · xiên 2 ['18', '71']→['18', '02']
+      2026-11-24 MT: phiếu smart-ml ['89', '80']→['53', '22'] · FINAL: bạch thủ 89→53 · lô 2 số ['89', '35']→['53', '35'] · 3 càng 589→853 · xiên 2 ['89', '35']→['53', '35']
+      2026-11-25 MB: phiếu smart-ml ['74', '21']→['74', '94'] · FINAL không đổi
+      2026-11-25 MN: phiếu smart-ml ['12', '85']→['12', '35'] · FINAL: lô 2 số ['12', '85']→['12', '35'] · xiên 2 ['12', '85']→['12', '35'] · xiên 3 ['12', '85', '57']→['12', '35', '85']
+      2026-11-26 MN: phiếu smart-ml ['80', '73']→['92', '32'] · FINAL: xiên 3 ['92', '32', '80']→['92', '32', '02'] · cờ CONV ['smart-ml']
+      2026-11-27 MB: phiếu smart-ml ['55', '27']→['27', '43'] · FINAL không đổi
+      2026-11-27 MN: phiếu smart-ml ['05', '17']→['17', '05'] · FINAL không đổi
+      2026-11-27 MT: phiếu smart-ml ['98', '71']→['98', '84'] · FINAL không đổi
+      2026-11-28 MB: phiếu smart-ml ['27', '30']→['30', '55'] · FINAL không đổi
+      2026-11-28 MN: phiếu smart-ml ['56', '69']→['79', '56'] · FINAL: lô 2 số ['79', '56']→['79', '17'] · xiên 2 ['79', '56']→['79', '17']
+      2026-11-28 MT: phiếu smart-ml ['75', '98']→['75', '08'] · FINAL không đổi
+      2026-11-29 MB: phiếu smart-ml ['55', '18']→['55', '98'] · FINAL không đổi
+      2026-11-29 MN: phiếu smart-ml ['29', '47']→['47', '29'] · FINAL không đổi
+      2026-11-29 MT: phiếu smart-ml ['27', '75']→['10', '75'] · FINAL: bạch thủ 27→10 · 3 càng 127→010
+      2026-11-30 MN: phiếu smart-ensemble ['18', '83']→['18', '16']; smart-ml ['83', '54']→['54', '83'] · FINAL: bạch thủ 83→54 · lô 2 số ['83', '54']→['54', '16'] · 3 càng 983→554 · xiên 2 ['83', '54']→['54', '16'] · xiên 3 ['83', '54', '18']→['54', '16', '18']
+      2026-11-30 MT: phiếu smart-ml ['98', '02']→['02', '98'] · FINAL: lô 2 số ['02', '98']→['02', '93'] · xiên 2 ['02', '98']→['02', '93'] · xiên 3 ['02', '98', '93']→None
+      2026-12-01 MB: phiếu smart-ml ['80', '21']→['55', '80'] · FINAL: lô 2 số ['93', '63']→['93', '55'] · xiên 2 ['93', '63']→['93', '55'] · xiên 3 ['93', '63', '52']→['93', '55', '63'] · cờ CONV ['smart-ml']
+      2026-12-01 MN: phiếu smart-ml ['46', '84']→['84', '46'] · FINAL không đổi
+      2026-12-01 MT: phiếu smart-ml ['98', '06']→['60', '98'] · FINAL không đổi · cờ CONV ['smart-ml']
+      2026-12-02 MB: phiếu smart-ml ['35', '74']→['21', '43'] · FINAL không đổi
+      2026-12-02 MN: phiếu smart-ml ['94', '59']→['59', '94'] · FINAL không đổi
+      2026-12-02 MT: phiếu smart-ml ['23', '70']→['70', '15'] · FINAL không đổi
+      2026-12-03 MN: phiếu smart-ensemble ['07', '31']→['31', '07']; smart-ml ['07', '72']→['31', '72'] · FINAL: bạch thủ 07→31 · 3 càng 007→831
+      2026-12-03 MT: phiếu smart-ml ['24', '63']→['63', '26'] · FINAL: xiên 3 ['63', '72', '93']→['63', '72', '26']
+      2026-12-04 MB: phiếu smart-ml ['90', '42']→['42', '90'] · FINAL không đổi
+      2026-12-04 MN: phiếu smart-ensemble ['31', '73']→['94', '59']; smart-ml ['31', '73']→['31', '59'] · FINAL: bạch thủ 73→59 · lô 2 số ['73', '31']→['59', '94'] · 3 càng 373→459 · xiên 2 ['73', '31']→['59', '94'] · xiên 3 ['73', '31', '59']→['59', '94', '31'] · cờ CONV ['smart-ensemble', 'smart-ml']
+      2026-12-05 MB: phiếu smart-ml ['18', '60']→['60', '14'] · FINAL: xiên 3 ['34', '60', '18']→['34', '60', '14']
+  K2 «tổng điểm xác suất»:
+    miền | miền-ngày đo | ngày phiếu smart-* đổi (smart-ensemble · smart-ml) | bạch thủ | lô 2 số | 3 càng | xiên 2 | xiên 3 | ≥ 1 thẻ | thiếu dữ liệu khoá | cờ CONV
+    MN   | 30 | 26 (7 · 25) | 7 | 8 | 7 | 8 | 10 | 15 | 0 | 3
+    MT   | 30 | 23 (0 · 23) | 7 | 8 | 7 | 8 | 10 | 13 | 0 | 6
+    MB   | 30 | 19 (2 · 18) | 2 | 2 | 2 | 2 | 3 | 4 | 0 | 1
+    CỘNG | 90 | 68 (9 · 66) | 16 | 18 | 16 | 18 | 23 | 32 | 0 | 10
+    chi tiết (miền-ngày có phiếu hoặc thẻ đổi):
+      2026-11-06 MN: phiếu smart-ensemble ['29', '36']→['36', '53']; smart-ml ['71', '51']→['51', '69'] · FINAL: xiên 3 ['53', '03', '71']→['53', '03', '51']
+      2026-11-06 MT: phiếu smart-ml ['89', '39']→['19', '89'] · FINAL không đổi
+      2026-11-07 MB: phiếu smart-ml ['51', '17']→['17', '51'] · FINAL không đổi
+      2026-11-07 MN: phiếu smart-ml ['24', '52']→['24', '69'] · FINAL: bạch thủ 52→24 · lô 2 số ['52', '65']→['24', '65'] · 3 càng 752→924 · xiên 2 ['65', '52']→['65', '24']
+      2026-11-07 MT: phiếu smart-ml ['91', '02']→['02', '14'] · FINAL: lô 2 số ['02', '46']→['02', '14'] · xiên 2 ['02', '46']→['02', '14'] · xiên 3 ['02', '46', '27']→['02', '14', '46']
+      2026-11-08 MN: phiếu smart-ml ['88', '35']→['88', '77'] · FINAL không đổi
+      2026-11-08 MT: phiếu smart-ml ['91', '96']→['12', '96'] · FINAL: lô 2 số ['12', '91']→['12', '96'] · xiên 2 ['12', '91']→['12', '96'] · xiên 3 ['12', '91', '96']→['12', '96', '64']
+      2026-11-09 MB: phiếu smart-ml ['33', '02']→['02', '95'] · FINAL không đổi
+      2026-11-09 MN: phiếu smart-ml ['96', '92']→['19', '92'] · FINAL: bạch thủ 64→19 · lô 2 số ['64', '96']→['19', '64'] · 3 càng 864→519 · xiên 2 ['64', '96']→['19', '64'] · xiên 3 ['64', '96', '92']→['19', '64', '92']
+      2026-11-09 MT: phiếu smart-ml ['36', '72']→['72', '36'] · FINAL không đổi
+      2026-11-10 MB: phiếu smart-ml ['84', '82']→['82', '44'] · FINAL không đổi
+      2026-11-10 MN: phiếu smart-ml ['29', '72']→['72', '29'] · FINAL không đổi
+      2026-11-10 MT: phiếu smart-ml ['54', '12']→['54', '19'] · FINAL: xiên 3 ['19', '54', '64']→None · cờ CONV ['smart-ml']
+      2026-11-11 MN: phiếu smart-ml ['76', '90']→['95', '90'] · FINAL: bạch thủ 04→95 · lô 2 số ['04', '92']→['95', '92'] · 3 càng 404→695 · xiên 2 ['92', '90']→['95', '92'] · xiên 3 ['92', '90', '23']→['95', '92', '90']
+      2026-11-11 MT: phiếu smart-ml ['96', '71']→['71', '96'] · FINAL không đổi
+      2026-11-12 MB: phiếu smart-ensemble ['12', '77']→['77', '12']; smart-ml ['41', '12']→['12', '41'] · FINAL không đổi
+      2026-11-12 MN: phiếu smart-ml ['68', '26']→['26', '68'] · FINAL không đổi
+      2026-11-12 MT: phiếu smart-ml ['67', '93']→['67', '53'] · FINAL: bạch thủ 93→67 · lô 2 số ['93', '67']→['67', '53'] · 3 càng 893→967 · xiên 2 ['93', '67']→['67', '53'] · xiên 3 ['93', '67', '64']→['67', '53', '93']
+      2026-11-13 MB: phiếu smart-ml ['29', '41']→['41', '01'] · FINAL: bạch thủ 93→01 · lô 2 số ['93', '73']→['01', '93'] · 3 càng 293→901 · xiên 2 ['93', '73']→['01', '93'] · xiên 3 ['93', '73', '61']→['01', '93', '73']
+      2026-11-13 MN: phiếu smart-ensemble ['02', '18']→['18', '47'] · FINAL: xiên 3 None→['18', '04', '47']
+      2026-11-13 MT: phiếu smart-ml ['46', '09']→['84', '09'] · FINAL: bạch thủ 46→84 · lô 2 số ['46', '09']→['84', '09'] · 3 càng 446→884 · xiên 2 ['46', '09']→['84', '09'] · xiên 3 ['46', '09', '64']→['84', '09', '64']
+      2026-11-14 MB: phiếu smart-ml ['43', '80']→['80', '07'] · FINAL không đổi
+      2026-11-14 MN: phiếu smart-ensemble ['13', '19']→['19', '13']; smart-ml ['34', '85']→['85', '19'] · FINAL không đổi
+      2026-11-14 MT: phiếu smart-ml ['30', '61']→['27', '61'] · FINAL: lô 2 số ['27', '30']→['27', '64'] · xiên 2 ['27', '30']→['27', '64'] · xiên 3 ['27', '30', '64']→None · cờ CONV ['smart-ml']
+      2026-11-15 MB: phiếu smart-ensemble ['92', '48']→['27', '48'] · FINAL không đổi
+      2026-11-15 MN: phiếu smart-ml ['41', '49']→['49', '55'] · FINAL: xiên 3 ['49', '82', '41']→['49', '82', '55']
+      2026-11-15 MT: phiếu smart-ml ['71', '18']→['61', '71'] · FINAL không đổi · cờ CONV ['smart-ml']
+      2026-11-16 MN: phiếu smart-ml ['41', '87']→['55', '87'] · FINAL không đổi
+      2026-11-16 MT: phiếu smart-ml ['68', '14']→['43', '68'] · FINAL: bạch thủ 68→43 · 3 càng 668→143 · cờ CONV ['smart-ml']
+      2026-11-17 MT: phiếu smart-ml ['33', '66']→['20', '33'] · FINAL: bạch thủ 33→20 · 3 càng 833→620
+      2026-11-18 MN: phiếu smart-ml ['64', '16']→['16', '64'] · FINAL không đổi
+      2026-11-19 MB: phiếu smart-ml ['85', '79']→['50', '85'] · FINAL không đổi
+      2026-11-20 MB: phiếu smart-ml ['02', '67']→['15', '02'] · FINAL không đổi
+      2026-11-20 MN: phiếu smart-ensemble ['73', '16']→['16', '73']; smart-ml ['91', '16']→['16', '91'] · FINAL không đổi
+      2026-11-20 MT: phiếu smart-ml ['68', '71']→['71', '68'] · FINAL không đổi
+      2026-11-21 MB: phiếu smart-ml ['58', '15']→['42', '15'] · FINAL không đổi
+      2026-11-21 MN: phiếu smart-ml ['16', '67']→['16', '28'] · FINAL: bạch thủ 16→28 · 3 càng 016→328 · cờ CONV ['smart-ml']
+      2026-11-21 MT: phiếu smart-ml ['54', '13']→['98', '80'] · FINAL: bạch thủ 79→98 · lô 2 số ['79', '57']→['98', '79'] · 3 càng 379→498 · xiên 2 ['79', '57']→['98', '79'] · xiên 3 ['79', '57', '98']→['98', '79', '80'] · cờ CONV ['smart-ml']
+      2026-11-22 MB: phiếu smart-ml ['36', '43']→['43', '36'] · FINAL không đổi
+      2026-11-22 MN: phiếu smart-ml ['71', '41']→['71', '77'] · FINAL không đổi
+      2026-11-22 MT: phiếu smart-ml ['39', '21']→['27', '21'] · FINAL không đổi
+      2026-11-23 MB: phiếu smart-ml ['13', '87']→['87', '13'] · FINAL không đổi
+      2026-11-23 MN: phiếu smart-ml ['89', '71']→['71', '87'] · FINAL: lô 2 số ['71', '89']→['71', '87'] · xiên 2 ['71', '89']→['71', '87'] · xiên 3 ['71', '89', '21']→['71', '87', '21']
+      2026-11-24 MN: phiếu smart-ml ['71', '18']→['18', '02'] · FINAL: lô 2 số ['18', '71']→['18', '02'] · xiên 2 ['18', '71']→['18', '02']
+      2026-11-24 MT: phiếu smart-ml ['89', '80']→['53', '22'] · FINAL: bạch thủ 89→53 · lô 2 số ['89', '35']→['53', '35'] · 3 càng 589→853 · xiên 2 ['89', '35']→['53', '35']
+      2026-11-25 MB: phiếu smart-ml ['74', '21']→['74', '33'] · FINAL không đổi
+      2026-11-25 MN: phiếu smart-ml ['12', '85']→['12', '70'] · FINAL: lô 2 số ['12', '85']→['12', '70'] · xiên 2 ['12', '85']→['12', '70'] · xiên 3 ['12', '85', '57']→['12', '70', '85']
+      2026-11-26 MN: phiếu smart-ml ['80', '73']→['92', '80'] · FINAL: xiên 3 ['92', '32', '80']→['92', '32', '02'] · cờ CONV ['smart-ml']
+      2026-11-27 MB: phiếu smart-ml ['55', '27']→['27', '43'] · FINAL không đổi
+      2026-11-27 MN: phiếu smart-ml ['05', '17']→['17', '05'] · FINAL không đổi
+      2026-11-27 MT: phiếu smart-ml ['98', '71']→['98', '18'] · FINAL không đổi
+      2026-11-28 MN: phiếu smart-ml ['56', '69']→['79', '69'] · FINAL: lô 2 số ['79', '56']→['79', '17'] · xiên 2 ['79', '56']→['79', '17'] · xiên 3 ['79', '56', '17']→['79', '17', '68']
+      2026-11-28 MT: phiếu smart-ml ['75', '98']→['75', '08'] · FINAL không đổi
+      2026-11-29 MB: phiếu smart-ml ['55', '18']→['55', '98'] · FINAL không đổi
+      2026-11-29 MN: phiếu smart-ml ['29', '47']→['47', '29'] · FINAL không đổi
+      2026-11-29 MT: phiếu smart-ml ['27', '75']→['10', '27'] · FINAL: bạch thủ 27→10 · 3 càng 127→010 · xiên 3 ['27', '10', '75']→['10', '27', '81']
+      2026-11-30 MN: phiếu smart-ensemble ['18', '83']→['54', '83']; smart-ml ['83', '54']→['54', '83'] · FINAL: bạch thủ 83→54 · 3 càng 983→554 · xiên 3 ['83', '54', '18']→None
+      2026-11-30 MT: phiếu smart-ml ['98', '02']→['02', '98'] · FINAL: lô 2 số ['02', '98']→['02', '93'] · xiên 2 ['02', '98']→['02', '93'] · xiên 3 ['02', '98', '93']→None
+      2026-12-01 MB: phiếu smart-ml ['80', '21']→['55', '80'] · FINAL: lô 2 số ['93', '63']→['93', '55'] · xiên 2 ['93', '63']→['93', '55'] · xiên 3 ['93', '63', '52']→['93', '55', '63'] · cờ CONV ['smart-ml']
+      2026-12-01 MN: phiếu smart-ml ['46', '84']→['84', '46'] · FINAL không đổi
+      2026-12-01 MT: phiếu smart-ml ['98', '06']→['60', '98'] · FINAL không đổi · cờ CONV ['smart-ml']
+      2026-12-02 MB: phiếu smart-ml ['35', '74']→['74', '43'] · FINAL: bạch thủ 39→74 · 3 càng 739→774
+      2026-12-02 MT: phiếu smart-ml ['23', '70']→['70', '15'] · FINAL không đổi
+      2026-12-03 MN: phiếu smart-ensemble ['07', '31']→['31', '07']; smart-ml ['07', '72']→['31', '72'] · FINAL: bạch thủ 07→31 · 3 càng 007→831
+      2026-12-03 MT: phiếu smart-ml ['24', '63']→['63', '26'] · FINAL: xiên 3 ['63', '72', '93']→['63', '72', '26']
+      2026-12-04 MB: phiếu smart-ml ['90', '42']→['42', '90'] · FINAL không đổi
+      2026-12-04 MN: phiếu smart-ensemble ['31', '73']→['73', '59']; smart-ml ['31', '73']→['31', '59'] · FINAL: bạch thủ 73→59 · lô 2 số ['73', '31']→['59', '73'] · 3 càng 373→459 · xiên 2 ['73', '31']→['59', '73'] · cờ CONV ['smart-ensemble', 'smart-ml']
+      2026-12-05 MB: phiếu smart-ml ['18', '60']→['60', '18'] · FINAL: xiên 3 ['34', '60', '18']→['34', '60', '55']
+  K1c = K1 + chỉnh strength −/+1,5 theo cờ CONV (proxy) — biên độ nhạy của giới hạn CONV:
+    miền | miền-ngày đo | ngày phiếu smart-* đổi (smart-ensemble · smart-ml) | bạch thủ | lô 2 số | 3 càng | xiên 2 | xiên 3 | ≥ 1 thẻ | thiếu dữ liệu khoá | cờ CONV
+    MN   | 30 | 25 (6 · 24) | 7 | 9 | 7 | 9 | 10 | 15 | 0 | 3
+    MT   | 30 | 23 (0 · 23) | 6 | 7 | 6 | 7 | 7 | 11 | 0 | 6
+    MB   | 30 | 19 (2 · 18) | 1 | 1 | 1 | 1 | 3 | 3 | 0 | 1
+    CỘNG | 90 | 67 (8 · 65) | 14 | 17 | 14 | 17 | 20 | 29 | 0 | 10
+    chi tiết (miền-ngày có phiếu hoặc thẻ đổi):
+      2026-11-06 MN: phiếu smart-ml ['71', '51']→['69', '51'] · FINAL: xiên 3 ['53', '03', '71']→['53', '03', '51']
+      2026-11-06 MT: phiếu smart-ml ['89', '39']→['89', '19'] · FINAL không đổi
+      2026-11-07 MB: phiếu smart-ml ['51', '17']→['17', '51'] · FINAL không đổi
+      2026-11-07 MN: phiếu smart-ml ['24', '52']→['24', '69'] · FINAL: bạch thủ 52→24 · lô 2 số ['52', '65']→['24', '65'] · 3 càng 752→924 · xiên 2 ['65', '52']→['65', '24']
+      2026-11-07 MT: phiếu smart-ml ['91', '02']→['02', '58'] · FINAL không đổi
+      2026-11-08 MT: phiếu smart-ml ['91', '96']→['12', '09'] · FINAL: lô 2 số ['12', '91']→['12', '64'] · xiên 2 ['12', '91']→['12', '64'] · xiên 3 ['12', '91', '96']→['12', '64', '09']
+      2026-11-09 MB: phiếu smart-ml ['33', '02']→['95', '02'] · FINAL không đổi
+      2026-11-09 MN: phiếu smart-ml ['96', '92']→['92', '19'] · FINAL: bạch thủ 64→92 · lô 2 số ['64', '96']→['92', '64'] · 3 càng 864→492 · xiên 2 ['64', '96']→['92', '64'] · xiên 3 ['64', '96', '92']→['92', '64', '19']
+      2026-11-09 MT: phiếu smart-ml ['36', '72']→['72', '36'] · FINAL không đổi
+      2026-11-10 MB: phiếu smart-ml ['84', '82']→['82', '44'] · FINAL không đổi
+      2026-11-10 MN: phiếu smart-ml ['29', '72']→['72', '29'] · FINAL không đổi
+      2026-11-10 MT: phiếu smart-ml ['54', '12']→['19', '54'] · FINAL không đổi · cờ CONV ['smart-ml']
+      2026-11-11 MB: phiếu smart-ml ['44', '77']→['38', '77'] · FINAL không đổi
+      2026-11-11 MN: phiếu smart-ml ['76', '90']→['95', '90'] · FINAL: bạch thủ 04→95 · lô 2 số ['04', '92']→['95', '92'] · 3 càng 404→695 · xiên 2 ['92', '90']→['95', '92'] · xiên 3 ['92', '90', '23']→['95', '92', '90']
+      2026-11-11 MT: phiếu smart-ml ['96', '71']→['71', '96'] · FINAL không đổi
+      2026-11-12 MB: phiếu smart-ensemble ['12', '77']→['77', '12']; smart-ml ['41', '12']→['12', '41'] · FINAL không đổi
+      2026-11-12 MN: phiếu smart-ml ['68', '26']→['26', '68'] · FINAL không đổi
+      2026-11-12 MT: phiếu smart-ml ['67', '93']→['67', '53'] · FINAL: bạch thủ 93→67 · lô 2 số ['93', '67']→['67', '53'] · 3 càng 893→967 · xiên 2 ['93', '67']→['67', '53'] · xiên 3 ['93', '67', '64']→['67', '53', '93']
+      2026-11-13 MB: phiếu smart-ml ['29', '41']→['41', '01'] · FINAL: bạch thủ 93→01 · lô 2 số ['93', '73']→['01', '93'] · 3 càng 293→901 · xiên 2 ['93', '73']→['01', '93'] · xiên 3 ['93', '73', '61']→['01', '93', '73']
+      2026-11-13 MN: phiếu smart-ensemble ['02', '18']→['18', '47'] · FINAL: xiên 3 None→['18', '04', '47']
+      2026-11-13 MT: phiếu smart-ml ['46', '09']→['84', '09'] · FINAL: bạch thủ 46→84 · lô 2 số ['46', '09']→['84', '09'] · 3 càng 446→884 · xiên 2 ['46', '09']→['84', '09'] · xiên 3 ['46', '09', '64']→['84', '09', '64']
+      2026-11-14 MB: phiếu smart-ml ['43', '80']→['80', '43'] · FINAL không đổi
+      2026-11-14 MN: phiếu smart-ensemble ['13', '19']→['19', '13']; smart-ml ['34', '85']→['85', '19'] · FINAL không đổi
+      2026-11-14 MT: phiếu smart-ml ['30', '61']→['27', '61'] · FINAL: lô 2 số ['27', '30']→['27', '64'] · xiên 2 ['27', '30']→['27', '64'] · xiên 3 ['27', '30', '64']→None · cờ CONV ['smart-ml']
+      2026-11-15 MB: phiếu smart-ensemble ['92', '48']→['27', '48'] · FINAL không đổi
+      2026-11-15 MN: phiếu smart-ml ['41', '49']→['49', '55'] · FINAL: xiên 3 ['49', '82', '41']→['49', '82', '55']
+      2026-11-15 MT: phiếu smart-ml ['71', '18']→['61', '71'] · FINAL không đổi · cờ CONV ['smart-ml']
+      2026-11-16 MN: phiếu smart-ml ['41', '87']→['55', '87'] · FINAL không đổi
+      2026-11-16 MT: phiếu smart-ml ['68', '14']→['43', '68'] · FINAL: bạch thủ 68→43 · 3 càng 668→143 · cờ CONV ['smart-ml']
+      2026-11-17 MT: phiếu smart-ml ['33', '66']→['20', '33'] · FINAL: bạch thủ 33→20 · 3 càng 833→620
+      2026-11-19 MB: phiếu smart-ml ['85', '79']→['50', '85'] · FINAL không đổi
+      2026-11-20 MB: phiếu smart-ml ['02', '67']→['15', '02'] · FINAL không đổi
+      2026-11-20 MN: phiếu smart-ensemble ['73', '16']→['16', '73']; smart-ml ['91', '16']→['16', '91'] · FINAL không đổi
+      2026-11-21 MB: phiếu smart-ml ['58', '15']→['15', '42'] · FINAL không đổi
+      2026-11-21 MN: phiếu smart-ml ['16', '67']→['16', '28'] · FINAL: bạch thủ 16→28 · 3 càng 016→328 · cờ CONV ['smart-ml']
+      2026-11-21 MT: phiếu smart-ml ['54', '13']→['80', '98'] · FINAL: lô 2 số ['79', '57']→['79', '80'] · xiên 2 ['79', '57']→['79', '80'] · xiên 3 ['79', '57', '98']→['79', '80', '98'] · cờ CONV ['smart-ml']
+      2026-11-22 MN: phiếu smart-ml ['71', '41']→['71', '77'] · FINAL không đổi
+      2026-11-22 MT: phiếu smart-ml ['39', '21']→['27', '21'] · FINAL không đổi
+      2026-11-23 MN: phiếu smart-ml ['89', '71']→['71', '46'] · FINAL: lô 2 số ['71', '89']→['71', '46'] · xiên 2 ['71', '89']→['71', '46'] · xiên 3 ['71', '89', '21']→['71', '46', '21']
+      2026-11-23 MT: phiếu smart-ml ['39', '25']→['39', '29'] · FINAL không đổi
+      2026-11-24 MN: phiếu smart-ml ['71', '18']→['18', '02'] · FINAL: lô 2 số ['18', '71']→['18', '02'] · xiên 2 ['18', '71']→['18', '02']
+      2026-11-24 MT: phiếu smart-ml ['89', '80']→['53', '22'] · FINAL: bạch thủ 89→53 · lô 2 số ['89', '35']→['53', '35'] · 3 càng 589→853 · xiên 2 ['89', '35']→['53', '35']
+      2026-11-25 MB: phiếu smart-ml ['74', '21']→['74', '94'] · FINAL không đổi
+      2026-11-25 MN: phiếu smart-ml ['12', '85']→['12', '35'] · FINAL: lô 2 số ['12', '85']→['12', '35'] · xiên 2 ['12', '85']→['12', '35'] · xiên 3 ['12', '85', '57']→['12', '35', '85']
+      2026-11-26 MN: phiếu smart-ml ['80', '73']→['92', '32'] · FINAL: xiên 3 ['92', '32', '80']→['92', '32', '02'] · cờ CONV ['smart-ml']
+      2026-11-27 MB: phiếu smart-ml ['55', '27']→['27', '43'] · FINAL không đổi
+      2026-11-27 MN: phiếu smart-ml ['05', '17']→['17', '05'] · FINAL không đổi
+      2026-11-27 MT: phiếu smart-ml ['98', '71']→['98', '84'] · FINAL không đổi
+      2026-11-28 MB: phiếu smart-ml ['27', '30']→['30', '55'] · FINAL không đổi
+      2026-11-28 MN: phiếu smart-ml ['56', '69']→['79', '56'] · FINAL: lô 2 số ['79', '56']→['79', '17'] · xiên 2 ['79', '56']→['79', '17']
+      2026-11-28 MT: phiếu smart-ml ['75', '98']→['75', '08'] · FINAL không đổi
+      2026-11-29 MB: phiếu smart-ml ['55', '18']→['55', '98'] · FINAL không đổi
+      2026-11-29 MN: phiếu smart-ml ['29', '47']→['47', '29'] · FINAL không đổi
+      2026-11-29 MT: phiếu smart-ml ['27', '75']→['10', '75'] · FINAL: bạch thủ 27→10 · 3 càng 127→010
+      2026-11-30 MN: phiếu smart-ensemble ['18', '83']→['18', '16']; smart-ml ['83', '54']→['54', '83'] · FINAL: bạch thủ 83→54 · lô 2 số ['83', '54']→['54', '16'] · 3 càng 983→554 · xiên 2 ['83', '54']→['54', '16'] · xiên 3 ['83', '54', '18']→['54', '16', '18']
+      2026-11-30 MT: phiếu smart-ml ['98', '02']→['02', '98'] · FINAL: lô 2 số ['02', '98']→['02', '93'] · xiên 2 ['02', '98']→['02', '93'] · xiên 3 ['02', '98', '93']→None
+      2026-12-01 MB: phiếu smart-ml ['80', '21']→['55', '80'] · FINAL: xiên 3 ['93', '63', '52']→['93', '63', '55'] · cờ CONV ['smart-ml']
+      2026-12-01 MN: phiếu smart-ml ['46', '84']→['84', '46'] · FINAL không đổi
+      2026-12-01 MT: phiếu smart-ml ['98', '06']→['60', '98'] · FINAL không đổi · cờ CONV ['smart-ml']
+      2026-12-02 MB: phiếu smart-ml ['35', '74']→['21', '43'] · FINAL không đổi
+      2026-12-02 MN: phiếu smart-ml ['94', '59']→['59', '94'] · FINAL không đổi
+      2026-12-02 MT: phiếu smart-ml ['23', '70']→['70', '15'] · FINAL không đổi
+      2026-12-03 MN: phiếu smart-ensemble ['07', '31']→['31', '07']; smart-ml ['07', '72']→['31', '72'] · FINAL: bạch thủ 07→31 · 3 càng 007→831
+      2026-12-03 MT: phiếu smart-ml ['24', '63']→['63', '26'] · FINAL: xiên 3 ['63', '72', '93']→['63', '72', '26']
+      2026-12-04 MB: phiếu smart-ml ['90', '42']→['42', '90'] · FINAL không đổi
+      2026-12-04 MN: phiếu smart-ensemble ['31', '73']→['94', '59']; smart-ml ['31', '73']→['31', '59'] · FINAL: bạch thủ 73→59 · lô 2 số ['73', '31']→['59', '54'] · 3 càng 373→459 · xiên 2 ['73', '31']→['59', '54'] · xiên 3 ['73', '31', '59']→['59', '54', '94'] · cờ CONV ['smart-ensemble', 'smart-ml']
+      2026-12-05 MB: phiếu smart-ml ['18', '60']→['60', '14'] · FINAL: xiên 3 ['34', '60', '18']→['34', '60', '14']
+
+[2] PHỤ THUỘC KHOÁ BĂM — 300 khoá (PYTHONHASHSEED 0..299); phiếu smart-* = phép gộp với giao = list(set & set) theo khoá đó (+ WR + điểm luật của lượt; cùng khoá cho cả hai phiếu một lượt) ⇒ bundle ⇒ 5 thẻ (chỉ miền-ngày qua BƯỚC 0 (a); phiếu không qua (b) giữ phiếu lưu). «khoá tái tạo» = khoá cho đúng thứ tự giao đã lưu của mọi phiếu giao ≥ 2 trong miền-ngày
+    miền | miền-ngày đo | có phiếu giao ≥ 2 | bạch thủ đổi theo khoá | lô 2 | 3 càng | xiên 2 | xiên 3 | ≥ 1 thẻ | có khoá tái tạo phiếu lưu (⇒ ra đúng FINAL lưu)
+    MN   | 30 | 30 | 13 | 12 | 13 | 12 | 20 | 20 | 30 (⇒ 30)
+    MT   | 30 | 30 | 11 | 16 | 11 | 16 | 18 | 21 | 30 (⇒ 30)
+    MB   | 30 | 26 | 3 | 5 | 3 | 5 | 7 | 10 | 25 (⇒ 25)
+    CỘNG | 90 | 86 | 27 | 33 | 27 | 33 | 45 | 51 | 85 (⇒ 85)
+    chi tiết miền-ngày có thẻ đổi theo khoá:
+      2026-11-06 MB: xiên 3 2 giá trị · khoá tái tạo phiếu lưu 56/300 ⇒ ra đúng FINAL lưu
+      2026-11-06 MN: xiên 3 3 giá trị · khoá tái tạo phiếu lưu 4/300 ⇒ ra đúng FINAL lưu
+      2026-11-06 MT: bạch thủ 2 giá trị · 3 càng 2 giá trị · khoá tái tạo phiếu lưu 53/300 ⇒ ra đúng FINAL lưu
+      2026-11-07 MN: bạch thủ 3 giá trị · lô 2 số 3 giá trị · 3 càng 3 giá trị · xiên 2 3 giá trị · xiên 3 4 giá trị · khoá tái tạo phiếu lưu 14/300 ⇒ ra đúng FINAL lưu
+      2026-11-07 MT: lô 2 số 3 giá trị · xiên 2 3 giá trị · xiên 3 4 giá trị · khoá tái tạo phiếu lưu 16/300 ⇒ ra đúng FINAL lưu
+      2026-11-08 MN: bạch thủ 2 giá trị · lô 2 số 3 giá trị · 3 càng 2 giá trị · xiên 2 3 giá trị · xiên 3 5 giá trị · khoá tái tạo phiếu lưu 44/300 ⇒ ra đúng FINAL lưu
+      2026-11-08 MT: lô 2 số 4 giá trị · xiên 2 4 giá trị · xiên 3 6 giá trị · khoá tái tạo phiếu lưu 15/300 ⇒ ra đúng FINAL lưu
+      2026-11-09 MN: bạch thủ 3 giá trị · lô 2 số 3 giá trị · 3 càng 3 giá trị · xiên 2 3 giá trị · xiên 3 5 giá trị · khoá tái tạo phiếu lưu 50/300 ⇒ ra đúng FINAL lưu
+      2026-11-09 MT: bạch thủ 2 giá trị · lô 2 số 2 giá trị · 3 càng 2 giá trị · xiên 2 2 giá trị · xiên 3 2 giá trị · khoá tái tạo phiếu lưu 54/300 ⇒ ra đúng FINAL lưu
+      2026-11-10 MN: xiên 3 3 giá trị · khoá tái tạo phiếu lưu 17/300 ⇒ ra đúng FINAL lưu
+      2026-11-10 MT: lô 2 số 2 giá trị · xiên 2 2 giá trị · xiên 3 2 giá trị · khoá tái tạo phiếu lưu 51/300 ⇒ ra đúng FINAL lưu
+      2026-11-11 MB: xiên 3 2 giá trị · khoá tái tạo phiếu lưu 0/300
+      2026-11-11 MN: bạch thủ 2 giá trị · lô 2 số 2 giá trị · 3 càng 2 giá trị · xiên 2 3 giá trị · xiên 3 4 giá trị · khoá tái tạo phiếu lưu 12/300 ⇒ ra đúng FINAL lưu
+      2026-11-11 MT: lô 2 số 2 giá trị · xiên 2 2 giá trị · xiên 3 2 giá trị · khoá tái tạo phiếu lưu 54/300 ⇒ ra đúng FINAL lưu
+      2026-11-12 MT: bạch thủ 3 giá trị · lô 2 số 6 giá trị · 3 càng 3 giá trị · xiên 2 6 giá trị · xiên 3 6 giá trị · khoá tái tạo phiếu lưu 9/300 ⇒ ra đúng FINAL lưu
+      2026-11-13 MB: bạch thủ 2 giá trị · lô 2 số 2 giá trị · 3 càng 2 giá trị · xiên 2 2 giá trị · xiên 3 2 giá trị · khoá tái tạo phiếu lưu 49/300 ⇒ ra đúng FINAL lưu
+      2026-11-13 MN: xiên 3 3 giá trị · khoá tái tạo phiếu lưu 24/300 ⇒ ra đúng FINAL lưu
+      2026-11-13 MT: bạch thủ 5 giá trị · lô 2 số 10 giá trị · 3 càng 5 giá trị · xiên 2 10 giá trị · xiên 3 10 giá trị · khoá tái tạo phiếu lưu 2/300 ⇒ ra đúng FINAL lưu
+      2026-11-14 MB: lô 2 số 2 giá trị · xiên 2 2 giá trị · khoá tái tạo phiếu lưu 49/300 ⇒ ra đúng FINAL lưu
+      2026-11-14 MT: lô 2 số 2 giá trị · xiên 2 2 giá trị · xiên 3 4 giá trị · khoá tái tạo phiếu lưu 9/300 ⇒ ra đúng FINAL lưu
+      2026-11-15 MN: xiên 3 3 giá trị · khoá tái tạo phiếu lưu 35/300 ⇒ ra đúng FINAL lưu
+      2026-11-15 MT: lô 2 số 3 giá trị · xiên 2 3 giá trị · xiên 3 3 giá trị · khoá tái tạo phiếu lưu 45/300 ⇒ ra đúng FINAL lưu
+      2026-11-16 MN: bạch thủ 2 giá trị · 3 càng 2 giá trị · xiên 3 2 giá trị · khoá tái tạo phiếu lưu 34/300 ⇒ ra đúng FINAL lưu
+      2026-11-16 MT: bạch thủ 2 giá trị · lô 2 số 2 giá trị · 3 càng 2 giá trị · xiên 2 2 giá trị · xiên 3 3 giá trị · khoá tái tạo phiếu lưu 53/300 ⇒ ra đúng FINAL lưu
+      2026-11-17 MB: lô 2 số 4 giá trị · xiên 2 4 giá trị · xiên 3 6 giá trị · khoá tái tạo phiếu lưu 10/300 ⇒ ra đúng FINAL lưu
+      2026-11-17 MT: bạch thủ 2 giá trị · lô 2 số 2 giá trị · 3 càng 2 giá trị · xiên 2 2 giá trị · xiên 3 2 giá trị · khoá tái tạo phiếu lưu 53/300 ⇒ ra đúng FINAL lưu
+      2026-11-18 MN: xiên 3 2 giá trị · khoá tái tạo phiếu lưu 60/300 ⇒ ra đúng FINAL lưu
+      2026-11-21 MB: bạch thủ 2 giá trị · 3 càng 2 giá trị · khoá tái tạo phiếu lưu 14/300 ⇒ ra đúng FINAL lưu
+      2026-11-21 MN: bạch thủ 2 giá trị · lô 2 số 2 giá trị · 3 càng 2 giá trị · xiên 2 2 giá trị · xiên 3 2 giá trị · khoá tái tạo phiếu lưu 60/300 ⇒ ra đúng FINAL lưu
+      2026-11-21 MT: bạch thủ 3 giá trị · lô 2 số 4 giá trị · 3 càng 3 giá trị · xiên 2 4 giá trị · xiên 3 3 giá trị · khoá tái tạo phiếu lưu 16/300 ⇒ ra đúng FINAL lưu
+      2026-11-22 MT: xiên 3 2 giá trị · khoá tái tạo phiếu lưu 23/300 ⇒ ra đúng FINAL lưu
+      2026-11-23 MN: bạch thủ 2 giá trị · lô 2 số 5 giá trị · 3 càng 2 giá trị · xiên 2 5 giá trị · xiên 3 7 giá trị · khoá tái tạo phiếu lưu 12/300 ⇒ ra đúng FINAL lưu
+      2026-11-23 MT: xiên 3 2 giá trị · khoá tái tạo phiếu lưu 51/300 ⇒ ra đúng FINAL lưu
+      2026-11-24 MN: lô 2 số 3 giá trị · xiên 2 3 giá trị · xiên 3 4 giá trị · khoá tái tạo phiếu lưu 11/300 ⇒ ra đúng FINAL lưu
+      2026-11-24 MT: bạch thủ 3 giá trị · lô 2 số 3 giá trị · 3 càng 3 giá trị · xiên 2 3 giá trị · khoá tái tạo phiếu lưu 4/300 ⇒ ra đúng FINAL lưu
+      2026-11-25 MN: bạch thủ 3 giá trị · lô 2 số 6 giá trị · 3 càng 3 giá trị · xiên 2 6 giá trị · xiên 3 4 giá trị · khoá tái tạo phiếu lưu 12/300 ⇒ ra đúng FINAL lưu
+      2026-11-26 MN: bạch thủ 2 giá trị · 3 càng 2 giá trị · xiên 3 2 giá trị · khoá tái tạo phiếu lưu 9/300 ⇒ ra đúng FINAL lưu
+      2026-11-27 MT: bạch thủ 2 giá trị · 3 càng 2 giá trị · khoá tái tạo phiếu lưu 22/300 ⇒ ra đúng FINAL lưu
+      2026-11-28 MN: lô 2 số 2 giá trị · xiên 2 2 giá trị · xiên 3 2 giá trị · khoá tái tạo phiếu lưu 63/300 ⇒ ra đúng FINAL lưu
+      2026-11-29 MT: bạch thủ 2 giá trị · lô 2 số 3 giá trị · 3 càng 2 giá trị · xiên 2 3 giá trị · xiên 3 2 giá trị · khoá tái tạo phiếu lưu 46/300 ⇒ ra đúng FINAL lưu
+      2026-11-30 MN: bạch thủ 2 giá trị · lô 2 số 3 giá trị · 3 càng 2 giá trị · xiên 2 3 giá trị · xiên 3 4 giá trị · khoá tái tạo phiếu lưu 14/300 ⇒ ra đúng FINAL lưu
+      2026-11-30 MT: lô 2 số 2 giá trị · xiên 2 2 giá trị · xiên 3 2 giá trị · khoá tái tạo phiếu lưu 159/300 ⇒ ra đúng FINAL lưu
+      2026-12-01 MB: lô 2 số 2 giá trị · xiên 2 2 giá trị · xiên 3 2 giá trị · khoá tái tạo phiếu lưu 49/300 ⇒ ra đúng FINAL lưu
+      2026-12-02 MB: bạch thủ 2 giá trị · 3 càng 2 giá trị · khoá tái tạo phiếu lưu 17/300 ⇒ ra đúng FINAL lưu
+      2026-12-02 MN: bạch thủ 2 giá trị · lô 2 số 2 giá trị · 3 càng 2 giá trị · xiên 2 2 giá trị · xiên 3 3 giá trị · khoá tái tạo phiếu lưu 47/300 ⇒ ra đúng FINAL lưu
+      2026-12-03 MB: xiên 3 2 giá trị · khoá tái tạo phiếu lưu 40/300 ⇒ ra đúng FINAL lưu
+      2026-12-03 MN: bạch thủ 2 giá trị · 3 càng 2 giá trị · xiên 3 2 giá trị · khoá tái tạo phiếu lưu 51/300 ⇒ ra đúng FINAL lưu
+      2026-12-03 MT: xiên 3 2 giá trị · khoá tái tạo phiếu lưu 47/300 ⇒ ra đúng FINAL lưu
+      2026-12-04 MN: bạch thủ 2 giá trị · lô 2 số 5 giá trị · 3 càng 2 giá trị · xiên 2 5 giá trị · xiên 3 6 giá trị · khoá tái tạo phiếu lưu 11/300 ⇒ ra đúng FINAL lưu
+      2026-12-05 MB: lô 2 số 2 giá trị · xiên 2 2 giá trị · xiên 3 5 giá trị · khoá tái tạo phiếu lưu 44/300 ⇒ ra đúng FINAL lưu
+      2026-12-05 MT: bạch thủ 2 giá trị · lô 2 số 2 giá trị · 3 càng 2 giá trị · xiên 2 2 giá trị · xiên 3 2 giá trị · khoá tái tạo phiếu lưu 46/300 ⇒ ra đúng FINAL lưu
+
+[3] GIỚI HẠN BẰNG CHỨNG
+    · strength · verdict của phiếu smart-* giữ như đã lưu: cách sửa chỉ đổi thứ tự trong vùng giao nên số phần tử giao (nền strength 1.23 · 1.25) không đổi; riêng guard CONV (−1,5 khi một số có ≥ 4 phiếu khác — prediction_guard.py Fix 3b) phụ thuộc số ⇒ cột «cờ CONV» đếm miền-ngày mà số phiếu khác (đếm trên dòng cuối cùng của ngày, không phải trạng thái đúng lúc chạy) vượt/không vượt ngưỡng khác bản lưu.
+    · BT 30 ngày · WR của từng phiếu trong bundle giữ như đã lưu (source_predictions_json.model_bt / model_wr) — không mô phỏng vòng phản hồi nhiều ngày (phiếu đổi hôm nay ⇒ BT của nó các ngày sau đổi).
+    · lượt chạy lại MB 16:35 (rerun_post_mn) và lượt sáng bị ghi đè; chỉ đo lượt cuối đã lưu (lượt tạo ra FINAL).
+    · khoá băm thật của từng lượt không biết được (khoá ngẫu nhiên mỗi lần khởi động dịch vụ) — [2] chỉ LẤY MẪU PYTHONHASHSEED 0..299 (không chứng minh phủ hết mọi thứ tự); 1 miền-ngày (11/11 MB) không có khoá nào trong mẫu tái tạo đúng cả hai thứ tự giao đã lưu ⇒ cột «có khoá tái tạo» MB 25/26.
+    · khối luật đào V6.5 (còn chạy ở smart-* tới 03/12 18:46, chế độ 'soft'): điểm luật đọc từ nhật ký của chính lượt (dòng «📌 [V6.5] … boost»); cách sửa chỉ đổi thứ tự trong vùng giao, KHÔNG đổi tập số của danh sách gộp ⇒ điểm luật trong nhật ký là đủ, không có số mới.
+    · 4/180 dòng smart-ensemble không dựng lại được phép gộp (WR nhật ký làm tròn 0,1 % — nghi lệch ở bước xen kẽ); 3/4 dòng đó có vùng giao 0–1 số (cách sửa không chạm); dòng 21/11 MN (giao 2) giữ phiếu lưu, không áp cách sửa.

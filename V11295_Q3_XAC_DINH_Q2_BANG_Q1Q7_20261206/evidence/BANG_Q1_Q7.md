@@ -29,7 +29,7 @@
 | **sửa phía học (khuyến nghị)** | lượt học MB dựng đặc trưng chéo với MT ≤ D | **chưa đo** — cần học lại trên bản chép rồi suy luận lại | số chỉ đổi từ lượt sau học |
 | sửa phía chốt (hướng ngược) | chốt bằng MT tới D−1 — bỏ kênh cùng ngày QD-092 (1) giữ | BT 0/4 (1/4 tuỳ khoá băm) · lô 2 2/4 | n = 4 |
 
-**Điều kiện 1 (giờ MT về hệ thống) — ĐẠT 90/90 ngày (07/09–05/12):** lượt ML MB `rerun_post_mt` luôn chạy SAU khi MT ghi xong (trung bình 20 giây, tối đa
+**Điều kiện 1 (giờ MT về hệ thống) — ĐẠT 90/90 ngày (07/09–05/12) ở mức giờ ghi dòng** [bổ sung V11296: đủ đài theo lịch từng thứ · đủ 18 giải mỗi đài · mọi dòng MN/MT ngày D ghi trước lượt ML MB — `docs/phien_20261206/q2/du_dai_mt.py` 90/90; bảng chỉ ghi bằng INSERT OR REPLACE nên created_at là giờ ghi cuối]: lượt ML MB `rerun_post_mt` luôn chạy SAU khi MT ghi xong (trung bình 20 giây, tối đa
 42 giây), xong trước hạn 17:58 cả 90 ngày; MT ghi xong muộn nhất 17:35 (`docs/phien_20261206/q2/gio_mt_ve.py`). Còn 3 điều kiện (cùng định nghĩa học/chốt ·
 không rò · so theo thời gian trên tập chưa dùng để chọn) — kiểm trong lượt học lại trên bản chép. Gỡ về: cờ `meta_data_collector.py:594-597` + checkpoint
 `pre_retrain` + restart.
@@ -69,7 +69,7 @@ Phép thử «hai tiến trình khác khoá băm ra cùng phiếu» trên đúng
 | phương án | đổi gì | FINAL đã đo | giới hạn |
 |---|---|---|---|
 | giữ, ghi «chưa xác minh» | — | — | mã làm khác lời anh 06/08 («gan , cold , hot nó chả tích sự gì») — QD-037 chỉ ghi gỡ khỏi prompt |
-| **tắt 3 lớp (khuyến nghị nghiêng «có phủ»)** | (1) ± strength phiếu AI · (2) lọc combo · (3) +0,3 liên miền | (1) **BT 1/90** · (2) **BT 1/11** (FINAL công bố) · phản thực tế BT 6/90 | lớp (3) 3.13 **chưa đo**; lượt MN 06/12: tắt (2) đổi số 2 combo 57→81, FINAL không đổi |
+| **tắt 3 lớp (khuyến nghị nghiêng «có phủ»)** | (1) ± strength phiếu AI · (2) lọc combo · (3) +0,3 liên miền | (1) **BT 1/90** · (2) **BT 1/11** (FINAL công bố) · phản thực tế BT 6/90 | lớp (3) 3.13 **[CẬP NHẬT V11296 — đã đo]** FINAL công bố 0/12 (2 số combo đổi 0, strength combo đổi 5/12) · phản thực tế xiên 3 1/63 (strength đổi 33/63) — `docs/phien_20261206/q6/q6_313_tom_tat.txt`; lượt MN 06/12: tắt (2) đổi số 2 combo 57→81, FINAL không đổi |
 
 Đường ngoài combo: lớp (1) ở phiếu AI (ngoài combo). Gỡ về: `combo_super.py` / `scheduler.py` bản trước.
 
@@ -81,7 +81,7 @@ Phép thử «hai tiến trình khác khoá băm ra cùng phiếu» trên đúng
 | sửa thước | KW đọc đúng độ chính xác AI + sửa «tuần học» | **chưa đo** — phải định nghĩa thước mới trước | — |
 | **cách ly (khuyến nghị): hệ số về 1,0** | bỏ công tắc may rủi | FINAL công bố: PHASE 6 0/11 · KW 0/11 · lượt MN 06/12 (KW lệch) 0/1; phản thực tế KW đúng từng ngày: combo đổi bộ 2 số 13/90, FINAL BT 0/62 · lô 2 1/62 · xiên 3 3/62 | KW lệch thật mới có 1 lượt trên FINAL công bố (n = 1); đo tiếp mỗi sáng tới 10/12 |
 
-Đường ngoài combo: **không có** — KW chỉ được gọi ở `combo_super.py:2223-2224` (đã kiểm 06/12). Gỡ về: `combo_super.py` về sha trước + restart.
+Đường ngoài combo: **KW: không có** — chỉ được gọi ở `combo_super.py:2223-2224`. **[ĐÍNH CHÍNH V11296 — câu cũ «không có» chỉ đúng với KW]** Nguồn của PHASE 6 (`get_learned_weights` · `pattern_effectiveness`) còn được ĐỌC ở: lượt AI chính thức (`scheduler.py:4342-4357` · `5925-5936`) — prompt thuần BỎ khối này (`gpt_analyzer.py:2973-2974`); combo-no-token (`scheduler.py` ~3917 — không bỏ phiếu FINAL nhưng chính nó được pattern tracker chấm để GHI `pattern_effectiveness`); watchdog MB (chỉ ghi nhật ký); đường chạy tay `main.py:8904-8920` · `ensemble_voting`; shadow. Trên đường ra số official (quét 06/12) chỉ combo dùng hệ số này để đổi điểm. Gỡ về: `combo_super.py` về sha trước + restart.
 
 ## Câu đi kèm (không thuộc Q1–Q7 nhưng cùng gói quyết)
 

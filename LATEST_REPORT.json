@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-06 14:23:31",
- "tong_thu_muc": 570,
- "latest_version": "V11295",
+ "_sinh_luc_vn": "2026-12-06 15:35:01",
+ "tong_thu_muc": 571,
+ "latest_version": "V11296",
  "latest": {
-  "version": "V11295",
+  "version": "V11296",
   "ngay": "2026-12-06",
-  "chu_de": "Q3 XAC DINH Q2 BANG Q1Q7",
-  "thu_muc": "V11295_Q3_XAC_DINH_Q2_BANG_Q1Q7_20261206",
+  "chu_de": "RA PHAN TICH 3 HO SO Q3 Q12",
+  "thu_muc": "V11296_RA_PHAN_TICH_3_HO_SO_Q3_Q12_20261206",
   "bao_cao": [
-   "V11295_Q3_XAC_DINH_Q2_BANG_Q1Q7_20261206/REPORT_V11295.md"
+   "V11296_RA_PHAN_TICH_3_HO_SO_Q3_Q12_20261206/REPORT_V11296.md"
   ],
   "ngu_canh": [
-   "V11295_Q3_XAC_DINH_Q2_BANG_Q1Q7_20261206/CONVERSATION_CONTEXT_V11295_20261206.md"
+   "V11296_RA_PHAN_TICH_3_HO_SO_Q3_Q12_20261206/CONVERSATION_CONTEXT_V11296_20261206.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11296",
+   "ngay": "2026-12-06",
+   "chu_de": "RA PHAN TICH 3 HO SO Q3 Q12",
+   "thu_muc": "V11296_RA_PHAN_TICH_3_HO_SO_Q3_Q12_20261206",
+   "bao_cao": [
+    "V11296_RA_PHAN_TICH_3_HO_SO_Q3_Q12_20261206/REPORT_V11296.md"
+   ],
+   "ngu_canh": [
+    "V11296_RA_PHAN_TICH_3_HO_SO_Q3_Q12_20261206/CONVERSATION_CONTEXT_V11296_20261206.md"
+   ]
+  },
   {
    "version": "V11295",
    "ngay": "2026-12-06",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11282_FU486_DONG_LSTM_HET_DUNG_YEN_20261205/CONVERSATION_CONTEXT_V11282_20261205.md"
-   ]
-  },
-  {
-   "version": "V11281",
-   "ngay": "2026-12-05",
-   "chu_de": "RA PHAN TICH LOP AN COMBO",
-   "thu_muc": "V11281_RA_PHAN_TICH_LOP_AN_COMBO_20261205",
-   "bao_cao": [
-    "V11281_RA_PHAN_TICH_LOP_AN_COMBO_20261205/REPORT_V11281.md"
-   ],
-   "ngu_canh": [
-    "V11281_RA_PHAN_TICH_LOP_AN_COMBO_20261205/CONVERSATION_CONTEXT_V11281_20261205.md"
    ]
   }
  ]

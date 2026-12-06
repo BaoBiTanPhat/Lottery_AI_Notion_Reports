@@ -1,0 +1,11 @@
+Q6 · LỚP 3.13 (liên miền +0,3 strength combo) — phát lại 2026-11-06 → 2026-12-06 bằng khung p2 V11291 (bản chép; không gọi AI; không chấm trúng/trượt)
+
+tầng S (FINAL đã công bố, combo mã V11222; chỉ lượt qua bước 0 combo + bundle): 12 miền-ngày · tắt 3.13 ⇒ 2 số combo đổi 0 · strength combo đổi 5 · FINAL đổi theo thẻ không thẻ nào · tắt nóng/lạnh + 3.13 ⇒ {'bt': 1, 'lo3': 1, 'xien3': 1}
+tầng R (phản thực tế, mã hiện tại cho mọi ngày; so với R0 cùng mã): 63 miền-ngày · strength combo đổi 33 · FINAL đổi theo thẻ {'xien3': 1}
+
+ví dụ:
+  2026-12-04 MB S6_tat_NL_LM: đổi ['bt', 'lo3']
+  2026-12-05 MT S6_tat_NL_LM: đổi ['xien3']
+  2026-11-25 MN: đổi ['xien3']
+
+P2_Q6_313=DAT (rc 0)

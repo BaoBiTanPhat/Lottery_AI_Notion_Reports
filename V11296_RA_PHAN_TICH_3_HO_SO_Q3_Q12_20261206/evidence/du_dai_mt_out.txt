@@ -1,0 +1,12 @@
+Q2 · ĐỦ ĐÀI · ĐỦ GIẢI · ĐÚNG GIỜ — dữ liệu MN · MT ngày D mà lượt ML MB đọc — 2026-09-07 → 2026-12-05 (chỉ đọc ảnh chụp 2026-12-06T13:49:26.389044+07:00)
+
+90 ngày có lượt rerun_post_mt · không có lượt 0
+số đài thường lệ theo thứ (mode 2026, T2→CN): MN [3, 3, 3, 3, 3, 4, 3] · MT [2, 2, 2, 3, 2, 3, 3]
+MN: 283 dòng đài · lệch số đài so lịch 0 ngày · thiếu giải 0 · ghi sau lượt MB 0
+MT: 218 dòng đài · lệch số đài so lịch 0 ngày · thiếu giải 0 · ghi sau lượt MB 0
+
+chi tiết lệch:
+
+Giới hạn: «số đài thường lệ» lấy theo mode từng thứ trong 2026 — ngày lễ/đổi lịch đài sẽ hiện là lệch, cần đọc từng dòng; phép này không kiểm
+nội dung từng số giải đúng với kết quả chính thức (đó là việc của bộ cào + đối chiếu 3 nguồn).
+DU_DAI_MT=DAT
