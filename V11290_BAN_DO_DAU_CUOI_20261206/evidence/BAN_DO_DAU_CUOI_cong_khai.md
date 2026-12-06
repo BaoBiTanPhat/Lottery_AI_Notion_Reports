@@ -483,6 +483,8 @@ phát lại trên bản sao trước. Giao diện cần ảnh anh duyệt trư�
 
 ### Q7 — PHASE 6 và Knowledge Weights trong combo · lớp 3.16 · 3.17 · LOI_RO
 
+> **CẬP NHẬT V11292 (06/12/2026 07:06):** Knowledge Weights MN **TỰ BẬT** từ lượt combo 05:15 hôm nay — prompt 0,25 · ai 0,45 · rule 0,30 (tuần 42, «ai_slightly_penalized») ⇒ số chỉ có ML ×0,75 · số có AI ×1,35 (vượt ngưỡng 0,05 ⇒ có áp, đổi thứ hạng). Số đo Q7 «0/11» là trước ngày này; Q7 nay có thể đổi số — cần phát lại lượt MN 06/12 với KW tắt (docs/phien_20261206/kiem_song/kiem_0705_out.txt).
+
 - **Đang xảy ra:** PHASE 6 đọc ô sai nghĩa (ô «AI xác nhận» thật ra đếm phiếu ML; ô trộn 2 cách đếm); KW tính «tuần học» sai và cho số chỉ-AI hệ
   số của ML. Hiện gần như không đổi số (PHASE 6 chỉ đảo thứ tự 2/11 lượt; KW 0/11), nhưng KW **tự bật lại** khi WIN 7 ngày của combo ≥ 20% (MN còn
   bật tới 28/11).

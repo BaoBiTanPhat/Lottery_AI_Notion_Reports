@@ -1,0 +1,13 @@
+KIỂM SỐNG SÁNG 06/12/2026 — CHỈ ĐỌC máy chủ
+
+== FU-233 — job tối ưu trọng số Chủ nhật 03:00 KHÔNG chạy
+scheduler_logs 05/12 18:00–22:00 UTC (= 06/12 01:00–05:00 VN) dòng tối ưu: 0
+journal 06/12 02:30–04:30: 24 dòng · dòng nhắc tối ưu: 0
+giờ sửa tệp: {'logs/optimizer_once.log': None, 'data/models/.last_optimizer_run': '2026-11-29T03:19:50'}
+cài đặt: [{'id': 1739, 'category': 'system', 'setting_key': 'weight_optimizer_enabled', 'setting_value': '0', 'description': 'Enable weekly weight optimization', 'updated_at': '2026-12-02T07:22:29+07:00', '_bang': 'app_settings', 'value': '0'}, {'id': 4977, 'category': 'system', 'setting_key': 'weight_optimizer_day', 'setting_value': 'sun', 'description': 'Weight optimizer day', 'updated_at': '2026-04-05T11:51:30.657087+07:00', '_bang': 'app_settings', 'value': 'sun'}, {'id': 4979, 'category': 'system', 'setting_key': 'weight_optimizer_time', 'setting_value': '03:00', 'description': 'Weight optimizer time', 'updated_at': '2026-04-05T11:51:30.665012+07:00', '_bang': 'app_settings', 'value': '03:00'}]
+crontab dòng tối ưu: []
+⇒ FU233_SONG=DAT
+
+== KW-MN — Knowledge Weights trong combo MN lượt 05:15 06/12
+dòng id 37943 tạo 2026-12-06T05:15:40.255457+07:00
+knowledge_weights: {"prompt_weight": 0.25, "ai_weight": 0.45, "rule_weight": 0.3, "week": 42, "ai_accuracy_7d": 28.6, "adjustment": "ai_slightly_penalized", "optimizer_weights": {"convergence": 0.2, "trend": 0.5, "gan": 0.1, "recency": 0.2}}
