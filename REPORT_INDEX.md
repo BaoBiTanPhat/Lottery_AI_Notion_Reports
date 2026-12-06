@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-06 13:45:08 (giờ VN) · **569 thư mục báo cáo**
+**Sinh lúc:** 2026-12-06 14:23:31 (giờ VN) · **570 thư mục báo cáo**
 
-**Mới nhất: `V11294`** — FU525 MA TRAN A10 · 2026-12-06
+**Mới nhất: `V11295`** — Q3 XAC DINH Q2 BANG Q1Q7 · 2026-12-06
 
-- [REPORT_V11294.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11294_FU525_MA_TRAN_A10_20261206/REPORT_V11294.md)
-- [CONVERSATION_CONTEXT_V11294_20261206.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11294_FU525_MA_TRAN_A10_20261206/CONVERSATION_CONTEXT_V11294_20261206.md)
+- [REPORT_V11295.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11295_Q3_XAC_DINH_Q2_BANG_Q1Q7_20261206/REPORT_V11295.md)
+- [CONVERSATION_CONTEXT_V11295_20261206.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11295_Q3_XAC_DINH_Q2_BANG_Q1Q7_20261206/CONVERSATION_CONTEXT_V11295_20261206.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11295` | 2026-12-06 | Q3 XAC DINH Q2 BANG Q1Q7 | [REPORT_V11295.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11295_Q3_XAC_DINH_Q2_BANG_Q1Q7_20261206/REPORT_V11295.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11295_Q3_XAC_DINH_Q2_BANG_Q1Q7_20261206/CONVERSATION_CONTEXT_V11295_20261206.md) | ✓ |
 | `V11294` | 2026-12-06 | FU525 MA TRAN A10 | [REPORT_V11294.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11294_FU525_MA_TRAN_A10_20261206/REPORT_V11294.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11294_FU525_MA_TRAN_A10_20261206/CONVERSATION_CONTEXT_V11294_20261206.md) | ✓ |
 | `V11293` | 2026-12-06 | Q7 DO LAI KW | [REPORT_V11293.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11293_Q7_DO_LAI_KW_20261206/REPORT_V11293.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11293_Q7_DO_LAI_KW_20261206/CONVERSATION_CONTEXT_V11293_20261206.md) | ✓ |
 | `V11292` | 2026-12-06 | KIEM SONG SANG | [REPORT_V11292.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11292_KIEM_SONG_SANG_20261206/REPORT_V11292.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11292_KIEM_SONG_SANG_20261206/CONVERSATION_CONTEXT_V11292_20261206.md) | ✓ |

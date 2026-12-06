@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-06 13:45:08 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-06 14:23:31 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -16,9 +16,9 @@
 | `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-505` | `DO1012` | Phát lại mã ML cũ không tái lập số đã lưu — gốc (2) FU-506 đã sửa ở Câ | **10/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-530` | `SC1312-7` | Q3 bản sửa thứ tự xác định (2 dòng) đã thử trên hai hàm thật — phiếu c | **13/12** | `READY_NOT_DEPLOYED` |
 | `FU-531` | `QD1312-6` | Q12 — gói sửa prompt AI theo ma trận A-10 (nhóm A 11 sửa chữ | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-524` | `QD1312-4` | Q7 đo lại lượt MN 06/12 (KW lệch): tắt KW ⇒ combo + FINAL không đổi; đ | **13/12** | `OWNER_DECISION_NEEDED` |
-| `FU-530` | `SC1312-7` | smart-ml / smart-ensemble chọn 2 số trong vùng giao theo THỨ TỰ BĂM —  | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-528` | `SC1312-6` | /choi tính lại nhãn khuyến nghị sau giờ xổ — MT 05/12 21:00 hiện NGHỈ  | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-529` | `QD1312-5` | «Hai lựa chọn» xiên 2 | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-527` | `TK1312` | F05 hướng dẫn vận hành một trang (thiết kế FINAL, ưu tiên P0) — chưa l | **13/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -54,7 +54,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11294` — FU525 MA TRAN A10 (2026-12-06)
+**Báo cáo mới nhất:** `V11295` — Q3 XAC DINH Q2 BANG Q1Q7 (2026-12-06)
 
 ---
 

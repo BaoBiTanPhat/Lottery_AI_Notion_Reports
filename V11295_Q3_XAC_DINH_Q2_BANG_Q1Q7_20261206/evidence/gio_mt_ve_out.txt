@@ -1,0 +1,13 @@
+Q2 · ĐIỀU KIỆN 1 — KẾT QUẢ MT NGÀY D VỀ HỆ THỐNG TRƯỚC LƯỢT ML MB (rerun_post_mt)? — 2026-09-07 → 2026-12-05 (chỉ đọc ảnh chụp 2026-12-06T13:49:26.389044+07:00)
+
+90 ngày · có lượt rerun_post_mt 90 · không có lượt đó 0 · không có kết quả MT 0
+lượt ML MB bắt đầu TRƯỚC khi MT ghi xong: 0/90 · lượt xong SAU hạn 17:58: 0/90
+khoảng cách MT ghi xong → lượt ML MB bắt đầu: trung bình 20 giây · lớn nhất 42 giây
+MT ghi xong muộn nhất trong cửa sổ: 17:35 · số đài MT mỗi ngày: 2 đài 52 ngày, 3 đài 38 ngày
+
+ngày bất thường (không có lượt / không có MT):
+
+lệch thời gian:
+
+Giới hạn: created_at là giờ GHI dòng (lần ghi cuối nếu dòng bị ghi lại); số đài MT so theo lịch không kiểm ở đây — chỉ đếm dòng đã ghi.
+GIO_MT_VE=DAT

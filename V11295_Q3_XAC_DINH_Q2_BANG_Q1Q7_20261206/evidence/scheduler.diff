@@ -1,0 +1,16 @@
+--- web/backend/scheduler.py (đang chạy)
++++ web/backend/scheduler.py (bản sửa FU-530)
+@@ -2976,5 +2976,5 @@
+     
+     # Overlap numbers (both models agree) → highest confidence
+-    overlap = list(set_a & set_b)
++    overlap = sorted(set_a & set_b, key=lambda n: (nums_a.index(n) + nums_b.index(n), n))  # FU-530 · Q3 K1: thứ tự xác định (tổng hạng, hoà theo số)
+     
+     # Remaining from each model (in order of original ranking)
+@@ -3309,5 +3309,5 @@
+     
+     # Overlap numbers (both models agree) → highest confidence
+-    overlap = list(xgb_set & rf_set)
++    overlap = sorted(xgb_set & rf_set, key=lambda n: (xgb_nums.index(n) + rf_nums.index(n), n))  # FU-530 · Q3 K1: thứ tự xác định (tổng hạng, hoà theo số)
+     
+     # Remaining from each model (in order of original ranking)
