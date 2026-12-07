@@ -1,0 +1,44 @@
+--- web/backend/_v10877_choi_history.py (đang phục vụ)
++++ web/backend/_v10877_choi_history.py (FU-532b)
+@@ -96,4 +96,17 @@
+ 
+ 
++def _da_do(con: sqlite3.Connection, day: str, region: str) -> bool:
++    """FU-532b (chỉ thị 07/12/2026): hệ đã DÒ XONG miền-ngày chưa — cờ `daily_stats.<miền>_verified` = 1. Cờ chỉ được đặt khi đủ đài + đủ giải
++    (scheduler.py: verify lần đầu · cào bù H2 · đối soát fallback). Không đọc được ⇒ False: chưa xác định ⇒ trang hiện chờ, không ✓/✗."""
++    col = {"MN": "mn_verified", "MT": "mt_verified", "MB": "mb_verified"}.get(region)
++    if not col:
++        return False
++    try:
++        r = con.execute(f"SELECT {col} FROM daily_stats WHERE date=?", (day,)).fetchone()
++    except sqlite3.Error:
++        return False
++    return bool(r) and str(r[0]) == "1"
++
++
+ def compute_view(con: sqlite3.Connection, days: int = 14, points: int = DEFAULT_POINTS) -> dict[str, Any]:
+     con.row_factory = sqlite3.Row
+@@ -121,5 +134,8 @@
+         played = _nums(record["display_numbers_json"])
+         stations = _station_tails(con, record["date"], region)
+-        drawn = bool(stations)
++        # FU-532b (chỉ thị 07/12): «đã xổ» để hiện ✓/✗ = có kết quả VÀ hệ đã dò xong miền-ngày (đủ đài + đủ giải). Trước đây chỉ cần MỘT đài
++        # ⇒ kết quả về từng phần / chưa dò xong vẫn bị chấm ✓/✗ và tính tiền trên tập đài thiếu.
++        drawn = bool(stations) and _da_do(con, record["date"], region)
++        cham = stations if drawn else []   # chưa dò xong ⇒ không chấm số nào: không ✓, không ✗, không tính tiền
+ 
+         per_number = []
+@@ -127,5 +143,5 @@
+         hit_any = False
+         for number in played:
+-            hits = [(name, counts.get(number, 0)) for name, counts in stations]
++            hits = [(name, counts.get(number, 0)) for name, counts in cham]
+             n = sum(count for _name, count in hits)
+             nhay_total += n
+@@ -141,5 +157,5 @@
+         cost = _price(region) * points * len(stations) * len(played) if drawn else 0
+         # 1/1: mỗi số về tính đúng một lần trúng cho mỗi đài, bất kể mấy nháy trong đài đó
+-        pay_11 = sum(points * pay for _name, counts in stations for number in played
++        pay_11 = sum(points * pay for _name, counts in cham for number in played
+                      if counts.get(number, 0) > 0)
+         pay_nhay = nhay_total * points * pay

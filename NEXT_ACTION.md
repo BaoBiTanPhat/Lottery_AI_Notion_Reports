@@ -2,13 +2,13 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-07 08:39:12 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-07 11:59:49 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-532` | `UI1312-1` | /choi bảng lịch sử — ĐÃ CÀI 07/12 00:02:16; kiểm sống TRƯỚC xổ ĐẠT 08: | **08/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-532` | `UI1312-1` | /choi bảng lịch sử — chỉ chấm ✓/✗ khi hệ đã dò xong (FU-532b ĐÃ CÀI 07 | **08/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-528` | `SC1312-6` | /choi sau giờ chốt hiện nhãn + mức vốn ĐÃ KHOÁ — ĐÃ CÀI 07/12 00:07:33 | **08/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD mọi khoá đổi được đường official + ô Fix  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
@@ -29,6 +29,7 @@
 | `FU-267` | `SC1312-1` | Cổng 80 chỉ chuyển hướng /, đường dẫn sâu vẫn 404 — GIỮ — agent làm (r | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-324` | `KS1312` | MỞ LẠI — dọn lối ghi không đóng tay, THIẾT KẾ ĐÚNG — GIỮ — agent làm ( | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-327` | `KS1312-1` | Cổng chặn kết luận khi nguồn 0 dòng — ĐÃ DỰNG — GIỮ — agent làm (rà mụ | **13/12** | `READY_NOT_DEPLOYED` |
+| `FU-534` | `KS1412-1` | Phép 10 `_v10800` in giờ ghi khoá tuần THẬT — chờ lượt cron thứ Hai 14 | **14/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-285` | `DO0709` | Bản đóng băng vs bản học lại ML — GIỮ MỞ BLOCKED (đối chiếu FU-459, V1 | **15/12** | `BLOCKED` |
 | `FU-154` | `TDLX-154` | V88 6 tab mới (Phase Checkpoints trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` | **15/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-155` | `TDLX-155` | V89 6 tab (Phase Findings trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` (agent | **15/12** | `MEASURED_ROOT_CAUSE` |
@@ -51,7 +52,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11304` — FU441 CONG GIO CAM CAI (2026-12-07)
+**Báo cáo mới nhất:** `V11305` — FU532B FU454 FU441 CHI THI 0712 (2026-12-07)
 
 ---
 

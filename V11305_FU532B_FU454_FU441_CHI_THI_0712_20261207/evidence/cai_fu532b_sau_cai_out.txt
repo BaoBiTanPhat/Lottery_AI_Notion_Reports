@@ -1,0 +1,11 @@
+# FU-532b cài lịch sử /choi «chấm khi đã dò xong» — chế độ sau_cai · 07/12/2026 11:32:44
+  sha_may_chu: 0c66d6a036c0876e
+  pid: 2915193
+  active: active
+  health: 200
+  khach_choi: 401
+  khach_choi_history: 401
+  khach_money_board: 401
+  sha_ban_sua: 0c66d6a036c0876e
+  tệp ĐANG PHỤC VỤ vs bản giữ lại (DB máy chủ, mode=ro): 90 dòng 30 ngày · đã xổ 87 · dòng lệch 0 [] · tổng tiền GIỐNG · ngày mới nhất [['2026-12-07', 'MB', False, 0], ['2026-12-07', 'MN', False, 0], ['2026-12-07', 'MT', False, 0]]
+SAU_CAI_FU532B=DAT

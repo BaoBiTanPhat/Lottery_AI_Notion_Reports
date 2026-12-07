@@ -1,0 +1,12 @@
+# FU-532b cài lịch sử /choi «chấm khi đã dò xong» — chế độ kiem_truoc · 07/12/2026 11:28:06
+  sha_may_chu: d5e9f44110af5dfd
+  pid: 2848636
+  active: active
+  health: 200
+  khach_choi: 401
+  khach_choi_history: 401
+  khach_money_board: 401
+  sha_ban_sua: 0c66d6a036c0876e
+  CHẠY THỬ bản sửa (/tmp) vs tệp đang phục vụ — DB máy chủ, mode=ro: 90 dòng 30 ngày · đã xổ 87 · dòng lệch 0 [] · tổng tiền GIỐNG · ngày mới nhất [['2026-12-07', 'MB', False, 0], ['2026-12-07', 'MN', False, 0], ['2026-12-07', 'MT', False, 0]]
+  khung giờ bây giờ: được cài — 11:28 giờ VN — ngoài mọi khung cấm
+KIEM_TRUOC_FU532B=DAT

@@ -1,0 +1,4 @@
+# FU-454 phép 10 — chữ giờ khoá tuần · 07/12/2026 11:35:07 · bản sửa 7a01a5cff2ad3707 → d70bdcdda8bbe506
+  mã CŨ  (ảnh chụp DB 07:35): PASS  10.weekly_lock_tuan_truoc    tuần 2026-11-30 regions=3 · tuần này 2026-12-07 regions=3 (tạo 15:43 thứ Hai)
+  mã MỚI (ảnh chụp DB 07:35): PASS  10.weekly_lock_tuan_truoc    tuần 2026-11-30 regions=3 · tuần này 2026-12-07 regions=3 (ghi 07/12 00:07:09)
+THU_PHEP10=DAT

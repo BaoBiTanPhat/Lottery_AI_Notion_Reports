@@ -1,0 +1,49 @@
+# FU-532b — thử trạng thái kết quả × 3 miền · 07/12/2026 11:25:40 · không đọc máy chủ
+
+## A. hàm thật compute_view — 10 trạng thái × 3 miền (đáp án viết trước, độc lập mã)
+   trạng thái             miền  mã CŨ (d5e9f44110af5dfd)            mã MỚI (staging)
+   S1_chua_xo             MN    ĐÚNG                                      ĐÚNG
+   S1_chua_xo             MT    ĐÚNG                                      ĐÚNG
+   S1_chua_xo             MB    ĐÚNG                                      ĐÚNG
+   S2_ve_mot_phan         MN    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=2 vốn=1800000)  ĐÚNG
+   S2_ve_mot_phan         MT    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=2 vốn=1800000)  ĐÚNG
+   S2_ve_mot_phan         MB    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=2 vốn=2700000)  ĐÚNG
+   S3_du_chua_do          MN    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=2 vốn=5400000)  ĐÚNG
+   S3_du_chua_do          MT    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=2 vốn=3600000)  ĐÚNG
+   S3_du_chua_do          MB    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=2 vốn=2700000)  ĐÚNG
+   S4_do_xong_trung       MN    ĐÚNG                                      ĐÚNG
+   S4_do_xong_trung       MT    ĐÚNG                                      ĐÚNG
+   S4_do_xong_trung       MB    ĐÚNG                                      ĐÚNG
+   S5_do_xong_truot       MN    ĐÚNG                                      ĐÚNG
+   S5_do_xong_truot       MT    ĐÚNG                                      ĐÚNG
+   S5_do_xong_truot       MB    ĐÚNG                                      ĐÚNG
+   S6a_thieu_dong_co      MN    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=1 vốn=5400000)  ĐÚNG
+   S6a_thieu_dong_co      MT    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=1 vốn=3600000)  ĐÚNG
+   S6a_thieu_dong_co      MB    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=1 vốn=2700000)  ĐÚNG
+   S6b_thieu_cot_co       MN    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=1 vốn=5400000)  ĐÚNG
+   S6b_thieu_cot_co       MT    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=1 vốn=3600000)  ĐÚNG
+   S6b_thieu_cot_co       MB    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=1 vốn=2700000)  ĐÚNG
+   S6c_thieu_bang_co      MN    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=1 vốn=5400000)  ĐÚNG
+   S6c_thieu_bang_co      MT    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=1 vốn=3600000)  ĐÚNG
+   S6c_thieu_bang_co      MB    SAI: 2026-12-07: drawn True (phải False); 2026-12-07: chưa dò mà vẫn chấm (hit=True nháy=1 vốn=2700000)  ĐÚNG
+   S6d_khong_co_so        MN    ĐÚNG                                      ĐÚNG
+   S6d_khong_co_so        MT    ĐÚNG                                      ĐÚNG
+   S6d_khong_co_so        MB    ĐÚNG                                      ĐÚNG
+   S8_chuyen_ngay         MN    ĐÚNG                                      ĐÚNG
+   S8_chuyen_ngay         MT    ĐÚNG                                      ĐÚNG
+   S8_chuyen_ngay         MB    ĐÚNG                                      ĐÚNG
+   ⇒ mã MỚI đúng 30/30 · mã CŨ đúng 15/30 (trượt ở: S2_ve_mot_phan, S3_du_chua_do, S6a_thieu_dong_co, S6b_thieu_cot_co, S6c_thieu_bang_co) · JSON hai mã giống hệt ở 15/30 ca
+
+## B. dữ liệu thật — compute_view(days=90) trên ảnh chụp DB (mode=ro + query_only)
+   manifest 2026-12-07T07:35:54 · tuổi 3.8 giờ
+   270 dòng (2026-09-09 → 2026-12-07) · đã xổ 267 · JSON mã MỚI GIỐNG HỆT mã CŨ · dòng lệch 0 []
+
+## C. dựng CHÍNH choi.html đang phục vụ trong Edge — payload thật 07:35 07/12, dòng MN 07/12 thay bằng đầu ra ca «về một phần»
+   dòng thật MN 2026-12-07: số ['10'] · drawn=False (07:35 — chưa xổ)
+   cu_ve_mot_phan   thẻ MN: «10✓» · '' · bảng lịch sử: ô số «10 ✓» · KQ «TRÚNG»
+   moi_ve_mot_phan  thẻ MN: «10⏳» · '' · bảng lịch sử: ô số «10 ⏳» · KQ «⏳ CHỜ KẾT QUẢ»
+   api_loi          thẻ: {'MN': '10?', 'MT': '64? 65?', 'MB': '33? 09?'} · panel lịch sử: «Chưa tải được (offline?)»
+   ảnh: docs/phien_20261206/fu532/b/anh_fu532b_cu_ve_mot_phan.png
+   ảnh: docs/phien_20261206/fu532/b/anh_fu532b_moi_ve_mot_phan.png
+
+THU_FU532B=DAT

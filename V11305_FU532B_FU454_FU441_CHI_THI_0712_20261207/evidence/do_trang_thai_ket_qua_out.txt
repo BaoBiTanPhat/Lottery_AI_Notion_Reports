@@ -1,0 +1,57 @@
+# Chỉ thị 07/12 — trạng thái kết quả xổ (FU-532) + giờ ghi khoá tuần (FU-454) · đọc 07/12/2026 11:18:39 — CHỈ ĐỌC DB máy chủ
+# cửa sổ 2026-09-08 → nay · 270 miền-ngày có dòng lottery_results · daily_stats có cột ['mn_verified', 'mt_verified', 'mb_verified']
+
+## (1) miền-ngày THIẾU đài so kỳ vọng (EXPECTED_STATION_COUNT) — ở trạng thái cuối cùng
+   0 miền-ngày
+
+## (1b) miền-ngày mà các đài ghi CÁCH NHAU > 60 giây (trong khoảng đó lịch sử /choi chấm trên tập đài thiếu)
+   0 miền-ngày
+
+   phân bố cách nhau đài đầu–đài cuối (giây): trung vị 0.0 · lớn nhất 0
+
+## (2) từ đài đầu tiên tới lúc bundle official được dò (final_bundles.verified_at sớm nhất) — khoảng «có kết quả, chưa dò xong»
+   270 miền-ngày có giờ dò · trung vị -0s · 90% 0s · lớn nhất 4s
+   > 120 giây: 0 miền-ngày
+   có bundle ACTIVE mà KHÔNG có giờ dò: 0
+   cờ daily_stats.<miền>_verified ≠ 1: 0
+
+## (3) khoá tuần money_board_lock — giờ ghi thật (locked_at) · phép 10 _v10800 in cứng «(tạo 15:43 thứ Hai)»
+   tuần 2026-09-14 MB: locked_date 2026-09-14 · locked_at 2026-09-14T15:43:01+07:00 ⇒ Mon 14/09 15:43:01 giờ VN · MB_PRIOR_REGION_CONTEXT_SAFE_V1
+   tuần 2026-09-14 MN: locked_date 2026-09-14 · locked_at 2026-09-14T15:43:01+07:00 ⇒ Mon 14/09 15:43:01 giờ VN · MN_BT1_OFFICIAL_V1
+   tuần 2026-09-14 MT: locked_date 2026-09-14 · locked_at 2026-09-14T15:43:01+07:00 ⇒ Mon 14/09 15:43:01 giờ VN · MT_PRIOR_REGION_CONTEXT_SAFE_V1
+   tuần 2026-09-21 MB: locked_date 2026-09-21 · locked_at 2026-09-21T15:43:01+07:00 ⇒ Mon 21/09 15:43:01 giờ VN · MB_PRIOR_REGION_CONTEXT_SAFE_V1
+   tuần 2026-09-21 MN: locked_date 2026-09-21 · locked_at 2026-09-21T15:43:01+07:00 ⇒ Mon 21/09 15:43:01 giờ VN · MN_BT1_OFFICIAL_V1
+   tuần 2026-09-21 MT: locked_date 2026-09-21 · locked_at 2026-09-21T15:43:01+07:00 ⇒ Mon 21/09 15:43:01 giờ VN · MT_NGHIEMTHU_1908_V1 + MT_HYBRID_V1
+   tuần 2026-09-28 MB: locked_date 2026-09-28 · locked_at 2026-09-28T15:43:02+07:00 ⇒ Mon 28/09 15:43:02 giờ VN · MB_NO_TOKEN_HERD_REDUCTION_V1 + MB_SCREEN_CHAMPION_V1
+   tuần 2026-09-28 MN: locked_date 2026-09-28 · locked_at 2026-09-28T15:43:01+07:00 ⇒ Mon 28/09 15:43:01 giờ VN · MN_BT1_OFFICIAL_V1
+   tuần 2026-09-28 MT: locked_date 2026-09-28 · locked_at 2026-09-28T15:43:01+07:00 ⇒ Mon 28/09 15:43:01 giờ VN · MT_NGHIEMTHU_1908_V1 + MT_HYBRID_V1
+   tuần 2026-10-05 MB: locked_date 2026-10-05 · locked_at 2026-10-05T15:43:02+07:00 ⇒ Mon 05/10 15:43:02 giờ VN · MB_AI_CHAIN_PRESERVATION_V1
+   tuần 2026-10-05 MN: locked_date 2026-10-05 · locked_at 2026-10-05T15:43:01+07:00 ⇒ Mon 05/10 15:43:01 giờ VN · MN_BT1_OFFICIAL_V1
+   tuần 2026-10-05 MT: locked_date 2026-10-05 · locked_at 2026-10-05T15:43:01+07:00 ⇒ Mon 05/10 15:43:01 giờ VN · MT_HYBRID_V1 + MT_NGHIEMTHU_1908_V1
+   tuần 2026-10-12 MB: locked_date 2026-10-12 · locked_at 2026-10-12T15:43:02+07:00 ⇒ Mon 12/10 15:43:02 giờ VN · MB_AI_CHAIN_PRESERVATION_V1
+   tuần 2026-10-12 MN: locked_date 2026-10-12 · locked_at 2026-10-12T15:43:01+07:00 ⇒ Mon 12/10 15:43:01 giờ VN · MN_BT1_OFFICIAL_V1
+   tuần 2026-10-12 MT: locked_date 2026-10-12 · locked_at 2026-10-12T15:43:01+07:00 ⇒ Mon 12/10 15:43:01 giờ VN · MT_HYBRID_V1 + MT_NGHIEMTHU_1908_V1
+   tuần 2026-10-19 MB: locked_date 2026-10-19 · locked_at 2026-10-19T15:43:01+07:00 ⇒ Mon 19/10 15:43:01 giờ VN · MB_AI_CHAIN_PRESERVATION_V1
+   tuần 2026-10-19 MN: locked_date 2026-10-19 · locked_at 2026-10-19T15:43:01+07:00 ⇒ Mon 19/10 15:43:01 giờ VN · MN_BT1_OFFICIAL_V1
+   tuần 2026-10-19 MT: locked_date 2026-10-19 · locked_at 2026-10-19T15:43:01+07:00 ⇒ Mon 19/10 15:43:01 giờ VN · MT_HYBRID_V1
+   tuần 2026-10-26 MB: locked_date 2026-10-26 · locked_at 2026-10-26T15:43:01+07:00 ⇒ Mon 26/10 15:43:01 giờ VN · MB_AI_CHAIN_PRESERVATION_V1 + MB_HYBRID_V1
+   tuần 2026-10-26 MN: locked_date 2026-10-26 · locked_at 2026-10-26T15:43:01+07:00 ⇒ Mon 26/10 15:43:01 giờ VN · MN_BT1_OFFICIAL_V1
+   tuần 2026-10-26 MT: locked_date 2026-10-26 · locked_at 2026-10-26T15:43:01+07:00 ⇒ Mon 26/10 15:43:01 giờ VN · MT_HYBRID_V1
+   tuần 2026-11-02 MB: locked_date 2026-11-02 · locked_at 2026-11-02T15:43:01+07:00 ⇒ Mon 02/11 15:43:01 giờ VN · MB_SCREEN_RULEBH_V1
+   tuần 2026-11-02 MN: locked_date 2026-11-02 · locked_at 2026-11-02T15:43:01+07:00 ⇒ Mon 02/11 15:43:01 giờ VN · MN_BT1_OFFICIAL_V1
+   tuần 2026-11-02 MT: locked_date 2026-11-02 · locked_at 2026-11-02T15:43:01+07:00 ⇒ Mon 02/11 15:43:01 giờ VN · MT_HYBRID_V1 + MT_ADAPTIVE_BUDGET_SELECTOR_V1
+   tuần 2026-11-09 MB: locked_date 2026-11-09 · locked_at 2026-11-09T15:43:01+07:00 ⇒ Mon 09/11 15:43:01 giờ VN · MB_SCREEN_CHAMPION_V1 + MB_SCREEN_LEAN_V1
+   tuần 2026-11-09 MN: locked_date 2026-11-09 · locked_at 2026-11-09T15:43:01+07:00 ⇒ Mon 09/11 15:43:01 giờ VN · MN_BT1_OFFICIAL_V1
+   tuần 2026-11-09 MT: locked_date 2026-11-09 · locked_at 2026-11-09T15:43:01+07:00 ⇒ Mon 09/11 15:43:01 giờ VN · MT_DEHERD_V1
+   tuần 2026-11-16 MB: locked_date 2026-11-16 · locked_at 2026-11-16T15:43:01+07:00 ⇒ Mon 16/11 15:43:01 giờ VN · MB_SCREEN_CHAMPION_V1 + MB_SCREEN_LEAN_V1
+   tuần 2026-11-16 MN: locked_date 2026-11-16 · locked_at 2026-11-16T15:43:01+07:00 ⇒ Mon 16/11 15:43:01 giờ VN · MN_BT1_OFFICIAL_V1
+   tuần 2026-11-16 MT: locked_date 2026-11-16 · locked_at 2026-11-16T15:43:01+07:00 ⇒ Mon 16/11 15:43:01 giờ VN · MT_HYBRID_V1 + MT_SPECIALIST_ROSTER_V1
+   tuần 2026-11-23 MB: locked_date 2026-11-23 · locked_at 2026-11-23T15:43:01+07:00 ⇒ Mon 23/11 15:43:01 giờ VN · MB_SCREEN_ADAPTIVE_V1
+   tuần 2026-11-23 MN: locked_date 2026-11-23 · locked_at 2026-11-23T15:43:01+07:00 ⇒ Mon 23/11 15:43:01 giờ VN · MN_BT1_OFFICIAL_V1
+   tuần 2026-11-23 MT: locked_date 2026-11-23 · locked_at 2026-11-23T15:43:01+07:00 ⇒ Mon 23/11 15:43:01 giờ VN · MT_HYBRID_V1 + MT_ADAPTIVE_BUDGET_SELECTOR_V1
+   tuần 2026-11-30 MB: locked_date 2026-12-02 · locked_at 2026-12-02T11:00:14+07:00 ⇒ Wed 02/12 11:00:14 giờ VN · MB_ST_OFFICIAL_V1
+   tuần 2026-11-30 MN: locked_date 2026-11-30 · locked_at 2026-11-30T15:43:01+07:00 ⇒ Mon 30/11 15:43:01 giờ VN · MN_BT1_OFFICIAL_V1
+   tuần 2026-11-30 MT: locked_date 2026-12-02 · locked_at 2026-12-02T11:00:14+07:00 ⇒ Wed 02/12 11:00:14 giờ VN · MT_ST_OFFICIAL_V1
+   tuần 2026-12-07 MB: locked_date 2026-12-07 · locked_at 2026-12-07T00:07:09+07:00 ⇒ Mon 07/12 00:07:09 giờ VN · MB_ST_OFFICIAL_V1
+   tuần 2026-12-07 MN: locked_date 2026-12-07 · locked_at 2026-12-07T00:07:09+07:00 ⇒ Mon 07/12 00:07:09 giờ VN · MN_BT1_OFFICIAL_V1
+   tuần 2026-12-07 MT: locked_date 2026-12-07 · locked_at 2026-12-07T00:07:09+07:00 ⇒ Mon 07/12 00:07:09 giờ VN · MT_ST_OFFICIAL_V1

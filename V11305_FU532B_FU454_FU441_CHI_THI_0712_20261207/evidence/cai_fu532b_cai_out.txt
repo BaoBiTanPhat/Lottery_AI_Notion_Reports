@@ -1,0 +1,18 @@
+# FU-532b cài lịch sử /choi «chấm khi đã dò xong» — chế độ cai · 07/12/2026 11:29:01
+  sha_may_chu: d5e9f44110af5dfd
+  pid: 2848636
+  active: active
+  health: 200
+  khach_choi: 401
+  khach_choi_history: 401
+  khach_money_board: 401
+  sha_ban_sua: 0c66d6a036c0876e
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+  khởi động lại lúc 2026-12-07 11:29:11
+  sau · sha 0c66d6a036c0876e · PID 2848636 → 2915193 · Added job 19 · Traceback 0 · health 200 · khách /choi 401 · lịch sử 401 · bảng vốn 401
+DỪNG — không chạy được phép so hai mô-đun trên máy chủ: Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+  File "<stdin>", line 5, in nap
+  File "<frozen importlib._bootstrap>", line 568, in module_from_spec
+AttributeError: 'NoneType' object has no attribute 'loader'
+

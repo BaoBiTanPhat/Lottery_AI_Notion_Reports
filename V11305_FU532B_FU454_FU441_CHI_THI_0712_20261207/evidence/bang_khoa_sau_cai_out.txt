@@ -1,0 +1,9 @@
+# FU-532b — 4 bảng khoá, nội dung dòng cũ: ảnh chụp 2026-12-07T07:35:54 ↔ DB máy chủ 07/12 11:33:24
+# mốc rowid = max của ảnh chụp: {"predictions": 38028, "final_bundles": 1388, "lottery_results": 16133, "mde_truoc_ngay": "2026-12-07"}
+
+   predictions      ảnh 94c77b51bf406e6f · máy chủ 94c77b51bf406e6f · dòng máy chủ bây giờ 17908 (max rowid 38028)
+   final_bundles    ảnh 850e28368627fee8 · máy chủ 850e28368627fee8 · dòng máy chủ bây giờ 847 (max rowid 1388)
+   lottery_results  ảnh c37e25135f903397 · máy chủ c37e25135f903397 · dòng máy chủ bây giờ 16029 (max rowid 16133)
+   model_daily_eval  ảnh f85243c3b90f0749 · máy chủ f85243c3b90f0749 (17747 dòng ngày < 07/12)
+
+BANG_KHOA_FU532B=DAT
