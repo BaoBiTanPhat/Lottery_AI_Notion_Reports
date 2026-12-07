@@ -1,0 +1,17 @@
+Q12 bản 4 — agent tự kiểm điểm phản biện lần 2 (chỉ đọc tệp trong kho; payload thật MN06 · MN07 · MT06 · MB06)
+[2] KHỚP — A1 · «SKIP» 0 lần ở 4 prompt thật · 0/232 câu trả lời · QD-094 phạm vi «KHÔNG đổi bộ gộp phiếu»  (SKIP theo payload {'MN06': 0, 'MN07': 0, 'MT06': 0, 'MB06': 0})
+[3] KHỚP — D3 · MN06 53 đuôi → 153 nếu đưa đủ giải; P(một số cho trước ≥ 3 lần) 1,62% → 19,81% (tiêu chí P30)  (nguồn [('MB', '1'), ('MT', '3'), ('MN', '4')] · hiện 53 · thêm 100 · 1.62% → 19.81%)
+[6] KHỚP — A14 · P345 nằm trong §14 (338–345, không tiêu đề chen) ⇒ nói về §14; P343 là luật độ rộng; P245 là nhãn cả gói (dưới P244)  (tiêu đề quanh: [300, 304, 308, 318, 338])
+[7] KHỚP — D4 · G5 (CHANGELOG) chỉ gỡ khối dữ liệu chu kỳ (CTX), không quyết tiêu chí P32; G3 là dòng kế hoạch — lời owner QD-037 không nhắc G3/G5  (nguyên văn QD-037: «Gỡ xử lý đi em đừng chần chừ nó trùng lặp và đá nhau để làm gì? Và cái anh không…»)
+[8] KHỚP — D5 · A-10 câu 3: VALUE_PENDING_EVIDENCE / NO_VERIFIED_WINDOW cho ô thiếu bằng chứng ⇒ «ô chưa rà ⇒ chưa ghi» không đạt  (3. Các mốc 1W–8W, 12W execution, 16W stability từ lịch sử chỉ là `HISTORICAL_CANDIDATES_TO)
+[9] KHỚP — C5 · cổng QD-094 dựng khối ĐIỀU KIỆN với nguồn rỗng {} (không soi «giải nguồn»); C3 · K4 đòi đúng dòng băm `_chuoi_that` cũ  (kiem_qd094.py)
+[10] KHỚP — §60 · P21 · P53 · P67 · P73 · P79 · P98 · P104–110 · P135 · P239 · P298 · P340 đúng nội dung tại dòng  (lệch: [])
+[11] KHỚP — đánh số · MA_TRAN §5: A6 = bỏ «kết quả ngày trước», A9 = câu GAN, A8 = luật MB, A10 = «số mạnh phổ biến» ≠ bản 2 (A6 «số mạnh», A9 luật MB)
+[12] KHỚP — bộ đọc · số chính thức lấy prediction.main_number/secondary_number (lùi prediction.numbers), không đọc danh sách cấp đỉnh; «ưu tiên danh sách» chỉ ở bộ đo vết selected_source_prizes  (scheduler.py khối đọc số · gpt_analyzer.py Priority 1)
+[13] KHỚP — QD-094 · JSON mẫu P82–120; §12 từ P308, §13 P318–337 chứa P325 (A13) · P331 (A6) · P334 (A8); P315 (A10) ở §12 và đòi thêm trường vào JSON mẫu; «ràng buộc miền» = P232
+[A1] KHỚP — A1 · «CHỐT HẠ» ở đường thuần: GA 738-739 (tĩnh) · 755 · 761 (ví dụ) · 2007-2008 (hằng gốc) · 2027-2028 (khuôn dựng ngưỡng) · 3189 (YÊU CẦU 6); P51-52 mang ngưỡng 8 / 6 của Cài đặt  (GA:2006 «_NGUONG_STRENGTH_GOC = (»)
+[D6] KHỚP — D6 · V10818 đủ ba miền: MB 33,6 vs 40,3 · MN 41,8 vs 44,0 · MT 38,1 vs 35,3 (ngược chiều)  (CHANGELOG.md mục V10818)
+[5] KHỚP — điểm 5 · bảng duyệt :68 có câu «chưa có quy luật…» + 0/42 + 60,0 vs 60,4; KHÔNG có dòng «Hội tụ nhiều nguồn: không hơn nền» (P135)  (| **THÊM** — ĐIỀU KIỆN trung lập (theo A-10): miền · thứ · đài hôm nay)
+[14] KHỚP — điểm 14 · gốc chú thích P2-H1 = trang Notion agent viết ~15/03, không có nguyên văn owner (V11299)  (DONG_THOI_GIAN_PROMPT.md)
+
+Q12_BAN4_TU_KIEM=DAT · 14/14 phép khớp

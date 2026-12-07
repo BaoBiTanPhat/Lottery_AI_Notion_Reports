@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-07 20:30:15 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-07 20:50:53 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -13,9 +13,9 @@
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD mọi khoá đổi được đường official + ô Fix  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-531` | `QD1312-6` | Q12 bản 4 — bảng từng mục đã sửa 14 điểm phản biện (tự kiểm 14/14) + p | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-530` | `SC1312-7` | Q3 K1b — đã cài 07/12 19:07; hai job chấm tối 20:00 | **13/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-524` | `QD1312-4` | Q7 tối 07/12: lượt MT | **13/12** | `OWNER_DECISION_NEEDED` |
-| `FU-531` | `QD1312-6` | Q12 bản 3 — phản biện độc lập lần 2 xong, phân loại khớp; bảng bản 2 p | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-529` | `QD1312-5` | Q10 «hai lựa chọn» — ảnh 4 lựa chọn bằng ví dụ thật + chi phí nếu chơi | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-527` | `TK1312` | F05 hướng dẫn vận hành một trang (thiết kế FINAL, ưu tiên P0) — chưa l | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-493` | `KS1312-2` | Học lại: seed + cổng kiểm hợp lệ + lưới đỡ xét mọi tệp — KHÔNG chặn FI | **13/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -52,7 +52,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11309` — Q3 JOB CHAM TOI SAU CAI DAT (2026-12-07)
+**Báo cáo mới nhất:** `V11310` — Q12 BAN4 PHIEU QUYET TUNG MA (2026-12-07)
 
 ---
 
