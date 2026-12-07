@@ -1,0 +1,12 @@
+# Q11 đợt 1a — cài gpt_analyzer.py + combo_super.py (chỉ vết / nhật ký / nhãn) — chế độ cai · 07/12/2026 21:18:38
+  máy chủ: sha {'gpt_analyzer.py': 'ff0db2020a70cb0c', 'combo_super.py': 'b1145f6a9bd05f7c'} · PID 2962472 · active · health 200 · khách /choi 401 · bảng vốn 401
+  gpt_analyzer.py: máy chủ ff0db2020a70cb0c · kho ff0db2020a70cb0c · bản sửa f2ed698daee89e21
+  combo_super.py: máy chủ b1145f6a9bd05f7c · kho b1145f6a9bd05f7c · bản sửa 6d609660a47ac218
+  khung giờ bây giờ: được cài
+  đã thay gpt_analyzer.py 21:18:48 · giữ bản cũ trên máy chủ
+  đã thay combo_super.py 21:18:49 · giữ bản cũ trên máy chủ
+  khởi động lại lúc 2026-12-07 21:18:49
+  sau · sha {'gpt_analyzer.py': 'f2ed698daee89e21', 'combo_super.py': '6d609660a47ac218'} · PID 2962472 → 2982610 · Added job 19 · Traceback 0 · health 200 · khách /choi 401 · bảng vốn 401 · predictions mới ngày 2026-12-07: 0
+  4 bảng khoá: nội dung dòng cũ GIỮ NGUYÊN (predictions 71b6d24c3922fc20, final_bundles d332769e5a7fd4f2, lottery_results 7e552fa7e507693e · model_daily_eval f85243c3b90f0749)
+  kho: web/backend/gpt_analyzer.py + combo_super.py ← bản sửa (kho = máy chủ; commit cùng báo cáo)
+CAI_Q11_DOT1=DAT · ĐÃ CÀI (DEPLOYED) — chạy tự nhiên: lượt AI MT 16:42 · MB 17:42 cùng ngày + combo ⇒ kiem_tu_nhien_q11_dot1.py · gỡ về: python docs/phien_20261206/q10_q11/q11_dot1/cai_q11_dot1.py --go-ve

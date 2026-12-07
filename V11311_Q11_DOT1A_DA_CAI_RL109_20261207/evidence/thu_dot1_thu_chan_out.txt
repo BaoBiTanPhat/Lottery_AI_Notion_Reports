@@ -1,0 +1,46 @@
+Q11 nhóm A đợt 1 — PHÉP CHẠY (bản chép · không gọi AI · không ghi DB thật) · chạy 2026-12-07 21:14:04 (giờ VN)
+ảnh chụp DB: đồng bộ 2026-12-07T18:55:17.484574+07:00 · tuổi 2.31 giờ (RM-01 ≤ 6) · sha khớp manifest
+
+biến thể goc: gpt_analyzer ff0db2020a70cb0c · combo_super b1145f6a9bd05f7c · 17 dòng kết quả · 6.3 giây
+biến thể sua: gpt_analyzer f2ed698daee89e21 · combo_super 6d609660a47ac218 · 17 dòng kết quả · 6.1 giây
+biến thể sai: gpt_analyzer 15d05e2b3d19fc43 · combo_super 9bcbf3ae6a921def · 17 dòng kết quả · 6.1 giây
+
+goc ↔ sua:
+  ✓ an toàn: predictions bản chép không đổi (17916) · 0 kết nối mạng · gọi hãng (hàm dựng sẵn) goc 6 / sua 6
+  ✓ T1a · MB · claude-opus-4-6: prompt băm 9b0bd3bd26bbcf83 giống · strength lưu 6.0/6.0 · trước trần (sua) 7.5 · vết sua strength_truoc_tran_mb=7.5
+  ✓ T1b · MB · gemini-2.5-flash: prompt băm 9b0bd3bd26bbcf83 giống · strength lưu 5.0/5.0 · không có trường trước trần
+  ✓ T1c · MN · claude-opus-4-6: prompt băm f025d0854f0052b3 giống · strength lưu 7.5/7.5 · không có trường trước trần
+  ✓ T1d · MB · gpt-oss-120b: prompt băm 9b0bd3bd26bbcf83 giống · strength lưu 6.0/6.0 · trước trần (sua) 8.0 · vết sua strength_truoc_tran_mb=8.0
+  ✓ T2a_noi_long · MT: kết quả giống (_meta._repaired_lenient) · vết goc 0 → sua 1 (số ['64', '27'] · strength 6.5 · model claude-opus-4-6)
+  ✓ T2b_cat_cut · MN: kết quả giống (_meta._repaired) · vết goc 0 → sua 1 (số ['64', '27'] · strength 6.5 · model gemini-2.5-flash)
+  ✓ T4 · MB · 2026-12-05: số 14,34 · strength 5.0 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MB · 2026-12-06: số 33,09 · strength 5.0 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MB · 2026-12-07: số 68,20 · strength 4.7 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MN · 2026-12-05: số 69,84 · strength 5.2 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MN · 2026-12-06: số 49,57 · strength 5.2 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MN · 2026-12-07: số 62,51 · strength 5.5 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MT · 2026-12-05: số 64,23 · strength 3.2 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MT · 2026-12-06: số 64,79 · strength 4.7 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MT · 2026-12-07: số 76,46 · strength 5.0 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4x · MT · 2026-12-07: số 76,46 · strength 5.0 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥4 phiếu + ≥5.5 · lý do thêm: «SKIP CỐ ĐỊNH DO NGƯỠNG (cần ≥4 phiếu, combo chỉ có 3 nguồn)»
+
+goc ↔ sai (cấy lỗi đổi logic — PHẢI TRƯỢT):
+  ✓ an toàn: predictions bản chép không đổi (17916) · 0 kết nối mạng · gọi hãng (hàm dựng sẵn) goc 6 / sua 6
+  ✗ T1a · MB · claude-opus-4-6: prompt băm 9b0bd3bd26bbcf83 giống · strength lưu 6.0/6.5 · trước trần (sua) 7.5 · vết sua strength_truoc_tran_mb=7.5 — kết quả khác ngoài dự kiến: [('strength.score', 6.0, 6.5), ('strength.score_truoc_tran_mb', '<THIẾU>', 7.5)] | trần MB: goc 6.0 · sua 6.5 · trước trần 7.5 | dòng vết khác ngoài dự kiến: [('strength', 6.0, 6.5), ('strength_truoc_tran_mb', '<THIẾU>', 7.5)]
+  ✓ T1b · MB · gemini-2.5-flash: prompt băm 9b0bd3bd26bbcf83 giống · strength lưu 5.0/5.0 · không có trường trước trần
+  ✓ T1c · MN · claude-opus-4-6: prompt băm f025d0854f0052b3 giống · strength lưu 7.5/7.5 · không có trường trước trần
+  ✗ T1d · MB · gpt-oss-120b: prompt băm 9b0bd3bd26bbcf83 giống · strength lưu 6.0/6.5 · trước trần (sua) 8.0 · vết sua strength_truoc_tran_mb=8.0 — kết quả khác ngoài dự kiến: [('strength.score', 6.0, 6.5), ('strength.score_truoc_tran_mb', '<THIẾU>', 8.0)] | trần MB: goc 6.0 · sua 6.5 · trước trần 8.0 | dòng vết khác ngoài dự kiến: [('strength', 6.0, 6.5), ('strength_truoc_tran_mb', '<THIẾU>', 8.0)]
+  ✓ T2a_noi_long · MT: kết quả giống (_meta._repaired_lenient) · vết goc 0 → sua 1 (số ['64', '27'] · strength 6.5 · model claude-opus-4-6)
+  ✓ T2b_cat_cut · MN: kết quả giống (_meta._repaired) · vết goc 0 → sua 1 (số ['64', '27'] · strength 6.5 · model gemini-2.5-flash)
+  ✓ T4 · MB · 2026-12-05: số 14,34 · strength 5.0 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MB · 2026-12-06: số 33,09 · strength 5.0 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MB · 2026-12-07: số 68,20 · strength 4.7 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MN · 2026-12-05: số 69,84 · strength 5.2 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MN · 2026-12-06: số 49,57 · strength 5.2 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MN · 2026-12-07: số 62,51 · strength 5.5 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MT · 2026-12-05: số 64,23 · strength 3.2 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MT · 2026-12-06: số 64,79 · strength 4.7 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✓ T4 · MT · 2026-12-07: số 76,46 · strength 5.0 · verdict SKIP/SKIP · nguồn 3 · ngưỡng CHOT_HA ≥3 phiếu + ≥5.5 · lý do thêm: «»
+  ✗ T4x · MT · 2026-12-07: số 76,46 · strength 5.0 · verdict SKIP/SKIP_THU · nguồn 3 · ngưỡng CHOT_HA ≥4 phiếu + ≥5.5 · lý do thêm: «SKIP CỐ ĐỊNH DO NGƯỠNG (cần ≥4 phiếu, combo chỉ có 3 nguồn)» — khác ngoài lý do: [('reasoning.meta.verdict', 'SKIP', 'SKIP_THU'), ('verdict', 'SKIP', 'SKIP_THU')] | tham số lưu khác ngoài lý do: [('verdict', 'SKIP', 'SKIP_THU')] | lý do goc: '⚡ SUPER: Chỉ 2/3 models đồng thuận, strength=5.0 — không đủ tín hiệu [need ≥4votes+≥5.5str]'
+
+THU_CHAN_THU_Q11_DOT1=DAT · bản sửa ĐẠT · bản cấy lỗi bị bắt 3 phép

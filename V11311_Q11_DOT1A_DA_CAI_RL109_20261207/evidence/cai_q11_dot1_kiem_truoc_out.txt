@@ -1,0 +1,6 @@
+# Q11 đợt 1a — cài gpt_analyzer.py + combo_super.py (chỉ vết / nhật ký / nhãn) — chế độ kiem_truoc · 07/12/2026 21:16:29
+  máy chủ: sha {'gpt_analyzer.py': 'ff0db2020a70cb0c', 'combo_super.py': 'b1145f6a9bd05f7c'} · PID 2962472 · active · health 200 · khách /choi 401 · bảng vốn 401
+  gpt_analyzer.py: máy chủ ff0db2020a70cb0c · kho ff0db2020a70cb0c · bản sửa f2ed698daee89e21
+  combo_super.py: máy chủ b1145f6a9bd05f7c · kho b1145f6a9bd05f7c · bản sửa 6d609660a47ac218
+  khung giờ bây giờ: được cài
+KIEM_TRUOC_Q11_DOT1=DAT (giờ xét lúc --cai)

@@ -1,0 +1,6 @@
+RL-109 — thử chặn (RM-15) trên 3 tệp kho công khai (sổ đã có RL-109):
+V11290_BAN_DO_DAU_CUOI_20261206/evidence/BAN_DO_DAU_CUOI_cong_khai.md · bản HEAD chưa chèn: bị chặn 1 chỗ RL-109 · bản đã chèn: SẠCH
+V11297_RA_PHAN_TICH_4_CHUAN_BI_CAI_CHOI_20261206/evidence/Q10_Q11_NGAN.md · bản HEAD chưa chèn: bị chặn 0 chỗ RL-109 · bản đã chèn: SẠCH
+V11306_Q3_Q10_Q11_Q12_Q2_BC_CHI_THI_0712_20261207/evidence/Q11_TACH_NHOM_0712.md · bản HEAD chưa chèn: bị chặn 0 chỗ RL-109 · bản đã chèn: SẠCH
+Tiêu chí: bản đồ V11290 (mang câu nguyên nhân sai ngoài ngoặc trích) — bản HEAD chưa chèn PHẢI bị _v11085 chặn; cả 3 bản đã chèn PHẢI sạch. V11297 · V11306 chỉ mô tả chữ vết dự kiến trong ngoặc trích («verdict combo SKIP cố định do ngưỡng», không kèm «cho 7–8 model») ⇒ không mang dấu hiệu, ghi chú ở đó là đính chính kèm (không kỳ vọng bị chặn).
+THU_CHAN_RL109=DAT · bản đồ HEAD bị chặn: có · bản đã chèn sạch 3/3

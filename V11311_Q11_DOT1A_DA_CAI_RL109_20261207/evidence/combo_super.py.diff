@@ -1,0 +1,19 @@
+--- combo_super.py (đang phục vụ)
++++ combo_super.py (Q11 đợt 1)
+@@ -1605,3 +1605,4 @@
+     rsc = _get_region_scoring(target_region)
+-    print(f"  V3.0 ML-Prob Weighted: {target_region} (AI_wt={rsc['ai_weight_mult']}, 2ML={rsc.get('bonus_2ml',0)}, 3ML={rsc['bonus_3ml']}, 4ML={rsc['all_ml']})")
++    # Q11-8c (QD-099): «AI_wt» của bảng REGION_SCORING KHÔNG được dùng (hệ số AI thật tính ở PHASE 3d, in ngay sau khối đó)
++    print(f"  V3.0 ML-Prob Weighted: {target_region} (AI_wt_bang={rsc['ai_weight_mult']} KHÔNG dùng, 2ML={rsc.get('bonus_2ml',0)}, 3ML={rsc['bonus_3ml']}, 4ML={rsc['all_ml']})")
+     
+@@ -1782,2 +1783,3 @@
+     
++    print(f"  PHASE 3d AI weight THẬT: {target_region} ai_wt={ai_weight_mult}")  # Q11-8c (QD-099)
+     # V9.5: skip_ai_for_region is ALWAYS False now — AI always participates.
+@@ -2416,2 +2418,6 @@
+         )
++        # Q11-14 (QD-099): ngưỡng thích nghi thiết kế cho 7–8 model; combo chỉ có n_total_models nguồn ⇒ khi cả hai ngưỡng đồng thuận vượt
++        # số nguồn thì CHOT/CHOT_HA KHÔNG THỂ đạt — ghi rõ trong lý do (nhãn SKIP + hệ số phiếu GIỮ NGUYÊN)
++        if min(chot_cons, ha_cons) > n_total_models:
++            verdict_reason += f" · SKIP CỐ ĐỊNH DO NGƯỠNG (cần ≥{min(chot_cons, ha_cons)} phiếu, combo chỉ có {n_total_models} nguồn)"
+     

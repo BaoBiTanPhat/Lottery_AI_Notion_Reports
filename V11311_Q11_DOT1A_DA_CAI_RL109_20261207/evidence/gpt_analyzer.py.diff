@@ -1,0 +1,64 @@
+--- gpt_analyzer.py (đang phục vụ)
++++ gpt_analyzer.py (Q11 đợt 1)
+@@ -1837,2 +1837,3 @@
+                          strength_score: float = 0,
++                         strength_truoc_tran_mb: float = None,  # Q11-1 (QD-099): chỉ ghi khi trần MB đã cắt
+                          confidence: str = "UNKNOWN",
+@@ -1983,2 +1984,4 @@
+         
++        if strength_truoc_tran_mb is not None:  # Q11-1 (QD-099): vết giữ được strength thật của lượt MB bị cắt trần
++            trace["strength_truoc_tran_mb"] = strength_truoc_tran_mb
+         # Log to prediction_trace.jsonl (append)
+@@ -6045,3 +6048,4 @@
+     if _ctx_only_lane:
+-        print(f"[CONTEXT_ONLY_V2] lane=shadow model={selected_model} → prompt NGỮ CẢNH THUẦN")
++        # Q11-8a (QD-099): trước in cứng «lane=shadow» cho cả lượt OFFICIAL (lane «all» từ 04/12) ⇒ in đúng lane của lượt
++        print(f"[CONTEXT_ONLY_V2] lane={'shadow' if _la_shadow_prompt else 'official'} model={selected_model} → prompt NGỮ CẢNH THUẦN")
+     elif _la_shadow and not _la_shadow_prompt:
+@@ -6131,3 +6135,5 @@
+                     _gate_label = "[SHADOW-GATE ON]" if _shadow_mode else ""
+-                print(f"[CONTEXT_PACK] {_gate_label} Injected {len(_ctx_pack)} chars + REASONING_RULEBOOK (model={selected_model})")
++                # Q11-8b (QD-099): trước in «[SHADOW-GATE ON]» cho lượt OFFICIAL của model thuộc SHADOW_GATE_MODELS (gpt-oss-120b); gói ngữ cảnh
++                # không phụ thuộc cờ đó (build_context_pack) ⇒ chỉ sửa CHỮ IN: ngoài lane thử nghiệm là lượt official (_gate_label giữ nguyên)
++                print(f"[CONTEXT_PACK] {_gate_label if lane_test_shadow_pack else '[OFFICIAL]'} Injected {len(_ctx_pack)} chars + REASONING_RULEBOOK (model={selected_model})")
+             else:
+@@ -6339,4 +6345,8 @@
+             _trace_strength = result_obj.get('strength', result_obj.get('do_manh', 0))
++            # Q11-1 (QD-099): strength TRƯỚC trần MB — cùng khoá vết đang đọc (score, không có thì value); chỉ có khi trần 6,0 đã cắt
+             if isinstance(_trace_strength, dict):
++                _truoc_tran = _trace_strength.get('score_truoc_tran_mb' if 'score' in _trace_strength else 'value_truoc_tran_mb')
+                 _trace_strength = _trace_strength.get('score', _trace_strength.get('value', 0))
++            else:
++                _truoc_tran = result_obj.get('strength_truoc_tran_mb' if 'strength' in result_obj else 'do_manh_truoc_tran_mb')
+             prediction_numbers = prediction_numbers_override if prediction_numbers_override is not None else _trace_prediction_numbers(result_obj)
+@@ -6366,2 +6376,3 @@
+                 strength_score=float(_trace_strength) if _trace_strength else 0.0,
++                strength_truoc_tran_mb=_truoc_tran,  # Q11-1 (QD-099)
+                 confidence=_trace_fields["confidence"],
+@@ -6511,2 +6522,4 @@
+                                 print(f"[MB-HARD] Capped {_sk}.{_vk}: {_orig[_vk]} → {_mb_cap}")
++                                # Q11-1 (QD-099): GIỮ trần; lưu THÊM giá trị trước trần (analysis_text + vết) — trước đây bản lưu «gốc» ở MB đã bị sửa
++                                _orig[_vk + '_truoc_tran_mb'] = _orig[_vk]
+                                 _orig[_vk] = _mb_cap
+@@ -6514,2 +6527,3 @@
+                         print(f"[MB-HARD] Capped {_sk}: {_orig} → {_mb_cap}")
++                        result[_sk + '_truoc_tran_mb'] = _orig  # Q11-1 (QD-099)
+                         result[_sk] = _mb_cap
+@@ -6664,2 +6678,9 @@
+                     }
++                    # Q11-7 (QD-099): nhánh sửa JSON cũng ghi vết như đường thường (trước trả về sớm ⇒ lượt này không có dòng vết). CHỈ ghi
++                    # vết — kết quả trả về giữ nguyên (không áp trần MB ở nhánh này: đổi được verdict lượt MB hiếm ⇒ quyết cùng Q4).
++                    try:
++                        if '_emit_trace_row' in locals() and 'api_response' in locals():
++                            _emit_trace_row(result, api_response)
++                    except Exception as _trace_err:
++                        print(f"[TRACE] Error (non-fatal, nhánh sửa JSON V5.9.5): {_trace_err}")
+                     return result
+@@ -6679,2 +6700,7 @@
+                 }
++                try:  # Q11-7 (QD-099): nhánh nới lỏng cũng ghi vết như đường thường — kết quả trả về giữ nguyên
++                    if '_emit_trace_row' in locals() and 'api_response' in locals():
++                        _emit_trace_row(_lenient, api_response)
++                except Exception as _trace_err:
++                    print(f"[TRACE] Error (non-fatal, nhánh sửa JSON V10769): {_trace_err}")
+                 return _lenient

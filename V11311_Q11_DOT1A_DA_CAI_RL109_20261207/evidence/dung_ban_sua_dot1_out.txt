@@ -1,0 +1,6 @@
+# Q11 nhóm A — đợt 1: dựng bản sửa · phép tĩnh «bỏ print ⇒ logic giống hệt» cho chỗ «in» · chỗ «logic» chờ phép chạy thu_dot1.py
+
+   gpt_analyzer.py: ff0db2020a70cb0c → f2ed698daee89e21 · 10 chỗ · mục «in» ['8a', '8b']: logic (bỏ print) GIỐNG HỆT · mục «logic» ['1', '7']: cần phép chạy thu_dot1.py
+   combo_super.py: b1145f6a9bd05f7c → 6d609660a47ac218 · 3 chỗ · mục «in» ['8c']: logic (bỏ print) GIỐNG HỆT · mục «logic» ['14']: cần phép chạy thu_dot1.py
+
+DUNG_Q11_DOT1=DAT

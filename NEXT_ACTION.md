@@ -2,14 +2,14 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-07 20:50:53 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-07 21:34:58 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
 | `FU-536` | `DO0812-1` | Q2 kiểm phương pháp trên bản chép (TN-20261208-Q2-MB-MT-CUNG-NGAY) — c | **08/12** | `READY_NOT_DEPLOYED` |
-| `FU-535` | `SC0912-5` | Q11 nhóm A (8 mục chỉ vết / nhật ký / nhãn) — đợt 1 08/12, đợt 2 sau k | **09/12** | `READY_NOT_DEPLOYED` |
+| `FU-535` | `SC0912-5` | Q11 nhóm A đợt 1a (mục 1 | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD mọi khoá đổi được đường official + ô Fix  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -52,7 +52,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11310` — Q12 BAN4 PHIEU QUYET TUNG MA (2026-12-07)
+**Báo cáo mới nhất:** `V11311` — Q11 DOT1A DA CAI RL109 (2026-12-07)
 
 ---
 

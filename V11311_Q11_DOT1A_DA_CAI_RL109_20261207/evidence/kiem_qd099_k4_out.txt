@@ -1,0 +1,23 @@
+QD-099 kiem_code K4 (Q11 đợt 1a · FU-535) — web/backend/_v20261207_kiem_qd099.py
+
+[1] mã mới (kho = máy chủ sau cài 21:18:49): KIEM_QD099=DAT
+[2] thử chặn (bỏ từng dấu hiệu / cấy lại dòng cũ): THU_CHAN_QD099=DAT · bắt 31/31 · bản thật ĐẠT
+[3] mã trước cài (git HEAD 0207de1…: gpt_analyzer ff0db2020a70cb0c · combo_super b1145f6a9bd05f7c) — K4: TRUOT · 16 dấu hiệu:
+      gpt_analyzer.py thiếu dấu hiệu Q11-1: _orig[_vk + '_truoc_tran_mb'] = _orig[_vk]
+      gpt_analyzer.py thiếu dấu hiệu Q11-1: result[_sk + '_truoc_tran_mb'] = _orig  # Q11-1 (QD-099)
+      gpt_analyzer.py thiếu dấu hiệu Q11-1: strength_truoc_tran_mb=_truoc_tran,  # Q11-1 (QD-099)
+      gpt_analyzer.py thiếu dấu hiệu Q11-1: strength_truoc_tran_mb: float = None,  # Q11-1 (QD-099): chỉ ghi khi t
+      gpt_analyzer.py thiếu dấu hiệu Q11-1: trace["strength_truoc_tran_mb"] = strength_truoc_tran_mb
+      gpt_analyzer.py thiếu dấu hiệu Q11-7: _emit_trace_row(result, api_response)
+      gpt_analyzer.py thiếu dấu hiệu Q11-7: _emit_trace_row(_lenient, api_response)
+      gpt_analyzer.py thiếu dấu hiệu Q11-8a: lane={'shadow' if _la_shadow_prompt else 'official'} model={selected_m
+      gpt_analyzer.py thiếu dấu hiệu Q11-8b: {_gate_label if lane_test_shadow_pack else '[OFFICIAL]'} Injected
+      combo_super.py thiếu dấu hiệu Q11-8c: AI_wt_bang={rsc['ai_weight_mult']} KHÔNG dùng
+      combo_super.py thiếu dấu hiệu Q11-8c: print(f"  PHASE 3d AI weight THẬT: {target_region} ai_wt={ai_weight_mu
+      combo_super.py thiếu dấu hiệu Q11-14: if min(chot_cons, ha_cons) > n_total_models:
+      combo_super.py thiếu dấu hiệu Q11-14: verdict_reason += f" · SKIP CỐ ĐỊNH DO NGƯỠNG (cần ≥{min(chot_cons, ha
+      gpt_analyzer.py còn dòng cũ (Q11-8a): print(f"[CONTEXT_ONLY_V2] lane=shadow model={selected_model} → prompt 
+      gpt_analyzer.py còn dòng cũ (Q11-8b): print(f"[CONTEXT_PACK] {_gate_label} Injected {len(_ctx_pack)} chars +
+      combo_super.py còn dòng cũ (Q11-8c): (AI_wt={rsc['ai_weight_mult']}, 2ML=
+
+KIEM_QD099_K4=DAT · mã mới ĐẠT · thử chặn DAT · mã cũ trượt 16 dấu hiệu

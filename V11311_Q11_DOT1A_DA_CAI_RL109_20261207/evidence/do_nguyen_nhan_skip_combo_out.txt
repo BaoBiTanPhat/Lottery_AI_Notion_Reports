@@ -1,0 +1,10 @@
+RL-109 · nguyên nhân verdict combo SKIP — 2026-10-01 → 2026-12-07 · ảnh chụp DB đồng bộ 2026-12-07T18:55:17.484574+07:00 (tuổi 2.55 giờ, sha khớp manifest) · chỉ đọc
+số dòng combo-super: 204 · verdict: {'SKIP': 204}
+số nguồn của combo theo lý do đã lưu: 1 nguồn 13 · 2 nguồn 103 · 3 nguồn 88
+ngưỡng CHOT_HA lúc chạy: ≥2 phiếu + ≥5.5: 44 · ≥2 phiếu + ≥6.0: 45 · ≥3 phiếu + ≥5.5: 115
+CHOT_HA KHÔNG THỂ đạt (ngưỡng phiếu > số nguồn): 68 · đạt được về nguyên tắc: 136
+chỗ vấp: thiếu phiếu · thiếu strength 166 · thiếu phiếu · đủ strength 1 · đủ phiếu · thiếu strength 37
+lý do không theo mẫu: 0
+
+Đọc: CHỐT (≥ 4–5 phiếu, combo_super._get_adaptive_thresholds) không thể đạt với ≤ 3 nguồn — đúng; CHOT_HA (≥ 2–3 phiếu + strength ≥ 5,5–6,0) đạt được ở các lượt ngưỡng phiếu ≤ số nguồn ⇒ «SKIP cố định do ngưỡng» chỉ đúng cho các lượt ngưỡng phiếu > số nguồn.
+DO_NGUYEN_NHAN_SKIP_COMBO=XONG · 204 dòng
