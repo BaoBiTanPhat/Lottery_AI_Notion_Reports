@@ -1,0 +1,11 @@
+# FU-532 — kiểm sống TRƯỚC xổ 2026-12-07 · CHỈ ĐỌC
+
+tệp ĐANG PHỤC VỤ: sha 1f5d8252a3187fe3 (= bản đã duyệt)
+payload: hàm của 3 route gọi ở 2026-12-07T07:35:00 (= giờ đồng bộ) trên bản chép · đối chiếu DB máy chủ: ĐẠT
+bảng lịch sử: 90 dòng · chưa xổ 3 · đã xổ 87 · dòng 2026-12-07: 3
+   MB: drawn=False · ô số «—» · KQ «⏳ CHỜ KẾT QUẢ» · Nháy «—» · Đài «—»
+   MN: drawn=False · ô số «10 ⏳» · KQ «⏳ CHỜ KẾT QUẢ» · Nháy «—» · Đài «—»
+   MT: drawn=False · ô số «—» · KQ «⏳ CHỜ KẾT QUẢ» · Nháy «—» · Đài «—»
+ảnh panel lịch sử: docs/phien_20261206/fu532/anh_fu532_kiem_song_truoc_xo_0712.png
+
+KIEM_SONG_FU532_TRUOC=DAT
