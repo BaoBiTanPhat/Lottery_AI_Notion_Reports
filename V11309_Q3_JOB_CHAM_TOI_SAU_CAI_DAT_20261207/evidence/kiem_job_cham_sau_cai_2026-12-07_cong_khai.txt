@@ -1,0 +1,74 @@
+(bản công khai: tên máy trong dòng nhật ký thay bằng «dịch vụ», đường dẫn máy chủ thay bằng «<thư mục dự án>»; số liệu giữ nguyên)
+Đo lúc 2026-12-07 20:26:18 (giờ VN) — kiểm job chấm tối sau cài Q3 (mốc cài 2026-12-07 19:07:23) · CHỈ ĐỌC
+[1] tiến trình: PID 2962472 · active (kỳ vọng PID 2962472 · active)
+[2] nhật ký từ 2026-12-07 19:07:23: 157 dòng · Traceback 0 · «raised an exception» 0 · «was missed» 0
+    2026-12-07T19:07:30+0700 dịch vụ[2962472]: [SCHEDULER] 📊 Daily Eval: hàng ngày lúc 20:00
+    2026-12-07T19:07:30+0700 dịch vụ[2962472]: [SCHEDULER] 📈 Per-Model Daily Eval: hàng ngày lúc 20:20
+    2026-12-07T19:07:30+0700 dịch vụ[2962472]: [SCHEDULER] 📈 Per-Model Eval CUỐN CHIẾU: 16:50 (sau MN) · 17:45 (sau MT) · 18:45 (sau MB) + 20:20 đối soát
+    2026-12-07T19:07:30+0700 dịch vụ[2962472]: 2026-12-07 19:07:30,957 - INFO - Added job "📊 Auto Daily Eval (20:00)" to job store "default"
+    2026-12-07T19:07:30+0700 dịch vụ[2962472]: 2026-12-07 19:07:30,958 - INFO - Added job "📈 Per-Model Eval (20:20)" to job store "default"
+    2026-12-07T19:07:30+0700 dịch vụ[2962472]: 2026-12-07 19:07:30,958 - INFO - Added job "📈 Per-Model Eval cuốn chiếu sau MN (16:50)" to job store "default"
+    2026-12-07T19:07:30+0700 dịch vụ[2962472]: 2026-12-07 19:07:30,958 - INFO - Added job "📈 Per-Model Eval cuốn chiếu sau MT (17:45)" to job store "default"
+    2026-12-07T19:07:30+0700 dịch vụ[2962472]: 2026-12-07 19:07:30,958 - INFO - Added job "📈 Per-Model Eval cuốn chiếu sau MB (18:45)" to job store "default"
+    2026-12-07T20:00:00+0700 dịch vụ[2962472]: 2026-12-07 20:00:00,004 - INFO - Running job "📊 Auto Daily Eval (20:00) (trigger: cron[hour='20', minute='0'], next run at: 2026-12-08 20:00:00 +07)" (scheduled at 2026-
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    2026-12-07T20:00:00+0700 dịch vụ[2962472]: [SCHEDULER] [EVAL] === Daily Evaluation for 2026-12-07 ===
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+    2026-12-07T20:00:00+0700 dịch vụ[2962472]: 2026-12-07 20:00:00,173 - INFO - Job "📊 Auto Daily Eval (20:00) (trigger: cron[hour='20', minute='0'], next run at: 2026-12-08 20:00:00 +07)" executed successfully
+    2026-12-07T20:20:00+0700 dịch vụ[2962472]: 2026-12-07 20:20:00,006 - INFO - Running job "📈 Per-Model Eval (20:20) (trigger: cron[hour='20', minute='20'], next run at: 2026-12-08 20:20:00 +07)" (scheduled at 2026-
+    2026-12-07T20:20:00+0700 dịch vụ[2962472]: 2026-12-07 20:20:00,071 - INFO - Job "📈 Per-Model Eval (20:20) (trigger: cron[hour='20', minute='20'], next run at: 2026-12-08 20:20:00 +07)" executed successfully
+[3] model_daily_eval ngày 2026-12-06:
+      MB: 11 dòng · created_at 2026-12-06 20:20:00 → 2026-12-06 20:20:00
+      MN: 11 dòng · created_at 2026-12-06 20:20:00 → 2026-12-06 20:20:00
+      MT: 11 dòng · created_at 2026-12-06 20:20:00 → 2026-12-06 20:20:00
+[3] model_daily_eval ngày 2026-12-07:
+      MB: 11 dòng · created_at 2026-12-07 20:20:00 → 2026-12-07 20:20:00
+      MN: 11 dòng · created_at 2026-12-07 20:20:00 → 2026-12-07 20:20:00
+      MT: 11 dòng · created_at 2026-12-07 20:20:00 → 2026-12-07 20:20:00
+    ngày 2026-12-07 đủ 3 miền ghi lại từ 20:20 trở đi: CÓ
+[4] scheduler_logs từ 2026-12-07 12:07:23 UTC (= 2026-12-07 19:07:23 giờ VN; cột thời gian log_time, naive UTC ⇒ +7):
+      19:07:23 VN · log_level=INFO · message=🛑 Scheduler đã tắt
+      19:07:30 VN · log_level=INFO · message=⏸️ Weekly Rule Mining (T2 00:30) DỪNG — QD-095 (A) 04/12 · bảng luật đóng băng
+      19:07:30 VN · log_level=INFO · message=🤖 Free Model Auto-Predict: hàng ngày lúc 05:00
+      19:07:30 VN · log_level=INFO · message=🔒 V10902 T-chốt jobs: MN 15:40, MT 16:55, MB 17:55 — mốc FINAL/freeze: MN 15:45, MT 16:58, MB 17:58
+      19:07:30 VN · log_level=INFO · message=🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+      19:07:30 VN · log_level=INFO · message=🔍 Shadow Auto-Eval: completion-triggered (no CronJob) — 11 models per region
+      19:07:30 VN · log_level=INFO · message=🧠 Auto Retrain: sun lúc 02:00
+      19:07:30 VN · log_level=INFO · message=📊 Daily Eval: hàng ngày lúc 20:00
+      19:07:30 VN · log_level=INFO · message=⏸️ Mined Rule Eval (20:15) DỪNG — QD-095 (A) 04/12 · bảng luật đóng băng
+      19:07:30 VN · log_level=INFO · message=⏸️ MB Rule Re-rank (20:30 + 04:45) · MB Rule Guard (17:00) DỪNG — QD-095 (A) 04/12 · bảng luật đóng băng
+      19:07:30 VN · log_level=INFO · message=⏸ V11221 G4 (QD-085 · QD-089): 17 job thử nghiệm KHÔNG đăng ký — du_doan_test_pre_result_trigger, lag1_adaptive_exploit_signal_materializer, adaptive_exploit_v6
+      19:07:30 VN · log_level=INFO · message=📈 Per-Model Daily Eval: hàng ngày lúc 20:20
+      19:07:30 VN · log_level=INFO · message=📈 Per-Model Eval CUỐN CHIẾU: 16:50 (sau MN) · 17:45 (sau MT) · 18:45 (sau MB) + 20:20 đối soát
+      19:07:30 VN · log_level=INFO · message=🐶 V10785 Watchdog: cron 15' + startup-recovery +120s (shadow/MDE recover, T-10/verify alert-only)
+      19:07:30 VN · log_level=INFO · message=✅ Scheduler đã khởi động: MN=16:30, MT=17:30, MB=18:30
+      19:07:30 VN · log_level=INFO · message=🔍 V9.4: Startup catch-up thread started (30s delay)
+      19:08:01 VN · log_level=INFO · message=[PREFLIGHT] ✅ All 27 model artifacts verified in <thư mục dự án>/data/models · job_name=preflight
+      19:08:01 VN · log_level=INFO · message=✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+      19:08:01 VN · log_level=INFO · message=🔍 V9.4: Startup catch-up check @ 19:08 cho ngày 2026-12-07
+      19:08:01 VN · log_level=INFO · message=  🔒 [MN] Already verified — skip catch-up
+      19:08:01 VN · log_level=INFO · message=  🔒 [MT] Already verified — skip catch-up
+      19:08:01 VN · log_level=INFO · message=  🔒 [MB] Already verified — skip catch-up
+      19:08:01 VN · log_level=INFO · message=✅ V9.4: Không cần catch-up (data đã có hoặc chưa tới giờ)
+      19:08:01 VN · log_level=INFO · message=  ℹ️ [SHADOW_CATCH_UP] [MN] No shadow rows yet — will be triggered by normal AI chain
+      19:08:01 VN · log_level=INFO · message=  ℹ️ [SHADOW_CATCH_UP] [MT] No shadow rows yet — will be triggered by normal AI chain
+      19:08:01 VN · log_level=INFO · message=  ℹ️ [SHADOW_CATCH_UP] [MB] No shadow rows yet — will be triggered by normal AI chain
+      19:08:01 VN · log_level=INFO · message=✅ V20.3.27: Shadow eval complete for all regions (or not yet triggered)
+      19:09:31 VN · log_level=INFO · message=🐶 [WATCHDOG_OK] mọi milestone đúng nhịp
+      19:15:00 VN · log_level=INFO · message=🐶 [WATCHDOG_OK] mọi milestone đúng nhịp
+      19:30:00 VN · log_level=INFO · message=🐶 [WATCHDOG_OK] mọi milestone đúng nhịp
+      19:45:00 VN · log_level=INFO · message=🐶 [WATCHDOG_OK] mọi milestone đúng nhịp
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+      20:00:00 VN · log_level=INFO · message=[EVAL] === Daily Evaluation for 2026-12-07 ===
+      20:00:00 VN · log_level=INFO · message=[EVAL] ✅🎯 2026-12-07 MT: WIN picks=['76', '46'] hits=['76', '46'] | Hit: ML#1=76, AI#2=46 | TOP1=✅ WR 7d=28.6% 14d=20.0% TOP1% 7d=42.9% 14d=50.0%
+      20:00:00 VN · log_level=INFO · message=[EVAL] ❌ 2026-12-07 MN: LOSE picks=['62', '51'] hits=[] | TOP1=❌ WR 7d=28.6% 14d=16.7% TOP1% 7d=57.1% 14d=50.0%
+      20:00:00 VN · log_level=INFO · message=[EVAL] ❌ 2026-12-07 MB: LOSE picks=['68', '20'] hits=[] | TOP1=❌ WR 7d=0.0% 14d=0.0% TOP1% 7d=0.0% 14d=0.0%
+      20:00:00 VN · log_level=INFO · message=[EVAL] Report saved to <thư mục dự án>/docs/daily_eval_latest.md
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+      20:00:00 VN · log_level=INFO · message=🐶 [WATCHDOG_OK] mọi milestone đúng nhịp
+      20:15:00 VN · log_level=INFO · message=🐶 [WATCHDOG_OK] mọi milestone đúng nhịp
+      20:20:00 VN · log_level=INFO · message=📈 [MDE] Syncing model_daily_eval for 2026-12-07...
+      20:20:00 VN · log_level=INFO · message=📈 [MDE] Done: 33 model-region evals synced, 10 BT hits
+
+JOB_2000=CO · JOB_2020=CO
+KIEM_JOB_CHAM_SAU_CAI=DAT
