@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-07 08:14:01 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-07 08:39:12 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | `FU-532` | `UI1312-1` | /choi bảng lịch sử — ĐÃ CÀI 07/12 00:02:16; kiểm sống TRƯỚC xổ ĐẠT 08: | **08/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-528` | `SC1312-6` | /choi sau giờ chốt hiện nhãn + mức vốn ĐÃ KHOÁ — ĐÃ CÀI 07/12 00:07:33 | **08/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-441` | `KS0912-2` | Chặn cài cho Claude Code + thống nhất khung giờ QD-086 C7 ở ba công cụ | **09/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD mọi khoá đổi được đường official + ô Fix  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -52,7 +51,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11303` — FU454 FU505 DONG FU532 TRUOC XO (2026-12-07)
+**Báo cáo mới nhất:** `V11304` — FU441 CONG GIO CAM CAI (2026-12-07)
 
 ---
 

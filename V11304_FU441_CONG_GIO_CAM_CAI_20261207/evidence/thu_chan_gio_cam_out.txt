@@ -1,0 +1,109 @@
+A · _v10997_khung_gio.duoc_deploy — lưới giờ (ngày thường)
+  ✓ 04:59 ⇒ ĐƯỢC
+  ✓ 05:00 ⇒ CẤM
+  ✓ 05:15 ⇒ CẤM
+  ✓ 06:29 ⇒ CẤM
+  ✓ 06:30 ⇒ ĐƯỢC
+  ✓ 10:03 ⇒ ĐƯỢC
+  ✓ 10:04 ⇒ CẤM
+  ✓ 10:05 ⇒ CẤM
+  ✓ 10:06 ⇒ CẤM
+  ✓ 10:07 ⇒ ĐƯỢC
+  ✓ 14:59 ⇒ ĐƯỢC
+  ✓ 15:00 ⇒ CẤM
+  ✓ 15:30 ⇒ CẤM
+  ✓ 18:15 ⇒ CẤM
+  ✓ 18:44 ⇒ CẤM
+  ✓ 18:45 ⇒ ĐƯỢC
+  ✓ 19:05 ⇒ CẤM
+  ✓ 23:30 ⇒ ĐƯỢC
+  ✓ 00:16 ⇒ ĐƯỢC
+  ✓ ngày code/fix owner khai (06/08/2026) 15:30 ⇒ ĐƯỢC
+  ✓ giờ được gần nhất từ 15:30 = 18:45
+  ✓ giờ được gần nhất từ 10:04 = 10:07
+B · la_lenh_cai
+  ✓ CÀI: python docs/phien_20261206/fu532/cai_fu532.py --cai
+  ✓ CÀI: python docs\phien_20261206\fu528\cai_fu528.py --go-ve
+  ✓ CÀI: cd <đường dẫn máy dev> && timeout 590 python docs/phien_20261206/choi/cai_choi.py
+  ✓ CÀI: python web/backend/_v20261205_cai_qd096.py
+  ✓ CÀI: py -3 web/backend/_v11221_cai.py
+  ✓ CÀI: python web/backend/_v10996_deploy.py
+  ✓ CÀI: python web/_smart_deploy.py --files web/backend/main.py
+  ✓ CÀI: python3 web/backend/_deploy_abc.py
+  ✓ CÀI: python web/backend/_retire_lanes.py
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+  ✓ không cài: python docs/phien_20261206/fu532/cai_fu532.py
+  ✓ không cài: python docs/phien_20261206/fu532/cai_fu532.py --thu-chan
+  ✓ không cài: VPS=$(grep -oP '^VPS = "\K[^"]+' web/backend/_v20261205_cai_qd096.py)
+  ✓ không cài: sed -n 1,40p docs/phien_20261206/fu532/cai_fu532.py
+  ✓ không cài: python docs/phien_20261206/q7/p2_q7.py 2026-12-07
+  ✓ không cài: git commit -q -F msg.txt
+  ✓ không cài: python web/backend/_v10997_khung_gio.py
+  ✓ không cài: python web/backend/_v20261207_thu_chan_gio_cam.py
+  ✓ không cài: python docs/phien_20261206/fu528/do_fu528.py 2026-12-05 2026-12-07 --tep-phuc-vu
+  ✓ không cài: grep -n "systemctl status lottery" docs/x.md
+C · hook Claude Code chạy thật (.claude/hooks/chan_cai.py)
+  ✓ lệnh cài @15:30 ⇒ thoát 2
+  ✓    lời chặn @15:30 nêu khung + giờ được gần nhất
+  ✓ lệnh cài @05:10 ⇒ thoát 2
+  ✓    lời chặn @05:10 nêu khung + giờ được gần nhất
+  ✓ lệnh cài @10:05 ⇒ thoát 2
+  ✓    lời chặn @10:05 nêu khung + giờ được gần nhất
+  ✓ lệnh cài @18:44 ⇒ thoát 2
+  ✓    lời chặn @18:44 nêu khung + giờ được gần nhất
+  ✓ lệnh cài @06:30 ⇒ thoát 0
+  ✓ lệnh cài @10:10 ⇒ thoát 0
+  ✓ lệnh cài @18:45 ⇒ thoát 0
+  ✓ PowerShell: lệnh cài @16:00 ⇒ thoát 2
+  ✓ lệnh thường @15:30 ⇒ thoát 0
+  ✓ đọc tệp bộ cài (grep) @15:30 ⇒ thoát 0
+  ✓ DEPLOY_KHAN=1 @15:30 ⇒ thoát 0 + ghi sổ khẩn (thư mục tạm)
+  ✓ GIA_GIO_VN=15:30 trong lệnh @10:10 ⇒ thoát 2 (chỉ làm chặt hơn)
+  ✓ GIA_GIO_VN=10:10 trong lệnh @15:30 ⇒ thoát 2 (không lách được)
+  ✓ stdin rỗng ⇒ thoát 0
+  ✓ stdin không phải JSON nhưng là lệnh cài @15:30 ⇒ thoát 2
+  ✓ cổng hỏng (không nạp được nguồn) + lệnh cài ⇒ thoát 2 (fail-closed)
+  ✓ cổng hỏng + lệnh thường ⇒ thoát 0 (không chặn mù)
+  ✓ điểm danh: đúng MỘT dòng «SONG» cho phiên thử
+  ✓ điểm danh: có dòng CHAN · CHO_QUA · KHAN
+D · hook Cursor (.cursor/hooks/governance_guard.py) — nạp làm mô-đun
+  ✓ hook Cursor nạp được nguồn chung _v10997_khung_gio
+  ✓ Cursor @05:10 ⇒ CHẶN (deny)
+  ✓ Cursor @15:10 ⇒ CHẶN (deny)
+  ✓ Cursor @18:30 ⇒ CHẶN (deny)
+  ✓ Cursor @10:05 ⇒ CHẶN (deny)
+  ✓ Cursor @10:10 ⇒ không chặn vì giờ
+  ✓ Cursor @18:45 ⇒ không chặn vì giờ
+  ✓ Cursor @14:59 ⇒ không chặn vì giờ
+  ✓ Cursor @06:30 ⇒ không chặn vì giờ
+  ✓ Cursor nhận lệnh = nguồn chung: python docs/phien_20261206/fu532/cai_fu532.py --cai
+  ✓ Cursor nhận lệnh = nguồn chung: python docs\phien_20261206\fu528\cai_fu528.py --go-ve
+  ✓ Cursor nhận lệnh = nguồn chung: cd <đường dẫn máy dev> && timeout 590 python docs/phien_20261
+  ✓ Cursor nhận lệnh = nguồn chung: python web/backend/_v20261205_cai_qd096.py
+  ✓ Cursor nhận lệnh = nguồn chung: py -3 web/backend/_v11221_cai.py
+  ✓ Cursor nhận lệnh = nguồn chung: python web/backend/_v10996_deploy.py
+  ✓ Cursor nhận lệnh = nguồn chung: python web/_smart_deploy.py --files web/backend/main.py
+  ✓ Cursor nhận lệnh = nguồn chung: python3 web/backend/_deploy_abc.py
+  ✓ Cursor nhận lệnh = nguồn chung: python web/backend/_retire_lanes.py
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+  ✓ Cursor nhận lệnh = nguồn chung: python docs/phien_20261206/fu532/cai_fu532.py
+  ✓ Cursor nhận lệnh = nguồn chung: python docs/phien_20261206/fu532/cai_fu532.py --thu-chan
+  ✓ Cursor nhận lệnh = nguồn chung: VPS=$(grep -oP '^VPS = "\K[^"]+' web/backend/_v20261205_cai_
+  ✓ Cursor nhận lệnh = nguồn chung: sed -n 1,40p docs/phien_20261206/fu532/cai_fu532.py
+  ✓ Cursor nhận lệnh = nguồn chung: python docs/phien_20261206/q7/p2_q7.py 2026-12-07
+  ✓ Cursor nhận lệnh = nguồn chung: git commit -q -F msg.txt
+  ✓ Cursor nhận lệnh = nguồn chung: python web/backend/_v10997_khung_gio.py
+  ✓ Cursor nhận lệnh = nguồn chung: python web/backend/_v20261207_thu_chan_gio_cam.py
+  ✓ Cursor nhận lệnh = nguồn chung: python docs/phien_20261206/fu528/do_fu528.py 2026-12-05 2026
+  ✓ Cursor nhận lệnh = nguồn chung: grep -n "systemctl status lottery" docs/x.md
+E · nối hook
+  ✓ matcher .cursor/hooks.json phủ mọi lệnh cài mẫu
+  ✓ .claude/settings.json nối chan_cai.py cho cả Bash và PowerShell
+  ✓    đường dẫn hook trong settings có thật
+F · mã cũ (commit d49420c) phải TRƯỢT ở ca khung mới
+  ✓ _v10997 cũ trượt ≥ 1 ca lưới giờ (trượt 7/19)
+  ✓ hook Cursor cũ trượt ≥ 1 ca giờ (trượt 3/8)
+G · không để lại dấu
+  ✓ sổ khẩn thật (artifacts/deploy_khan_overrides.jsonl, có trong git) giữ nguyên sha
+  ✓ sổ điểm danh thật không có dòng của phiên thử
+THU_CHAN_GIO_CAM=DAT · 101/101 ca đúng
