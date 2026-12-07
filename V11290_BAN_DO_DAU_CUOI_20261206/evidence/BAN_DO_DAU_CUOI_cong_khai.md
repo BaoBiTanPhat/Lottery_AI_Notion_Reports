@@ -503,6 +503,8 @@ phát lại trên bản sao trước. Giao diện cần ảnh anh duyệt trư�
 
 > **CẬP NHẬT V11293 (06/12/2026 07:30):** đã phát lại lượt MN 06/12 — lượt đầu tiên của tầng S (combo mã V11222, từ 02/12) có KW ở chế độ LỆCH (khung p2 V11291; bước 0 tái tạo combo + FINAL bản 1 đủ 5 thẻ; mã khớp bản đang phục vụ 18/18): **tắt KW ⇒ combo vẫn 49, 57 · FINAL không đổi thẻ nào** (tắt nóng/lạnh: combo 49, 81 · FINAL không đổi). n = 1 lượt ⇒ chưa được phép kết luận về tần suất (RM-04); số mẫu lớn hơn vẫn là bộ «k» V11291 (PHẢN THỰC TẾ, KW đúng từng ngày: combo đổi bộ 2 số 13/90 · FINAL BT 0/62 · lô 2 1/62 · 3 càng 0/62 · xiên 2 1/62 · xiên 3 3/62). Công tắc KW đọc tỉ lệ ngày combo **trúng CẢ HAI số** trong 7 ngày (status WIN — database.py:2930-2956), không phải «độ chính xác AI» như tên biến; ≥ 2/7 ⇒ lệch. Cửa sổ hiện tại MN có WIN 03/12 và 05/12 ⇒ **KW MN còn lệch chắc chắn tới hết lượt 10/12** — đo tiếp mỗi sáng (docs/phien_20261206/q7/).
 
+> **CẬP NHẬT V11302 (07/12/2026 07:44):** lượt MN 07/12 — KW vẫn LỆCH (0,25 / 0,45 / 0,30 · ai_slightly_penalized; cửa sổ 7 ngày 2/7): bước 0 tái tạo combo 62, 51 + FINAL bản 1 đủ 5 thẻ (mã khớp bản đang phục vụ 18/18) ⇒ **tắt KW: combo + FINAL không đổi** — cộng dồn lượt KW lệch 0/2 (MN 06/12 · 07/12), chưa được phép kết luận (RM-04). Tắt nóng/lạnh (Q6 lớp (2)): combo 62, 10 ⇒ FINAL đổi xiên 3 (docs/phien_20261206/q7/q7_tom_tat_2026-12-07.txt).
+
 - **Đang xảy ra:** PHASE 6 đọc ô sai nghĩa (ô «AI xác nhận» thật ra đếm phiếu ML; ô trộn 2 cách đếm); KW tính «tuần học» sai và cho số chỉ-AI hệ
   số của ML. Hiện gần như không đổi số (PHASE 6 chỉ đảo thứ tự 2/11 lượt; KW 0/11), nhưng KW **tự bật lại** khi WIN 7 ngày của combo ≥ 20% (MN còn
   bật tới 28/11).

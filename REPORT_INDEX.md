@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-07 00:17:49 (giờ VN) · **576 thư mục báo cáo**
+**Sinh lúc:** 2026-12-07 07:46:56 (giờ VN) · **577 thư mục báo cáo**
 
-**Mới nhất: `V11301`** — CAI FU532 FU528 DONG FU526 · 2026-12-07
+**Mới nhất: `V11302`** — Q7 SANG MN 0712 · 2026-12-07
 
-- [REPORT_V11301.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11301_CAI_FU532_FU528_DONG_FU526_20261207/REPORT_V11301.md)
-- [CONVERSATION_CONTEXT_V11301_20261207.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11301_CAI_FU532_FU528_DONG_FU526_20261207/CONVERSATION_CONTEXT_V11301_20261207.md)
+- [REPORT_V11302.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11302_Q7_SANG_MN_0712_20261207/REPORT_V11302.md)
+- [CONVERSATION_CONTEXT_V11302_20261207.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11302_Q7_SANG_MN_0712_20261207/CONVERSATION_CONTEXT_V11302_20261207.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11302` | 2026-12-07 | Q7 SANG MN 0712 | [REPORT_V11302.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11302_Q7_SANG_MN_0712_20261207/REPORT_V11302.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11302_Q7_SANG_MN_0712_20261207/CONVERSATION_CONTEXT_V11302_20261207.md) | ✓ |
 | `V11301` | 2026-12-07 | CAI FU532 FU528 DONG FU526 | [REPORT_V11301.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11301_CAI_FU532_FU528_DONG_FU526_20261207/REPORT_V11301.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11301_CAI_FU532_FU528_DONG_FU526_20261207/CONVERSATION_CONTEXT_V11301_20261207.md) | ✓ |
 | `V11300` | 2026-12-06 | TU SOAT FU532 SAN FU528 DE XUAT | [REPORT_V11300.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11300_TU_SOAT_FU532_SAN_FU528_DE_XUAT_20261206/REPORT_V11300.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11300_TU_SOAT_FU532_SAN_FU528_DE_XUAT_20261206/CONVERSATION_CONTEXT_V11300_20261206.md) | ✓ |
 | `V11299` | 2026-12-06 | ML AI THEO GIAI DOAN FU532 | [REPORT_V11299.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11299_ML_AI_THEO_GIAI_DOAN_FU532_20261206/REPORT_V11299.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11299_ML_AI_THEO_GIAI_DOAN_FU532_20261206/CONVERSATION_CONTEXT_V11299_20261206.md) | ✓ |

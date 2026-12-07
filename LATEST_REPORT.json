@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-07 00:17:49",
- "tong_thu_muc": 576,
- "latest_version": "V11301",
+ "_sinh_luc_vn": "2026-12-07 07:46:56",
+ "tong_thu_muc": 577,
+ "latest_version": "V11302",
  "latest": {
-  "version": "V11301",
+  "version": "V11302",
   "ngay": "2026-12-07",
-  "chu_de": "CAI FU532 FU528 DONG FU526",
-  "thu_muc": "V11301_CAI_FU532_FU528_DONG_FU526_20261207",
+  "chu_de": "Q7 SANG MN 0712",
+  "thu_muc": "V11302_Q7_SANG_MN_0712_20261207",
   "bao_cao": [
-   "V11301_CAI_FU532_FU528_DONG_FU526_20261207/REPORT_V11301.md"
+   "V11302_Q7_SANG_MN_0712_20261207/REPORT_V11302.md"
   ],
   "ngu_canh": [
-   "V11301_CAI_FU532_FU528_DONG_FU526_20261207/CONVERSATION_CONTEXT_V11301_20261207.md"
+   "V11302_Q7_SANG_MN_0712_20261207/CONVERSATION_CONTEXT_V11302_20261207.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11302",
+   "ngay": "2026-12-07",
+   "chu_de": "Q7 SANG MN 0712",
+   "thu_muc": "V11302_Q7_SANG_MN_0712_20261207",
+   "bao_cao": [
+    "V11302_Q7_SANG_MN_0712_20261207/REPORT_V11302.md"
+   ],
+   "ngu_canh": [
+    "V11302_Q7_SANG_MN_0712_20261207/CONVERSATION_CONTEXT_V11302_20261207.md"
+   ]
+  },
   {
    "version": "V11301",
    "ngay": "2026-12-07",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11288_QD097_PHIEU_CAI_20261206/CONVERSATION_CONTEXT_V11288_20261206.md"
-   ]
-  },
-  {
-   "version": "V11287",
-   "ngay": "2026-12-06",
-   "chu_de": "DINH CHINH LO TRINH CHOI",
-   "thu_muc": "V11287_DINH_CHINH_LO_TRINH_CHOI_20261206",
-   "bao_cao": [
-    "V11287_DINH_CHINH_LO_TRINH_CHOI_20261206/REPORT_V11287.md"
-   ],
-   "ngu_canh": [
-    "V11287_DINH_CHINH_LO_TRINH_CHOI_20261206/CONVERSATION_CONTEXT_V11287_20261206.md"
    ]
   }
  ]
