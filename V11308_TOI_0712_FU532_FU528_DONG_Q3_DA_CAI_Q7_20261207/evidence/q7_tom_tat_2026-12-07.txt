@@ -1,0 +1,41 @@
+Q7 · KNOWLEDGE WEIGHTS — PHÁT LẠI LƯỢT 2026-12-07 (khung p2 V11291; bản chép, không gọi API, không chấm trúng/trượt)
+
+ảnh chụp DB: đồng bộ 2026-12-07T18:55:17.484574+07:00 · tuổi 0.06 giờ · sha khớp manifest: True · gọi AI 0 · gọi mạng 0
+so mã với bản đang phục vụ: {"so_mo_dun": 18, "khop": 18, "lech": []}
+KW trạng thái hiện tại (lúc chạy): {"MN": {"prompt_weight": 0.25, "ai_weight": 0.45, "rule_weight": 0.3, "week": 42, "ai_accuracy_7d": 25.0, "adjustment": "ai_slightly_penalized", "optimizer_weights": {"convergence": 0.2, "trend": 0.5, "gan": 0.1, "recency": 0.2}}, "MT": {"prompt_weight": 0.45, "ai_weight": 0.25, "rule_weight": 0.3, "week": 2, "ai_accuracy_7d": 25.0, "adjustment": "ai_slightly_penalized", "optimizer_weights": {"convergence": 0.4, "trend": 0.2, "gan": 0.1, "recency": 0.3}}, "MB": {"prompt_weight": 0.35, "ai_weight": 0.35, "rule_weight": 0.3, "week": 42, "ai_accuracy_7d": 0.0, "adjustment": "ai_penalized", "optim
+
+MN 2026-12-07: combo đã lưu ['62', '51'] [5.5 · SKIP] · FINAL đã lưu BT 10 · lô 2 ['10', '62'] · 3 càng 210 · xiên 2 ['10', '62'] · xiên 3 ['10', '62', '51']
+   bước 0 (b) bundle phát lại với combo ĐÃ LƯU = FINAL đã lưu ở cả 5 thẻ: True
+   bước 0 (a) combo phát lại (PHASE 6 đúng lượt · KW đã lưu) = combo đã lưu: True {'so': True, 'strength': True, 'verdict': True, 'nguon': True}
+   S0            : combo ['62', '51'] [5.5 · SKIP] ⇒ FINAL KHÔNG đổi thẻ nào
+   S1_tat_P6     : combo ['62', '51'] [5.5 · SKIP] ⇒ FINAL KHÔNG đổi thẻ nào
+   S2_tat_KW     : combo ['62', '51'] [5.5 · SKIP] ⇒ FINAL KHÔNG đổi thẻ nào
+   S3_tat_NL     : combo ['62', '10'] [5.6 · SKIP] ⇒ FINAL ĐỔI xien3 — {"xien3": null}
+   S4_tat_ca_ba  : combo ['62', '10'] [5.6 · SKIP] ⇒ FINAL ĐỔI xien3 — {"xien3": null}
+   tầng R R0            : combo ['62', '51'] [5.5 · SKIP] ⇒ FINAL không đổi
+   tầng R R2_tat_KW     : combo ['62', '51'] [5.5 · SKIP] ⇒ FINAL không đổi
+   tầng R R0k_kw_da_luu : combo ['62', '51'] [5.5 · SKIP] ⇒ FINAL không đổi
+MT 2026-12-07: combo đã lưu ['76', '46'] [5.0 · SKIP] · FINAL đã lưu BT 76 · lô 2 ['76', '04'] · 3 càng 376 · xiên 2 ['76', '04'] · xiên 3 ['76', '04', '90']
+   bước 0 (b) bundle phát lại với combo ĐÃ LƯU = FINAL đã lưu ở cả 5 thẻ: True
+   bước 0 (a) combo phát lại (PHASE 6 đúng lượt · KW đã lưu) = combo đã lưu: True {'so': True, 'strength': True, 'verdict': True, 'nguon': True}
+   S0            : combo ['76', '46'] [5.0 · SKIP] ⇒ FINAL KHÔNG đổi thẻ nào
+   S1_tat_P6     : combo ['76', '46'] [5.0 · SKIP] ⇒ FINAL KHÔNG đổi thẻ nào
+   S2_tat_KW     : combo ['76', '46'] [5.0 · SKIP] ⇒ FINAL KHÔNG đổi thẻ nào
+   S3_tat_NL     : combo ['76', '04'] [5.0 · SKIP] ⇒ FINAL KHÔNG đổi thẻ nào
+   S4_tat_ca_ba  : combo ['76', '04'] [5.0 · SKIP] ⇒ FINAL KHÔNG đổi thẻ nào
+   tầng R R0            : combo ['76', '46'] [5.0 · SKIP] ⇒ FINAL không đổi
+   tầng R R2_tat_KW     : combo ['76', '46'] [5.0 · SKIP] ⇒ FINAL không đổi
+   tầng R R0k_kw_da_luu : combo ['76', '46'] [5.0 · SKIP] ⇒ FINAL không đổi
+MB 2026-12-07: combo đã lưu ['68', '20'] [4.7 · SKIP] · FINAL đã lưu BT 68 · lô 2 ['68', '22'] · 3 càng 468 · xiên 2 ['68', '22'] · xiên 3 None
+   bước 0 (b) bundle phát lại với combo ĐÃ LƯU = FINAL đã lưu ở cả 5 thẻ: True
+   bước 0 (a) combo phát lại (PHASE 6 đúng lượt · KW đã lưu) = combo đã lưu: True {'so': True, 'strength': True, 'verdict': True, 'nguon': True}
+   S0            : combo ['68', '20'] [4.7 · SKIP] ⇒ FINAL KHÔNG đổi thẻ nào
+   S1_tat_P6     : combo ['68', '20'] [4.7 · SKIP] ⇒ FINAL KHÔNG đổi thẻ nào
+   S2_tat_KW     : combo ['68', '20'] [4.7 · SKIP] ⇒ FINAL KHÔNG đổi thẻ nào
+   S3_tat_NL     : combo ['68', '20'] [4.7 · SKIP] ⇒ FINAL KHÔNG đổi thẻ nào
+   S4_tat_ca_ba  : combo ['68', '20'] [4.7 · SKIP] ⇒ FINAL KHÔNG đổi thẻ nào
+   tầng R R0            : combo ['68', '20'] [4.7 · SKIP] ⇒ FINAL không đổi
+   tầng R R2_tat_KW     : combo ['68', '20'] [4.7 · SKIP] ⇒ FINAL không đổi
+   tầng R R0k_kw_da_luu : combo ['68', '20'] [4.7 · SKIP] ⇒ FINAL không đổi
+
+P2_Q7=DAT (rc 0)

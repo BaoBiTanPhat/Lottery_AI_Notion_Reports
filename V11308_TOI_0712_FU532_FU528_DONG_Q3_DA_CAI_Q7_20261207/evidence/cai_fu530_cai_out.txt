@@ -1,0 +1,18 @@
+# Q3 · FU-530 cài K1b scheduler.py — chế độ cai · 07/12/2026 19:07:09
+  sha_may_chu: 9dbf20941b62bb94
+  pid: 2915193
+  active: active
+  health: 200
+  khach_choi: 401
+  khach_money_board: 401
+  sha_ban_sua: 520352c9c1fc068f · sha_kho: 9dbf20941b62bb94
+  diff bản đang chạy → bản sửa: 4 dòng (2 bỏ · 2 thêm)
+  ngày 2026-12-07: smart-* [('MT', 'smart-ensemble', 'auto_daily', '05:00:07'), ('MT', 'smart-ml', 'auto_daily', '05:00:08'), ('MN', 'smart-ensemble', 'auto_daily', '05:00:12'), ('MN', 'smart-ml', 'auto_daily', '05:00:13'), ('MB', 'smart-ensemble', 'rerun_post_mt', '17:30:03'), ('MB', 'smart-ml', 'rerun_post_mt', '17:30:04')] · bundle ACTIVE [['MB', 1, 1392], ['MN', 1, 1388], ['MT', 1, 1390]] · đánh giá model [['MB', 11, '2026-12-07 18:45:00', '2026-12-07 18:45:00'], ['MN', 11, '2026-12-07 18:45:00', '2026-12-07 18:45:00'], ['MT', 11, '2026-12-07 18:45:00', '2026-12-07 18:45:00']]
+  điều kiện ngày D (cho --cai): ĐỦ
+  khung giờ bây giờ: được cài
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+  khởi động lại lúc 2026-12-07 19:07:23
+  sau · sha 520352c9c1fc068f · PID 2915193 → 2962472 · Added job 19 · Traceback 0 · health 200 · khách /choi 401 · bảng vốn 401 · predictions mới ngày 2026-12-07: 0
+  4 bảng khoá: nội dung dòng cũ GIỮ NGUYÊN (predictions 71b6d24c3922fc20, final_bundles d332769e5a7fd4f2, lottery_results 7e552fa7e507693e · model_daily_eval f85243c3b90f0749) · phiếu/FINAL ngày 2026-12-07 không đổi
+  kho: web/backend/scheduler.py ← bản sửa K1b (kho = máy chủ; commit cùng báo cáo)
+CAI_FU530=DAT · ĐÃ CÀI (DEPLOYED) — chạy tự nhiên: lượt 05:00 hôm sau (MN · MT) + rerun_post_mt (MB) · gỡ về: python docs/phien_20261206/q3/cai_fu530.py --go-ve

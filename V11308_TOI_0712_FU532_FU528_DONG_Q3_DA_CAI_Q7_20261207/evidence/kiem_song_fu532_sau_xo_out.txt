@@ -1,0 +1,13 @@
+# FU-532 — kiểm sống SAU xổ 2026-12-07 · CHỈ ĐỌC
+
+tệp ĐANG PHỤC VỤ: sha 1f5d8252a3187fe3 (= bản đã duyệt)
+payload: hàm của 3 route gọi ở 2026-12-07T18:55:00 (= giờ đồng bộ) trên bản chép · đối chiếu DB máy chủ: ĐẠT
+bảng lịch sử: 90 dòng · chưa xổ 0 · đã xổ 90 · dòng 2026-12-07: 3
+   MB: drawn=True · ô số «68 ✗ · 22 ✗» · KQ «TRƯỢT» · Nháy «0» · Đài «1»
+   MN: drawn=True · ô số «10 ✓» · KQ «TRÚNG» · Nháy «1» · Đài «3»
+   MT: drawn=True · ô số «76 ✓ · 04 ✗» · KQ «TRÚNG» · Nháy «1» · Đài «2»
+bộ dò độc lập (prizes_json máy chủ): 3 dòng 2026-12-07 · lệch 0 · đài {MN: 3, MT: 2, MB: 1}
+FU-532b: cờ đã dò máy chủ {'MN': 1, 'MT': 1, 'MB': 1} · drawn API {'MN': True, 'MT': True, 'MB': True}
+ảnh panel lịch sử: docs/phien_20261206/fu532/anh_fu532_kiem_song_sau_xo_0712.png
+
+KIEM_SONG_FU532_SAU=DAT

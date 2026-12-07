@@ -1,0 +1,5 @@
+  ✗ scheduler.py thiếu dòng K1b (FU-530): overlap = sorted(set_a & set_b, key=lambda n: (nums_a.index(n) + nums_
+  ✗ scheduler.py thiếu dòng K1b (FU-530): overlap = sorted(xgb_set & rf_set, key=lambda n: (xgb_nums.index(n) + 
+  ✗ scheduler.py còn thứ tự vùng giao cũ: overlap = list(set_a & set_b)
+  ✗ scheduler.py còn thứ tự vùng giao cũ: overlap = list(xgb_set & rf_set)
+KIEM_QD099=TRUOT

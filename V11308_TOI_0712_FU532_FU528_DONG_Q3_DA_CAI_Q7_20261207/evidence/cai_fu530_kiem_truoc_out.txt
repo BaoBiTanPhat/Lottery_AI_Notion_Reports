@@ -1,0 +1,13 @@
+# Q3 · FU-530 cài K1b scheduler.py — chế độ kiem_truoc · 07/12/2026 18:59:45
+  sha_may_chu: 9dbf20941b62bb94
+  pid: 2915193
+  active: active
+  health: 200
+  khach_choi: 401
+  khach_money_board: 401
+  sha_ban_sua: 520352c9c1fc068f · sha_kho: 9dbf20941b62bb94
+  diff bản đang chạy → bản sửa: 4 dòng (2 bỏ · 2 thêm)
+  ngày 2026-12-07: smart-* [('MT', 'smart-ensemble', 'auto_daily', '05:00:07'), ('MT', 'smart-ml', 'auto_daily', '05:00:08'), ('MN', 'smart-ensemble', 'auto_daily', '05:00:12'), ('MN', 'smart-ml', 'auto_daily', '05:00:13'), ('MB', 'smart-ensemble', 'rerun_post_mt', '17:30:03'), ('MB', 'smart-ml', 'rerun_post_mt', '17:30:04')] · bundle ACTIVE [['MB', 1, 1392], ['MN', 1, 1388], ['MT', 1, 1390]] · đánh giá model [['MB', 11, '2026-12-07 18:45:00', '2026-12-07 18:45:00'], ['MN', 11, '2026-12-07 18:45:00', '2026-12-07 18:45:00'], ['MT', 11, '2026-12-07 18:45:00', '2026-12-07 18:45:00']]
+  điều kiện ngày D (cho --cai): ĐỦ
+  khung giờ bây giờ: được cài
+KIEM_TRUOC_FU530=DAT (phần mã + dịch vụ; điều kiện ngày D / giờ xét lúc --cai)

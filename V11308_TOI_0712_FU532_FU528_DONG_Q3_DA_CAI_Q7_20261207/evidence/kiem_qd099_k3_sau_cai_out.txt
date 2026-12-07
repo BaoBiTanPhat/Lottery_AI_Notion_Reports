@@ -1,0 +1,4 @@
+KIEM_QD099=DAT
+exit=0
+THU_CHAN_QD099=DAT · bắt 15/15 · bản thật ĐẠT
+exit=0
