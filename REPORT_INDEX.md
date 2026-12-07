@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-08 05:40:33 (giờ VN) · **589 thư mục báo cáo**
+**Sinh lúc:** 2026-12-08 06:49:05 (giờ VN) · **590 thư mục báo cáo**
 
-**Mới nhất: `V11314`** — Q12 C3A RUT LAI RL111 VAN TAY · 2026-12-08
+**Mới nhất: `V11315`** — Q2 HOC LAI BAN CHEP KET QUA · 2026-12-08
 
-- [REPORT_V11314.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11314_Q12_C3A_RUT_LAI_RL111_VAN_TAY_20261208/REPORT_V11314.md)
-- [CONVERSATION_CONTEXT_V11314_20261208.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11314_Q12_C3A_RUT_LAI_RL111_VAN_TAY_20261208/CONVERSATION_CONTEXT_V11314_20261208.md)
+- [REPORT_V11315.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208/REPORT_V11315.md)
+- [CONVERSATION_CONTEXT_V11315_20261208.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208/CONVERSATION_CONTEXT_V11315_20261208.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11315` | 2026-12-08 | Q2 HOC LAI BAN CHEP KET QUA | [REPORT_V11315.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208/REPORT_V11315.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208/CONVERSATION_CONTEXT_V11315_20261208.md) | ✓ |
 | `V11314` | 2026-12-08 | Q12 C3A RUT LAI RL111 VAN TAY | [REPORT_V11314.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11314_Q12_C3A_RUT_LAI_RL111_VAN_TAY_20261208/REPORT_V11314.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11314_Q12_C3A_RUT_LAI_RL111_VAN_TAY_20261208/CONVERSATION_CONTEXT_V11314_20261208.md) | ✓ |
 | `V11313` | 2026-12-08 | CHAY TU NHIEN SANG Q3 Q11 RL110 | [REPORT_V11313.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11313_CHAY_TU_NHIEN_SANG_Q3_Q11_RL110_20261208/REPORT_V11313.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11313_CHAY_TU_NHIEN_SANG_Q3_Q11_RL110_20261208/CONVERSATION_CONTEXT_V11313_20261208.md) | ✓ |
 | `V11312` | 2026-12-07 | Q11 DOT1B VET BUNDLE DA CAI | [REPORT_V11312.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11312_Q11_DOT1B_VET_BUNDLE_DA_CAI_20261207/REPORT_V11312.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11312_Q11_DOT1B_VET_BUNDLE_DA_CAI_20261207/CONVERSATION_CONTEXT_V11312_20261207.md) | ✓ |

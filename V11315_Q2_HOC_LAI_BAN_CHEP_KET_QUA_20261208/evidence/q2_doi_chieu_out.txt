@@ -1,0 +1,14 @@
+# Q2 · đối chiếu bổ sung — nhánh G vs 2 số ĐÃ LƯU (MB rerun_post_mt) · ảnh chụp 2026-12-08T06:35:21 · tập so 37 ngày (2026-11-01 → 2026-12-07)
+
+[0] lần học lại MB thật sau T0 2026-10-31 (training_history, giờ VN theo §55): 18 dòng · ngày ['2026-11-01', '2026-11-08', '2026-11-15', '2026-11-22', '2026-11-29', '2026-12-06']
+[1] meta-learning : G = đã lưu (tập 2 số) 1/37 ngày · trước/tới lần học lại thật đầu tiên (2026-11-01): 0/1
+[1] xgboost       : G = đã lưu (tập 2 số) 0/37 ngày · trước/tới lần học lại thật đầu tiên (2026-11-01): 0/1
+[1] random-forest : G = đã lưu (tập 2 số) 2/37 ngày · trước/tới lần học lại thật đầu tiên (2026-11-01): 0/1
+⇒ G tái tạo phiếu production: 3/111 (ngày × cây) ⇒ CHUA_KIEM_DUOC — model production học lại theo lịch (không phải một lần ở T0) và mã đang chạy KHÔNG đặt hạt giống LightGBM / lấy mẫu âm (audit B/C mục 2) ⇒ khác biệt G ↔ đã lưu không quy được cho riêng cách học; kết luận (2) chỉ nói về G ↔ S.
+
+[2] cross_region_momentum học G             : n 12000 · trung bình 0.4967 · độ lệch 0.1926 · = 0: 19
+[2] cross_region_momentum học S             : n 12000 · trung bình 0.4975 · độ lệch 0.1927 · = 0: 18
+[2] cross_region_momentum lúc chạy (tập so) : n 1110 · trung bình 0.4685 · độ lệch 0.1794 · = 0: 0
+[3] thời gian máy dev: học G G 46.2 s · S 26.7 s · G2 25.6 s · dự đoán tập so G 41.3 s · S 38.5 s · G2 35.9 s · RAM đỉnh G 277.1 MB · S 276.7 MB · G2 276.6 MB
+
+Q2_DOI_CHIEU=CHUA_KIEM_DUOC

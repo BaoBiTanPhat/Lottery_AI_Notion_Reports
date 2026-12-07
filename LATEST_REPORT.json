@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-08 05:40:33",
- "tong_thu_muc": 589,
- "latest_version": "V11314",
+ "_sinh_luc_vn": "2026-12-08 06:49:05",
+ "tong_thu_muc": 590,
+ "latest_version": "V11315",
  "latest": {
-  "version": "V11314",
+  "version": "V11315",
   "ngay": "2026-12-08",
-  "chu_de": "Q12 C3A RUT LAI RL111 VAN TAY",
-  "thu_muc": "V11314_Q12_C3A_RUT_LAI_RL111_VAN_TAY_20261208",
+  "chu_de": "Q2 HOC LAI BAN CHEP KET QUA",
+  "thu_muc": "V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208",
   "bao_cao": [
-   "V11314_Q12_C3A_RUT_LAI_RL111_VAN_TAY_20261208/REPORT_V11314.md"
+   "V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208/REPORT_V11315.md"
   ],
   "ngu_canh": [
-   "V11314_Q12_C3A_RUT_LAI_RL111_VAN_TAY_20261208/CONVERSATION_CONTEXT_V11314_20261208.md"
+   "V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208/CONVERSATION_CONTEXT_V11315_20261208.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11315",
+   "ngay": "2026-12-08",
+   "chu_de": "Q2 HOC LAI BAN CHEP KET QUA",
+   "thu_muc": "V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208",
+   "bao_cao": [
+    "V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208/REPORT_V11315.md"
+   ],
+   "ngu_canh": [
+    "V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208/CONVERSATION_CONTEXT_V11315_20261208.md"
+   ]
+  },
   {
    "version": "V11314",
    "ngay": "2026-12-08",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11301_CAI_FU532_FU528_DONG_FU526_20261207/CONVERSATION_CONTEXT_V11301_20261207.md"
-   ]
-  },
-  {
-   "version": "V11300",
-   "ngay": "2026-12-06",
-   "chu_de": "TU SOAT FU532 SAN FU528 DE XUAT",
-   "thu_muc": "V11300_TU_SOAT_FU532_SAN_FU528_DE_XUAT_20261206",
-   "bao_cao": [
-    "V11300_TU_SOAT_FU532_SAN_FU528_DE_XUAT_20261206/REPORT_V11300.md"
-   ],
-   "ngu_canh": [
-    "V11300_TU_SOAT_FU532_SAN_FU528_DE_XUAT_20261206/CONVERSATION_CONTEXT_V11300_20261206.md"
    ]
   }
  ]

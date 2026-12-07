@@ -1,0 +1,12 @@
+# Q2 · TN-20261208-Q2-MB-MT-CUNG-NGAY — kết quả · ảnh chụp 2026-12-08T06:35:21 · T0 2026-10-31 · tập so 37 ngày (2026-11-01 → 2026-12-07)
+
+## học
+   G: 12000 mẫu (2026-01-01 → 2026-10-31) · sha csv b20f636a79481eb6 · AUC {'meta-learning': 0.5125, 'xgboost': 0.5252, 'random-forest': 0.5249} · 46.2 s · RAM đỉnh 277.1 MB
+   S: 12000 mẫu (2026-01-01 → 2026-10-31) · sha csv ef4af6ea01c53ff4 · AUC {'meta-learning': 0.5102, 'xgboost': 0.5145, 'random-forest': 0.5177} · 26.7 s · RAM đỉnh 276.7 MB
+   G2: 12000 mẫu (2026-01-01 → 2026-10-31) · sha csv b20f636a79481eb6 · AUC {'meta-learning': 0.5125, 'xgboost': 0.5252, 'random-forest': 0.5249} · 25.6 s · RAM đỉnh 276.6 MB
+
+## (0) tất định — G chạy lại lần 2: số ngày 2 số KHÁC lần 1: meta-learning 0/37, xgboost 0/37, random-forest 0/37
+## (1) lệch học/chạy — KS(G-học, chạy) 0.0715 · KS(S-học, chạy) 0.0738 · hiệu -0.0023 (ngưỡng ≥ 0,05 ⇒ xác nhận lệch) ⇒ KHÔNG XÁC NHẬN
+## (2) phiếu MB đổi G ↔ S (tập 2 số khác): meta-learning 33/37 (89%), xgboost 30/37 (81%), random-forest 22/37 (59%) (ngưỡng ≥ 20% ở ít nhất một cây) ⇒ CÓ TÁC ĐỘNG LÊN PHIẾU
+
+Không chấm trúng/trượt (QD-085 G1). Không ghi production, không cutover.

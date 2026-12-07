@@ -1,0 +1,10 @@
+# Q2 · ca kiểm chuẩn — model ĐANG PHỤC VỤ (tải về) phát lại MB 2026-12-06 rerun_post_mt · ảnh chụp 2026-12-07T07:35:54 (5.0 giờ)
+   model: meta_learner_MB.pkl 73594a9ad730fe0c, xgboost_MB.joblib 5a886368f359ce99, xgboost_MB_scaler.joblib 9ebcb1640d783de4, random-forest_MB.joblib 472d65556b3d19b8, random-forest_MB_scaler.joblib 9ebcb1640d783de4
+   DB chép đã cắt: [('predictions', 25), ('final_bundles', 1), ('runtime_reliability_daily', 1), ('v10861_choi_display_output', 3), ('v10979_early_block', 1), ('money_board_verdict_lock', 3), ('lottery_results MB 2026-12-06', 1)]
+
+   meta-learning   phát lại ['33', '37'] · đã lưu ['33', '37'] · KHỚP
+   xgboost         phát lại ['33', '74'] · đã lưu ['33', '74'] · KHỚP
+   random-forest   phát lại ['33', '74'] · đã lưu ['33', '74'] · KHỚP
+
+   8.0 giây
+Q2_KIEM_CHUAN=DAT

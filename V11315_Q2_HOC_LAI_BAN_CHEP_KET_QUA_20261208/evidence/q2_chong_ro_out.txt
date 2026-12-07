@@ -1,0 +1,8 @@
+# Q2 · phép máy CHỐNG RÒ (sổ đăng ký `chong_ro`) · ảnh chụp 2026-12-08T06:35:21 (0.2 giờ) · 22 ngày mẫu 2026-01-05 → 2026-10-31 (≤ T0 2026-10-31) · hàm dựng đặc trưng lúc học (meta_data_collector.dung_ung_vien_dac_trung, MB, độ sâu 30, 30 ứng viên)
+
+   G    : ngày A ≠ B: 0/22 [] · số mẫu/ngày [30] · 11 s
+   S    : ngày A ≠ B: 0/22 [] · số mẫu/ngày [30] · 11 s
+   S_GIA: ngày A ≠ B: 22/22 ['2026-01-05', '2026-01-20', '2026-02-03', '2026-02-18', '2026-03-04', '2026-03-19'] · số mẫu/ngày [30] · 12 s
+
+Đọc: G · S A = B mọi ngày ⇒ đặc trưng lúc học chỉ dùng dữ liệu trong mốc (MB < d; MN/MT < d ở G, ≤ d ở S); không mẫu nào > T0 (DB cắt ở T0). S_GIA phải khác ở ít nhất một ngày (thử chặn).
+Q2_CHONG_RO=DAT
