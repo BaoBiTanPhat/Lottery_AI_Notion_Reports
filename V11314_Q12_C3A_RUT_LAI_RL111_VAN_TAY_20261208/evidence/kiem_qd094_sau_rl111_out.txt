@@ -1,0 +1,12 @@
+✓ K1  không đặt biến ⇒ lane 'all' (mong 'all')
+✓ K2  có mặt {'SYSTEM_PROMPT_THUAN': True, 'REASONING_RULEBOOK_THUAN': True, 'SYSTEM_PROMPT': True, 'REASONING_RULEBOOK': True, 'PROMPT_VERSIONS_CU': True, '_goi_ngu_canh_thuan': True, '_khoi_dieu_kien_thuan': True, 'be_mat_menh_lenh_tinh': True} · bề mặt đang phục vụ = bản thuần: True · phiên bản {'system_prompt': 'SP-5.0', 'reasoning_rulebook': 'RR-18.0', 'context_pack': 'CTX-20.0', 'prompt_bundle': 'PB-22.0'}
+✓ K3  cổng V2 trên bề mặt thuần {'dat': True, 'o_nhiem': 0, 'producer': []} · nhãn đã bỏ còn [] · gói mang dấu đầu True
+✓ K4  dòng mã chọn bản theo regime / vân tay system + thân / phiên bản trace: thiếu không
+QD094_DAT
+---- --thu-chan
+[0] bản thật ⇒ ĐẠT
+[cấy 1 mặc định về «off»] ⇒ TRƯỢT — chặn được · ✗ K1  không đặt biến ⇒ lane 'off' (mong 'all') | ✗ K2  có mặt {'SYSTEM_PROMPT_THUAN': True, 'REASONING_RULEBOOK_THUAN': True, 'SYSTEM_PROMPT': True, 'REASONING_RULEBOOK': True, 'PROMPT_VERSIONS_CU': True, '_goi_ngu_canh_
+[cấy 2 nhãn ô nhiễm vào SYSTEM_PROMPT_THUAN] ⇒ TRƯỢT — chặn được · ✗ K3  cổng V2 trên bề mặt thuần {'dat': False, 'o_nhiem': 1, 'producer': ['P32_PHASE14A_MODEL_RANKING']} · nhãn đã bỏ còn ['HIỆU SUẤT THEO MODEL'] · gói mang dấu đầu True
+[cấy 3 bộ luật không theo regime] ⇒ TRƯỢT — chặn được · ✗ K4  dòng mã chọn bản theo regime / vân tay system + thân / phiên bản trace: thiếu ['prompt += "\\n\\n" + (REASONING_RULEBOOK_THUAN if _ctx_only_lane else REASONING_RULEBOOK)']
+[cấy 4 bật lại MB RULE STACK ở bản cũ] ⇒ TRƯỢT — chặn được · ✗ K4  dòng mã chọn bản theo regime / vân tay system + thân / phiên bản trace: thiếu ['\n_GO_MB_RULE_STACK_14B = True\n']
+THU_CHAN_QD094=DAT

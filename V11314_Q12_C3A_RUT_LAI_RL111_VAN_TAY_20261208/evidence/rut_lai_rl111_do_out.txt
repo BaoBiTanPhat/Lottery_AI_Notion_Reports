@@ -1,0 +1,36 @@
+# Q12 C3 (a) · RL-111 — phép đo (chỉ đọc) · gpt_analyzer.py sha (bỏ CR) cd6cd51e9d393f52
+[a] công thức băm trace (system + «<<<USER>>>» + thân): 2 dòng [6089, 6150]
+[b] _invoke_model_api: 5 lời gọi _call_* · 5 đưa NGUYÊN system_prompt + user_prompt_text
+[c] _call_anthropic (dòng 3390): 3 chỗ nối chuỗi hằng vào tham số
+      dòng 3443 · nối vào system: «QUAN TRỌNG: Trả về ĐÚNG JSON format theo yêu cầu. KHÔNG trả về text thuần, chỉ JSON.»
+      dòng 3417 · nối vào system: «QUAN TRỌNG: Trả về ĐÚNG JSON format theo yêu cầu. KHÔNG trả về text thuần, chỉ JSON.»
+      dòng 3432 · nối vào system: «QUAN TRỌNG: Trả về ĐÚNG JSON format theo yêu cầu. KHÔNG trả về text thuần, chỉ JSON.»
+[c] _call_gemini (dòng 3518): 1 chỗ nối chuỗi hằng vào tham số
+      dòng 3549 · nối vào system: «QUAN TRỌNG: Trả về ĐÚNG JSON format theo yêu cầu. KHÔNG trả về text thuần, chỉ JSON.»
+[c] _call_openrouter (dòng 3950): 1 chỗ nối chuỗi hằng vào tham số
+      dòng 4025 · nối vào user: «QUAN TRỌNG: Trả về JSON theo đúng format đã quy định. CHỈ trả về JSON.»
+[d] dump 2026-12-05 MB_claude-opus-4-6: băm lại c93d36a5972906c7 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-05 MB_gemini-2.5-flash: băm lại c93d36a5972906c7 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-05 MB_gpt-oss-120b: băm lại c93d36a5972906c7 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-05 MN_claude-opus-4-6: băm lại 1a47e9f908a27845 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-05 MN_gemini-2.5-flash: băm lại 1a47e9f908a27845 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-05 MN_gpt-oss-120b: băm lại 1a47e9f908a27845 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-05 MT_claude-opus-4-6: băm lại 70b30bef7b788ef2 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-05 MT_gemini-2.5-flash: băm lại 70b30bef7b788ef2 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-05 MT_gpt-oss-120b: băm lại 70b30bef7b788ef2 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-06 MB_claude-opus-4-6: băm lại 11307ab1bd908a25 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-06 MB_gemini-2.5-flash: băm lại 11307ab1bd908a25 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-06 MB_gpt-oss-120b: băm lại 11307ab1bd908a25 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-06 MN_claude-opus-4-6: băm lại 55c24fef120a5d96 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-06 MN_gemini-2.5-flash: băm lại 55c24fef120a5d96 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-06 MN_gpt-oss-120b: băm lại 55c24fef120a5d96 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-06 MT_claude-opus-4-6: băm lại 3ac8c8689b760051 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-06 MT_gemini-2.5-flash: băm lại 3ac8c8689b760051 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-06 MT_gpt-oss-120b: băm lại 3ac8c8689b760051 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-07 MN_claude-opus-4-6: băm lại f025d0854f0052b3 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-07 MN_gemini-2.5-flash: băm lại f025d0854f0052b3 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[d] dump 2026-12-07 MN_gpt-oss-120b: băm lại f025d0854f0052b3 · có trong ket_qua.json · câu đuôi trong chuỗi đã băm: 0
+[e] 5 dấu ô nhiễm trong câu đuôi: 0 ⇒ «contam_hits = 0» vẫn đúng cho payload gửi đi
+
+ĐIỀU ĐÚNG: băm trace phủ system + thân prompt (gồm gói ngữ cảnh + bộ luật nối sau — đúng phần FU-519 sửa) nhưng KHÔNG phủ câu đuôi «chỉ JSON» do tầng gọi hãng nối thêm (Anthropic · Gemini nối vào system; OpenRouter nối vào user) và không phủ tham số gọi hãng ⇒ «vân tay phủ trọn payload» nói quá; «0 dấu ô nhiễm» vẫn đúng cho payload gửi đi (câu đuôi không mang dấu nào).
+RL111_DO=DAT · 21 dump đối chiếu

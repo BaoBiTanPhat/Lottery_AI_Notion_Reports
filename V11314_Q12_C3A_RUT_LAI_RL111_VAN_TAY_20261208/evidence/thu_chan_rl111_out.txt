@@ -1,0 +1,19 @@
+RL-111 — thử chặn (RM-15) cổng _v11085 · sổ 111 mục
+  [phải chặn] BẮT (1) — Sau FU-519 vân tay phủ trọn payload gửi đi, nên băm trace chứng minh từng byte.
+  [phải chặn] BẮT (1) — Trace production: contam_hits = 0, vân tay nay phủ trọn payload.
+  [phải chặn] BẮT (1) — | vân tay prompt | băm TRỌN payload gửi đi |
+  [phải sạch] SẠCH (0) — Chú thích cũ «vân tay phủ trọn payload gửi đi» nói quá.
+  [phải sạch] SẠCH (0) — RÚT LẠI — RL-111: vân tay phủ trọn payload là sai; băm không phủ câu đuôi theo hãng.
+  [phải sạch] SẠCH (0) — Băm trace phủ system + thân prompt, không phủ câu đuôi «chỉ JSON» của tầng gọi hãng.
+  [REPORT_V11266 công khai] bản HEAD chưa chèn: THA (0) — dòng mang từ khoá rút lại trong ±6 dòng: [57] (điểm mù cổng) · HEAD bỏ các dòng đó: BẮT (1) · bản đã chèn: SẠCH (0)
+  [kho công khai] SẠCH (0) — V11266_PROMPT_THUAN_NGU_CANH_FU519_QD094_20261203/REPORT_V11266.md
+  [kho công khai] SẠCH (0) — V11294_FU525_MA_TRAN_A10_20261206/REPORT_V11294.md
+  [kho công khai] SẠCH (0) — V11294_FU525_MA_TRAN_A10_20261206/evidence/MA_TRAN_A10.md
+  [kho công khai] SẠCH (0) — V11296_RA_PHAN_TICH_3_HO_SO_Q3_Q12_20261206/evidence/Q12_TUNG_THAY_DOI.md
+  [kho công khai] SẠCH (0) — V11297_RA_PHAN_TICH_4_CHUAN_BI_CAI_CHOI_20261206/evidence/Q12_TUNG_THAY_DOI.md
+  [kho công khai] SẠCH (0) — V11306_Q3_Q10_Q11_Q12_Q2_BC_CHI_THI_0712_20261207/REPORT_V11306.md
+  [kho công khai] SẠCH (0) — V11307_Q12_DOI_CHIEU_PHAN_BIEN_20261207/evidence/PHAN_BIEN_DOC_LAP_BAN3.md
+  [kho công khai] SẠCH (0) — V11310_Q12_BAN4_PHIEU_QUYET_TUNG_MA_20261207/evidence/Q12_BAN4.md
+  [kho công khai] SẠCH (0) — V11312_Q11_DOT1B_VET_BUNDLE_DA_CAI_20261207/REPORT_V11312.md
+  [kho công khai] SẠCH (0) — V11313_CHAY_TU_NHIEN_SANG_Q3_Q11_RL110_20261208/REPORT_V11313.md
+THU_CHAN_RL111=DAT · bắt 3/3 · sạch 3/3 · V11266 HEAD bị chặn 0 (bỏ dòng từ khoá: 1) · kho công khai sạch 10/10

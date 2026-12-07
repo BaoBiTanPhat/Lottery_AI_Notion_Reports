@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-08 05:23:44 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-08 05:40:33 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -13,8 +13,8 @@
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD mọi khoá đổi được đường official + ô Fix  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-531` | `QD1312-6` | Q12 bản 4 — C3 (a) phần tài liệu ĐÃ LÀM (RL-111); chú thích mã cài tối | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-530` | `SC1312-7` | Q3 K1b — ĐÃ CHẠY TỰ NHIÊN MN | **13/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-531` | `QD1312-6` | Q12 bản 4 — C7 ĐÃ LÀM (rút lại RL-110 «ma trận 21 ô — PARTIAL»); A/D c | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-524` | `QD1312-4` | Q7 tối 07/12: lượt MT | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-529` | `QD1312-5` | Q10 «hai lựa chọn» — ảnh 4 lựa chọn bằng ví dụ thật + chi phí nếu chơi | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-527` | `TK1312` | F05 hướng dẫn vận hành một trang (thiết kế FINAL, ưu tiên P0) — chưa l | **13/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -30,6 +30,7 @@
 | `FU-324` | `KS1312` | MỞ LẠI — dọn lối ghi không đóng tay, THIẾT KẾ ĐÚNG — GIỮ — agent làm ( | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-327` | `KS1312-1` | Cổng chặn kết luận khi nguồn 0 dòng — ĐÃ DỰNG — GIỮ — agent làm (rà mụ | **13/12** | `READY_NOT_DEPLOYED` |
 | `FU-534` | `KS1412-1` | Phép 10 `_v10800` in giờ ghi khoá tuần THẬT — chờ lượt cron thứ Hai 14 | **14/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-537` | `KS1512` | Cổng rút lại `_v11085` tha câu gốc khi cụm «không phải» (kể cả trong n | **15/12** | `OWNER_DECISION_NEEDED` |
 | `FU-285` | `DO0709` | Bản đóng băng vs bản học lại ML — GIỮ MỞ BLOCKED (đối chiếu FU-459, V1 | **15/12** | `BLOCKED` |
 | `FU-154` | `TDLX-154` | V88 6 tab mới (Phase Checkpoints trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` | **15/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-155` | `TDLX-155` | V89 6 tab (Phase Findings trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` (agent | **15/12** | `MEASURED_ROOT_CAUSE` |
@@ -52,7 +53,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11313` — CHAY TU NHIEN SANG Q3 Q11 RL110 (2026-12-08)
+**Báo cáo mới nhất:** `V11314` — Q12 C3A RUT LAI RL111 VAN TAY (2026-12-08)
 
 ---
 

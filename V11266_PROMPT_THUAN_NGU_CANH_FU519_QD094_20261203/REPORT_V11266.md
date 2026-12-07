@@ -63,6 +63,8 @@ Máy chủ có **0 dòng `predictions`** tạo từ 18:40 tới sau lúc khởi 
 | vân tay prompt trong trace | chỉ băm system + thân (thiếu gói + bộ luật) | băm TRỌN payload gửi đi; trace khai đúng phiên bản bản đã gửi |
 | `/api/system-prompt-raw` · bảng áp lực prompt (main.py) | luôn trả / trừ bản cũ | theo regime đang phục vụ / của từng lượt |
 
+> ⚠ **RÚT LẠI — RL-111 (08/12/2026 · Q12 C3 (a) · FU-531 · REPORT_V11266 bảng mục 5):** «vân tay phủ trọn payload gửi đi» **nói quá**. Đúng (mã `gpt_analyzer.py` = máy chủ): băm trace `runtime_prompt_sha256` = sha256(system + «<<<USER>>>» + thân prompt) — phủ gói ngữ cảnh + bộ luật nối sau (đúng phần FU-519 sửa) nhưng **không phủ câu đuôi «chỉ JSON» do tầng gọi hãng nối thêm** (Anthropic · Gemini nối vào system: «QUAN TRỌNG: Trả về ĐÚNG JSON format theo yêu cầu. KHÔNG trả về text thuần, chỉ JSON.»; OpenRouter nối vào user: «QUAN TRỌNG: Trả về JSON theo đúng format đã quy định. CHỈ trả về JSON.») và **không phủ tham số gọi hãng**. Dump payload đã khớp băm trace: câu đuôi 0 lần trong chuỗi đã băm. «0 dấu ô nhiễm» vẫn đúng cho payload gửi đi (câu đuôi không mang dấu nào) ⇒ quyết định cài QD-094 / đóng FU-519 **giữ**. Đo lại: `docs/phien_20261206/fu525/rut_lai_rl111.py`. Chi tiết: sổ rút lại (kho riêng) RL-111.
+
 PHIÊN BẢN: V11266 · cài 19:18 03/12. KIỂM: `docs/phien_20261203/ghi_so/kiem_qd094.py` ⇒ QD094_DAT (+ thử chặn 4/4) · cổng V2 9/9 trên dump sau cài ·
 cỡ prompt sau cài (system + user): {'MN/claude-opus-4-6': 14716, 'MN/gemini-2.5-flash': 14716, 'MN/gpt-oss-120b': 14716, 'MT/claude-opus-4-6': 15223, 'MT/gemini-2.5-flash': 15223, 'MT/gpt-oss-120b': 15223, 'MB/claude-opus-4-6': 15345, 'MB/gemini-2.5-flash': 15345, 'MB/gpt-oss-120b': 15345}.
 
