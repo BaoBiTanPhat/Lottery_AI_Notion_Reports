@@ -1,0 +1,10 @@
+--- gpt_analyzer.py (đang phục vụ)
++++ gpt_analyzer.py (Q11 đợt 1b)
+@@ -3520,4 +3520,5 @@
+     
+-    Key: thinking_budget=0 disables thinking mode for Gemini 2.5 Flash,
+-    which otherwise consumes output tokens and causes JSON truncation.
++    Q12-C6 (QD-099): cấu hình gọi bên dưới KHÔNG đặt thinking_budget (chú thích «thinking enabled» phía dưới khớp mã);
++    max_output_tokens=65536 chừa chỗ cho phần suy nghĩ + JSON. Câu cũ «thinking_budget=0 disables thinking mode» không khớp mã —
++    đặt thật thinking_budget=0 là ĐỔI hành vi AI ⇒ trình riêng (Q12 C6 (b)).
+     """

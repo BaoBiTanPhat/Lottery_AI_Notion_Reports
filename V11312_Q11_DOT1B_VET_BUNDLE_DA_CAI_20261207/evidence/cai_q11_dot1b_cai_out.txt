@@ -1,0 +1,12 @@
+# Q11 đợt 1b — cài main.py + gpt_analyzer.py (chỉ vết bundle / chú thích) — chế độ cai · 07/12/2026 21:50:11
+  máy chủ: sha {'main.py': '849ae5250dea308a', 'gpt_analyzer.py': 'f2ed698daee89e21'} · PID 2982610 · active · health 200 · khách /choi 401 · bảng vốn 401
+  main.py: máy chủ 849ae5250dea308a · kho 849ae5250dea308a · bản sửa 245d0219cacf240e
+  gpt_analyzer.py: máy chủ f2ed698daee89e21 · kho f2ed698daee89e21 · bản sửa cd6cd51e9d393f52
+  khung giờ bây giờ: được cài
+  đã thay main.py 21:50:22 · giữ bản cũ trên máy chủ
+  đã thay gpt_analyzer.py 21:50:22 · giữ bản cũ trên máy chủ
+  khởi động lại lúc 2026-12-07 21:50:22
+  sau · sha {'main.py': '245d0219cacf240e', 'gpt_analyzer.py': 'cd6cd51e9d393f52'} · PID 2982610 → 2990981 · Added job 19 · Traceback 0 · health 200 · khách /choi 401 · bảng vốn 401 · dòng mới ngày 2026-12-07: predictions 0 · final_bundles 0
+  4 bảng khoá: nội dung dòng cũ GIỮ NGUYÊN (predictions 71b6d24c3922fc20, final_bundles d332769e5a7fd4f2, lottery_results 7e552fa7e507693e · model_daily_eval f85243c3b90f0749)
+  kho: web/backend/main.py + gpt_analyzer.py ← bản sửa (kho = máy chủ; commit cùng báo cáo)
+CAI_Q11_DOT1B=DAT · ĐÃ CÀI (DEPLOYED) — chạy tự nhiên: bundle đầu tiên sau cài ⇒ kiem_tu_nhien_q11_dot1b.py · gỡ về: python docs/phien_20261206/q10_q11/q11_dot1/cai_q11_dot1b.py --go-ve

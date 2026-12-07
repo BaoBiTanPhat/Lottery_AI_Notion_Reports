@@ -1,0 +1,6 @@
+# Q11 đợt 1b — cài main.py + gpt_analyzer.py (chỉ vết bundle / chú thích) — chế độ kiem_truoc · 07/12/2026 21:49:48
+  máy chủ: sha {'main.py': '849ae5250dea308a', 'gpt_analyzer.py': 'f2ed698daee89e21'} · PID 2982610 · active · health 200 · khách /choi 401 · bảng vốn 401
+  main.py: máy chủ 849ae5250dea308a · kho 849ae5250dea308a · bản sửa 245d0219cacf240e
+  gpt_analyzer.py: máy chủ f2ed698daee89e21 · kho f2ed698daee89e21 · bản sửa cd6cd51e9d393f52
+  khung giờ bây giờ: được cài
+KIEM_TRUOC_Q11_DOT1B=DAT (giờ xét lúc --cai)

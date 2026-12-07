@@ -1,0 +1,12 @@
+Q11 đợt 1b — kiểm chạy tự nhiên ngày 2026-12-07 · bundle tạo từ 2026-12-07 00:00:00 · đo lúc 2026-12-07 21:49:56 (giờ VN) · CHỈ ĐỌC
+[0] mã đang phục vụ: {'main.py': '849ae5250dea308a', 'gpt_analyzer.py': 'f2ed698daee89e21'} · PID 2982610
+[1] nhật ký: «Traceback» 0 · «[FINAL-BUNDLE] Found» 6 · «V10640-OVERRIDE]» 0 · «Error» 0
+[2] bundle 1388 MN 2026-12-07 05:15:44 (ACTIVE): BT 10 · hạng 1 10 · hệ số làn None · nguồn giải «AGGREGATED_8_PRIZES_FROM_5_MODELS» — ✗ thiếu so_phieu_theo_he_so_lan
+[2] bundle 1390 MT 2026-12-07 16:42:23 (ACTIVE): BT 76 · hạng 1 76 · hệ số làn None · nguồn giải «AGGREGATED_8_PRIZES_FROM_5_MODELS» — ✗ thiếu so_phieu_theo_he_so_lan
+[2] bundle 1392 MB 2026-12-07 17:30:50 (ACTIVE): BT 68 · hạng 1 68 · hệ số làn None · nguồn giải «AGGREGATED_8_PRIZES_FROM_5_MODELS» — ✗ thiếu so_phieu_theo_he_so_lan
+
+  ✗ máy chủ không phải bản sửa đợt 1b: {'main.py': '849ae5250dea308a', 'gpt_analyzer.py': 'f2ed698daee89e21'}
+  ✗ bundle 1388: thiếu so_phieu_theo_he_so_lan
+  ✗ bundle 1390: thiếu so_phieu_theo_he_so_lan
+  ✗ bundle 1392: thiếu so_phieu_theo_he_so_lan
+KIEM_TU_NHIEN_Q11_DOT1B=TRUOT · ngày 2026-12-07 · 3 bundle

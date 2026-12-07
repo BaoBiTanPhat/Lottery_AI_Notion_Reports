@@ -1,0 +1,6 @@
+# Q11 nhóm A — đợt 1b: dựng bản sửa · phép tĩnh «bỏ docstring + print ⇒ logic giống hệt» cho chỗ «chu_thich» · chỗ «logic» chờ phép chạy thu_dot1b.py
+
+   main.py: 849ae5250dea308a → 245d0219cacf240e · 11 chỗ · mục «logic» ['5a', '5b', '5c']: cần phép chạy thu_dot1b.py
+   gpt_analyzer.py: f2ed698daee89e21 → cd6cd51e9d393f52 · 1 chỗ · chú thích ['C6a']: logic (bỏ docstring + print) GIỐNG HỆT
+
+DUNG_Q11_DOT1B=DAT

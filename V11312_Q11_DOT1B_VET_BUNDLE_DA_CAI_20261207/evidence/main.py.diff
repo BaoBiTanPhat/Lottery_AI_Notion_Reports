@@ -1,0 +1,76 @@
+--- main.py (đang phục vụ)
++++ main.py (Q11 đợt 1b)
+@@ -10035,2 +10035,3 @@
+     lane_vote_counter = {}  # {number: {run_source: count}}
++    _dem_he_so_lan = {}  # Q11-5 (QD-099): số phiếu THẬT được áp từng hệ số làn (chỉ vết)
+     model_count = 0
+@@ -10163,2 +10164,3 @@
+             lane_weight = 0.95
++        _dem_he_so_lan[lane_weight] = _dem_he_so_lan.get(lane_weight, 0) + 1  # Q11-5 (QD-099): chỉ đếm cho vết
+         
+@@ -10409,2 +10411,3 @@
+ 
++    _bt_ghi_de = None  # Q11-5 (QD-099 · FU-429): căn cứ ghi đè bạch thủ — chỉ để vết tả ĐÚNG bạch thủ thật (không đổi thẻ nào)
+     # ---- V10640 owner-approved (A) per-slice BT override (reversible; MN only) ----
+@@ -10420,2 +10423,3 @@
+                 top_score = number_scores.get(_ovr_bt, top_score)
++                _bt_ghi_de = f"V10640 {_ovr_basis}"  # Q11-5 (QD-099 · FU-429)
+         except Exception as _ovr_e:
+@@ -10441,2 +10445,3 @@
+                 lo2 = _mb_lo2
++                _bt_ghi_de = f"V10767 {_mb_basis}"  # Q11-5 (QD-099 · FU-429)
+         except Exception as _mb_e:
+@@ -10461,2 +10466,3 @@
+                 lo2 = _pl_lo2
++                _bt_ghi_de = f"V10789-K11a {_pl_basis}"  # Q11-5 (QD-099 · FU-429)
+         except Exception as _pl_e:
+@@ -10481,2 +10487,3 @@
+                 lo2 = _mt_lo2
++                _bt_ghi_de = f"V10790-K15 {_mt_basis}"  # Q11-5 (QD-099 · FU-429)
+         except Exception as _mt_e:
+@@ -10540,4 +10547,13 @@
+     top2_row = ranked[1] if len(ranked) > 1 else ("--", 0.0)
++    _xep_bo = ranked[1:4]
++    _hang_bt = None
++    # Q11-5 (QD-099 · FU-429): ngày GHI ĐÈ, bạch thủ ≠ hạng 1 theo điểm ⇒ vết tả bạch thủ THẬT; ngày thường nhánh này không chạy (vết giữ nguyên)
++    if ranked and bach_thu not in ('--', None) and str(bach_thu) != str(ranked[0][0]):
++        _hang_bt = next((i for i, (n, _s) in enumerate(ranked) if str(n) == str(bach_thu)), None)
++        top1_row = ranked[_hang_bt] if _hang_bt is not None else (bach_thu, number_scores.get(bach_thu, 0.0))
++        _con_lai = [(n, s) for n, s in ranked if str(n) != str(bach_thu)]
++        top2_row = _con_lai[0] if _con_lai else ("--", 0.0)
++        _xep_bo = _con_lai[:3]
+     dropped_candidates = []
+-    for cand, sc in ranked[1:4]:
++    for cand, sc in _xep_bo:
+         dropped_candidates.append({
+@@ -10554,2 +10570,5 @@
+     )
++    if _hang_bt is not None or (ranked and str(top1_row[0]) != str(ranked[0][0])):  # Q11-5 (QD-099 · FU-429)
++        top1_reason += (f" · GHI ĐÈ: hạng 1 theo điểm là {ranked[0][0]} (score={ranked[0][1]:.4f}); bạch thủ ở hạng "
++                        f"{(_hang_bt + 1) if _hang_bt is not None else 'ngoài bảng'} — {_bt_ghi_de or 'không rõ căn cứ'}")
+     top2_reason = (
+@@ -10570,7 +10589,14 @@
+         _cur_sp = _conn_sp.cursor()
+-        _cur_sp.execute("""
+-            SELECT reasoning_json
+-            FROM predictions
+-            WHERE date = ? AND target_region = ? AND reasoning_json IS NOT NULL
+-        """, (date_str, region))
++        # Q11-5 (QD-099): chỉ gộp nguồn giải từ CÁC DÒNG bundle đã dùng (raw_predictions — official + đủ điều kiện ra số), không gộp mọi dòng
++        # có reasoning_json của miền-ngày (shadow / ngoài đội). Không có id ⇒ giữ câu cũ.
++        _id_doi = sorted({int(p['id']) for p in raw_predictions if str(p.get('id') or '').isdigit()})
++        if _id_doi:
++            _cur_sp.execute("SELECT reasoning_json FROM predictions WHERE date = ? AND target_region = ? AND reasoning_json IS NOT NULL "
++                            f"AND id IN ({','.join('?' * len(_id_doi))})", (date_str, region, *_id_doi))
++        else:
++            _cur_sp.execute("""
++                SELECT reasoning_json
++                FROM predictions
++                WHERE date = ? AND target_region = ? AND reasoning_json IS NOT NULL
++            """, (date_str, region))
+         _prize_counter = {}
+@@ -10701,2 +10727,4 @@
+             'mb_all_sources': 1.0,  # V17.6.27: MB equalized, owner-approved
++            # Q11-5 (QD-099): nhãn ×1,15 GIỮ (nhánh mã còn), kèm số phiếu THẬT được áp từng hệ số trong bundle này
++            'so_phieu_theo_he_so_lan': {str(k): v for k, v in sorted(_dem_he_so_lan.items())},
+         },

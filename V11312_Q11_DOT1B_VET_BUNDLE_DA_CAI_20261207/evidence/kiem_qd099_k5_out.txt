@@ -1,0 +1,17 @@
+QD-099 kiem_code K5 (Q11 đợt 1b · FU-535 mục 5 + Q12 C6 (a)) — web/backend/_v20261207_kiem_qd099.py
+
+[1] mã mới (kho = máy chủ sau cài 21:50:22): KIEM_QD099=DAT
+[2] thử chặn (bỏ từng dấu hiệu / cấy lại dòng cũ): THU_CHAN_QD099=DAT · bắt 41/41 · bản thật ĐẠT
+[3] mã trước cài đợt 1b (git HEAD: main.py 849ae5250dea308a · gpt_analyzer.py f2ed698daee89e21) — K5: TRUOT · 10 dấu hiệu:
+      gpt_analyzer.py thiếu dấu hiệu Q12-C6a: Q12-C6 (QD-099): cấu hình gọi bên dưới KHÔNG đặt thinking_budget (chú 
+      main.py thiếu dấu hiệu Q11-5a: _bt_ghi_de = None  # Q11-5 (QD-099 · FU-429): căn cứ ghi đè bạch thủ
+      main.py thiếu dấu hiệu Q11-5a: if ranked and bach_thu not in ('--', None) and str(bach_thu) != str(ra
+      main.py thiếu dấu hiệu Q11-5a: for cand, sc in _xep_bo:
+      main.py thiếu dấu hiệu Q11-5a: top1_reason += (f" · GHI ĐÈ: hạng 1 theo điểm là {ranked[0][0]} (score
+      main.py thiếu dấu hiệu Q11-5b: _id_doi = sorted({int(p['id']) for p in raw_predictions if str(p.get('
+      main.py thiếu dấu hiệu Q11-5c: _dem_he_so_lan[lane_weight] = _dem_he_so_lan.get(lane_weight, 0) + 1  
+      main.py thiếu dấu hiệu Q11-5c: 'so_phieu_theo_he_so_lan': {str(k): v for k, v in sorted(_dem_he_so_la
+      gpt_analyzer.py còn dòng cũ (Q12-C6a): Key: thinking_budget=0 disables thinking mode for Gemini 2.5 Flash,
+      main.py còn dòng cũ (Q11-5a): for cand, sc in ranked[1:4]:
+
+KIEM_QD099_K5=DAT · mã mới ĐẠT · thử chặn DAT · mã cũ trượt 10 dấu hiệu
