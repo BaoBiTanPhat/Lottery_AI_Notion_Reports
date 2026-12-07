@@ -1,0 +1,13 @@
+RL-110 — thử chặn (RM-15) cổng _v11085 · sổ 110 mục
+  [phải chặn] BẮT (1) — Mệnh lệnh E: REGION_WEEKDAY_WINDOW_MATRIX 21 o — PARTIAL, còn thiếu 7W/8W.
+  [phải chặn] BẮT (1) — Tiến độ: REGION_WEEKDAY_WINDOW_MATRIX 21 ô — PARTIAL (đã dựng một phần).
+  [phải chặn] BẮT (1) — Hiện ma trận 21 ô — PARTIAL, làm tiếp ở bản sau.
+  [phải sạch] SẠCH (0) — V11166 từng ghi «REGION_WEEKDAY_WINDOW_MATRIX 21 o — PARTIAL» cho mệnh lệnh E.
+  [phải sạch] SẠCH (0) — RÚT LẠI — RL-110: REGION_WEEKDAY_WINDOW_MATRIX 21 ô — PARTIAL là sai; đúng là CHƯA DỰNG (0/21 ô).
+  [phải sạch] SẠCH (0) — Ma trận 21 ô miền × thứ chưa dựng — 0/21 ô có cửa sổ đã kiểm.
+  [kho công khai] SẠCH (0) — V11294_FU525_MA_TRAN_A10_20261206/REPORT_V11294.md
+  [kho công khai] SẠCH (0) — V11294_FU525_MA_TRAN_A10_20261206/evidence/MA_TRAN_A10.md
+  [kho công khai] SẠCH (0) — V11297_RA_PHAN_TICH_4_CHUAN_BI_CAI_CHOI_20261206/evidence/PHAN_BIEN_DOC_LAP.md
+  [kho công khai] SẠCH (0) — V11297_RA_PHAN_TICH_4_CHUAN_BI_CAI_CHOI_20261206/evidence/Q12_TUNG_THAY_DOI.md
+  [kho công khai] SẠCH (0) — V11310_Q12_BAN4_PHIEU_QUYET_TUNG_MA_20261207/evidence/Q12_BAN4.md
+THU_CHAN_RL110=DAT · bắt 3/3 · sạch 3/3 · kho công khai sạch 5/5

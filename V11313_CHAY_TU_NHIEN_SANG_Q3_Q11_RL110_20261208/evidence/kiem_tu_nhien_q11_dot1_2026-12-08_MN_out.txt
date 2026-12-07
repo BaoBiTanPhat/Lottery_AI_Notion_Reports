@@ -1,0 +1,8 @@
+Q11 đợt 1a — kiểm chạy tự nhiên ngày 2026-12-08 · miền ['MN'] · nhật ký từ 2026-12-08 00:00:00 · đo lúc 2026-12-08 05:19:21 (giờ VN) · CHỈ ĐỌC
+[0] mã đang phục vụ: {'gpt_analyzer.py': 'cd6cd51e9d393f52', 'combo_super.py': '6d609660a47ac218'} · PID 2990981
+[1] nhật ký: «CONTEXT_ONLY_V2] lane=official» 3 · «CONTEXT_ONLY_V2] lane=shadow» 0 · «[OFFICIAL] Injected» 3 · «[SHADOW-GATE ON] Injected» 0 · «AI_wt_bang=» 1 · «PHASE 3d AI weight THẬT» 1 · «[MB-HARD] Capped» 0 · «Traceback» 0 · «[TRACE] Error» 0 · «Repaired truncated JSON» 0 · «Lenient-repaired JSON» 0
+[2] MN — phiếu AI: 3 dòng · claude-opus-4-6(auto_daily) strength 4.1 · AT 5.5 · gemini-2.5-flash(auto_daily) strength 6.3 · AT 6.5 · gpt-oss-120b(auto_daily) strength 5.2 · AT 4.0
+[3] MN — combo SKIP (auto_daily): ghi chú mục 14 không · ngưỡng > nguồn: không · lý do: ⚡ SUPER: Chỉ 2/3 models đồng thuận, strength=5.2 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+[4] MN — dòng vết ngày 2026-12-08: 3 · có trường strength_truoc_tran_mb: 0 gemini-2.5-flash 6.5 · gpt-oss-120b 4.0 · claude-opus-4-6 5.5
+
+KIEM_TU_NHIEN_Q11_DOT1=DAT · ngày 2026-12-08 · miền MN

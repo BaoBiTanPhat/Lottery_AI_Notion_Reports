@@ -1,0 +1,9 @@
+# Q3 · FU-530 — chạy tự nhiên K1b ngày 2026-12-08 · miền MN, MT · CHỈ ĐỌC DB máy chủ
+
+   MT smart-ensemble  auto_daily     05:00:07 main ["76", "14"] · overlap ['76', '14']
+   MT smart-ml        auto_daily     05:00:08 main ["76", "14"] · overlap ['76', '14']
+   MN smart-ensemble  auto_daily     05:00:11 main ["62", "98"] · overlap []
+   MN smart-ml        auto_daily     05:00:13 main ["62", "66"] · overlap ['62', '66', '10']
+
+   4 dòng · vùng giao ≥ 2 số: 3 (bằng chứng mạnh) · thiếu: không
+TU_NHIEN_FU530_MN_MT=DAT

@@ -1,0 +1,54 @@
+# Q12 C7 · RL-110 — phép đo tái lập (chỉ đọc)
+[a] quét web/ (py · html · js) tìm «WINDOW_MATRIX» · «NO_VERIFIED_WINDOW»: 1 chỗ
+    web/backend/_v11264_ghi_tai_lieu.py:64 — TỆP GHI TÀI LIỆU (chữ trong báo cáo, không chạy trên đường phục vụ): f"được vào; thiếu bằng chứng ghi NO_VERIFIED_WINDOW). ĐO THẬT: trace production {TRACE[3:]} · cổng `CONTAMINATION_GATE_V
+[b] main.py:1439 `_get_ai_policy_for_region_weekday`: 3 miền ['MN', 'MT', 'MB'] × 21 ô (giá trị ['AI_BLOCKED', 'AI_PRIMARY', 'AI_SUPPORT']) · dấu hiệu chiều cửa sổ trong thân hàm: 0
+[c] DB máy chủ (mode=ro, mã thoát 0): 261 bảng · bảng có hạt miền × thứ (hoặc cột «verified»): 43
+    ai_primary_gate_daily: 658 dòng · ngày ['2026-04-23', '2026-12-01'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    bundle_universe_coverage_daily: 3076 dòng · ngày ['2026-05-11T08:57:29+07:00', '2026-05-11T11:16:10+07:00'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    champion_selector_shadow: 108 dòng · ngày ['2026-05-11', '2026-06-15'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    corrected_rescue_replay_shadow: 900 dòng · ngày ['2026-04-03', '2026-05-02'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    counterfactual_decision_audit_shadow: 6617 dòng · ngày ['2026-04-27', '2026-12-01'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    daily_stats: 316 dòng · ngày ['2025-11-06', '2026-12-07'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ HẠT MIỀN × THỨ (cột ['mn_verified', 'mt_verified', 'mb_verified'] không thể là ô ma trận)
+    du_doan_test_candidates: 156816 dòng · ngày ['2026-05-03T00:56:22.233275+07:00', '2026-12-02T05:20:06+07:00'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    du_doan_test_model_budget_daily: 590 dòng · ngày ['2026-05-05T23:10:51+07:00', '2026-12-02T05:20:01+07:00'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    du_doan_test_model_contribution: 156816 dòng · ngày None · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    du_doan_test_model_scoreboard: 17292 dòng · ngày None · cửa sổ [7, 14, 30] · mốc mới nhất 21 ô, [3] cửa sổ/ô ⇒ ĐO NHIỀU CỬA SỔ MỖI Ô (không chọn)
+    ev_song_thu_shadow: 48 dòng · ngày ['2026-11-29T22:30:02.917665+07:00', '2026-11-29T22:30:02.960626+07:00'] · cửa sổ [30, 90] · mốc mới nhất 24 ô, [2] cửa sổ/ô ⇒ ĐO NHIỀU CỬA SỔ MỖI Ô (không chọn)
+    final_bundles: 850 dòng · ngày ['2026-02-28', '2026-12-08'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ HẠT MIỀN × THỨ (cột ['verified_at'] không thể là ô ma trận)
+    lag1_adaptive_exploit_signal_shadow: 100601 dòng · ngày ['2026-05-06', '2026-12-01'] · cửa sổ [30, 60, 90] · mốc mới nhất 24 ô, [3] cửa sổ/ô ⇒ ĐO NHIỀU CỬA SỔ MỖI Ô (không chọn)
+    lane_v2_daily_shadow: 738 dòng · ngày ['2026-05-30T19:23:47.148591+07:00', '2026-07-31T14:30:01.331710+07:00'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    loz_selector_shadow: 4033 dòng · ngày ['2026-03-05', '2026-05-06'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    mined_rule_effectiveness: 9782 dòng · ngày ['2025-12-20', '2026-12-04'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    mn_recency_test_shadow: 2 dòng · ngày ['2026-05-31T15:44:16.609731+07:00', '2026-05-31T15:44:31.648602+07:00'] · cửa sổ [60] · mốc mới nhất 1 ô, [1] cửa sổ/ô ⇒ KHÔNG CÓ HẠT MIỀN × THỨ (cột ['cur_verified', 'red_verified'] không thể là ô ma trận)
+    model_strength_by_region_weekday_station_daily: 17815 dòng · ngày ['2026-05-02', '2026-05-05'] · cửa sổ [7, 14, 30, 60] · mốc mới nhất 24 ô, [4] cửa sổ/ô ⇒ ĐO NHIỀU CỬA SỔ MỖI Ô (không chọn)
+    money_board_log: 489 dòng · ngày ['2026-06-28', '2026-12-07'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    no_token_drift_shadow: 2299 dòng · ngày ['2026-04-27', '2026-12-01'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    output_policy_replay_daily: 4606 dòng · ngày ['2026-04-23', '2026-12-01'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    predictions: 17941 dòng · ngày ['2026-01-29', '2026-12-08'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ HẠT MIỀN × THỨ (cột ['verified_at', 'verified_station_count'] không thể là ô ma trận)
+    rule_phase_evidence_shadow: 12067 dòng · ngày ['2026-04-27', '2026-12-01'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    rule_phase_synthesis_shadow: 636 dòng · ngày None · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    shadow_candidates: 58501 dòng · ngày ['2026-04-27', '2026-12-01'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    shadow_feature_snapshots: 11559 dòng · ngày ['2026-04-27', '2026-12-01'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    shadow_method_scoreboard: 233772 dòng · ngày ['2026-04-28T00:28:00.114131+07:00', '2026-12-01T20:20:01.133423+07:00'] · cửa sổ [1, 7, 14, 28] · mốc mới nhất 3 ô, [4] cửa sổ/ô ⇒ ĐO NHIỀU CỬA SỔ MỖI Ô (không chọn)
+    shadow_model_promotion_scorecard_daily: 24213 dòng · ngày ['2026-03-07', '2026-12-01'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    shadow_results: 57718 dòng · ngày ['2026-04-27', '2026-12-01'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    signal_governance_ledger: 10317 dòng · ngày ['2026-02-28', '2026-05-22'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    slice_health: 67 dòng · ngày None · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    slice_policy: 3 dòng · ngày None · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    slice_recommendation: 1213 dòng · ngày ['2026-05-31', '2026-11-29'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    strongest_vs_final_shadow: 642 dòng · ngày ['2026-04-27', '2026-12-01'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    total_perweekday_shadow: 84 dòng · ngày ['2026-05-31T20:01:58.276118+07:00', '2026-06-15T09:30:02.218334+07:00'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    v101_region_source_pool_top5_shadow: 1995 dòng · ngày ['2026-05-10T11:40:06+07:00', '2026-05-30T15:17:24+07:00'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    v105_ai_shadow_decision_independent: 93 dòng · ngày ['2026-05-10T01:28:51+07:00', '2026-05-10T01:28:51+07:00'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    v105_context_completeness_audit: 7219 dòng · ngày ['2026-05-10T13:31:59+07:00', '2026-05-10T13:32:00+07:00'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    v105_no_token_independent_scoreboard: 7126 dòng · ngày ['2026-05-10T13:32:01+07:00', '2026-05-10T13:32:01+07:00'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    v105_no_token_independent_shadow: 7126 dòng · ngày ['2026-05-10T13:31:58+07:00', '2026-05-10T13:31:59+07:00'] · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    v10869_model_bucket_scorecard: 83941 dòng · ngày None · cửa sổ — · mốc mới nhất — ô, — cửa sổ/ô ⇒ KHÔNG CÓ CHIỀU CỬA SỔ
+    weekday_blackspot_shadow: 42 dòng · ngày ['2026-05-03', '2026-05-05'] · cửa sổ [30] · mốc mới nhất 21 ô, [1] cửa sổ/ô ⇒ CỬA SỔ CỐ ĐỊNH [30] (không chọn)
+    weekday_rule_strength_daily: 658 dòng · ngày ['2026-04-23', '2026-12-01'] · cửa sổ [60] · mốc mới nhất 3 ô, [1] cửa sổ/ô ⇒ CỬA SỔ CỐ ĐỊNH [60] (không chọn)
+[tóm] 43 bảng có hạt miền × thứ hoặc cột «verified» — 32 không có chiều cửa sổ · 5 đo nhiều cửa sổ mỗi ô (không chọn) · 2 cửa sổ cố định (weekday_blackspot_shadow [30] ngày · weekday_rule_strength_daily [60] ngày) · 4 không có hạt miền × thứ · 0 cần đọc tay ⇒ 0 bảng gán cửa sổ đã kiểm cho từng ô
+
+ĐIỀU ĐÚNG: ma trận theo yêu cầu (21 ô miền × thứ, mỗi ô một cửa sổ ĐÃ KIỂM trong ứng viên 1W–8W/12W/16W, ô thiếu bằng chứng ghi NO_VERIFIED_WINDOW) CHƯA DỰNG: 0 chỗ trong mã chạy · 0 bảng DB gán cửa sổ đã kiểm cho từng ô · bảng miền × thứ của main.py 21 ô không có chiều cửa sổ. Có bảng đo CÙNG HẠT miền × thứ nhưng cửa sổ cố định / đo nhiều cửa sổ không chọn / không có cửa sổ (liệt kê [c]) — đó là nguyên liệu, không phải ô ma trận ⇒ trạng thái đúng: CHƯA DỰNG (0/21 ô), không phải PARTIAL.
+RL110_DO=DAT
+[ghi] tệp artifact đã có khoá rút lại — bỏ qua (chạy lại an toàn)
+[ghi-so] SO_RUT_LAI đã có RL-110 — bỏ qua
