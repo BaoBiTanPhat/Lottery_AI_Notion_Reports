@@ -1,0 +1,92 @@
+mục | đoạn trích | dòng đề xuất (MN06) | MN06 | MN07 | MT06 | MB06 | khớp số dòng MN06
+A1 | CHỐT HẠ 1 SỐ — | 51 | [51] | [51] | [51] | [51] | ĐÚNG
+A1 | CHỐT HẠ 1-2 SỐ — | 52 | [52] | [52] | [52] | [52] | ĐÚNG
+A1 | → CHỐT HẠ: 64 | 68 | [68] | [68] | [68] | [68] | ĐÚNG
+A1 | → CHỐT HẠ: 47 | 74 | [74] | [74] | [74] | [74] | ĐÚNG
+A1 | 6. Đưa ra CHỐT HẠ rõ ràng | 240 | [240] | [232] | [266] | [280] | ĐÚNG
+A1 | "decision": "CHOT_HA" | 113 | [113] | [113] | [113] | [113] | ĐÚNG
+A1 | vế cấm 248: KHÔNG "chắc chắn"/"chốt hạ" | 248 | [] | [] | [] | [] | LỆCH
+A2 | "confidence": "CAO / TRUNG BÌNH / THẤP" | 116 | [116] | [116] | [116] | [116] | ĐÚNG
+A2 | - HIGH: chỉ khi có ≥2 loại evidence | 272 | [272] | [264] | [298] | [313] | ĐÚNG
+A2 | - LOW: khi dữ kiện phân tán | 274 | [274] | [266] | [300] | [315] | ĐÚNG
+A2 | MB: KHÔNG BAO GIỜ bắt đầu từ HIGH | 275 | [275] | [267] | [301] | [316] | ĐÚNG
+A2 | confidence = CAO | 312 | [312] | [304] | [338] | [353] | ĐÚNG
+A2 | "tin cậy cao" | 339 | [339] | [331] | [365] | [380] | ĐÚNG
+A2 | Trần confidence cho MB | 342 | [342] | [334] | [368] | [383] | ĐÚNG
+A3 | "main_number": "64" | 96 | [96] | [96] | [96] | [96] | ĐÚNG
+A3 | "secondary_number": "46" | 97 | [97] | [97] | [97] | [97] | ĐÚNG
+A4 | Width > Diversity > Recency > Caution | 287 | [287] | [279] | [313] | [328] | ĐÚNG
+A4 | numbers[0] = BẠCH THỦ | 310 | [310] | [302] | [336] | [351] | ĐÚNG
+A4 | BT (numbers[0]) và secondary (numbers[1]) | 313 | [313] | [305] | [339] | [354] | ĐÚNG
+A4 | main_numbers[1] | 327 | [327] | [319] | [353] | [368] | ĐÚNG
+A4 | được parser bỏ qua nếu thiếu | 322 | [322] | [314] | [348] | [363] | ĐÚNG
+A5 | GAN cao KHÔNG có nghĩa "sắp ra" — chỉ là thông tin tham khảo | 37 | [37] | [37] | [37] | [37] | ĐÚNG
+A6 | Không được copy số mạnh phổ biến vào main | 331 | [331] | [323] | [357] | [372] | ĐÚNG
+A7 | xác suất trúng lô CAO NHẤT | 309 | [309] | [301] | [335] | [350] | ĐÚNG
+A7 | Phân tích pattern riêng của từng đài | 237 | [237] | [229] | [263] | [277] | ĐÚNG
+A7+ | chọn có xác suất cao nhất | 53 | [53] | [53] | [53] | [53] | ĐÚNG
+A8 | 26,5% so với nền 33,4% | 41 | [41] | [41] | [41] | [41] | ĐÚNG
+A8 | trúng 60,0% so với nền 60,4% | 134 | [134] | [134] | [134] | [134] | ĐÚNG
+A8 | Tiêu chí WIN đạt chuẩn | 334 | [334] | [326] | [360] | [375] | ĐÚNG
+A8 | Đuôi Giải ĐB và G8 từ TẤT CẢ đài nguồn | 15 | [15] | [15] | [15] | [15] | ĐÚNG
+A8 | không chứa tỉ lệ thắng | 9 | [9] | [9] | [9] | [9] | ĐÚNG
+A8 | tỉ lệ thắng hay số chọn sẵn | 245 | [245] | [237] | [271] | [285] | ĐÚNG
+A8+ | prompt không cung cấp số đó | 340 | [340] | [332] | [366] | [381] | ĐÚNG
+A9 | MB: 1 đài/ngày (27 giải) | 260 | [260] | [252] | [286] | [301] | ĐÚNG
+A9 | MB mặc định mode thận trọng | 283 | [283] | [275] | [309] | [324] | ĐÚNG
+A9 | MB là vùng khó nhất | 343 | [343] | [335] | [369] | [384] | ĐÚNG
+A9 | - MT ngày D = MN D + MT D-1 | 292 | [292] | [284] | [318] | [333] | ĐÚNG
+A9 | - MB ngày D = MN D + MT D + | 293 | [293] | [285] | [319] | [334] | ĐÚNG
+A9 | - MN ngày D = MT D-1 | 291 | [291] | [283] | [317] | [332] | ĐÚNG
+A10 | BẮT BUỘC ghi reasoning: "🎯 BT pick | 315 | [315] | [307] | [341] | [356] | ĐÚNG
+A11 | và ĐIỀU KIỆN (miền · thứ · đài · giải nguồn | 8 | [8] | [8] | [8] | [8] | ĐÚNG
+A11 | 2. Đọc khối ĐIỀU KIỆN: miền · thứ · đài · giải nguồn | 236 | [236] | [228] | [262] | [276] | ĐÚNG
+A12 | Đếm "nguồn evidence" | 40 | [40] | [40] | [40] | [40] | ĐÚNG
+A12 | ô "3 nguồn" | 41 | [41] | [41] | [41] | [41] | ĐÚNG
+A12 | Dữ liệu nguồn ghi theo NGUỒN 1, 2 | 45 | [45] | [45] | [45] | [45] | ĐÚNG
+A12+ | Lý do chọn số chính + nguồn evidence | 98 | [98] | [98] | [98] | [98] | ĐÚNG
+A13 | `analysis.near_miss_shortlist`: 1–3 số | 325 | [325] | [317] | [351] | [366] | ĐÚNG
+A13 | KHÔNG BAO GIỜ đưa 3 số. | 3 | [3, 56] | [3, 56] | [3, 56] | [3, 56] | ĐÚNG
+A13 | Rải rộng 3+ số = PHẠM QUY | 265 | [265] | [257] | [291] | [306] | ĐÚNG
+A13 | Lô 2, Lô 3, Xiên 2, Xiên 3 | 314 | [314] | [306] | [340] | [355] | ĐÚNG
+A14 | Gói này chỉ còn nguyên tắc trình bày | 245 | [245] | [237] | [271] | [285] | ĐÚNG
+A14 | KHÔNG đụng cách chọn số | 345 | [345] | [337] | [371] | [386] | ĐÚNG
+A14 | - Prompt chỉ gồm DỮ KIỆN | 8 | [8] | [8] | [8] | [8] | ĐÚNG
+D1 | 📅 KẾT QUẢ NGÀY TRƯỚC | 208 | [208] | [200] | [234] | [260] | ĐÚNG
+D2 | 🏛️ LỊCH SỬ ĐÀI XỔ HÔM NAY | 213 | [213] | [205] | [239] | [263] | ĐÚNG
+D2 | **FOCUS VÀO THỨ** | 238 | [238] | [230] | [264] | [278] | ĐÚNG
+D3 | Giải có trong dữ liệu: MN/MT gồm ĐB · G1 · G2 · G5 · G7 · G8 | 47 | [47] | [47] | [47] | [47] | ĐÚNG
+D3 | giới hạn của dữ liệu | 47 | [47] | [47] | [47] | [47] | ĐÚNG
+D3 | - MN/MT: dữ liệu nguồn gồm G1, G2, G5, G7, G8, ĐB | 296 | [296] | [288] | [322] | [337] | ĐÚNG
+D4 | ### 4. Thang STRENGTH (0-10) | 28 | [28] | [28] | [28] | [28] | ĐÚNG
+D4 | - Trùng pha (nhiều đài báo cùng trục/biên) | 29 | [29] | [29] | [29] | [29] | ĐÚNG
+D4 | - Độ dày đuôi giải phụ | 30 | [30] | [30] | [30] | [30] | ĐÚNG
+D4 | - Có mặt ở ĐB/G8 nguồn | 31 | [31] | [31] | [31] | [31] | ĐÚNG
+D4 | - Nhịp chu kỳ (liên tiếp) | 32 | [32] | [32] | [32] | [32] | ĐÚNG
+D4 | - Ảnh đối XY/YX đều có dấu | 33 | [33] | [33] | [33] | [33] | ĐÚNG
+D4 | "cycle_rhythm": 1 | 107 | [107] | [107] | [107] | [107] | ĐÚNG
+D4 | Mỗi lượt xổ độc lập | 36 | [36] | [36] | [36] | [36] | ĐÚNG
+D4+ | "convergence_count": 4 | 110 | [110] | [110] | [110] | [110] | ĐÚNG
+D4+ | Strength: 8.5/10 (pha rõ + đuôi dày | 67 | [67] | [67] | [67] | [67] | ĐÚNG
+D5 | Trạng thái bằng chứng: CHƯA có quy luật nào | 132 | [132] | [132] | [132] | [132] | ĐÚNG
+D5+ | - Chưa có quy luật nào được kiểm chứng ngoài cửa sổ chọn | 10 | [10] | [10] | [10] | [10] | ĐÚNG
+D6 | KỶ LUẬT HÌNH THỨC (đã đo riêng) | 253 | [253] | [245] | [279] | [294] | ĐÚNG
+D6 | SỐ PHỤ không được là BIẾN THỂ | 254 | [254] | [246] | [280] | [295] | ĐÚNG
+D6 | 0/42 chiến thuật khai thác được | 133 | [133] | [133] | [133] | [133] | ĐÚNG
+D6 | dữ kiện mỏng hơn MN/MT 3-4 lần | None | [] | [] | [] | [292] | —
+D7 | Strength ≥ 8: CHỐT HẠ 1 SỐ | 51 | [51] | [51] | [51] | [51] | ĐÚNG
+
+MN06: khối ĐIỀU KIỆN dòng 127-136: có chữ «giải nguồn»? False
+MN07: khối ĐIỀU KIỆN dòng 127-136: có chữ «giải nguồn»? False
+MT06: khối ĐIỀU KIỆN dòng 127-136: có chữ «giải nguồn»? False
+MB06: khối ĐIỀU KIỆN dòng 127-136: có chữ «giải nguồn»? False
+
+MN06: KẾT QUẢ NGÀY TRƯỚC dòng 208: 3 đài · tiêu đề «📅 KẾT QUẢ NGÀY TRƯỚC (2026-12-05):»
+MN07: KẾT QUẢ NGÀY TRƯỚC dòng 200: 3 đài · tiêu đề «📅 KẾT QUẢ NGÀY TRƯỚC (2026-12-06):»
+MT06: KẾT QUẢ NGÀY TRƯỚC dòng 234: 3 đài · tiêu đề «📅 KẾT QUẢ NGÀY TRƯỚC (2026-12-05):»
+MB06: KẾT QUẢ NGÀY TRƯỚC dòng 260: 1 đài · tiêu đề «📅 KẾT QUẢ NGÀY TRƯỚC (2026-12-05):»
+
+MN06: ngày đích 2026-12-06 (Chủ Nhật) · kỳ KHÁC thứ: không
+MN07: ngày đích 2026-12-07 (Thứ Hai) · kỳ KHÁC thứ: ['TP. HCM 05/12 (Thứ Bảy)', 'TP. HCM 28/11 (Thứ Bảy)']
+MT06: ngày đích 2026-12-06 (Chủ Nhật) · kỳ KHÁC thứ: ['Khánh Hòa 02/12 (Thứ Tư)', 'Khánh Hòa 25/11 (Thứ Tư)', 'Thừa Thiên Huế 30/11 (Thứ Hai)', 'Thừa Thiên Huế 23/11 (Thứ Hai)']
+MB06: ngày đích 2026-12-06 (Chủ Nhật) · kỳ KHÁC thứ: không

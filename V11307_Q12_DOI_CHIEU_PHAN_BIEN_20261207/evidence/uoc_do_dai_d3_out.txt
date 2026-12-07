@@ -1,0 +1,4 @@
+MN06 (346 dòng, 15.010 ký tự): 8 đài nguồn · thêm 100 số · thêm ≈ 1333 ký tự
+MN07 (338 dòng, 14.849 ký tự): 7 đài nguồn · thêm 88 số · thêm ≈ 1171 ký tự
+MT06 (372 dòng, 15.551 ký tự): 11 đài nguồn · thêm 136 số · thêm ≈ 1819 ký tự
+MB06 (387 dòng, 15.654 ký tự): 14 đài nguồn · thêm 172 số · thêm ≈ 2305 ký tự
