@@ -1,0 +1,12 @@
+FU-525 · DUMP PROMPT TỪ HÀM ĐANG PHỤC VỤ ⇒ SO BĂM VỚI TRACE — ngày 2026-12-07 · miền MN
+dịch vụ: PID 2915193 · LLM_CONTEXT_ONLY_V2_LANE (biến của tiến trình) = all
+trace production (lượt chính thức, không shadow): 3 dòng
+   2026-12-07 05:15:03 MN gemini-2.5-flash   băm f025d0854f0052b3… · 14849 ký tự · CONTEXT_ONLY_V2 · PB-22.0 · dấu ô nhiễm 0
+   2026-12-07 05:15:12 MN gpt-oss-120b       băm f025d0854f0052b3… · 14849 ký tự · CONTEXT_ONLY_V2 · PB-22.0 · dấu ô nhiễm 0
+   2026-12-07 05:15:43 MN claude-opus-4-6    băm f025d0854f0052b3… · 14849 ký tự · CONTEXT_ONLY_V2 · PB-22.0 · dấu ô nhiễm 0
+gpt_analyzer.py bản sao (= đang phục vụ) ff0db2020a70cb0c · bản trong kho ff0db2020a70cb0c · KHỚP
+nạp .env: FU519_NAP_ENV MB_PROMPT_DOCTRINE_ENABLE=1 · kết nối mạng bị chặn: 0 · tổng lần chụp: 3
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+
+⇒ 3/3 bản dump khớp băm trace — PAYLOAD THẬT
+DUMP_KHOP_BAM=DAT

@@ -1,0 +1,112 @@
+# Q12 bản 3 — dòng «TRƯỚC» của từng mục trong prompt THẬT 3 miền + phần nối thêm theo hãng · chỉ đọc tệp trong kho
+
+bản gốc trích số dòng: payload MN 2026-12-06 (346 dòng) · soát: MN 2026-12-07 (14849 ký tự) · MT 2026-12-06 (15551 ký tự) · MB 2026-12-06 (15654 ký tự)
+
+## (1) từng mục — dòng bản 2 trích còn NGUYÊN VĂN ở prompt thật? (✓ có · ✗ không — ✗ ở dòng dữ liệu theo ngày là bình thường)
+
+mục   dòng  MN 07/12 MT 06/12 MB 06/12  nội dung (80 ký tự đầu)
+A1      51  ✓        ✓        ✓         - Strength ≥ 8: CHỐT HẠ 1 SỐ — chỉ thêm số 2 nếu có evidence ĐỘC LẬP riêng
+A1      52  ✓        ✓        ✓         - Strength 6-7.9: CHỐT HẠ 1-2 SỐ — số 2 chỉ giữ khi có lý do riêng, KHÔNG bịa th
+A1      68  ✓        ✓        ✓         → CHỐT HẠ: 64 (chính), 46 (phụ — evidence độc lập: ảnh đối) — TÍN HIỆU MẠNH
+A1      74  ✓        ✓        ✓         → CHỐT HẠ: 47 (chính) — CHỌN CẨN THẬN (74 bỏ: không có evidence độc lập)
+A1     240  ✓        ✓        ✓         6. Đưa ra CHỐT HẠ rõ ràng — cân CHẤT LƯỢNG từng bằng chứng, KHÔNG cộng điểm vì s
+A2     116  ✓        ✓        ✓         "confidence": "CAO / TRUNG BÌNH / THẤP",
+A2     272  ✓        ✓        ✓         - HIGH: chỉ khi có ≥2 loại evidence độc lập trong dữ kiện (ví dụ hai miền nguồn 
+A2     273  ✓        ✓        ✓         - MEDIUM: có evidence nhưng chưa đủ structural support
+A2     274  ✓        ✓        ✓         - LOW: khi dữ kiện phân tán, không cụm rõ
+A2     275  ✓        ✓        ✓         - MB: KHÔNG BAO GIỜ bắt đầu từ HIGH. Max khởi điểm = MEDIUM.
+A2     312  ✓        ✓        ✓         - Nếu evidence mạnh chỉ cho 1 số → confidence = CAO. KHÔNG bịa thêm số 2
+A2     339  ✓        ✓        ✓         - KHÔNG dùng "chắc chắn", "chốt hạ", "tin cậy cao", "nên theo" cho dự đoán **chư
+A3      68  ✓        ✓        ✓         → CHỐT HẠ: 64 (chính), 46 (phụ — evidence độc lập: ảnh đối) — TÍN HIỆU MẠNH
+A3      96  ✓        ✓        ✓         "main_number": "64",
+A3      97  ✓        ✓        ✓         "secondary_number": "46",
+A4     287  ✓        ✓        ✓         - Thứ tự áp dụng khi các kỷ luật xung nhau (cao→thấp): Width > Diversity > Recen
+A4     310  ✓        ✓        ✓         - numbers[0] = BẠCH THỦ — ĐÂY LÀ KPI BẮT BUỘC, primary output
+A4     313  ✓        ✓        ✓         - Nếu xung đột giữa BT (numbers[0]) và secondary (numbers[1]) → BT THẮNG
+A4     322  ✓        ✓        ✓         OUTPUT BẮT BUỘC (thêm vào JSON response — được parser bỏ qua nếu thiếu, nhưng nê
+A4     327  ✓        ✓        ✓         - `analysis.secondary_pick_rationale` (nếu main_numbers[1] tồn tại): giải thích 
+A5      37  ✓        ✓        ✓         - GAN cao KHÔNG có nghĩa "sắp ra" — chỉ là thông tin tham khảo
+A6     331  ✓        ✓        ✓         - Không được copy số mạnh phổ biến vào main mà không ghi justification.
+A7     237  ✗        ✗        ✗         3. **FOCUS SÂU VÀO ĐÀI**: Phân tích pattern riêng của từng đài xổ hôm nay (Kiên 
+A7     309  ✓        ✓        ✓         MỤC TIÊU SỐ 1 = chọn 1 SỐ DUY NHẤT cho BẠCH THỦ có xác suất trúng lô CAO NHẤT.
+A8       9  ✓        ✓        ✓         - Prompt không chứa thành tích của model nào, không chứa tỉ lệ thắng, không chứa
+A8      15  ✓        ✓        ✓         - Đuôi Giải ĐB và G8 từ TẤT CẢ đài nguồn
+A8      41  ✓        ✓        ✓         - Đo 90 ngày trên 3 miền, nền tính riêng từng ngày (đo ngày 7/8/2026): số được n
+A8     134  ✓        ✓        ✓         · Luật đào đo tiến 3/6 → 29/11/2026: trúng 60,0% so với nền 60,4% — không hơn nề
+A8     245  ✓        ✓        ✓         Gói này chỉ còn nguyên tắc trình bày — không chứa thành tích model, tỉ lệ thắng 
+A8     334  ✓        ✓        ✓         Tiêu chí WIN đạt chuẩn:
+A9     260  ✓        ✓        ✓         - MB: 1 đài/ngày (27 giải) — dữ kiện mỏng hơn MN/MT; LUÔN thận trọng, không bao 
+A9     275  ✓        ✓        ✓         - MB: KHÔNG BAO GIỜ bắt đầu từ HIGH. Max khởi điểm = MEDIUM.
+A9     283  ✓        ✓        ✓         - MB mặc định mode thận trọng
+A9     292  ✓        ✓        ✓         - MT ngày D = MN D + MT D-1 + MB D-1 + MN D-1
+A9     293  ✓        ✓        ✓         - MB ngày D = MN D + MT D + MT D-1 + MB D-1 + MN D-1
+A9     342  ✓        ✓        ✓         - Trần confidence cho MB: **52%** với model AI · **60%** với nhóm no-token. Khôn
+A9     343  ✓        ✓        ✓         MB là vùng khó nhất — ra **ÍT mà CHẮC** hơn là rải nhiều.
+A10    315  ✓        ✓        ✓         - BẮT BUỘC ghi reasoning: "🎯 BT pick: XX — lý do: ..." TRƯỚC khi format output
+A11      8  ✓        ✓        ✓         - Prompt chỉ gồm DỮ KIỆN (kết quả xổ thật của các nguồn, kết quả ngày trước, lịc
+A11     47  ✓        ✓        ✓         - Giải có trong dữ liệu: MN/MT gồm ĐB · G1 · G2 · G5 · G7 · G8; MB gồm ĐB · G1 ·
+A12     40  ✓        ✓        ✓         - Đếm "nguồn evidence" cho mỗi ứng viên chỉ để BẠN thấy độ dày bằng chứng — KHÔN
+A12     41  ✓        ✓        ✓         - Đo 90 ngày trên 3 miền, nền tính riêng từng ngày (đo ngày 7/8/2026): số được n
+A12     45  ✓        ✓        ✓         - Dữ liệu nguồn ghi theo NGUỒN 1, 2, … — đó là thứ tự HIỂN THỊ, không phải mức q
+A12    130  ✗        ✗        ✗         - Nguồn trong dữ liệu (độ trễ so với ngày đích: D-1 = hôm qua · D = cùng ngày, đ
+A13      3  ✓        ✓        ✓         Nguyên tắc: LUÔN đưa ra TỐI ĐA 2 số dự đoán (1 BT chính bắt buộc + 1 phụ chỉ giữ
+A13     56  ✓        ✓        ✓         - Tối đa 2 số (main + secondary). KHÔNG BAO GIỜ đưa 3 số.
+A13    265  ✓        ✓        ✓         - Rải rộng 3+ số = PHẠM QUY.
+A13    314  ✓        ✓        ✓         - Lô 2, Lô 3, Xiên 2, Xiên 3 = THỨ YẾU — BT thắng mọi xung đột
+A13    325  ✓        ✓        ✓         - `analysis.near_miss_shortlist`: 1–3 số khác có evidence mạnh nhưng KHÔNG được 
+A14      8  ✓        ✓        ✓         - Prompt chỉ gồm DỮ KIỆN (kết quả xổ thật của các nguồn, kết quả ngày trước, lịc
+A14    245  ✓        ✓        ✓         Gói này chỉ còn nguyên tắc trình bày — không chứa thành tích model, tỉ lệ thắng 
+A14    345  ✓        ✓        ✓         Khối này chỉ ràng buộc **cách nói** và **mức confidence khai ra**, KHÔNG đụng cá
+D3      47  ✓        ✓        ✓         - Giải có trong dữ liệu: MN/MT gồm ĐB · G1 · G2 · G5 · G7 · G8; MB gồm ĐB · G1 ·
+D4      28  ✓        ✓        ✓         ### 4. Thang STRENGTH (0-10) — tự chấm độ chắc của CHÍNH lập luận:
+D4      29  ✓        ✓        ✓         - Trùng pha (nhiều đài báo cùng trục/biên): 0-2đ
+D4      30  ✓        ✓        ✓         - Độ dày đuôi giải phụ (≥3 lần:2, 2 lần:1, ≤1:0): 0-2đ
+D4      31  ✓        ✓        ✓         - Có mặt ở ĐB/G8 nguồn: 0-2đ
+D4      32  ✓        ✓        ✓         - Nhịp chu kỳ (liên tiếp): 0-2đ
+D4      33  ✓        ✓        ✓         - Ảnh đối XY/YX đều có dấu: 0-2đ
+D5     132  ✓        ✓        ✓         - Trạng thái bằng chứng: CHƯA có quy luật nào được kiểm chứng ngoài cửa sổ chọn.
+D6      41  ✓        ✓        ✓         - Đo 90 ngày trên 3 miền, nền tính riêng từng ngày (đo ngày 7/8/2026): số được n
+D6     253  ✓        ✓        ✓         KỶ LUẬT HÌNH THỨC (đã đo riêng):
+D6     254  ✓        ✓        ✓         - SỐ PHỤ không được là BIẾN THỂ của số chính — đảo vị trí (34→43) hoặc ±1 một ch
+D6     342  ✓        ✓        ✓         - Trần confidence cho MB: **52%** với model AI · **60%** với nhóm no-token. Khôn
+D7      51  ✓        ✓        ✓         - Strength ≥ 8: CHỐT HẠ 1 SỐ — chỉ thêm số 2 nếu có evidence ĐỘC LẬP riêng
+D1    khối  ✓        ✓        ✓         tiêu đề «KẾT QUẢ NGÀY TRƯỚC»
+D2    khối  ✓        ✓        ✓         tiêu đề «LỊCH SỬ ĐÀI XỔ HÔM NAY»
+D2    khối  ✓        ✓        ✓         tiêu đề «FOCUS VÀO THỨ»
+
+## tóm tắt — mục còn ÍT NHẤT MỘT dòng «trước» nguyên văn ở từng miền
+   A1   MN CÒN   · MT CÒN   · MB CÒN  
+   A2   MN CÒN   · MT CÒN   · MB CÒN  
+   A3   MN CÒN   · MT CÒN   · MB CÒN  
+   A4   MN CÒN   · MT CÒN   · MB CÒN  
+   A5   MN CÒN   · MT CÒN   · MB CÒN  
+   A6   MN CÒN   · MT CÒN   · MB CÒN  
+   A7   MN CÒN   · MT CÒN   · MB CÒN  
+   A8   MN CÒN   · MT CÒN   · MB CÒN  
+   A9   MN CÒN   · MT CÒN   · MB CÒN  
+   A10  MN CÒN   · MT CÒN   · MB CÒN  
+   A11  MN CÒN   · MT CÒN   · MB CÒN  
+   A12  MN CÒN   · MT CÒN   · MB CÒN  
+   A13  MN CÒN   · MT CÒN   · MB CÒN  
+   A14  MN CÒN   · MT CÒN   · MB CÒN  
+   D3   MN CÒN   · MT CÒN   · MB CÒN  
+   D4   MN CÒN   · MT CÒN   · MB CÒN  
+   D5   MN CÒN   · MT CÒN   · MB CÒN  
+   D6   MN CÒN   · MT CÒN   · MB CÒN  
+   D7   MN CÒN   · MT CÒN   · MB CÒN  
+   D1   MN CÒN   · MT CÒN   · MB CÒN  
+   D2   MN CÒN   · MT CÒN   · MB CÒN  
+
+## (2) phần NỐI THÊM theo hãng — gpt_analyzer.py sha ff0db2020a70cb0c (= bản đang phục vụ)
+   :3306  _call_openai                       nối vào gộp system+user «QUAN TRỌNG: Trả về JSON theo đúng format đã quy định. CHỈ trả về JSON, không có text khác.» (92 ký tự kể cả 2 xuống dòng)
+   :3414  _call_anthropic                    nối vào system         «QUAN TRỌNG: Trả về ĐÚNG JSON format theo yêu cầu. KHÔNG trả về text thuần, chỉ JSON.» (86 ký tự kể cả 2 xuống dòng)
+   :3429  _call_anthropic                    nối vào system         «QUAN TRỌNG: Trả về ĐÚNG JSON format theo yêu cầu. KHÔNG trả về text thuần, chỉ JSON.» (86 ký tự kể cả 2 xuống dòng)
+   :3440  _call_anthropic                    nối vào system         «QUAN TRỌNG: Trả về ĐÚNG JSON format theo yêu cầu. KHÔNG trả về text thuần, chỉ JSON.» (86 ký tự kể cả 2 xuống dòng)
+   :3545  _call_gemini                       nối vào system         «QUAN TRỌNG: Trả về ĐÚNG JSON format theo yêu cầu. KHÔNG trả về text thuần, chỉ JSON.» (86 ký tự kể cả 2 xuống dòng)
+   :3657  _call_deepseek                     nối vào gộp system+user «QUAN TRỌNG: Trả về JSON theo đúng format đã quy định. CHỈ trả về JSON, không có text khác.» (92 ký tự kể cả 2 xuống dòng)
+   :3674  _call_deepseek                     nối vào user           «QUAN TRỌNG: Trả về JSON theo đúng format đã quy định. CHỈ trả về JSON.» (72 ký tự kể cả 2 xuống dòng)
+   :3736  _call_xai                          nối vào user           «QUAN TRỌNG: Trả về JSON theo đúng format đã quy định. CHỈ trả về JSON, không có text khác.» (92 ký tự kể cả 2 xuống dòng)
+   :4021  _call_openrouter                   nối vào user           «QUAN TRỌNG: Trả về JSON theo đúng format đã quy định. CHỈ trả về JSON.» (72 ký tự kể cả 2 xuống dòng)
+   bản dump (chụp ở tầng gọi hãng, 9 tệp × 2 phần) KHÔNG chứa câu nối ⇒ câu nối thêm SAU điểm băm (đúng MA_TRAN_A10.md mục «Phần gửi đi thật»)
+
+Q12_BAN3_KIEM=DAT

@@ -2,21 +2,23 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-07 11:59:49 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-07 12:48:19 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
+| `FU-536` | `DO0812-1` | Q2 kiểm phương pháp trên bản chép (TN-20261208-Q2-MB-MT-CUNG-NGAY) — c | **08/12** | `READY_NOT_DEPLOYED` |
 | `FU-532` | `UI1312-1` | /choi bảng lịch sử — chỉ chấm ✓/✗ khi hệ đã dò xong (FU-532b ĐÃ CÀI 07 | **08/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-528` | `SC1312-6` | /choi sau giờ chốt hiện nhãn + mức vốn ĐÃ KHOÁ — ĐÃ CÀI 07/12 00:07:33 | **08/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-535` | `SC0912-5` | Q11 nhóm A (8 mục chỉ vết / nhật ký / nhãn) — đợt 1 08/12, đợt 2 sau k | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD mọi khoá đổi được đường official + ô Fix  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-530` | `SC1312-7` | Q3 K1b — owner duyệt nguyên tắc (QD-099); bộ cài + kiểm trước ĐẠT, cài | **13/12** | `READY_NOT_DEPLOYED` |
+| `FU-529` | `QD1312-5` | Q10 «hai lựa chọn» — ảnh 4 lựa chọn bằng ví dụ thật + chi phí nếu chơi | **13/12** | `OWNER_DECISION_NEEDED` |
+| `FU-531` | `QD1312-6` | Q12 bản 3 — prompt thật 3 miền khớp băm, 21 mục còn nguyên; mục sửa ch | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-524` | `QD1312-4` | Q7 sáng 07/12: lượt MN 07/12 (KW lệch) tắt KW ⇒ combo + FINAL không đổ | **13/12** | `OWNER_DECISION_NEEDED` |
-| `FU-531` | `QD1312-6` | Q12 bản 2 — duyệt từng mục (cột hành vi/bộ đọc | **13/12** | `OWNER_DECISION_NEEDED` |
-| `FU-530` | `SC1312-7` | Q3 hồ sơ chọn khoá (K1b khuyến nghị | **13/12** | `READY_NOT_DEPLOYED` |
-| `FU-529` | `QD1312-5` | «Hai lựa chọn» xiên 2 | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-527` | `TK1312` | F05 hướng dẫn vận hành một trang (thiết kế FINAL, ưu tiên P0) — chưa l | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-493` | `KS1312-2` | Học lại: seed + cổng kiểm hợp lệ + lưới đỡ xét mọi tệp — KHÔNG chặn FI | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-429` | `SC1312-2` | Ghi đè MN V10640: bản ghi FINAL mô tả số TRƯỚC ghi đè — phạm vi mở rộn | **13/12** | `MEASURED_ROOT_CAUSE_FOUND` |
@@ -38,7 +40,7 @@
 | `FU-478` | `SC1612` | final_bundles.created_at là giờ tạo LẦN ĐẦU — thước _v11212.bundle() ( | **16/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-294` | `KS1612` | ĐỔI THỂ THỨC: quét theo THỰC THỂ, không theo từ khoá — GIỮ — agent làm | **16/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-296` | `KS1612-1` | Cổng chặn luật cứng trỏ vào lớp chết — GIỮ — agent làm (rà mục quá hạn | **16/12** | `MEASURED_ROOT_CAUSE` |
-| `FU-533` | `DO1312-1` | ML/AI theo giai đoạn — lựa chọn B/C chờ owner + đọc lại AI dưới PB-22. | **24/12** | `AWAITING_OWNER_OK` |
+| `FU-533` | `DO1312-1` | B/C — audit ML đợt 1: LSTM MB ≈ chép đuôi ĐB MT cùng ngày (+0,05); kiể | **24/12** | `AWAITING_OWNER_OK` |
 
 ## ⚠ QUÁ HẠN — còn treo
 
@@ -52,7 +54,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11305` — FU532B FU454 FU441 CHI THI 0712 (2026-12-07)
+**Báo cáo mới nhất:** `V11306` — Q3 Q10 Q11 Q12 Q2 BC CHI THI 0712 (2026-12-07)
 
 ---
 

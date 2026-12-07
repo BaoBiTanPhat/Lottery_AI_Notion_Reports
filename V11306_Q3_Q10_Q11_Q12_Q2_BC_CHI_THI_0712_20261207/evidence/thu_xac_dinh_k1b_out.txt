@@ -1,0 +1,39 @@
+Q3 · FU-530 — HAI TIẾN TRÌNH KHÁC KHOÁ BĂM CÓ RA CÙNG PHIẾU smart-* KHÔNG? (hàm thật, bản chép, không ghi DB thật, không mạng) · bản sửa = staging_k1b
+
+ảnh chụp DB 2026-12-07T07:35:54.660711+07:00 (tuổi 4.49 giờ) · 90 miền-ngày có đầu vào (2026-11-06 → 2026-12-05) · khoá băm [0, 1, 2, 3, 4] · scheduler.py goc 9dbf20941b62bb94 · sua 520352c9c1fc068f
+tiến trình: goc_0 thoát 0 mạng 0 · goc_1 thoát 0 mạng 0 · goc_2 thoát 0 mạng 0 · goc_3 thoát 0 mạng 0 · goc_4 thoát 0 mạng 0 · sua_0 thoát 0 mạng 0 · sua_1 thoát 0 mạng 0 · sua_2 thoát 0 mạng 0 · sua_3 thoát 0 mạng 0 · sua_4 thoát 0 mạng 0
+
+MÃ ĐANG CHẠY: 180 lượt (smart-ensemble + smart-ml) · phiếu đổi theo khoá băm 99 · BT (số đầu) đổi 98 · tập 2 số đổi 65 · thiếu 0
+BẢN SỬA (K1b): 180 lượt (smart-ensemble + smart-ml) · phiếu đổi theo khoá băm 0 · BT (số đầu) đổi 0 · tập 2 số đổi 0 · thiếu 0
+mã đang chạy tái tạo đúng phiếu ĐÃ LƯU dưới ít nhất một khoá: 101/180 (phần xen kẽ theo WR 14 ngày tính theo giờ chạy, nên ngày cũ có thể lệch ở số thứ 2)
+bản sửa so với phiếu ĐÃ LƯU: khác 118/180 · BT khác 91
+
+ví dụ mã đang chạy đổi theo khoá băm:
+  2026-11-06 MB smart-ml: giao ['51', '55', '62'] ⇒ k0 ['51', '55'] | k1 ['55', '51'] | k2 ['55', '51'] | k3 ['55', '51'] | k4 ['62', '55']
+  2026-11-06 MN smart-ensemble: giao ['36', '53', '29'] ⇒ k0 ['36', '53'] | k1 ['53', '29'] | k2 ['36', '53'] | k3 ['53', '36'] | k4 ['53', '29']
+  2026-11-06 MN smart-ml: giao ['51', '71', '69'] ⇒ k0 ['51', '71'] | k1 ['69', '51'] | k2 ['71', '51'] | k3 ['71', '69'] | k4 ['69', '71']
+  2026-11-06 MT smart-ml: giao ['89', '39', '19'] ⇒ k0 ['89', '39'] | k1 ['19', '89'] | k2 ['19', '39'] | k3 ['89', '19'] | k4 ['39', '89']
+  2026-11-07 MB smart-ml: giao ['51', '17'] ⇒ k0 ['51', '17'] | k1 ['17', '51'] | k2 ['17', '51'] | k3 ['51', '17'] | k4 ['17', '51']
+  2026-11-07 MN smart-ml: giao ['52', '24', '65', '69'] ⇒ k0 ['52', '24'] | k1 ['24', '52'] | k2 ['52', '24'] | k3 ['65', '52'] | k4 ['65', '69']
+  2026-11-07 MT smart-ml: giao ['02', '14', '58', '91'] ⇒ k0 ['02', '14'] | k1 ['14', '58'] | k2 ['14', '02'] | k3 ['14', '91'] | k4 ['58', '02']
+  2026-11-08 MN smart-ml: giao ['35', '88', '77'] ⇒ k0 ['35', '88'] | k1 ['35', '77'] | k2 ['77', '35'] | k3 ['88', '35'] | k4 ['35', '88']
+  2026-11-08 MT smart-ml: giao ['96', '09', '12', '91'] ⇒ k0 ['96', '09'] | k1 ['91', '96'] | k2 ['96', '09'] | k3 ['91', '12'] | k4 ['12', '09']
+  2026-11-09 MB smart-ml: giao ['02', '33', '95'] ⇒ k0 ['02', '33'] | k1 ['33', '02'] | k2 ['02', '33'] | k3 ['33', '02'] | k4 ['95', '02']
+  2026-11-09 MN smart-ml: giao ['96', '19', '92'] ⇒ k0 ['96', '19'] | k1 ['19', '92'] | k2 ['96', '19'] | k3 ['92', '19'] | k4 ['92', '96']
+  2026-11-09 MT smart-ml: giao ['36', '12', '72'] ⇒ k0 ['36', '12'] | k1 ['72', '12'] | k2 ['36', '12'] | k3 ['72', '12'] | k4 ['72', '12']
+
+ví dụ bản sửa khác phiếu đã lưu:
+  2026-11-06 MB smart-ensemble: đã lưu ['55', '21'] → bản sửa ['21', '55'] (giao [])
+  2026-11-06 MN smart-ml: đã lưu ['71', '51'] → bản sửa ['69', '51'] (giao ['69', '51', '71'])
+  2026-11-06 MT smart-ensemble: đã lưu ['19', '80'] → bản sửa ['19', '89'] (giao ['19'])
+  2026-11-06 MT smart-ml: đã lưu ['89', '39'] → bản sửa ['89', '19'] (giao ['89', '19', '39'])
+  2026-11-07 MB smart-ml: đã lưu ['51', '17'] → bản sửa ['17', '51'] (giao ['17', '51'])
+  2026-11-07 MN smart-ml: đã lưu ['24', '52'] → bản sửa ['24', '69'] (giao ['24', '69', '52', '65'])
+  2026-11-07 MT smart-ensemble: đã lưu ['46', '02'] → bản sửa ['02', '46'] (giao [])
+  2026-11-07 MT smart-ml: đã lưu ['91', '02'] → bản sửa ['02', '58'] (giao ['02', '58', '14', '91'])
+  2026-11-08 MB smart-ensemble: đã lưu ['31', '90'] → bản sửa ['31', '54'] (giao [])
+  2026-11-08 MB smart-ml: đã lưu ['54', '84'] → bản sửa ['54', '07'] (giao ['54'])
+  2026-11-08 MT smart-ensemble: đã lưu ['64', '12'] → bản sửa ['12', '64'] (giao [])
+  2026-11-08 MT smart-ml: đã lưu ['91', '96'] → bản sửa ['12', '09'] (giao ['12', '09', '96', '91'])
+
+Q3_XAC_DINH=DAT

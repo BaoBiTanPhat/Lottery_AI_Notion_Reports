@@ -1,0 +1,13 @@
+# Q3 · FU-530 cài K1b scheduler.py — chế độ kiem_truoc · 07/12/2026 12:41:58
+  sha_may_chu: 9dbf20941b62bb94
+  pid: 2915193
+  active: active
+  health: 200
+  khach_choi: 401
+  khach_money_board: 401
+  sha_ban_sua: 520352c9c1fc068f · sha_kho: 9dbf20941b62bb94
+  diff bản đang chạy → bản sửa: 4 dòng (2 bỏ · 2 thêm)
+  ngày 2026-12-07: smart-* [('MT', 'smart-ensemble', 'auto_daily', '05:00:07'), ('MT', 'smart-ml', 'auto_daily', '05:00:08'), ('MN', 'smart-ensemble', 'auto_daily', '05:00:12'), ('MN', 'smart-ml', 'auto_daily', '05:00:13'), ('MB', 'smart-ensemble', 'auto_daily', '05:00:17'), ('MB', 'smart-ml', 'auto_daily', '05:00:18')] · bundle ACTIVE [['MN', 1, 1388]] · đánh giá model []
+  điều kiện ngày D (cho --cai): CHƯA — MB chưa có lượt smart-* rerun_post_mt · bundle ACTIVE ngày 2026-12-07: ['MN'] (phải đủ 3 miền) · lượt đánh giá model 18:45 chưa ghi xong cả 3 miền (đã có [])
+  khung giờ bây giờ: KHÔNG — 12:41 — việc đổi số chỉ cài sau 18:45 (để cả ngày D chạy mã cũ, ngày D+1 chạy mã mới trọn vẹn)
+KIEM_TRUOC_FU530=DAT (phần mã + dịch vụ; điều kiện ngày D / giờ xét lúc --cai)
