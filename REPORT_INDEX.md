@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-08 10:32:00 (giờ VN) · **594 thư mục báo cáo**
+**Sinh lúc:** 2026-12-08 10:48:05 (giờ VN) · **595 thư mục báo cáo**
 
-**Mới nhất: `V11319`** — RUT LAI RL112 PHAN LOAI FU537 · 2026-12-08
+**Mới nhất: `V11320`** — FU523 V2 PHAN1 ANH 4 NHAN · 2026-12-08
 
-- [REPORT_V11319.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11319_RUT_LAI_RL112_PHAN_LOAI_FU537_20261208/REPORT_V11319.md)
-- [CONVERSATION_CONTEXT_V11319_20261208.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11319_RUT_LAI_RL112_PHAN_LOAI_FU537_20261208/CONVERSATION_CONTEXT_V11319_20261208.md)
+- [REPORT_V11320.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11320_FU523_V2_PHAN1_ANH_4_NHAN_20261208/REPORT_V11320.md)
+- [CONVERSATION_CONTEXT_V11320_20261208.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11320_FU523_V2_PHAN1_ANH_4_NHAN_20261208/CONVERSATION_CONTEXT_V11320_20261208.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11320` | 2026-12-08 | FU523 V2 PHAN1 ANH 4 NHAN | [REPORT_V11320.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11320_FU523_V2_PHAN1_ANH_4_NHAN_20261208/REPORT_V11320.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11320_FU523_V2_PHAN1_ANH_4_NHAN_20261208/CONVERSATION_CONTEXT_V11320_20261208.md) | ✓ |
 | `V11319` | 2026-12-08 | RUT LAI RL112 PHAN LOAI FU537 | [REPORT_V11319.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11319_RUT_LAI_RL112_PHAN_LOAI_FU537_20261208/REPORT_V11319.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11319_RUT_LAI_RL112_PHAN_LOAI_FU537_20261208/CONVERSATION_CONTEXT_V11319_20261208.md) | ✓ |
 | `V11318` | 2026-12-08 | TRA LOI 0942 FU537 DEM SIET FU462 DIEU KIEN | [REPORT_V11318.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11318_TRA_LOI_0942_FU537_DEM_SIET_FU462_DIEU_KIEN_20261208/REPORT_V11318.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11318_TRA_LOI_0942_FU537_DEM_SIET_FU462_DIEU_KIEN_20261208/CONVERSATION_CONTEXT_V11318_20261208.md) | ✓ |
 | `V11317` | 2026-12-08 | Q11 MUC6 MO TA CHINH SACH DA CAI | [REPORT_V11317.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11317_Q11_MUC6_MO_TA_CHINH_SACH_DA_CAI_20261208/REPORT_V11317.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11317_Q11_MUC6_MO_TA_CHINH_SACH_DA_CAI_20261208/CONVERSATION_CONTEXT_V11317_20261208.md) | ✓ |

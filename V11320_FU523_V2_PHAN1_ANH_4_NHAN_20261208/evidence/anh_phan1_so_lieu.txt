@@ -1,0 +1,12 @@
+# FU-523 v2 phần 1 — số liệu ảnh · dữ liệu đọc 2026-12-08T10:38:00+07:00 (DB máy chủ, chỉ đọc)
+① 54 bundle 2026-11-20 → 2026-12-07 · nhãn khách hiện tại × số model gốc trong phiếu bạch thủ:
+   Khá mạnh   · 2–3 gốc: 12
+   Khá mạnh   · ≤ 1 gốc: 6
+   Rất mạnh   · 2–3 gốc: 31
+   Rất mạnh   · ≤ 1 gốc: 2
+   Rất mạnh   · ≥ 4 gốc: 1
+   Trung bình · ≤ 1 gốc: 2
+   ví dụ: MN 2026-12-04 BT 73: Rất mạnh → 4 phiếu · 1 gốc + 3 gộp | MT 2026-12-06 BT 64: Rất mạnh → 4 phiếu · 2 gốc + 2 gộp | MN 2026-11-30 BT 83: Khá mạnh → 3 phiếu · 1 gốc + 2 gộp
+② MB 2026-12-07: lstm trước ["12", "44"] sau ["26", "87"] · meta-learning trước ["68", "88"] sau ["22", "68"] · random-forest trước ["68", "46"] sau ["68", "46"] · smart-ensemble trước ["68", "88"] sau ["68", "22"]
+③ combo-super MN 05/12: cảnh báo ['Tín hiệu tốt: Miền Nam Thứ 7 lịch sử mạnh (weight=2.00)', 'Coverage thấp: chỉ 3/8 models hoạt động', 'Độ mạnh trung bình thấp (4.7/10) — cần cẩn thận'] · yếu tố hot_cold ở số ['69', '84']
+④ app_settings rules: chung 5 · MN 5 · MT 5 · MB 6 · mặc định trong mã 2.5

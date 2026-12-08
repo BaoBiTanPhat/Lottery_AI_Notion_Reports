@@ -2,16 +2,17 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-08 10:32:00 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-08 10:48:05 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
+| `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD + ô Fix 7 theo miền: ảnh khung ④ (FU-523  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-462` | `DD0912-4` | Dời ảnh chụp DB cũ — điều kiện QD-091 câu 15 đo 6/7 đêm (chạy lại sáng | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-535` | `SC0912-5` | Q11 nhóm A — mục 6 ĐÃ CÀI 08/12 07:08 (mô tả prediction_policies); đợt | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD mọi khoá đổi được đường official + ô Fix  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-523` | `UI1312` | Ảnh đề xuất v2 — PHẦN 1 xong (4 chỗ: Q11 mục 10 | **13/12** | `AWAITING_OWNER_OK` |
 | `FU-531` | `QD1312-6` | Q12 bản 4 — C3 (a) phần tài liệu ĐÃ LÀM (RL-111); chú thích mã cài tối | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-530` | `SC1312-7` | Q3 K1b — ĐÃ CHẠY TỰ NHIÊN MN | **13/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-524` | `QD1312-4` | Q7 tối 07/12: lượt MT | **13/12** | `OWNER_DECISION_NEEDED` |
@@ -20,7 +21,6 @@
 | `FU-429` | `SC1312-2` | Ghi đè MN V10640: bản ghi FINAL mô tả số TRƯỚC ghi đè — phạm vi mở rộn | **13/12** | `MEASURED_ROOT_CAUSE_FOUND` |
 | `FU-516` | `KS1312-5` | 3 model token ACTIVE — KHÔNG đóng với lý do «cửa khẩn cấp còn gọi được | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-494` | `DD1312-3` | (6) MB học / dự đoán lệch đặc trưng — SỬA mô tả: 3 ML (meta | **13/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-523` | `UI1312` | Ảnh đề xuất gộp bản v2 — thêm ẩn tỉ lệ «WR» trộn | **13/12** | `READY_TO_BUILD_UI_TEST_ONLY` |
 | `FU-434` | `SC1312-3` | Nhánh hết giờ không ghi dòng chẩn đoán — PHÁT HIỆN: cố ý từ thiết kế ( | **13/12** | `MEASURED_ROOT_CAUSE_FOUND` |
 | `FU-387` | `SC1312-4` | CƠ CHẾ RELOAD CỦA API DEPLOY CHƯA BAO GIỜ ĐẤU NỐI — GIỮ — agent làm (r | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-488` | `DD1312-2` | Cấu hình chết mt_rerun_post_mn_boost — chỉ là nhãn metadata trong bund | **13/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -51,7 +51,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11319` — RUT LAI RL112 PHAN LOAI FU537 (2026-12-08)
+**Báo cáo mới nhất:** `V11320` — FU523 V2 PHAN1 ANH 4 NHAN (2026-12-08)
 
 ---
 
