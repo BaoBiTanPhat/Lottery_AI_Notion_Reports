@@ -1,0 +1,25 @@
+# Q11 mục 6 — kiểm trigger / view / nơi đọc · 2026-12-08 11:47:19 (DB máy chủ chỉ đọc + kho)
+  (1) trigger trong DB: 0 · trên / nhắc prediction_policies: 0 
+  (2) view nhắc prediction_policies: 0 
+  (3) 5 dòng hiện tại:
+      lo3_prefix: v1_frequency · frequency_cooccurrence · tham số {"tail_source":"single_pick_top1","prefix_method":"argmax_frequency","lookback_days":90,"min_occurrences":10,"fallback":"neighbor_plus_minus_1"} · mô tả bắt đầu «[Q11-6 · QD-099 · 08/12/2026 — mô tả the…» ✓
+      shell_arch: v13_responsive · role_based_split · tham số {"user_entry":"/du-doan","admin_entry":"/app","search":"utility_shared","viewer":"/viewer","responsive":"compact_nowrap_3bp"} · mô tả bắt đầu «Shell architecture V13: user/admin role-…» (ngoài mục 6)
+      single_pick: v1_aggregated_top1 · aggregated_top1 · tham số {"source":"combo_super.main_numbers[0]","eval_field":"daily_eval_log.top1_hit"} · mô tả bắt đầu «[Q11-6 · QD-099 · 08/12/2026 — mô tả the…» ✓
+      two_pick: v1_aggregated_top2 · aggregated_top2 · tham số {"source":"combo_super.main_numbers[0:2]","eval_field":"predictions.hit_count"} · mô tả bắt đầu «[Q11-6 · QD-099 · 08/12/2026 — mô tả the…» ✓
+      xien2: v1_same_prediction · same_prediction_pair · tham số {"source":"combo_super.main_numbers[0:2]","verify":"both_hit_same_draw"} · mô tả bắt đầu «[Q11-6 · QD-099 · 08/12/2026 — mô tả the…» ✓
+      xien3: v1_gated_top3 · gated_top3 · tham số {"source":"combo_super.sorted_nums[0:3]","gate_threshold":0.40,"gate_logic":"score_ratio","fallback":"skip_xien3_if_gate_fail"} · mô tả bắt đầu «[Q11-6 · QD-099 · 08/12/2026 — mô tả the…» ✓
+  nơi đọc trong mã (git grep web/, bỏ công cụ _v1xxxx đo/kiểm): 13 dòng
+      web/backend/_backfill_bundles.py:111:        FROM prediction_policies 
+      web/backend/main.py:9816:      Layer 2: Policy strategies from `prediction_policies` table
+      web/backend/main.py:10384:        FROM prediction_policies 
+      web/backend/migration_final_bundles.py:7:  Layer 2: prediction_policies (strategy governance)
+      web/backend/migration_prediction_policies.py:3:DB Migration: Create prediction_policies table + seed initial data.
+      web/backend/migration_prediction_policies.py:23:CREATE TABLE IF NOT EXISTS prediction_policies (
+      web/backend/migration_prediction_policies.py:81:INSERT OR IGNORE INTO prediction_policies 
+      web/backend/migration_prediction_policies.py:92:    print(f"=== DB Migration: prediction_policies ===")
+      web/backend/migration_prediction_policies.py:103:    cur.execute("SELECT name FROM sqlite_master WHERE type='table' AND name='prediction_policies'")
+      web/backend/migration_prediction_policies.py:107:        print("Table prediction_policies already exists — checking data...")
+      web/backend/migration_prediction_policies.py:108:        cur.execute("SELECT COUNT(*) FROM prediction_policies")
+      web/backend/migration_prediction_policies.py:112:        print("Creating table prediction_policies...")
+      web/backend/migration_prediction_policies.py:134:    cur.execute("SELECT policy_key, policy_version, strategy, rollout_phase, is_active FROM predictio
+KIEM_TRIGGER_MUC6=DAT · trigger 0 · view 0 · 5 dòng Q11-6 ✓ · gate xiên 3 0.4

@@ -2,17 +2,17 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-08 10:48:05 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-08 11:51:56 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
+| `FU-462` | `DD0912-4` | Dời ảnh chụp DB cũ — QD-100 điểm 6: DỪNG ở kiểm điều kiện, chờ mã QD d | **09/12** | `OWNER_DECISION_NEEDED` |
+| `FU-535` | `SC0912-5` | Q11 nhóm A — mục 6 kiểm thêm: DB 0 trigger | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD + ô Fix 7 theo miền: ảnh khung ④ (FU-523  | **09/12** | `OWNER_DECISION_NEEDED` |
-| `FU-462` | `DD0912-4` | Dời ảnh chụp DB cũ — điều kiện QD-091 câu 15 đo 6/7 đêm (chạy lại sáng | **09/12** | `READY_NOT_DEPLOYED` |
-| `FU-535` | `SC0912-5` | Q11 nhóm A — mục 6 ĐÃ CÀI 08/12 07:08 (mô tả prediction_policies); đợt | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-523` | `UI1312` | Ảnh đề xuất v2 — PHẦN 1 xong (4 chỗ: Q11 mục 10 | **13/12** | `AWAITING_OWNER_OK` |
+| `FU-523` | `UI1312` | Ảnh đề xuất v2 phần 1 — điều kiện ①–④ đã kiểm (QD-100 điểm 4), ảnh bản | **13/12** | `AWAITING_OWNER_OK` |
 | `FU-531` | `QD1312-6` | Q12 bản 4 — C3 (a) phần tài liệu ĐÃ LÀM (RL-111); chú thích mã cài tối | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-530` | `SC1312-7` | Q3 K1b — ĐÃ CHẠY TỰ NHIÊN MN | **13/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-524` | `QD1312-4` | Q7 tối 07/12: lượt MT | **13/12** | `OWNER_DECISION_NEEDED` |
@@ -28,7 +28,7 @@
 | `FU-324` | `KS1312` | MỞ LẠI — dọn lối ghi không đóng tay, THIẾT KẾ ĐÚNG — GIỮ — agent làm ( | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-327` | `KS1312-1` | Cổng chặn kết luận khi nguồn 0 dòng — ĐÃ DỰNG — GIỮ — agent làm (rà mụ | **13/12** | `READY_NOT_DEPLOYED` |
 | `FU-534` | `KS1412-1` | Phép 10 `_v10800` in giờ ghi khoá tuần THẬT — chờ lượt cron thứ Hai 14 | **14/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-537` | `KS1512` | Cổng rút lại `_v11085` — số đúng sau RL-112: phương án e +11 (2 thiếu  | **15/12** | `OWNER_DECISION_NEEDED` |
+| `FU-537` | `KS1512` | Cổng rút lại — QD-100 điểm 5: thử phương án e ở CHẾ ĐỘ CẢNH BÁO trước  | **15/12** | `OWNER_DECISION_NEEDED` |
 | `FU-285` | `DO0709` | Bản đóng băng vs bản học lại ML — GIỮ MỞ BLOCKED (đối chiếu FU-459, V1 | **15/12** | `BLOCKED` |
 | `FU-154` | `TDLX-154` | V88 6 tab mới (Phase Checkpoints trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` | **15/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-155` | `TDLX-155` | V89 6 tab (Phase Findings trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` (agent | **15/12** | `MEASURED_ROOT_CAUSE` |
@@ -51,7 +51,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11320` — FU523 V2 PHAN1 ANH 4 NHAN (2026-12-08)
+**Báo cáo mới nhất:** `V11321` — CHI THI 0812 QD100 RL113 FU462 FU523 DIEU KIEN (2026-12-08)
 
 ---
 

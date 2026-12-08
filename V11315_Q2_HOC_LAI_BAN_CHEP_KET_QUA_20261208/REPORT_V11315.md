@@ -17,6 +17,8 @@ Học lại trên bản chép với MT ≤ d (nhánh **S**) — cùng hạt gi�
 | chống rò (khai trong sổ, `chong_ro`) | G 0/22 · S 0/22 ngày đặc trưng đổi khi xoá dữ liệu ngoài mốc; thử chặn 22/22 | **ĐẠT** |
 | G tái tạo phiếu production đã lưu? | 3/111 (ngày × cây) | **CHƯA KIỂM ĐƯỢC** — production học lại hằng tuần + không đặt hạt giống |
 
+> ⚠ **ĐÍNH CHÍNH phạm vi — RL-113 (08/12/2026 · QD-100 điểm 2 · REPORT_V11315 mục 1 (bảng phép đăng ký)):** «chống rò ĐẠT» = phép kiểm HÀM DỰNG ĐẶC TRƯNG trên 22 ngày mẫu, chạy SAU lượt G/S — không chứng minh toàn chuỗi không rò dữ liệu tương lai; «AUC ≈ 0,51 cả hai» không đủ nói hai cách tương đương hay cách nào tốt hơn; G tái tạo 3/111 phiếu production ⇒ không phải phát lại trung thực lịch sử production. Đã RÚT LẠI các câu nói rộng hơn trong tin trả lời owner 08/12 («không có rò dữ liệu tương lai» · «không cách nào tốt hơn cách nào» · «số ra phụ thuộc cách học nhiều hơn phụ thuộc dữ liệu»). Quyết định đã dựa vào: không cutover (GIỮ) · đóng FU-536 ở phạm vi «đã thực hiện và báo cáo thí nghiệm» (GIỮ). Chi tiết: sổ rút lại (kho riêng) RL-113.
+
 **Đọc chung (không vượt dữ kiện):** AUC lúc học G {'meta-learning': 0.5125, 'xgboost': 0.5252, 'random-forest': 0.5249} · S {'meta-learning': 0.5102, 'xgboost': 0.5145, 'random-forest': 0.5177} — cả hai sát 0,5 (gần ngẫu nhiên). Một thay đổi nhỏ trong cách học đã đổi 2 số ở
 59–89% ngày, trong khi phân bố đặc trưng gần như không đổi ⇒ phiếu ML MB **rất nhạy với chi tiết học**, không phải dấu hiệu cách nào tốt hơn. **Không chấm
 trúng/trượt** (QD-085 G1; n cần 590 ngày cho +5 điểm — sổ đăng ký) ⇒ không có căn cứ đổi model; **không cutover** (chỉ thị).
@@ -57,6 +59,8 @@ Không có lời mới của owner trong phiên sáng 08/12.
   phục vụ phát lại MB 06/12) đã ĐẠT trước đó (07/12) ⇒ bộ phát lại trung thực.
 - Báo cả kết quả bất lợi: (1) không xác nhận giả thuyết lệch học/chạy; G không tái tạo được production.
 - Không đề xuất đổi model: không có thước chất lượng nào được phép dùng (QD-085 G1) và AUC hai nhánh như nhau.
+
+> ⚠ **ĐÍNH CHÍNH phạm vi — RL-113 (08/12/2026 · QD-100 điểm 2 · REPORT_V11315 mục 4):** «chống rò ĐẠT» = phép kiểm HÀM DỰNG ĐẶC TRƯNG trên 22 ngày mẫu, chạy SAU lượt G/S — không chứng minh toàn chuỗi không rò dữ liệu tương lai; «AUC ≈ 0,51 cả hai» không đủ nói hai cách tương đương hay cách nào tốt hơn; G tái tạo 3/111 phiếu production ⇒ không phải phát lại trung thực lịch sử production. Đã RÚT LẠI các câu nói rộng hơn trong tin trả lời owner 08/12 («không có rò dữ liệu tương lai» · «không cách nào tốt hơn cách nào» · «số ra phụ thuộc cách học nhiều hơn phụ thuộc dữ liệu»). Quyết định đã dựa vào: không cutover (GIỮ) · đóng FU-536 ở phạm vi «đã thực hiện và báo cáo thí nghiệm» (GIỮ). Chi tiết: sổ rút lại (kho riêng) RL-113.
 
 ## 5. Đã làm gì
 

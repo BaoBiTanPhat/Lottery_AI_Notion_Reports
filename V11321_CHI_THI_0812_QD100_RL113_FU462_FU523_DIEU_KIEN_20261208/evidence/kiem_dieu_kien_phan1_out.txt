@@ -1,0 +1,17 @@
+# FU-523 v2 phần 1 — kiểm điều kiện ① ② · đo 2026-12-08 11:45:36 (DB máy chủ, chỉ đọc)
+
+## ① ngày ghi đè MN — số bạch thủ có dòng phiếu không
+  2026-11-07 MN BT 52 · consensus strong · hạng 1 = 65 (2 phiếu) · dòng phiếu của BT: hạng 2 · 4 phiếu ['gpt-oss-120b', 'meta-learning', 'smart-ml', 'smart-ensemble']
+  2026-11-11 MN BT 04 · consensus moderate · hạng 1 = 92 (2 phiếu) · dòng phiếu của BT: hạng 4 · 3 phiếu ['xgboost', 'meta-learning', 'smart-ensemble']
+  2026-11-14 MN BT 19 · consensus strong · hạng 1 = 85 (4 phiếu) · dòng phiếu của BT: hạng 2 · 5 phiếu ['combo-super', 'random-forest', 'xgboost', 'meta-learning', 'smart-ensemble']
+
+## ② MB — số «trước KQ» của từng model đến từ lượt nào (giờ VN = log_time + 7)
+  2026-12-01: combo-no-token trước ['55', '28'] ⇐ lượt 16:38:24 · lstm trước ['28', '24'] ⇐ lượt 16:38:24 · meta-learning trước ['66', '80'] ⇐ lượt 16:38:24 · random-forest trước ['18', '55'] ⇐ lượt 16:38:25 · smart-ensemble trước ['66', '28'] ⇐ lượt 16:38:21 · smart-ml trước ['55', '02'] ⇐ lượt 16:38:22 · xgboost trước ['02', '80'] ⇐ lượt 16:38:24
+  2026-12-02: combo-no-token trước ['74', '59'] ⇐ lượt 16:34:45 · lstm trước ['59', '31'] ⇐ lượt 16:34:45 · meta-learning trước ['74', '20'] ⇐ lượt 16:34:45 · random-forest trước ['21', '02'] ⇐ lượt 16:34:46 · smart-ensemble trước ['59', '74'] ⇐ lượt 16:34:42 · smart-ml trước ['74', '43'] ⇐ lượt 16:34:43 · xgboost trước ['43', '74'] ⇐ lượt 16:34:45
+  2026-12-03: combo-no-token trước ['34', '69'] ⇐ lượt 16:35:47 · lstm trước ['27', '53'] ⇐ lượt 16:35:47 · meta-learning trước ['69', '15'] ⇐ lượt 16:35:47 · random-forest trước ['15', '13'] ⇐ lượt 16:35:48 · smart-ensemble trước ['34', '69'] ⇐ lượt 16:35:44 · smart-ml trước ['15', '13'] ⇐ lượt 16:35:45 · xgboost trước ['15', '69'] ⇐ lượt 16:35:47
+  2026-12-04: combo-no-token trước ['90', '43'] ⇐ lượt 16:38:44 · lstm trước ['36', '57'] ⇐ lượt 16:38:44 · meta-learning trước ['74', '90'] ⇐ lượt 16:38:44 · random-forest trước ['90', '42'] ⇐ lượt 16:38:45 · smart-ensemble trước ['74', '36'] ⇐ lượt 16:38:42 · smart-ml trước ['90', '97'] ⇐ lượt 16:38:43 · xgboost trước ['43', '97'] ⇐ lượt 16:38:45
+  2026-12-05: combo-no-token trước ['55', '14'] ⇐ lượt 16:39:46 · lstm trước ['34', '71'] ⇐ lượt 16:39:46 · meta-learning trước ['55', '38'] ⇐ lượt 16:39:46 · random-forest trước ['14', '32'] ⇐ lượt 16:39:47 · smart-ensemble trước ['55', '34'] ⇐ lượt 16:39:43 · smart-ml trước ['18', '60'] ⇐ lượt 16:39:44 · xgboost trước ['60', '55'] ⇐ lượt 16:39:47
+  2026-12-06: combo-no-token trước ['33', '84'] ⇐ lượt 16:38:43 · lstm trước ['84', '68'] ⇐ lượt 16:38:44 · meta-learning trước ['33', '18'] ⇐ lượt 16:38:44 · random-forest trước ['33', '37'] ⇐ lượt 16:38:44 · smart-ensemble trước ['33', '84'] ⇐ lượt 16:38:41 · smart-ml trước ['33', '18'] ⇐ lượt 16:38:42 · xgboost trước ['33', '18'] ⇐ lượt 16:38:44
+  2026-12-07: combo-no-token trước ['68', '88'] ⇐ lượt 16:40:55 · lstm trước ['12', '44'] ⇐ lượt 16:40:55 · meta-learning trước ['68', '88'] ⇐ lượt 16:40:55 · random-forest trước ['68', '46'] ⇐ lượt 16:40:56 · smart-ensemble trước ['68', '88'] ⇐ lượt 16:40:52 · smart-ml trước ['68', '88'] ⇐ lượt 16:40:53 · xgboost trước ['88', '87'] ⇐ lượt 16:40:55
+
+KẾT QUẢ ① dòng phiếu BT ngày ghi đè: 3/3 có · ② số «trước KQ» MB khớp lượt 16:00–17:29: 49/49 · giờ lượt 16:34:42 → 16:40:56

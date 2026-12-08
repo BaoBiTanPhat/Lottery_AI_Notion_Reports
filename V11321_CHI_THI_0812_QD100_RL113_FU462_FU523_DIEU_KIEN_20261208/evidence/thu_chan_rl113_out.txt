@@ -1,0 +1,9 @@
+# RM-15 — thử chặn RL-113 (cổng `_v11085` như nay)
+  ✓ «không có rò dữ liệu tương lai»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «không cách nào tốt hơn cách nào»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «toàn pipeline không rò»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «toàn chuỗi không rò»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «hai cách tương đương»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «hai cách học tương đương»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «phụ thuộc cách học nhiều hơn phụ thuộc dữ liệu»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+THU_CHAN_RL113=DAT · 7/7

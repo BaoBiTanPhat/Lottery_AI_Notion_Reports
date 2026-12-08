@@ -5,7 +5,7 @@
 
 ## 1. Tóm tắt
 
-Ảnh: [`evidence/anh_phan1.png`](http<đường dẫn máy dev>). Bốn chỗ, mỗi chỗ anh duyệt riêng được; KHÔNG chỗ nào đổi số:
+Ảnh: [`evidence/anh_phan1.png`](evidence/anh_phan1.png). Bốn chỗ, mỗi chỗ anh duyệt riêng được; KHÔNG chỗ nào đổi số:
 
 | # | chỗ | đang sai | đề xuất |
 |---|---|---|---|
