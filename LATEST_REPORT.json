@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-08 19:25:16",
- "tong_thu_muc": 604,
- "latest_version": "V11329",
+ "_sinh_luc_vn": "2026-12-09 05:51:30",
+ "tong_thu_muc": 605,
+ "latest_version": "V11330",
  "latest": {
-  "version": "V11329",
-  "ngay": "2026-12-08",
-  "chu_de": "MB TIEN BA MIEN SO DAI NGAU NHIEN",
-  "thu_muc": "V11329_MB_TIEN_BA_MIEN_SO_DAI_NGAU_NHIEN_20261208",
+  "version": "V11330",
+  "ngay": "2026-12-09",
+  "chu_de": "FU462 HO SO PHAM VI LUOT 0500",
+  "thu_muc": "V11330_FU462_HO_SO_PHAM_VI_LUOT_0500_20261209",
   "bao_cao": [
-   "V11329_MB_TIEN_BA_MIEN_SO_DAI_NGAU_NHIEN_20261208/REPORT_V11329.md"
+   "V11330_FU462_HO_SO_PHAM_VI_LUOT_0500_20261209/REPORT_V11330.md"
   ],
   "ngu_canh": [
-   "V11329_MB_TIEN_BA_MIEN_SO_DAI_NGAU_NHIEN_20261208/CONVERSATION_CONTEXT_V11329_20261208.md"
+   "V11330_FU462_HO_SO_PHAM_VI_LUOT_0500_20261209/CONVERSATION_CONTEXT_V11330_20261209.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11330",
+   "ngay": "2026-12-09",
+   "chu_de": "FU462 HO SO PHAM VI LUOT 0500",
+   "thu_muc": "V11330_FU462_HO_SO_PHAM_VI_LUOT_0500_20261209",
+   "bao_cao": [
+    "V11330_FU462_HO_SO_PHAM_VI_LUOT_0500_20261209/REPORT_V11330.md"
+   ],
+   "ngu_canh": [
+    "V11330_FU462_HO_SO_PHAM_VI_LUOT_0500_20261209/CONVERSATION_CONTEXT_V11330_20261209.md"
+   ]
+  },
   {
    "version": "V11329",
    "ngay": "2026-12-08",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11316_F05_HUONG_DAN_VAN_HANH_20261208/CONVERSATION_CONTEXT_V11316_20261208.md"
-   ]
-  },
-  {
-   "version": "V11315",
-   "ngay": "2026-12-08",
-   "chu_de": "Q2 HOC LAI BAN CHEP KET QUA",
-   "thu_muc": "V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208",
-   "bao_cao": [
-    "V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208/REPORT_V11315.md"
-   ],
-   "ngu_canh": [
-    "V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208/CONVERSATION_CONTEXT_V11315_20261208.md"
    ]
   }
  ]

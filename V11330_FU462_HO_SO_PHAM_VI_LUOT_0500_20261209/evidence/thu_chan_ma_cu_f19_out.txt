@@ -1,0 +1,21 @@
+# RM-15 — bộ thử chặn MỚI (09/12) chạy với công cụ dời bản HEAD (trước sửa 09/12) · thư mục tạm đã xoá: True
+  mã thoát bộ thử trên mã cũ: 1 (mong 1)
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+  ✓ T3b DAT nhưng KHÔNG có --qd ⇒ dừng, 0 mốc dời (QD-100 điểm 6)
+  ✓ T3c --qd QD-000 không có trong sổ ⇒ dừng, 0 mốc dời (QD-100 điểm 6)
+  ✓ T3d --qd QD-902 chưa duyệt ⇒ dừng, 0 mốc dời (QD-100 điểm 6)
+  ✓ T3e --qd QD-903 không nhắc FU-462 ⇒ dừng, 0 mốc dời (QD-100 điểm 6)
+  ✓ T4 tệp DAT ⇒ dời đúng 2 mốc cũ · SHA256SUMS + mục lục · mốc manifest giữ · kiểm nơi nhận tự chạy DAT
+  ✓ T4b --kiem-dich nơi nhận sạch ⇒ DAT (băm khớp + quick_check ok)
+  ✓ T4c hỏng MỘT byte ở nơi nhận ⇒ HONG (băm lệch)
+  ✓ T4d .db thay bằng rác + SHA256SUMS sửa cho khớp ⇒ HONG (phép mở chỉ đọc bắt được)
+  ✓ T5 --tra-lai ⇒ 2 mốc về chỗ cũ, giống từng byte
+  ✗ T5b --kiem-dich sau --tra-lai ⇒ DAT · 0 mốc (mục lục ghi dấu đã trả, không báo «thiếu ở nơi nhận» giả)
+  ✓ T6 kho tạm chưa tệp nào trỏ tới ⇒ chạy khô DỜI 2 mốc cũ
+  ✗ T6b --doi lại sau khi đã trả ⇒ dời lại đúng 2 mốc (mục lục không chặn nhầm) · kiểm nơi nhận DAT; --tra-lai ⇒ về đủ, giống từng byte
+  ✗ T7 tệp theo dõi (JSON gạch chéo ngược kép) trỏ mốc A + tệp bị .gitignore trỏ mốc B ⇒ chạy khô GIỮ cả hai, DỜI 0 · mẫu git grep cũ không thấy A
+  ✓ T7b --doi (QD + DAT) ⇒ 0 mốc dời — hai mốc được trỏ tới ở lại
+
+  phép MỚI trượt trên mã cũ: 3/3 (T5b, T6b, T7)
+  phép khác vẫn đạt trên mã cũ: 14/14 (T7b đạt cả hai bản: mã cũ không dời vì mục lục chặn, mã mới vì luật giữ — không dùng làm bằng chứng)
+THU_CHAN_MA_CU_F19=DAT
