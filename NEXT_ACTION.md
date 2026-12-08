@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-08 06:49:05 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-08 07:01:31 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -16,7 +16,6 @@
 | `FU-530` | `SC1312-7` | Q3 K1b — ĐÃ CHẠY TỰ NHIÊN MN | **13/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-524` | `QD1312-4` | Q7 tối 07/12: lượt MT | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-529` | `QD1312-5` | Q10 «hai lựa chọn» — ảnh 4 lựa chọn bằng ví dụ thật + chi phí nếu chơi | **13/12** | `OWNER_DECISION_NEEDED` |
-| `FU-527` | `TK1312` | F05 hướng dẫn vận hành một trang (thiết kế FINAL, ưu tiên P0) — chưa l | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-493` | `KS1312-2` | Học lại: seed + cổng kiểm hợp lệ + lưới đỡ xét mọi tệp — KHÔNG chặn FI | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-429` | `SC1312-2` | Ghi đè MN V10640: bản ghi FINAL mô tả số TRƯỚC ghi đè — phạm vi mở rộn | **13/12** | `MEASURED_ROOT_CAUSE_FOUND` |
 | `FU-516` | `KS1312-5` | 3 model token ACTIVE — KHÔNG đóng với lý do «cửa khẩn cấp còn gọi được | **13/12** | `MEASURED_ROOT_CAUSE` |
@@ -52,7 +51,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11315` — Q2 HOC LAI BAN CHEP KET QUA (2026-12-08)
+**Báo cáo mới nhất:** `V11316` — F05 HUONG DAN VAN HANH (2026-12-08)
 
 ---
 
