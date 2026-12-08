@@ -1,0 +1,11 @@
+# Q11 mục 6 — mô tả prediction_policies — chế độ cai · 08/12/2026 07:08:41
+[0] phép tĩnh main.py: ĐẠT — bundle chỉ đọc 4 cột (không đọc description), xiên 3 đọc gate_threshold mặc định 0,40
+[0] main.py máy chủ 245d0219cacf240e · kho 245d0219cacf240e · KHỚP
+[1] single_pick: mô tả trước = CŨ · sau = MỚI · các cột khác GIỮ NGUYÊN · gate None
+[1] two_pick: mô tả trước = CŨ · sau = MỚI · các cột khác GIỮ NGUYÊN · gate None
+[1] lo3_prefix: mô tả trước = CŨ · sau = MỚI · các cột khác GIỮ NGUYÊN · gate None
+[1] xien2: mô tả trước = CŨ · sau = MỚI · các cột khác GIỮ NGUYÊN · gate None
+[1] xien3: mô tả trước = CŨ · sau = MỚI · các cột khác GIỮ NGUYÊN · gate 0.4
+[2] số dòng ghi 5 · tệp sao (máy chủ, kho riêng)
+
+CAI_Q11_MUC6=DAT

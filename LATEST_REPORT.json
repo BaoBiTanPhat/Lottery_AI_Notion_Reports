@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-08 07:01:31",
- "tong_thu_muc": 591,
- "latest_version": "V11316",
+ "_sinh_luc_vn": "2026-12-08 07:10:09",
+ "tong_thu_muc": 592,
+ "latest_version": "V11317",
  "latest": {
-  "version": "V11316",
+  "version": "V11317",
   "ngay": "2026-12-08",
-  "chu_de": "F05 HUONG DAN VAN HANH",
-  "thu_muc": "V11316_F05_HUONG_DAN_VAN_HANH_20261208",
+  "chu_de": "Q11 MUC6 MO TA CHINH SACH DA CAI",
+  "thu_muc": "V11317_Q11_MUC6_MO_TA_CHINH_SACH_DA_CAI_20261208",
   "bao_cao": [
-   "V11316_F05_HUONG_DAN_VAN_HANH_20261208/REPORT_V11316.md"
+   "V11317_Q11_MUC6_MO_TA_CHINH_SACH_DA_CAI_20261208/REPORT_V11317.md"
   ],
   "ngu_canh": [
-   "V11316_F05_HUONG_DAN_VAN_HANH_20261208/CONVERSATION_CONTEXT_V11316_20261208.md"
+   "V11317_Q11_MUC6_MO_TA_CHINH_SACH_DA_CAI_20261208/CONVERSATION_CONTEXT_V11317_20261208.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11317",
+   "ngay": "2026-12-08",
+   "chu_de": "Q11 MUC6 MO TA CHINH SACH DA CAI",
+   "thu_muc": "V11317_Q11_MUC6_MO_TA_CHINH_SACH_DA_CAI_20261208",
+   "bao_cao": [
+    "V11317_Q11_MUC6_MO_TA_CHINH_SACH_DA_CAI_20261208/REPORT_V11317.md"
+   ],
+   "ngu_canh": [
+    "V11317_Q11_MUC6_MO_TA_CHINH_SACH_DA_CAI_20261208/CONVERSATION_CONTEXT_V11317_20261208.md"
+   ]
+  },
   {
    "version": "V11316",
    "ngay": "2026-12-08",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11303_FU454_FU505_DONG_FU532_TRUOC_XO_20261207/CONVERSATION_CONTEXT_V11303_20261207.md"
-   ]
-  },
-  {
-   "version": "V11302",
-   "ngay": "2026-12-07",
-   "chu_de": "Q7 SANG MN 0712",
-   "thu_muc": "V11302_Q7_SANG_MN_0712_20261207",
-   "bao_cao": [
-    "V11302_Q7_SANG_MN_0712_20261207/REPORT_V11302.md"
-   ],
-   "ngu_canh": [
-    "V11302_Q7_SANG_MN_0712_20261207/CONVERSATION_CONTEXT_V11302_20261207.md"
    ]
   }
  ]

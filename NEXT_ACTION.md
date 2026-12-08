@@ -2,13 +2,13 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-08 07:01:31 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-08 07:10:09 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-535` | `SC0912-5` | Q11 nhóm A đợt 1a + 1b — ĐÃ CHẠY TỰ NHIÊN MN 08/12 (ĐẠT); MT | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-535` | `SC0912-5` | Q11 nhóm A — mục 6 ĐÃ CÀI 08/12 07:08 (mô tả prediction_policies); đợt | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD mọi khoá đổi được đường official + ô Fix  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -51,7 +51,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11316` — F05 HUONG DAN VAN HANH (2026-12-08)
+**Báo cáo mới nhất:** `V11317` — Q11 MUC6 MO TA CHINH SACH DA CAI (2026-12-08)
 
 ---
 
