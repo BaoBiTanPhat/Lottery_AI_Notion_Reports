@@ -1,0 +1,21 @@
+FU-538 — lịch sử /choi sau xác minh · chạy 2026-12-08 12:22:27 (giờ VN)
+T0 DAT · 8/8 tệp trùng sha máy chủ (_v10877_choi_history 0c66d6a036c0876e · pnl_settlement 9502216636932972 · database 2279b9a538d4c51f · vn_timezone c0656bae7fe7c67b · station_identity cb79a48eeadc403f · main 245d0219cacf240e · scheduler 520352c9c1fc068f · scraper dd6b3c448b420d32)
+T1 DAT · DB máy chủ (mode=ro) đọc lúc 2026-12-08T12:22:28+07:00 · cửa sổ 2026-12-02 → 2026-12-08 · v10861_choi_display_output 21 dòng · lottery_results 40 dòng · daily_stats 6 dòng
+C0 DAT · 18/21 dòng đã dò · 30 số: dấu của hàm = bộ dò độc lập
+THU_CHAN_C0 DAT · bộ dò độc lập bỏ đài đầu ⇒ 5 số lệch (phải > 0)
+   dòng thử: 2026-12-07 MN · số chơi ['10'] · 3 đài · dấu nền 10✓1
+   C1 sửa: đài Cà Mau giải Giải sáu/0 «8810» → «8800» (✓→✗ số 10) · cờ mn_verified = 1
+   C1 hàm: số 10 ✓1 → ✗0 · drawn=True · tiền thực nhận (nháy) 4,900,000 → 0 · cảnh báo trên dòng: None · actual_hit lưu trong bảng đầu ra = 1 (không đổi — giá trị ghi lúc tính bảng)
+C1 DAT · HÀNH VI: hàm chấm lại theo kết quả MỚI ngay lần đọc kế tiếp (không giữ dấu cũ), khớp bộ dò độc lập; KHÔNG có dấu vết nào trên dòng cho biết kết quả đã đổi sau xác minh (cờ vẫn 1, không cảnh báo)
+   C2 xoá đài Đồng Tháp (cờ mn_verified vẫn 1): drawn=True · đài 3 → 2 · chi 2,700,000 → 1,800,000 · số có dấu ✓/✗: 1
+C2 TRUOT · YÊU CẦU «thiếu đài ⇒ không ✓/✗» KHÔNG ĐẠT — hàm vẫn chấm ✓/✗ + tính tiền trên 2/3 đài vì chỉ xét cờ + «có ít nhất một đài» (FINDING)
+THU_CHAN_C2 DAT · bản vá thử: đủ 3 đài ⇒ drawn=True (phải True) · thiếu đài ⇒ drawn=False (phải False) · mã đang phục vụ thiếu đài ⇒ drawn=True — phép C2 phân biệt được mã đúng / mã sai
+C3 DAT · cờ 0 ⇒ drawn=False chi=0 (chờ) · cờ lại 1 ⇒ drawn=True số 10 ✗ (theo dữ liệu mới)
+C4 DAT · actual_hit: nơi ghi ['web\\backend\\_v10861_runtime_contract_audit.py'] · nơi đọc khác không có ⇒ không phải nguồn hiển thị (trang chỉ dùng hàm chấm lại)
+C5 DAT · 2026-10-10 → 2026-12-08: 177 miền-ngày cờ = 1 · thiếu đài so với mã: 0
+   C6 mẫu định dạng: created_at «2026-12-07T17:30:00.731212+07:00» · verified_at «2026-12-07 17:30:00»
+C6 DAT · 389 dòng đài-ngày (bundle ACTIVE): ghi trước/đúng lúc dò 389 · ghi LẠI sau khi dò 0 · bundle chưa dò 0 (chỉ GHI NHẬN — giờ ghi là lần ghi CUỐI, không có lịch sử giá trị cũ)
+C7 DAT · xoá dòng kết quả: 0 chỗ  · ghi đè (INSERT OR REPLACE / UPDATE): ['database.py:2370'] · nơi gọi hàm ghi đó: 7 (main.py:6921, main.py:6968, main.py:7073, scheduler.py:1296, scheduler.py:1476, scheduler.py:1558, scraper.py:1089) ⇒ C1 (ghi đè sau dò) có đường mã; C2 (mất đài sau dò) không có đường mã xoá — chỉ thao tác tay trên DB
+
+TÓM TẮT: T0=DAT · T1=DAT · C0=DAT · THU_CHAN_C0=DAT · C1=DAT · C2=TRUOT · THU_CHAN_C2=DAT · C3=DAT · C4=DAT · C5=DAT · C6=DAT · C7=DAT
+KIEM_FU538=XONG

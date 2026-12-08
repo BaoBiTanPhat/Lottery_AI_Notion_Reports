@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-08 12:13:43 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-08 12:28:43 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -12,7 +12,7 @@
 | `FU-535` | `SC0912-5` | Q11 nhóm A — mục 6 kiểm thêm: DB 0 trigger | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD + ô Fix 7 theo miền: ảnh khung ④ (FU-523  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-538` | `KS1312-3` | Ca kiểm thêm lịch sử /choi: kết quả bị sửa SAU xác minh | **13/12** | `READY_TO_BUILD_MEASUREMENT_ONLY` |
+| `FU-538` | `KS1312-3` | Lịch sử /choi sau xác minh — ĐO XONG: C2 cờ 1 mà mất đài ⇒ vẫn ✓/✗ + t | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-531` | `QD1312-6` | Q12 — bảng 21 ô (21/21 NO_VERIFIED_WINDOW) + hồ sơ rút gọn 5 nhóm (quy | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-493` | `KS1312-2` | Học lại: seed + cổng kiểm hợp lệ + lưới đỡ — QD-100 điểm 7: kế hoạch t | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-523` | `UI1312` | Ảnh đề xuất v2 phần 1 — điều kiện ①–④ đã kiểm (QD-100 điểm 4), ảnh bản | **13/12** | `AWAITING_OWNER_OK` |
@@ -52,7 +52,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11322` — QD100 BANG 21 O HO SO RUT GON KE HOACH (2026-12-08)
+**Báo cáo mới nhất:** `V11323` — FU538 CHOI SAU XAC MINH (2026-12-08)
 
 ---
 
