@@ -1,0 +1,7 @@
+Đo lúc 2026-12-08 18:48:06 (giờ VN) — model_daily_eval ngày 2026-12-08 (DB dịch vụ, chỉ đọc)
+kết quả xổ đã về: MB 1 đài · MN 3 đài · MT 2 đài
+   MB: 11 dòng · created_at 2026-12-08 18:45:00 → 2026-12-08 18:45:00 · id 26488–26498
+   MN: 11 dòng · created_at 2026-12-08 18:45:00 → 2026-12-08 18:45:00 · id 26499–26509
+   MT: 11 dòng · created_at 2026-12-08 18:45:00 → 2026-12-08 18:45:00 · id 26510–26520
+
+KQ_MDE_1845=XONG (đủ 3 miền mang created_at 2026-12-08 18:45:00)

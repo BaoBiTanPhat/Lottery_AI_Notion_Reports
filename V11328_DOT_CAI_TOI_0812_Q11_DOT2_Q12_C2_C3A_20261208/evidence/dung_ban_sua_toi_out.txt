@@ -1,0 +1,8 @@
+# Đợt cài tối 08/12: dựng bản sửa · phép tĩnh «bỏ docstring + print ⇒ logic giống hệt» cho chỗ «chu_thich» · chỗ «logic» chờ phép chạy
+
+   gpt_analyzer.py: cd6cd51e9d393f52 → 86abf4e39358e95b · 1 chỗ · chú thích ['C3a']: logic (bỏ docstring + print) GIỐNG HỆT
+   _v10979_early_block.py: b6ca1f44f0c2b4dd → 5ec0f3834c79fa3e · 1 chỗ · chú thích ['C2a']: logic (bỏ docstring + print) GIỐNG HỆT
+   _v10900_consistency_guard.py: cd53663d6b4802c5 → e4b3949c666fc349 · 2 chỗ · mục «logic» ['C2b']: cần phép chạy
+   scheduler.py: 520352c9c1fc068f → d22966be1484e0ba · 9 chỗ · nhật ký ['Q11-15', 'Q11-9']: logic (bỏ docstring + print + _add_log) GIỐNG HỆT · mục «logic» ['Q11-9']: cần phép chạy
+
+DUNG_TOI_0812=DAT

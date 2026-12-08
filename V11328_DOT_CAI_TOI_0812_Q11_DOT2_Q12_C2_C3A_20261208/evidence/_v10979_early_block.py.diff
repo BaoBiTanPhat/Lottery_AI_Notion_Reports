@@ -1,0 +1,14 @@
+diff --git a/web/backend/_v10979_early_block.py b/web/backend/_v10979_early_block.py
+index ac6c11a..344deba 100644
+--- a/web/backend/_v10979_early_block.py
++++ b/web/backend/_v10979_early_block.py
+@@ -68,7 +68,8 @@ VN = dt.timezone(dt.timedelta(hours=7))
+ REGIONS = ("MN", "MT", "MB")
+ 
+ # Hạn cứng — giới hạn TRÊN, không phải mục tiêu. Phải luôn bằng `_v10782_freeze.FREEZE_MARKS`;
+-# phép C10 của bộ tự kiểm canh việc này. Owner ký 31/07, V10931 dời MT/MB sang 16:58 / 17:58.
++# phép C27 của bộ tự kiểm `_v10900_consistency_guard` so bản chép này với mốc FINAL (Q12 C2 · 08/12/2026 — C10 chỉ so FREEZE_MARKS,
++# trước đó KHÔNG phép nào so HAN). Owner ký 31/07, V10931 dời MT/MB sang 16:58 / 17:58.
+ HAN = {"MN": "15:45", "MT": "16:58", "MB": "17:58"}
+ 
+ SCHEMA = """

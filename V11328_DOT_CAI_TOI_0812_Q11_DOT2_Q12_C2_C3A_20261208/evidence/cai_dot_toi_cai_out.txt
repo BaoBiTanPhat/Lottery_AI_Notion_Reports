@@ -1,0 +1,16 @@
+# Đợt cài tối 08/12 — 4 tệp (Q11-9 · Q11-15 · C2 · C3a — vết / nhật ký / chú thích / phép tự kiểm) — chế độ cai · 08/12/2026 18:51:58
+  máy chủ: sha {'scheduler.py': '520352c9c1fc068f', 'gpt_analyzer.py': 'cd6cd51e9d393f52', '_v10979_early_block.py': 'b6ca1f44f0c2b4dd', '_v10900_consistency_guard.py': 'cd53663d6b4802c5'} · PID 2990981 · active · health 200 · khách /choi 401 · bảng vốn 401
+  scheduler.py: máy chủ 520352c9c1fc068f · kho 520352c9c1fc068f · bản sửa d22966be1484e0ba
+  gpt_analyzer.py: máy chủ cd6cd51e9d393f52 · kho cd6cd51e9d393f52 · bản sửa 86abf4e39358e95b
+  _v10979_early_block.py: máy chủ b6ca1f44f0c2b4dd · kho b6ca1f44f0c2b4dd · bản sửa 5ec0f3834c79fa3e
+  _v10900_consistency_guard.py: máy chủ cd53663d6b4802c5 · kho cd53663d6b4802c5 · bản sửa e4b3949c666fc349
+  khung giờ bây giờ: được cài
+  đã thay scheduler.py 18:52:12 · giữ bản cũ trên máy chủ
+  đã thay gpt_analyzer.py 18:52:12 · giữ bản cũ trên máy chủ
+  đã thay _v10979_early_block.py 18:52:13 · giữ bản cũ trên máy chủ
+  đã thay _v10900_consistency_guard.py 18:52:13 · giữ bản cũ trên máy chủ
+  khởi động lại lúc 2026-12-08 18:52:13
+  sau · sha {'scheduler.py': 'd22966be1484e0ba', 'gpt_analyzer.py': '86abf4e39358e95b', '_v10979_early_block.py': '5ec0f3834c79fa3e', '_v10900_consistency_guard.py': 'e4b3949c666fc349'} · PID 2990981 → 3141846 · Added job 19 · Traceback 0 · health 200 · khách /choi 401 · bảng vốn 401 · dòng mới ngày 2026-12-08: predictions 0 · final_bundles 0
+  4 bảng khoá: nội dung dòng cũ GIỮ NGUYÊN (predictions 20cf6c859f1702ac, final_bundles 63064f60075a7d16, lottery_results b54f548fd52f2981 · model_daily_eval 575804564b261a05)
+  kho: web/backend/<4 tệp> ← bản sửa (kho = máy chủ; commit cùng báo cáo)
+CAI_DOT_TOI=DAT · ĐÃ CÀI (DEPLOYED) — chạy tự nhiên: smart-ensemble 05:00 09/12 (cap_ml) · bộ tự kiểm 18:05 09/12 (C27) ⇒ kiem_tu_nhien_toi.py · gỡ về: python docs/phien_20261206/dot_toi_0812/cai_dot_toi.py --go-ve

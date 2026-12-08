@@ -1,0 +1,19 @@
+diff --git a/web/backend/gpt_analyzer.py b/web/backend/gpt_analyzer.py
+index 93585ce..016fcc5 100644
+--- a/web/backend/gpt_analyzer.py
++++ b/web/backend/gpt_analyzer.py
+@@ -6142,9 +6142,11 @@ def analyze_and_predict(source_region: str, target_region: str,
+         except Exception as _ctx_err:
+             print(f"[CONTEXT_PACK] Error (non-fatal): {_ctx_err}")
+ 
+-        # FU-519 · QD-094 — VÂN TAY PHỦ TRỌN PAYLOAD gửi đi. Trước FU-519 ba trường dưới chỉ băm system + thân (lỗ V11165
+-        # L5 «thêm ẩn sau điểm băm»: gói ngữ cảnh + bộ luật nối SAU điểm băm, không được soi). Cùng 5 dấu; nay soi cả phần
+-        # nối thêm ⇒ `runtime_prompt_contam_hits` = 0 ở lượt thuần là bằng chứng NỘI DUNG cho cả payload (RM-16).
++        # FU-519 · QD-094 — băm lại system + thân prompt SAU khi nối gói ngữ cảnh + bộ luật. Trước FU-519 ba trường dưới chỉ băm system + thân (lỗ V11165
++        # L5 «thêm ẩn sau điểm băm»: gói ngữ cảnh + bộ luật nối SAU điểm băm, không được soi). Cùng 5 dấu; nay soi cả phần nối thêm.
++        # Q12 C3 (a) · RL-111: băm KHÔNG phủ câu đuôi «chỉ JSON» do _call_anthropic · _call_gemini (nối vào system) và _call_openrouter (nối vào
++        # user) thêm lúc gọi hãng, cũng không phủ tham số gọi hãng ⇒ `runtime_prompt_contam_hits` = 0 là bằng chứng NỘI DUNG cho phần system + thân
++        # (câu đuôi không mang dấu ô nhiễm nào), không phải bằng chứng từng byte gửi đi (RM-16).
+         try:
+             import hashlib as _hl_pr2
+             _chuoi_that = (system_prompt or "") + "\n<<<USER>>>\n" + (prompt or "")

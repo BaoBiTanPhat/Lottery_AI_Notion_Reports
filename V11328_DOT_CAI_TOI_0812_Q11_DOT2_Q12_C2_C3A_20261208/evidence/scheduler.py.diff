@@ -1,0 +1,100 @@
+diff --git a/web/backend/scheduler.py b/web/backend/scheduler.py
+index 6502a4a..3b8ddcc 100644
+--- a/web/backend/scheduler.py
++++ b/web/backend/scheduler.py
+@@ -1769,11 +1769,10 @@ async def _run_auto_update(region: str):
+                 # V17.18.1: Shadow eval MT is now triggered automatically
+                 # inside _run_ai_predict_job("MT") completion (no duplicate here)
+             else:
+-                # VERIFY DEFERRED + DOWNSTREAM BLOCKED — H2 rescrape will handle at T+20min
++                # VERIFY DEFERRED + DOWNSTREAM BLOCKED — Q11-15 (QD-099): H2 đã nghỉ (V17.11) ⇒ không có lượt cào lại / dò theo lịch
+                 _add_log(
+                     f"⏳ [VERIFY_DEFERRED] MN {today}: station_coverage={_cov_flag} "
+-                    f"({len(existing)}/{_expected}). Verify deferred to H2 rescrape at "
+-                    f"T+20min. H2 will re-scrape + force_reverify with expanded station set.",
++                    f"({len(existing)}/{_expected}). Chưa dò: H2 đã nghỉ (V17.11) ⇒ KHÔNG có lượt cào lại/dò theo lịch; dò xảy ra khi chạy tay _delayed_rescrape_job (cào lại + force_reverify — F05 · FU-527) hoặc khi GET /api/status được gọi (dò KHÔNG qua cổng đủ đài — bản đồ 1.30).",
+                     log_level='WARNING', job_name='auto_update', region='MN', date_str=today
+                 )
+                 _add_log(
+@@ -1781,7 +1780,7 @@ async def _run_auto_update(region: str):
+                     f"(B-STRICT: _cov_flag={_cov_flag}, requires COMPLETE). "
+                     f"D1={_actual_count}/{_expected} D2={'OK' if _d2_all_valid else 'INCOMPLETE'}. "
+                     f"{'D2_failures: ' + ';'.join(_d2_failures) + '. ' if _d2_failures else ''}"
+-                    f"Downstream will execute after H2 rescrape achieves COMPLETE.",
++                    f"Chuỗi rerun + AI KHÔNG tự chạy lại (H2 đã nghỉ — V17.11): chạy tay sau khi đủ đài (F05 · FU-527).",
+                     log_level='WARNING', job_name='auto_update', region='MN', date_str=today
+                 )
+         
+@@ -1835,11 +1834,10 @@ async def _run_auto_update(region: str):
+                 # V17.18.1: Shadow eval MB is now triggered automatically
+                 # inside _run_ai_predict_job("MB") completion (no duplicate here)
+             else:
+-                # VERIFY DEFERRED + DOWNSTREAM BLOCKED
++                # VERIFY DEFERRED + DOWNSTREAM BLOCKED — Q11-15 (QD-099): H2 đã nghỉ (V17.11) ⇒ không có lượt cào lại / dò theo lịch
+                 _add_log(
+                     f"⏳ [VERIFY_DEFERRED] MT {today}: station_coverage={_cov_flag} "
+-                    f"({len(existing)}/{_expected}). Verify deferred to H2 rescrape at "
+-                    f"T+20min. H2 will re-scrape + force_reverify with expanded station set.",
++                    f"({len(existing)}/{_expected}). Chưa dò: H2 đã nghỉ (V17.11) ⇒ KHÔNG có lượt cào lại/dò theo lịch; dò xảy ra khi chạy tay _delayed_rescrape_job (cào lại + force_reverify — F05 · FU-527) hoặc khi GET /api/status được gọi (dò KHÔNG qua cổng đủ đài — bản đồ 1.30).",
+                     log_level='WARNING', job_name='auto_update', region='MT', date_str=today
+                 )
+                 _add_log(
+@@ -1847,7 +1845,7 @@ async def _run_auto_update(region: str):
+                     f"(B-STRICT: _cov_flag={_cov_flag}, requires COMPLETE). "
+                     f"D1={_actual_count}/{_expected} D2={'OK' if _d2_all_valid else 'INCOMPLETE'}. "
+                     f"{'D2_failures: ' + ';'.join(_d2_failures) + '. ' if _d2_failures else ''}"
+-                    f"Downstream will execute after H2 rescrape achieves COMPLETE.",
++                    f"Chuỗi rerun + AI KHÔNG tự chạy lại (H2 đã nghỉ — V17.11): chạy tay sau khi đủ đài (F05 · FU-527).",
+                     log_level='WARNING', job_name='auto_update', region='MT', date_str=today
+                 )
+ 
+@@ -1890,10 +1888,10 @@ async def _run_auto_update(region: str):
+                 _add_log(f"🔒 [REGION_FROZEN_H2_ONLY] MB {today}: verify complete, H2 rescrape path frozen. "
+                          f"⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).")
+             else:
+-                # VERIFY DEFERRED — H2 rescrape will handle
++                # VERIFY DEFERRED — Q11-15 (QD-099): H2 đã nghỉ (V17.11) ⇒ không có lượt cào lại / dò theo lịch
+                 _add_log(
+                     f"⏳ [VERIFY_DEFERRED] MB {today}: station_coverage={_cov_flag} "
+-                    f"({len(existing)}/{_expected}). Verify deferred to H2 rescrape.",
++                    f"({len(existing)}/{_expected}). Chưa dò: H2 đã nghỉ (V17.11) ⇒ KHÔNG có lượt cào lại/dò theo lịch; dò xảy ra khi chạy tay _delayed_rescrape_job (cào lại + force_reverify — F05 · FU-527) hoặc khi GET /api/status được gọi (dò KHÔNG qua cổng đủ đài — bản đồ 1.30).",
+                     log_level='WARNING', job_name='auto_update', region='MB', date_str=today
+                 )
+             
+@@ -2970,6 +2968,10 @@ def _run_smart_ensemble_inner(target_region: str, date_str: str, source_regions:
+     # For backward compatibility with logging
+     meta_nums = nums_a
+     lstm_nums = nums_b
++    # Q11-9 (QD-099 · FU-535): tên THẬT của cặp ML (nums_a ↔ model_keys[0], nums_b ↔ model_keys[1]) cho vết — khoá meta_numbers/lstm_numbers giữ
++    _ten_db_q11 = {'meta': 'meta-learning', 'lstm': 'lstm', 'xgboost': 'xgboost', 'rf': 'random-forest'}
++    _ten_a = _ten_db_q11.get(model_keys[0], model_keys[0]) if len(model_keys) >= 1 else '—'
++    _ten_b = _ten_db_q11.get(model_keys[1], model_keys[1]) if len(model_keys) >= 2 else '—'
+     
+     set_a = set(nums_a)
+     set_b = set(nums_b)
+@@ -3005,7 +3007,7 @@ def _run_smart_ensemble_inner(target_region: str, date_str: str, source_regions:
+     else:
+         meta_weight, lstm_weight = 0.5, 0.5
+     
+-    _add_log(f"  ⚖️ Dynamic Weights: Meta={meta_wr:.1f}% ({meta_weight:.2f}) | LSTM={lstm_wr:.1f}% ({lstm_weight:.2f})")
++    _add_log(f"  ⚖️ Dynamic Weights: {_ten_a}={meta_wr:.1f}% ({meta_weight:.2f}) | {_ten_b}={lstm_wr:.1f}% ({lstm_weight:.2f})")  # Q11-9
+     
+     # V5.9.9: WR Ratio Dominant — nếu 1 model WR cao hơn >15% → chiếm hết slots
+     # V11222 (FU-485 · D3): model trội = KHOÁ THẬT của cặp đang chọn (model_keys[0] ↔ wr_a, model_keys[1] ↔ wr_b).
+@@ -3120,7 +3122,7 @@ def _run_smart_ensemble_inner(target_region: str, date_str: str, source_regions:
+     verdict_reason = (
+         f"Smart Ensemble ({total_models} models): "
+         f"overlap={overlap_count} nums ({overlap}), "
+-        f"Meta→{len(meta_nums)} nums, LSTM→{len(lstm_nums)} nums. "
++        f"{_ten_a}→{len(meta_nums)} nums, {_ten_b}→{len(lstm_nums)} nums. "  # Q11-9 (trước: chữ cứng Meta/LSTM)
+         f"Final top-2: {main_numbers}"
+     )
+     
+@@ -3156,6 +3158,7 @@ def _run_smart_ensemble_inner(target_region: str, date_str: str, source_regions:
+         analysis_text=json.dumps({
+             'meta_numbers': meta_nums,
+             'lstm_numbers': lstm_nums,
++            'cap_ml': [_ten_a, _ten_b],  # Q11-9 (QD-099): meta_numbers = danh sách cap_ml[0] · lstm_numbers = danh sách cap_ml[1] (khoá cũ giữ cho bộ đọc)
+             'overlap': overlap,
+             'final_ranking': final_numbers[:10],
+             'overlap_count': overlap_count,

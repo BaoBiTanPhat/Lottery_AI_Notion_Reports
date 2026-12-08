@@ -1,0 +1,8 @@
+# Đợt cài tối 08/12 — 4 tệp (Q11-9 · Q11-15 · C2 · C3a — vết / nhật ký / chú thích / phép tự kiểm) — chế độ kiem_truoc · 08/12/2026 18:16:08
+  máy chủ: sha {'scheduler.py': '520352c9c1fc068f', 'gpt_analyzer.py': 'cd6cd51e9d393f52', '_v10979_early_block.py': 'b6ca1f44f0c2b4dd', '_v10900_consistency_guard.py': 'cd53663d6b4802c5'} · PID 2990981 · active · health 200 · khách /choi 401 · bảng vốn 401
+  scheduler.py: máy chủ 520352c9c1fc068f · kho 520352c9c1fc068f · bản sửa d22966be1484e0ba
+  gpt_analyzer.py: máy chủ cd6cd51e9d393f52 · kho cd6cd51e9d393f52 · bản sửa 86abf4e39358e95b
+  _v10979_early_block.py: máy chủ b6ca1f44f0c2b4dd · kho b6ca1f44f0c2b4dd · bản sửa 5ec0f3834c79fa3e
+  _v10900_consistency_guard.py: máy chủ cd53663d6b4802c5 · kho cd53663d6b4802c5 · bản sửa e4b3949c666fc349
+  khung giờ bây giờ: KHÔNG — 18:16 giờ VN nằm trong khung CẤM 15:00–18:45 — MN chốt 15:40 → FINAL 15:45 → MT 16:58 → MB 17:58 → kết quả về → đánh giá 18:45, để live chạy cho xong.
+KIEM_TRUOC_DOT_TOI=DAT (giờ xét lúc --cai)

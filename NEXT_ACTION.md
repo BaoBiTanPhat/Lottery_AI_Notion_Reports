@@ -2,19 +2,19 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-08 19:02:48 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-08 19:08:43 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-535` | `SC0912-5` | Q11 nhóm A — đợt 1a + 1b ĐÃ CHẠY TỰ NHIÊN ĐỦ 3 MIỀN 08/12 (ĐẠT); mục 6 | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-535` | `SC0912-5` | Q11 nhóm A — đợt 2 (mục 9 | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-462` | `DD0912-4` | Dời ảnh chụp DB cũ — DỪNG ở kiểm điều kiện, chờ mã QD duyệt phạm vi; c | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD + ô Fix 7 theo miền: ảnh khung ④ (FU-523  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-539` | `SC1012-1` | Kết quả xổ DB lệch 5/395 đài-ngày — HỒ SƠ ĐỦ: trang thứ ba 5/5 | **10/12** | `OWNER_DECISION_NEEDED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-531` | `QD1312-6` | Q12 — C2 (phép C27 + chú thích early_block) | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-524` | `QD1312-4` | Q7 lượt 08/12: tắt KW ⇒ combo + FINAL không đổi 3/3 miền; bộ đếm lượt  | **13/12** | `OWNER_DECISION_NEEDED` |
-| `FU-531` | `QD1312-6` | Q12 — phép biên A1 + D4 xong: nhãn / strength phiếu AI đổi đồng loạt ⇒ | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-540` | `QD1312-7` | Xiên 2 ngày ghi đè bạch thủ MN: theo hạng 1 + 2 (như nay) hay chứa bạc | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-538` | `KS1312-3` | Lịch sử /choi — ẢNH ĐỀ XUẤT hai tình huống (thiếu đài | **13/12** | `AWAITING_OWNER_OK` |
 | `FU-493` | `KS1312-2` | Học lại: seed + cổng kiểm hợp lệ + lưới đỡ — QD-100 điểm 7: kế hoạch t | **13/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -53,7 +53,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11327` — TOI Q7 0812 Q12 BIEN A1 D4 (2026-12-08)
+**Báo cáo mới nhất:** `V11328` — DOT CAI TOI 0812 Q11 DOT2 Q12 C2 C3A (2026-12-08)
 
 ---
 

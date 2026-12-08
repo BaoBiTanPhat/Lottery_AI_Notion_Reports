@@ -1,0 +1,10 @@
+# Đợt tối 08/12 · Q11 mục 9 — phát lại smart-* trên bản chép · ảnh chụp 2026-12-08T06:35:21.075703+07:00 (0.0 giờ) · 99 miền-ngày 2026-11-06 → 2026-12-08 · PYTHONHASHSEED=0
+   lượt goc: thoát 0 · 80 giây · {'goi_mang': 0, 'so_chup': 198, 'hashseed': '0'}
+   lượt goc2: thoát 0 · 90 giây · {'goi_mang': 0, 'so_chup': 198, 'hashseed': '0'}
+   lượt sua: thoát 0 · 83 giây · {'goi_mang': 0, 'so_chup': 198, 'hashseed': '0'}
+   lượt sai: thoát 0 · 70 giây · {'goi_mang': 0, 'so_chup': 198, 'hashseed': '0'}
+[1] độ tất định: goc vs goc2 — 198 lượt · khác 0
+[2] sua vs goc: smart-ensemble 99 lượt, lệch 0 · smart-ml 99 lượt, lệch 0 · thiếu 0
+[3] cặp ML thật theo vết mới (cap_ml): {'lstm + random-forest': 24, 'meta-learning + lstm': 38, 'lstm + xgboost': 23, 'meta-learning + random-forest': 13, 'xgboost + random-forest': 1} — cặp KHÁC meta+lstm (nhãn cũ ghi sai): 61/99 lượt
+[4] thử chặn (đảo nhãn cặp): bắt 99 lượt smart-ensemble
+THU_TOI_SCH=DAT

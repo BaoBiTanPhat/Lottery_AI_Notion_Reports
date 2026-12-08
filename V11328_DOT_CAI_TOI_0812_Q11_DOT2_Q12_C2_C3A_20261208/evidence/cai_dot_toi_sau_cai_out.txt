@@ -1,0 +1,8 @@
+# Đợt cài tối 08/12 — 4 tệp (Q11-9 · Q11-15 · C2 · C3a — vết / nhật ký / chú thích / phép tự kiểm) — chế độ sau_cai · 08/12/2026 18:56:09
+  máy chủ: sha {'scheduler.py': 'd22966be1484e0ba', 'gpt_analyzer.py': '86abf4e39358e95b', '_v10979_early_block.py': '5ec0f3834c79fa3e', '_v10900_consistency_guard.py': 'e4b3949c666fc349'} · PID 3141846 · active · health 200 · khách /choi 401 · bảng vốn 401
+  scheduler.py: máy chủ d22966be1484e0ba · kho d22966be1484e0ba · bản sửa d22966be1484e0ba
+  gpt_analyzer.py: máy chủ 86abf4e39358e95b · kho 86abf4e39358e95b · bản sửa 86abf4e39358e95b
+  _v10979_early_block.py: máy chủ 5ec0f3834c79fa3e · kho 5ec0f3834c79fa3e · bản sửa 5ec0f3834c79fa3e
+  _v10900_consistency_guard.py: máy chủ e4b3949c666fc349 · kho e4b3949c666fc349 · bản sửa e4b3949c666fc349
+  khung giờ bây giờ: được cài
+SAU_CAI_DOT_TOI=DAT

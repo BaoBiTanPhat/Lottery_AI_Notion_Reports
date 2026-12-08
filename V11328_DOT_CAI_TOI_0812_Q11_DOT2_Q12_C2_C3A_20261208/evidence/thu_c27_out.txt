@@ -1,0 +1,9 @@
+# Phép chạy C27 (Q12 C2) — bản staging _v10900_consistency_guard.py · máy dev · chỉ đọc
+[T1] bản sạch: 4 bản chép · 4/4 = mốc FINAL {'MN': '15:45', 'MT': '16:58', 'MB': '17:58'}
+[T2] bản chép nguyên: KHỚP
+[T2a] cấy lỗi gpt_analyzer.py: C27 LỆCH — bắt được {'gpt_analyzer.py:_HAN_CHOT_THUAN': {'MN': '15:45', 'MT': '16:59', 'MB': '17:58'}}
+[T2b] cấy lỗi main.py: C27 LỆCH — bắt được {'main.py:REGION_OFFICIAL_DUE_HHMM': '2 phép gán mức mô-đun'}
+[T2c] cấy lỗi scheduler.py: C27 LỆCH — bắt được {'scheduler.py:_V11210_HAN_OUTPUT': '0 phép gán mức mô-đun'}
+[T2d] cấy lỗi _v10979_early_block.py: C27 LỆCH — bắt được {'_v10979_early_block.py:HAN': {'MN': '15:45', 'MT': '16:58', 'MB': '17:59'}}
+[T3] run_checks: bản gốc 24 dòng · bản staging 25 dòng · các dòng khác C27 GIỐNG HỆT · C27: [('OK', '4 bản chép hạn output (AST, không import) khớp mốc FINAL')]
+THU_C27=DAT

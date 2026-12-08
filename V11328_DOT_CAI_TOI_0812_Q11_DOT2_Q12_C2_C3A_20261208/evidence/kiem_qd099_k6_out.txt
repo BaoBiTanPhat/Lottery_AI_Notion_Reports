@@ -1,0 +1,22 @@
+# QD-099 kiem_code K6 — đợt cài tối 08/12 (Q11-9 · Q11-15 · Q12 C2a · C2b · C3a)
+(1) mã mới (kho = máy chủ):
+    KIEM_QD099=DAT
+(2) thử chặn:
+    THU_CHAN_QD099=DAT · bắt 55/55 · bản thật ĐẠT
+(3) mã TRƯỚC cài (HEAD git, sha = bản phục vụ tới 18:52 — 4/4 khớp) ⇒ bộ kiểm báo 14 dấu hiệu:
+    scheduler.py thiếu dấu hiệu Q11-9: _ten_a = _ten_db_q11.get(model_keys[0], model_keys[0]) if len(model_ke
+    scheduler.py thiếu dấu hiệu Q11-9: 'cap_ml': [_ten_a, _ten_b],
+    scheduler.py thiếu dấu hiệu Q11-9: f"{_ten_a}→{len(meta_nums)} nums, {_ten_b}→{len(lstm_nums)} nums. "
+    scheduler.py thiếu dấu hiệu Q11-15: Chưa dò: H2 đã nghỉ (V17.11) ⇒ KHÔNG có lượt cào lại/dò theo lịch; dò 
+    scheduler.py thiếu dấu hiệu Q11-15: Chuỗi rerun + AI KHÔNG tự chạy lại (H2 đã nghỉ — V17.11): chạy tay sau
+    _v10979_early_block.py thiếu dấu hiệu Q12-C2a: # phép C27 của bộ tự kiểm `_v10900_consistency_guard` so bản chép này 
+    _v10900_consistency_guard.py thiếu dấu hiệu Q12-C2b: add("C27_ban_chep_han_chot"
+    _v10900_consistency_guard.py thiếu dấu hiệu Q12-C2b: BAN_CHEP_HAN = (("gpt_analyzer.py", "_HAN_CHOT_THUAN"), ("main.py", "R
+    gpt_analyzer.py thiếu dấu hiệu Q12-C3a: # Q12 C3 (a) · RL-111: băm KHÔNG phủ câu đuôi «chỉ JSON» do _call_anth
+    scheduler.py còn dòng cũ (Q11-9): f"Meta→{len(meta_nums)} nums, LSTM→{len(lstm_nums)} nums. "
+    scheduler.py còn dòng cũ (Q11-15): Verify deferred to H2 rescrape
+    scheduler.py còn dòng cũ (Q11-15): Downstream will execute after H2 rescrape achieves COMPLETE.
+    _v10979_early_block.py còn dòng cũ (Q12-C2a): # phép C10 của bộ tự kiểm canh việc này.
+    gpt_analyzer.py còn dòng cũ (Q12-C3a): VÂN TAY PHỦ TRỌN PAYLOAD gửi đi
+
+KIEM_QD099_K6=DAT · mã mới ĐẠT · thử chặn DAT · mã cũ trượt 14 dấu hiệu

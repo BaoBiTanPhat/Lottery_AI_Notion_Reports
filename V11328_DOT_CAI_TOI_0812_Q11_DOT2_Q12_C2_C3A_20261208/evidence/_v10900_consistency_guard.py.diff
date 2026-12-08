@@ -1,0 +1,47 @@
+diff --git a/web/backend/_v10900_consistency_guard.py b/web/backend/_v10900_consistency_guard.py
+index 5eb892d..6e79f18 100644
+--- a/web/backend/_v10900_consistency_guard.py
++++ b/web/backend/_v10900_consistency_guard.py
+@@ -235,6 +235,23 @@ def kiem_giao_dien(con: sqlite3.Connection, fe_dir: Path,
+     return hong
+ 
+ 
++# Q12 C2 (08/12/2026): bản chép hạn output KHÔNG import được an toàn từ cron — C27 đọc bằng AST. (tệp, tên hằng ở MỨC MÔ-ĐUN)
++BAN_CHEP_HAN = (("gpt_analyzer.py", "_HAN_CHOT_THUAN"), ("main.py", "REGION_OFFICIAL_DUE_HHMM"),
++                ("scheduler.py", "_V11210_HAN_OUTPUT"), ("_v10979_early_block.py", "HAN"))
++
++
++def doc_ban_chep_han(goc: Path) -> dict[str, Any]:
++    """{"tệp:tên": giá trị} — giá trị từ ast.literal_eval của phép gán MỨC MÔ-ĐUN; không đúng 1 phép gán ⇒ chuỗi báo lỗi (để add() ra LECH)."""
++    import ast
++    ra: dict[str, Any] = {}
++    for tep, ten in BAN_CHEP_HAN:
++        cay = ast.parse((goc / tep).read_text(encoding="utf-8"))
++        gt = [ast.literal_eval(n.value) for n in cay.body
++              if isinstance(n, ast.Assign) and any(isinstance(t, ast.Name) and t.id == ten for t in n.targets)]
++        ra[f"{tep}:{ten}"] = gt[0] if len(gt) == 1 else f"{len(gt)} phép gán mức mô-đun"
++    return ra
++
++
+ def run_checks() -> list[dict[str, Any]]:
+     sys.path.insert(0, str(HERE))
+     jobs = _crontab()
+@@ -306,6 +323,18 @@ def run_checks() -> list[dict[str, Any]]:
+                          "expected": json.dumps(final_hm, ensure_ascii=False),
+                          "actual": str(exc)[:120], "note": ""})
+ 
++    # ---- 1b. C27 — BẢN CHÉP HẠN OUTPUT trong tệp lớn (Q12 C2 · QD-099 · 08/12/2026) ----
++    # C1–C3 so 3 hằng import được; C10 so FREEZE_MARKS. Còn ít nhất 4 bản chép hạn nằm trong tệp lớn mà import từ cron là nặng và có tác dụng
++    # phụ (main · scheduler · gpt_analyzer) ⇒ đọc giá trị bằng AST trên mã nguồn, KHÔNG import. Lệch ⇒ một miền mang hai con số hạn.
++    try:
++        _ban_chep = doc_ban_chep_han(HERE)
++        add("C27_ban_chep_han_chot", f"{len(BAN_CHEP_HAN)} bản chép hạn output (AST, không import) khớp mốc FINAL",
++            {f"{t}:{n}": final_hm for t, n in BAN_CHEP_HAN}, _ban_chep,
++            "thêm bản chép hạn mới vào tệp lớn ⇒ thêm vào BAN_CHEP_HAN; lệch ⇒ prompt / bảng vốn / bộ chặn sớm nói một hạn khác mốc FINAL")
++    except Exception as exc:
++        rows.append({"check_id": "C27_ban_chep_han_chot", "title": "bản chép hạn output (AST)", "status": "LOI",
++                     "expected": json.dumps(final_hm, ensure_ascii=False), "actual": str(exc)[:120], "note": ""})
++
+     # ---- 2. Khoá /choi phải chạy TRƯỚC mốc FINAL ----
+     try:
+         if KHONG_CO_CRON:
