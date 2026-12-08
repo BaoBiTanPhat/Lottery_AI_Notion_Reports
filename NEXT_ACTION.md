@@ -2,15 +2,15 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-08 07:10:09 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-08 10:13:22 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
+| `FU-462` | `DD0912-4` | Dời ảnh chụp DB cũ — điều kiện QD-091 câu 15 đo 6/7 đêm (chạy lại sáng | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-535` | `SC0912-5` | Q11 nhóm A — mục 6 ĐÃ CÀI 08/12 07:08 (mô tả prediction_policies); đợt | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD mọi khoá đổi được đường official + ô Fix  | **09/12** | `OWNER_DECISION_NEEDED` |
-| `FU-462` | `DD0912-4` | Dọn dẹp theo nhóm — owner đồng ý (QD-091 câu 15), không ổ ngoài ⇒ dời  | **09/12** | `READY_NOT_DEPLOYED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-531` | `QD1312-6` | Q12 bản 4 — C3 (a) phần tài liệu ĐÃ LÀM (RL-111); chú thích mã cài tối | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-530` | `SC1312-7` | Q3 K1b — ĐÃ CHẠY TỰ NHIÊN MN | **13/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
@@ -28,7 +28,7 @@
 | `FU-324` | `KS1312` | MỞ LẠI — dọn lối ghi không đóng tay, THIẾT KẾ ĐÚNG — GIỮ — agent làm ( | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-327` | `KS1312-1` | Cổng chặn kết luận khi nguồn 0 dòng — ĐÃ DỰNG — GIỮ — agent làm (rà mụ | **13/12** | `READY_NOT_DEPLOYED` |
 | `FU-534` | `KS1412-1` | Phép 10 `_v10800` in giờ ghi khoá tuần THẬT — chờ lượt cron thứ Hai 14 | **14/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-537` | `KS1512` | Cổng rút lại `_v11085` tha câu gốc khi cụm «không phải» (kể cả trong n | **15/12** | `OWNER_DECISION_NEEDED` |
+| `FU-537` | `KS1512` | Cổng rút lại `_v11085` — đếm trước nếu siết: b +26 chỗ (18 báo động gi | **15/12** | `OWNER_DECISION_NEEDED` |
 | `FU-285` | `DO0709` | Bản đóng băng vs bản học lại ML — GIỮ MỞ BLOCKED (đối chiếu FU-459, V1 | **15/12** | `BLOCKED` |
 | `FU-154` | `TDLX-154` | V88 6 tab mới (Phase Checkpoints trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` | **15/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-155` | `TDLX-155` | V89 6 tab (Phase Findings trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` (agent | **15/12** | `MEASURED_ROOT_CAUSE` |
@@ -51,7 +51,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11317` — Q11 MUC6 MO TA CHINH SACH DA CAI (2026-12-08)
+**Báo cáo mới nhất:** `V11318` — TRA LOI 0942 FU537 DEM SIET FU462 DIEU KIEN (2026-12-08)
 
 ---
 

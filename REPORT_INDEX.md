@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-08 07:10:09 (giờ VN) · **592 thư mục báo cáo**
+**Sinh lúc:** 2026-12-08 10:13:22 (giờ VN) · **593 thư mục báo cáo**
 
-**Mới nhất: `V11317`** — Q11 MUC6 MO TA CHINH SACH DA CAI · 2026-12-08
+**Mới nhất: `V11318`** — TRA LOI 0942 FU537 DEM SIET FU462 DIEU KIEN · 2026-12-08
 
-- [REPORT_V11317.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11317_Q11_MUC6_MO_TA_CHINH_SACH_DA_CAI_20261208/REPORT_V11317.md)
-- [CONVERSATION_CONTEXT_V11317_20261208.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11317_Q11_MUC6_MO_TA_CHINH_SACH_DA_CAI_20261208/CONVERSATION_CONTEXT_V11317_20261208.md)
+- [REPORT_V11318.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11318_TRA_LOI_0942_FU537_DEM_SIET_FU462_DIEU_KIEN_20261208/REPORT_V11318.md)
+- [CONVERSATION_CONTEXT_V11318_20261208.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11318_TRA_LOI_0942_FU537_DEM_SIET_FU462_DIEU_KIEN_20261208/CONVERSATION_CONTEXT_V11318_20261208.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11318` | 2026-12-08 | TRA LOI 0942 FU537 DEM SIET FU462 DIEU KIEN | [REPORT_V11318.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11318_TRA_LOI_0942_FU537_DEM_SIET_FU462_DIEU_KIEN_20261208/REPORT_V11318.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11318_TRA_LOI_0942_FU537_DEM_SIET_FU462_DIEU_KIEN_20261208/CONVERSATION_CONTEXT_V11318_20261208.md) | ✓ |
 | `V11317` | 2026-12-08 | Q11 MUC6 MO TA CHINH SACH DA CAI | [REPORT_V11317.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11317_Q11_MUC6_MO_TA_CHINH_SACH_DA_CAI_20261208/REPORT_V11317.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11317_Q11_MUC6_MO_TA_CHINH_SACH_DA_CAI_20261208/CONVERSATION_CONTEXT_V11317_20261208.md) | ✓ |
 | `V11316` | 2026-12-08 | F05 HUONG DAN VAN HANH | [REPORT_V11316.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11316_F05_HUONG_DAN_VAN_HANH_20261208/REPORT_V11316.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11316_F05_HUONG_DAN_VAN_HANH_20261208/CONVERSATION_CONTEXT_V11316_20261208.md) | — |
 | `V11315` | 2026-12-08 | Q2 HOC LAI BAN CHEP KET QUA | [REPORT_V11315.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208/REPORT_V11315.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11315_Q2_HOC_LAI_BAN_CHEP_KET_QUA_20261208/CONVERSATION_CONTEXT_V11315_20261208.md) | ✓ |
