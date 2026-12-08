@@ -1,0 +1,82 @@
+P2 — Q6 (nóng/lạnh trong combo · lớp 3.18) + Q7 (PHASE 6 · lớp 3.16 và Knowledge Weights · lớp 3.17): TẮT TỪNG LỚP / TẮT CẢ BA ⇒ SỐ FINAL
+Owner duyệt QD-097 06/12/2026 01:05:58. Chỉ đếm số FINAL ĐỔI hay không — KHÔNG chấm trúng/trượt (QD-085 G1), không nói lớp nào tốt hơn.
+Chạy lúc 2026-12-08T18:49:50+07:00 (giờ VN) · bản DB = ảnh chụp đồng bộ 2026-12-08T18:48:11.134190+07:00 (tuổi 0.03 giờ, RM-01 ≤ 6) · sha256 ảnh chụp khớp manifest: True · cửa sổ 2026-12-08 → 2026-12-08
+Mã = web/backend của kho (sha bỏ CR khớp bản đang phục vụ: 18/18 mô-đun trên đường combo + bundle; lệch: []) · Python cục bộ 3.11.15 · gọi API hãng AI 0 · gọi mạng 0 · bundle phát lại 7 lượt · 10.3 giây
+
+[TÓM TẮT — máy sinh] Tầng S (qua bước 0, n = 3 miền-ngày mã V11222) — số FINAL đổi so với FINAL đã công bố (BT · lô 2 tập · 3 càng · xiên 2 · xiên 3) / combo đổi bộ 2 số:
+   tắt PHASE 6 (trọng số học): 0 · 0 · 0 · 0 · 0 trên 3 / combo 0/3
+   tắt Knowledge Weights: 0 · 0 · 0 · 0 · 0 trên 3 / combo 0/3
+   tắt lọc nóng/lạnh: 0 · 1 · 0 · 1 · 0 trên 3 / combo 2/3
+   tắt cả ba: 0 · 1 · 0 · 1 · 0 trên 3 / combo 2/3
+   Lặp lại V11281 trên cửa sổ mới (không qua bước 0 tầng combo — chỉ để so): combo tắt nóng/lạnh 2/3 · tắt cả ba 2/3 · bundle BT 0/3 · lô 2 thứ tự 1/3 (V11281: 60/90 · 60/90 · 7/90 · 16/90)
+
+[0] BƯỚC 0 — TÁI TẠO SỐ ĐÃ LƯU
+  (b) bundle phát lại ở mốc T-chốt với dòng combo ĐÃ LƯU = final_bundles ĐÃ LƯU đủ 5 thẻ: 3/3 miền-ngày (từng thẻ: bt 3/3 · lo2 3/3 · lo3 3/3 · xien2 3/3 · xien3 3/3) · khớp 5 thẻ VÀ khớp số phiếu: 3/3
+      lý do không khớp: 
+      đội bỏ phiếu theo mã hiện tại: {"MN": ["claude-opus-4-6", "combo-super", "gemini-2.5-flash", "gpt-oss-120b", "lstm", "meta-learning", "random-forest", "smart-ensemble", "smart-ml", "xgboost"], "MT": ["claude-opus-4-6", "combo-super", "gemini-2.5-flash", "gpt-oss-120b", "lstm", "meta-learning", "random-forest", "smart-ensemble", "smart-ml", "xgboost"], "MB": ["claude-opus-4-6", "combo-super", "gemini-2.5-flash", "gpt-oss-120b", "lstm", "meta-learning", "random-forest", "smart-ensemble", "smart-ml", "xgboost"]}
+  (a) combo V0 (mã đang phục vụ, PHASE 6 đúng lượt từ nhật ký, KW đã lưu) = dòng combo đã lưu (2 số đúng thứ tự + strength + verdict + id dòng nguồn): 3/3 lượt mã V11222
+  ⇒ TẦNG S (nghiêm — qua cả (a) và (b)): 3 miền-ngày: 2026-12-08 MN, 2026-12-08 MT, 2026-12-08 MB
+     loại khỏi tầng S: 
+
+[1] TẦNG S — tác động THẬT lên số đã công bố (so với FINAL đã lưu)
+    từng miền-ngày: combo đã lưu (= S0) [strength] → tắt P6 | tắt KW | tắt nóng/lạnh | tắt cả ba · FINAL đã lưu BT/lô 2
+      2026-12-08 MN: ['62', '85'] [5.2] → ['62', '85'] [5.2] | ['62', '85'] [5.2] | ['62', '10'] [5.2] | ['62', '10'] [5.2] · FINAL 62/['62', '66'] · PHASE 6 đúng lượt dow=1
+      2026-12-08 MT: ['76', '14'] [5.0] → ['76', '14'] [5.0] | ['76', '14'] [5.0] | ['76', '14'] [5.0] | ['76', '14'] [5.0] · FINAL 76/['76', '14'] · PHASE 6 đúng lượt dow=1
+      2026-12-08 MB: ['75', '55'] [3.3] → ['75', '55'] [3.3] | ['75', '55'] [3.3] | ['55', '27'] [4.7] | ['55', '27'] [4.7] · FINAL 55/['55', '75'] · PHASE 6 đúng lượt dow=1
+    biến thể                      | combo đổi bộ 2 số | combo đổi số #1 | BT | lô 2 (tập) | lô 2 (thứ tự) | 3 càng | xiên 2 | xiên 3
+    tắt PHASE 6 (trọng số học)    | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3
+      theo miền (BT/lô2/3c/x2/x3 trên n): MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/0/0/0/0 trên 1 · combo theo miền {'MN': '0/1', 'MT': '0/1', 'MB': '0/1'}
+    tắt Knowledge Weights         | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3
+      theo miền (BT/lô2/3c/x2/x3 trên n): MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/0/0/0/0 trên 1 · combo theo miền {'MN': '0/1', 'MT': '0/1', 'MB': '0/1'}
+    tắt lọc nóng/lạnh             | 2/3 | 1/3 | 0/3 | 1/3 | 1/3 | 0/3 | 1/3 | 0/3
+      theo miền (BT/lô2/3c/x2/x3 trên n): MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/1/0/1/0 trên 1 · combo theo miền {'MN': '1/1', 'MT': '0/1', 'MB': '1/1'}
+      2026-12-08 MB: đổi lo2, xien2 — trước {"bt": "55", "lo2": ["55", "75"], "lo3": "155", "xien2": ["55", "75"], "xien3": ["55", "75", "25"]} → sau {"bt": "55", "lo2": ["55", "25"], "lo3": "155", "xien2": ["55", "25"], "xien3": ["55", "25", "75"]}
+    tắt cả ba                     | 2/3 | 1/3 | 0/3 | 1/3 | 1/3 | 0/3 | 1/3 | 0/3
+      theo miền (BT/lô2/3c/x2/x3 trên n): MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/1/0/1/0 trên 1 · combo theo miền {'MN': '1/1', 'MT': '0/1', 'MB': '1/1'}
+      2026-12-08 MB: đổi lo2, xien2 — trước {"bt": "55", "lo2": ["55", "75"], "lo3": "155", "xien2": ["55", "75"], "xien3": ["55", "75", "25"]} → sau {"bt": "55", "lo2": ["55", "25"], "lo3": "155", "xien2": ["55", "25"], "xien3": ["55", "25", "75"]}
+
+[2] TẦNG R — LẶP LẠI KHUNG V11281 trên cửa sổ mới (PHASE 6 / KW đọc trạng thái HIỆN TẠI; mốc so = combo V0 của mã hiện tại)
+    combo V0 (mã hiện tại) = combo đã lưu: 3/3 (lượt mã V11222: 3/3) · bundle phát lại với combo V0 có BT = BT đã lưu: 3/3 · lỗi combo 0
+    combo, so với V0 (n = mọi miền-ngày có dòng combo):
+      tắt PHASE 6 (trọng số học)    | đổi bộ 2 số 0/3 | đổi số #1 0/3 | theo miền {'MN': '0/1', 'MT': '0/1', 'MB': '0/1'}
+      tắt Knowledge Weights         | đổi bộ 2 số 0/3 | đổi số #1 0/3 | theo miền {'MN': '0/1', 'MT': '0/1', 'MB': '0/1'}
+      tắt lọc nóng/lạnh             | đổi bộ 2 số 2/3 | đổi số #1 1/3 | theo miền {'MN': '1/1', 'MT': '0/1', 'MB': '1/1'}
+      tắt cả ba                     | đổi bộ 2 số 2/3 | đổi số #1 1/3 | theo miền {'MN': '1/1', 'MT': '0/1', 'MB': '1/1'}
+      tắt nóng/lạnh kiểu «hệ số 1,0» và kiểu V11281 «bỏ hẳn hàm» cho số combo khác nhau ở 0 miền-ngày
+      KW = tham số ĐÃ LƯU của chính ngày đó (lúc còn lệch) rồi tắt KW: combo đổi bộ 2 số 0/3 · số #1 0/3 · theo miền {'MN': '0/1', 'MT': '0/1', 'MB': '0/1'}
+    bundle official (chỉ miền-ngày qua bước 0 (b): n = 3), thay phiếu combo bằng ĐỦ số + strength + verdict:
+      biến thể                      | BT | lô 2 (tập) | lô 2 (thứ tự) | 3 càng | xiên 2 | xiên 3 | theo miền BT/lô2/3c/x2/x3
+      tắt PHASE 6 (trọng số học)    | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/0/0/0/0 trên 1
+      tắt Knowledge Weights         | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/0/0/0/0 trên 1
+      tắt lọc nóng/lạnh             | 0/3 | 1/3 | 1/3 | 0/3 | 1/3 | 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/1/0/1/0 trên 1
+      tắt cả ba                     | 0/3 | 1/3 | 1/3 | 0/3 | 1/3 | 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/1/0/1/0 trên 1
+      KW đã lưu → tắt KW: BT 0/3 · lô 2 0/3 · 3 càng 0/3 · xiên 2 0/3 · xiên 3 0/3
+        tắt cả ba · 2026-12-08 MB: đổi lo2, xien2 — {"bt": "55", "lo2": ["55", "75"], "lo3": "155", "xien2": ["55", "75"], "xien3": ["55", "75", "25"]} → {"bt": "55", "lo2": ["55", "25"], "lo3": "155", "xien2": ["55", "25"], "xien3": ["55", "25", "75"]}
+    tập nghiêm hơn (khớp 5 thẻ VÀ khớp số phiếu: n = 3 · {'MN': 1, 'MT': 1, 'MB': 1}):
+      tắt PHASE 6 (trọng số học)    | BT 0/3 | lô 2 (tập) 0/3 | 3 càng 0/3 | xiên 2 0/3 | xiên 3 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/0/0/0/0 trên 1
+      tắt Knowledge Weights         | BT 0/3 | lô 2 (tập) 0/3 | 3 càng 0/3 | xiên 2 0/3 | xiên 3 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/0/0/0/0 trên 1
+      tắt lọc nóng/lạnh             | BT 0/3 | lô 2 (tập) 1/3 | 3 càng 0/3 | xiên 2 1/3 | xiên 3 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/1/0/1/0 trên 1
+      tắt cả ba                     | BT 0/3 | lô 2 (tập) 1/3 | 3 càng 0/3 | xiên 2 1/3 | xiên 3 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/1/0/1/0 trên 1
+    kiểu V11281 (thay SỐ thôi, tắt nóng/lạnh = bỏ hẳn hàm) trên miền-ngày qua bước 0 (b): BT 0/3 · lô 2 thứ tự 1/3 · lô 2 tập 1/3 · 3 càng 0/3 · xiên 2 1/3 · xiên 3 0/3
+    kiểu V11281 (thay SỐ thôi, tắt nóng/lạnh = bỏ hẳn hàm) trên mọi miền-ngày (đúng như V11281 — không lọc bước 0): BT 0/3 · lô 2 thứ tự 1/3 · lô 2 tập 1/3 · 3 càng 0/3 · xiên 2 1/3 · xiên 3 0/3
+    V11281 (cửa sổ 05/11–04/12, cùng khung): combo tắt nóng/lạnh 60/90 · tắt cả ba 60/90 · bundle BT 7/90 · lô 2 (thứ tự) 16/90.
+
+[2b] BỘ «k» — như tầng R nhưng KW = tham số ĐÃ LƯU trong dòng combo của chính ngày đó (KW đúng ngày; PHASE 6 vẫn trạng thái hiện tại)
+    combo gốc R0k = combo đã lưu: 3/3 · bundle R0k = FINAL đã lưu đủ 5 thẻ: 3/3
+      biến thể                      | combo bộ 2 số | combo số #1 | BT | lô 2 (tập) | 3 càng | xiên 2 | xiên 3 | theo miền BT/lô2/3c/x2/x3
+      tắt PHASE 6 (trọng số học)    | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/0/0/0/0 trên 1
+      tắt Knowledge Weights         | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/0/0/0/0 trên 1
+      tắt lọc nóng/lạnh             | 2/3 | 1/3 | 0/3 | 1/3 | 0/3 | 1/3 | 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/1/0/1/0 trên 1
+      tắt cả ba                     | 2/3 | 1/3 | 0/3 | 1/3 | 0/3 | 1/3 | 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/1/0/1/0 trên 1
+        tắt cả ba · 2026-12-08 MB: đổi lo2, xien2 — {"bt": "55", "lo2": ["55", "75"], "lo3": "155", "xien2": ["55", "75"], "xien3": ["55", "75", "25"]} → {"bt": "55", "lo2": ["55", "25"], "lo3": "155", "xien2": ["55", "25"], "xien3": ["55", "25", "75"]}
+    tập nghiêm hơn (khớp 5 thẻ VÀ khớp số phiếu: n = 3):
+      tắt PHASE 6 (trọng số học)    | BT 0/3 | lô 2 (tập) 0/3 | 3 càng 0/3 | xiên 2 0/3 | xiên 3 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/0/0/0/0 trên 1
+      tắt Knowledge Weights         | BT 0/3 | lô 2 (tập) 0/3 | 3 càng 0/3 | xiên 2 0/3 | xiên 3 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/0/0/0/0 trên 1
+      tắt lọc nóng/lạnh             | BT 0/3 | lô 2 (tập) 1/3 | 3 càng 0/3 | xiên 2 1/3 | xiên 3 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/1/0/1/0 trên 1
+      tắt cả ba                     | BT 0/3 | lô 2 (tập) 1/3 | 3 càng 0/3 | xiên 2 1/3 | xiên 3 0/3 | MN 0/0/0/0/0 trên 1 · MT 0/0/0/0/0 trên 1 · MB 0/1/0/1/0 trên 1
+
+[3] Tham số lớp ẩn trạng thái HIỆN TẠI của bản chép (dùng ở tầng R):
+    MN: KW prompt 0.2 · ai 0.5 · rule 0.3 · tuần 42 · tỉ lệ WIN 7 ngày combo (ai_accuracy_7d, tính theo giờ thật) 37.5 · normal ⇒ ÁP LỆCH — số chỉ-ML ×0.60 · số có AI ×1.50 (đổi được thứ hạng) · PHASE 6 (dow của ngày cuối) {'ml_consensus': 2.0, 'ai_confirm': 2.0, 'cross_region': 2.0, 'hot_cold': 1.92}
+    MT: KW prompt 0.6 · ai 0.1 · rule 0.3 · tuần 1 · tỉ lệ WIN 7 ngày combo (ai_accuracy_7d, tính theo giờ thật) 25.0 · normal ⇒ áp ĐỒNG DẠNG ×1.80 cho mọi số — không đổi thứ hạng · PHASE 6 (dow của ngày cuối) {'ml_consensus': 2.0, 'ai_confirm': 1.87, 'cross_region': 1.86, 'hot_cold': 1.818}
+    MB: KW prompt 0.35 · ai 0.35 · rule 0.3 · tuần 42 · tỉ lệ WIN 7 ngày combo (ai_accuracy_7d, tính theo giờ thật) 0.0 · ai_penalized ⇒ KHÔNG áp (hệ số 1.0500 — |hệ số − 1| không lớn hơn 0,05) · PHASE 6 (dow của ngày cuối) {'ml_consensus': 1.608, 'ai_confirm': 1.511, 'hot_cold': 1.474, 'cross_region': 1.286}
+    (knowledge_weights.calculate_knowledge_weights bỏ qua tham số ngày: tuần học và tỉ lệ WIN 7 ngày tính theo giờ THẬT lúc chạy.)

@@ -1,0 +1,73 @@
+Q12 · A1 + D4 — PHÉP BIÊN TÁC ĐỘNG lên 5 thẻ FINAL · 2026-12-02 → 2026-12-07 · đo lúc 2026-12-08 18:51 (giờ VN) · CHỈ ĐỌC bản chép
+DB: ảnh chụp đồng bộ 2026-12-08T18:48:11.134190+07:00 (tuổi 0.06 giờ ≤ 6 — RM-01) · bộ dựng p3_chung (bản sao main.py:10038-10295 + 10407-10475)
+PRJ-SELECTION-WINDOW: phép này KHÔNG đo hiệu quả của bạch thủ hay của sửa prompt — chỉ đo FINAL nhạy thế nào với nhãn / strength phiếu AI; không chấm trúng/trượt (QD-085 G1); cửa sổ = mọi ngày có dữ liệu trong khoảng, không chọn ngày.
+
+[0] BƯỚC 0: 18/18 miền-ngày dựng lại khớp bundle đã lưu (điểm top-10 + 5 thẻ) — chỉ các miền-ngày này vào phép đếm
+
+[1] TRƯỚC — phiếu AI đã lưu (sau guard) trong các miền-ngày qua BƯỚC 0
+    MN: số phiếu AI mỗi miền-ngày {3: 6} · nhãn {'SKIP (×0,7/×0,4)': 4, 'CHOT/CHOT_HA (×1,5)': 10, 'nhãn khác / trống (×1,0)': 4}
+        strength đã lưu: n 18 · thấp nhất 4,1 · tứ phân vị 4,3 / 6,8 / 7,8 · cao nhất 8,7 · ngưỡng Fix 7 miền 5,0 (app_settings bản chép)
+        phần điểm FINAL đến từ phiếu AI: trung vị 18,0% · thấp nhất 17,3% · cao nhất 27,8%
+        AI tự ghi → nhãn lưu (sau guard): CHOT_HA→CHOT_HA 10 · CHOT_HA→SKIP 4 · CHOT_1_SO→CHOT_1_SO 4
+    MT: số phiếu AI mỗi miền-ngày {3: 6} · nhãn {'SKIP (×0,7/×0,4)': 4, 'CHOT/CHOT_HA (×1,5)': 11, 'nhãn khác / trống (×1,0)': 3}
+        strength đã lưu: n 18 · thấp nhất 3,8 · tứ phân vị 4,8 / 5,8 / 6,6 · cao nhất 9,8 · ngưỡng Fix 7 miền 5,0 (app_settings bản chép)
+        phần điểm FINAL đến từ phiếu AI: trung vị 26,9% · thấp nhất 14,1% · cao nhất 31,5%
+        AI tự ghi → nhãn lưu (sau guard): CHOT_HA→CHOT_HA 11 · CHOT_HA→SKIP 4 · CHOT_1_SO→CHOT_1_SO 3
+    MB: số phiếu AI mỗi miền-ngày {3: 6} · nhãn {'nhãn khác / trống (×1,0)': 3, 'CHOT/CHOT_HA (×1,5)': 10, 'SKIP (×0,7/×0,4)': 5}
+        strength đã lưu: n 18 · thấp nhất 4,9 · tứ phân vị 6,0 / 6,0 / 6,0 · cao nhất 6,0 · ngưỡng Fix 7 miền 6,0 (app_settings bản chép)
+        phần điểm FINAL đến từ phiếu AI: trung vị 34,3% · thấp nhất 29,5% · cao nhất 43,0%
+        AI tự ghi → nhãn lưu (sau guard): CHOT_HA→CHOT_HA 10 · CHOT_HA→SKIP 5 · CHOT_1_SO→CHOT_1_SO 2 · DE_XUAT→DE_XUAT 1
+
+[2] KỊCH BẢN — số miền-ngày 5 thẻ FINAL đổi so với bản đã lưu (lô 2 / xiên so theo TẬP số)
+  A1-1 · nhãn AI → ngoài từ vựng (×1,0) — vd model viết «CHON» thay «CHOT_HA»
+      ≥1 thẻ đổi: 7/18 miền-ngày · MN 1/6 (BT 0 · lô2 0 · 3c 0 · x2 0 · x3 1) | MT 3/6 (BT 0 · lô2 1 · 3c 0 · x2 1 · x3 3) | MB 3/6 (BT 2 · lô2 1 · 3c 2 · x2 1 · x3 1)
+      vd 02/12 MN: xiên 3 94-59-52→None
+      vd 02/12 MT: xiên 3 70-15-39→None
+      vd 02/12 MB: bạch thủ 39→74 · 3 càng 739→774
+      vd 03/12 MT: lô 2 số 63-72→63-93 · xiên 2 63-72→63-93 · xiên 3 63-72-93→None
+  A1-2 · nhãn AI → SKIP (×0,7/×0,4) — model né, tự hạ nhãn
+      ≥1 thẻ đổi: 8/18 miền-ngày · MN 1/6 (BT 0 · lô2 0 · 3c 0 · x2 0 · x3 1) | MT 3/6 (BT 0 · lô2 1 · 3c 0 · x2 1 · x3 3) | MB 4/6 (BT 3 · lô2 3 · 3c 3 · x2 3 · x3 2)
+      vd 02/12 MN: xiên 3 94-59-52→None
+      vd 02/12 MT: xiên 3 70-15-39→None
+      vd 02/12 MB: bạch thủ 39→74 · lô 2 số 39-74→74-24 · 3 càng 739→774 · xiên 2 39-74→74-24 · xiên 3 39-74-24→74-24-20
+      vd 03/12 MT: lô 2 số 63-72→63-93 · xiên 2 63-72→63-93 · xiên 3 63-72-93→None
+  A1-3 · nhãn AI → CHOT_HA (×1,5) — mọi phiếu AI qua guard
+      ≥1 thẻ đổi: 5/18 miền-ngày · MN 1/6 (BT 0 · lô2 0 · 3c 0 · x2 0 · x3 1) | MT 1/6 (BT 0 · lô2 0 · 3c 0 · x2 0 · x3 1) | MB 3/6 (BT 1 · lô2 0 · 3c 1 · x2 0 · x3 3)
+      vd 05/12 MT: xiên 3 75-15-23→75-15-43
+      vd 05/12 MB: xiên 3 34-60-18→None
+      vd 06/12 MN: xiên 3 None→81-50-34
+      vd 06/12 MB: bạch thủ 33→09 · 3 càng 633→009 · xiên 3 33-09-37→09-33-75
+  D4-1 · strength AI −1 (nhãn giữ như lưu)
+      ≥1 thẻ đổi: 4/18 miền-ngày · MN 1/6 (BT 0 · lô2 0 · 3c 0 · x2 0 · x3 1) | MT 1/6 (BT 0 · lô2 0 · 3c 0 · x2 0 · x3 1) | MB 2/6 (BT 2 · lô2 0 · 3c 2 · x2 0 · x3 1)
+      vd 02/12 MN: xiên 3 94-59-52→None
+      vd 02/12 MB: bạch thủ 39→74 · 3 càng 739→774
+      vd 04/12 MB: bạch thủ 57→42 · 3 càng 657→542 · xiên 3 57-42-53→42-57-90
+      vd 07/12 MT: xiên 3 76-04-90→76-04-46
+  D4-2 · strength AI −2 (nhãn giữ như lưu)
+      ≥1 thẻ đổi: 7/18 miền-ngày · MN 1/6 (BT 0 · lô2 0 · 3c 0 · x2 0 · x3 1) | MT 3/6 (BT 0 · lô2 1 · 3c 0 · x2 1 · x3 2) | MB 3/6 (BT 2 · lô2 2 · 3c 2 · x2 2 · x3 1)
+      vd 02/12 MN: xiên 3 94-59-52→None
+      vd 02/12 MT: xiên 3 70-15-39→None
+      vd 02/12 MB: bạch thủ 39→74 · 3 càng 739→774
+      vd 03/12 MT: lô 2 số 63-72→63-93 · xiên 2 63-72→63-93
+  D4-3 · strength AI +1 (nhãn giữ như lưu)
+      ≥1 thẻ đổi: 4/18 miền-ngày · MN 1/6 (BT 0 · lô2 0 · 3c 0 · x2 0 · x3 1) | MT 1/6 (BT 0 · lô2 1 · 3c 0 · x2 1 · x3 0) | MB 2/6 (BT 0 · lô2 0 · 3c 0 · x2 0 · x3 2)
+      vd 05/12 MB: xiên 3 34-60-18→None
+      vd 06/12 MN: xiên 3 None→81-50-34
+      vd 07/12 MT: lô 2 số 76-04→76-90 · xiên 2 76-04→76-90
+      vd 07/12 MB: xiên 3 None→68-22-44
+  D4-4 · strength AI = 5,0 mọi phiếu (thang trung lập không phân biệt)
+      ≥1 thẻ đổi: 5/18 miền-ngày · MN 1/6 (BT 0 · lô2 0 · 3c 0 · x2 0 · x3 1) | MT 2/6 (BT 0 · lô2 1 · 3c 0 · x2 1 · x3 1) | MB 2/6 (BT 2 · lô2 0 · 3c 2 · x2 0 · x3 1)
+      vd 02/12 MN: xiên 3 94-59-52→None
+      vd 02/12 MT: xiên 3 70-15-39→None
+      vd 02/12 MB: bạch thủ 39→74 · 3 càng 739→774
+      vd 03/12 MT: lô 2 số 63-72→63-93 · xiên 2 63-72→63-93
+  D4-5 · strength AI −2 + áp lại Fix 7 (CHOT_HA dưới ngưỡng miền ⇒ SKIP)
+      ≥1 thẻ đổi: 8/18 miền-ngày · MN 1/6 (BT 0 · lô2 0 · 3c 0 · x2 0 · x3 1) | MT 3/6 (BT 0 · lô2 1 · 3c 0 · x2 1 · x3 3) | MB 4/6 (BT 3 · lô2 4 · 3c 3 · x2 4 · x3 3)
+      vd 02/12 MN: xiên 3 94-59-52→None
+      vd 02/12 MT: xiên 3 70-15-39→None
+      vd 02/12 MB: bạch thủ 39→74 · lô 2 số 39-74→74-24 · 3 càng 739→774 · xiên 2 39-74→74-24 · xiên 3 39-74-24→74-24-20
+      vd 03/12 MT: lô 2 số 63-72→63-93 · xiên 2 63-72→63-93 · xiên 3 63-72-93→None
+
+Đọc: đây là BIÊN — A1 / D4 thật sẽ đổi nhãn / strength một phần phiếu, một phần ngày, theo hướng chưa biết; mức đổi thật chỉ đo được tiến sau cài (~9 câu trả lời AI mỗi ngày ⇒ vài ngày đầu «chưa được phép kết luận» — RM-04). Kịch bản D4-5 áp lại đúng một vế Fix 7; các vế khác của guard và calibrate giữ như đã lưu.
+
+Q12_BIEN_A1_D4=XONG · A1-1 7/18 · A1-2 8/18 · A1-3 5/18 · D4-1 4/18 · D4-2 7/18 · D4-3 4/18 · D4-4 5/18 · D4-5 8/18

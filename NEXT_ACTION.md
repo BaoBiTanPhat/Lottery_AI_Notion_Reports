@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-08 17:50:14 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-08 19:02:48 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -13,12 +13,12 @@
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD + ô Fix 7 theo miền: ảnh khung ④ (FU-523  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-539` | `SC1012-1` | Kết quả xổ DB lệch 5/395 đài-ngày — HỒ SƠ ĐỦ: trang thứ ba 5/5 | **10/12** | `OWNER_DECISION_NEEDED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-524` | `QD1312-4` | Q7 lượt 08/12: tắt KW ⇒ combo + FINAL không đổi 3/3 miền; bộ đếm lượt  | **13/12** | `OWNER_DECISION_NEEDED` |
+| `FU-531` | `QD1312-6` | Q12 — phép biên A1 + D4 xong: nhãn / strength phiếu AI đổi đồng loạt ⇒ | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-540` | `QD1312-7` | Xiên 2 ngày ghi đè bạch thủ MN: theo hạng 1 + 2 (như nay) hay chứa bạc | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-538` | `KS1312-3` | Lịch sử /choi — ẢNH ĐỀ XUẤT hai tình huống (thiếu đài | **13/12** | `AWAITING_OWNER_OK` |
-| `FU-531` | `QD1312-6` | Q12 — bảng 21 ô (21/21 NO_VERIFIED_WINDOW) + hồ sơ rút gọn 5 nhóm (quy | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-493` | `KS1312-2` | Học lại: seed + cổng kiểm hợp lệ + lưới đỡ — QD-100 điểm 7: kế hoạch t | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-523` | `UI1312` | Ảnh đề xuất v2 phần 1 — điều kiện ①–④ đã kiểm (QD-100 điểm 4), ảnh bản | **13/12** | `AWAITING_OWNER_OK` |
-| `FU-524` | `QD1312-4` | Q7 tối 07/12: lượt MT | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-529` | `QD1312-5` | Q10 «hai lựa chọn» — ảnh 4 lựa chọn bằng ví dụ thật + chi phí nếu chơi | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-429` | `SC1312-2` | Ghi đè MN V10640: bản ghi FINAL mô tả số TRƯỚC ghi đè — phạm vi mở rộn | **13/12** | `MEASURED_ROOT_CAUSE_FOUND` |
 | `FU-516` | `KS1312-5` | 3 model token ACTIVE — KHÔNG đóng với lý do «cửa khẩn cấp còn gọi được | **13/12** | `MEASURED_ROOT_CAUSE` |
@@ -53,7 +53,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11326` — CHAY TU NHIEN CHIEU Q3 Q11 DU 3 MIEN (2026-12-08)
+**Báo cáo mới nhất:** `V11327` — TOI Q7 0812 Q12 BIEN A1 D4 (2026-12-08)
 
 ---
 
