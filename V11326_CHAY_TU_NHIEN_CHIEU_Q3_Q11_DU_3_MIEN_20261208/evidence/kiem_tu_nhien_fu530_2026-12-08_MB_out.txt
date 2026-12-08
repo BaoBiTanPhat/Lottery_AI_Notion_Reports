@@ -1,0 +1,7 @@
+# Q3 · FU-530 — chạy tự nhiên K1b ngày 2026-12-08 · miền MB · CHỈ ĐỌC DB máy chủ
+
+   MB smart-ensemble  rerun_post_mt  17:30:34 main ["55", "75"] · overlap ['55']
+   MB smart-ml        rerun_post_mt  17:30:35 main ["55", "27"] · overlap ['55', '27']
+
+   2 dòng · vùng giao ≥ 2 số: 1 (bằng chứng mạnh) · thiếu: không
+TU_NHIEN_FU530_MB=DAT
