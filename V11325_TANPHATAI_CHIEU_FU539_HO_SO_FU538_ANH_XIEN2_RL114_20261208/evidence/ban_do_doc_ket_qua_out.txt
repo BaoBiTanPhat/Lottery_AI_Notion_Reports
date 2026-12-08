@@ -1,0 +1,432 @@
+# Bản đồ điểm đọc lottery_results trong mã đang chạy — gốc: main.py + scheduler.py + 66 tệp crontab gọi
+bao đóng import: 183 mô-đun · có nhắc lottery_results: 122 mô-đun · 461 dòng (CHU_THICH 23 · GHI 5 · DOC_HOAC_KHAC 433)
+
+## main.py — 64 dòng · 42 hàm
+  - (cấp tệp) : dòng 154
+  - _build_adaptive_exploit_watch._tails : dòng 14745
+  - _build_doctrine_ab_watch._tails : dòng 15012
+  - _build_du_doan_test_experience_summary : dòng 11662
+  - _build_lane_canonical_output : dòng 15418
+  - _build_lane_canonical_output._build_actual_tails : dòng 15320
+  - _build_lane_canonical_output._enrich : dòng 15359
+  - _build_manual_owner_doctrine_source_data : dòng 989
+  - _build_mb_doctrine_live : dòng 15179
+  - _build_money_board_legacy_unused : dòng 16224, 16228
+  - _build_per_number_method_output : dòng 14366
+  - _build_per_number_method_output._actual_tails_for : dòng 14522
+  - _build_play_recommendation : dòng 12985
+  - _build_screening_scoreboard._tails : dòng 14902
+  - _build_source_semantics_audit : dòng 14033, 14120, 14128
+  - _collect_ml_freshness_chain_snapshot : dòng 2141
+  - _du_doan_test_actual_axis_sets : dòng 11971
+  - _generate_lo3_frequency : dòng 10834
+  - _get_region_actual_tails : dòng 1028
+  - _get_region_weekday_station_set : dòng 2989
+  - _lo1_lo2_audit_actual_tails : dòng 18421, 18427
+  - _make_prediction._extract_prize_tails_from_rules : dòng 7973, 8022
+  - _v10519_live_day_region_state : dòng 18193
+  - _v11140_d30_doc_artifact : dòng 13833
+  - api_admin_live_day_controller : dòng 18286
+  - api_admin_lo1_lo2_audit : dòng 18456
+  - api_deploy_verify : dòng 16641
+  - api_du_doan_test_mb : dòng 12610
+  - api_du_doan_test_region : dòng 15649
+  - api_so_gan : dòng 4144, 4151, 4159
+  - get_bt_trail : dòng 20269, 20334
+  - get_combo_vs_single : dòng 21238
+  - get_model_bt_by_region : dòng 21449
+  - get_model_daily_accuracy : dòng 21035
+  - get_model_family_bt : dòng 21644
+  - get_prediction_quality : dòng 4912, 4933, 5233
+  - get_results : dòng 9466
+  - get_runtime_monitoring_center : dòng 19656, 19841
+  - get_status : dòng 6722, 6723, 6724, 6786
+  - push_results : dòng 6915, 6927
+  - search_results : dòng 9497
+  - update_results : dòng 6958, 6975, 7028, 7149
+## scheduler.py — 46 dòng · 14 hàm
+  - _delayed_rescrape_job : dòng 1225, 1254, 1307
+  - _record_draw_availability : dòng 984
+  - _rerun_free_models_after_scrape_inner : dòng 6185
+  - _rerun_mb_ai_after_mt_verify : dòng 5870, 5884, 5885, 5886, 5887, 5888
+  - _run_ai_models_predict : dòng 4196, 4209, 4210, 4211, 4213, 4248, 4249, 4250, 4252, 4253, 4302, 4303, 4304, 5290
+  - _run_ai_predict_job : dòng 5551
+  - _run_auto_update : dòng 1441, 1452, 1484
+  - _run_du_doan_test_pre_result_trigger : dòng 7284
+  - _run_pp1_live_watch_post_mde : dòng 861, 866
+  - _run_shadow_auto_eval : dòng 7461
+  - _startup_catch_up : dòng 8138
+  - _startup_catch_up._catch_up_worker : dòng 8204, 8205
+  - _upstream_results_complete : dòng 1116, 1128
+  - init_scheduler._run_model_daily_eval : dòng 9429
+## filter_2_so_cuoi.py — 14 dòng · 7 hàm
+  - (cấp tệp) : dòng 8
+  - _get_lottery_results : dòng 102, 107
+  - get_filter_data : dòng 917, 1003, 1032, 1062
+  - get_filter_data_with_cascade : dòng 1136, 1165
+  - get_mined_review_filter_data : dòng 628, 649, 675
+  - get_mined_review_filter_data._get_region_station_rows : dòng 480
+  - get_mined_review_filter_data_with_cascade : dòng 817
+## combo_super.py — 13 dòng · 3 hàm
+  - _get_source_data : dòng 895, 902, 912, 920, 928, 939, 948, 957
+  - evaluate_and_update_weights : dòng 804, 812
+  - run_combo_super : dòng 1931, 2006
+## _v10707_mnmt_doctrine_shadow.py — 12 dòng · 4 hàm
+  - (cấp tệp) : dòng 20, 25
+  - _build_official_context : dòng 147, 152, 153, 154, 155, 165, 166, 167
+  - _day_tails : dòng 742
+  - _results_exist : dòng 465
+## database.py — 10 dòng · 7 hàm
+  - get_all_tails : dòng 2402
+  - get_data_coverage : dòng 4092, 4103
+  - get_db_stats : dòng 4126
+  - get_lottery_results : dòng 2380, 2386
+  - init_db : dòng 60, 1448
+  - save_lottery_result : dòng 2370
+  - verify_prediction : dòng 2852
+## gpt_analyzer.py — 10 dòng · 5 hàm
+  - _build_rule_cross_reference : dòng 2180, 2186, 2196
+  - _build_trace_bucket_context : dòng 1345
+  - _get_region_full_tails : dòng 5413
+  - _rules_first_live_block : dòng 4681
+  - create_analysis_prompt : dòng 2471, 2945, 2946, 3112
+## _materialize_multi_lane_shadow_p0.py — 9 dòng · 6 hàm
+  - (cấp tệp) : dòng 323, 333
+  - _actual_tails : dòng 636
+  - _materialize_meta_ranker_ltr_dataset.score_fn : dòng 2321
+  - _preflight : dòng 701, 712
+  - _station_set : dòng 621, 626
+  - materialize_rule_phase_post_mde_for : dòng 3097
+## _v10755_cau_forward_shadow.py — 9 dòng · 5 hàm
+  - (cấp tệp) : dòng 11, 12, 413
+  - _positions : dòng 227
+  - _tails : dòng 242
+  - rerank : dòng 261, 265
+  - walk_forward_oos : dòng 104, 107
+## data_quality_zones.py — 8 dòng · 4 hàm
+  - (cấp tệp) : dòng 1, 3, 34
+  - main : dòng 183
+  - mien_theo_dai : dòng 117, 121, 126
+  - quet_sai_nhan : dòng 157
+## deploy_api.py — 8 dòng · 2 hàm
+  - _run_verify : dòng 297, 303, 304, 308, 312, 317
+  - deploy_files : dòng 451, 456
+## _v10677_postdraw_settle.py — 7 dòng · 3 hàm
+  - (cấp tệp) : dòng 18, 19, 24, 27
+  - _region_tails : dòng 66, 69
+  - settle : dòng 109
+## _v10759_money_board.py — 7 dòng · 5 hàm
+  - (cấp tệp) : dòng 2, 1255
+  - _side_bets : dòng 447
+  - _tien_luon_danh : dòng 149
+  - compute_board : dòng 491, 495
+  - score : dòng 1228
+## _v10765_aggregation_signal_shadow.py — 7 dòng · 5 hàm
+  - (cấp tệp) : dòng 46
+  - _mn_bt_summary : dòng 242, 252
+  - _state : dòng 117
+  - backfill : dòng 221
+  - compute_view : dòng 366, 369
+## pnl_settlement.py — 7 dòng · 6 hàm
+  - (cấp tệp) : dòng 5
+  - _load_results_for_date : dòng 643
+  - _parse_prize_tails : dòng 174
+  - _planned_stations_by_weekday : dòng 274, 295
+  - list_active_stations : dòng 237
+  - list_stations_for_planning : dòng 335
+## _v10781_prompt_v2_lane.py — 6 dòng · 3 hàm
+  - _build_official_context : dòng 100, 106, 112, 118
+  - _day_tails : dòng 367
+  - _results_exist : dòng 194
+## _v10803_chase_bias_shadow.py — 6 dòng · 4 hàm
+  - _gdb_swap_stats : dòng 517, 518, 541
+  - _rules_drop_stats._tails : dòng 895
+  - _tails_map : dòng 81
+  - _variant_pair_stats : dòng 780
+## pnl_router.py — 6 dòng · 5 hàm
+  - (cấp tệp) : dòng 8
+  - _lane_verify_rows : dòng 267, 316
+  - _official_verify_rows : dòng 207
+  - _result_scope : dòng 130
+  - api_stations : dòng 508
+## _materialize_du_doan_test_model_budget.py — 5 dòng · 4 hàm
+  - (cấp tệp) : dòng 7
+  - _actual_tails_for_preview : dòng 814
+  - _get_station_set : dòng 200, 210
+  - _latest_anchor : dòng 226
+## _materialize_v95_data_integrity_audit.py — 5 dòng · 3 hàm
+  - (cấp tệp) : dòng 8
+  - actual_2d_tails : dòng 186
+  - materialize_freshness : dòng 276, 281
+## _v10763_pattern_reasoning_shadow.py — 5 dòng · 4 hàm
+  - (cấp tệp) : dòng 9, 13
+  - _load_results : dòng 131
+  - _mb_g4_dminus1_candidates : dòng 247
+  - backfill : dòng 538
+## _v10772_mb_rf_shadow.py — 5 dòng · 4 hàm
+  - (cấp tệp) : dòng 36
+  - _state : dòng 116
+  - backfill : dòng 288
+  - compute_view : dòng 359, 362
+## _v10832_total_v3_cond_lane.py — 5 dòng · 3 hàm
+  - (cấp tệp) : dòng 25
+  - _ensure_registered : dòng 150, 151, 152
+  - live_cond_union : dòng 116
+## _v96_master_tracker.py — 5 dòng · 3 hàm
+  - (cấp tệp) : dòng 136
+  - build_payload : dòng 250, 255
+  - materialize_snapshot : dòng 456, 469
+## mined_rule_eval.py — 5 dòng · 2 hàm
+  - _get_all_target_tails : dòng 118, 119
+  - evaluate_mined_rules : dòng 212, 226
+## _materialize_shadow_promotion_scorecard.py — 4 dòng · 3 hàm
+  - _actual_tails : dòng 214
+  - _station_set : dòng 199, 204
+  - backfill : dòng 542
+## _v10658_slice_recommendation.py — 4 dòng · 3 hàm
+  - (cấp tệp) : dòng 17
+  - _recent_region_bt_winrate : dòng 121, 139
+  - _union_by_date : dòng 64
+## _v10789_selector_shadow.py — 4 dòng · 4 hàm
+  - (cấp tệp) : dòng 17
+  - _n_stations : dòng 139
+  - _tails_of : dòng 120
+  - settle : dòng 424
+## _v10822_total_v2_lane.py — 4 dòng · 2 hàm
+  - (cấp tệp) : dòng 26
+  - _ensure_registered : dòng 100, 101, 102
+## _v11037_g2mb_lane.py — 4 dòng · 3 hàm
+  - _doc_ngay : dòng 141
+  - _ngay_truoc : dòng 170
+  - main : dòng 282, 292
+## _v11089_cham_lane_tb.py — 4 dòng · 3 hàm
+  - (cấp tệp) : dòng 31
+  - tap_duoi : dòng 77
+  - thu_chan : dòng 301, 302
+## _du_doan_test_closeout_evaluator.py — 3 dòng · 3 hàm
+  - (cấp tệp) : dòng 5
+  - _actual_tails : dòng 54
+  - evaluate : dòng 500
+## _du_doan_test_schema.py — 3 dòng · 2 hàm
+  - (cấp tệp) : dòng 22, 215
+  - _strength_weighted_entry : dòng 261
+## _v10680_topk_strength_lane.py — 3 dòng · 3 hàm
+  - (cấp tệp) : dòng 15
+  - _actuals_for : dòng 117
+  - _compute_model_strength : dòng 151
+## _v10689_mb_manual_rolling_remeasure.py — 3 dòng · 2 hàm
+  - (cấp tệp) : dòng 4, 9
+  - _load_index : dòng 179
+## _v10725_champion_selector.py — 3 dòng · 2 hàm
+  - (cấp tệp) : dòng 11, 14
+  - day_tails : dòng 95
+## _v10760_deploy_verify.py — 3 dòng · 3 hàm
+  - (cấp tệp) : dòng 12
+  - _loset : dòng 61
+  - compute_view : dòng 97
+## _v10781_context_pack_v2.py — 3 dòng · 3 hàm
+  - _stations_for : dòng 76
+  - _tails_by_date : dòng 58
+  - build_context_pack_v2 : dòng 173
+## _v10821_total_v2_shadow.py — 3 dòng · 3 hàm
+  - _lane_view : dòng 540
+  - _tails : dòng 104
+  - live_rules_union : dòng 180
+## _v10869_cp_l6_lean_audit.py — 3 dòng · 3 hàm
+  - _actuals : dòng 210
+  - _closed_date : dòng 171
+  - _station_map : dòng 540
+## _v11059_lane_ab_3tang.py — 3 dòng · 2 hàm
+  - (cấp tệp) : dòng 53, 143
+  - _da_xo : dòng 319
+## meta_data_collector.py — 3 dòng · 3 hàm
+  - _get_cross_region_momentum : dòng 258
+  - get_actual_tails_for_date : dòng 93
+  - get_available_dates : dòng 123
+## statistical_analyzer.py — 3 dòng · 3 hàm
+  - (cấp tệp) : dòng 7
+  - get_recent_results : dòng 75
+  - run_full_analysis : dòng 720
+## _materialize_ai_no_token_cross_verification_shadow.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 4
+  - _actual_tails : dòng 249
+## _materialize_drift_monitor.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 6
+  - _all_tails : dòng 127
+## _materialize_lag1_adaptive_exploit_signal_shadow.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 4
+  - _all_tails : dòng 134
+## _materialize_mb_experimental_preview_shadow.py — 2 dòng · 2 hàm
+  - _actual_tails : dòng 134
+  - backtest : dòng 611
+## _materialize_output_policy_replay.py — 2 dòng · 1 hàm
+  - _collect_actual_and_station_sets : dòng 172, 176
+## _materialize_pp1_live_watch.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 7
+  - _actual_tails_set : dòng 75
+## _materialize_v93_p0_shadow_audits.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 6
+  - actual_2d_tails : dòng 175
+## _v10640_official_perslice_override.py — 2 dòng · 1 hàm
+  - _choose_hot30 : dòng 160, 165
+## _v10647_system_health.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 11
+  - compute : dòng 172
+## _v10654_lo_selector_shadow.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 15
+  - analyze : dòng 72
+## _v10655_bachthu_strength_shadow.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 15
+  - analyze : dòng 85
+## _v10657_total_perweekday_shadow.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 9
+  - analyze : dòng 79
+## _v10690_mb_manual_drive_shadow.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 17
+  - _source_tail_index : dòng 92
+## _v10692_mn_mt_multidir_lane.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 21
+  - _compute_model_strength : dòng 131
+## _v10703_output_total_screen.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 24
+  - _actual_tails : dòng 102
+## _v10730_ev_song_thu_shadow.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 13
+  - _load_results_all : dòng 36
+## _v10730_pnl_forward_track.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 7
+  - _load_results : dòng 57
+## _v10733_consensus_freeshadow_shadow.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 14
+  - _tails : dòng 63
+## _v10737_output_final_lab_shadow.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 13
+  - FinalLabBuilder.results : dòng 134
+## _v10772_mb_deploy_guard.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 9
+  - run_guard : dòng 73
+## _v10773_three_layer_scoreboard.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 12
+  - _load_tails : dòng 40
+## _v10784_verify_0607.py — 2 dòng · 1 hàm
+  - main : dòng 89
+## _v10829_rule_cond_shadow.py — 2 dòng · 2 hàm
+  - load_notable : dòng 172
+  - load_tails : dòng 144
+## _v10861_runtime_contract_audit.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 12
+  - _tails : dòng 215
+## _v10879_nghiemthu_lane.py — 2 dòng · 2 hàm
+  - _lo3_frequency : dòng 213
+  - _prize_strings : dòng 138
+## _v10900_consistency_guard.py — 2 dòng · 0 hàm
+## _v10984_ghep_lane_official.py — 2 dòng · 2 hàm
+  - _duoi_theo_dai : dòng 96
+  - _lane_nghiem_thu : dòng 108
+## _v11018_ma_doi_chung.py — 2 dòng · 2 hàm
+  - _duoi_ket_qua : dòng 154
+  - _tu_luat : dòng 122
+## _v11212_kiem_nguon_xo.py — 2 dòng · 1 hàm
+  - nap : dòng 85, 88
+## _v11212_tong_ket.py — 2 dòng · 1 hàm
+  - tai_ket_qua : dòng 93, 96
+## _v82_monitor.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 5
+  - _actuals_window : dòng 97
+## _v87_master_board.py — 2 dòng · 2 hàm
+  - _db_tables_block : dòng 308
+  - _mechanisms_block : dòng 223
+## accuracy_report_chot_ha.py — 2 dòng · 1 hàm
+  - get_today_chot_ha : dòng 265
+## backtester.py — 2 dòng · 2 hàm
+  - get_actual_tails : dòng 51
+  - get_available_dates : dòng 104
+## feature_engineering.py — 2 dòng · 2 hàm
+  - analyze_gap_patterns : dòng 205
+  - analyze_prize_positions : dòng 46
+## scraper.py — 2 dòng · 2 hàm
+  - (cấp tệp) : dòng 14
+  - scrape_date_range : dòng 1068
+## station_identity.py — 2 dòng · 1 hàm
+  - (cấp tệp) : dòng 4
+## weekly_rule_miner.py — 2 dòng · 1 hàm
+  - run_weekly_mining : dòng 98
+## _du_doan_test_engine.py — 1 dòng · 1 hàm
+  - _actual_tails : dòng 105
+## _du_doan_test_mb_engine.py — 1 dòng · 1 hàm
+  - _actual_tails : dòng 227
+## _materialize_adaptive_exploit_v1.py — 1 dòng · 1 hàm
+  - _all_tails : dòng 143
+## _materialize_ai_region_prompt_shadow_audit.py — 1 dòng · 1 hàm
+  - _actual_tails : dòng 190
+## _materialize_anti_trap_shadow.py — 1 dòng · 1 hàm
+  - (cấp tệp) : dòng 59
+## _materialize_consensus_v1.py — 1 dòng · 1 hàm
+  - _all_tails : dòng 110
+## _materialize_convergence_cluster.py — 1 dòng · 1 hàm
+  - materialize_for : dòng 153
+## _materialize_do_tre_shadow.py — 1 dòng · 1 hàm
+  - (cấp tệp) : dòng 65
+## _materialize_experimental_preview_shadow.py — 1 dòng · 1 hàm
+  - _actual_tails : dòng 169
+## _materialize_gan_hoi_tu_shadow.py — 1 dòng · 1 hàm
+  - (cấp tệp) : dòng 38
+## _materialize_hybrid_v1.py — 1 dòng · 1 hàm
+  - _all_tails : dòng 111
+## _materialize_test_lane_fast_incident_monitor.py — 1 dòng · 1 hàm
+  - _all_tails : dòng 85
+## _materialize_v80_shadow_completion.py — 1 dòng · 1 hàm
+  - _actuals : dòng 161
+## _materialize_v94_safe_batch.py — 1 dòng · 1 hàm
+  - actual_2d_tails : dòng 199
+## _perpos_matrix_report.py — 1 dòng · 1 hàm
+  - build_actual_tails : dòng 38
+## _seed_rules.py — 1 dòng · 1 hàm
+  - load : dòng 90
+## _v10642_model_progress.py — 1 dòng · 1 hàm
+  - _region_union_tails : dòng 100
+## _v10642_slice_health.py — 1 dòng · 1 hàm
+  - compute : dòng 110
+## _v10661_live_edge_monitor.py — 1 dòng · 1 hàm
+  - _actual_tails : dòng 95
+## _v10679_full_pool_d_w06_lane.py — 1 dòng · 1 hàm
+  - (cấp tệp) : dòng 9
+## _v10690_register_experiments.py — 1 dòng · 1 hàm
+  - (cấp tệp) : dòng 52
+## _v10708_mnmt_rule_ranker.py — 1 dòng · 1 hàm
+  - (cấp tệp) : dòng 17
+## _v10744_rescue_candidate_monitor.py — 1 dòng · 1 hàm
+  - _tails : dòng 70
+## _v10782_freeze.py — 1 dòng · 0 hàm
+## _v10785_late_fill.py — 1 dòng · 1 hàm
+  - run_watchdog_checks : dòng 314
+## _v10800_timetable_selfcheck.py — 1 dòng · 1 hàm
+  - main : dòng 304
+## _v10801_ml_mark_ab_shadow.py — 1 dòng · 1 hàm
+  - _tails_for : dòng 80
+## _v10844_mb_whatif.py — 1 dòng · 1 hàm
+  - _tails : dòng 131
+## _v10872_deherd_selector.py — 1 dòng · 1 hàm
+  - _actual_tails : dòng 187
+## _v10877_choi_history.py — 1 dòng · 1 hàm
+  - _station_tails : dòng 78
+## _v10891_deadline_guard.py — 1 dòng · 0 hàm
+## _v10918_override_watch.py — 1 dòng · 1 hàm
+  - _duoi_theo_dai : dòng 70
+## _v10945_edge_gate.py — 1 dòng · 1 hàm
+  - tinh : dòng 141
+## _v10952_training_journal.py — 1 dòng · 1 hàm
+  - (cấp tệp) : dòng 39
+## _v11055_gan_hoi_tu.py — 1 dòng · 1 hàm
+  - _nap_ket_qua : dòng 145
+## _v11178_eod.py — 1 dòng · 1 hàm
+  - main : dòng 272
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+  - (cấp tệp) : dòng 40
+## _v95_dashboard.py — 1 dòng · 1 hàm
+  - build_payload : dòng 198
+## _v98_command_center.py — 1 dòng · 1 hàm
+  - build_payload : dòng 405
+## cross_region.py — 1 dòng · 0 hàm
+## rule_engine.py — 1 dòng · 1 hàm
+  - extract_rule_candidates_v2 : dòng 460

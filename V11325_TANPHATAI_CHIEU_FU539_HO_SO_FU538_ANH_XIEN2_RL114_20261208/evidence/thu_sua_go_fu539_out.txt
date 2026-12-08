@@ -1,0 +1,23 @@
+# FU-539 — chạy thử SỬA rồi GỠ VỀ 5 dòng kết quả xổ trên BẢN CHÉP DB · 2026-12-08 14:18:24 (giờ VN)
+Không ghi máy chủ · không sửa DB thật · DB máy chủ chỉ đọc (mode=ro)
+
+✓ T0 mã dùng thử trùng sha máy chủ 5/5
+✓ T1 5 dòng của bản chép (20261208_063521) TRÙNG DB máy chủ (id · prizes_json · tail_db · tail_g8 · created_at)
+✓ T2 TRƯỚC: lottery_results 7e552fa7e507693e (16035 dòng) · predictions ef3a789fa6fcef2c (17941 dòng) · final_bundles db076045db4a0e94 (850 dòng) · model_daily_eval be0a427fa83ed2cf (17780 dòng) · /choi 5 miền-ngày 7421c37ef411eaa3
+✓ T3 ảnh trước 5 dòng → thu_sua_go_fu539_anh_truoc.json (sha 97c4f6c20729e98d)
+✓ T4 sửa qua database.save_lottery_result (bản chép) — ghi 5 dòng
+✓ T5a mỗi dòng chỉ đổi ĐÚNG giải lệch (+ tail_db với giải ĐB), định dạng JSON giữ nguyên:
+      2026-10-11 MT Khánh Hòa: đổi ['Giải Đặc Biệt'] · 718519→158572 · tail_db 19→72 · id 15762→16140 · created_at → 2026-12-08T14:18:32
+      2026-11-19 MT Bình Định: đổi ['Giải Đặc Biệt'] · 690583→690593 · tail_db 83→93 · id 16017→16141 · created_at → 2026-12-08T14:18:32
+      2026-10-18 MN Kiên Giang: đổi ['Giải ba'] · 33429→33439 · tail_db 54→54 · id 15806→16142 · created_at → 2026-12-08T14:18:32
+      2026-10-23 MN Vĩnh Long: đổi ['Giải tư'] · 87992→87962 · tail_db 51→51 · id 15837→16143 · created_at → 2026-12-08T14:18:32
+      2026-11-21 MN Bình Phước: đổi ['Giải ba'] · 09268→09269 · tail_db 02→02 · id 16029→16144 · created_at → 2026-12-08T14:18:32
+✓ T5b 16030 dòng kết quả KHÁC 5 dòng băm y nguyên (ca7a4570a40d39f6 → ca7a4570a40d39f6) · tổng số dòng 16035 → 16035
+✓ T5c predictions · final_bundles · model_daily_eval băm y nguyên (sửa kết quả KHÔNG viết lại số dự đoán / bundle / chấm đã lưu)
+✓ T5d /choi 5 miền-ngày (✓/✗ từng số + tiền theo nháy) y nguyên: 7421c37ef411eaa3 → 7421c37ef411eaa3
+✓ T5e chấm lại FINAL (bộ dò độc lập) theo kết quả ĐÃ SỬA = theo kết quả cũ: 2026-10-11|MT BT LOSE lô2 PARTIAL · 2026-11-19|MT BT LOSE lô2 LOSE · 2026-10-18|MN BT WIN lô2 WIN · 2026-10-23|MN BT LOSE lô2 PARTIAL · 2026-11-21|MN BT LOSE lô2 PARTIAL
+✓ T6 gỡ về từ ảnh trước ⇒ băm lottery_results TRÙNG trước sửa (7e552fa7e507693e = 7e552fa7e507693e) · /choi 7421c37ef411eaa3 · bộ đếm id tự tăng 16139 → 16144 (sửa dùng 5 id mới; gỡ về trả id gốc, bộ đếm KHÔNG lùi — vô hại, chỉ bỏ qua 5 số)
+✓ T7a dòng hiện tại bị đổi trước khi sửa ⇒ CHỐT dừng (thoát 3), 0 dòng ghi (băm không đổi)
+✓ T7b ảnh trước hỏng 1 ký tự ⇒ băm sau gỡ LỆCH (aa38434061e717f1 ≠ 7e552fa7e507693e) — phép so bắt được
+
+THU_SUA_GO_FU539=DAT · 13/13

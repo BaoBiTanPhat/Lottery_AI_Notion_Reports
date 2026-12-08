@@ -1,0 +1,12 @@
+# FU-538 — ảnh đề xuất lịch sử /choi (thiếu đài · đính chính sau khi dò) · 2026-12-08 14:26:37 (giờ VN)
+bản đề xuất: compute_view +100 −3 dòng · choi.html +29 −5 dòng (chỉ dựng ảnh — chưa cài)
+DB máy chủ (mode=ro) 2026-11-05 → 2026-12-08: v10861_choi_display_output 102 dòng · lottery_results 218 dòng · daily_stats 33 dòng
+S3 (giả lập): 2026-12-07 MT Thừa Thiên Huế Giải sáu 7876 → 7877 (số /choi 76 đang trúng đúng 1 nháy)
+✓ K1 S1 thiếu đài: TRƯỚC vẫn chấm (2 đài, tiền 3,100,000đ) · SAU «chưa đủ đài 2/3», không chấm, không tính tiền
+✓ K2 S2 đính chính thật (19/11 MT · 21/11 MN): SAU có vết đính chính; dấu + tiền GIỐNG TRƯỚC (số /choi không dính số đổi — khớp hồ sơ FU-539)
+✓ K3 S3 giả lập: số 76 ✓ → ✗; SAU ghi «trước đính chính: ✓» + tiền trước 1,300,000đ → sau -3,600,000đ; TRƯỚC cùng dấu mới nhưng KHÔNG có vết
+✓ K4 mọi dòng khác (86) GIỐNG HỆT giữa mã cũ và đề xuất (bỏ trường mới)
+✓ K5 thử chặn — dữ liệu THẬT không dựng tình huống: đề xuất không bắt nhầm dòng nào (thiếu đài / thiếu giải / đài lạ: 0) và cho kết quả giống hệt mã cũ trên 90 dòng
+✓ K6 ảnh: hai khung báo đủ chiều cao
+ảnh anh_fu538.png · cao 1368px · 191600 byte
+ANH_FU538=DAT · 6/6

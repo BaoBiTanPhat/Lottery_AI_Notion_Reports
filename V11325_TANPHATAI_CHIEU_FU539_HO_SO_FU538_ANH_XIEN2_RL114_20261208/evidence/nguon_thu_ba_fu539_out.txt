@@ -1,0 +1,12 @@
+# FU-539 — trang công khai thứ ba (xoso.com.vn) · chạy 2026-12-08 14:15:37 (giờ VN) · chỉ đọc
+
+| ngày | đài | giải | DB | hai nguồn | trang | tiêu đề đúng đài + ngày | lần thấy giá trị DB | lần thấy giá trị nguồn | nhãn |
+|---|---|---|---|---|---|---|---|---|---|
+| 2026-10-11 | Khánh Hòa | Giải Đặc Biệt | 718519 | 158572 | http<đường dẫn máy dev> (HTTP 200) | có | 0 | 1 | **XAC_NHAN_NGUON** |
+| 2026-11-19 | Bình Định | Giải Đặc Biệt | 690583 | 690593 | http<đường dẫn máy dev> (HTTP 200) | có | 0 | 1 | **XAC_NHAN_NGUON** |
+| 2026-10-18 | Kiên Giang | Giải ba | 33429 | 33439 | http<đường dẫn máy dev> (HTTP 200) | có | 0 | 1 | **XAC_NHAN_NGUON** |
+| 2026-10-23 | Vĩnh Long | Giải tư | 87992 | 87962 | http<đường dẫn máy dev> (HTTP 200) | có | 0 | 1 | **XAC_NHAN_NGUON** |
+| 2026-11-21 | Bình Phước | Giải ba | 09268 | 09269 | http<đường dẫn máy dev> (HTTP 200) | có | 0 | 1 | **XAC_NHAN_NGUON** |
+
+NGUON_THU_BA=XONG · xác nhận giá trị hai nguồn 5/5 · xác nhận giá trị DB 0 · không kiểm được 0
+Ghi chú: xoso.com.vn là trang tổng hợp, không phải công bố gốc của công ty XSKT; ba trang cùng giá trị vẫn có thể chung một nguồn gốc.

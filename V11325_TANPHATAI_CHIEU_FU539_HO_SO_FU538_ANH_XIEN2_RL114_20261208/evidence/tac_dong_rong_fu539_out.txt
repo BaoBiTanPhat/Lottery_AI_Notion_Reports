@@ -1,0 +1,63 @@
+FU-539 rà tác động rộng · chạy 2026-12-08 14:14:03 (giờ VN) · DB máy chủ chỉ đọc
+
+## 1. Từng miền-ngày: số đổi trạng thái (S) và số chỉ đổi số nháy (N)
+- 2026-10-11|MT Khánh Hòa Giải Đặc Biệt: DB 718519 → đúng 158572 · S — · N ['19', '72'] · nháy (DB→đúng) 19: 2→1, 72: 1→2
+- 2026-11-19|MT Bình Định Giải Đặc Biệt: DB 690583 → đúng 690593 · S ['83'] · N ['93'] · nháy (DB→đúng) 83: 1→0, 93: 1→2
+- 2026-10-18|MN Kiên Giang Giải ba: DB 33429 → đúng 33439 · S ['29', '39'] · N — · nháy (DB→đúng) 29: 1→0, 39: 0→1
+- 2026-10-23|MN Vĩnh Long Giải tư: DB 87992 → đúng 87962 · S ['92'] · N ['62'] · nháy (DB→đúng) 92: 1→0, 62: 1→2
+- 2026-11-21|MN Bình Phước Giải ba: DB 09268 → đúng 09269 · S ['69'] · N ['68'] · nháy (DB→đúng) 69: 0→1, 68: 3→2
+
+## 2. Quét 96 bảng có cột ngày + miền (441 lượt bảng × miền-ngày có dòng)
+(A) bảng giữ BẢN CHÉP đuôi kết quả: 30 ô-bảng
+   - candidate_drop_stage_daily.actual_full_tails_json · 2026-10-11|MT · 1 ô · còn số sai — · thiếu số đúng —
+   - candidate_drop_stage_daily.actual_full_tails_json · 2026-10-18|MN · 1 ô · còn số sai ['29'] · thiếu số đúng ['39']
+   - candidate_drop_stage_daily.actual_full_tails_json · 2026-10-23|MN · 1 ô · còn số sai ['92'] · thiếu số đúng —
+   - candidate_drop_stage_daily.actual_full_tails_json · 2026-11-19|MT · 1 ô · còn số sai ['83'] · thiếu số đúng —
+   - candidate_drop_stage_daily.actual_full_tails_json · 2026-11-21|MN · 1 ô · còn số sai — · thiếu số đúng ['69']
+   - experimental_preview_shadow.prior_region_context_json · 2026-10-11|MT · 9 ô · còn số sai — · thiếu số đúng —
+   - experimental_preview_shadow.prior_region_context_json · 2026-11-19|MT · 9 ô · còn số sai ['83'] · thiếu số đúng —
+   - output_policy_replay_daily.actual_tails_json · 2026-10-11|MT · 7 ô · còn số sai — · thiếu số đúng —
+   - output_policy_replay_daily.actual_tails_json · 2026-10-18|MN · 7 ô · còn số sai ['29'] · thiếu số đúng ['39']
+   - output_policy_replay_daily.actual_tails_json · 2026-10-23|MN · 7 ô · còn số sai ['92'] · thiếu số đúng —
+   - output_policy_replay_daily.actual_tails_json · 2026-11-19|MT · 7 ô · còn số sai ['83'] · thiếu số đúng —
+   - output_policy_replay_daily.actual_tails_json · 2026-11-21|MN · 7 ô · còn số sai — · thiếu số đúng ['69']
+   - predictions.analysis_text · 2026-10-11|MT · 12 ô · còn số sai — · thiếu số đúng —
+   - predictions.analysis_text · 2026-10-18|MN · 12 ô · còn số sai — · thiếu số đúng ['39']
+   - predictions.analysis_text · 2026-10-23|MN · 12 ô · còn số sai — · thiếu số đúng —
+   - shadow_daily_comparison.actual_tail · 2026-10-11|MT · 1 ô · còn số sai — · thiếu số đúng —
+   - shadow_daily_comparison.actual_tail · 2026-10-18|MN · 1 ô · còn số sai ['29'] · thiếu số đúng ['39']
+   - shadow_daily_comparison.actual_tail · 2026-10-23|MN · 1 ô · còn số sai ['92'] · thiếu số đúng —
+   - shadow_daily_comparison.actual_tail · 2026-11-19|MT · 1 ô · còn số sai ['83'] · thiếu số đúng —
+   - shadow_daily_comparison.actual_tail · 2026-11-21|MN · 1 ô · còn số sai — · thiếu số đúng ['69']
+   - shadow_results.actual_tails_json · 2026-10-11|MT · 75 ô · còn số sai — · thiếu số đúng —
+   - shadow_results.actual_tails_json · 2026-10-18|MN · 82 ô · còn số sai ['29'] · thiếu số đúng ['39']
+   - shadow_results.actual_tails_json · 2026-10-23|MN · 84 ô · còn số sai ['92'] · thiếu số đúng —
+   - shadow_results.actual_tails_json · 2026-11-19|MT · 79 ô · còn số sai ['83'] · thiếu số đúng —
+   - shadow_results.actual_tails_json · 2026-11-21|MN · 80 ô · còn số sai — · thiếu số đúng ['69']
+   - strongest_vs_final_conversion_daily.actual_full_tails_json · 2026-10-11|MT · 1 ô · còn số sai — · thiếu số đúng —
+   - strongest_vs_final_conversion_daily.actual_full_tails_json · 2026-10-18|MN · 1 ô · còn số sai ['29'] · thiếu số đúng ['39']
+   - strongest_vs_final_conversion_daily.actual_full_tails_json · 2026-10-23|MN · 1 ô · còn số sai ['92'] · thiếu số đúng —
+   - strongest_vs_final_conversion_daily.actual_full_tails_json · 2026-11-19|MT · 1 ô · còn số sai ['83'] · thiếu số đúng —
+   - strongest_vs_final_conversion_daily.actual_full_tails_json · 2026-11-21|MN · 1 ô · còn số sai — · thiếu số đúng ['69']
+(B) dòng có số ứng viên trùng S (cờ trúng/trượt lưu có thể sai): 5 dòng ở 5 bảng × miền-ngày
+   - ma_doi_chung_shadow · 2026-10-18|MN · 1/84 dòng
+   - ma_doi_chung_shadow · 2026-10-23|MN · 1/69 dòng
+   - ma_doi_chung_shadow · 2026-11-19|MT · 1/77 dòng
+   - ma_doi_chung_shadow · 2026-11-21|MN · 1/80 dòng
+   - v94_cross_region_spillover_aware_shadow · 2026-11-19|MT · 1/41 dòng
+(C) dòng có số ứng viên trùng N ở bảng có cột nháy/tiền: 6 dòng ở 3 bảng × miền-ngày
+   - output_final_lab_shadow · 2026-10-11|MT · 2/19 dòng
+   - v10789_selector_shadow · 2026-10-11|MT · 2/3 dòng
+   - v10789_selector_shadow · 2026-11-19|MT · 2/3 dòng
+(D) /choi — số trên bảng đầu ra:
+   - 2026-10-11|MT: ['24', '91'] · trùng S không · trùng N không
+   - 2026-10-18|MN: ['79'] · trùng S không · trùng N không
+   - 2026-10-23|MN: ['69'] · trùng S không · trùng N không
+   - 2026-11-19|MT: ['97', '27'] · trùng S không · trùng N không
+   - 2026-11-21|MN: ['16'] · trùng S không · trùng N không
+
+## 3. Miền Bắc cùng ngày (FU-494) — 2026-07-31 → 2026-12-07: bạch thủ MB nằm trong đuôi ĐB các đài MT cùng ngày 23/130 ngày (17.7%) · nền nếu chọn ngẫu nhiên 1 − 0,99^2.42 = 2.4%
+   ngày trùng: 2026-08-17, 2026-08-19, 2026-09-04, 2026-09-08, 2026-09-12, 2026-09-17, 2026-10-19, 2026-11-07, 2026-11-09, 2026-11-13, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-27, 2026-11-28, 2026-11-30, 2026-12-03
+   ⇒ tần suất này cho biết MB hay bám đuôi ĐB MT tới đâu; KHÔNG chứng minh riêng ngày 19/11 — muốn chắc phải phát lại lượt 17:30 MB (nhãn phản thực tế).
+
+TAC_DONG_RONG=XONG · bản chép đuôi 30 · dòng trùng S 5 · dòng trùng N có tiền 6 · MB bám đuôi ĐB MT 23/130

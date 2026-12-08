@@ -18,6 +18,8 @@
 | mục 1 | sản phẩm ↔ quyết định | `DOI_CHIEU_SAN_PHAM_QD.md`: bạch thủ · ghi đè MN · Lô 3 Càng · Xiên 3 (thẻ) KHỚP; thẻ «Lô 2 Số» khớp một phần (tên trái D-18 — đổi tên «Số phụ» vào ảnh phần 2); **xiên 2 ngày ghi đè: CHƯA CÓ QUYẾT ĐỊNH** — khuyến nghị giữ tới khi FU-183 đo xong (26/02/2027) |
 | — | FU-538 | mở mục: ca kiểm /choi khi kết quả bị sửa sau xác minh · cờ xác minh cũ (bài TanPhatAI mục 1) |
 
+> ⚠ **ĐÍNH CHÍNH — RL-114 (08/12/2026 · bài TanPhatAI owner chuyển 08/12 chiều · REPORT_V11322 mục 1):** phép đo FU-183 (`_v10918_override_watch.compute_view`) chỉ đọc số bạch thủ của bundle MN và số hạng 1 khi không ghi đè — **không đọc xiên 2** ⇒ đổi xiên 2 ngày ghi đè không làm thay đổi phép đo đó. Câu «đổi xiên 2 bây giờ sẽ trộn thêm một biến vào phép đo đó» là SAI và khuyến nghị «giữ tới khi FU-183 đo xong (26/02/2027)» không có căn cứ phải chờ: đây là câu hỏi sản phẩm, anh quyết lúc nào cũng được. Ví dụ trước/sau: 19 ngày ghi đè từ 01/08 · 8 ngày xiên 2 sẽ đổi cặp · 0 ngày đổi trạng thái dò (`XIEN2_NGAY_GHI_DE.md`, V11325). Quyết định đã dựa vào câu sai: chưa có (anh chưa quyết). Chi tiết: sổ rút lại (kho riêng) RL-114.
+
 ## 2. Owner yêu cầu gì (nguyên văn)
 
 | giờ (ICT) | nguyên văn | loại |
