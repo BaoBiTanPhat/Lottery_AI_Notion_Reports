@@ -6,6 +6,8 @@
 
 ## Tóm tắt
 
+> ⚠ **RÚT LẠI — RL-112 (08/12/2026 · V11319 · FU-537 · PHAN_LOAI_SIET.md bảng tóm tắt):** phân loại đọc tay ở V11318 **xếp nhầm 4 chỗ** là «thiếu rút lại». Nguyên văn sai: «6 chỗ trong kho khẳng định kết luận đã rút mà tệp không có ghi chú rút lại (RL-002 · 029 · 030 · 031 · 037 · 070)» · bảng «b +26 = 6 · 2 · 18» · «c +11 = 3 · 2 · 6». **Đúng** (mỗi nhãn kèm phép máy trên nội dung tệp — `docs/phien_20261206/fu537/kiem_phan_loai.py`): chỉ **2** chỗ thiếu rút lại thật (RL-002 ở V11165 · RL-070 ở V10776); **5** chỗ ĐÃ có đính chính trong cùng tệp nhưng cách dòng câu sai > 6 dòng (RL-028 · RL-029 · RL-030 · RL-037 · RL-105); RL-031 ở V11170 là phép đo ĐÚNG ngày 06/09 — báo động giả do dấu hiệu «17.283» quá rộng. Bảng đúng (thiếu thật · đính chính xa · báo động giả): b +26 = 2 · 5 · 19 · c +11 = 0 · 4 · 7 · d +8 = 0 · 2 · 6 · e +11 = 2 · 3 · 6. **Quyết định đã dựa vào:** khuyến nghị FU-537 «siết hẹp c» — c không bắt chỗ thiếu thật nào ⇒ đổi thành phương án e; việc «chèn ghi chú cho 6 chỗ» ⇒ 2 chỗ (làm ở V11319). Owner chưa quyết gì dựa trên số sai. Chi tiết: sổ rút lại (kho riêng) RL-112.
+
 | phương án | chỗ MỚI | thiếu rút lại thật (không có ghi chú trong tệp) | đã có ghi chú trong tệp nhưng cách > 6 dòng | báo động giả |
 |---|---|---|---|---|
 | **b** — từ khoá ngoài ngoặc + từ khoá viết hoa so đúng hoa | 26 | 6 | 2 | **18** |
@@ -15,6 +17,8 @@ Cả b và c qua thử chặn 6 ca (ca gốc FU-537 REPORT_V11266 bản 97dea29 
 Hiện (phương án a) cổng ĐÃ có **17 chỗ trong 14 tệp cũ** sẽ chặn nếu tệp đó bị sửa (danh sách khoá `a` trong tệp chi tiết).
 
 ## Từng chỗ (số thứ tự theo khoá `b` của tệp chi tiết)
+
+> ⚠ **RÚT LẠI — RL-112 (08/12/2026 · V11319 · FU-537 · PHAN_LOAI_SIET.md bảng từng chỗ):** câu «nợ rút lại 6 chỗ» / «6 chỗ thiếu rút lại» và khuyến nghị «siết hẹp c» ở đây dựa trên phân loại đọc tay SAI — đúng: chỉ **2** chỗ thiếu rút lại thật (RL-002 ở V11165 · RL-070 ở V10776, đã ghi chú ở V11319); c **không** bắt chỗ thiếu thật nào ⇒ khuyến nghị đổi thành phương án e (chỉ «KHÔNG PHẢI» + «ĐÍNH CHÍNH» so đúng hoa). Bảng đúng: b +26 = 2 · 5 · 19 · c +11 = 0 · 4 · 7 · d +8 = 0 · 2 · 6 · e +11 = 2 · 3 · 6. Chi tiết: sổ rút lại (kho riêng) RL-112.
 
 | # | tệp:dòng | mục | thuộc c? | loại | vì sao |
 |---|---|---|---|---|---|
@@ -42,6 +46,8 @@ Hiện (phương án a) cổng ĐÃ có **17 chỗ trong 14 tệp cũ** sẽ ch�
 
 ## Đọc ra
 
+> ⚠ **RÚT LẠI — RL-112 (08/12/2026 · V11319 · FU-537 · PHAN_LOAI_SIET.md «Đọc ra» 1):** câu «nợ rút lại 6 chỗ» / «6 chỗ thiếu rút lại» và khuyến nghị «siết hẹp c» ở đây dựa trên phân loại đọc tay SAI — đúng: chỉ **2** chỗ thiếu rút lại thật (RL-002 ở V11165 · RL-070 ở V10776, đã ghi chú ở V11319); c **không** bắt chỗ thiếu thật nào ⇒ khuyến nghị đổi thành phương án e (chỉ «KHÔNG PHẢI» + «ĐÍNH CHÍNH» so đúng hoa). Bảng đúng: b +26 = 2 · 5 · 19 · c +11 = 0 · 4 · 7 · d +8 = 0 · 2 · 6 · e +11 = 2 · 3 · 6. Chi tiết: sổ rút lại (kho riêng) RL-112.
+
 1. **Điểm mù FU-537 có thật trong kho, không chỉ một ca:** 6 chỗ khẳng định kết luận đã rút mà KHÔNG có ghi chú rút lại trong tệp (RL-002 · RL-029 · RL-030 ·
    RL-031 · RL-037 · RL-070) — cổng hiện tha chúng nhờ một cụm «không phải» / «đính chính» không liên quan nằm trong ±6 dòng. Đây là **nợ rút lại** theo
    PRJ-RETRACTION-001, độc lập với việc siết hay không.
@@ -49,3 +55,5 @@ Hiện (phương án a) cổng ĐÃ có **17 chỗ trong 14 tệp cũ** sẽ ch�
 3. **Siết hẹp (c) ít ồn hơn:** 6/11 báo động giả, do ba điểm yếu sẵn có của cách nhận ngoặc (ngoặc nhiều dòng · `*` chữ nghiêng · trích bị cắt) và một dấu hiệu
    quá ngắn (RL-024 «73/79»). Bỏ sót 3/6 chỗ thiếu rút lại (1 · 3 · 9 — tha nhờ «đính chính» chữ thường).
 4. Báo động giả chỉ phát khi TỆP ĐÓ bị sửa (cổng quét tệp mới/đổi) — tệp cũ hiếm khi sửa; báo cáo mới gặp thì viết nhãn RÚT LẠI chữ hoa ngoài ngoặc là qua.
+
+> ⚠ **RÚT LẠI — RL-112 (08/12/2026 · V11319 · FU-537 · PHAN_LOAI_SIET.md «Đọc ra» 3):** câu «nợ rút lại 6 chỗ» / «6 chỗ thiếu rút lại» và khuyến nghị «siết hẹp c» ở đây dựa trên phân loại đọc tay SAI — đúng: chỉ **2** chỗ thiếu rút lại thật (RL-002 ở V11165 · RL-070 ở V10776, đã ghi chú ở V11319); c **không** bắt chỗ thiếu thật nào ⇒ khuyến nghị đổi thành phương án e (chỉ «KHÔNG PHẢI» + «ĐÍNH CHÍNH» so đúng hoa). Bảng đúng: b +26 = 2 · 5 · 19 · c +11 = 0 · 4 · 7 · d +8 = 0 · 2 · 6 · e +11 = 2 · 3 · 6. Chi tiết: sổ rút lại (kho riêng) RL-112.

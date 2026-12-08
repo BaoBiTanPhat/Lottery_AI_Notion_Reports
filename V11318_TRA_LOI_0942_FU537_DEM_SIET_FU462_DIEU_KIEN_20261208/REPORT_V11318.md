@@ -15,6 +15,8 @@
 - **FU-462 — điều kiện QD-091 câu 15** đo chỉ đọc: 6/6 đêm đạt (03→08/12), mã băm bản mới nhất khớp sổ, 4 bảng khoá không giảm dòng ⇒ cần 7 đêm ⇒ chạy lại sáng
   09/12. Công cụ dời nay đòi đúng dòng kết luận ĐẠT (thử chặn 5/5 trên thư mục tạm, không đụng ảnh chụp thật — vẫn 594 mốc).
 
+> ⚠ **RÚT LẠI — RL-112 (08/12/2026 · V11319 · FU-537 · REPORT_V11318 mục 1):** phân loại đọc tay ở V11318 **xếp nhầm 4 chỗ** là «thiếu rút lại». Nguyên văn sai: «6 chỗ trong kho khẳng định kết luận đã rút mà tệp không có ghi chú rút lại (RL-002 · 029 · 030 · 031 · 037 · 070)» · bảng «b +26 = 6 · 2 · 18» · «c +11 = 3 · 2 · 6». **Đúng** (mỗi nhãn kèm phép máy trên nội dung tệp — `docs/phien_20261206/fu537/kiem_phan_loai.py`): chỉ **2** chỗ thiếu rút lại thật (RL-002 ở V11165 · RL-070 ở V10776); **5** chỗ ĐÃ có đính chính trong cùng tệp nhưng cách dòng câu sai > 6 dòng (RL-028 · RL-029 · RL-030 · RL-037 · RL-105); RL-031 ở V11170 là phép đo ĐÚNG ngày 06/09 — báo động giả do dấu hiệu «17.283» quá rộng. Bảng đúng (thiếu thật · đính chính xa · báo động giả): b +26 = 2 · 5 · 19 · c +11 = 0 · 4 · 7 · d +8 = 0 · 2 · 6 · e +11 = 2 · 3 · 6. **Quyết định đã dựa vào:** khuyến nghị FU-537 «siết hẹp c» — c không bắt chỗ thiếu thật nào ⇒ đổi thành phương án e; việc «chèn ghi chú cho 6 chỗ» ⇒ 2 chỗ (làm ở V11319). Owner chưa quyết gì dựa trên số sai. Chi tiết: sổ rút lại (kho riêng) RL-112.
+
 ## 2. Owner yêu cầu gì (nguyên văn)
 
 | giờ (ICT) | nguyên văn | loại |
@@ -56,6 +58,8 @@
 - **Như nay đã có 17 chỗ trong 14 tệp cũ** sẽ chặn nếu tệp đó bị sửa (cổng quét cả tệp mới/đổi) — cần biết trước khi chèn ghi chú vào báo cáo cũ.
 - Báo động giả chỉ phát khi CHÍNH tệp đó bị sửa; báo cáo mới gặp thì ghi nhãn RÚT LẠI chữ hoa ngoài ngoặc là qua.
 
+> ⚠ **RÚT LẠI — RL-112 (08/12/2026 · V11319 · FU-537 · REPORT_V11318 mục 3):** câu «nợ rút lại 6 chỗ» / «6 chỗ thiếu rút lại» và khuyến nghị «siết hẹp c» ở đây dựa trên phân loại đọc tay SAI — đúng: chỉ **2** chỗ thiếu rút lại thật (RL-002 ở V11165 · RL-070 ở V10776, đã ghi chú ở V11319); c **không** bắt chỗ thiếu thật nào ⇒ khuyến nghị đổi thành phương án e (chỉ «KHÔNG PHẢI» + «ĐÍNH CHÍNH» so đúng hoa). Bảng đúng: b +26 = 2 · 5 · 19 · c +11 = 0 · 4 · 7 · d +8 = 0 · 2 · 6 · e +11 = 2 · 3 · 6. Chi tiết: sổ rút lại (kho riêng) RL-112.
+
 **FU-462 — điều kiện dời ảnh chụp:**
 
 > *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
@@ -72,6 +76,8 @@
   (09:5x, chưa có số) sang **siết hẹp c**: bắt được ca gốc FU-537 và 5 chỗ thật, ít ồn gấp 3 lần b.
 - Nợ rút lại 6 chỗ: theo PRJ-RETRACTION-001 (luật sẵn có) — em làm ở đợt tài liệu kế tiếp, kèm xử luôn các chỗ «như nay» cùng tệp (cổng quét cả tệp).
 - FU-462: phép kiểm điều kiện phải là phép máy đọc thẳng sổ job, không phải lời nhắc; công cụ dời đọc đúng dòng kết luận chứ không tin «có tệp».
+
+> ⚠ **RÚT LẠI — RL-112 (08/12/2026 · V11319 · FU-537 · REPORT_V11318 mục 4):** câu «nợ rút lại 6 chỗ» / «6 chỗ thiếu rút lại» và khuyến nghị «siết hẹp c» ở đây dựa trên phân loại đọc tay SAI — đúng: chỉ **2** chỗ thiếu rút lại thật (RL-002 ở V11165 · RL-070 ở V10776, đã ghi chú ở V11319); c **không** bắt chỗ thiếu thật nào ⇒ khuyến nghị đổi thành phương án e (chỉ «KHÔNG PHẢI» + «ĐÍNH CHÍNH» so đúng hoa). Bảng đúng: b +26 = 2 · 5 · 19 · c +11 = 0 · 4 · 7 · d +8 = 0 · 2 · 6 · e +11 = 2 · 3 · 6. Chi tiết: sổ rút lại (kho riêng) RL-112.
 
 ## 5. Đã làm gì
 
@@ -100,6 +106,8 @@
 - Chiều/tối 08/12: kiểm chạy thật MT (16:50) · MB (~17:46, Q3 đạt thì đóng FU-530) · Q7 (~18:15) · cài đợt tối sau 18:45 (Q11 mục 9 · 15 · Q12 C2 · C3 (a)).
 - Ảnh trước–sau 3 nhãn Q11 (mục 10 · 12 · 13) để anh duyệt.
 
+> ⚠ **RÚT LẠI — RL-112 (08/12/2026 · V11319 · FU-537 · REPORT_V11318 mục 9):** câu «nợ rút lại 6 chỗ» / «6 chỗ thiếu rút lại» và khuyến nghị «siết hẹp c» ở đây dựa trên phân loại đọc tay SAI — đúng: chỉ **2** chỗ thiếu rút lại thật (RL-002 ở V11165 · RL-070 ở V10776, đã ghi chú ở V11319); c **không** bắt chỗ thiếu thật nào ⇒ khuyến nghị đổi thành phương án e (chỉ «KHÔNG PHẢI» + «ĐÍNH CHÍNH» so đúng hoa). Bảng đúng: b +26 = 2 · 5 · 19 · c +11 = 0 · 4 · 7 · d +8 = 0 · 2 · 6 · e +11 = 2 · 3 · 6. Chi tiết: sổ rút lại (kho riêng) RL-112.
+
 ## Ba lớp nguồn (§62)
 
 | lớp | nội dung | bằng chứng |
@@ -107,6 +115,8 @@
 | `OWNER_SAID` | 08/12 ~09:42 «Sao rồi tới thời điểm hiện tại qua các mốc em đã rút ra được gì rồi xử lý tới đâu rồi , cần anh quyết cái gi» · 06/12 ~23:55 «các mục còn lại em tự xử lý được cũng tiến hành luôn» | `docs/SO_TUONG_TAC_OWNER.md` |
 | `CODE_DID` | cổng `_v11085` tha dấu hiệu khi bất kỳ từ khoá rút lại (không phân biệt hoa thường, kể cả trong ngoặc) nằm trong ±6 dòng | `_v11085_cong_rut_lai.py:103-140` · `evidence/dem_truoc_siet_out.txt` |
 | `DOC_SAID` | PRJ-RETRACTION-001: rút lại ĐÚNG CHỖ đã công bố — 6 chỗ trong kho chưa có ghi chú | `evidence/PHAN_LOAI_SIET.md` |
+
+> ⚠ **RÚT LẠI — RL-112 (08/12/2026 · V11319 · FU-537 · REPORT_V11318 ba lớp + dòng TanPhatAI):** câu «nợ rút lại 6 chỗ» / «6 chỗ thiếu rút lại» và khuyến nghị «siết hẹp c» ở đây dựa trên phân loại đọc tay SAI — đúng: chỉ **2** chỗ thiếu rút lại thật (RL-002 ở V11165 · RL-070 ở V10776, đã ghi chú ở V11319); c **không** bắt chỗ thiếu thật nào ⇒ khuyến nghị đổi thành phương án e (chỉ «KHÔNG PHẢI» + «ĐÍNH CHÍNH» so đúng hoa). Bảng đúng: b +26 = 2 · 5 · 19 · c +11 = 0 · 4 · 7 · d +8 = 0 · 2 · 6 · e +11 = 2 · 3 · 6. Chi tiết: sổ rút lại (kho riêng) RL-112.
 
 TanPhatAI cần làm: ghi 10 việc chờ owner quyết (bảng mục 3; dòng 9 FU-537 nay khuyến nghị siết hẹp c) vào Current Control; FU-537 thêm số đếm (b +26 · c
 +11) + 6 chỗ nợ rút lại; FU-462 chờ phép kiểm sáng 09/12; không có mã đi trước tài liệu.

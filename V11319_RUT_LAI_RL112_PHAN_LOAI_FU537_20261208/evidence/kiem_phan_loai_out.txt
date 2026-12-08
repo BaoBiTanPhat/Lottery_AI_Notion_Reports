@@ -1,0 +1,30 @@
+# FU-537 · RL-112 — phân loại từng chỗ bị chặn MỚI nếu siết cổng rút lại, mỗi nhãn kèm phép máy trên nội dung tệp (kho công khai)
+  ✓ THIEU V10776_MN_CAP_COST_20260705_PUBLIC_SAFE/NOTION_SYNC_PAYLOAD_V10776.md:62 RL-070 — khẳng định «+68.8M BỀN»; tệp không nhắc RL-070; các dòng đính chính / rút lại của tệp (1 · 7 · 12 · 66) đều nói về quy trách nhiệm V10775, không dòng nào nhắc «68.8» / «RF×2»
+  ✓ GIA   V11111_P0A_ANH_CHUP_FINAL_VA_RUT_LAI_FU436_20260824/REPORT_V11111.md:82 RL-074 — câu sai trích NHIỀU dòng trong mục «Nguyên văn câu sai» (« dòng 81, » dòng 83) — cổng chỉ nhận ngoặc cùng dòng
+  ✓ THIEU V11165_PURE_CONTEXT_20260904/evidence/LAN1_h2-knowledge.md:5 RL-002 — dùng lại «0/105 qua cổng» (rút 15/08) như mệnh đề sống ngày 04/09; tệp không nhắc RL-002 / «8/105»
+  ✓ GIA   V11170_MO_XE_NGAY_LIVE_20260906/REPORT_V11170.md:335 RL-031 — phép đo ĐÚNG ngày 06/09 («NULL 17.283/17.283 dòng»); RL-031 rút cách V11174 dùng số này làm «TRƯỚC» — dấu hiệu «17.283» quá rộng
+  ✓ XA    V11174_SC12_DEPLOY_ZEROWRITE_20260910/CONVERSATION_CONTEXT_V11174_202609:46 RL-029 — khung «ĐÃ ĐÍNH CHÍNH — đọc V11175 … trước» ở dòng 3 (V11175 mang đính chính D-7 VA-2′)
+  ✓ XA    V11174_SC12_DEPLOY_ZEROWRITE_20260910/REPORT_V11174.md:585 RL-028 — dòng 24 «nhãn «13/13» ở bản đầu ĐÃ RÚT LẠI — RL-028»
+  ✓ XA    V11174_SC12_DEPLOY_ZEROWRITE_20260910/REPORT_V11174.md:585 RL-030 — mục 9.5 dòng 492 «Bản đầu ghi … Sau lớp kiểm chéo, có ĐÚNG MỘT»; riêng dòng cuối 585 (dòng TanPhatAI) vẫn giữ câu cũ
+  ✓ GIA   V11174_SC12_DEPLOY_ZEROWRITE_20260910/REPORT_V11174.md:211 RL-034 — chính là ghi chú rút lại («~~…~~ *(bản gốc — **ĐÃ RÚT**, RL-034 …)*») — luật «ngoài ngoặc» coi `*` chữ nghiêng là dấu ngoặc
+  ✓ XA    V11178_CHALLENGER_V11_LIVE_OUTPUT_20260911/CONVERSATION_CONTEXT_V11178_2:82 RL-037 — phần «ĐÍNH CHÍNH APPEND-ONLY V-1» dòng 102: «câu «§U đã đóng trọn · mọi cổng đạt» … là vượt quá bằng chứng»
+  ✓ GIA   V11182_X_RETIRE_FAMILY_F4_F5_20260912/NOTION_SYNC_DELTA_PACKET.md:26 RL-040 — «— đã rút bằng `RL-040`, giá trị đúng là» — chữ rút lại viết thường
+  ✓ GIA   V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129/REPORT_V11217.md:145 RL-062 — dòng bảng sổ rút lại («| 062 | …») — đang nói VỀ việc rút
+  ✓ GIA   V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129/evidence/phan_quyet_dot2b_:296 RL-060 — trích «Nguyên văn: «Verify …» trong phán quyết — ngoặc mở không đóng trên cùng dòng
+  ✓ GIA   V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129/evidence/rut_lai_RL054_RL0:53 RL-059 — phần «Quyết định đã dựa vào» của chính một bản rút lại («bị bác» chữ thường)
+  ✓ GIA   V11218_TONG_KET_TOAN_BO_HE_THONG_20261130/evidence/TONG_KET_TOAN_BO_HE_T:730 RL-014 — «Số / câu đã rút lại — không dùng làm căn cứ: …» (RL-014 · RL-024 · RL-060)
+  ✓ GIA   V11218_TONG_KET_TOAN_BO_HE_THONG_20261130/evidence/TONG_KET_TOAN_BO_HE_T:730 RL-024 — «Số / câu đã rút lại — không dùng làm căn cứ: …» (RL-014 · RL-024 · RL-060)
+  ✓ GIA   V11218_TONG_KET_TOAN_BO_HE_THONG_20261130/evidence/TONG_KET_TOAN_BO_HE_T:730 RL-060 — «Số / câu đã rút lại — không dùng làm căn cứ: …» (RL-014 · RL-024 · RL-060)
+  ✓ GIA   V11218_TONG_KET_TOAN_BO_HE_THONG_20261130/evidence/TONG_KET_TOAN_BO_HE_T:893 RL-079 — «Rút lại chưa trọn ở chính con số …» — đang nói VỀ nợ rút lại
+  ✓ GIA   V11218_TONG_KET_TOAN_BO_HE_THONG_20261130/evidence/TONG_KET_TOAN_BO_HE_T:1192 RL-083 — «… còn nợ z = 2,81 (V10947)» — đang nói VỀ nợ rút lại
+  ✓ GIA   V11218_TONG_KET_TOAN_BO_HE_THONG_20261130/evidence/TONG_KET_TOAN_BO_HE_T:1204 RL-083 — «Còn nợ rút lại: z = 2,81 …» — đang nói VỀ nợ rút lại
+  ✓ GIA   V11287_DINH_CHINH_LO_TRINH_CHOI_20261206/REPORT_V11287.md:101 RL-104 — trích câu sai «theo luật của anh QD-086 C12 — … th…» trong bảng đính chính — trích bị cắt, ngoặc không đóng
+  ✓ XA    V11287_DINH_CHINH_LO_TRINH_CHOI_20261206/REPORT_V11287.md:78 RL-105 — ghi chú «RÚT LẠI — RL-105» ở dòng 114 (sau bảng — kiểu chèn «khối»), cách 36 dòng
+  ✓ GIA   V11307_Q12_DOI_CHIEU_PHAN_BIEN_20261207/evidence/PHAN_BIEN_DOC_LAP_BAN3.:43 RL-024 — dấu hiệu «73/79» khớp số dòng prompt «P67/73/79» — dấu hiệu quá ngắn
+  ✓ GIA   V11307_Q12_DOI_CHIEU_PHAN_BIEN_20261207/evidence/Q12_BAN3.md:62 RL-024 — dấu hiệu «73/79» khớp số dòng prompt «P67/73/79» — dấu hiệu quá ngắn
+  ✓ GIA   V11311_Q11_DOT1A_DA_CAI_RL109_20261207/REPORT_V11311.md:21 RL-109 — chính đoạn rút lại RL-109 (trích nhiều dòng + «sai một nửa»)
+  ⇒ phương án b: 26 chỗ mới = THIEU 2 · XA 5 · GIA 19
+  ⇒ phương án c: 11 chỗ mới = THIEU 0 · XA 4 · GIA 7
+  ⇒ phương án d: 8 chỗ mới = THIEU 0 · XA 2 · GIA 6
+  ⇒ phương án e: 11 chỗ mới = THIEU 2 · XA 3 · GIA 6
+KIEM_PHAN_LOAI=DAT

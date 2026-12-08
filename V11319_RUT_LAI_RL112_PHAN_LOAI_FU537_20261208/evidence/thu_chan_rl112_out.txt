@@ -1,0 +1,11 @@
+# RM-15 — thử chặn RL-112 (cổng `_v11085` như nay)
+  ✓ «(RL-002 · 029 · 030 · 031 · 037 · 070)»: tự tha không · câu dựng không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «6 chỗ trong kho khẳng định kết luận»: tự tha không · câu dựng không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «6 chỗ khẳng định kết luận»: tự tha không · câu dựng không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «ca gốc FU-537 và 5 chỗ thật»: tự tha không · câu dựng không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «6 chỗ trong kho chưa có ghi chú»: tự tha không · câu dựng không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «b bắt đủ 6»: tự tha không · câu dựng không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «c bỏ sót 3/6»: tự tha không · câu dựng không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «đọc tay: 6 thiếu»: tự tha không · câu dựng không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  (giới hạn) bản V11318 công khai chưa chèn (96da51f): chỗ RL-112 bị chặn = {'REPORT_V11318.md': 0, 'evidence/PHAN_LOAI_SIET.md': 0} — câu sai nói VỀ việc rút lại nên đứng cạnh từ khoá; cổng không phải lớp bảo vệ của RL-112, ghi chú tại chỗ gốc mới là
+THU_CHAN_RL112=DAT · 8/8 dấu hiệu

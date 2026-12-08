@@ -65,6 +65,8 @@ P&L 56 ngày (10/5→04/07) từng miền của 11 model shadow:
 | MT cap top-13 (cơ chế top-model owner duyệt) | V10752 | live từ 25/06, MT official +29.6M BỀN 56d |
 | Đính chính quy trách nhiệm V10775 | V10776 | CHANGELOG/SSOT/Notion sửa cùng phiên |
 
+> ⚠ **RÚT LẠI — RL-070 (ghi thêm 08/12/2026 · V11319 · FU-537 — tệp này 05/07/2026):** «MT RF×2 +68.8M BỀN ứng viên» ở bảng trên **không đứng**. Đúng: bảng lưu của chính các phương án đó từ 14/07 (n = 141 miền-ngày) đã âm — MB random-forest −67,1 tr · rf_cond −42,6 · wplur_rf2_cond −62,2 · MT wplur_rf2_ml −42,3 — và các giá trị lưu bị TÍNH LẠI SAU GIỜ XỔ (nhìn trước) ⇒ không còn «bền». Phép đo: rà /monitoring V11221 (`s09_pnl_bang_ghi_khi_doc.py` · `r10_danh_gia.py`, kho riêng). Quyết định đã dựa vào: không có — khối shadow, không gắn đặt tiền; từ 01/08 dừng tiền thật (QD-013). Chi tiết: sổ rút lại (kho riêng) RL-070.
+
 **Tồn đọng + kế hoạch đo (không có việc nào "trôi"):**
 
 | Tồn đọng | Kế hoạch | Mốc |

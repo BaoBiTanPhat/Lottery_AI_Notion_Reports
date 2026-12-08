@@ -1,0 +1,43 @@
+# FU-537 — đếm trước nếu siết cổng rút lại `_v11085` · 2026-12-08 10:20:29 · kho công khai HEAD 96da51f 2026-12-08 10:14:00 +0700 · 2144 tệp .md · sổ 111 mục / 379 dấu hiệu · cửa sổ ±6 dòng
+  từ khoá rút lại (22): ['RÚT LẠI', 'ĐÃ RÚT', 'ĐÍNH CHÍNH', 'SAI —', 'thật ra', 'KHÔNG PHẢI', 'đã bác', 'BỊ BÁC', 'BÁC', 'retracted', 'giả thuyết', 'nghi vấn', 'KHÔNG NEO', 'không neo', 'KHÔNG TỤ', 'không tụ', 'KHÔNG LỠ', 'không mất gì', 'ngoài mẫu', 'không tái hiện', 'suýt', 'trước khi đo']
+  viết hoa (10): ['RÚT LẠI', 'ĐÃ RÚT', 'ĐÍNH CHÍNH', 'SAI —', 'KHÔNG PHẢI', 'BỊ BÁC', 'BÁC', 'KHÔNG NEO', 'KHÔNG TỤ', 'KHÔNG LỠ']
+  đối chứng: phương án a chép lại == `quet_van_ban` của cổng trên 2144/2144 tệp
+
+## Số chỗ bị chặn khi quét TOÀN kho (mỗi chỗ = tệp · dòng · mục RL)
+  a  :    17 chỗ ·   14 tệp · MỚI so với a:     0 chỗ ·    0 tệp
+  b1 :    19 chỗ ·   16 tệp · MỚI so với a:     2 chỗ ·    2 tệp
+  b2 :    39 chỗ ·   27 tệp · MỚI so với a:    22 chỗ ·   14 tệp
+  b  :    43 chỗ ·   29 tệp · MỚI so với a:    26 chỗ ·   16 tệp
+  c  :    28 chỗ ·   21 tệp · MỚI so với a:    11 chỗ ·    8 tệp
+  d  :    25 chỗ ·   20 tệp · MỚI so với a:     8 chỗ ·    7 tệp
+  e  :    28 chỗ ·   23 tệp · MỚI so với a:    11 chỗ ·   10 tệp
+
+## Phương án b: 26 chỗ MỚI trong 12 thư mục báo cáo
+  theo mục RL (10 nhiều nhất): [('RL-024', 3), ('RL-040', 2), ('RL-060', 2), ('RL-059', 2), ('RL-083', 2), ('RL-070', 1), ('RL-074', 1), ('RL-002', 1), ('RL-031', 1), ('RL-029', 1)]
+  từ khoá đang cứu ở a (một chỗ có thể nhiều từ khoá): [('KHÔNG PHẢI', 13), ('ĐÃ RÚT', 10), ('RÚT LẠI', 7), ('ĐÍNH CHÍNH', 5), ('BỊ BÁC', 3), ('BÁC', 3), ('nghi vấn', 1)]
+  thư mục số hiệu lớn nhất có chỗ mới: ['V11311_Q11_DOT1A_DA_CAI_RL109_20261207', 'V11307_Q12_DOI_CHIEU_PHAN_BIEN_20261207', 'V11287_DINH_CHINH_LO_TRINH_CHOI_20261206', 'V11218_TONG_KET_TOAN_BO_HE_THONG_20261130', 'V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129', 'V11182_X_RETIRE_FAMILY_F4_F5_20260912', 'V11178_CHALLENGER_V11_LIVE_OUTPUT_20260911', 'V11174_SC12_DEPLOY_ZEROWRITE_20260910']
+
+## Phương án c: 11 chỗ MỚI trong 6 thư mục báo cáo
+  theo mục RL (10 nhiều nhất): [('RL-024', 2), ('RL-074', 1), ('RL-031', 1), ('RL-029', 1), ('RL-028', 1), ('RL-030', 1), ('RL-034', 1), ('RL-060', 1), ('RL-104', 1), ('RL-105', 1)]
+  từ khoá đang cứu ở a (một chỗ có thể nhiều từ khoá): [('KHÔNG PHẢI', 10), ('ĐÃ RÚT', 3)]
+  thư mục số hiệu lớn nhất có chỗ mới: ['V11307_Q12_DOI_CHIEU_PHAN_BIEN_20261207', 'V11287_DINH_CHINH_LO_TRINH_CHOI_20261206', 'V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129', 'V11174_SC12_DEPLOY_ZEROWRITE_20260910', 'V11170_MO_XE_NGAY_LIVE_20260906', 'V11111_P0A_ANH_CHUP_FINAL_VA_RUT_LAI_FU436_20260824']
+
+## Phương án d: 8 chỗ MỚI trong 6 thư mục báo cáo
+  theo mục RL (10 nhiều nhất): [('RL-024', 2), ('RL-074', 1), ('RL-031', 1), ('RL-029', 1), ('RL-060', 1), ('RL-104', 1), ('RL-105', 1)]
+  từ khoá đang cứu ở a (một chỗ có thể nhiều từ khoá): [('KHÔNG PHẢI', 8)]
+  thư mục số hiệu lớn nhất có chỗ mới: ['V11307_Q12_DOI_CHIEU_PHAN_BIEN_20261207', 'V11287_DINH_CHINH_LO_TRINH_CHOI_20261206', 'V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129', 'V11174_SC12_DEPLOY_ZEROWRITE_20260910', 'V11170_MO_XE_NGAY_LIVE_20260906', 'V11111_P0A_ANH_CHUP_FINAL_VA_RUT_LAI_FU436_20260824']
+
+## Phương án e: 11 chỗ MỚI trong 9 thư mục báo cáo
+  theo mục RL (10 nhiều nhất): [('RL-024', 2), ('RL-070', 1), ('RL-074', 1), ('RL-002', 1), ('RL-031', 1), ('RL-029', 1), ('RL-037', 1), ('RL-060', 1), ('RL-104', 1), ('RL-105', 1)]
+  từ khoá đang cứu ở a (một chỗ có thể nhiều từ khoá): [('KHÔNG PHẢI', 8), ('ĐÍNH CHÍNH', 3)]
+  thư mục số hiệu lớn nhất có chỗ mới: ['V11307_Q12_DOI_CHIEU_PHAN_BIEN_20261207', 'V11287_DINH_CHINH_LO_TRINH_CHOI_20261206', 'V11217_G2A_PHAN_QUYET_CUOI_DUNG_LICH_20261129', 'V11178_CHALLENGER_V11_LIVE_OUTPUT_20260911', 'V11174_SC12_DEPLOY_ZEROWRITE_20260910', 'V11170_MO_XE_NGAY_LIVE_20260906', 'V11165_PURE_CONTEXT_20260904', 'V11111_P0A_ANH_CHUP_FINAL_VA_RUT_LAI_FU436_20260824']
+
+## Thử chặn (RM-15) — phương án b · c · d · e
+  a: ✗ ca gốc FU-537 (V11266 trước chèn) bị chặn RL-111 · ✓ V11266 đã chèn ghi chú RL-111 sạch RL-111 · ✓ T1 trích lậu bị chặn · ✓ T2 ghi chú ĐÍNH CHÍNH/RÚT LẠI qua · ✓ T7 trích trong ngoặc + BÁC qua · ✗ ca mù dựng («không phải» thường cách 2 dòng) bị chặn
+  b: ✓ ca gốc FU-537 (V11266 trước chèn) bị chặn RL-111 · ✓ V11266 đã chèn ghi chú RL-111 sạch RL-111 · ✓ T1 trích lậu bị chặn · ✓ T2 ghi chú ĐÍNH CHÍNH/RÚT LẠI qua · ✓ T7 trích trong ngoặc + BÁC qua · ✓ ca mù dựng («không phải» thường cách 2 dòng) bị chặn
+  c: ✓ ca gốc FU-537 (V11266 trước chèn) bị chặn RL-111 · ✓ V11266 đã chèn ghi chú RL-111 sạch RL-111 · ✓ T1 trích lậu bị chặn · ✓ T2 ghi chú ĐÍNH CHÍNH/RÚT LẠI qua · ✓ T7 trích trong ngoặc + BÁC qua · ✓ ca mù dựng («không phải» thường cách 2 dòng) bị chặn
+  d: ✓ ca gốc FU-537 (V11266 trước chèn) bị chặn RL-111 · ✓ V11266 đã chèn ghi chú RL-111 sạch RL-111 · ✓ T1 trích lậu bị chặn · ✓ T2 ghi chú ĐÍNH CHÍNH/RÚT LẠI qua · ✓ T7 trích trong ngoặc + BÁC qua · ✓ ca mù dựng («không phải» thường cách 2 dòng) bị chặn
+  e: ✓ ca gốc FU-537 (V11266 trước chèn) bị chặn RL-111 · ✓ V11266 đã chèn ghi chú RL-111 sạch RL-111 · ✓ T1 trích lậu bị chặn · ✓ T2 ghi chú ĐÍNH CHÍNH/RÚT LẠI qua · ✓ T7 trích trong ngoặc + BÁC qua · ✓ ca mù dựng («không phải» thường cách 2 dòng) bị chặn
+  ⇒ THU_CHAN_SIET=DAT
+
+DEM_TRUOC_SIET=XONG · 164 giây · chưa sửa cổng, chưa sửa sổ

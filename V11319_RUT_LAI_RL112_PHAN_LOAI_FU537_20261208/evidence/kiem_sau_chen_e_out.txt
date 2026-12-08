@@ -1,0 +1,6 @@
+# FU-537 · V11319 — hai chỗ nợ rút lại sau khi chèn ghi chú: còn bị chặn không (phương án a · e)
+  V11165_PURE_CONTEXT_20260904/evidence/LAN1_h2-knowledge.md · RL-002 · ghi chú có · phương án a: 0 chỗ bị chặn
+  V11165_PURE_CONTEXT_20260904/evidence/LAN1_h2-knowledge.md · RL-002 · ghi chú có · phương án e: 0 chỗ bị chặn
+  V10776_MN_CAP_COST_20260705_PUBLIC_SAFE/NOTION_SYNC_PAYLOAD_V10776.md · RL-070 · ghi chú có · phương án a: 0 chỗ bị chặn
+  V10776_MN_CAP_COST_20260705_PUBLIC_SAFE/NOTION_SYNC_PAYLOAD_V10776.md · RL-070 · ghi chú có · phương án e: 0 chỗ bị chặn
+SAU_CHEN_E=DAT
