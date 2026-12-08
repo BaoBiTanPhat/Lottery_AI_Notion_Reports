@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-08 11:51:56",
- "tong_thu_muc": 596,
- "latest_version": "V11321",
+ "_sinh_luc_vn": "2026-12-08 12:13:43",
+ "tong_thu_muc": 597,
+ "latest_version": "V11322",
  "latest": {
-  "version": "V11321",
+  "version": "V11322",
   "ngay": "2026-12-08",
-  "chu_de": "CHI THI 0812 QD100 RL113 FU462 FU523 DIEU KIEN",
-  "thu_muc": "V11321_CHI_THI_0812_QD100_RL113_FU462_FU523_DIEU_KIEN_20261208",
+  "chu_de": "QD100 BANG 21 O HO SO RUT GON KE HOACH",
+  "thu_muc": "V11322_QD100_BANG_21_O_HO_SO_RUT_GON_KE_HOACH_20261208",
   "bao_cao": [
-   "V11321_CHI_THI_0812_QD100_RL113_FU462_FU523_DIEU_KIEN_20261208/REPORT_V11321.md"
+   "V11322_QD100_BANG_21_O_HO_SO_RUT_GON_KE_HOACH_20261208/REPORT_V11322.md"
   ],
   "ngu_canh": [
-   "V11321_CHI_THI_0812_QD100_RL113_FU462_FU523_DIEU_KIEN_20261208/CONVERSATION_CONTEXT_V11321_20261208.md"
+   "V11322_QD100_BANG_21_O_HO_SO_RUT_GON_KE_HOACH_20261208/CONVERSATION_CONTEXT_V11322_20261208.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11322",
+   "ngay": "2026-12-08",
+   "chu_de": "QD100 BANG 21 O HO SO RUT GON KE HOACH",
+   "thu_muc": "V11322_QD100_BANG_21_O_HO_SO_RUT_GON_KE_HOACH_20261208",
+   "bao_cao": [
+    "V11322_QD100_BANG_21_O_HO_SO_RUT_GON_KE_HOACH_20261208/REPORT_V11322.md"
+   ],
+   "ngu_canh": [
+    "V11322_QD100_BANG_21_O_HO_SO_RUT_GON_KE_HOACH_20261208/CONVERSATION_CONTEXT_V11322_20261208.md"
+   ]
+  },
   {
    "version": "V11321",
    "ngay": "2026-12-08",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11308_TOI_0712_FU532_FU528_DONG_Q3_DA_CAI_Q7_20261207/CONVERSATION_CONTEXT_V11308_20261207.md"
-   ]
-  },
-  {
-   "version": "V11307",
-   "ngay": "2026-12-07",
-   "chu_de": "Q12 DOI CHIEU PHAN BIEN",
-   "thu_muc": "V11307_Q12_DOI_CHIEU_PHAN_BIEN_20261207",
-   "bao_cao": [
-    "V11307_Q12_DOI_CHIEU_PHAN_BIEN_20261207/REPORT_V11307.md"
-   ],
-   "ngu_canh": [
-    "V11307_Q12_DOI_CHIEU_PHAN_BIEN_20261207/CONVERSATION_CONTEXT_V11307_20261207.md"
    ]
   }
  ]
