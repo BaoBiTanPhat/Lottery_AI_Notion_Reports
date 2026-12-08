@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-08 19:08:43 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-08 19:25:16 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -53,7 +53,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11328` — DOT CAI TOI 0812 Q11 DOT2 Q12 C2 C3A (2026-12-08)
+**Báo cáo mới nhất:** `V11329` — MB TIEN BA MIEN SO DAI NGAU NHIEN (2026-12-08)
 
 ---
 

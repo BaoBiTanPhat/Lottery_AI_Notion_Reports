@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-08 19:08:43 (giờ VN) · **603 thư mục báo cáo**
+**Sinh lúc:** 2026-12-08 19:25:16 (giờ VN) · **604 thư mục báo cáo**
 
-**Mới nhất: `V11328`** — DOT CAI TOI 0812 Q11 DOT2 Q12 C2 C3A · 2026-12-08
+**Mới nhất: `V11329`** — MB TIEN BA MIEN SO DAI NGAU NHIEN · 2026-12-08
 
-- [REPORT_V11328.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11328_DOT_CAI_TOI_0812_Q11_DOT2_Q12_C2_C3A_20261208/REPORT_V11328.md)
-- [CONVERSATION_CONTEXT_V11328_20261208.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11328_DOT_CAI_TOI_0812_Q11_DOT2_Q12_C2_C3A_20261208/CONVERSATION_CONTEXT_V11328_20261208.md)
+- [REPORT_V11329.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11329_MB_TIEN_BA_MIEN_SO_DAI_NGAU_NHIEN_20261208/REPORT_V11329.md)
+- [CONVERSATION_CONTEXT_V11329_20261208.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11329_MB_TIEN_BA_MIEN_SO_DAI_NGAU_NHIEN_20261208/CONVERSATION_CONTEXT_V11329_20261208.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11329` | 2026-12-08 | MB TIEN BA MIEN SO DAI NGAU NHIEN | [REPORT_V11329.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11329_MB_TIEN_BA_MIEN_SO_DAI_NGAU_NHIEN_20261208/REPORT_V11329.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11329_MB_TIEN_BA_MIEN_SO_DAI_NGAU_NHIEN_20261208/CONVERSATION_CONTEXT_V11329_20261208.md) | ✓ |
 | `V11328` | 2026-12-08 | DOT CAI TOI 0812 Q11 DOT2 Q12 C2 C3A | [REPORT_V11328.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11328_DOT_CAI_TOI_0812_Q11_DOT2_Q12_C2_C3A_20261208/REPORT_V11328.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11328_DOT_CAI_TOI_0812_Q11_DOT2_Q12_C2_C3A_20261208/CONVERSATION_CONTEXT_V11328_20261208.md) | ✓ |
 | `V11327` | 2026-12-08 | TOI Q7 0812 Q12 BIEN A1 D4 | [REPORT_V11327.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11327_TOI_Q7_0812_Q12_BIEN_A1_D4_20261208/REPORT_V11327.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11327_TOI_Q7_0812_Q12_BIEN_A1_D4_20261208/CONVERSATION_CONTEXT_V11327_20261208.md) | ✓ |
 | `V11326` | 2026-12-08 | CHAY TU NHIEN CHIEU Q3 Q11 DU 3 MIEN | [REPORT_V11326.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11326_CHAY_TU_NHIEN_CHIEU_Q3_Q11_DU_3_MIEN_20261208/REPORT_V11326.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11326_CHAY_TU_NHIEN_CHIEU_Q3_Q11_DU_3_MIEN_20261208/CONVERSATION_CONTEXT_V11326_20261208.md) | ✓ |
