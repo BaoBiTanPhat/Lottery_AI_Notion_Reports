@@ -1,0 +1,23 @@
+Rà nguồn kết quả xổ 3 miền × 3 nguồn · chạy 2026-12-08 12:46:52 (giờ VN)
+T0 DAT · 4/4 tệp trùng sha máy chủ (scraper dd6b3c448b420d32)
+| miền | ngày | đài DB | minhngoc | xskt | xosodaiphat |
+|---|---|---|---|---|---|
+| MN | 2026-12-07 | 3 | 3 | 3 | 0 ✗ |
+| MN | 2026-12-06 | 3 | 3 | 3 | 0 ✗ |
+| MN | 2026-12-05 | 4 | 4 | 3 ✗ | 0 ✗ |
+| MT | 2026-12-07 | 2 | 2 | 2 | 0 ✗ |
+| MT | 2026-12-06 | 3 | 3 | 3 | 0 ✗ |
+| MT | 2026-12-05 | 3 | 3 | 2 ✗ | 0 ✗ |
+| MB | 2026-12-07 | 1 | 1 | 1 | 0 ✗ |
+| MB | 2026-12-06 | 1 | 1 | 1 | 0 ✗ |
+| MB | 2026-12-05 | 1 | 1 | 1 | 0 ✗ |
+
+MN: minhngoc 3/3 ngày đủ đài · xskt 2/3 ngày đủ đài · xosodaiphat 0/3 ngày đủ đài
+MT: minhngoc 3/3 ngày đủ đài · xskt 2/3 ngày đủ đài · xosodaiphat 0/3 ngày đủ đài
+MB: minhngoc 3/3 ngày đủ đài · xskt 3/3 ngày đủ đài · xosodaiphat 0/3 ngày đủ đài
+trang LƯU TRỮ (ngày đã qua) — nguồn không phân tích được đủ đài ở cả 3 ngày: xosodaiphat MB, xosodaiphat MN, xosodaiphat MT
+nhật ký dịch vụ (giữ từ 2026-12-01) — nguồn THẮNG lượt cào CÙNG NGÀY, số ngày:
+  MN: xsdp 1 ngày · xskt 5 ngày
+  MT: minhngoc 2 ngày · xsdp 3 ngày · xskt 4 ngày
+  MB: xsdp 2 ngày · xskt 4 ngày
+KIEM_NGUON_3_MIEN=XONG · xosodaiphat thắng lượt cùng ngày: MN 1 ngày · MT 3 ngày · MB 2 ngày ⇒ lỗi 0 đài chỉ ở trang LƯU TRỮ, không phải trang cùng ngày production dùng

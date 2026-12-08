@@ -2,15 +2,16 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-08 12:28:43 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-08 13:01:23 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-462` | `DD0912-4` | Dời ảnh chụp DB cũ — QD-100 điểm 6: DỪNG ở kiểm điều kiện, chờ mã QD d | **09/12** | `OWNER_DECISION_NEEDED` |
+| `FU-462` | `DD0912-4` | Dời ảnh chụp DB cũ — DỪNG ở kiểm điều kiện, chờ mã QD duyệt phạm vi; c | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-535` | `SC0912-5` | Q11 nhóm A — mục 6 kiểm thêm: DB 0 trigger | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD + ô Fix 7 theo miền: ảnh khung ④ (FU-523  | **09/12** | `OWNER_DECISION_NEEDED` |
+| `FU-539` | `SC1012-1` | Kết quả xổ trong DB khác MỌI nguồn công khai ở 5/395 đài-ngày (60 ngày | **10/12** | `OWNER_DECISION_NEEDED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-538` | `KS1312-3` | Lịch sử /choi sau xác minh — ĐO XONG: C2 cờ 1 mà mất đài ⇒ vẫn ✓/✗ + t | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-531` | `QD1312-6` | Q12 — bảng 21 ô (21/21 NO_VERIFIED_WINDOW) + hồ sơ rút gọn 5 nhóm (quy | **13/12** | `OWNER_DECISION_NEEDED` |
@@ -38,7 +39,7 @@
 | `FU-478` | `SC1612` | final_bundles.created_at là giờ tạo LẦN ĐẦU — thước _v11212.bundle() ( | **16/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-294` | `KS1612` | ĐỔI THỂ THỨC: quét theo THỰC THỂ, không theo từ khoá — GIỮ — agent làm | **16/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-296` | `KS1612-1` | Cổng chặn luật cứng trỏ vào lớp chết — GIỮ — agent làm (rà mục quá hạn | **16/12** | `MEASURED_ROOT_CAUSE` |
-| `FU-533` | `DO1312-1` | B/C — kế hoạch kiểm seed / cutoff trên bản chép (B1–B5, đăng ký trước, | **24/12** | `AWAITING_OWNER_OK` |
+| `FU-533` | `DO1312-1` | B/C — kế hoạch A (đối chiếu nguồn) ĐÃ CHẠY 60 ngày × 3 miền ⇒ FU-539;  | **24/12** | `AWAITING_OWNER_OK` |
 
 ## ⚠ QUÁ HẠN — còn treo
 
@@ -52,7 +53,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11323` — FU538 CHOI SAU XAC MINH (2026-12-08)
+**Báo cáo mới nhất:** `V11324` — DOI CHIEU KET QUA XO 3 MIEN FU462 KIEM NOI NHAN (2026-12-08)
 
 ---
 

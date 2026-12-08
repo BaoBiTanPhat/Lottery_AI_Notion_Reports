@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-08 12:28:43",
- "tong_thu_muc": 598,
- "latest_version": "V11323",
+ "_sinh_luc_vn": "2026-12-08 13:01:23",
+ "tong_thu_muc": 599,
+ "latest_version": "V11324",
  "latest": {
-  "version": "V11323",
+  "version": "V11324",
   "ngay": "2026-12-08",
-  "chu_de": "FU538 CHOI SAU XAC MINH",
-  "thu_muc": "V11323_FU538_CHOI_SAU_XAC_MINH_20261208",
+  "chu_de": "DOI CHIEU KET QUA XO 3 MIEN FU462 KIEM NOI NHAN",
+  "thu_muc": "V11324_DOI_CHIEU_KET_QUA_XO_3_MIEN_FU462_KIEM_NOI_NHAN_20261208",
   "bao_cao": [
-   "V11323_FU538_CHOI_SAU_XAC_MINH_20261208/REPORT_V11323.md"
+   "V11324_DOI_CHIEU_KET_QUA_XO_3_MIEN_FU462_KIEM_NOI_NHAN_20261208/REPORT_V11324.md"
   ],
   "ngu_canh": [
-   "V11323_FU538_CHOI_SAU_XAC_MINH_20261208/CONVERSATION_CONTEXT_V11323_20261208.md"
+   "V11324_DOI_CHIEU_KET_QUA_XO_3_MIEN_FU462_KIEM_NOI_NHAN_20261208/CONVERSATION_CONTEXT_V11324_20261208.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11324",
+   "ngay": "2026-12-08",
+   "chu_de": "DOI CHIEU KET QUA XO 3 MIEN FU462 KIEM NOI NHAN",
+   "thu_muc": "V11324_DOI_CHIEU_KET_QUA_XO_3_MIEN_FU462_KIEM_NOI_NHAN_20261208",
+   "bao_cao": [
+    "V11324_DOI_CHIEU_KET_QUA_XO_3_MIEN_FU462_KIEM_NOI_NHAN_20261208/REPORT_V11324.md"
+   ],
+   "ngu_canh": [
+    "V11324_DOI_CHIEU_KET_QUA_XO_3_MIEN_FU462_KIEM_NOI_NHAN_20261208/CONVERSATION_CONTEXT_V11324_20261208.md"
+   ]
+  },
   {
    "version": "V11323",
    "ngay": "2026-12-08",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11310_Q12_BAN4_PHIEU_QUYET_TUNG_MA_20261207/CONVERSATION_CONTEXT_V11310_20261207.md"
-   ]
-  },
-  {
-   "version": "V11309",
-   "ngay": "2026-12-07",
-   "chu_de": "Q3 JOB CHAM TOI SAU CAI DAT",
-   "thu_muc": "V11309_Q3_JOB_CHAM_TOI_SAU_CAI_DAT_20261207",
-   "bao_cao": [
-    "V11309_Q3_JOB_CHAM_TOI_SAU_CAI_DAT_20261207/REPORT_V11309.md"
-   ],
-   "ngu_canh": [
-    "V11309_Q3_JOB_CHAM_TOI_SAU_CAI_DAT_20261207/CONVERSATION_CONTEXT_V11309_20261207.md"
    ]
   }
  ]

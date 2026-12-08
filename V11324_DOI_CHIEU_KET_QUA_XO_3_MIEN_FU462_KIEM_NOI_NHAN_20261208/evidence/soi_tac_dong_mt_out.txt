@@ -1,0 +1,19 @@
+Soi tác động đài-ngày MT DB khác MỌI nguồn · 2 đài-ngày · chạy 2026-12-08 12:43:30 (giờ VN) · chỉ đọc
+
+## 2026-10-11 MT Khánh Hòa — DB ['718519'] ≠ hai nguồn ['158572'] · tail_db trong DB '19' · dòng ghi lúc 2026-10-11T17:30:00.777381+07:00 · cờ dò [1]
+   (1) lô cả miền-ngày: ĐỔI trạng thái không () · chỉ đổi số nháy 19: 2→1, 72: 1→2
+   (2) đuôi 3 số của giải lệch: DB ['519'] → đúng ['572']
+   (3) bundle FINAL MT: bạch thủ ['43'] (LOSE) · lô 2 ['43', '91'] (PARTIAL) · lô 3 ['043'] (LOSE) · xiên 2 ['43', '91'] (LOSE) · xiên 3 ['43', '91', '47'] (LOSE) ⇒ món dính số đổi trạng thái: không
+   (4) /choi MT: [('MT', ['24', '91'])] ⇒ dính: không
+       predictions MT: 0/12 dòng có số đổi trạng thái · model_daily_eval: 0/12 dòng
+   (5) MB cùng ngày: bạch thủ ['81'] (WIN) · lô 2 ['81', '58'] (PARTIAL) — đuôi ĐB sai ['19'] có trong MB: không · đuôi đúng ['72'] có trong MB: không (lượt 17:30 MB cộng điểm đuôi ĐB MT — FU-494; muốn biết số MB có đổi không phải phát lại)
+
+## 2026-11-19 MT Bình Định — DB ['690583'] ≠ hai nguồn ['690593'] · tail_db trong DB '83' · dòng ghi lúc 2026-11-19T17:30:01.631243+07:00 · cờ dò [1]
+   (1) lô cả miền-ngày: ĐỔI trạng thái ['83'] (83: DB 1 nháy → đúng 0) · chỉ đổi số nháy 93: 1→2
+   (2) đuôi 3 số của giải lệch: DB ['583'] → đúng ['593']
+   (3) bundle FINAL MT: bạch thủ ['35'] (LOSE) · lô 2 ['35', '45'] (LOSE) · lô 3 ['035'] (LOSE) · xiên 2 ['35', '45'] (LOSE) · xiên 3 ['35', '45', '27'] (LOSE) ⇒ món dính số đổi trạng thái: không
+   (4) /choi MT: [('MT', ['97', '27'])] ⇒ dính: không
+       predictions MT: 0/11 dòng có số đổi trạng thái · model_daily_eval: 0/11 dòng
+   (5) MB cùng ngày: bạch thủ ['83'] (LOSE) · lô 2 ['83', '45'] (LOSE) — đuôi ĐB sai ['83'] có trong MB: ['83'] · đuôi đúng ['93'] có trong MB: không (lượt 17:30 MB cộng điểm đuôi ĐB MT — FU-494; muốn biết số MB có đổi không phải phát lại)
+
+SOI_TAC_DONG=XONG · 2 đài-ngày · số lô đổi trạng thái 1 · món FINAL dính 0 · predictions dính 0 dòng · model_daily_eval dính 0 dòng

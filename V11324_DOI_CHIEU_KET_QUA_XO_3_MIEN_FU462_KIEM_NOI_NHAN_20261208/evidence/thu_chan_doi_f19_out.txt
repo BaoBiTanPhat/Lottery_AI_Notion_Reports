@@ -1,0 +1,14 @@
+# RM-15 — thử chặn doi_anh_chup_f19.py trên thư mục tạm (không đụng ảnh chụp thật)
+  ✓ T1 thiếu --da-kiem-sao-luu ⇒ dừng, 0 mốc dời
+  ✓ T2 tệp kiểm thật 08/12 (CHUA_DAT) ⇒ dừng, 0 mốc dời
+  ✓ T3 --da-kiem-sao-luu là tham số cuối ⇒ dừng, 0 mốc dời
+  ✓ T3b DAT nhưng KHÔNG có --qd ⇒ dừng, 0 mốc dời (QD-100 điểm 6)
+  ✓ T3c --qd QD-000 không có trong sổ ⇒ dừng, 0 mốc dời (QD-100 điểm 6)
+  ✓ T3d --qd QD-902 chưa duyệt ⇒ dừng, 0 mốc dời (QD-100 điểm 6)
+  ✓ T3e --qd QD-903 không nhắc FU-462 ⇒ dừng, 0 mốc dời (QD-100 điểm 6)
+  ✓ T4 tệp DAT ⇒ dời đúng 2 mốc cũ · SHA256SUMS + mục lục · mốc manifest giữ · kiểm nơi nhận tự chạy DAT
+  ✓ T4b --kiem-dich nơi nhận sạch ⇒ DAT (băm khớp + quick_check ok)
+  ✓ T4c hỏng MỘT byte ở nơi nhận ⇒ HONG (băm lệch)
+  ✓ T4d .db thay bằng rác + SHA256SUMS sửa cho khớp ⇒ HONG (phép mở chỉ đọc bắt được)
+  ✓ T5 --tra-lai ⇒ 2 mốc về chỗ cũ, giống từng byte
+THU_CHAN_DOI_F19=DAT · 12/12

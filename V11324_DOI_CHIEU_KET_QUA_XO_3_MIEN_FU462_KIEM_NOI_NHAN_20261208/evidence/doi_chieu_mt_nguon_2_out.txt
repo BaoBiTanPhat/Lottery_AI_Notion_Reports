@@ -1,0 +1,9 @@
+Q2 kế hoạch A — đối chiếu kết quả MT với trang công khai · 60 ngày · chạy 2026-12-08 12:32:43 (giờ VN)
+T1 DAT · DB máy chủ (mode=ro): 146 đài-ngày MT · 60 ngày 2026-10-09 → 2026-12-07
+T0 DAT · 4/4 tệp trùng sha máy chủ · bs4/requests máy dev 4.15.0/2.33.0 · máy chủ 4.14.3/2.33.1 (KHÁC phiên bản — ghi nhận)
+T2 DAT · trang tải được / phân tích ra đài: minhngoc 60/60 · 60/60 · xskt 60/60 · 60/60 · xosodaiphat 60/60 · 0/60
+T3 TRUOT · 146 đài-ngày: KHOP_DU 141 · KHOP_MOT 3 · LECH_TAT_CA 2 — 2026-10-11 Khánh Hòa LECH_TAT_CA {'minhngoc': ["Giải Đặc Biệt: DB ['718519'] ≠ nguồn ['158572']"], 'xskt': ["Giải Đặc Biệt: DB ['718519'] ≠ nguồn ['158572']"]} | 2026-11-19 Bình Định LECH_TAT_CA {'minhngoc': ["Giải Đặc Biệt: DB ['690583'] ≠ nguồn ['690593']"], 'xskt': ["Giải Đặc Biệt: DB ['690583'] ≠ nguồn ['690593']"]}
+THU_CHAN DAT · đổi một giải 2026-10-09 Gia Lai ⇒ LECH_TAT_CA (phải LỆCH)
+
+TÓM TẮT: T1=DAT · T0=DAT · T2=DAT · T3=TRUOT · THU_CHAN=DAT
+DOI_CHIEU_MT=XONG

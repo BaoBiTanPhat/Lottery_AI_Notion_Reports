@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-08 12:28:43 (giờ VN) · **598 thư mục báo cáo**
+**Sinh lúc:** 2026-12-08 13:01:23 (giờ VN) · **599 thư mục báo cáo**
 
-**Mới nhất: `V11323`** — FU538 CHOI SAU XAC MINH · 2026-12-08
+**Mới nhất: `V11324`** — DOI CHIEU KET QUA XO 3 MIEN FU462 KIEM NOI NHAN · 2026-12-08
 
-- [REPORT_V11323.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11323_FU538_CHOI_SAU_XAC_MINH_20261208/REPORT_V11323.md)
-- [CONVERSATION_CONTEXT_V11323_20261208.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11323_FU538_CHOI_SAU_XAC_MINH_20261208/CONVERSATION_CONTEXT_V11323_20261208.md)
+- [REPORT_V11324.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11324_DOI_CHIEU_KET_QUA_XO_3_MIEN_FU462_KIEM_NOI_NHAN_20261208/REPORT_V11324.md)
+- [CONVERSATION_CONTEXT_V11324_20261208.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11324_DOI_CHIEU_KET_QUA_XO_3_MIEN_FU462_KIEM_NOI_NHAN_20261208/CONVERSATION_CONTEXT_V11324_20261208.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11324` | 2026-12-08 | DOI CHIEU KET QUA XO 3 MIEN FU462 KIEM NOI NHAN | [REPORT_V11324.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11324_DOI_CHIEU_KET_QUA_XO_3_MIEN_FU462_KIEM_NOI_NHAN_20261208/REPORT_V11324.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11324_DOI_CHIEU_KET_QUA_XO_3_MIEN_FU462_KIEM_NOI_NHAN_20261208/CONVERSATION_CONTEXT_V11324_20261208.md) | ✓ |
 | `V11323` | 2026-12-08 | FU538 CHOI SAU XAC MINH | [REPORT_V11323.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11323_FU538_CHOI_SAU_XAC_MINH_20261208/REPORT_V11323.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11323_FU538_CHOI_SAU_XAC_MINH_20261208/CONVERSATION_CONTEXT_V11323_20261208.md) | ✓ |
 | `V11322` | 2026-12-08 | QD100 BANG 21 O HO SO RUT GON KE HOACH | [REPORT_V11322.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11322_QD100_BANG_21_O_HO_SO_RUT_GON_KE_HOACH_20261208/REPORT_V11322.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11322_QD100_BANG_21_O_HO_SO_RUT_GON_KE_HOACH_20261208/CONVERSATION_CONTEXT_V11322_20261208.md) | ✓ |
 | `V11321` | 2026-12-08 | CHI THI 0812 QD100 RL113 FU462 FU523 DIEU KIEN | [REPORT_V11321.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11321_CHI_THI_0812_QD100_RL113_FU462_FU523_DIEU_KIEN_20261208/REPORT_V11321.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11321_CHI_THI_0812_QD100_RL113_FU462_FU523_DIEU_KIEN_20261208/CONVERSATION_CONTEXT_V11321_20261208.md) | ✓ |

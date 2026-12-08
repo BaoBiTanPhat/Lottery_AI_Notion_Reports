@@ -1,0 +1,9 @@
+Q2 kế hoạch A — đối chiếu kết quả MN với trang công khai · 60 ngày · chạy 2026-12-08 12:42:02 (giờ VN)
+T1 DAT · DB máy chủ (mode=ro): 189 đài-ngày MN · 60 ngày 2026-10-09 → 2026-12-07
+T0 DAT · 4/4 tệp trùng sha máy chủ · bs4/requests máy dev 4.15.0/2.33.0 · máy chủ 4.14.3/2.33.1 (KHÁC phiên bản — ghi nhận)
+T2 DAT · trang tải được / phân tích ra đài: minhngoc 60/60 · 60/60 · xskt 60/60 · 60/60 · xosodaiphat 60/60 · 0/60
+T3 TRUOT · 189 đài-ngày: KHOP_DU 182 · KHOP_MOT 4 · LECH_TAT_CA 3 — 2026-10-18 Kiên Giang LECH_TAT_CA {'minhngoc': ["Giải ba: DB ['20679', '33429'] ≠ nguồn ['20679', '33439']"], 'xskt': ["Giải ba: DB ['20679', '33429'] ≠ nguồn ['20679', '33439']"]} | 2026-10-23 Vĩnh Long LECH_TAT_CA {'minhngoc': ["Giải tư: DB ['66901', '71114', '71519', '76311', '83511', '87992', '94932'] ≠ nguồn ['66901', '71114', '71519', '76311', '83511', '87962', '94932']"], 'xskt': ["Giải tư: DB ['66901', '71114', '71519', '76311', '83511', '87992', '94932'] ≠ nguồn ['66901', '71114', '71519', '76311', '83511', '87962', '94932']"]} | 2026-11-21 Bình Phước LECH_TAT_CA {'minhngoc': ["Giải ba: DB ['09268', '89817'] ≠ nguồn ['09269', '89817']"], 'xskt': ["Giải ba: DB ['09268', '89817'] ≠ nguồn ['09269', '89817']"]}
+THU_CHAN DAT · đổi một giải 2026-10-09 Bình Dương ⇒ LECH_TAT_CA (phải LỆCH)
+
+TÓM TẮT: T1=DAT · T0=DAT · T2=DAT · T3=TRUOT · THU_CHAN=DAT
+DOI_CHIEU_MN=XONG

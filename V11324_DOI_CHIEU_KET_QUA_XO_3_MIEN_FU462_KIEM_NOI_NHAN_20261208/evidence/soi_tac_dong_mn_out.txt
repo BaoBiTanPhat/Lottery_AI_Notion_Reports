@@ -1,0 +1,24 @@
+Soi tác động đài-ngày MN DB khác MỌI nguồn · 3 đài-ngày · chạy 2026-12-08 12:56:39 (giờ VN) · chỉ đọc
+
+## 2026-10-18 MN Kiên Giang — DB ['33429'] ≠ hai nguồn ['33439'] · tail_db trong DB '54' · dòng ghi lúc 2026-10-18T16:35:36.041016+07:00 · cờ dò [1]
+   (1) lô cả miền-ngày: ĐỔI trạng thái ['29', '39'] (29: DB 1 nháy → đúng 0, 39: DB 0 nháy → đúng 1)
+   (2) đuôi 3 số của giải lệch: DB ['429'] → đúng ['439']
+   (3) bundle FINAL MN: bạch thủ ['79'] (WIN) · lô 2 ['79', '71'] (WIN) · lô 3 ['879'] (LOSE) · xiên 2 ['79', '71'] (LOSE) · xiên 3 ['79', '71', '18'] (LOSE) ⇒ món dính số đổi trạng thái: không
+   (4) /choi MN: [('MN', ['79'])] ⇒ dính: không
+       predictions MN: 0/12 dòng có số đổi trạng thái · model_daily_eval: 0/12 dòng
+
+## 2026-10-23 MN Vĩnh Long — DB ['87992'] ≠ hai nguồn ['87962'] · tail_db trong DB '51' · dòng ghi lúc 2026-10-23T16:39:39.023294+07:00 · cờ dò [1]
+   (1) lô cả miền-ngày: ĐỔI trạng thái ['92'] (92: DB 1 nháy → đúng 0) · chỉ đổi số nháy 62: 1→2
+   (2) đuôi 3 số của giải lệch: DB ['992'] → đúng ['962']
+   (3) bundle FINAL MN: bạch thủ ['69'] (LOSE) · lô 2 ['69', '59'] (PARTIAL) · lô 3 ['969'] (LOSE) · xiên 2 ['69', '59'] (LOSE) · xiên 3 [] (N/A) ⇒ món dính số đổi trạng thái: không
+   (4) /choi MN: [('MN', ['69'])] ⇒ dính: không
+       predictions MN: 0/12 dòng có số đổi trạng thái · model_daily_eval: 0/12 dòng
+
+## 2026-11-21 MN Bình Phước — DB ['09268'] ≠ hai nguồn ['09269'] · tail_db trong DB '02' · dòng ghi lúc 2026-11-21T16:40:40.626126+07:00 · cờ dò [1]
+   (1) lô cả miền-ngày: ĐỔI trạng thái ['69'] (69: DB 0 nháy → đúng 1) · chỉ đổi số nháy 68: 3→2
+   (2) đuôi 3 số của giải lệch: DB ['268'] → đúng ['269']
+   (3) bundle FINAL MN: bạch thủ ['16'] (LOSE) · lô 2 ['16', '28'] (PARTIAL) · lô 3 ['016'] (LOSE) · xiên 2 ['16', '28'] (LOSE) · xiên 3 ['16', '28', '47'] (LOSE) ⇒ món dính số đổi trạng thái: không
+   (4) /choi MN: [('MN', ['16'])] ⇒ dính: không
+       predictions MN: 0/10 dòng có số đổi trạng thái · model_daily_eval: 0/10 dòng
+
+SOI_TAC_DONG=XONG · 3 đài-ngày · số lô đổi trạng thái 4 · món FINAL dính 0 · predictions dính 0 dòng · model_daily_eval dính 0 dòng
