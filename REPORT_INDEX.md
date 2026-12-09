@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-09 05:51:30 (giờ VN) · **605 thư mục báo cáo**
+**Sinh lúc:** 2026-12-09 12:49:28 (giờ VN) · **606 thư mục báo cáo**
 
-**Mới nhất: `V11330`** — FU462 HO SO PHAM VI LUOT 0500 · 2026-12-09
+**Mới nhất: `V11331`** — TANPHATAI TRUA RUT LAI V11329 AUDIT MB FU539A · 2026-12-09
 
-- [REPORT_V11330.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11330_FU462_HO_SO_PHAM_VI_LUOT_0500_20261209/REPORT_V11330.md)
-- [CONVERSATION_CONTEXT_V11330_20261209.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11330_FU462_HO_SO_PHAM_VI_LUOT_0500_20261209/CONVERSATION_CONTEXT_V11330_20261209.md)
+- [REPORT_V11331.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11331_TANPHATAI_TRUA_RUT_LAI_V11329_AUDIT_MB_FU539A_20261209/REPORT_V11331.md)
+- [CONVERSATION_CONTEXT_V11331_20261209.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11331_TANPHATAI_TRUA_RUT_LAI_V11329_AUDIT_MB_FU539A_20261209/CONVERSATION_CONTEXT_V11331_20261209.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11331` | 2026-12-09 | TANPHATAI TRUA RUT LAI V11329 AUDIT MB FU539A | [REPORT_V11331.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11331_TANPHATAI_TRUA_RUT_LAI_V11329_AUDIT_MB_FU539A_20261209/REPORT_V11331.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11331_TANPHATAI_TRUA_RUT_LAI_V11329_AUDIT_MB_FU539A_20261209/CONVERSATION_CONTEXT_V11331_20261209.md) | ✓ |
 | `V11330` | 2026-12-09 | FU462 HO SO PHAM VI LUOT 0500 | [REPORT_V11330.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11330_FU462_HO_SO_PHAM_VI_LUOT_0500_20261209/REPORT_V11330.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11330_FU462_HO_SO_PHAM_VI_LUOT_0500_20261209/CONVERSATION_CONTEXT_V11330_20261209.md) | ✓ |
 | `V11329` | 2026-12-08 | MB TIEN BA MIEN SO DAI NGAU NHIEN | [REPORT_V11329.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11329_MB_TIEN_BA_MIEN_SO_DAI_NGAU_NHIEN_20261208/REPORT_V11329.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11329_MB_TIEN_BA_MIEN_SO_DAI_NGAU_NHIEN_20261208/CONVERSATION_CONTEXT_V11329_20261208.md) | ✓ |
 | `V11328` | 2026-12-08 | DOT CAI TOI 0812 Q11 DOT2 Q12 C2 C3A | [REPORT_V11328.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11328_DOT_CAI_TOI_0812_Q11_DOT2_Q12_C2_C3A_20261208/REPORT_V11328.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11328_DOT_CAI_TOI_0812_Q11_DOT2_Q12_C2_C3A_20261208/CONVERSATION_CONTEXT_V11328_20261208.md) | ✓ |

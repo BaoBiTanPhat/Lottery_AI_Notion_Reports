@@ -1,0 +1,26 @@
+# PHẢN THỰC TẾ — thẻ FINAL MB 19/11/2026 · 2026-12-09 12:37 (giờ VN) · bản chép artifacts/live_sync/20261209_122714 (tuổi 0.17 giờ ≤ 6)
+Không chạy lại model · không gọi AI · không sửa lịch sử · không chấm model (QD-085 G1)
+
+BƯỚC 0a — bộ dựng p3_chung trên phiếu đã lưu: KHỚP · thẻ dựng lại {'bt': '83', 'lo2': ['83', '45'], 'lo3': '583', 'xien2': ['83', '45'], 'xien3': ['83', '45', '32'], 'top3': ['83', '45', '32']} · thẻ lưu {'bt': '83', 'lo2': ['83', '45'], 'lo3': '583', 'xien2': ['83', '45'], 'xien3': ['83', '45', '32']}
+   model được bỏ phiếu (gate) ['combo-super', 'gemini-2.5-flash', 'glm-5.1', 'gpt-oss-120b', 'lstm', 'meta-learning', 'random-forest', 'smart-ensemble', 'smart-ml', 'xgboost'] · loại theo chất lượng ['glm-5.1', 'xgboost']
+   phiếu đã lưu: combo-super ['53', '41'] · gemini-2.5-flash ['27', '83'] · glm-5.1 ['27', '75'] · gpt-oss-120b ['45', '86'] · lstm ['83', '87'] · meta-learning ['32', '76'] · random-forest ['50', '85'] · smart-ensemble ['83', '32'] · smart-ml ['85', '79'] · xgboost ['50', '85']
+BƯỚC 0b — smart-ensemble dựng lại (meta ['32', '76', '29', '79', '42'] · lstm ['83', '87', '08', '99', '53', '17', '30', '96', '34', '88'] · WR meta 21.4% / lstm 32.1% · luật V6.5 {'53': 0.105}): 10 số đầu KHỚP final_ranking đã lưu ['83', '32', '87', '76', '08', '99', '53', '29', '79', '17']
+
+Xác suất LSTM 17:30 (đã lưu, có cộng): 83 0.5745 · 87 0.5497 · 08 0.5449 · 99 0.5217 · 53 0.5210 · 17 0.5204 · 30 0.5173 · 96 0.5158 · 34 0.5150 · 88 0.5127
+Xác suất GỐC (trừ 0,05 ở 83 · 87 · 08): 83 0.5245 · 87 0.4997 · 08 0.4949
+K1 — LSTM top-10 theo 93 gốc 0.4840 / 0.4886 / 0.4932: ['87', '08', '93', '83', '99', '53', '17', '30', '96', '34'] / ['87', '08', '93', '83', '99', '53', '17', '30', '96', '34'] / ['87', '08', '93', '83', '99', '53', '17', '30', '96', '34'] ⇒ top-2 GIỐNG nhau qua cả dải
+K2 — LSTM top-10 không cộng (combo-super 17:31, đã lưu): ['83', '99', '53', '17', '30', '96', '34', '88', '47', '89']
+
+| kịch bản | phiếu lstm | phiếu smart-ensemble | bạch thủ | lô 2 | xiên 2 | xiên 3 | 3 càng | điểm top-5 |
+|---|---|---|---|---|---|---|---|---|
+| K0 THẬT (đã lưu) | ['83', '87'] | ['83', '32'] | 83 | ['83', '45'] | ['83', '45'] | ['83', '45', '32'] | 583 | [('83', 0.1109), ('45', 0.0828), ('32', 0.0737), ('87', 0.0733), ('86', 0.0679)] |
+| K1 ĐUÔI ĐÚNG | ['87', '08'] | ['87', '32'] | 87 | ['87', '45'] | ['87', '45'] | ['87', '45', '32'] | 687 | [('87', 0.1005), ('45', 0.0828), ('32', 0.0737), ('08', 0.0733), ('86', 0.0679)] |
+| K2 KHÔNG CỘNG | ['83', '99'] | ['83', '32'] | 83 | ['83', '45'] | ['83', '45'] | ['83', '45', '32'] | 583 | [('83', 0.1109), ('45', 0.0828), ('32', 0.0737), ('99', 0.0733), ('86', 0.0679)] |
+
+Kết quả MB 19/11 (một ngày — dữ kiện, không phải phép đo cách chọn): 2 số cuối về ['14', '17', '25', '29', '32', '33', '34', '36', '40', '43', '52', '57', '58', '62', '63', '65', '68', '73', '76', '78', '84', '92', '96', '97']
+   K0 bạch thủ 83: không về
+   K1 bạch thủ 87: không về
+   K2 bạch thủ 83: không về
+
+Giữ nguyên ở K1 · K2: phiếu meta-learning · xgboost · random-forest (cũng nạp MT cùng ngày — chưa phát lại) · phiếu AI (không gọi lại) · combo-no-token không được bỏ phiếu
+PHAN_THUC_TE_FINAL_MB_1911=XONG · bước 0 KHỚP (bộ dựng + smart-ensemble) · bạch thủ K0 83 · K1 87 · K2 83 · K1 vững qua dải lệch: có

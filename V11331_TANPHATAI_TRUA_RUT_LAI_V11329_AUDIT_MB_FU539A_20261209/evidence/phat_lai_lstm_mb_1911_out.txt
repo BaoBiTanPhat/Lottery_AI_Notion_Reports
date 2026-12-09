@@ -1,0 +1,10 @@
+# PHẢN THỰC TẾ — LSTM MB lượt 17:30 ngày 19/11/2026 chạy lại trên máy chủ (chỉ đọc, /tmp) · 2026-12-09 12:32 (giờ VN)
+mã: commit có hiệu lực lúc 2026-11-19 17:30:00 +0700 = 3770ef7c69 · sha lstm_predict.py 3695b9baca6b028e · lstm_data_builder.py d5bd113053894b33 · lstm_model.py b41e29d23cf38010 · statistical_analyzer.py eec9ed17d14c72ee · vn_timezone.py c0656bae7fe7c67b · database.py fd3d2349ab917c6f
+model: data/model_checkpoints/20261122_020000__pre_retrain/lstm_MB.pt sha 6e0098180c25821f · val_loss 0.2651883661746979 · epoch 1 · torch 2.11.0+cpu · lượt thật lưu val_loss 0.2651883661746979 · thư mục tạm còn sót: False
+
+Hạt giống hash đã chạy [0, 1, 2, 3, 4, 5, 6, 7]: 1 bộ top-10 khác nhau ⇒ đầu ra KHÔNG đổi theo hạt giống · hạt giống khớp lượt thật: None
+   xác suất gốc (không cộng) của 93 theo hạt giống: {0: 0.4886, 1: 0.4886, 2: 0.4886, 3: 0.4886, 4: 0.4886, 5: 0.4886, 6: 0.4886, 7: 0.4886}
+BƯỚC 0 — đầu vào CŨ [83, 87, 08]: 10 xác suất dựng lại KHÁC 10 xác suất đã lưu (id 36520):
+   đã lưu : [['83', 0.5745], ['87', 0.5497], ['08', 0.5449], ['99', 0.5217], ['53', 0.521], ['17', 0.5204], ['30', 0.5173], ['96', 0.5158], ['34', 0.515], ['88', 0.5127]]
+   dựng lại: [['83', 0.5729], ['87', 0.5496], ['08', 0.5408], ['99', 0.5263], ['53', 0.5213], ['17', 0.5192], ['34', 0.5163], ['30', 0.5155], ['47', 0.5143], ['96', 0.5135]]
+DỪNG — bước 0 không khớp ⇒ không kết luận phản thực tế (RM-11).

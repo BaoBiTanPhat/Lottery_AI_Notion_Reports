@@ -1,0 +1,53 @@
+/choi THIẾU NGÀY trong phép tiền V11329 (01/08 → 08/12) — phân loại lý do · đo lúc 2026-12-09 12:10 (giờ VN) · CHỈ ĐỌC DB máy chủ
+số miền-ngày thiếu: 44 · dòng khoá trong cửa sổ (mọi loại): {'MN': 111, 'MT': 121, 'MB': 125}
+
+  2026-08-01 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-08-03 MB (T2) · KHONG_DONG_KHOA · không có dòng khoá · bundle FINAL ACTIVE 1 · khoá liền trước 2026-08-02 (MB_STRENGTH_WEIGHTED_V52_5_2) · khoá liền sau 2026-08-04 (MB_OFFICIAL_BASELINE_CONTROL)
+  2026-08-04 MT (T3) · KHONG_DONG_KHOA · không có dòng khoá · bundle FINAL ACTIVE 1 · khoá liền trước 2026-08-03 (MT_ADAPTIVE_EXPLOIT_V1) · khoá liền sau 2026-08-05 (MT_ADAPTIVE_EXPLOIT_V1)
+  2026-08-06 MB (T5) · KHONG_DONG_KHOA · không có dòng khoá · bundle FINAL ACTIVE 1 · khoá liền trước 2026-08-05 (MB_OFFICIAL_BASELINE_CONTROL) · khoá liền sau 2026-08-07 (MB_OFFICIAL_BASELINE_CONTROL)
+  2026-08-08 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-08-08 MT (T7) · KHONG_DONG_KHOA · không có dòng khoá · bundle FINAL ACTIVE 1 · khoá liền trước 2026-08-07 (MT_ADAPTIVE_EXPLOIT_V1) · khoá liền sau 2026-08-11 (MT_ADAPTIVE_EXPLOIT_V1)
+  2026-08-09 MT (CN) · KHONG_DONG_KHOA · không có dòng khoá · bundle FINAL ACTIVE 1 · khoá liền trước 2026-08-07 (MT_ADAPTIVE_EXPLOIT_V1) · khoá liền sau 2026-08-11 (MT_ADAPTIVE_EXPLOIT_V1)
+  2026-08-10 MT (T2) · KHONG_DONG_KHOA · không có dòng khoá · bundle FINAL ACTIVE 1 · khoá liền trước 2026-08-07 (MT_ADAPTIVE_EXPLOIT_V1) · khoá liền sau 2026-08-11 (MT_ADAPTIVE_EXPLOIT_V1)
+  2026-08-12 MT (T4) · KHOA_SAU_XO · locked_at 2026-08-12 17:30:33 ≥ giờ xổ 17:15 hoặc khác ngày · method MT_ADAPTIVE_EXPLOIT_V1 · số ["55"]
+  2026-08-15 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-08-16 MT (CN) · KHONG_DONG_KHOA · không có dòng khoá · bundle FINAL ACTIVE 1 · khoá liền trước 2026-08-15 (MT_ADAPTIVE_EXPLOIT_V1) · khoá liền sau 2026-08-17 (MT_PRIOR_REGION_CONTEXT_SAFE_V1 + MT_STRENGTH_WEIGHTED_V52_5_2)
+  2026-08-18 MT (T3) · KHONG_DONG_KHOA · không có dòng khoá · bundle FINAL ACTIVE 1 · khoá liền trước 2026-08-17 (MT_PRIOR_REGION_CONTEXT_SAFE_V1 + MT_STRENGTH_WEIGHTED_V52_5_2) · khoá liền sau 2026-08-19 (MT_PRIOR_REGION_CONTEXT_SAFE_V1 + MT_STRENGTH_WEIGHTED_V52_5_2)
+  2026-08-21 MT (T6) · KHONG_DONG_KHOA · không có dòng khoá · bundle FINAL ACTIVE 1 · khoá liền trước 2026-08-20 (MT_PRIOR_REGION_CONTEXT_SAFE_V1 + MT_STRENGTH_WEIGHTED_V52_5_2) · khoá liền sau 2026-08-22 (MT_PRIOR_REGION_CONTEXT_SAFE_V1 + MT_STRENGTH_WEIGHTED_V52_5_2)
+  2026-08-22 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-08-24 MB (T2) · KHOA_SAU_XO · locked_at 2026-08-24 18:31:34 ≥ giờ xổ 18:15 hoặc khác ngày · method MB_HYBRID_V1 + MB_OUTPUT_V1 · số ["54"]
+  2026-08-25 MB (T3) · KHOA_SAU_XO · locked_at 2026-08-25 18:32:42 ≥ giờ xổ 18:15 hoặc khác ngày · method MB_HYBRID_V1 + MB_OUTPUT_V1 · số ["59"]
+  2026-08-26 MB (T4) · KHOA_SAU_XO · locked_at 2026-08-26 18:32:05 ≥ giờ xổ 18:15 hoặc khác ngày · method MB_HYBRID_V1 + MB_OUTPUT_V1 · số ["22"]
+  2026-08-27 MB (T5) · KHOA_SAU_XO · locked_at 2026-08-27 18:31:34 ≥ giờ xổ 18:15 hoặc khác ngày · method MB_HYBRID_V1 + MB_OUTPUT_V1 · số ["58"]
+  2026-08-28 MB (T6) · KHOA_SAU_XO · locked_at 2026-08-28 18:34:37 ≥ giờ xổ 18:15 hoặc khác ngày · method MB_HYBRID_V1 + MB_OUTPUT_V1 · số ["75"]
+  2026-08-28 MT (T6) · KHONG_DONG_KHOA · không có dòng khoá · bundle FINAL ACTIVE 1 · khoá liền trước 2026-08-27 (MT_TOTAL_V2_RULES_V1) · khoá liền sau 2026-08-29 (MT_TOTAL_V2_RULES_V1)
+  2026-08-29 MB (T7) · KHOA_SAU_XO · locked_at 2026-08-29 18:30:33 ≥ giờ xổ 18:15 hoặc khác ngày · method MB_HYBRID_V1 + MB_OUTPUT_V1 · số ["86"]
+  2026-08-29 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-08-30 MB (CN) · KHOA_SAU_XO · locked_at 2026-08-30 18:31:03 ≥ giờ xổ 18:15 hoặc khác ngày · method MB_HYBRID_V1 + MB_OUTPUT_V1 · số ["64"]
+  2026-09-03 MB (T5) · KHONG_DONG_KHOA · không có dòng khoá · bundle FINAL ACTIVE 1 · khoá liền trước 2026-09-02 (MB_PRIOR_REGION_CONTEXT_SAFE_V1) · khoá liền sau 2026-09-04 (MB_PRIOR_REGION_CONTEXT_SAFE_V1)
+  2026-09-05 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-09-05 MT (T7) · KHOA_SAU_XO · locked_at 2026-09-05 17:34:37 ≥ giờ xổ 17:15 hoặc khác ngày · method MT_HYBRID_V1 + MT_AI_CHAIN_PRESERVATION_V1 · số ["14"]
+  2026-09-07 MT (T2) · KHOA_SAU_XO · locked_at 2026-09-07 17:30:02 ≥ giờ xổ 17:15 hoặc khác ngày · method MT_AI_CHAIN_PRESERVATION_V1 + MT_HYBRID_V1 · số ["39"]
+  2026-09-08 MT (T3) · KHOA_SAU_XO · locked_at 2026-09-08 17:31:04 ≥ giờ xổ 17:15 hoặc khác ngày · method MT_AI_CHAIN_PRESERVATION_V1 + MT_HYBRID_V1 · số ["58"]
+  2026-09-12 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-09-15 MT (T3) · KHONG_DONG_KHOA · không có dòng khoá · bundle FINAL ACTIVE 1 · khoá liền trước 2026-09-14 (MT_PRIOR_REGION_CONTEXT_SAFE_V1) · khoá liền sau 2026-09-16 (MT_PRIOR_REGION_CONTEXT_SAFE_V1)
+  2026-09-19 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-09-26 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-10-03 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-10-09 MB (T6) · KHONG_DONG_KHOA · không có dòng khoá · bundle FINAL ACTIVE 1 · khoá liền trước 2026-10-08 (MB_AI_CHAIN_PRESERVATION_V1) · khoá liền sau 2026-10-11 (MB_AI_CHAIN_PRESERVATION_V1)
+  2026-10-10 MB (T7) · KHONG_DONG_KHOA · không có dòng khoá · bundle FINAL ACTIVE 1 · khoá liền trước 2026-10-08 (MB_AI_CHAIN_PRESERVATION_V1) · khoá liền sau 2026-10-11 (MB_AI_CHAIN_PRESERVATION_V1)
+  2026-10-10 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-10-17 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-10-24 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-10-31 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-11-07 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-11-14 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-11-21 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-11-28 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+  2026-12-05 MN (T7) · T7_MN_NGHI · thứ Bảy — luật nghỉ T7 MN (V10781 E5)
+
+  MN: T7_MN_NGHI 19
+  MT: KHOA_SAU_XO 4 · KHONG_DONG_KHOA 9
+  MB: KHOA_SAU_XO 7 · KHONG_DONG_KHOA 5
+
+CHOI_THIEU_NGAY=XONG · MN 19 (T7_MN_NGHI 19) · MT 13 (KHOA_SAU_XO 4, KHONG_DONG_KHOA 9) · MB 12 (KHOA_SAU_XO 7, KHONG_DONG_KHOA 5)

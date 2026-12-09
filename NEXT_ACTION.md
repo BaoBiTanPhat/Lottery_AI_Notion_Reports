@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-09 05:51:30 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-09 12:49:28 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -11,8 +11,10 @@
 | `FU-535` | `SC0912-5` | Q11 nhóm A — lượt 05:00 09/12 ĐẠT 3/3 miền (mục 9 cap_ml chạy thật); c | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-462` | `DD0912-4` | Dời ảnh chụp DB cũ — điều kiện 7/7 đêm ĐẠT; hồ sơ phạm vi: khuyến nghị | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD + ô Fix 7 theo miền: ảnh khung ④ (FU-523  | **09/12** | `OWNER_DECISION_NEEDED` |
-| `FU-539` | `SC1012-1` | Kết quả xổ DB lệch 5/395 đài-ngày — HỒ SƠ ĐỦ: trang thứ ba 5/5 | **10/12** | `OWNER_DECISION_NEEDED` |
+| `FU-539` | `SC1012-1` | Kết quả xổ DB lệch 5/395 đài-ngày — 539a chuẩn bị XONG: công bố gốc cô | **10/12** | `OWNER_DECISION_NEEDED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-541` | `DO1312-2` | Audit đường MB đầu-cuối — phần 1 xong: cộng liên miền đổi hạng 1 LSTM  | **13/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-494` | `DD1312-3` | (6) MB học / dự đoán lệch đặc trưng — 3 ML học MT tới D-1; LSTM cộng 0 | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-531` | `QD1312-6` | Q12 — C2 (phép C27 + chú thích early_block) | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-524` | `QD1312-4` | Q7 lượt 08/12: tắt KW ⇒ combo + FINAL không đổi 3/3 miền; bộ đếm lượt  | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-540` | `QD1312-7` | Xiên 2 ngày ghi đè bạch thủ MN: theo hạng 1 + 2 (như nay) hay chứa bạc | **13/12** | `OWNER_DECISION_NEEDED` |
@@ -22,7 +24,6 @@
 | `FU-529` | `QD1312-5` | Q10 «hai lựa chọn» — ảnh 4 lựa chọn bằng ví dụ thật + chi phí nếu chơi | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-429` | `SC1312-2` | Ghi đè MN V10640: bản ghi FINAL mô tả số TRƯỚC ghi đè — phạm vi mở rộn | **13/12** | `MEASURED_ROOT_CAUSE_FOUND` |
 | `FU-516` | `KS1312-5` | 3 model token ACTIVE — KHÔNG đóng với lý do «cửa khẩn cấp còn gọi được | **13/12** | `MEASURED_ROOT_CAUSE` |
-| `FU-494` | `DD1312-3` | (6) MB học / dự đoán lệch đặc trưng — SỬA mô tả: 3 ML (meta | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-434` | `SC1312-3` | Nhánh hết giờ không ghi dòng chẩn đoán — PHÁT HIỆN: cố ý từ thiết kế ( | **13/12** | `MEASURED_ROOT_CAUSE_FOUND` |
 | `FU-387` | `SC1312-4` | CƠ CHẾ RELOAD CỦA API DEPLOY CHƯA BAO GIỜ ĐẤU NỐI — GIỮ — agent làm (r | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-488` | `DD1312-2` | Cấu hình chết mt_rerun_post_mn_boost — chỉ là nhãn metadata trong bund | **13/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -53,7 +54,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11330` — FU462 HO SO PHAM VI LUOT 0500 (2026-12-09)
+**Báo cáo mới nhất:** `V11331` — TANPHATAI TRUA RUT LAI V11329 AUDIT MB FU539A (2026-12-09)
 
 ---
 

@@ -1,0 +1,7 @@
+# RM-15 — thử chặn RL-115 (cổng `_v11085` như nay)
+  ✓ «không có lỗi riêng ở đường MB»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «không lỗi riêng ở đường MB»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «không có cách chọn số nào đổi được»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «chỉ đặt tiền thật cạnh dải tiền»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ V11329 công khai chưa chèn: cổng bắt 4/4 dấu hiệu ['chỉ đặt tiền thật cạnh dải tiền', 'không có cách chọn số nào đổi được', 'không có lỗi riêng ở đường MB', 'không lỗi riêng ở đường MB']
+THU_CHAN_RL115=DAT · 5/5

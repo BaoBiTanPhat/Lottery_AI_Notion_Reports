@@ -8,6 +8,8 @@
 > PRJ-SELECTION-WINDOW: mọi lượt cược tính SAU lúc chọn số (bundle trước hạn §55 · số khoá /choi trước giờ xổ) — đo ngoài cửa sổ chọn; bản này không tuyên bố
 > bạch thủ hay cách chọn nào hơn — chỉ đặt tiền thật cạnh dải tiền của chọn số ngẫu nhiên.
 
+> ⚠ **ĐÍNH CHÍNH RL-115 — chữ «tiền thật» ở đây và cột «thật» các bảng dưới (V11331, 09/12/2026):** đó là tiền TÍNH LẠI từ số đã chọn (bundle chốt trước hạn · số khoá /choi trước giờ xổ) và kết quả xổ trong DB, theo mức cược GIẢ ĐỊNH của thước G6 (50 điểm/số/đài · MN/MT 18.000đ · MB 27.000đ một điểm · nháy trả 98.000đ) — **không phải** lời/lỗ thực tế của anh (phép này không đọc sổ /pnl-tracker anh tự nhập). «Thật» ở đây chỉ có nghĩa là kết quả đã xảy ra, đối lại với dải chọn số ngẫu nhiên. Chi tiết: sổ rút lại (kho riêng) RL-115.
+
 - **MB 7 ngày (02 → 08/12) đúng là tệ:** bạch thủ trắng cả 7 ngày (ngẫu nhiên ~1,7 ngày có trúng) — **chuỗi trắng 8 ngày** tính
   tới 08/12; tiền bạch thủ -9,4tr (z -1,38); /choi -4,2tr
   (z -0,41). MN · MT cùng tuần dương (+13,2tr · +13,5tr ở /choi).
@@ -24,6 +26,8 @@
   còn +6,6tr.
 - **Chốt:** không có lỗi riêng ở đường MB (kết quả xổ MB 0/60 lệch — V11324; lượt MB 08/12 chạy đúng mã đã cài — V11326); không có cách chọn số nào đổi được kỳ vọng
   −2% (V11212 — 90 phép trên 7 năm). Đòn bẩy tiền duy nhất là MỨC cược — việc anh tự quyết (QD-085 G5).
+
+> ⚠ **ĐÍNH CHÍNH RL-115 — câu «Chốt» ngay trên nói rộng hơn phép đo (V11331, 09/12/2026):** ① «không có lỗi riêng ở đường MB» SAI — hai bằng chứng dẫn (kết quả xổ MB 0/60 lệch · lượt MB 08/12 chạy đúng mã đã cài) không kiểm logic đường MB, và FU-494 (MB) đang mở, chưa sửa: lượt chốt 17:30 MB — LSTM cộng tay +0,05 cho 2–3 đuôi ĐB MT cùng ngày; 3 ML học MT tới D-1, lượt chốt nạp MT(D); bạch thủ MB trùng đuôi ĐB MT cùng ngày 23/130 ngày (17,7%; chọn ngẫu nhiên 2,4%) (`tac_dong_rong_fu539_out.txt` §3, V11325); 19/11 đuôi ĐB Bình Định ghi sai 83 (đúng 93) lúc 17:30:01 ⇒ bundle MB 17:31:21 bạch thủ 83 — chưa phát lại nên chưa chứng minh nhân quả. Câu đúng: chưa kiểm đường MB; đường MB có cơ chế riêng chưa xử lý (FU-494). ② «không có cách chọn số nào đổi được kỳ vọng −2%» THIẾU ĐIỀU KIỆN — đúng là NẾU kết quả xổ ngẫu nhiên đều và độc lập thì mọi cách chọn có cùng kỳ vọng; −2,0% là theo bảng giá G6 (giá / tỉ lệ trả nơi chơi khác thì mức thiệt khác); V11212 (90 phép đăng ký trước, 305.667 giải 2020–2026: 0/42 chiến thuật khai thác được, 16 loại trừ ở mức hoà vốn) không bác được giả định đó — chưa thấy cách nào thoát −2%, không chứng minh tuyệt đối là không có. «Đòn bẩy tiền duy nhất là mức cược» chỉ đúng trong cùng điều kiện đó. Chuỗi trắng 8 ngày P 11,4% chỉ cho biết dao động ngẫu nhiên sinh ra được chuỗi này, không chứng minh nguyên nhân là may. Chi tiết: sổ rút lại (kho riêng) RL-115.
 
 ## 2. Owner yêu cầu gì (nguyên văn)
 
@@ -77,6 +81,8 @@
 | /choi | MT | 117 | +45,2tr | -9,3tr ± 46,8tr | +1,16 | 68 (~62,8) |
 | /choi | MB | 118 | -28,9tr | -6,0tr ± 37,5tr | -0,61 | 48 (~46,9) |
 
+> ⚠ **ĐÍNH CHÍNH RL-115 — cột «ngày» của /choi (111/117/118) khác bạch thủ · lô 2 (130), chưa nêu lý do (V11331, 09/12/2026):** đã tra (`choi_thieu_ngay_out.txt`, V11331, DB máy chủ chỉ đọc): MN thiếu 19 ngày = 19 thứ Bảy, luật nghỉ T7 MN (V10781 E5 — /choi không khoá vốn ngày đó); MT 13 · MB 12 ngày = khoá sau giờ xổ (MT 4 · MB 7, riêng MB tuần 24–30/08 khoá ~18:31) bị thước loại theo PRJ-SELECTION-WINDOW + không có dòng khoá (MT 9 · MB 5) — tất cả trong 01/08 → 10/10, thời kỳ đổi phương pháp; từ 11/10 MT · MB đủ ngày. Mỗi z vẫn đúng trên chính tập ngày của nó; so /choi với bạch thủ cùng miền là so hai tập ngày khác nhau. Chi tiết: sổ rút lại (kho riêng) RL-115.
+
 - Ô tháng 8 · 9 · 10 · 11 × 3 miền × 3 sản phẩm = 36 ô; có 3 ô |z| > 2 (tháng 9 MT bạch thủ z -2,22 · tháng 10 MB bạch thủ z +2,30 · tháng 10 MT /choi z +2,11) — cả âm lẫn dương; chọn ngẫu nhiên thuần cũng sinh ra khoảng
   1–2 ô (các ô không độc lập — đọc như ước lượng). Không miền nào lệch bền một phía.
 - Giải phẫu từ 25/11 (bỏ ngày lời đậm nhất): /choi MN +1,9tr → -5,2tr → -12,3tr · MT +22,1tr → +12,8tr →
@@ -89,6 +95,8 @@
 - Không mở thử nghiệm / model / luật mới cho MB: mục tiêu «nâng tỉ lệ trúng» đã đóng (QD-085 G1; V11212); đổi cách chọn không đổi kỳ vọng −2%.
 - Trả lời bằng TIỀN, cạnh dải tiền của chọn ngẫu nhiên + biểu đồ cộng dồn ngay lần đầu (cách owner xét — 01/12); tính cả hiệu ứng «chọn miền tệ nhất sau khi thấy số».
 - Theo dõi tiếp bằng G6 (cron 20:30 ngày 1 hằng tháng), không mở phiên đo sâu hằng ngày.
+
+> ⚠ **ĐÍNH CHÍNH RL-115 — mục 4 (V11331, 09/12/2026):** «đổi cách chọn không đổi kỳ vọng −2%» cùng điều kiện như câu «Chốt» (đúng nếu xổ ngẫu nhiên đều; V11212 không bác được giả định đó, không chứng minh tuyệt đối). «Không mở thử nghiệm / model / luật mới cho MB» GIỮ — căn cứ QD-085 G1, không dựa câu sai. «Không mở phiên đo sâu» BỎ cho MB: mở audit đường MB đầu-cuối chỉ đọc (MT → model / prompt → guard / strength → combo → FINAL) + phát lại 19/11 trên bản chép, nhãn phản thực tế (V11331). Chi tiết: sổ rút lại (kho riêng) RL-115.
 
 ## 5. Đã làm gì
 
@@ -122,6 +130,8 @@
 | `OWNER_SAID` | 08/12 ~19:16 «Tới tời điểm hieenh tại có phát hiện , chốt được gì không em? xử lý cho xong đi em, mấy ngày nay MT và MN thì còn được được MB vẫn tệ quá tệ» | `docs/SO_TUONG_TAC_OWNER.md` |
 | `CODE_DID` | tiền tính bằng hàm `_v11212_tong_ket.py` (sha khớp máy chủ) trên DB máy chủ chỉ đọc; 130 ngày × 3 miền | `evidence/tien_ba_mien_out.txt` · `evidence/bieu_do_tien_ba_mien.png` |
 | `DOC_SAID` | V11212 «không có cách chọn đổi được −2%» · G6 01/12 «trong ±1 độ lệch» — khớp số mới (6/6 khung trong dải 90%) | `docs/CURRENT_TRUTH_SSOT.md` (V11212) |
+
+> ⚠ **ĐÍNH CHÍNH RL-115 — dòng `DOC_SAID` trên và dòng «TanPhatAI cần làm» dưới (V11331, 09/12/2026):** «không lỗi riêng ở đường MB» rút lại (FU-494 đang mở — xem đính chính ở mục 1); câu V11212 về −2% đúng khi kèm điều kiện xổ ngẫu nhiên đều (V11212 không bác được, không chứng minh tuyệt đối); tiền trong báo cáo này là tiền tính theo mức cược giả định G6, không phải lời/lỗ thực tế. Chi tiết: sổ rút lại (kho riêng) RL-115.
 
 TanPhatAI cần làm: ghi V11329 — owner hỏi «MB vẫn tệ»: MB 7 ngày bạch thủ trắng (8 ngày liền, P 11,4% dưới chọn ngẫu nhiên; có miền tệ cỡ này 23%),
 130 ngày MB bạch thủ vẫn tốt nhất ba miền (+20,5tr); cả 6 khung trong dải 90% ngẫu nhiên; MB trông tệ hơn vì 27 giải/ngày (trắng 76% số ngày);

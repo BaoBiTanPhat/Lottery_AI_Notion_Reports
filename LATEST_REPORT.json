@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-09 05:51:30",
- "tong_thu_muc": 605,
- "latest_version": "V11330",
+ "_sinh_luc_vn": "2026-12-09 12:49:28",
+ "tong_thu_muc": 606,
+ "latest_version": "V11331",
  "latest": {
-  "version": "V11330",
+  "version": "V11331",
   "ngay": "2026-12-09",
-  "chu_de": "FU462 HO SO PHAM VI LUOT 0500",
-  "thu_muc": "V11330_FU462_HO_SO_PHAM_VI_LUOT_0500_20261209",
+  "chu_de": "TANPHATAI TRUA RUT LAI V11329 AUDIT MB FU539A",
+  "thu_muc": "V11331_TANPHATAI_TRUA_RUT_LAI_V11329_AUDIT_MB_FU539A_20261209",
   "bao_cao": [
-   "V11330_FU462_HO_SO_PHAM_VI_LUOT_0500_20261209/REPORT_V11330.md"
+   "V11331_TANPHATAI_TRUA_RUT_LAI_V11329_AUDIT_MB_FU539A_20261209/REPORT_V11331.md"
   ],
   "ngu_canh": [
-   "V11330_FU462_HO_SO_PHAM_VI_LUOT_0500_20261209/CONVERSATION_CONTEXT_V11330_20261209.md"
+   "V11331_TANPHATAI_TRUA_RUT_LAI_V11329_AUDIT_MB_FU539A_20261209/CONVERSATION_CONTEXT_V11331_20261209.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11331",
+   "ngay": "2026-12-09",
+   "chu_de": "TANPHATAI TRUA RUT LAI V11329 AUDIT MB FU539A",
+   "thu_muc": "V11331_TANPHATAI_TRUA_RUT_LAI_V11329_AUDIT_MB_FU539A_20261209",
+   "bao_cao": [
+    "V11331_TANPHATAI_TRUA_RUT_LAI_V11329_AUDIT_MB_FU539A_20261209/REPORT_V11331.md"
+   ],
+   "ngu_canh": [
+    "V11331_TANPHATAI_TRUA_RUT_LAI_V11329_AUDIT_MB_FU539A_20261209/CONVERSATION_CONTEXT_V11331_20261209.md"
+   ]
+  },
   {
    "version": "V11330",
    "ngay": "2026-12-09",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11317_Q11_MUC6_MO_TA_CHINH_SACH_DA_CAI_20261208/CONVERSATION_CONTEXT_V11317_20261208.md"
-   ]
-  },
-  {
-   "version": "V11316",
-   "ngay": "2026-12-08",
-   "chu_de": "F05 HUONG DAN VAN HANH",
-   "thu_muc": "V11316_F05_HUONG_DAN_VAN_HANH_20261208",
-   "bao_cao": [
-    "V11316_F05_HUONG_DAN_VAN_HANH_20261208/REPORT_V11316.md"
-   ],
-   "ngu_canh": [
-    "V11316_F05_HUONG_DAN_VAN_HANH_20261208/CONVERSATION_CONTEXT_V11316_20261208.md"
    ]
   }
  ]

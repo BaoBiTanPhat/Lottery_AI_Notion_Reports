@@ -14,6 +14,8 @@
 | Dữ liệu học / prompt đã dùng số sai chưa? | Rồi — mọi lượt đọc `lottery_results` sau mỗi ngày sai (122 mô-đun đang chạy có đọc bảng này) đã thấy số sai. Không sửa lại quá khứ được (và không được backfill); sau khi sửa, mọi lượt đọc mới thấy số đúng. | REPORT_PROVEN (bản đồ mã) |
 | MB 19/11 chọn 83 có phải do đuôi ĐB MT sai? | **Chưa chứng minh.** MB hay bám đuôi ĐB MT (23/130 ngày = 17,7% so với nền 2,4%). Kết quả MB 19/11 **không có cả 83 lẫn 93** ⇒ nếu MB chọn 93 (đuôi đúng) thì vẫn trượt; chọn số khác thì chưa biết. | REPORT_PROVEN (tần suất) · chưa phát lại |
 
+> ⚠ **ĐÍNH CHÍNH RL-116 — dòng «MB 19/11 chọn 83…» của bảng trên (V11331, 09/12/2026):** đã phát lại PHẢN THỰC TẾ (bước 0 khớp: bộ dựng FINAL + smart-ensemble; chỉ đổi lớp LSTM + smart-ensemble, giữ phiếu meta / xgboost / random-forest và AI): đuôi ĐB Bình Định ĐÚNG (93) ⇒ +0,05 dồn vào 93 · 87 · 08 ⇒ LSTM MB hạng 1 = 87 ⇒ bạch thủ FINAL 87 (không phải 93); bỏ hẳn cơ chế cộng liên miền ⇒ vẫn 83. Cả 83 lẫn 87 không về MB 19/11 (một ngày — dữ kiện, không phải phép đo cách chọn). Chi tiết: `phan_thuc_te_final_mb_1911_out.txt`, V11331 · sổ rút lại (kho riêng) RL-116.
+
 ## 1. Từng dòng — hồ sơ 5 bản ghi
 
 | # | ngày · miền · đài | giải | DB (cũ) | đúng | trang đã so | dòng DB ghi lúc | id | số đổi trạng thái lô (S) | số chỉ đổi số nháy (N) | mức tin cậy |
@@ -79,6 +81,8 @@
 
 ⇒ Khả năng cao 83 đến từ đuôi sai, nhưng **chưa chứng minh**. Nếu MB chọn 93 (đuôi đúng) thì **vẫn trượt**. Muốn chắc phải PHÁT LẠI lượt 17:30 MB trên bản
 chép với đuôi đúng — kết quả mang nhãn **phản thực tế**, không thay lịch sử đã công bố. Chưa làm (cần môi trường ML trên bản chép).
+
+> ⚠ **ĐÍNH CHÍNH RL-116 — câu «Khả năng cao 83 đến từ đuôi sai» ngay trên chỉ đúng một nửa (V11331, 09/12/2026):** 83 KHÔNG do đuôi sai tạo ra — xác suất GỐC của 83 trong LSTM là 0,5245 (lưu 0,5745 trừ 0,05), vẫn đứng hạng 1 khi không cộng; đuôi sai làm 83 GIỮ hạng 1 và chặn 87 (đuôi ĐB Quảng Bình, gốc 0,4997) vượt lên. Phản thực tế: đuôi đúng ⇒ bạch thủ 87; không cộng ⇒ 83; cả hai không về. Điều chắc hơn: dù dữ liệu đúng hay sai, cơ chế cộng +0,05 đẩy bạch thủ MB về một đuôi ĐB MT (FU-494). Chi tiết: `phan_thuc_te_final_mb_1911_out.txt`, V11331 · sổ rút lại (kho riêng) RL-116.
 
 ## 3. Chạy thử sửa rồi gỡ về trên bản chép (`thu_sua_go_fu539_out.txt` — 13/13 ĐẠT)
 

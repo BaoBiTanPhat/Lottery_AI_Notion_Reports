@@ -1,0 +1,26 @@
+# FU-539a — chạy thử UPDATE TẠI CHỖ (giữ id + giờ ghi) 5 dòng kết quả xổ trên BẢN CHÉP DB · 2026-12-09 12:19:20 (giờ VN)
+Không ghi máy chủ · không sửa DB thật · DB máy chủ chỉ đọc (mode=ro)
+
+✓ U0 mã dùng thử trùng sha máy chủ 6/6
+✓ U1a lược đồ máy chủ = bản chép · trigger toàn DB 0 · khoá ngoại toàn DB 0 · view đọc bảng ['v_lottery_results', 'v_wr_station'] · khoá duy nhất UNIQUE(date, region, station) · id INTEGER PRIMARY KEY AUTOINCREMENT
+✓ U1b 5 dòng: bản chép = DB máy chủ = ảnh trước 08/12 (id · prizes_json · tail_db · tail_g8 · created_at)
+✓ U1c không dòng trùng (ngày, miền, đài chuẩn hoá G6) ở 5 miền-ngày — thứ tự id không quyết định dòng nào được đọc
+✓ U2 TRƯỚC: lottery_results b54f548fd52f2981 (16041) · predictions 20cf6c859f1702ac (17949) · final_bundles 63064f60075a7d16 (852) · model_daily_eval a5684334dfc4306a (17813) · bộ đếm id 16145 · /choi 7421c37ef411eaa3
+✓ U4 UPDATE tại chỗ, một giao dịch, chốt lạc quan — đổi 5/5 dòng
+✓ U5a id + created_at + tail_g8 GIỮ NGUYÊN · chỉ đổi đúng giải lệch (+ tail_db với 2 giải ĐB) · chuỗi JSON chỉ đổi đúng các chữ số:
+      2026-10-11 MT Khánh Hòa: id 15762→15762 · created_at 2026-10-11T17:30:00→2026-10-11T17:30:00 · đổi ['Giải Đặc Biệt'] 718519→158572 · tail_db 19→72 · tail_g8 52→52
+      2026-11-19 MT Bình Định: id 16017→16017 · created_at 2026-11-19T17:30:01→2026-11-19T17:30:01 · đổi ['Giải Đặc Biệt'] 690583→690593 · tail_db 83→93 · tail_g8 66→66
+      2026-10-18 MN Kiên Giang: id 15806→15806 · created_at 2026-10-18T16:35:36→2026-10-18T16:35:36 · đổi ['Giải ba'] 33429→33439 · tail_db 54→54 · tail_g8 43→43
+      2026-10-23 MN Vĩnh Long: id 15837→15837 · created_at 2026-10-23T16:39:39→2026-10-23T16:39:39 · đổi ['Giải tư'] 87992→87962 · tail_db 51→51 · tail_g8 58→58
+      2026-11-21 MN Bình Phước: id 16029→16029 · created_at 2026-11-21T16:40:40→2026-11-21T16:40:40 · đổi ['Giải ba'] 09268→09269 · tail_db 02→02 · tail_g8 71→71
+✓ U5b 16036 dòng kết quả khác băm y nguyên · số dòng 16041 → 16041 · bộ đếm id 16145 → 16145 (không cấp id mới)
+✓ U5c predictions · final_bundles · model_daily_eval băm đủ cột y nguyên
+✓ U5d /choi 5 miền-ngày y nguyên (7421c37ef411eaa3 → 7421c37ef411eaa3)
+✓ U5e chấm lại FINAL (bộ dò độc lập): trạng thái BT · lô 2 không đổi ở 5 miền-ngày
+✓ U5f nháy G6 (`tai_ket_qua`, khử trùng theo thứ tự id) đổi ĐÚNG như bảng S/N hồ sơ: 2026-10-11|MT {'19': -1, '72': 1} · 2026-11-19|MT {'93': 1, '83': -1} · 2026-10-18|MN {'29': -1, '39': 1} · 2026-10-23|MN {'92': -1, '62': 1} · 2026-11-21|MN {'69': 1, '68': -1}
+✓ U6 GỠ VỀ (UPDATE ngược, chốt = giá trị mới): băm lottery_results đủ cột TRÙNG trước sửa (b54f548fd52f2981 = b54f548fd52f2981) · bộ đếm id 16145 · /choi 7421c37ef411eaa3
+✓ U7a dòng thứ 5 bị đổi trước khi sửa ⇒ 2026-11-21 Bình Phước: lệnh đổi 0 dòng (phải 1) ⇒ ROLLBACK cả lô — băm không đổi (4 dòng hợp lệ đi trước cũng KHÔNG được ghi)
+✓ U7b giá trị cũ xuất hiện 2 lần trong chuỗi JSON ⇒ dừng TRƯỚC khi ghi (giá trị cũ 87992 xuất hiện 2 lần trong chuỗi JSON — không thay mù)
+✓ U7c ảnh trước hỏng 1 ký tự: trước khi sửa ⇒ 2026-10-11 Khánh Hòa: lệnh đổi 0 dòng (phải 1) ⇒ ROLLBACK cả lô, băm = trước · gỡ về bằng ảnh hỏng ⇒ băm sau gỡ LỆCH (2e4b4ebd8e747f3e ≠ b54f548fd52f2981) — phép so bắt được
+
+THU_UPDATE_TAI_CHO_FU539=DAT · 16/16

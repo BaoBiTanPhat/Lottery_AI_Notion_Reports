@@ -1,0 +1,4 @@
+# RM-15 — thử chặn RL-116 (cổng `_v11085` như nay)
+  ✓ «83 đến từ đuôi sai»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ hồ sơ công khai chưa chèn: cổng bắt 1 chỗ
+THU_CHAN_RL116=DAT · 2/2
