@@ -2,20 +2,19 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-09 12:49:28 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-09 18:16:09 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-535` | `SC0912-5` | Q11 nhóm A — lượt 05:00 09/12 ĐẠT 3/3 miền (mục 9 cap_ml chạy thật); c | **09/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-462` | `DD0912-4` | Dời ảnh chụp DB cũ — điều kiện 7/7 đêm ĐẠT; hồ sơ phạm vi: khuyến nghị | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD + ô Fix 7 theo miền: ảnh khung ④ (FU-523  | **09/12** | `OWNER_DECISION_NEEDED` |
 | `FU-539` | `SC1012-1` | Kết quả xổ DB lệch 5/395 đài-ngày — 539a chuẩn bị XONG: công bố gốc cô | **10/12** | `OWNER_DECISION_NEEDED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-541` | `DO1312-2` | Audit đường MB đầu-cuối — phần 1 xong: cộng liên miền đổi hạng 1 LSTM  | **13/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-531` | `QD1312-6` | Q12 — phép C27 CHẠY THẬT 18:05 09/12 ĐẠT (27 phép); C2a | **13/12** | `OWNER_DECISION_NEEDED` |
+| `FU-541` | `DO1312-2` | Audit đường MB — phần 2: cộng liên miền ở LSTM CHỈ có ở MB (MT | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-494` | `DD1312-3` | (6) MB học / dự đoán lệch đặc trưng — 3 ML học MT tới D-1; LSTM cộng 0 | **13/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-531` | `QD1312-6` | Q12 — C2 (phép C27 + chú thích early_block) | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-524` | `QD1312-4` | Q7 lượt 08/12: tắt KW ⇒ combo + FINAL không đổi 3/3 miền; bộ đếm lượt  | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-540` | `QD1312-7` | Xiên 2 ngày ghi đè bạch thủ MN: theo hạng 1 + 2 (như nay) hay chứa bạc | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-538` | `KS1312-3` | Lịch sử /choi — ẢNH ĐỀ XUẤT hai tình huống (thiếu đài | **13/12** | `AWAITING_OWNER_OK` |
@@ -54,7 +53,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11331` — TANPHATAI TRUA RUT LAI V11329 AUDIT MB FU539A (2026-12-09)
+**Báo cáo mới nhất:** `V11332` — C27 CHAY THAT DONG FU535 TACH TANG CONG LIEN MIEN CHI MB (2026-12-09)
 
 ---
 

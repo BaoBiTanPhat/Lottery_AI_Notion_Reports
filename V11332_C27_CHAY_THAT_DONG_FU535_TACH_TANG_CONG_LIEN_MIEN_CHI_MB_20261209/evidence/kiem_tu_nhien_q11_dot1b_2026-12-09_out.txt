@@ -1,0 +1,8 @@
+Q11 đợt 1b — kiểm chạy tự nhiên ngày 2026-12-09 · bundle tạo từ 2026-12-09 00:00:00 · đo lúc 2026-12-09 18:11:13 (giờ VN) · CHỈ ĐỌC
+[0] mã đang phục vụ: {'main.py': '245d0219cacf240e', 'gpt_analyzer.py': '86abf4e39358e95b'} · PID 3141846
+[1] nhật ký: «Traceback» 0 · «[FINAL-BUNDLE] Found» 6 · «V10640-OVERRIDE]» 0 · «Error» 0
+[2] bundle 1400 MN 2026-12-09 05:15:42 (ACTIVE): BT 15 · hạng 1 15 · hệ số làn {'1.0': 10} · nguồn giải «AGGREGATED_7_PRIZES_FROM_4_MODELS»
+[2] bundle 1402 MT 2026-12-09 16:35:59 (ACTIVE): BT 76 · hạng 1 76 · hệ số làn {'0.95': 4, '1.0': 6} · nguồn giải «AGGREGATED_6_PRIZES_FROM_4_MODELS»
+[2] bundle 1404 MB 2026-12-09 17:31:17 (ACTIVE): BT 05 · hạng 1 05 · hệ số làn {'1.0': 10} · nguồn giải «AGGREGATED_9_PRIZES_FROM_4_MODELS»
+
+KIEM_TU_NHIEN_Q11_DOT1B=DAT · ngày 2026-12-09 · 3 bundle

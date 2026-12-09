@@ -1,0 +1,15 @@
+Q11 đợt 1a — kiểm chạy tự nhiên ngày 2026-12-09 · miền ['MN', 'MT', 'MB'] · nhật ký từ 2026-12-09 00:00:00 · đo lúc 2026-12-09 18:11:11 (giờ VN) · CHỈ ĐỌC
+[0] mã đang phục vụ: {'gpt_analyzer.py': '86abf4e39358e95b', 'combo_super.py': '6d609660a47ac218'} · PID 3141846
+[1] nhật ký: «CONTEXT_ONLY_V2] lane=official» 9 · «CONTEXT_ONLY_V2] lane=shadow» 0 · «[OFFICIAL] Injected» 9 · «[SHADOW-GATE ON] Injected» 0 · «AI_wt_bang=» 3 · «PHASE 3d AI weight THẬT» 3 · «[MB-HARD] Capped» 0 · «Traceback» 0 · «[TRACE] Error» 0 · «Repaired truncated JSON» 0 · «Lenient-repaired JSON» 0
+[2] MN — phiếu AI: 3 dòng · claude-opus-4-6(auto_daily) strength 4.199999999999999 · AT 5.5 · gemini-2.5-flash(auto_daily) strength 8.3 · AT 6.5 · gpt-oss-120b(auto_daily) strength 4.1 · AT 4.0
+[3] MN — combo SKIP (auto_daily): ghi chú mục 14 không · ngưỡng > nguồn: không · lý do: ⚡ SUPER: Chỉ 2/3 models đồng thuận, strength=5.5 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+[4] MN — dòng vết ngày 2026-12-09: 3 · có trường strength_truoc_tran_mb: 0 gemini-2.5-flash 6.5 · gpt-oss-120b 4.0 · claude-opus-4-6 5.5
+[2] MT — phiếu AI: 3 dòng · gemini-2.5-flash(ai_chain) strength 5.2 · AT 5.5 · gpt-oss-120b(ai_chain) strength 4.9 · AT 7.0 · claude-opus-4-6(ai_chain) strength 3.4 · AT 4.5
+[3] MT — combo SKIP (ai_chain): ghi chú mục 14 không · ngưỡng > nguồn: không · lý do: ⚡ SUPER: Chỉ 2/3 models đồng thuận, strength=4.7 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+[4] MT — dòng vết ngày 2026-12-09: 3 · có trường strength_truoc_tran_mb: 0 gemini-2.5-flash 5.5 · gpt-oss-120b 7.0 · claude-opus-4-6 4.5
+[2] MB — phiếu AI: 3 dòng · claude-opus-4-6(ai_chain) strength 6.0 · AT 5.5 · gemini-2.5-flash(ai_chain) strength 5.6000000000000005 · AT 4.5 · gpt-oss-120b(ai_chain) strength 6.0 · AT 6.0
+[3] MB — combo SKIP (ai_chain): ghi chú mục 14 không · ngưỡng > nguồn: không · lý do: ⚡ SUPER: Chỉ 2/3 models đồng thuận, strength=5.0 — không đủ tín hiệu [need ≥3votes+≥5.5str]
+[4] MB — dòng vết ngày 2026-12-09: 3 · có trường strength_truoc_tran_mb: 0 gemini-2.5-flash 4.5 · gpt-oss-120b 6.0 · claude-opus-4-6 5.5
+[5] MB: nhật ký cắt trần 0 lần · analysis_text có trường trước trần 0 · vết có trường trước trần 0
+
+KIEM_TU_NHIEN_Q11_DOT1=DAT · ngày 2026-12-09 · miền MN·MT·MB

@@ -1,0 +1,13 @@
+# Phép CỘNG LIÊN MIỀN (+0,05) ở LSTM MT — 2026-08-01 → 2026-12-08 · ảnh chụp 2026-12-09T12:27 (tuổi 5.7 giờ) · chỉ đọc · không chấm trúng/trượt
+ngày có lượt LSTM MT chạy lại kèm danh sách đuôi MN được cộng: 0
+  hạng 1 LSTM (đã cộng) là một đuôi ĐB MN được cộng: 0/0
+  phép cộng ĐỔI hạng 1 (hạng 1 gốc khác hạng 1 đã cộng): 0/0 · không xác định được hạng 1 gốc: 0
+  bạch thủ FINAL MT = hạng 1 LSTM đã cộng: 0/0 · trong đó phép cộng đã đổi hạng 1: 0
+  bạch thủ FINAL MT là một đuôi ĐB MN cùng ngày (danh sách cộng): 0/0
+
+| ngày | đuôi MN được cộng | hạng 1 LSTM (đã cộng) | hạng 1 gốc | bạch thủ FINAL |
+|---|---|---|---|---|
+
+dòng LSTM MT (không shadow) theo (run_source, có _v68_traceability): {('auto_daily', False): 130}
+
+ANH_HUONG_CONG_LIEN_MIEN_MT=XONG · 0 ngày · cộng đổi hạng 1 LSTM 0 · bạch thủ = số LSTM đã cộng 0 (do cộng đổi 0) · bạch thủ là đuôi ĐB MN 0
