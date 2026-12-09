@@ -1,0 +1,9 @@
+# So danh sách LSTM của phép phản thực tế FINAL MB 19/11 (V11331, ước lượng) với bản chạy lại CHÍNH XÁC (ép trọng số FU-506, bước 0 10/10) · chỉ đọc
+bản chạy lại chính xác: bước 0 lưu = dựng lại True · xác suất gốc của 93 = 0.4929 (ước lượng V11331 0,4886 ± 0,0046 ⇒ TRONG dải)
+K0 (đuôi cũ 83): bản chạy lại ['83', '87', '08', '99', '53', '17', '30', '96', '34', '88']
+K1 (đuôi đúng 93): bộ dựng FINAL đã dùng (ước lượng thấp / giữa / cao) ['87', '08', '93', '83', '99', '53', '17', '30', '96', '34'] / ['87', '08', '93', '83', '99', '53', '17', '30', '96', '34'] / ['87', '08', '93', '83', '99', '53', '17', '30', '96', '34']
+                   bản chạy lại chính xác ['87', '08', '93', '83', '99', '53', '17', '30', '96', '34'] ⇒ TRÙNG danh sách đã dùng
+K2 (không cộng):   bộ dựng FINAL đã dùng (combo-super 17:31 đã lưu) ['83', '99', '53', '17', '30', '96', '34', '88', '47', '89']
+                   bản chạy lại chính xác ['83', '99', '53', '17', '30', '96', '34', '88', '47', '89'] ⇒ TRÙNG
+
+KIEM_K1_K2_CHINH_XAC_1911=XONG · DANH SÁCH TRÙNG ⇒ thẻ FINAL phản thực tế V11331 GIỮ NGUYÊN (bạch thủ K0 83 · K1 87 · K2 83) · 93 gốc chính xác 0.4929

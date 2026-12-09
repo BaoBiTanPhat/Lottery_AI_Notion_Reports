@@ -1,0 +1,7 @@
+# Môi trường chạy LSTM trên máy chủ — đọc lúc 2026-12-09T18:56:44+07:00 (giờ VN) · chỉ đọc
+Python 3.10.12 · numpy 2.2.6 · torch 2.11.0+cpu
+gói đã cài (thư mục dist-info · giờ cài theo giờ sửa đổi, giờ VN):
+   torch-2.11.0+cpu.dist-info · 2026-04-18T09:39:04+07:00 · trước lượt thật 19/11 17:30
+   numpy-2.2.6.dist-info · 2026-04-18T02:11:05+07:00 · trước lượt thật 19/11 17:30
+
+GOI_MOI_TRUONG_LSTM_1911=XONG · torch + numpy cài TRƯỚC lượt thật (môi trường gói không đổi từ 19/11) · 2 thư mục dist-info

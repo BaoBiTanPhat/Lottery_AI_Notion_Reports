@@ -1,0 +1,13 @@
+# Vì sao chạy lại LSTM MB 19/11 lệch — kiểm ĐẦU VÀO · ảnh chụp 2026-12-09T18:50 (tuổi 0.1 giờ) · chỉ đọc
+cột lottery_results: ['id', 'date', 'region', 'station', 'prizes_json', 'tail_db', 'tail_g8', 'created_at']
+cửa sổ 30 ngày MB trước 2026-11-19: 2026-10-20 → 2026-11-18 (30 ngày)
+
+(1) dòng MB trong cửa sổ có giờ ghi SAU lượt thật (2026-11-19T17:30:19+07:00): 0
+    giờ ghi không đọc được / không offset: 0
+(2) ngày trong cửa sổ có ≠ 1 dòng MB: 0
+    cả lịch sử MB trước 2026-11-19: 2464 dòng · ghi SAU lượt thật: 0
+(3) câu lệnh trong web/backend có thể sửa lottery_results TẠI CHỖ (UPDATE — không đổi created_at):
+     _v10810_repair_stations.py:109: "UPDATE lottery_results SET station=? WHERE rowid=? AND station=?", (full, rid, code))
+    tổng 1 chỗ (đọc tay từng chỗ trước khi kết luận — RM-09)
+
+NGUYEN_NHAN_LECH_LSTM_1911=XONG · ĐẦU VÀO MB 30 NGÀY KHÔNG CÓ DÒNG GHI LẠI SAU LƯỢT THẬT · ghi sau 0 · ngày ≠1 dòng 0 · giờ ghi lạ 0 · UPDATE tại chỗ trong mã 1

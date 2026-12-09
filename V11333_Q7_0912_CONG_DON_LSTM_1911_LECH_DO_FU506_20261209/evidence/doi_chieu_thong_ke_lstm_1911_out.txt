@@ -1,0 +1,25 @@
+# Đối chiếu PHẦN THỐNG KÊ lượt LSTM MB 17:30 ngày 19/11 (id 36520) — mã 3770ef7c69 · ảnh chụp 2026-12-09T18:50 (tuổi 0.2 giờ) · chỉ đọc
+cửa sổ 30 ngày: 2026-10-20 → 2026-11-18 · 810 đuôi · lịch sử MB trước 2026-11-19: 2176 ngày
+
+stat_only_top đã lưu : ['54', '32', '29', '27', '36', '33', '39', '67', '15', '42']
+stat_only_top dựng lại: ['54', '36', '27', '80', '38', '39', '15', '29', '32', '85'] ⇒ LỆCH
+| số | lstm_probability đã lưu | stat_score lưu / dựng | zone lưu / dựng | trend lưu / dựng | gan lưu / dựng | khớp |
+|---|---|---|---|---|---|---|
+| 83 | 0.5745 | 22.7 / 28.8 | WARM / WARM | DOWN / DOWN | 3 / 3 | ✗ |
+| 87 | 0.5497 | 30.2 / 35.3 | COOL / COOL | DOWN / DOWN | 10 / 10 | ✗ |
+| 08 | 0.5449 | 35.3 / 34.5 | NEUTRAL / NEUTRAL | DOWN / DOWN | 1 / 1 | ✗ |
+| 99 | 0.5217 | 53.0 / 46.6 | NEUTRAL / NEUTRAL | UP / UP | 0 / 0 | ✗ |
+| 53 | 0.521 | 24.8 / 28.9 | WARM / WARM | DOWN / DOWN | 5 / 5 | ✗ |
+| 17 | 0.5204 | 61.0 / 50.2 | HOT / HOT | UP / UP | 0 / 0 | ✗ |
+| 30 | 0.5173 | 33.1 / 40.3 | COOL / COOL | DOWN / DOWN | 13 / 13 | ✗ |
+| 96 | 0.5158 | 27.5 / 28.0 | NEUTRAL / NEUTRAL | DOWN / DOWN | 6 / 6 | ✗ |
+| 34 | 0.515 | 24.8 / 28.9 | HOT / HOT | DOWN / DOWN | 4 / 4 | ✗ |
+| 88 | 0.5127 | 23.5 / 24.0 | WARM / WARM | DOWN / DOWN | 7 / 7 | ✗ |
+
+GIẢI NGƯỢC TRỌNG SỐ từ 10 điểm đã lưu (bình phương tối thiểu; bốn thành phần lấy từ bản dựng lại):
+   trọng số giải được (hội tụ · xu hướng · gan · gần đây): [0.1997, 0.5001, 0.0985, 0.2014] · tổng 0.9997 · sai số lớn nhất 0.054
+   làm tròn 2 chữ số: [0.2, 0.5, 0.1, 0.2] ⇒ sai số lớn nhất so điểm đã lưu 0.050 (điểm lưu làm tròn 0,1 ⇒ ≤ 0,05 là khớp)
+   mặc định của đường LSTM: [0.35, 0.25, 0.2, 0.2]
+   stat_only_top tính lại bằng trọng số làm tròn: ['54', '32', '29', '27', '36', '33', '39', '67', '15', '42'] ⇒ KHỚP với bản đã lưu
+
+DOI_CHIEU_THONG_KE_LSTM_1911=XONG · DỮ LIỆU CỬA SỔ TRÙNG (vùng · xu hướng · gan khớp 10/10); điểm tổng lệch do TRỌNG SỐ — lượt thật dùng [0.2, 0.5, 0.1, 0.2], không phải mặc định [0.35, 0.25, 0.2, 0.2] · stat_only_top lệch · 10 số đã lưu lệch 10/10 (phần dữ liệu lệch 0/10) · trọng số giải ngược [0.2, 0.5, 0.1, 0.2] TÁI LẬP ĐỦ điểm + stat_only_top

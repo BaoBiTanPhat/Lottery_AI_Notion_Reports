@@ -1,0 +1,22 @@
+# PHẢN THỰC TẾ — LSTM MB lượt 17:30 ngày 19/11/2026 chạy lại trên máy chủ (chỉ đọc, /tmp) · 2026-12-09 19:00 (giờ VN)
+mã: commit có hiệu lực lúc 2026-11-19 17:30:00 +0700 = 3770ef7c69 · sha lstm_predict.py 3695b9baca6b028e · lstm_data_builder.py d5bd113053894b33 · lstm_model.py b41e29d23cf38010 · statistical_analyzer.py eec9ed17d14c72ee · vn_timezone.py c0656bae7fe7c67b · database.py fd3d2349ab917c6f
+model: data/model_checkpoints/20261122_020000__pre_retrain/lstm_MB.pt sha 6e0098180c25821f · val_loss 0.2651883661746979 · epoch 1 · torch 2.11.0+cpu · lượt thật lưu val_loss 0.2651883661746979 · thư mục tạm còn sót: False
+trọng số điểm thống kê ép (hội tụ · xu hướng · gan · gần đây): [0.2, 0.5, 0.1, 0.2]
+
+Hạt giống hash đã chạy [0]: 1 bộ top-10 khác nhau ⇒ đầu ra KHÔNG đổi theo hạt giống · hạt giống khớp lượt thật: 0
+   xác suất gốc (không cộng) của 93 theo hạt giống: {0: 0.4929}
+BƯỚC 0 — đầu vào CŨ [83, 87, 08]: 10 xác suất dựng lại TRÙNG 10 xác suất đã lưu (id 36520):
+   đã lưu : [['83', 0.5745], ['87', 0.5497], ['08', 0.5449], ['99', 0.5217], ['53', 0.521], ['17', 0.5204], ['30', 0.5173], ['96', 0.5158], ['34', 0.515], ['88', 0.5127]]
+   dựng lại: [['83', 0.5745], ['87', 0.5497], ['08', 0.5449], ['99', 0.5217], ['53', 0.521], ['17', 0.5204], ['30', 0.5173], ['96', 0.5158], ['34', 0.515], ['88', 0.5127]]
+[CŨ (đuôi Bình Định SAI 83)] top-10 thích nghi (fallback, LOW, strength 5.3, CHOT_HA): ['83', '87', '08', '99', '53', '17', '30', '96', '34', '88']
+   83 0.5745 · 87 0.5497 · 08 0.5449 · 99 0.5217 · 53 0.5210 · 17 0.5204 · 30 0.5173 · 96 0.5158 · 34 0.5150 · 88 0.5127
+   hạng của 83 / 93 / 87 / 08: 1 / 63 / 2 / 3 · xác suất 83 0.5745 · 93 0.4929
+[ĐÚNG (đuôi Bình Định 93) — PHẢN THỰC TẾ] top-10 thích nghi (fallback, LOW, strength 5.3, CHOT_HA): ['87', '08', '93', '83', '99', '53', '17', '30', '96', '34']
+   87 0.5497 · 08 0.5449 · 93 0.5429 · 83 0.5245 · 99 0.5217 · 53 0.5210 · 17 0.5204 · 30 0.5173 · 96 0.5158 · 34 0.5150
+   hạng của 83 / 93 / 87 / 08: 4 / 3 / 1 / 2 · xác suất 83 0.5245 · 93 0.5429
+[KHÔNG cộng liên miền — PHẢN THỰC TẾ] top-10 thích nghi (fallback, VERY_LOW, strength 5.2, CHOT_HA): ['83', '99', '53', '17', '30', '96', '34', '88', '47', '89']
+   83 0.5245 · 99 0.5217 · 53 0.5210 · 17 0.5204 · 30 0.5173 · 96 0.5158 · 34 0.5150 · 88 0.5127 · 47 0.5117 · 89 0.5106
+   hạng của 83 / 93 / 87 / 08: 1 / 63 / 41 / 56 · xác suất 83 0.5245 · 93 0.4929
+
+Xác suất gốc (không cộng) của 93 = 0.4929 ⇒ cộng +0,05 = 0.5429.
+PHAT_LAI_LSTM_MB_1911=XONG · bước 0 TRÙNG 10/10 · #1 cũ 83 · #1 đúng 87 · #1 không cộng 83 · top-2 cũ ['83', '87'] · đúng ['87', '08'] · không cộng ['83', '99']
