@@ -1,0 +1,31 @@
+# PHẢN THỰC TẾ K3 — thẻ FINAL MB 19/11/2026 (LSTM + ML theo đuôi Bình Định đúng) · 2026-12-09 20:38 (giờ VN) · bản chép artifacts/live_sync/20261209_185037 (tuổi 1.79 giờ ≤ 6)
+Không chạy lại model ở đây (dùng kết quả hai phép chạy lại đã qua bước 0) · không gọi AI · không sửa lịch sử
+
+BƯỚC 0 — bộ dựng FINAL trên phiếu đã lưu: KHỚP · thẻ {'bt': '83', 'lo2': ['83', '45'], 'lo3': '583', 'xien2': ['83', '45'], 'xien3': ['83', '45', '32'], 'top3': ['83', '45', '32']}
+BƯỚC 0 — smart-ensemble dựng lại (meta ['32', '76', '29', '79', '42'] · lstm ['83', '87', '08', '99', '53', '17', '30', '96', '34', '88'] · WR 21.4% / 32.1% · luật V6.5 {'53': 0.105} · giao lưu []): 10 số đầu KHỚP final_ranking đã lưu ['83', '32', '87', '76', '08', '99', '53', '29', '79', '17']
+BƯỚC 0 — smart-ml dựng lại (xgboost ['50', '85', '76', '79', '36'] · rf ['50', '85', '79', '32', '09'] · WR 16.7% / 16.7% · luật V6.5 {} · giao lưu ['85', '79', '50']): 7 số đầu KHỚP final_ranking đã lưu ['85', '79', '50', '76', '32', '36', '09']
+BƯỚC 0 — phiếu meta / xgboost / random-forest đã lưu (cột main_numbers 2 số + analysis_text 5 số) = phần «cũ» của phép chạy lại ML: KHỚP · danh sách top-5 «cũ» meta ['32', '76', '29', '79', '42'] = meta_numbers lưu trong smart-ensemble KHỚP
+
+| phiếu | K0 thật (đã lưu) | K3 đuôi đúng ở LSTM + ML |
+|---|---|---|
+| lstm | ['83', '87'] | ['87', '08'] |
+| meta-learning | ['32', '76'] | ['32', '76'] |
+| xgboost (loại theo chất lượng) | ['50', '85'] | ['50', '85'] |
+| random-forest | ['50', '85'] | ['50', '85'] |
+| smart-ensemble | ['83', '32'] | ['87', '32'] |
+| smart-ml | ['85', '79'] | ['85', '79'] |
+
+| thẻ | K0 thật | K3 |
+|---|---|---|
+| bt | 83 | 87 |
+| lo2 | ['83', '45'] | ['87', '45'] |
+| xien2 | ['83', '45'] | ['87', '45'] |
+| xien3 | ['83', '45', '32'] | ['87', '45', '32'] |
+| lo3 | 583 | 687 |
+điểm top-5 K3: [('87', 0.1005), ('45', 0.0828), ('32', 0.0737), ('08', 0.0733), ('86', 0.0679)]
+ĐỘ NHẠY — bỏ số 83 (số thứ hai) khỏi phiếu gemini-2.5-flash [27, 83]: thẻ K3 KHÔNG đổi thẻ nào (chỉ đo phụ thuộc; AI có thể đã chọn số khác thay 83 — không gọi AI nên không biết)
+ĐỘ NHẠY — cùng phép trên thẻ THẬT K0: KHÔNG đổi thẻ nào ⇒ phiếu 83 của gemini không quyết định thẻ thật (số đầu thật 83 đổi khi CHỈ đổi phiếu LSTM + smart-ensemble — K1 / K3)
+
+Kết quả MB 19/11 (một ngày — dữ kiện, không phải phép đo cách chọn): K0 số đầu 83 không về · K3 số đầu 87 không về
+Giữ nguyên ở K3: phiếu AI (không gọi lại) · combo-super (phần ML không đọc MT(D); phần AI không gọi lại) · điểm luật V6.5 · phần giao trùng tập đã lưu hoặc < 2 số (không cần giả định thứ tự)
+PHAN_THUC_TE_FINAL_MB_1911_K3=XONG · bước 0 KHỚP (bộ dựng + smart-ensemble + smart-ml + phiếu ML) · số đầu K0 83 · K3 87 · lô 2 K0 ['83', '45'] · K3 ['87', '45']

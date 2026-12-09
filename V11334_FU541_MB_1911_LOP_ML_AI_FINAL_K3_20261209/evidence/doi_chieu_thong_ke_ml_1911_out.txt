@@ -1,0 +1,12 @@
+# Trọng số điểm thống kê của ba lượt ML MB 17:30:19 ngày 19/11 — mã 3770ef7c69 · ảnh chụp 2026-12-09T18:50 (tuổi 1.8 giờ) · chỉ đọc
+trọng số học được trong app_settings: MB {'convergence': 0.1, 'trend': 0.3, 'gan': 0.1, 'recency': 0.5} (cập nhật 2026-09-13T03:16) · MN {'convergence': 0.2, 'trend': 0.5, 'gan': 0.1, 'recency': 0.2} (cập nhật 2026-09-13T03:06) · MT {'convergence': 0.4, 'trend': 0.2, 'gan': 0.1, 'recency': 0.3} (cập nhật 2026-09-13T03:12)
+
+| giả thuyết | meta-learning (chỗ lệch / số điểm đã lưu + stat_only_top) | xgboost | random-forest |
+|---|---|---|---|
+| hoc_MB (đường thường — trọng số học được của MB) | 5/6 | 5/6 | 5/6 |
+| ro_MN (bị thay — trọng số MN) | 0/6 | 0/6 | 0/6 |
+| ro_MT (bị thay — trọng số MT) | 6/6 | 6/6 | 6/6 |
+| mac_dinh (không nạp trọng số) | 6/6 | 6/6 | 6/6 |
+ứng viên (ro_MN, 20 số, xếp theo điểm thống kê): ['27', '54', '32', '29', '36', '67', '15', '42', '03', '45', '69', '80', '85', '91', '09', '17', '76', '92', '50', '79'] · 83 KHÔNG trong ứng viên · 93 KHÔNG trong ứng viên
+
+DOI_CHIEU_THONG_KE_ML_1911=XONG · giả thuyết khớp ĐỦ cả ba model: ['ro_MN']

@@ -1,0 +1,29 @@
+# Vết lượt MB 17:30–17:31 ngày 19/11/2026 (phiếu · ML · mức đã tiêu) · 2026-12-09 20:40 (giờ VN) · bản chép artifacts/live_sync/20261209_185037 (tuổi 1.83 giờ ≤ 6) · chỉ đọc
+
+(A) phiếu MB 19/11 (bộ nạp p3_chung.nap — dòng mới nhất mỗi model, bỏ late / shadow):
+   combo-no-token: ['83', '32'] · ngoài danh sách bỏ phiếu
+   combo-super: ['53', '41'] · bỏ phiếu
+   gemini-2.5-flash: ['27', '83'] · bỏ phiếu
+   glm-5.1: ['27', '75'] · loại theo chất lượng
+   gpt-oss-120b: ['45', '86'] · bỏ phiếu
+   lstm: ['83', '87'] · bỏ phiếu
+   meta-learning: ['32', '76'] · bỏ phiếu
+   random-forest: ['50', '85'] · bỏ phiếu
+   smart-ensemble: ['83', '32'] · bỏ phiếu
+   smart-ml: ['85', '79'] · bỏ phiếu
+   xgboost: ['50', '85'] · loại theo chất lượng
+   ⇒ 83 được bỏ phiếu bởi: gemini-2.5-flash (số thứ hai) · lstm (số đầu) · smart-ensemble (số đầu) · loại theo chất lượng: ['glm-5.1', 'xgboost']
+
+(B) vết ba dòng ML lượt 17:30:19 (analysis_text):
+   meta-learning (dòng 36519): include_same_day_cross=True · fresh_cross_tails_sample=['83', '87', '08'] · trigger_region=MT,MN · hai đặc trưng nặng nhất [('cross_region_momentum', 15.2), ('stat_rank', 13.3)]
+   xgboost (dòng 36521): include_same_day_cross=True · fresh_cross_tails_sample=['83', '87', '08'] · trigger_region=MT,MN · hai đặc trưng nặng nhất [('zone_encoded', 4.4), ('trend_x_zone', 4.2)]
+   random-forest (dòng 36522): include_same_day_cross=True · fresh_cross_tails_sample=['83', '87', '08'] · trigger_region=MT,MN · hai đặc trưng nặng nhất [('cross_region_momentum', 11.9), ('stat_rank', 10.1)]
+
+(C) mức «đã tiêu» của MB 19/11 theo mã dựng prompt 3770ef7c69 (gpt_analyzer.py: _extract_two_digit_tails dòng 6032 · _get_region_full_tails dòng 6049 · _PRIOR_REGIONS dòng 6072 · _compute_prior_region_spend_map dòng 6110):
+   83: dữ liệu đã lưu (ĐB Bình Định 690583) FULL_SPENT ['MN', 'MT'] · dữ liệu đúng (690593) PARTIAL_SPENT ['MN']
+   93: dữ liệu đã lưu (ĐB Bình Định 690583) FULL_SPENT ['MN', 'MT'] · dữ liệu đúng (690593) FULL_SPENT ['MN', 'MT']
+   87: dữ liệu đã lưu (ĐB Bình Định 690583) FULL_SPENT ['MN', 'MT'] · dữ liệu đúng (690593) FULL_SPENT ['MN', 'MT']
+   08: dữ liệu đã lưu (ĐB Bình Định 690583) PARTIAL_SPENT ['MT'] · dữ liệu đúng (690593) PARTIAL_SPENT ['MT']
+   (mã tính; khối chống bẫy của prompt chỉ liệt kê top-10 ứng viên luật — 83 có nằm trong danh sách đó không: CHƯA dựng lại prompt)
+
+VET_ML_AI_MB_1911=XONG · 83 bỏ phiếu bởi 3 model · vết include_same_day_cross + fresh_cross_tails ['83','87','08'] 3/3 dòng ML · mức đã tiêu 83: lưu FULL_SPENT / đúng PARTIAL_SPENT · 93: lưu FULL_SPENT / đúng FULL_SPENT

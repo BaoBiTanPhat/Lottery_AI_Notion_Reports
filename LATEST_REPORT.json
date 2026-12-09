@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-09 19:06:31",
- "tong_thu_muc": 608,
- "latest_version": "V11333",
+ "_sinh_luc_vn": "2026-12-09 20:44:32",
+ "tong_thu_muc": 609,
+ "latest_version": "V11334",
  "latest": {
-  "version": "V11333",
+  "version": "V11334",
   "ngay": "2026-12-09",
-  "chu_de": "Q7 0912 CONG DON LSTM 1911 LECH DO FU506",
-  "thu_muc": "V11333_Q7_0912_CONG_DON_LSTM_1911_LECH_DO_FU506_20261209",
+  "chu_de": "FU541 MB 1911 LOP ML AI FINAL K3",
+  "thu_muc": "V11334_FU541_MB_1911_LOP_ML_AI_FINAL_K3_20261209",
   "bao_cao": [
-   "V11333_Q7_0912_CONG_DON_LSTM_1911_LECH_DO_FU506_20261209/REPORT_V11333.md"
+   "V11334_FU541_MB_1911_LOP_ML_AI_FINAL_K3_20261209/REPORT_V11334.md"
   ],
   "ngu_canh": [
-   "V11333_Q7_0912_CONG_DON_LSTM_1911_LECH_DO_FU506_20261209/CONVERSATION_CONTEXT_V11333_20261209.md"
+   "V11334_FU541_MB_1911_LOP_ML_AI_FINAL_K3_20261209/CONVERSATION_CONTEXT_V11334_20261209.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11334",
+   "ngay": "2026-12-09",
+   "chu_de": "FU541 MB 1911 LOP ML AI FINAL K3",
+   "thu_muc": "V11334_FU541_MB_1911_LOP_ML_AI_FINAL_K3_20261209",
+   "bao_cao": [
+    "V11334_FU541_MB_1911_LOP_ML_AI_FINAL_K3_20261209/REPORT_V11334.md"
+   ],
+   "ngu_canh": [
+    "V11334_FU541_MB_1911_LOP_ML_AI_FINAL_K3_20261209/CONVERSATION_CONTEXT_V11334_20261209.md"
+   ]
+  },
   {
    "version": "V11333",
    "ngay": "2026-12-09",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11320_FU523_V2_PHAN1_ANH_4_NHAN_20261208/CONVERSATION_CONTEXT_V11320_20261208.md"
-   ]
-  },
-  {
-   "version": "V11319",
-   "ngay": "2026-12-08",
-   "chu_de": "RUT LAI RL112 PHAN LOAI FU537",
-   "thu_muc": "V11319_RUT_LAI_RL112_PHAN_LOAI_FU537_20261208",
-   "bao_cao": [
-    "V11319_RUT_LAI_RL112_PHAN_LOAI_FU537_20261208/REPORT_V11319.md"
-   ],
-   "ngu_canh": [
-    "V11319_RUT_LAI_RL112_PHAN_LOAI_FU537_20261208/CONVERSATION_CONTEXT_V11319_20261208.md"
    ]
   }
  ]

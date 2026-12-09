@@ -1,0 +1,18 @@
+# Câu trả lời AI MB lượt 17:31 ngày 19/11 — trích bằng chứng về khối MT(D) và số 83 · ảnh chụp 2026-12-09T18:50 (tuổi 1.8 giờ) · chỉ đọc
+
+   dòng 36523 · gemini-2.5-flash · 17:31:03 · ai_chain · phiếu ["27", "83"]
+   dòng 36524 · gpt-oss-120b · 17:31:04 · ai_chain · phiếu ["45", "86"]
+   dòng 36525 · glm-5.1 · 17:31:19 · ai_chain · phiếu ["27", "75"]
+
+   CÓ · dòng 36525 (glm-5.1): «Bình Định: DB=83, G8=66, G7=38, G5=00, G1=54, G2=76»
+   CÓ · dòng 36525 (glm-5.1): «Quảng Bình: DB=87, G8=02, G7=72, G5=93»
+   CÓ · dòng 36525 (glm-5.1): «PARTIAL_SPENT ở MT(D) hôm nay, dù là Python #1 (score 19)»
+   CÓ · dòng 36525 (glm-5.1): «Bình Thuận: DB=63, G8=83»
+   CÓ · dòng 36523 (gemini-2.5-flash): «của MN(D) Bình Thuận và MT(D) Bình Định (khiến nó trở thành 'PARTIAL_SPENT' cho MB)»
+   CÓ · dòng 36524 (gpt-oss-120b): «High‑score tail in MB statistics, but no direct source/prize evidence»
+
+   Bình Định (MT, dòng kết quả 16017) — model chép lại so với giải đã lưu: DB 83=690583 · G8 66=66 · G7 38=638 · G5 00=2200 · G1 54=08554 · G2 76=64876
+   Quảng Bình (MT, dòng kết quả 16019) — model chép lại so với giải đã lưu: DB 87=903587 · G8 02=02 · G7 72=072 · G5 93=1093
+   Bình Thuận (MN, dòng kết quả 16016) — model chép lại so với giải đã lưu: DB 63=005163 · G8 83=83
+
+TRICH_AI_MB_1911=XONG · 6/6 mẩu có trong câu trả lời đã lưu · khối chép lại khớp giải đã lưu 12/12 giá trị
