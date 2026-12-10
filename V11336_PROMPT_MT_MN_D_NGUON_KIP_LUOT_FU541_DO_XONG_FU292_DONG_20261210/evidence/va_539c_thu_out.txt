@@ -1,0 +1,15 @@
+FU-539c — THỬ CHẶN bản vá soát ngày xskt (bản chép tạm `scraper.py` sha dd6b3c448b420d32 + 3 chỗ sửa) · CHƯA CÀI
+
+  T1 ĐẠT · trang xskt «21/09» MN (nội dung 20/07) · bản cũ 3 đài (Cà Mau, TP. HCM, Đồng Tháp) · bản vá 0 đài · mong BO
+  T2 ĐẠT · trang xskt «21/09» MT (nội dung 20/07) · bản cũ 2 đài (Phú Yên, Thừa Thiên Huế) · bản vá 0 đài · mong BO
+  T3 ĐẠT · trang xskt «21/09» MB (tiêu đề đúng 21/09) · bản cũ 1 đài (Hà Nội) · bản vá 1 đài · mong GIU_NHU_CU
+  T4 ĐẠT · trang xskt 09/12 MN (đúng ngày) · bản cũ 3 đài (Cần Thơ, Sóc Trăng, Đồng Nai) · bản vá 3 đài · mong GIU_NHU_CU
+  T5 ĐẠT · trang xskt 09/12 MT (đúng ngày) · bản cũ 2 đài (Khánh Hòa, Đà Nẵng) · bản vá 2 đài · mong GIU_NHU_CU
+  T6 ĐẠT · trang xskt 09/12 MB (đúng ngày) · bản cũ 1 đài (Bắc Ninh) · bản vá 1 đài · mong GIU_NHU_CU
+  T7 ĐẠT · giả lập: ô tiêu đề MN «Thứ 4 09/12» → «Thứ 4 08/12» · bản cũ 3 đài (Cần Thơ, Sóc Trăng, Đồng Nai) · bản vá 0 đài · mong BO
+  T8 ĐẠT · giả lập: tiêu đề MB «XSMB ngày 09/12» → «XSMB ngày 08/12» · bản cũ 1 đài (Bắc Ninh) · bản vá 0 đài · mong BO
+  T9 ĐẠT · giả lập: trang 21/09 MN nhưng ngày đích 20/07 (đúng nội dung) ⇒ giữ · bản cũ 3 đài (Cà Mau, TP. HCM, Đồng Tháp) · bản vá 3 đài · mong GIU_NHU_CU
+  T10 ĐẠT · hàm _xskt_ngay_khop ca biên (khớp · qua năm · không có ngày ⇒ None · khác năm · không số 0 đầu): [True, True, True, True, True]
+  T11 ĐẠT · bản CŨ trên trang lỗi 21/09 MN trả 3 đài (Cà Mau, TP. HCM, Đồng Tháp) — đúng lỗi FU-539c (bản cũ mù)
+
+THU_539C=DAT · 11/11 ca · bản vá bỏ trang lệch ngày (T1 T2 T7 T8), giữ nguyên trang đúng (T3 T4 T5 T6 T9), bản cũ mù (T11)

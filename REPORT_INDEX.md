@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-10 10:27:31 (giờ VN) · **610 thư mục báo cáo**
+**Sinh lúc:** 2026-12-10 18:09:40 (giờ VN) · **611 thư mục báo cáo**
 
-**Mới nhất: `V11335`** — SAP NHAP TINH LICH DAI FU292 C28 DOI CHIEU NGUON MB · 2026-12-10
+**Mới nhất: `V11336`** — PROMPT MT MN D NGUON KIP LUOT FU541 DO XONG FU292 DONG · 2026-12-10
 
-- [REPORT_V11335.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11335_SAP_NHAP_TINH_LICH_DAI_FU292_C28_DOI_CHIEU_NGUON_MB_20261210/REPORT_V11335.md)
-- [CONVERSATION_CONTEXT_V11335_20261210.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11335_SAP_NHAP_TINH_LICH_DAI_FU292_C28_DOI_CHIEU_NGUON_MB_20261210/CONVERSATION_CONTEXT_V11335_20261210.md)
+- [REPORT_V11336.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11336_PROMPT_MT_MN_D_NGUON_KIP_LUOT_FU541_DO_XONG_FU292_DONG_20261210/REPORT_V11336.md)
+- [CONVERSATION_CONTEXT_V11336_20261210.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11336_PROMPT_MT_MN_D_NGUON_KIP_LUOT_FU541_DO_XONG_FU292_DONG_20261210/CONVERSATION_CONTEXT_V11336_20261210.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11336` | 2026-12-10 | PROMPT MT MN D NGUON KIP LUOT FU541 DO XONG FU292 DONG | [REPORT_V11336.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11336_PROMPT_MT_MN_D_NGUON_KIP_LUOT_FU541_DO_XONG_FU292_DONG_20261210/REPORT_V11336.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11336_PROMPT_MT_MN_D_NGUON_KIP_LUOT_FU541_DO_XONG_FU292_DONG_20261210/CONVERSATION_CONTEXT_V11336_20261210.md) | ✓ |
 | `V11335` | 2026-12-10 | SAP NHAP TINH LICH DAI FU292 C28 DOI CHIEU NGUON MB | [REPORT_V11335.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11335_SAP_NHAP_TINH_LICH_DAI_FU292_C28_DOI_CHIEU_NGUON_MB_20261210/REPORT_V11335.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11335_SAP_NHAP_TINH_LICH_DAI_FU292_C28_DOI_CHIEU_NGUON_MB_20261210/CONVERSATION_CONTEXT_V11335_20261210.md) | ✓ |
 | `V11334` | 2026-12-09 | FU541 MB 1911 LOP ML AI FINAL K3 | [REPORT_V11334.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11334_FU541_MB_1911_LOP_ML_AI_FINAL_K3_20261209/REPORT_V11334.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11334_FU541_MB_1911_LOP_ML_AI_FINAL_K3_20261209/CONVERSATION_CONTEXT_V11334_20261209.md) | ✓ |
 | `V11333` | 2026-12-09 | Q7 0912 CONG DON LSTM 1911 LECH DO FU506 | [REPORT_V11333.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11333_Q7_0912_CONG_DON_LSTM_1911_LECH_DO_FU506_20261209/REPORT_V11333.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11333_Q7_0912_CONG_DON_LSTM_1911_LECH_DO_FU506_20261209/CONVERSATION_CONTEXT_V11333_20261209.md) | ✓ |

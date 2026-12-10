@@ -1,0 +1,11 @@
+FU-542 (i) — THỬ CHẶN `_doc_cach_ly` chỉ tính mục cách ly còn hiệu lực (bản chép tạm `_v11185_roster_goi_token.py` sha dcd25647bb132d6f) · CHƯA CÀI
+
+  K1 ĐẠT · TRANSIENT HẾT HẠN (het_luc = 1 phút trước) — đúng lỗi FU-542 · bản cũ ['gpt-oss-120b'] · bản vá [] · kiem() chặn []
+  K2 ĐẠT · TRANSIENT còn cooldown (10 phút nữa) · bản cũ ['gpt-oss-120b'] · bản vá ['gpt-oss-120b'] · kiem() chặn ['gpt-oss-120b']
+  K3 ĐẠT · DETERMINISTIC (không hạn) · bản cũ ['gpt-5.4'] · bản vá ['gpt-5.4'] · kiem() chặn ['gpt-5.4']
+  K4 ĐẠT · giống tệp máy chủ 10/12: 2 mục DETERMINISTIC 13/09 (ngoài đội) · bản cũ ['gpt-5-mini', 'gpt-5.4'] · bản vá ['gpt-5-mini', 'gpt-5.4'] · kiem() chặn ['gpt-5-mini', 'gpt-5.4']
+  K5 ĐẠT · trộn: DETERMINISTIC + TRANSIENT hết hạn + TRANSIENT còn hạn · bản cũ ['claude-opus-4-6', 'gemini-2.5-flash', 'gpt-5.4'] · bản vá ['claude-opus-4-6', 'gpt-5.4'] · kiem() chặn ['claude-opus-4-6', 'gpt-5.4']
+  K6 ĐẠT · không có tệp · bản cũ [] · bản vá [] · kiem() chặn []
+  K7 ĐẠT · bốn chỗ gọi `_doc_cach_ly()` giữ nguyên (cũ 4 · mới 4) — roster · uy_quyen_goi · hai chỗ báo cáo cùng đổi theo một hàm
+
+THU_542_I=DAT · 7/7 ca · bản cũ giữ TRANSIENT hết hạn (K1 · K5 — lỗi), bản vá trùng kiem() mọi ca

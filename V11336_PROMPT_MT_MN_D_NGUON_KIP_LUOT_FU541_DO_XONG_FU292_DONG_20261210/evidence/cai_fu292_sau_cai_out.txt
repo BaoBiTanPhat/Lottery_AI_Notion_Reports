@@ -1,0 +1,7 @@
+# Cài FU-292 — C28 tên đài + lịch đài · `--canh-gac` định nghĩa mới — chế độ sau_cai · 10/12/2026 18:07:30
+  máy chủ: sha {'_v20261210_soat_ten_lich_dai.py': '74e5d6529feb6d88', '_v10900_consistency_guard.py': 'c52e1ed4ece2b01d', '_v11006_ten_dai.py': '3f4f9aca1c27e896'} · PID 3141846 · active · health 200 · khách bộ tự kiểm 401 · khách /choi 401
+  khung giờ bây giờ: KHÔNG — 18:07 giờ VN nằm trong khung CẤM 15:00–18:45 — MN chốt 15:40 → FINAL 15:45 → MT 16:58 → MB 17:58 → kết quả về → đánh giá 18:45, để live chạy cho xong.
+  --canh-gac trên máy chủ: thoát 0 · [cong] TEN_DAI=DAT DAI_SONG=41 BI_DANH=360 TEN_LA=0 LICH_LECH=0 CUA_SO=2026-11-27..2026-12-10 DONG=91
+  bảng v10900_consistency_guard ngày 2026-12-10: 28 hàng · C28: OK · 2026-12-10T18:05:04+07:00 · {"ten_la": 0, "lich_lech": 0}
+  ⇒ lượt 18:05 tự nhiên: ĐỦ 28 phép · C28 OK (lệch ⇒ nguồn đổi tên đài / lịch xổ đổi sau gộp tỉnh / cào thiếu đài — tra cứu theo tên đài sẽ im lặng rỗng. 2026-11-27→2026-12-10 · 91 dòng · 41 miền-ngày)
+SAU_CAI_FU292=DAT

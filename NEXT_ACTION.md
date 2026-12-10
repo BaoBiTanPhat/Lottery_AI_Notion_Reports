@@ -2,17 +2,15 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-10 10:27:31 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-10 18:09:40 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-539` | `SC1012-1` | Kết quả xổ DB lệch — đối chiếu mở rộng 131 ngày: MB sạch 131/131, thêm | **10/12** | `OWNER_DECISION_NEEDED` |
-| `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-292` | `KS1708` | Cảnh gác tên đài + lịch đài theo thứ — định nghĩa sửa (41 đài chuẩn +  | **11/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-542` | `SC1312-8` | Hai lỗi tiềm ẩn phía AI dùng chung giữa miền (MB chạy cuối hứng trước) | **13/12** | `OWNER_DECISION_NEEDED` |
-| `FU-541` | `DO1312-2` | Audit đường MB — dữ liệu kết quả MB sạch 131/131; đuôi ĐB MT sai lọt p | **13/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-539` | `SC1012-1` | Kết quả xổ DB lệch — bản vá 539c (soát ngày trang xskt) ĐÃ CHUẨN BỊ, t | **10/12** | `OWNER_DECISION_NEEDED` |
+| `FU-541` | `DO1312-2` | Audit đường MB — ĐO XONG: prompt AI MT có MN(D), MB có MT(D) (dump khớ | **13/12** | `OWNER_DECISION_NEEDED` |
+| `FU-542` | `SC1312-8` | Hai lỗi tiềm ẩn phía AI — vế (i) bản vá ĐÃ CHUẨN BỊ (roster chỉ tính c | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-524` | `QD1312-4` | Q7 cộng dồn 06–09/12 (12 miền-ngày qua bước 0): tắt KW / PHASE 6 đổi 0 | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-531` | `QD1312-6` | Q12 — phép C27 CHẠY THẬT 18:05 09/12 ĐẠT (27 phép); C2a | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-494` | `DD1312-3` | (6) MB học / dự đoán lệch đặc trưng — 3 ML học MT tới D-1; LSTM cộng 0 | **13/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -29,6 +27,7 @@
 | `FU-267` | `SC1312-1` | Cổng 80 chỉ chuyển hướng /, đường dẫn sâu vẫn 404 — GIỮ — agent làm (r | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-324` | `KS1312` | MỞ LẠI — dọn lối ghi không đóng tay, THIẾT KẾ ĐÚNG — GIỮ — agent làm ( | **13/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-327` | `KS1312-1` | Cổng chặn kết luận khi nguồn 0 dòng — ĐÃ DỰNG — GIỮ — agent làm (rà mụ | **13/12** | `READY_NOT_DEPLOYED` |
+| `FU-496` | `UI1012` | /app | **14/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-534` | `KS1412-1` | Phép 10 `_v10800` in giờ ghi khoá tuần THẬT — chờ lượt cron thứ Hai 14 | **14/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-537` | `KS1512` | Cổng rút lại — phương án e chạy CHẾ ĐỘ CẢNH BÁO trong day_cong_khai.py | **15/12** | `OWNER_DECISION_NEEDED` |
 | `FU-285` | `DO0709` | Bản đóng băng vs bản học lại ML — GIỮ MỞ BLOCKED (đối chiếu FU-459, V1 | **15/12** | `BLOCKED` |
@@ -55,7 +54,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11335` — SAP NHAP TINH LICH DAI FU292 C28 DOI CHIEU NGUON MB (2026-12-10)
+**Báo cáo mới nhất:** `V11336` — PROMPT MT MN D NGUON KIP LUOT FU541 DO XONG FU292 DONG (2026-12-10)
 
 ---
 

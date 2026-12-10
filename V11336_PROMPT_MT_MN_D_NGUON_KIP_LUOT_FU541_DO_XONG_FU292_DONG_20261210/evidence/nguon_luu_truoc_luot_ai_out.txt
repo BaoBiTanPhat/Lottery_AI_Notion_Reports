@@ -1,0 +1,39 @@
+DỮ LIỆU NGUỒN CÙNG NGÀY CÓ KỊP VÀO LƯỢT DỰ ĐOÁN KHÔNG — 2026-08-01 → hôm nay · đo lúc 2026-12-10 16:55 (giờ VN) · CHỈ ĐỌC máy chủ
+mẫu timestamp trace: ['2026-09-04 16:40:37', '2026-09-04 16:40:49', '2026-09-04 16:41:06'] · cột predictions có updated_at: False
+
+(A1) lượt AI miền MT · nguồn cùng ngày MN · 98 miền-ngày có trace băm (trace có băm prompt từ 2026-09-04)
+    ngày có ≥1 đài nguồn lưu SAU lượt gọi ĐẦU: 0 (0 đài-lượt) · SAU lượt gọi CUỐI (vắng ở mọi model): 0 (0 đài)
+    khe (lượt gọi ĐẦU bắt đầu − đài nguồn lưu MUỘN NHẤT cùng ngày): nhỏ nhất 6 giây (2026-12-04) · trung vị 24 giây · 5 ngày sát nhất: 2026-12-04 6s, 2026-12-06 6s, 2026-12-09 6s, 2026-12-08 6s, 2026-12-05 7s
+    PHÉP TỰ THỬ (RM-15): dời giờ gọi sớm 10 phút ⇒ ngày bị coi là vắng ≥1 đài: 98/98 ⇒ phép so BẮT ĐƯỢC — dùng được
+    từ 02/12 (prompt không phụ thuộc model): ngày có >1 băm prompt trong cùng miền-ngày: 2
+       2026-12-02: 3 băm · claude-opus-4-6 16:34:49 7c32327c18… 16417kt · gemini-2.5-flash 16:34:50 53a19f7b0b… 16509kt · gpt-oss-120b 16:34:50 e038196b50… 16357kt
+       2026-12-03: 3 băm · claude-opus-4-6 16:35:51 eebe2e72b1… 16636kt · gpt-oss-120b 16:35:52 26345a2f8f… 16606kt · gemini-2.5-flash 16:35:52 ca08266aa4… 16660kt
+
+(A2) lượt AI miền MB · nguồn cùng ngày MN+MT · 97 miền-ngày có trace băm (trace có băm prompt từ 2026-09-04)
+    ngày có ≥1 đài nguồn lưu SAU lượt gọi ĐẦU: 0 (0 đài-lượt) · SAU lượt gọi CUỐI (vắng ở mọi model): 0 (0 đài)
+    khe (lượt gọi ĐẦU bắt đầu − đài nguồn lưu MUỘN NHẤT cùng ngày): nhỏ nhất 5 giây (2026-12-05) · trung vị 23 giây · 5 ngày sát nhất: 2026-12-05 5s, 2026-12-06 7s, 2026-12-08 7s, 2026-12-04 7s, 2026-12-09 7s
+    PHÉP TỰ THỬ (RM-15): dời giờ gọi sớm 10 phút ⇒ ngày bị coi là vắng ≥1 đài: 97/97 ⇒ phép so BẮT ĐƯỢC — dùng được
+    từ 02/12 (prompt không phụ thuộc model): ngày có >1 băm prompt trong cùng miền-ngày: 2
+       2026-12-02: 3 băm · claude-opus-4-6 17:31:10 177332b5cc… 16699kt · gpt-oss-120b 17:31:10 0dd984d695… 16804kt · gemini-2.5-flash 17:31:11 6bcbc550c3… 16835kt
+       2026-12-03: 3 băm · gemini-2.5-flash 17:30:11 461e8f201d… 16960kt · claude-opus-4-6 17:30:11 f878f6455c… 16936kt · gpt-oss-120b 17:30:11 8b1a5e0eff… 17045kt
+
+(B) lượt ML MB (dòng official cuối trước 17:58 của từng model ['meta-learning', 'lstm', 'xgboost', 'random-forest']) · 132 ngày · giờ lưu dòng cuối theo 10 phút: 16:3x×4, 17:3x×524
+    ngày có ≥1 đài MT lưu SAU dòng ML cuối: 0 (0 đài-model)
+    khe (dòng ML cuối − đài MT lưu muộn nhất): nhỏ nhất 5 giây (2026-12-02 meta-learning) · 5 sát nhất: 2026-12-02 meta-learning 5s, 2026-12-05 meta-learning 5s, 2026-12-02 lstm 5s, 2026-12-05 lstm 5s, 2026-12-02 xgboost 5s
+    PHÉP TỰ THỬ (RM-15): dời giờ dòng ML sớm 10 phút ⇒ ngày bị coi là vắng: 131/131 ⇒ phép so BẮT ĐƯỢC — dùng được
+
+(C) ô kết quả SAI đã biết (DB_LECH_DA_SO, 6 ô) — có nằm trong giải prompt dùng (ĐB · G1 · G2 · G5 · G7 · G8) và lưu TRƯỚC lượt AI của miền đích cùng ngày?
+    2026-09-02 MT Đà Nẵng Giải tư ⇒ miền đích MB: giải KHÔNG có trong 6 giải của khối nguồn
+    2026-10-11 MT Khánh Hòa Giải Đặc Biệt ⇒ miền đích MB: VÀO prompt 5/5 lượt
+    2026-10-18 MN Kiên Giang Giải ba ⇒ miền đích MT: giải KHÔNG có trong 6 giải của khối nguồn
+    2026-10-18 MN Kiên Giang Giải ba ⇒ miền đích MB: giải KHÔNG có trong 6 giải của khối nguồn
+    2026-10-23 MN Vĩnh Long Giải tư ⇒ miền đích MT: giải KHÔNG có trong 6 giải của khối nguồn
+    2026-10-23 MN Vĩnh Long Giải tư ⇒ miền đích MB: giải KHÔNG có trong 6 giải của khối nguồn
+    2026-11-19 MT Bình Định Giải Đặc Biệt ⇒ miền đích MB: VÀO prompt 3/3 lượt
+    2026-11-21 MN Bình Phước Giải ba ⇒ miền đích MT: giải KHÔNG có trong 6 giải của khối nguồn
+    2026-11-21 MN Bình Phước Giải ba ⇒ miền đích MB: giải KHÔNG có trong 6 giải của khối nguồn
+    LƯU Ý phạm vi: «6 giải của khối nguồn» đúng cho cả mã hiện tại (thuần, FU-519) lẫn mã 3770ef7 chạy tới 02/12 (PRIORITY_PRIZES MN/MT = ĐB · G8 · G7 · G5 · G1 · G2). Trước 03/12 còn KHỐI CHỐNG BẪY (_build_owner_antitrap_block, chèn không điều kiện cho MT/MB) tính nhãn FULL/PARTIAL_SPENT + điểm hỗ trợ cho top-10 đuôi ứng viên từ MỌI giải (_get_region_full_tails, kể cả G3/G4) của miền chạy trước cùng ngày và D-1 ⇒ ô G3/G4 sai có thể đổi NHÃN một đuôi ứng viên ở ngày D và D+1 — CHƯA ĐO; khối đã gỡ 03/12 (QD-092).
+
+ĐỌC: đài nguồn VẮNG trong prompt = model thấy ÍT dữ liệu hơn thiết kế (khối ĐIỀU KIỆN khai đúng số đài đang có), KHÔNG phải dữ liệu sai. Nguồn xổ không có quy luật khai thác được (V11212) ⇒ vắng một đài không đổi kỳ vọng trúng; đây là chỗ thiết kế chưa được thi hành đủ.
+
+NGUON_LUU_TRUOC_LUOT_AI=XONG · MT: 0/98 ngày vắng ≥1 đài MN ở lượt AI đầu (0 ngày vắng ở mọi lượt) · MB: 0/97 ngày vắng ≥1 đài nguồn ở lượt AI đầu (0 ngày vắng ở mọi lượt) · ML MB: 0/132 ngày vắng ≥1 đài MT · ô sai vào prompt AI: 2 · tự thử dời sớm 10 phút bắt được MT 98 · MB 97 · ML 131

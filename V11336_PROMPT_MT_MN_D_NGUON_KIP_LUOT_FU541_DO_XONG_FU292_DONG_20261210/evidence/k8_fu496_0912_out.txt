@@ -1,0 +1,10 @@
+FU-496 · K8 (V11225) chạy lại — ngày 2026-12-09 · CHỈ ĐỌC máy chủ
+
+MN 2026-12-09: K8=ĐẠT · đã chạy nhóm sau True · sổ đăng ký 11 · có dòng 11 · ngoài tập [] · thiếu dòng []
+    sổ đăng ký: ['claude-opus-4-6', 'combo-no-token', 'combo-super', 'gemini-2.5-flash', 'gpt-oss-120b', 'lstm', 'meta-learning', 'random-forest', 'smart-ensemble', 'smart-ml', 'xgboost']
+MT 2026-12-09: K8=ĐẠT · đã chạy nhóm sau True · sổ đăng ký 11 · có dòng 11 · ngoài tập [] · thiếu dòng []
+    sổ đăng ký: ['claude-opus-4-6', 'combo-no-token', 'combo-super', 'gemini-2.5-flash', 'gpt-oss-120b', 'lstm', 'meta-learning', 'random-forest', 'smart-ensemble', 'smart-ml', 'xgboost']
+MB 2026-12-09: K8=ĐẠT · đã chạy nhóm sau True · sổ đăng ký 11 · có dòng 11 · ngoài tập [] · thiếu dòng []
+    sổ đăng ký: ['claude-opus-4-6', 'combo-no-token', 'combo-super', 'gemini-2.5-flash', 'gpt-oss-120b', 'lstm', 'meta-learning', 'random-forest', 'smart-ensemble', 'smart-ml', 'xgboost']
+
+K8_FU496_0912=DAT · 3/3 miền
