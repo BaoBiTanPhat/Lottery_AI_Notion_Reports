@@ -1,0 +1,76 @@
+ĐỐI CHIẾU KẾT QUẢ XỔ ĐÃ LƯU với TỪNG NGUỒN — 2026-08-01 → 2026-12-09 · đo lúc 2026-12-10 10:09 (giờ VN)
+DB máy chủ (chỉ đọc): 861 dòng · nguồn tải trên máy dev bằng hàm production scraper.py (minhngoc · xskt · xsdp), cách ≥ 1 giây/trang
+
+Độ phủ — số (đài-ngày) theo số nguồn có đài đó:
+  MN: 3 nguồn 0 · 2 nguồn 408 · 1 nguồn 4 · 0 nguồn 0 · ô (đài-ngày-nhóm) đã so 3708
+  MT: 3 nguồn 0 · 2 nguồn 315 · 1 nguồn 3 · 0 nguồn 0 · ô (đài-ngày-nhóm) đã so 2862
+  MB: 3 nguồn 0 · 2 nguồn 131 · 1 nguồn 0 · 0 nguồn 0 · ô (đài-ngày-nhóm) đã so 1048
+Trang không tải được / không có kết quả: xsdp MB 131 · xsdp MN 131 · xsdp MT 131
+
+Ô LỆCH theo loại:
+  MN: DB_LECH_DA_SO 3 · NGUON_LECH_NHAU 27
+  MT: DB_LECH_DA_SO 3 · NGUON_LECH_NHAU 18
+  MB: không có ô lệch
+
+[DB_LECH_DA_SO] 6 ô
+  2026-09-02 MT Đà Nẵng (id 15505) Giải tư: DB có mà nguồn không ['28849'] · nguồn có mà DB không ['29949'] · giống DB [] · khác DB ['minhngoc', 'xskt']
+  2026-10-11 MT Khánh Hòa (id 15762) Giải Đặc Biệt: DB có mà nguồn không ['718519'] · nguồn có mà DB không ['158572'] · giống DB [] · khác DB ['minhngoc', 'xskt']
+  2026-10-18 MN Kiên Giang (id 15806) Giải ba: DB có mà nguồn không ['33429'] · nguồn có mà DB không ['33439'] · giống DB [] · khác DB ['minhngoc', 'xskt']
+  2026-10-23 MN Vĩnh Long (id 15837) Giải tư: DB có mà nguồn không ['87992'] · nguồn có mà DB không ['87962'] · giống DB [] · khác DB ['minhngoc', 'xskt']
+  2026-11-19 MT Bình Định (id 16017) Giải Đặc Biệt: DB có mà nguồn không ['690583'] · nguồn có mà DB không ['690593'] · giống DB [] · khác DB ['minhngoc', 'xskt']
+  2026-11-21 MN Bình Phước (id 16029) Giải ba: DB có mà nguồn không ['09268'] · nguồn có mà DB không ['09269'] · giống DB [] · khác DB ['minhngoc', 'xskt']
+
+[DB_LECH_1_NGUON] 0 ô
+
+[DB_LECH_NGUON_CUNG_KHAC_NHAU] 0 ô
+
+[NGUON_LECH_NHAU] 45 ô
+  2026-09-21 MN TP. HCM (id 15628) Giải ba: DB có mà nguồn không ['47812', '54384'] · nguồn có mà DB không ['07273', '11601'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN TP. HCM (id 15628) Giải bảy: DB có mà nguồn không ['281'] · nguồn có mà DB không ['409'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN TP. HCM (id 15628) Giải nhì: DB có mà nguồn không ['33533'] · nguồn có mà DB không ['39304'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN TP. HCM (id 15628) Giải nhất: DB có mà nguồn không ['45022'] · nguồn có mà DB không ['87113'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN TP. HCM (id 15628) Giải năm: DB có mà nguồn không ['9729'] · nguồn có mà DB không ['8972'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN TP. HCM (id 15628) Giải sáu: DB có mà nguồn không ['0322', '7715', '8736'] · nguồn có mà DB không ['3783', '4728', '5592'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN TP. HCM (id 15628) Giải tám: DB có mà nguồn không ['31'] · nguồn có mà DB không ['28'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN TP. HCM (id 15628) Giải tư: DB có mà nguồn không ['03634', '17002', '17567', '35059', '37355', '42827', '70220'] · nguồn có mà DB không ['10883', '12103', '20936', '46064', '66037', '69616', '76012'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN TP. HCM (id 15628) Giải Đặc Biệt: DB có mà nguồn không ['016707'] · nguồn có mà DB không ['008556'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Đồng Tháp (id 15629) Giải ba: DB có mà nguồn không ['04566', '68924'] · nguồn có mà DB không ['26247', '40432'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Đồng Tháp (id 15629) Giải bảy: DB có mà nguồn không ['484'] · nguồn có mà DB không ['524'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Đồng Tháp (id 15629) Giải nhì: DB có mà nguồn không ['87503'] · nguồn có mà DB không ['45929'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Đồng Tháp (id 15629) Giải nhất: DB có mà nguồn không ['58303'] · nguồn có mà DB không ['34324'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Đồng Tháp (id 15629) Giải năm: DB có mà nguồn không ['0086'] · nguồn có mà DB không ['5650'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Đồng Tháp (id 15629) Giải sáu: DB có mà nguồn không ['2151', '4869', '6185'] · nguồn có mà DB không ['0253', '2440', '9107'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Đồng Tháp (id 15629) Giải tám: DB có mà nguồn không ['81'] · nguồn có mà DB không ['20'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Đồng Tháp (id 15629) Giải tư: DB có mà nguồn không ['01182', '08345', '60333', '76355', '83171', '85210', '92320'] · nguồn có mà DB không ['26498', '41358', '47209', '49258', '49738', '51158', '73571'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Đồng Tháp (id 15629) Giải Đặc Biệt: DB có mà nguồn không ['966088'] · nguồn có mà DB không ['957501'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Cà Mau (id 15630) Giải ba: DB có mà nguồn không ['17552', '41247'] · nguồn có mà DB không ['28796', '48106'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Cà Mau (id 15630) Giải bảy: DB có mà nguồn không ['982'] · nguồn có mà DB không ['785'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Cà Mau (id 15630) Giải nhì: DB có mà nguồn không ['81938'] · nguồn có mà DB không ['57795'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Cà Mau (id 15630) Giải nhất: DB có mà nguồn không ['84624'] · nguồn có mà DB không ['16132'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Cà Mau (id 15630) Giải năm: DB có mà nguồn không ['3477'] · nguồn có mà DB không ['8387'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Cà Mau (id 15630) Giải sáu: DB có mà nguồn không ['1296', '2712', '5312'] · nguồn có mà DB không ['3742', '4703', '9238'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Cà Mau (id 15630) Giải tám: DB có mà nguồn không ['74'] · nguồn có mà DB không ['91'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Cà Mau (id 15630) Giải tư: DB có mà nguồn không ['21054', '47814', '68510', '78916', '95023', '96056', '99679'] · nguồn có mà DB không ['08040', '36328', '47531', '58415', '64592', '74579', '94692'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MN Cà Mau (id 15630) Giải Đặc Biệt: DB có mà nguồn không ['405981'] · nguồn có mà DB không ['536266'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Phú Yên (id 15631) Giải ba: DB có mà nguồn không ['41132', '95816'] · nguồn có mà DB không ['77045', '86960'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Phú Yên (id 15631) Giải bảy: DB có mà nguồn không ['334'] · nguồn có mà DB không ['504'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Phú Yên (id 15631) Giải nhì: DB có mà nguồn không ['27981'] · nguồn có mà DB không ['96341'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Phú Yên (id 15631) Giải nhất: DB có mà nguồn không ['12423'] · nguồn có mà DB không ['94304'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Phú Yên (id 15631) Giải năm: DB có mà nguồn không ['1436'] · nguồn có mà DB không ['5116'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Phú Yên (id 15631) Giải sáu: DB có mà nguồn không ['5510', '6420', '8570'] · nguồn có mà DB không ['0682', '2436', '7098'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Phú Yên (id 15631) Giải tám: DB có mà nguồn không ['92'] · nguồn có mà DB không ['88'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Phú Yên (id 15631) Giải tư: DB có mà nguồn không ['46121', '48855', '70246', '70979', '82396', '92841', '99123'] · nguồn có mà DB không ['16750', '16834', '23795', '29221', '31792', '38083', '91387'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Phú Yên (id 15631) Giải Đặc Biệt: DB có mà nguồn không ['291869'] · nguồn có mà DB không ['666290'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Thừa Thiên Huế (id 15632) Giải ba: DB có mà nguồn không ['03575', '85066'] · nguồn có mà DB không ['17971', '53485'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Thừa Thiên Huế (id 15632) Giải bảy: DB có mà nguồn không ['816'] · nguồn có mà DB không ['151'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Thừa Thiên Huế (id 15632) Giải nhì: DB có mà nguồn không ['85843'] · nguồn có mà DB không ['61731'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Thừa Thiên Huế (id 15632) Giải nhất: DB có mà nguồn không ['94413'] · nguồn có mà DB không ['70119'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Thừa Thiên Huế (id 15632) Giải năm: DB có mà nguồn không ['9224'] · nguồn có mà DB không ['9889'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Thừa Thiên Huế (id 15632) Giải sáu: DB có mà nguồn không ['1009', '4055', '9613'] · nguồn có mà DB không ['2909', '5178', '9198'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Thừa Thiên Huế (id 15632) Giải tám: DB có mà nguồn không ['90'] · nguồn có mà DB không ['68'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Thừa Thiên Huế (id 15632) Giải tư: DB có mà nguồn không ['14997', '24175', '28476', '31454', '50841', '61392', '79288'] · nguồn có mà DB không ['37210', '45549', '59479', '66631', '82490', '87766', '93853'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-09-21 MT Thừa Thiên Huế (id 15632) Giải Đặc Biệt: DB có mà nguồn không ['626790'] · nguồn có mà DB không ['586052'] · giống DB ['minhngoc'] · khác DB ['xskt']
+
+PHÉP THỬ (RM-15) — ca đã biết 2026-11-19 MT Bình Định Giải Đặc Biệt: BẮT ĐƯỢC (DB_LECH_DA_SO) ⇒ phép so DÙNG ĐƯỢC
+
+DOI_CHIEU_NGUON_KET_QUA=XONG · 861 dòng · DB_LECH_DA_SO MN 3 · MT 3 · MB 0 · DB_LECH_1_NGUON 0 · NGUON_LECH_NHAU 45 · phép thử ĐẠT

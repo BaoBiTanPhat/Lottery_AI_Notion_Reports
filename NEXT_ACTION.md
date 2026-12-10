@@ -2,17 +2,17 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-09 20:44:32 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-10 10:27:31 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-462` | `DD0912-4` | Dời ảnh chụp DB cũ — điều kiện 7/7 đêm ĐẠT; hồ sơ phạm vi: khuyến nghị | **09/12** | `OWNER_DECISION_NEEDED` |
-| `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD + ô Fix 7 theo miền: ảnh khung ④ (FU-523  | **09/12** | `OWNER_DECISION_NEEDED` |
-| `FU-539` | `SC1012-1` | Kết quả xổ DB lệch 5/395 đài-ngày — 539a chuẩn bị XONG: công bố gốc cô | **10/12** | `OWNER_DECISION_NEEDED` |
+| `FU-539` | `SC1012-1` | Kết quả xổ DB lệch — đối chiếu mở rộng 131 ngày: MB sạch 131/131, thêm | **10/12** | `OWNER_DECISION_NEEDED` |
 | `FU-496` | `UI1012` | /app | **10/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-541` | `DO1312-2` | Audit đường MB — ca 19/11 đủ ba lớp: ML đọc MT(D) nhưng không đổi phiế | **13/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-292` | `KS1708` | Cảnh gác tên đài + lịch đài theo thứ — định nghĩa sửa (41 đài chuẩn +  | **11/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-542` | `SC1312-8` | Hai lỗi tiềm ẩn phía AI dùng chung giữa miền (MB chạy cuối hứng trước) | **13/12** | `OWNER_DECISION_NEEDED` |
+| `FU-541` | `DO1312-2` | Audit đường MB — dữ liệu kết quả MB sạch 131/131; đuôi ĐB MT sai lọt p | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-524` | `QD1312-4` | Q7 cộng dồn 06–09/12 (12 miền-ngày qua bước 0): tắt KW / PHASE 6 đổi 0 | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-531` | `QD1312-6` | Q12 — phép C27 CHẠY THẬT 18:05 09/12 ĐẠT (27 phép); C2a | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-494` | `DD1312-3` | (6) MB học / dự đoán lệch đặc trưng — 3 ML học MT tới D-1; LSTM cộng 0 | **13/12** | `MEASURED_BUT_NOT_FIXED` |
@@ -34,7 +34,6 @@
 | `FU-285` | `DO0709` | Bản đóng băng vs bản học lại ML — GIỮ MỞ BLOCKED (đối chiếu FU-459, V1 | **15/12** | `BLOCKED` |
 | `FU-154` | `TDLX-154` | V88 6 tab mới (Phase Checkpoints trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` | **15/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-155` | `TDLX-155` | V89 6 tab (Phase Findings trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` (agent | **15/12** | `MEASURED_ROOT_CAUSE` |
-| `FU-292` | `KS1708` | Cảnh gác tên đài lạ — GIỮ MỞ `MEASURED_BUT_NOT_FIXED` (đối chiếu FU-45 | **15/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-318` | `KS0811` | M-C canh trôi đặc trưng (PSI) — GIỮ MỞ `READY_NOT_DEPLOYED` (đối chiếu | **15/12** | `READY_NOT_DEPLOYED` |
 | `FU-478` | `SC1612` | final_bundles.created_at là giờ tạo LẦN ĐẦU — thước _v11212.bundle() ( | **16/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-294` | `KS1612` | ĐỔI THỂ THỨC: quét theo THỰC THỂ, không theo từ khoá — GIỮ — agent làm | **16/12** | `MEASURED_ROOT_CAUSE` |
@@ -43,9 +42,12 @@
 
 ## ⚠ QUÁ HẠN — còn treo
 
-**0 mục** quá hạn còn treo trong cửa sổ; in 0 mục cũ nhất.
+**2 mục** quá hạn còn treo trong cửa sổ; in 2 mục cũ nhất.
 
-*Không có mục nào.*
+| mã | mã đọc | việc | hạn | trạng thái |
+|---|---|---|---|---|
+| `FU-462` | `DD0912-4` | Dời ảnh chụp DB cũ — điều kiện 7/7 đêm ĐẠT; hồ sơ phạm vi: khuyến nghị | **QUÁ HẠN** 09/12 | `OWNER_DECISION_NEEDED` |
+| `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD + ô Fix 7 theo miền: ảnh khung ④ (FU-523  | **QUÁ HẠN** 09/12 | `OWNER_DECISION_NEEDED` |
 
 > 🔒 **1 mục vận hành / an toàn máy chủ** trong cửa sổ — chỉ ghi ở kho riêng, không in ở kho công khai.
 
@@ -53,7 +55,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11334` — FU541 MB 1911 LOP ML AI FINAL K3 (2026-12-09)
+**Báo cáo mới nhất:** `V11335` — SAP NHAP TINH LICH DAI FU292 C28 DOI CHIEU NGUON MB (2026-12-10)
 
 ---
 

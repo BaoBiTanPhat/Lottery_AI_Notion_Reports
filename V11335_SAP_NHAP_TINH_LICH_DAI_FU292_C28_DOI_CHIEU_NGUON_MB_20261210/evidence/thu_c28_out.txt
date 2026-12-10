@@ -1,0 +1,20 @@
+THỬ CHẶN C28 / FU-292 — DB tạm 30 ngày 2026-11-10 → 2026-12-09 chép từ bản local (196 dòng) · đo lúc 2026-12-10 10:09
+cửa sổ phép mới: 14 ngày tính tới 2026-12-09
+   --canh-gac bản sửa: thoát 0 · [cong] TEN_DAI=DAT DAI_SONG=41 BI_DANH=360 TEN_LA=0 LICH_LECH=0 CUA_SO=2026-11-26..2026-12-09 DONG=92
+T0 sạch: phải báo False · mới: tên lạ 0 · lịch lệch 0 ⇒ ĐẠT · C28 OK ⇒ ĐẠT
+   --canh-gac bản sửa: thoát 1 · [cong] TEN_DAI=CO_TEN_LA DAI_SONG=42 BI_DANH=367 TEN_LA=1 LICH_LECH=1 CUA_SO=2026-11-26..2026-12-09 DONG=92
+T1 «Lâm Đồng» thay Đồng Nai T4 MN: phải báo True · mới: tên lạ 1 · lịch lệch 1 ⇒ ĐẠT · C28 LECH ⇒ ĐẠT · BẢN CŨ canh_gac: TEN_LA 0 (MÙ — không bắt)
+   2026-11-26→2026-12-09 · 92 dòng · 42 miền-ngày · TÊN LẠ 2026-12-09 MN «Lâm Đồng» · LỊCH LỆCH 2026-12-09 MN thiếu ['Đồng Nai'] thừa ['Lâm Đồng']
+T2 Bến Tre (T3) → An Giang (đài T5 sang T3): phải báo True · mới: tên lạ 0 · lịch lệch 1 ⇒ ĐẠT · C28 LECH ⇒ ĐẠT
+   2026-11-26→2026-12-09 · 92 dòng · 42 miền-ngày · LỊCH LỆCH 2026-12-08 MN thiếu ['Bến Tre'] thừa ['An Giang']
+T2b «Vĩnh Long» thay Bến Tre T3 — tên tỉnh mới, bảng V11008 giải về Bến Tre ⇒ đúng thiết kế KHÔNG báo: phải báo False · mới: tên lạ 0 · lịch lệch 0 ⇒ ĐẠT · C28 OK ⇒ ĐẠT
+T3 xoá Quảng Nam một ngày T3 MT: phải báo True · mới: tên lạ 0 · lịch lệch 1 ⇒ ĐẠT · C28 LECH ⇒ ĐẠT
+   2026-11-26→2026-12-09 · 91 dòng · 42 miền-ngày · LỊCH LỆCH 2026-12-08 MT thiếu ['Quảng Nam'] thừa []
+T4 «GL» thay Gia Lai T6 MT: phải báo False · mới: tên lạ 0 · lịch lệch 0 ⇒ ĐẠT · C28 OK ⇒ ĐẠT
+T5 «Lâm Đồng» thay Đà Lạt CN MN: phải báo False · mới: tên lạ 0 · lịch lệch 0 ⇒ ĐẠT · C28 OK ⇒ ĐẠT
+   --canh-gac bản sửa: thoát 1 · [cong] TEN_DAI=CO_TEN_LA DAI_SONG=42 BI_DANH=368 TEN_LA=1 LICH_LECH=1 CUA_SO=2026-11-26..2026-12-09 DONG=93
+T6 thêm đài lạ «Xổ số ABC» MB: phải báo True · mới: tên lạ 1 · lịch lệch 1 ⇒ ĐẠT · C28 LECH ⇒ ĐẠT · BẢN CŨ canh_gac: TEN_LA 0 (MÙ — không bắt)
+   2026-11-26→2026-12-09 · 93 dòng · 42 miền-ngày · TÊN LẠ 2026-12-09 MB «Xổ số ABC» · LỊCH LỆCH 2026-12-09 MB thiếu [] thừa ['Xổ số ABC']
+
+thư mục tạm còn sót: False
+THU_C28=DAT · hàm mới 8/8 · C28 trong bộ tự kiểm 8/8 · --canh-gac bản sửa 3/3 · bản cũ mù 2/2

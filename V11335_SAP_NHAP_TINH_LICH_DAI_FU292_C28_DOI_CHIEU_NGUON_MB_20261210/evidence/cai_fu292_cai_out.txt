@@ -1,0 +1,11 @@
+# Cài FU-292 — C28 tên đài + lịch đài · `--canh-gac` định nghĩa mới — chế độ cai · 10/12/2026 10:14:26
+  máy chủ: sha {'_v20261210_soat_ten_lich_dai.py': 'KHONG_CO', '_v10900_consistency_guard.py': 'e4b3949c666fc349', '_v11006_ten_dai.py': 'aabe37d6a581ee71'} · PID 3141846 · active · health 200 · khách bộ tự kiểm 401 · khách /choi 401
+  khung giờ bây giờ: được cài
+  đã đặt _v20261210_soat_ten_lich_dai.py 10:14:35 (tệp mới)
+  đã đặt _v10900_consistency_guard.py 10:14:36 · giữ bản cũ trên máy chủ
+  đã đặt _v11006_ten_dai.py 10:14:36 · giữ bản cũ trên máy chủ
+  --canh-gac trên máy chủ: thoát 0 · [cong] TEN_DAI=DAT DAI_SONG=41 BI_DANH=360 TEN_LA=0 LICH_LECH=0 CUA_SO=2026-11-27..2026-12-10 DONG=85
+  lượt chạy thử bộ tự kiểm SAU cài (không ghi): 28 phép · C28 OK · lệch ⇒ nguồn đổi tên đài / lịch xổ đổi sau gộp tỉnh / cào thiếu đài — tra cứu theo tên đài sẽ im lặng rỗng. 2026-11-27→2026-12-10 · 85 dòng · 39 miền-ngày
+  sau · sha {'_v20261210_soat_ten_lich_dai.py': '74e5d6529feb6d88', '_v10900_consistency_guard.py': 'c52e1ed4ece2b01d', '_v11006_ten_dai.py': '3f4f9aca1c27e896'} · PID 3141846 → 3141846 · health 200 · khách bộ tự kiểm 401 · khách /choi 401
+  4 bảng khoá: nội dung dòng cũ GIỮ NGUYÊN (predictions a5375f99cc22d3b4, final_bundles 783c57b177380490, lottery_results 6a4c9c82d52041a3 · model_daily_eval 82c33a2a39121def)
+CAI_FU292=DAT · ĐÃ CÀI (DEPLOYED) — chạy tự nhiên: bộ tự kiểm 18:05 2026-12-10 (C28) ⇒ `cai_fu292.py --sau-cai` sau 18:06 · gỡ về: python docs/phien_20261206/chi_thi_1012/cai_fu292.py --go-ve

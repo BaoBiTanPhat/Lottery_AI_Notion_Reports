@@ -1,0 +1,12 @@
+TRANG xskt «21-09-2026» vs DB 20/07 và 21/09 — đo lúc 2026-12-10 10:19 (giờ VN) · chỉ đọc
+
+  MN: ngày dạng dd/mm/yyyy xuất hiện trên trang: []
+     TP. HCM: bộ phân tích xskt gán nhãn ngày «2026-09-21» · 18 giá trị · trùng DB 20/07 18/18 · trùng DB 21/09 0/18
+     Đồng Tháp: bộ phân tích xskt gán nhãn ngày «2026-09-21» · 18 giá trị · trùng DB 20/07 18/18 · trùng DB 21/09 0/18
+     Cà Mau: bộ phân tích xskt gán nhãn ngày «2026-09-21» · 18 giá trị · trùng DB 20/07 18/18 · trùng DB 21/09 0/18
+  MT: ngày dạng dd/mm/yyyy xuất hiện trên trang: []
+     Thừa Thiên Huế: bộ phân tích xskt gán nhãn ngày «2026-09-21» · 18 giá trị · trùng DB 20/07 18/18 · trùng DB 21/09 0/18
+     Phú Yên: bộ phân tích xskt gán nhãn ngày «2026-09-21» · 18 giá trị · trùng DB 20/07 18/18 · trùng DB 21/09 0/18
+  ĐỐI CHỨNG minhngoc: trang 20/07 đưa vào parse_mn_mt_results(target=21/09) ⇒ 0 đài (TỪ CHỐI — có soát ngày)
+
+XSKT_2109_LA_2007=XAC_NHAN · xskt «21/09» trùng DB 20/07 90/90 giá trị · trùng DB 21/09 0/90 · xskt gán nhãn 21/09 không soát ngày · minhngoc soát ngày có

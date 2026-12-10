@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-09 20:44:32",
- "tong_thu_muc": 609,
- "latest_version": "V11334",
+ "_sinh_luc_vn": "2026-12-10 10:27:31",
+ "tong_thu_muc": 610,
+ "latest_version": "V11335",
  "latest": {
-  "version": "V11334",
-  "ngay": "2026-12-09",
-  "chu_de": "FU541 MB 1911 LOP ML AI FINAL K3",
-  "thu_muc": "V11334_FU541_MB_1911_LOP_ML_AI_FINAL_K3_20261209",
+  "version": "V11335",
+  "ngay": "2026-12-10",
+  "chu_de": "SAP NHAP TINH LICH DAI FU292 C28 DOI CHIEU NGUON MB",
+  "thu_muc": "V11335_SAP_NHAP_TINH_LICH_DAI_FU292_C28_DOI_CHIEU_NGUON_MB_20261210",
   "bao_cao": [
-   "V11334_FU541_MB_1911_LOP_ML_AI_FINAL_K3_20261209/REPORT_V11334.md"
+   "V11335_SAP_NHAP_TINH_LICH_DAI_FU292_C28_DOI_CHIEU_NGUON_MB_20261210/REPORT_V11335.md"
   ],
   "ngu_canh": [
-   "V11334_FU541_MB_1911_LOP_ML_AI_FINAL_K3_20261209/CONVERSATION_CONTEXT_V11334_20261209.md"
+   "V11335_SAP_NHAP_TINH_LICH_DAI_FU292_C28_DOI_CHIEU_NGUON_MB_20261210/CONVERSATION_CONTEXT_V11335_20261210.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11335",
+   "ngay": "2026-12-10",
+   "chu_de": "SAP NHAP TINH LICH DAI FU292 C28 DOI CHIEU NGUON MB",
+   "thu_muc": "V11335_SAP_NHAP_TINH_LICH_DAI_FU292_C28_DOI_CHIEU_NGUON_MB_20261210",
+   "bao_cao": [
+    "V11335_SAP_NHAP_TINH_LICH_DAI_FU292_C28_DOI_CHIEU_NGUON_MB_20261210/REPORT_V11335.md"
+   ],
+   "ngu_canh": [
+    "V11335_SAP_NHAP_TINH_LICH_DAI_FU292_C28_DOI_CHIEU_NGUON_MB_20261210/CONVERSATION_CONTEXT_V11335_20261210.md"
+   ]
+  },
   {
    "version": "V11334",
    "ngay": "2026-12-09",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11321_CHI_THI_0812_QD100_RL113_FU462_FU523_DIEU_KIEN_20261208/CONVERSATION_CONTEXT_V11321_20261208.md"
-   ]
-  },
-  {
-   "version": "V11320",
-   "ngay": "2026-12-08",
-   "chu_de": "FU523 V2 PHAN1 ANH 4 NHAN",
-   "thu_muc": "V11320_FU523_V2_PHAN1_ANH_4_NHAN_20261208",
-   "bao_cao": [
-    "V11320_FU523_V2_PHAN1_ANH_4_NHAN_20261208/REPORT_V11320.md"
-   ],
-   "ngu_canh": [
-    "V11320_FU523_V2_PHAN1_ANH_4_NHAN_20261208/CONVERSATION_CONTEXT_V11320_20261208.md"
    ]
   }
  ]

@@ -1,0 +1,175 @@
+SOÁT ĐÀI · THỨ · TÊN ĐÀI · THẺ GIẢI — `lottery_results` 2025-01-01 → hôm nay · đo lúc 2026-12-10 10:18 (giờ VN) · CHỈ ĐỌC DB máy chủ
+số dòng: 4602
+
+(1) LỊCH ĐÀI — tập đài từng ngày so với lịch chuẩn ĐÃ QUY CHUẨN TÊN (_v11180_lich_dai.bang_lich: MN/MT = scheduler.py · MB = MB_WEEKDAY)
+  MN: ngày có dữ liệu 708 · ngày KHÔNG có dòng nào 0 · ngày tập đài LỆCH lịch 0
+  MT: ngày có dữ liệu 708 · ngày KHÔNG có dòng nào 0 · ngày tập đài LỆCH lịch 42
+     2025-01-05 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-01-12 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-01-19 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-01-26 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-02-02 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-02-09 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-02-16 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-02-23 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-03-02 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-03-09 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-03-16 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-03-23 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-03-30 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-04-06 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-04-13 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-04-20 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-04-27 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-05-04 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-05-11 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-05-18 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-05-25 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-06-01 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-06-08 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-06-15 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-06-22 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-06-29 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-07-06 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-07-13 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-07-20 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-07-27 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-08-03 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-08-10 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-08-17 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-08-24 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-08-31 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-09-07 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-09-14 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-09-21 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-09-28 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-10-05 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-10-12 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+     2025-10-19 CN · thiếu ['Thừa Thiên Huế'] · thừa/lạ []
+  MB: ngày có dữ liệu 700 · ngày KHÔNG có dòng nào 8 · ngày tập đài LỆCH lịch 0
+     ngày không có dòng: 2025-01-28, 2025-01-29, 2025-01-30, 2025-01-31, 2026-02-16, 2026-02-17, 2026-02-18, 2026-02-19
+  dòng trùng (ngày, miền, đài): 0
+  tên thô KHÁC tên chuẩn (đã được quy chuẩn khi đọc — bộ đếm theo (miền, tên thô → tên chuẩn)):
+  tên KHÔNG thuộc 41 đài chuẩn: không có
+
+  Tập đài từng (miền, thứ) theo tháng — chỉ in khi tập trong tháng KHÁC lịch chuẩn (mọi ngày của ô đó):
+     MT CN 2025-01: ['Khánh Hòa', 'Kon Tum']×4
+     MT CN 2025-02: ['Khánh Hòa', 'Kon Tum']×4
+     MT CN 2025-03: ['Khánh Hòa', 'Kon Tum']×5
+     MT CN 2025-04: ['Khánh Hòa', 'Kon Tum']×4
+     MT CN 2025-05: ['Khánh Hòa', 'Kon Tum']×4
+     MT CN 2025-06: ['Khánh Hòa', 'Kon Tum']×5
+     MT CN 2025-07: ['Khánh Hòa', 'Kon Tum']×4
+     MT CN 2025-08: ['Khánh Hòa', 'Kon Tum']×5
+     MT CN 2025-09: ['Khánh Hòa', 'Kon Tum']×4
+     MT CN 2025-10: ['Khánh Hòa', 'Kon Tum']×3 · ['Khánh Hòa', 'Kon Tum', 'Thừa Thiên Huế']×1
+  số ô (miền, thứ, tháng) có ngày lệch: 10
+
+  Trước / sau mốc gộp tỉnh 01/07/2025 — số NGÀY mỗi đài xổ theo thứ:
+     MB Bắc Ninh: trước T4×25 · sau T4×75
+     MB Hà Nội: trước T2×26, T5×25 · sau T2×74, T5×74
+     MB Hải Phòng: trước T6×25 · sau T6×75
+     MB Nam Định: trước T7×26 · sau T7×75
+     MB Quảng Ninh: trước T3×24 · sau T3×75
+     MB Thái Bình: trước CN×26 · sau CN×75
+     MN An Giang: trước T5×26 · sau T5×75
+     MN Bình Dương: trước T6×26 · sau T6×75
+     MN Bình Phước: trước T7×26 · sau T7×75
+     MN Bình Thuận: trước T5×26 · sau T5×75
+     MN Bạc Liêu: trước T3×25 · sau T3×76
+     MN Bến Tre: trước T3×25 · sau T3×76
+     MN Cà Mau: trước T2×26 · sau T2×75
+     MN Cần Thơ: trước T4×26 · sau T4×76
+     MN Hậu Giang: trước T7×26 · sau T7×75
+     MN Kiên Giang: trước CN×26 · sau CN×75
+     MN Long An: trước T7×26 · sau T7×75
+     MN Sóc Trăng: trước T4×26 · sau T4×76
+     MN TP. HCM: trước T2×26, T7×26 · sau T2×75, T7×75
+     MN Tiền Giang: trước CN×26 · sau CN×75
+     MN Trà Vinh: trước T6×26 · sau T6×75
+     MN Tây Ninh: trước T5×26 · sau T5×75
+     MN Vĩnh Long: trước T6×26 · sau T6×75
+     MN Vũng Tàu: trước T3×25 · sau T3×76
+     MN Đà Lạt: trước CN×26 · sau CN×75
+     MN Đồng Nai: trước T4×26 · sau T4×76
+     MN Đồng Tháp: trước T2×26 · sau T2×75
+     MT Bình Định: trước T5×26 · sau T5×75
+     MT Gia Lai: trước T6×26 · sau T6×75
+     MT Khánh Hòa: trước T4×26, CN×26 · sau T4×76, CN×75
+     MT Kon Tum: trước CN×26 · sau CN×75
+     MT Ninh Thuận: trước T6×26 · sau T6×75
+     MT Phú Yên: trước T2×26 · sau T2×75
+     MT Quảng Bình: trước T5×26 · sau T5×75
+     MT Quảng Nam: trước T3×25 · sau T3×76
+     MT Quảng Ngãi: trước T7×26 · sau T7×75
+     MT Quảng Trị: trước T5×26 · sau T5×75
+     MT Thừa Thiên Huế: trước T2×26 · sau T2×75, CN×59  ⚠ ĐỔI THỨ
+     MT Đà Nẵng: trước T4×26, T7×26 · sau T4×76, T7×75
+     MT Đắk Lắk: trước T3×25 · sau T3×76
+     MT Đắk Nông: trước T7×26 · sau T7×75
+
+(2) THẺ GIẢI — số giải từng nhóm + số chữ số + chỉ chữ số + đuôi ĐB/G8 đã lưu
+  MN: 2225 dòng · lỗi: KHÔNG CÓ
+  MT: 1677 dòng · lỗi: KHÔNG CÓ
+  MB: 700 dòng · lỗi: RONG 1
+     2026-01-01 Hà Nội id 31 RONG:Giải Đặc Biệt
+
+(3) GIỜ GHI — dòng ghi muộn ≥ 1 ngày sau ngày xổ (dấu hiệu cào bù / ghi lại)
+  MN: 1261 dòng ghi muộn
+     2026-02-04 Sóc Trăng id 11646 ghi 2026-02-09T21:09:24
+     2026-02-05 Tây Ninh id 11647 ghi 2026-02-09T21:09:25
+     2026-02-05 An Giang id 11648 ghi 2026-02-09T21:09:25
+     2026-02-05 Bình Thuận id 11649 ghi 2026-02-09T21:09:25
+     2026-02-06 Vĩnh Long id 11650 ghi 2026-02-09T21:09:26
+     2026-02-06 Bình Dương id 11651 ghi 2026-02-09T21:09:26
+     2026-02-06 Trà Vinh id 11652 ghi 2026-02-09T21:09:26
+     2026-02-07 TP. HCM id 11653 ghi 2026-02-09T21:09:28
+     2026-02-07 Long An id 11654 ghi 2026-02-09T21:09:28
+     2026-02-07 Bình Phước id 11655 ghi 2026-02-09T21:09:28
+     2026-02-07 Hậu Giang id 11656 ghi 2026-02-09T21:09:28
+     2026-02-08 Tiền Giang id 11657 ghi 2026-02-09T21:09:29
+     2026-02-08 Kiên Giang id 11658 ghi 2026-02-09T21:09:29
+     2026-02-08 Đà Lạt id 11659 ghi 2026-02-09T21:09:29
+     2026-02-28 Long An id 14286 ghi 2026-03-01T20:29:32
+  MT: 932 dòng ghi muộn
+     2026-02-03 Đắk Lắk id 11694 ghi 2026-02-09T21:09:51
+     2026-02-03 Quảng Nam id 11695 ghi 2026-02-09T21:09:51
+     2026-02-04 Đà Nẵng id 11696 ghi 2026-02-09T21:09:52
+     2026-02-04 Khánh Hòa id 11697 ghi 2026-02-09T21:09:52
+     2026-02-05 Bình Định id 11698 ghi 2026-02-09T21:09:53
+     2026-02-05 Quảng Trị id 11699 ghi 2026-02-09T21:09:54
+     2026-02-05 Quảng Bình id 11700 ghi 2026-02-09T21:09:54
+     2026-02-06 Gia Lai id 11701 ghi 2026-02-09T21:09:55
+     2026-02-06 Ninh Thuận id 11702 ghi 2026-02-09T21:09:55
+     2026-02-07 Đà Nẵng id 11703 ghi 2026-02-09T21:09:56
+     2026-02-07 Quảng Ngãi id 11704 ghi 2026-02-09T21:09:56
+     2026-02-07 Đắk Nông id 11705 ghi 2026-02-09T21:09:56
+     2026-02-08 Kon Tum id 11706 ghi 2026-02-09T21:09:58
+     2026-02-08 Khánh Hòa id 11707 ghi 2026-02-09T21:09:58
+     2026-02-08 Thừa Thiên Huế id 11708 ghi 2026-02-09T21:09:58
+  MB: 399 dòng ghi muộn
+     2026-01-25 Thái Bình id 11714 ghi 2026-02-09T21:10:06
+     2026-01-26 Hà Nội id 11715 ghi 2026-02-09T21:10:08
+     2026-01-27 Quảng Ninh id 11716 ghi 2026-02-09T21:10:09
+     2026-01-28 Bắc Ninh id 11717 ghi 2026-02-09T21:10:11
+     2026-01-29 Hà Nội id 11718 ghi 2026-02-09T21:10:12
+     2026-01-30 Hải Phòng id 11719 ghi 2026-02-09T21:10:14
+     2026-01-31 Nam Định id 11720 ghi 2026-02-09T21:10:16
+     2026-02-01 Thái Bình id 11721 ghi 2026-02-09T21:10:17
+     2026-02-02 Hà Nội id 11722 ghi 2026-02-09T21:10:19
+     2026-02-03 Quảng Ninh id 11723 ghi 2026-02-09T21:10:20
+     2026-02-04 Bắc Ninh id 11724 ghi 2026-02-09T21:10:22
+     2026-02-05 Hà Nội id 11725 ghi 2026-02-09T21:10:24
+     2026-02-06 Hải Phòng id 11726 ghi 2026-02-09T21:10:25
+     2026-02-07 Nam Định id 11727 ghi 2026-02-09T21:10:27
+     2026-02-08 Thái Bình id 11728 ghi 2026-02-09T21:10:28
+
+(4) CANH GÁC TÊN ĐÀI
+  crontab có dòng _v11006 / ten_dai: 0
+  cột scheduler_logs: ['id', 'log_time', 'log_level', 'message', 'job_name', 'region', 'date_str']
+  cảnh báo «STATION_INCOMPLETE» 120 ngày: 0
+  cảnh báo «PRIZE_CARD_INCOMPLETE» 120 ngày: 0
+  cảnh báo «SCRAPE_FAIL» 120 ngày: 0
+  cảnh báo «STATION_COVERAGE» 120 ngày: [[None, 360]]
+
+SOAT_DAI_THU_GIAI=XONG · 4602 dòng · ngày lệch lịch MN 0 · MT 42 · MB 0 · ngày không dòng MN 0 · MT 0 · MB 8 · lỗi thẻ giải 1 · tên ngoài 41 đài 0 · trùng 0 · cron canh gác 0

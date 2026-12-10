@@ -1,0 +1,40 @@
+GIỜ LƯU KẾT QUẢ (cùng ngày) — 2026-08-01 → 2026-12-09 · từ soat_dai_thu_giai_out.json · ô sai từ doi_chieu_nguon_ket_qua_out.json (6 ô DB_LECH_DA_SO)
+
+MN: 412 dòng lưu cùng ngày · sớm nhất 16:33:36 · trễ nhất 16:48:45
+   theo phút: 16:33×3 16:34×21 16:35×48 16:36×62 16:37×60 16:38×68 16:39×101 16:40×30 16:41×9 16:42×6 16:48×4
+   Ô SAI lưu lúc 16:35:36 · 2026-10-18 Kiên Giang (id 15806) Giải ba: DB ['33429'] · hai nguồn ['33439']
+   Ô SAI lưu lúc 16:39:39 · 2026-10-23 Vĩnh Long (id 15837) Giải tư: DB ['87992'] · hai nguồn ['87962']
+   Ô SAI lưu lúc 16:40:40 · 2026-11-21 Bình Phước (id 16029) Giải ba: DB ['09268'] · hai nguồn ['09269']
+MT: 318 dòng lưu cùng ngày · sớm nhất 17:30:00 · trễ nhất 17:35:36
+   theo phút: 17:30×231 17:31×44 17:32×14 17:33×2 17:34×21 17:35×6
+   Ô SAI lưu lúc 17:30:00 · 2026-09-02 Đà Nẵng (id 15505) Giải tư: DB ['28849'] · hai nguồn ['29949']
+   Ô SAI lưu lúc 17:30:00 · 2026-10-11 Khánh Hòa (id 15762) Giải Đặc Biệt: DB ['718519'] · hai nguồn ['158572']
+   Ô SAI lưu lúc 17:30:01 · 2026-11-19 Bình Định (id 16017) Giải Đặc Biệt: DB ['690583'] · hai nguồn ['690593']
+MB: 131 dòng lưu cùng ngày · sớm nhất 18:30:31 · trễ nhất 18:34:35
+   theo phút: 18:30×13 18:31×57 18:32×42 18:33×16 18:34×3
+
+BẢNG MB TỪNG NGÀY 20/11 → 09/12 (tien_ba_mien_out.json — thước G6, chỉ đọc):
+| ngày | bạch thủ | về? | tiền | lô 2 | về ≥1? | /choi | về ≥1? | tiền /choi |
+|---|---|---|---|---|---|---|---|---|
+| 20/11 | 08 | không | -1,4tr | 08-63 | không | 76-02 | có | +2,2tr |
+| 21/11 | 14 | không | -1,4tr | 14-66 | không | 36-15 | không | -2,7tr |
+| 22/11 | 89 | không | -1,4tr | 89-43 | có | 43-89 | có | +2,2tr |
+| 23/11 | 79 | có | +3,5tr | 79-89 | có | 79 | có | +3,5tr |
+| 24/11 | 22 | không | -1,4tr | 22-29 | không | 30-22 | có | +2,2tr |
+| 25/11 | 12 | không | -1,4tr | 12-49 | không | 12 | không | -1,4tr |
+| 26/11 | 48 | có | +3,5tr | 48-80 | có | 48-60 | có | +2,2tr |
+| 27/11 | 28 | không | -1,4tr | 28-68 | không | 84-95 | có | +2,2tr |
+| 28/11 | 43 | không | -1,4tr | 43-27 | không | 43 | không | -1,4tr |
+| 29/11 | 48 | không | -1,4tr | 48-60 | không | 55-27 | có | +2,2tr |
+| 30/11 | 93 | có | +3,5tr | 93-12 | có | 48-16 | không | -2,7tr |
+| 01/12 | 93 | không | -1,4tr | 93-63 | không | 27-36 | không | -2,7tr |
+| 02/12 | 39 | không | -1,4tr | 39-74 | có | 39-74 | có | +2,2tr |
+| 03/12 | 34 | không | -1,4tr | 34-54 | có | 34-54 | có | +2,2tr |
+| 04/12 | 57 | không | -1,4tr | 57-42 | có | 57-42 | có | +2,2tr |
+| 05/12 | 34 | không | -1,4tr | 34-60 | không | 34-60 | không | -2,7tr |
+| 06/12 | 33 | không | -1,4tr | 33-09 | không | 33-09 | không | -2,7tr |
+| 07/12 | 68 | không | -1,4tr | 68-22 | không | 68-22 | không | -2,7tr |
+| 08/12 | 55 | không | -1,4tr | 55-75 | không | 55-75 | không | -2,7tr |
+| 09/12 | 05 | không | -1,4tr | 05-80 | không | 05-80 | không | -2,7tr |
+
+GIO_LUU_VA_O_SAI=XONG · MT dòng trong cửa sổ 318 · ô sai 6 · chuỗi bạch thủ MB trắng tính tới 2026-12-09: 9 ngày

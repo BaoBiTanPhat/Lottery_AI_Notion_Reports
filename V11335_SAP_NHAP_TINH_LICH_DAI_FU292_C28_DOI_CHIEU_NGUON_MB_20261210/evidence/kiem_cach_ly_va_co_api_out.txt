@@ -1,0 +1,22 @@
+CÁCH LY PROVIDER + CỜ NĂNG LỰC API — đo lúc 2026-12-10 10:27 (giờ VN) · CHỈ ĐỌC máy chủ
+
+(1) tệp cách ly data/provider_quarantine.json (sửa lần cuối 2026-11-25T13:17:19):
+    gpt-5-mini: DETERMINISTIC · từ 2026-09-13T21:29:36 · cập nhật 2026-09-13T21:29:36 · hết hạn ghi trong tệp None · gặp 1 lần · API invocation wrapper error: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API 
+    gpt-5.4: DETERMINISTIC · từ 2026-09-13T21:29:36 · cập nhật 2026-09-13T21:29:36 · hết hạn ghi trong tệp None · gặp 1 lần · [<che>] ERROR: API invocation wrapper error: Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue
+
+(2) cảnh báo OFFICIAL_MODEL_* 120 ngày (system_alerts — created_at là UTC, §55 cộng 7): 2
+    2026-11-29 11:31:33 (UTC) · OFFICIAL_MODEL_MISSING · MB 2026-11-29: 10/11 model official có output hợp lệ trước 17:58 — thiếu glm-5.1
+    2026-12-01 10:30:01 (UTC) · OFFICIAL_MODEL_MISSING · MT 2026-12-01: 10/11 model official có output hợp lệ trước 16:58 — thiếu gpt-oss-120b
+
+(3) phiếu AI chính thức (3 model đội QD-087) từ 2026-12-02: miền-ngày có kết quả xổ 24 · miền-ngày THIẾU ≥1 phiếu AI 0
+
+(4) nhật ký dịch vụ từ 01/09 (dòng đầu giữ được: 2026-12-03T17:15:00+0700 · 25457 dòng · tiến trình hiện tại khởi động Tue 2026-12-08 18:52:14 +07):
+    MO_CACH_LY: 0
+    HET_COOLDOWN: 0
+    TU_CHOI_UY_QUYEN: 0
+    CO_NO_JSON: 0
+    CO_NO_TEMP: 0
+    ATTEMPT4: 0
+    BO_QUA_CACH_LY: 0
+
+KIEM_CACH_LY_VA_CO_API=XONG · cách ly hiện tại 2 model · cảnh báo OFFICIAL_MODEL_* 2 · miền-ngày thiếu phiếu AI 0 · nhật ký: mở cách ly 0 · từ chối uỷ quyền 0 · cờ NO json 0 · cờ NO temp 0 · Attempt 4/4 0
