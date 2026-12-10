@@ -1,0 +1,14 @@
+TRÍCH HỆ SỐ PHASE 6 + KW LƯỢT COMBO 2026-12-10 TỪ NHẬT KÝ DỊCH VỤ (chỉ đọc)
+
+MN: bắt đầu lượt combo 05:16:06 · 125 dòng sau mốc
+   PHASE 6: 05:16:06 dow=3 {'hot_cold': 2.0, 'ml_consensus': 2.0, 'ai_confirm': 2.0, 'cross_region': 2.0}
+   KW     : 05:16:06 Knowledge Weights (W42): PROMPT=14% · AI=57% · RULE=29% [ai_boosted] + optimizer=['convergence', 'trend', 'gan', 'recency']
+MT: bắt đầu lượt combo 16:39:06 · 493 dòng sau mốc
+   PHASE 6: 16:39:06 dow=3 {'ml_consensus': 2.0, 'hot_cold': 2.0, 'ai_confirm': 1.954, 'cross_region': 1.87}
+   KW     : 16:39:06 Knowledge Weights (W1): PROMPT=60% · AI=10% · RULE=30% [normal] + optimizer=['convergence', 'trend', 'gan', 'recency']
+MB: bắt đầu lượt combo 17:31:06 · 133 dòng sau mốc
+   PHASE 6: 17:31:06 dow=3 {'hot_cold': 1.6, 'ml_consensus': 1.583, 'ai_confirm': 1.538, 'cross_region': 1.27}
+   KW     : 17:31:06 Knowledge Weights (W42): PROMPT=35% · AI=35% · RULE=30% [ai_penalized] + optimizer=['convergence', 'trend', 'gan', 'recency']
+
+⇒ thêm 3 lượt vào c3 bổ sung · có hệ số PHASE 6: ['MN', 'MT', 'MB']
+TRICH_LW=DAT

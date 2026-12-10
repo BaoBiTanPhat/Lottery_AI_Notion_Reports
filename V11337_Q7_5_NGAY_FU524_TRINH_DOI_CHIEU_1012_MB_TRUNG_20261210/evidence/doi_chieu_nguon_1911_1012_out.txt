@@ -1,0 +1,27 @@
+ĐỐI CHIẾU KẾT QUẢ XỔ ĐÃ LƯU với TỪNG NGUỒN — 2026-11-19 → 2026-12-10 · đo lúc 2026-12-10 18:40 (giờ VN)
+DB máy chủ (chỉ đọc): 145 dòng · nguồn tải trên máy dev bằng hàm production scraper.py (minhngoc · xskt · xsdp), cách ≥ 1 giây/trang
+
+Độ phủ — số (đài-ngày) theo số nguồn có đài đó:
+  MN: 3 nguồn 0 · 2 nguồn 65 · 1 nguồn 4 · 0 nguồn 0 · ô (đài-ngày-nhóm) đã so 621
+  MT: 3 nguồn 3 · 2 nguồn 48 · 1 nguồn 3 · 0 nguồn 0 · ô (đài-ngày-nhóm) đã so 486
+  MB: 3 nguồn 1 · 2 nguồn 21 · 1 nguồn 0 · 0 nguồn 0 · ô (đài-ngày-nhóm) đã so 176
+Trang không tải được / không có kết quả: xsdp MB 21 · xsdp MN 22 · xsdp MT 21
+
+Ô LỆCH theo loại:
+  MN: DB_LECH_DA_SO 1
+  MT: DB_LECH_DA_SO 1
+  MB: không có ô lệch
+
+[DB_LECH_DA_SO] 2 ô
+  2026-11-19 MT Bình Định (id 16017) Giải Đặc Biệt: DB có mà nguồn không ['690583'] · nguồn có mà DB không ['690593'] · giống DB [] · khác DB ['minhngoc', 'xskt']
+  2026-11-21 MN Bình Phước (id 16029) Giải ba: DB có mà nguồn không ['09268'] · nguồn có mà DB không ['09269'] · giống DB [] · khác DB ['minhngoc', 'xskt']
+
+[DB_LECH_1_NGUON] 0 ô
+
+[DB_LECH_NGUON_CUNG_KHAC_NHAU] 0 ô
+
+[NGUON_LECH_NHAU] 0 ô
+
+PHÉP THỬ (RM-15) — ca đã biết 2026-11-19 MT Bình Định Giải Đặc Biệt: BẮT ĐƯỢC (DB_LECH_DA_SO) ⇒ phép so DÙNG ĐƯỢC
+
+DOI_CHIEU_NGUON_KET_QUA=XONG · 145 dòng · DB_LECH_DA_SO MN 1 · MT 1 · MB 0 · DB_LECH_1_NGUON 0 · NGUON_LECH_NHAU 0 · phép thử ĐẠT
