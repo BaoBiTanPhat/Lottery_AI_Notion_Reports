@@ -1,0 +1,73 @@
+SO CÁCH TÍNH TOTAL (bạch thủ) — đo lúc 2026-12-12 01:21 · CHỈ ĐỌC máy chủ · 2026-08-01 → 2026-12-11 · danh sách cách khai trong đầu tệp TRƯỚC khi chạy
+bước 0 cho R6 · R7 (cộng lại score_breakdown ra đúng bạch thủ FINAL): đạt 380 · trượt 19 (ngày trượt không tính R6 · R7)
+
+[CẢ CỬA SỔ 01/08 → 11/12]
+  MN: R0 61/133 · -18.5tr (ngẫu nhiên -7.5 ± 42.3) z -0.26 | R1 65/133 · -13.6tr (ngẫu nhiên -7.5 ± 42.3) z -0.14 | R2 57/133 · -18.5tr (ngẫu nhiên -7.5 ± 42.3) z -0.26 | R3 57/133 · -38.1tr (ngẫu nhiên -7.5 ± 42.3) z -0.72 | R4 58/128 · -9.9tr (ngẫu nhiên -7.3 ± 41.5) z -0.06 | R5 49/123 · -48.5tr (ngẫu nhiên -6.9 ± 40.6) z -1.02 | R6 57/116 · +27.0tr (ngẫu nhiên -6.5 ± 39.4) z +0.85 | R7 52/116 · -17.1tr (ngẫu nhiên -6.5 ± 39.4) z -0.27
+  MT: R0 46/133 · -26.1tr (ngẫu nhiên -5.8 ± 37.2) z -0.55 | R1 54/133 · +32.7tr (ngẫu nhiên -5.8 ± 37.2) z +1.04 | R2 51/132 · +19.8tr (ngẫu nhiên -5.8 ± 37.1) z +0.69 | R3 45/133 · -31.0tr (ngẫu nhiên -5.8 ± 37.2) z -0.68 | R4 48/127 · -18.4tr (ngẫu nhiên -5.6 ± 36.4) z -0.35 | R5 44/123 · +6.2tr (ngẫu nhiên -5.4 ± 35.7) z +0.32 | R6 49/133 · -11.4tr (ngẫu nhiên -5.8 ± 37.2) z -0.15 | R7 46/133 · -26.1tr (ngẫu nhiên -5.8 ± 37.2) z -0.55
+  MB: R0 38/133 · +21.4tr (ngẫu nhiên -3.6 ± 29.2) z +0.85 | R1 31/133 · -17.9tr (ngẫu nhiên -3.6 ± 29.2) z -0.49 | R2 33/133 · -8.1tr (ngẫu nhiên -3.6 ± 29.2) z -0.15 | R3 27/133 · -37.5tr (ngẫu nhiên -3.6 ± 29.2) z -1.16 | R4 31/129 · -7.5tr (ngẫu nhiên -3.5 ± 28.8) z -0.14 | R5 35/123 · +39.8tr (ngẫu nhiên -3.3 ± 28.1) z +1.53 | R6 32/131 · -5.3tr (ngẫu nhiên -3.5 ± 29.0) z -0.06 | R7 38/131 · +24.1tr (ngẫu nhiên -3.5 ± 29.0) z +0.95
+
+[NỬA ĐẦU 01/08 → 25/09]
+  MN: R0 26/56 · -6.5tr (ngẫu nhiên -3.2 ± 27.4) z -0.12 | R1 25/56 · -21.2tr (ngẫu nhiên -3.2 ± 27.4) z -0.66 | R2 24/56 · -21.2tr (ngẫu nhiên -3.2 ± 27.4) z -0.66 | R3 25/56 · -11.4tr (ngẫu nhiên -3.2 ± 27.4) z -0.30 | R4 18/51 · -27.3tr (ngẫu nhiên -2.9 ± 26.2) z -0.93 | R5 21/46 · -2.2tr (ngẫu nhiên -2.6 ± 24.8) z +0.02 | R6 22/45 · +4.5tr (ngẫu nhiên -2.6 ± 24.6) z +0.29 | R7 20/45 · -10.2tr (ngẫu nhiên -2.6 ± 24.6) z -0.31
+  MT: R0 15/56 · -34.2tr (ngẫu nhiên -2.4 ± 24.1) z -1.32 | R1 19/56 · -14.6tr (ngẫu nhiên -2.4 ± 24.1) z -0.50 | R2 24/55 · +26.4tr (ngẫu nhiên -2.4 ± 23.9) z +1.20 | R3 16/56 · -29.3tr (ngẫu nhiên -2.4 ± 24.1) z -1.11 | R4 18/50 · -21.6tr (ngẫu nhiên -2.2 ± 22.8) z -0.85 | R5 20/46 · +37.3tr (ngẫu nhiên -2.0 ± 21.8) z +1.80 | R6 19/56 · -9.7tr (ngẫu nhiên -2.4 ± 24.1) z -0.30 | R7 15/56 · -34.2tr (ngẫu nhiên -2.4 ± 24.1) z -1.32
+  MB: R0 13/56 · -7.0tr (ngẫu nhiên -1.5 ± 19.0) z -0.29 | R1 8/56 · -36.4tr (ngẫu nhiên -1.5 ± 19.0) z -1.84 | R2 12/56 · -16.8tr (ngẫu nhiên -1.5 ± 19.0) z -0.81 | R3 7/56 · -36.4tr (ngẫu nhiên -1.5 ± 19.0) z -1.84 | R4 14/53 · +6.8tr (ngẫu nhiên -1.4 ± 18.4) z +0.45 | R5 9/46 · -8.2tr (ngẫu nhiên -1.2 ± 17.2) z -0.40 | R6 12/54 · -9.2tr (ngẫu nhiên -1.5 ± 18.6) z -0.42 | R7 13/54 · -4.3tr (ngẫu nhiên -1.5 ± 18.6) z -0.15
+
+[NỬA SAU 26/09 → 11/12]
+  MN: R0 35/77 · -12.0tr (ngẫu nhiên -4.4 ± 32.2) z -0.24 | R1 40/77 · +7.6tr (ngẫu nhiên -4.4 ± 32.2) z +0.37 | R2 33/77 · +2.7tr (ngẫu nhiên -4.4 ± 32.2) z +0.22 | R3 32/77 · -26.7tr (ngẫu nhiên -4.4 ± 32.2) z -0.69 | R4 40/77 · +17.4tr (ngẫu nhiên -4.4 ± 32.2) z +0.68 | R5 28/77 · -46.3tr (ngẫu nhiên -4.4 ± 32.2) z -1.30 | R6 35/71 · +22.5tr (ngẫu nhiên -4.0 ± 30.7) z +0.86 | R7 32/71 · -6.9tr (ngẫu nhiên -4.0 ± 30.7) z -0.10
+  MT: R0 31/77 · +8.1tr (ngẫu nhiên -3.4 ± 28.3) z +0.41 | R1 35/77 · +47.3tr (ngẫu nhiên -3.4 ± 28.3) z +1.79 | R2 27/77 · -6.6tr (ngẫu nhiên -3.4 ± 28.3) z -0.11 | R3 29/77 · -1.7tr (ngẫu nhiên -3.4 ± 28.3) z +0.06 | R4 30/77 · +3.2tr (ngẫu nhiên -3.4 ± 28.3) z +0.23 | R5 24/77 · -31.1tr (ngẫu nhiên -3.4 ± 28.3) z -0.98 | R6 30/77 · -1.7tr (ngẫu nhiên -3.4 ± 28.3) z +0.06 | R7 31/77 · +8.1tr (ngẫu nhiên -3.4 ± 28.3) z +0.41
+  MB: R0 25/77 · +28.4tr (ngẫu nhiên -2.1 ± 22.2) z +1.37 | R1 23/77 · +18.6tr (ngẫu nhiên -2.1 ± 22.2) z +0.93 | R2 21/77 · +8.8tr (ngẫu nhiên -2.1 ± 22.2) z +0.49 | R3 20/77 · -1.1tr (ngẫu nhiên -2.1 ± 22.2) z +0.05 | R4 17/76 · -14.4tr (ngẫu nhiên -2.1 ± 22.1) z -0.56 | R5 26/77 · +48.0tr (ngẫu nhiên -2.1 ± 22.2) z +2.25 | R6 20/77 · +3.9tr (ngẫu nhiên -2.1 ± 22.2) z +0.27 | R7 25/77 · +28.4tr (ngẫu nhiên -2.1 ± 22.2) z +1.37
+
+ĐỌC: 21 phép so (7 cách × 3 miền) trên cả cửa sổ — nếu không cách nào thật sự hơn ngẫu nhiên thì vẫn kỳ vọng ~1 phép |z| > 2 do may (5%). Số |z| > 2 thấy được: 0. Cách nào «thắng» một nửa mà nửa kia không giữ được thì là may.
+   R0 = FINAL đã công bố
+   R1 = 10 phiếu bằng nhau
+   R2 = đa số 3 AI
+   R3 = đa số 4 ML
+   R4 = combo-super
+   R5 = model tốt nhất 30 ngày trước
+   R6 = FINAL bỏ đếm lặp
+   R7 = FINAL sửa nhãn CHOT_1_SO
+
+COMBO-SUPER CHỌN 3 MODEL NÀO (nhật ký dịch vụ, 05 → 11/12):
+      điểm (model, điểm trộn, số lượt 7 ngày): [('meta-learning', 55.8, 7), ('xgboost', 39.7, 7), ('gpt-oss-120b', 37.8, 7), ('lstm', 34.6, 7), ('gemini-2.5-flash', 30.2, 7), ('random-forest', 26.2, 7), ('claude-opus-4-6', 22.0, 7)]
+   2026-12-05 MN: ['meta-learning', 'xgboost', 'gpt-oss-120b']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('random-forest', 62.0, 7), ('lstm', 51.4, 7), ('xgboost', 50.3, 7), ('claude-opus-4-6', 36.9, 7), ('meta-learning', 36.4, 7), ('gpt-oss-120b', 27.8, 6), ('gemini-2.5-flash', 17.3, 7)]
+   2026-12-05 MT: ['random-forest', 'lstm', 'claude-opus-4-6']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('gemini-2.5-flash', 28.0, 7), ('xgboost', 23.5, 7), ('random-forest', 22.4, 7), ('claude-opus-4-6', 20.0, 7), ('gpt-oss-120b', 17.9, 7), ('meta-learning', 17.3, 7), ('lstm', 16.2, 7)]
+   2026-12-05 MB: ['gemini-2.5-flash', 'xgboost', 'random-forest']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('meta-learning', 55.8, 7), ('xgboost', 50.3, 7), ('lstm', 35.7, 7), ('gpt-oss-120b', 28.3, 7), ('random-forest', 26.2, 7), ('gemini-2.5-flash', 20.6, 7), ('claude-opus-4-6', 20.0, 7)]
+   2026-12-06 MN: ['meta-learning', 'xgboost', 'gpt-oss-120b']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('lstm', 52.5, 7), ('random-forest', 52.5, 7), ('xgboost', 51.4, 7), ('claude-opus-4-6', 39.0, 7), ('gpt-oss-120b', 38.9, 6), ('meta-learning', 37.5, 7), ('gemini-2.5-flash', 17.3, 7)]
+   2026-12-06 MT: ['lstm', 'random-forest', 'claude-opus-4-6']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('gemini-2.5-flash', 28.0, 7), ('xgboost', 23.5, 7), ('random-forest', 22.4, 7), ('claude-opus-4-6', 20.0, 7), ('meta-learning', 17.3, 7), ('lstm', 15.1, 7), ('gpt-oss-120b', 8.3, 7)]
+   2026-12-06 MB: ['gemini-2.5-flash', 'xgboost', 'random-forest']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('xgboost', 60.9, 7), ('meta-learning', 55.8, 7), ('lstm', 45.3, 7), ('gpt-oss-120b', 28.3, 7), ('random-forest', 26.2, 7), ('gemini-2.5-flash', 20.6, 7), ('claude-opus-4-6', 10.4, 7)]
+   2026-12-07 MN: ['xgboost', 'meta-learning', 'gpt-oss-120b']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('random-forest', 53.6, 7), ('xgboost', 51.4, 7), ('meta-learning', 47.0, 7), ('lstm', 43.0, 7), ('claude-opus-4-6', 39.0, 7), ('gemini-2.5-flash', 28.0, 7), ('gpt-oss-120b', 26.6, 6)]
+   2026-12-07 MT: ['random-forest', 'xgboost', 'claude-opus-4-6']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('xgboost', 23.5, 7), ('random-forest', 22.4, 7), ('claude-opus-4-6', 20.0, 7), ('gpt-oss-120b', 19.1, 7), ('gemini-2.5-flash', 18.4, 7), ('meta-learning', 16.2, 7), ('lstm', 15.1, 7)]
+   2026-12-07 MB: ['xgboost', 'random-forest', 'claude-opus-4-6']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('meta-learning', 55.8, 7), ('xgboost', 50.3, 7), ('lstm', 44.2, 7), ('random-forest', 25.1, 7), ('gemini-2.5-flash', 20.6, 7), ('gpt-oss-120b', 17.6, 7), ('claude-opus-4-6', 8.3, 7)]
+   2026-12-08 MN: ['meta-learning', 'xgboost', 'gemini-2.5-flash']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('random-forest', 64.3, 7), ('xgboost', 52.5, 7), ('claude-opus-4-6', 39.0, 7), ('gpt-oss-120b', 38.9, 6), ('gemini-2.5-flash', 38.6, 7), ('meta-learning', 37.5, 7), ('lstm', 32.4, 7)]
+   2026-12-08 MT: ['random-forest', 'xgboost', 'claude-opus-4-6']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('claude-opus-4-6', 29.5, 7), ('xgboost', 23.5, 7), ('random-forest', 22.4, 7), ('gpt-oss-120b', 19.1, 7), ('gemini-2.5-flash', 18.4, 7), ('meta-learning', 15.1, 7), ('lstm', 15.1, 7)]
+   2026-12-08 MB: ['claude-opus-4-6', 'xgboost', 'random-forest']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('meta-learning', 55.8, 7), ('xgboost', 51.4, 7), ('lstm', 43.0, 7), ('random-forest', 34.6, 7), ('gpt-oss-120b', 28.3, 7), ('gemini-2.5-flash', 20.6, 7), ('claude-opus-4-6', 17.9, 7)]
+   2026-12-09 MN: ['meta-learning', 'xgboost', 'gpt-oss-120b']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('random-forest', 65.4, 7), ('xgboost', 62.0, 7), ('meta-learning', 48.1, 7), ('gemini-2.5-flash', 38.6, 7), ('gpt-oss-120b', 35.7, 7), ('lstm', 31.3, 7), ('claude-opus-4-6', 29.5, 7)]
+   2026-12-09 MT: ['random-forest', 'xgboost', 'gemini-2.5-flash']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('claude-opus-4-6', 29.5, 7), ('xgboost', 23.5, 7), ('random-forest', 22.4, 7), ('gpt-oss-120b', 19.1, 7), ('gemini-2.5-flash', 18.4, 7), ('meta-learning', 15.1, 7), ('lstm', 5.6, 7)]
+   2026-12-09 MB: ['claude-opus-4-6', 'xgboost', 'random-forest']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('meta-learning', 66.5, 7), ('lstm', 53.6, 7), ('xgboost', 51.4, 7), ('gemini-2.5-flash', 31.3, 7), ('claude-opus-4-6', 27.4, 7), ('gpt-oss-120b', 27.1, 7), ('random-forest', 24.0, 7)]
+   2026-12-10 MN: ['meta-learning', 'lstm', 'gemini-2.5-flash']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('random-forest', 65.4, 7), ('xgboost', 52.5, 7), ('gpt-oss-120b', 45.3, 7), ('lstm', 41.9, 7), ('meta-learning', 38.6, 7), ('gemini-2.5-flash', 38.6, 7), ('claude-opus-4-6', 29.5, 7)]
+   2026-12-10 MT: ['random-forest', 'xgboost', 'gpt-oss-120b']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('random-forest', 33.0, 7), ('xgboost', 23.5, 7), ('claude-opus-4-6', 17.9, 7), ('gpt-oss-120b', 17.9, 7), ('gemini-2.5-flash', 17.3, 7), ('lstm', 15.1, 7), ('meta-learning', 5.6, 7)]
+   2026-12-10 MB: ['random-forest', 'xgboost', 'claude-opus-4-6']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('meta-learning', 65.4, 7), ('lstm', 63.2, 7), ('xgboost', 50.3, 7), ('claude-opus-4-6', 27.4, 7), ('random-forest', 22.9, 7), ('gemini-2.5-flash', 21.8, 7), ('gpt-oss-120b', 16.4, 7)]
+   2026-12-11 MN: ['meta-learning', 'lstm', 'claude-opus-4-6']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('random-forest', 64.3, 7), ('gemini-2.5-flash', 49.2, 7), ('gpt-oss-120b', 44.1, 7), ('xgboost', 43.0, 7), ('lstm', 41.9, 7), ('claude-opus-4-6', 41.1, 7), ('meta-learning', 37.5, 7)]
+   2026-12-11 MT: ['random-forest', 'gemini-2.5-flash', 'gpt-oss-120b']
+      điểm (model, điểm trộn, số lượt 7 ngày): [('claude-opus-4-6', 27.4, 7), ('gemini-2.5-flash', 26.8, 7), ('xgboost', 24.6, 7), ('random-forest', 23.5, 7), ('gpt-oss-120b', 17.9, 7), ('lstm', 15.1, 7), ('meta-learning', 5.6, 7)]
+   2026-12-11 MB: ['claude-opus-4-6', 'gemini-2.5-flash', 'xgboost']
+
+SO_CACH_TOTAL=XONG · MN R0 z -0.26 · MN R1 z -0.14 · MN R2 z -0.26 · MN R3 z -0.72 · MN R4 z -0.06 · MN R5 z -1.02 · MN R6 z +0.85 · MN R7 z -0.27 · MT R0 z -0.55 · MT R1 z +1.04 · MT R2 z +0.69 · MT R3 z -0.68 · MT R4 z -0.35 · MT R5 z +0.32 · MT R6 z -0.15 · MT R7 z -0.55 · MB R0 z +0.85 · MB R1 z -0.49 · MB R2 z -0.15 · MB R3 z -1.16 · MB R4 z -0.14 · MB R5 z +1.53 · MB R6 z -0.06 · MB R7 z +0.95

@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-12 01:01:05 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-12 01:23:59 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -55,7 +55,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11339` — VI SAO FINAL BO SO AI CACH TINH TOTAL 133 NGAY (2026-12-12)
+**Báo cáo mới nhất:** `V11340` — COMBO SUPER NHIP XEP HANG 8 CACH TOTAL 133 NGAY (2026-12-12)
 
 ---
 

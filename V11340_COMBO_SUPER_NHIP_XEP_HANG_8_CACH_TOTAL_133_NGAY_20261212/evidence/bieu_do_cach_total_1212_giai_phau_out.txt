@@ -1,0 +1,25 @@
+GIẢI PHẪU TIỀN — bỏ 1 · 2 ngày lời đậm nhất (bạch thủ, thước G6, 01/08 → 11/12)
+  MN R0 FINAL đang dùng: tổng -18.5tr · bỏ 1 ngày đậm nhất -30.5tr · bỏ 2 ngày -37.6tr
+  MN R1 10 phiếu bằng nhau: tổng -13.6tr · bỏ 1 ngày đậm nhất -20.7tr · bỏ 2 ngày -27.8tr
+  MN R2 đa số 3 AI: tổng -18.5tr · bỏ 1 ngày đậm nhất -30.5tr · bỏ 2 ngày -37.6tr
+  MN R3 đa số 4 ML: tổng -38.1tr · bỏ 1 ngày đậm nhất -54.1tr · bỏ 2 ngày -61.2tr
+  MN R4 combo-super: tổng -9.9tr · bỏ 1 ngày đậm nhất -21.9tr · bỏ 2 ngày -33.9tr
+  MN R5 model tốt nhất 30 ngày: tổng -48.5tr · bỏ 1 ngày đậm nhất -55.6tr · bỏ 2 ngày -62.7tr
+  MN R6 FINAL bỏ đếm lặp: tổng +27.0tr · bỏ 1 ngày đậm nhất +15.0tr · bỏ 2 ngày +3.0tr
+  MN R7 FINAL sửa nhãn: tổng -17.1tr · bỏ 1 ngày đậm nhất -29.1tr · bỏ 2 ngày -36.2tr
+  MT R0 FINAL đang dùng: tổng -26.1tr · bỏ 1 ngày đậm nhất -34.1tr · bỏ 2 ngày -42.1tr
+  MT R1 10 phiếu bằng nhau: tổng +32.7tr · bỏ 1 ngày đậm nhất +20.7tr · bỏ 2 ngày +12.7tr
+  MT R2 đa số 3 AI: tổng +19.8tr · bỏ 1 ngày đậm nhất +6.9tr · bỏ 2 ngày -1.1tr
+  MT R3 đa số 4 ML: tổng -31.0tr · bỏ 1 ngày đậm nhất -43.0tr · bỏ 2 ngày -51.0tr
+  MT R4 combo-super: tổng -18.4tr · bỏ 1 ngày đậm nhất -30.4tr · bỏ 2 ngày -38.4tr
+  MT R5 model tốt nhất 30 ngày: tổng +6.2tr · bỏ 1 ngày đậm nhất -6.7tr · bỏ 2 ngày -19.6tr
+  MT R6 FINAL bỏ đếm lặp: tổng -11.4tr · bỏ 1 ngày đậm nhất -19.4tr · bỏ 2 ngày -27.4tr
+  MT R7 FINAL sửa nhãn: tổng -26.1tr · bỏ 1 ngày đậm nhất -34.1tr · bỏ 2 ngày -42.1tr
+  MB R0 FINAL đang dùng: tổng +21.4tr · bỏ 1 ngày đậm nhất +12.9tr · bỏ 2 ngày +4.5tr
+  MB R1 10 phiếu bằng nhau: tổng -17.9tr · bỏ 1 ngày đậm nhất -26.3tr · bỏ 2 ngày -34.8tr
+  MB R2 đa số 3 AI: tổng -8.1tr · bỏ 1 ngày đậm nhất -16.5tr · bỏ 2 ngày -24.9tr
+  MB R3 đa số 4 ML: tổng -37.5tr · bỏ 1 ngày đậm nhất -45.9tr · bỏ 2 ngày -54.4tr
+  MB R4 combo-super: tổng -7.5tr · bỏ 1 ngày đậm nhất -16.0tr · bỏ 2 ngày -24.4tr
+  MB R5 model tốt nhất 30 ngày: tổng +39.8tr · bỏ 1 ngày đậm nhất +31.3tr · bỏ 2 ngày +22.9tr
+  MB R6 FINAL bỏ đếm lặp: tổng -5.3tr · bỏ 1 ngày đậm nhất -13.8tr · bỏ 2 ngày -22.2tr
+  MB R7 FINAL sửa nhãn: tổng +24.1tr · bỏ 1 ngày đậm nhất +15.6tr · bỏ 2 ngày +7.2tr
