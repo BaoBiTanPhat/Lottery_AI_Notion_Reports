@@ -1,0 +1,17 @@
+# RM-15 — thử chặn RL-117 · RL-118 · RL-119 (cổng `_v11085` như nay)
+  ✓ RL-117 «chặn sai ở gốc»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-117 «chặn giá trị sai ngay ở gốc»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-117 «Chặn ở gốc (539c»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-118 «chấm bằng **tiền thật**»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-118 «không có cách nào hơn may rủi»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-118 «tiền thật 133 ngày»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-118 «Đo 8 cách, không cách nào»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-119 «thay vì ×1,5»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-119 «lời chốt mạnh nhất»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ V11336 công khai chưa chèn ⇒ cổng bắt 3 chỗ (phải ≥ 1)
+  ✓ V11339 công khai chưa chèn ⇒ cổng bắt 1 chỗ (phải ≥ 1)
+  ✓ V11340 công khai chưa chèn ⇒ cổng bắt 4 chỗ (phải ≥ 1)
+  ⚠ V11341 công khai chưa chèn ⇒ cổng bắt 0 chỗ — ĐIỂM MÙ CỔNG (từ khoá rút lại chung nằm trong ±6 dòng):
+      RL-117 «chặn sai ở gốc» dòng 74 — tha bởi «KHÔNG PHẢI» dòng 77, «SAI —» dòng 71
+      RL-119 «thay vì ×1,5» dòng 77 — tha bởi «KHÔNG PHẢI» dòng 77, «SAI —» dòng 71, «ĐÍNH CHÍNH» dòng 81
+THU_CHAN_RL117_119=DAT · 12/12 · điểm mù cổng 1 tệp (V11341) — ghi FU-537, sửa cổng do owner quyết

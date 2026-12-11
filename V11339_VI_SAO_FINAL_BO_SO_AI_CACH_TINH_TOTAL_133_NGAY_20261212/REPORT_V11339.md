@@ -1,5 +1,7 @@
 # V11339 — Rạng sáng 12/12: owner «Sao các model AI dự đoán chuẩn nhiều hit ko lấy, total cách gì?» — đúng với 10–11/12 (11/12 MN cả 3 AI trúng bạch thủ, FINAL chọn 48 của nhóm ML và trượt); FINAL là bỏ phiếu có trọng số (tỉ lệ bạch thủ 30 ngày × strength/10 × nhãn × lane × vị trí) — tính lại khớp điểm đã lưu 0 lệch; phía ML có 6/10 phiếu và trọng số 30 ngày cao hơn ở MN; nhưng cả 133 ngày nghe AI KHÔNG tốt hơn (ngày ≥ 2 AI đồng thuận, MN: số AI trúng 30% · FINAL 38% · nền 43%); nhãn «CHOT_1_SO» của claude bị tính ×1,0 thay vì ×1,5 (12/12/2026)
 
+> ⚠ **ĐÍNH CHÍNH RL-119 — tiêu đề ghi «CHOT_1_SO … bị tính ×1,0 thay vì ×1,5» (V11342, 12/12/2026):** dữ kiện «CHOT_1_SO tính ×1,0, CHOT_HA ×1,5» ĐÚNG; phần «thay vì ×1,5» (ngụ ý đúng ra phải ×1,5) KHÔNG có căn cứ. Trong prompt, «chốt 1 số» dùng cho cả hai nghĩa: bằng chứng mạnh chỉ cho 1 số (`gpt_analyzer.py:595`, nói về confidence) và bậc YẾU strength < 4 (`:397` «TÍN HIỆU YẾU — vẫn phải chốt 1 số», ví dụ strength 3/10 ghi «→ CHỐT 1 SỐ: 12» `:767`); trường `decision` không có danh sách giá trị cho phép. Dữ liệu 01/11 → 11/12: 18 câu CHOT_1_SO của claude có strength 3,4–6,4 (14/18 ở bậc 4–6,9, 4/18 dưới 4, không câu nào ≥ 7); 34/82 câu trả lời của claude dùng nhãn ngoài bộ mã FINAL nhận; tính CHOT_1_SO ×1,5 (R7) không đổi bạch thủ ngày nào. Việc thật là hợp đồng nhãn thiếu danh sách giá trị — đổi thì đổi số ⇒ anh quyết (QD) + quét PRJ-PROMPT-COHERENCE. Chưa quyết định nào của anh dựa trên câu này (FU-531 chờ). Chi tiết: `nhan_claude_strength_1212_out.txt` · `so_cap_cach_total_1212_out.txt` · sổ rút lại (kho riêng) RL-119.
+
 > Phiên: 12/12/2026 00:54 → 01:00 · Agent: Claude Code (Opus 5.5) · Tầng (RM-12): mọi kết luận = **REPORT_PROVEN** (DB máy chủ chỉ đọc · đọc mã `main.py` đang phục vụ). Không sửa mã, không đổi số / chấm / quyền / giao diện, không gọi AI.
 
 ## 1. Tóm tắt
@@ -19,6 +21,8 @@
   - Tỉ lệ bạch thủ trúng 01/08 → 11/12: MN — FINAL **45,9%** · nhóm AI **39,6%** · nhóm ML 44,2% · nền 43,3%; MT — FINAL 34,6% · AI 37,1% · ML 35,5% · nền 35,3%; MB — FINAL 28,6% · AI 25,1% · ML 23,1% · nền 23,8%.
   - Những ngày **≥ 2 AI cùng chọn một bạch thủ** (đúng trường hợp «AI đồng ý mà không lấy»): MN 50 ngày — số AI trúng **30%**, FINAL cùng những ngày đó **38%**, nền 43%; MT 34 ngày — 38% · 38%; MB 43 ngày — 23% · 28%.
   - Mọi nhóm đều nằm trong dải may rủi quanh nền. Ngày nào cũng có model trúng, model trượt; chọn «model vừa trúng» sau khi biết kết quả là nhìn ngược (PRJ-SELECTION-WINDOW). Trọng số 30 ngày cũng chạy theo nhóm «đang hên» — nên tháng này ML nặng ở MN, AI nặng ở MB.
+
+> ⚠ **ĐÍNH CHÍNH RL-120 — câu «Nhưng nghe AI có tốt hơn không? — Không, trên 133 ngày» nói quá (V11342, 12/12/2026):** ba tỉ lệ dưới là tỉ lệ từng nhóm, không ghép cặp theo ngày; ở MT nhóm AI còn cao hơn FINAL (37,1% · 34,6%). So cặp với FINAL trên CÙNG tập ngày, cách «đa số AI»: MN +3 nháy / 106 ngày (z +0,29) · MT +7 / 117 (z +0,79) · MB −4 / 118 (z −0,60) ⇒ CHƯA PHÂN BIỆT ĐƯỢC, không phải «Không». Lý do kỳ vọng không có cách nghe nào trúng hơn về lâu dài là kiểm nguồn xổ 7 năm (QD-085 G1, 90 phép), không phải phép đo 133 ngày. Chi tiết: `so_cap_cach_total_1212_out.txt` · sổ rút lại (kho riêng) RL-120.
 
 ## 2. Owner yêu cầu gì (nguyên văn)
 
@@ -48,6 +52,10 @@
 - Hai chỗ **đáng sửa vì cho đúng, không phải để trúng hơn** — trình anh:
   - **(1) nhãn «CHOT_1_SO» tính như «CHỐT»** (×1,5): prompt bảo model «evidence mạnh chỉ cho 1 số» thì chốt 1 số — mà mã lại tính lời chốt mạnh nhất NHẸ hơn «chốt hạ». Nằm trong Q12 A1 (FU-531).
   - **(2) cân lại số phiếu hai phía** (6 phiếu ML-gộp vs 3 AI): ví dụ tính smart-ml + smart-ensemble như MỘT phiếu, hoặc chia đều hai nhóm. Đây là lựa chọn cân bằng, không phải đòn bẩy trúng; ngày 06/12 anh đã giữ cấu trúc theo QD-087.
+
+> ⚠ **ĐÍNH CHÍNH RL-120 (V11342, 12/12/2026):** «Dữ liệu 133 ngày cho thấy không cách cân nào … trúng hơn được» gán nhầm căn cứ — so cặp 133 ngày chỉ cho «chưa phân biệt được» (đa số AI · đa số ML · 10 phiếu ngang nhau; chỉ MT 10 phiếu ngang nhau z +2,09, không qua ngưỡng Bonferroni); căn cứ cho «không trúng hơn được về lâu dài» là kiểm nguồn 7 năm QD-085 G1. Đề xuất «không đổi gì khi chưa có anh quyết» giữ nguyên. sổ rút lại (kho riêng) RL-120.
+
+> ⚠ **ĐÍNH CHÍNH RL-119 — đề xuất (1) ở trên KHÔNG đứng (V11342, 12/12/2026):** «lời chốt mạnh nhất» sai — «chốt 1 số» trong prompt dùng cho cả bậc tín hiệu YẾU (< 4, ví dụ strength 3/10), còn câu «evidence mạnh chỉ cho 1 số» (`gpt_analyzer.py:595`) nói về confidence, không định nghĩa nhãn CHOT_1_SO. claude dùng CHOT_1_SO ở strength 3,4–6,4; tính nó ×1,5 đổi bạch thủ 0 ngày (R7). Thay đề xuất: anh chọn cách chốt hợp đồng nhãn — (i) liệt kê nhãn cho phép trong prompt · (ii) suy bậc từ strength, bỏ nhãn chữ · (iii) bỏ qua nhãn — cả ba đổi số ⇒ QD. Chi tiết: REPORT_V11342 mục 3 · sổ rút lại (kho riêng) RL-119.
 
 ## 5. Đã làm gì
 

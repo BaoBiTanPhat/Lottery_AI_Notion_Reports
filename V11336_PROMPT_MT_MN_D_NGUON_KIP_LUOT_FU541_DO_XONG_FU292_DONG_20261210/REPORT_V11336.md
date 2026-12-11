@@ -18,6 +18,8 @@
 - **FU-496 (hạn hôm nay):** phép K8 vế (b) treo từ 02/12 nay ĐẠT 3/3 miền; phần giao diện còn lại cần ảnh duyệt ⇒ hạn đề xuất 14/12.
 - **Chuẩn bị sẵn, CHƯA CÀI:** bản vá 539c (soát ngày trang xskt — thử chặn 11/11) và FU-542 vế (i) (cách ly còn hiệu lực — 7/7).
 
+> ⚠ **ĐÍNH CHÍNH RL-117 — câu «chặn giá trị sai ngay ở gốc bằng 539c (+ 539b)» ở mục này nói quá (V11342, 12/12/2026):** bộ cào chạy song song BA nguồn (minhngoc · xskt · xosodaiphat), nguồn trả kết quả trước thì thắng. 539c chỉ soát ngày trang xskt. Nguồn xosodaiphat KHÔNG soát ngày và là nguồn ghi DB đầu tiên ở 5/21 miền-ngày 05 → 11/12 (nhật ký máy chủ, chỉ đọc); minhngoc giữ bảng không đọc được ô ngày (thử: trang bỏ ô ngày ⇒ bản đang chạy trộn 22 đài của 7 ngày dưới nhãn 11/12). 539b đối soát D-1 chỉ cảnh báo SAU khi đã ghi, không chặn. ⇒ 539c + 539b chặn MỘT trong ba đường, chưa phải «ở gốc». Bản 539c v2 (đủ ba nguồn + bỏ nguồn không đọc được ngày) đã dựng, thử 32/32, CHƯA CÀI. Chưa quyết định nào của anh dựa trên câu này (FU-539 · FU-541 chờ anh). Chi tiết: `va_539c2_thu_out.txt` · REPORT_V11342 mục 3 · sổ rút lại (kho riêng) RL-117.
+
 ## 2. Owner yêu cầu gì (nguyên văn)
 
 Không có lời owner mới sau 10/12 ~09:45. Phiên chiều làm tiếp đúng các lời đang mở:
@@ -89,6 +91,8 @@ Không có lời owner mới sau 10/12 ~09:45. Phiên chiều làm tiếp đúng
 - **Bỏ dựng prompt MB 19/11:** xem mục 3(5). Chi phí cao, không đổi quyết định nào.
 - **Chuẩn bị sẵn bản vá 539c và 542 (i) trước khi anh quyết:** để nếu anh duyệt tối nay thì cài được ngay ở khung gần nhất (sau 18:45) với phiếu cài 6 mục. Chỉ chạy trên bản chép tạm, không đụng `web/backend` đang chạy. Anh không duyệt thì bỏ, không ảnh hưởng gì.
 
+> ⚠ **ĐÍNH CHÍNH RL-117 — «Chặn ở gốc (539c soát ngày trang xskt · 539b đối soát D-1)» ở mục này nói quá (V11342, 12/12/2026):** 539c chỉ phủ nguồn xskt; nguồn xosodaiphat (không soát ngày, ghi DB đầu tiên 5/21 miền-ngày 05 → 11/12) và minhngoc (giữ bảng không có ô ngày) vẫn hở; 539b chỉ cảnh báo sau khi ghi. Lý do khuyến nghị (a) của FU-541 vì thế yếu hơn đã viết — (a) vẫn là trạng thái đang chạy, không đổi số. Bản v2 ba nguồn: thử 32/32, chưa cài. Chi tiết: REPORT_V11342 mục 3 · sổ rút lại (kho riêng) RL-117.
+
 ## 5. Đã làm gì
 
 | việc | TRƯỚC | SAU | phiên bản | KIỂM |
@@ -131,6 +135,9 @@ Không có lời owner mới sau 10/12 ~09:45. Phiên chiều làm tiếp đúng
 
 - **FU-541** (`OWNER_DECISION_NEEDED`, hạn 13/12). Anh chọn:
   - **«FU-541 (a) giữ»** — em khuyến nghị; chặn sai ở gốc bằng FU-539c / 539b.
+
+> ⚠ **ĐÍNH CHÍNH RL-117 (V11342, 12/12/2026):** «chặn sai ở gốc bằng FU-539c / 539b» nói quá — 539c chỉ phủ một trong ba nguồn cào, 539b chỉ cảnh báo sau khi ghi. Xem ghi chú RL-117 ở mục 1 · sổ rút lại (kho riêng) RL-117.
+
   - **«FU-541 (b) tắt phép cộng»** — đổi số MB ⇒ QD mới + phiếu cài, cài sau 18:45.
   - **«FU-541 (c) gắn nhãn»** — làm ảnh /du-doan cho anh duyệt trước.
 - **FU-539** (`OWNER_DECISION_NEEDED`, hạn **hôm nay 10/12**): «FU-539a duyệt sửa» · «FU-539b dựng» · «FU-539c duyệt». Bản vá 539c đã sẵn (thử chặn 11/11). Anh duyệt thì em làm phiếu cài 6 mục và cài sau 18:45 (cần khởi động lại dịch vụ một lần — bộ cào nạp trong tiến trình dịch vụ).

@@ -1,0 +1,7 @@
+NỀN BẠCH THỦ — hai cách tính trên cùng dữ liệu 2026-08-01 → 2026-12-11 (lottery_results máy chủ, chỉ đọc)
+
+  MN: 133 ngày · vị trí đuôi n trung bình 56.6 (nhỏ nhất 54, lớn nhất 72) · đuôi khác nhau m trung bình 42.9 · nền 1 − 0,99^n = 43.26% · nền m/100 = 42.94% · chênh -0.32 điểm
+  MT: 133 ngày · vị trí đuôi n trung bình 43.7 (nhỏ nhất 36, lớn nhất 54) · đuôi khác nhau m trung bình 35.3 · nền 1 − 0,99^n = 35.30% · nền m/100 = 35.35% · chênh +0.05 điểm
+  MB: 133 ngày · vị trí đuôi n trung bình 27.0 (nhỏ nhất 27, lớn nhất 27) · đuôi khác nhau m trung bình 23.8 · nền 1 − 0,99^n = 23.77% · nền m/100 = 23.79% · chênh +0.02 điểm
+
+ĐỌC: V11339 / V11340 dùng 1 − 0,99^n (n = số vị trí đuôi, đếm lặp). Hai cách chênh dưới nửa điểm phần trăm ở cả ba miền ⇒ các kết luận «nằm trong dải quanh nền» không đổi khi đổi cách tính. Tỉ lệ trúng của một số cố định so với ĐÚNG nền của MỘT số (RM-18), không so với nền của bộ k số.

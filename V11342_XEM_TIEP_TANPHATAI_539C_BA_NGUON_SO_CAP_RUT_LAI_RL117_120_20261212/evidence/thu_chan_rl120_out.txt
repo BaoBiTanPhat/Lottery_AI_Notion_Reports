@@ -1,0 +1,7 @@
+# RM-15 — thử chặn RL-120 (cổng `_v11085` như nay)
+  ✓ «nghe AI có tốt hơn không? — Không»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «Dữ liệu 133 ngày cho thấy không cách cân nào»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «đo 133 ngày không cách cân nào hơn ngẫu nhiên»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ V11339 công khai đã chèn ⇒ cổng bắt 0 chỗ (phải 0)
+  ✓ V11341 công khai đã chèn ⇒ cổng bắt 0 chỗ (phải 0)
+THU_CHAN_RL120=DAT · 5/5

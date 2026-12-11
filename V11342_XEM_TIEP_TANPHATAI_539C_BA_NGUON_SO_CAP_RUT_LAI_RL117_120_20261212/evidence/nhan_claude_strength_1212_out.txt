@@ -1,0 +1,28 @@
+NHÃN AI × STRENGTH (bậc theo hợp đồng prompt) — câu trả lời chính thức 2026-11-01 → 2026-12-11 · CHỈ ĐỌC máy chủ
+
+  claude-opus-4-6: 82 câu trả lời
+     nhãn CHOT_HA      · strength 4–6,9 (CHỐT HẠ 1-2 SỐ)               · 23
+     nhãn SKIP         · strength 4–6,9 (CHỐT HẠ 1-2 SỐ)               · 19
+     nhãn CHOT_1_SO    · strength 4–6,9 (CHỐT HẠ 1-2 SỐ)               · 14
+     nhãn DE_XUAT      · strength 4–6,9 (CHỐT HẠ 1-2 SỐ)               · 11
+     nhãn CHOT_1_SO    · strength < 4 (TÍN HIỆU YẾU — vẫn chốt 1 số)   · 4
+     nhãn CHOT_HA      · strength ≥ 7 (CHỐT HẠ 1 SỐ)                   · 4
+     nhãn DE_XUAT      · strength < 4 (TÍN HIỆU YẾU — vẫn chốt 1 số)   · 2
+     nhãn DU_DOAN      · strength 4–6,9 (CHỐT HẠ 1-2 SỐ)               · 2
+     nhãn SKIP         · strength < 4 (TÍN HIỆU YẾU — vẫn chốt 1 số)   · 2
+     nhãn DE_XUAT      · strength ≥ 7 (CHỐT HẠ 1 SỐ)                   · 1
+  gemini-2.5-flash: 123 câu trả lời
+     nhãn SKIP         · strength 4–6,9 (CHỐT HẠ 1-2 SỐ)               · 51
+     nhãn CHOT_HA      · strength ≥ 7 (CHỐT HẠ 1 SỐ)                   · 45
+     nhãn CHOT_HA      · strength 4–6,9 (CHỐT HẠ 1-2 SỐ)               · 21
+     nhãn SKIP         · strength < 4 (TÍN HIỆU YẾU — vẫn chốt 1 số)   · 6
+  gpt-oss-120b: 123 câu trả lời
+     nhãn CHOT_HA      · strength 4–6,9 (CHỐT HẠ 1-2 SỐ)               · 53
+     nhãn SKIP         · strength 4–6,9 (CHỐT HẠ 1-2 SỐ)               · 37
+     nhãn SKIP         · strength < 4 (TÍN HIỆU YẾU — vẫn chốt 1 số)   · 15
+     nhãn CHOT_HA      · strength ≥ 7 (CHỐT HẠ 1 SỐ)                   · 11
+     nhãn SKIP         · strength ≥ 7 (CHỐT HẠ 1 SỐ)                   · 5
+     nhãn UNKNOWN      · strength 4–6,9 (CHỐT HẠ 1-2 SỐ)               · 2
+
+claude «CHOT_1_SO»: 18 câu trả lời · strength < 4 (bậc TÍN HIỆU YẾU của hợp đồng): 4 · các strength: [3.4, 3.5, 3.8, 3.9, 4.1, 4.1, 4.1, 4.1, 4.1, 4.2, 4.2, 4.2, 4.4, 6.0, 6.0, 6.0, 6.1, 6.4]
+ĐỌC: nếu «CHOT_1_SO» luôn đi với strength < 4 thì nó là bậc TÍN HIỆU YẾU của hợp đồng (ví dụ 3 viết «CHỐT 1 SỐ»), KHÔNG phải «CHỐT HẠ» ⇒ tính ×1,5 như CHỐT HẠ là trái hợp đồng; ×1,0 hiện nay là cách xử lý nhãn lạ (không có trong bảng nhãn FINAL), không phải phép ánh xạ có chủ ý.

@@ -1,0 +1,20 @@
+ĐIỂM MÙ CỔNG RÚT LẠI — V11341 công khai bản 1a2150e (trước khi chèn ghi chú) · sổ 120 mục · cửa sổ ±6 dòng
+
+chỗ chứa dấu hiệu RL-117/119/120: 3
+  dòng 74 RL-117 «chặn sai ở gốc»
+     phương án a: tha bởi «SAI —», «KHÔNG PHẢI»
+     phương án d: tha bởi «SAI —»
+     phương án e: tha bởi «SAI —»
+  dòng 77 RL-119 «thay vì ×1,5»
+     phương án a: tha bởi «ĐÍNH CHÍNH», «SAI —», «KHÔNG PHẢI»
+     phương án d: tha bởi «ĐÍNH CHÍNH», «SAI —»
+     phương án e: tha bởi «SAI —»
+  dòng 78 RL-120 «đo 133 ngày không cách cân nào hơn ngẫu nhiên»
+     phương án a: tha bởi «ĐÍNH CHÍNH», «KHÔNG PHẢI»
+     phương án d: tha bởi «ĐÍNH CHÍNH»
+     phương án e: BẮT
+TỔNG phương án a: bắt 0/3 — 
+TỔNG phương án d: bắt 0/3 — 
+TỔNG phương án e: bắt 1/3 — RL-120 dòng 78
+dòng chứa «sai —» (chữ thường) trong cửa sổ: [(71, '1')] — câu 1 «6 ô DB sai — sửa tại chỗ», không liên quan tới câu 4 · 7
+ĐỌC: phương án a (cổng thật) và d bắt 0; phương án e bắt đúng 1 (câu 8). Câu 4 · 7 vẫn bị tha bởi «sai —» chữ thường ở hàng câu 1 — e chỉ đòi chữ HOA cho «KHÔNG PHẢI» · «ĐÍNH CHÍNH», chưa cho «SAI —». Sửa cổng / chọn phương án là việc owner quyết (FU-537).

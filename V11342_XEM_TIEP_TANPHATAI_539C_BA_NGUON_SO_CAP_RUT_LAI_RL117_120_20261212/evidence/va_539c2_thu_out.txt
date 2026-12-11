@@ -1,0 +1,54 @@
+FU-539c BẢN 2 — THỬ CHẶN trên bản chép tạm `scraper.py` (sha dd6b3c448b420d32) + 7 chỗ sửa · CHƯA CÀI · không gọi mạng, không ghi DB
+
+A. xskt — các ca của bản 1 (trang thật) + ca TRANG MẤT NGÀY bản 1 bỏ ngỏ
+  A1 ĐẠT · trang xskt «21/09» MN (nội dung 20/07) · bản cũ 3 đài (Cà Mau, TP. HCM, Đồng Tháp) · bản 2 0 đài · mong bản 2 BO · bản cũ phải nhận nhầm
+  A2 ĐẠT · trang xskt «21/09» MT (nội dung 20/07) · bản cũ 2 đài (Phú Yên, Thừa Thiên Huế) · bản 2 0 đài · mong bản 2 BO · bản cũ phải nhận nhầm
+  A3 ĐẠT · trang xskt «21/09» MB (tiêu đề đúng 21/09) · bản cũ 1 đài (Hà Nội) · bản 2 1 đài (Hà Nội) · mong bản 2 GIU_NHU_CU
+  A4 ĐẠT · trang xskt 09/12 MN (đúng ngày) · bản cũ 3 đài (Cần Thơ, Sóc Trăng, Đồng Nai) · bản 2 3 đài (Cần Thơ, Sóc Trăng, Đồng Nai) · mong bản 2 GIU_NHU_CU
+  A5 ĐẠT · trang xskt 09/12 MT (đúng ngày) · bản cũ 2 đài (Khánh Hòa, Đà Nẵng) · bản 2 2 đài (Khánh Hòa, Đà Nẵng) · mong bản 2 GIU_NHU_CU
+  A6 ĐẠT · trang xskt 09/12 MB (đúng ngày) · bản cũ 1 đài (Bắc Ninh) · bản 2 1 đài (Bắc Ninh) · mong bản 2 GIU_NHU_CU
+  A7 ĐẠT · trang xskt «8/12» MB chứa bảng «XSMB ngày 01/09» (ca thật thứ hai — V11338) · bản cũ 1 đài (Quảng Ninh) · bản 2 0 đài · mong bản 2 BO · bản cũ phải nhận nhầm
+  A8 ĐẠT · trang 21/09 MN, ngày đích 20/07 (đúng nội dung) ⇒ nhận · bản cũ 3 đài (Cà Mau, TP. HCM, Đồng Tháp) · bản 2 3 đài (Cà Mau, TP. HCM, Đồng Tháp) · mong bản 2 GIU_NHU_CU
+  A9 ĐẠT · giả lập: ô tiêu đề MN 09/12 MẤT NGÀY («Thứ 4<br>09/12» → «Thứ 4<br>») · bản cũ 3 đài (Cần Thơ, Sóc Trăng, Đồng Nai) · bản 2 0 đài · mong bản 2 BO · bản cũ phải nhận nhầm
+  A10 ĐẠT · giả lập: trang MB 09/12 MẤT tiêu đề «XSMB ngày 09/12» · bản cũ 1 đài (Bắc Ninh) · bản 2 0 đài · mong bản 2 BO · bản cũ phải nhận nhầm
+
+B. minhngoc — trang thật 11/12 (7 bảng bọc 05 → 11/12 trên cùng trang) + ca mất ô ngày
+  B1 ĐẠT · trang minhngoc 11/12 MN (đúng ngày) · bản cũ 3 đài (Bình Dương, Trà Vinh, Vĩnh Long) · bản 2 3 đài (Bình Dương, Trà Vinh, Vĩnh Long) · mong bản 2 GIU_NHU_CU
+  B2 ĐẠT · trang minhngoc 11/12 MT (đúng ngày) · bản cũ 2 đài (Gia Lai, Ninh Thuận) · bản 2 2 đài (Gia Lai, Ninh Thuận) · mong bản 2 GIU_NHU_CU
+  B3 ĐẠT · trang minhngoc 11/12 MB (đúng ngày) · bản cũ 1 đài (Hải Phòng) · bản 2 1 đài (Hải Phòng) · mong bản 2 GIU_NHU_CU
+  B4 ĐẠT · giả lập: trang minhngoc 11/12 MN MẤT chữ ngày ở 7 ô «ngay» ⇒ bản cũ trộn 7 ngày · bản cũ 22 đài (An Giang, Bình Dương, Bình Phước, Bình Thuận, Bạc Liêu, Bến Tre, Cà Mau, Cần Thơ, Hậu Giang, Kiên Giang, Long An, Sóc Trăng, TP. HCM, TP. HCM, Tiền Giang, Trà Vinh, Tây Ninh, Vĩnh Long, Vũng Tàu, Đà Lạt, Đồng Nai, Đồng Tháp) · bản 2 0 đài · mong bản 2 BO · bản cũ phải nhận nhầm
+  B5 ĐẠT · giả lập: trang minhngoc 11/12 MB MẤT chữ ngày ⇒ bản cũ lấy bảng bọc đầu tiên · bản cũ 1 đài (Hải Phòng) · bản 2 0 đài · mong bản 2 BO · bản cũ phải nhận nhầm
+     (B4 bản cũ nhận 22 đài từ 7 ngày khác nhau dưới nhãn 11/12 — ĐB đầu: ['401162', '748795', '057896', '312703', '890378', '063979'])
+  B6 ĐẠT · trang minhngoc 11/12 MT, ngày đích 12/12 (trang chưa có ngày đó) ⇒ bỏ ở cả hai bản · bản cũ 0 đài · bản 2 0 đài · mong bản 2 BO
+
+C. xosodaiphat — trang lưu trữ thật (đọc ngày ở tiêu đề) + trang giả lập cấu trúc cùng ngày (span id)
+  C0MN ĐẠT · tiêu đề thật trước bảng MN: 'XSMN » XSMN Thứ 6 » XSMN 11/12/2026' ⇒ đích 11/12 khớp · đích 10/12 lệch: [True, True]
+  C0MT ĐẠT · tiêu đề thật trước bảng MT: 'XSMT » XSMT Thứ 6 » XSMT 11/12/2026' ⇒ đích 11/12 khớp · đích 10/12 lệch: [True, True]
+  C0MB ĐẠT · tiêu đề thật trước bảng MB: 'XSMB » XSMB Thứ 6 » XSMB 11/12/2026' ⇒ đích 11/12 khớp · đích 10/12 lệch: [True, True]
+  C1MN ĐẠT · giả lập xsdp MN tiêu đề «XSMN » … » XSMN 11/12/2026», đích 11/12 · bản cũ 3 đài (Bình Dương, Trà Vinh, Vĩnh Long) · bản 2 3 đài (Bình Dương, Trà Vinh, Vĩnh Long) · mong bản 2 GIU_NHU_CU
+  C2MN ĐẠT · giả lập xsdp MN tiêu đề NGÀY KHÁC 10/12/2026, đích 11/12 · bản cũ 3 đài (Bình Dương, Trà Vinh, Vĩnh Long) · bản 2 0 đài · mong bản 2 BO · bản cũ phải nhận nhầm
+  C3MN ĐẠT · giả lập xsdp MN KHÔNG có tiêu đề, đích 11/12 · bản cũ 3 đài (Bình Dương, Trà Vinh, Vĩnh Long) · bản 2 0 đài · mong bản 2 BO · bản cũ phải nhận nhầm
+  C1MT ĐẠT · giả lập xsdp MT tiêu đề «XSMT » … » XSMT 11/12/2026», đích 11/12 · bản cũ 2 đài (Gia Lai, Ninh Thuận) · bản 2 2 đài (Gia Lai, Ninh Thuận) · mong bản 2 GIU_NHU_CU
+  C2MT ĐẠT · giả lập xsdp MT tiêu đề NGÀY KHÁC 10/12/2026, đích 11/12 · bản cũ 2 đài (Gia Lai, Ninh Thuận) · bản 2 0 đài · mong bản 2 BO · bản cũ phải nhận nhầm
+  C3MT ĐẠT · giả lập xsdp MT KHÔNG có tiêu đề, đích 11/12 · bản cũ 2 đài (Gia Lai, Ninh Thuận) · bản 2 0 đài · mong bản 2 BO · bản cũ phải nhận nhầm
+  C1MB ĐẠT · giả lập xsdp MB tiêu đề «XSMB » … » XSMB 11/12/2026», đích 11/12 · bản cũ 1 đài (Hải Phòng) · bản 2 1 đài (Hải Phòng) · mong bản 2 GIU_NHU_CU
+  C2MB ĐẠT · giả lập xsdp MB tiêu đề NGÀY KHÁC 10/12/2026, đích 11/12 · bản cũ 1 đài (Hải Phòng) · bản 2 0 đài · mong bản 2 BO · bản cũ phải nhận nhầm
+  C3MB ĐẠT · giả lập xsdp MB KHÔNG có tiêu đề, đích 11/12 · bản cũ 1 đài (Hải Phòng) · bản 2 0 đài · mong bản 2 BO · bản cũ phải nhận nhầm
+
+D. hàm `_ngay_trang` — ca biên
+  D1 ĐẠT · 12 ca (khớp · qua năm · không ngày ⇒ None · khác năm · không số 0 đầu · gạch ngang · ISO · mã vé MB không bị đọc thành ngày)
+
+E. `scrape_region` đầu-cuối (song song 3 nguồn, nguồn trả về TRƯỚC thắng) — thay hàm TẢI TRANG bằng trang đã lưu, có độ trễ cố định
+  E1 ĐẠT · MB 11/12: minhngoc đúng ngày (chậm 0,6 giây) · xskt trả trang bảng ngày khác (nhanh 0,05 giây) · xsdp tiêu đề ngày khác (0,3 giây)
+       bản cũ ⇒ [('Quảng Ninh', '05521')]
+       bản 2  ⇒ [('Hải Phòng', '15871')]
+  E2 ĐẠT · MB 11/12: minhngoc MẤT ô ngày · xskt MẤT tiêu đề · xsdp KHÔNG tiêu đề ⇒ không nguồn nào xác minh được
+       bản cũ ⇒ [('Bắc Ninh', '42177')]
+       bản 2  ⇒ KHÔNG LẤY SỐ · lỗi: 'Không thể tải dữ liệu MB ngày 11/12/2026 (cả 3 nguồn đều thất bại)' · ghi sổ cào hỏng 1 lần
+  E3 ĐẠT · MN 11/12: minhngoc đúng ngày (chậm) · xskt trang «21/09» bảng 20/07 (nhanh) · xsdp không tiêu đề
+       bản cũ ⇒ [('Cà Mau', '536266'), ('TP. HCM', '008556'), ('Đồng Tháp', '957501')]
+       bản 2  ⇒ [('Bình Dương', '748795'), ('Trà Vinh', '057896'), ('Vĩnh Long', '401162')]
+
+F. không nguồn nào xác minh được ⇒ hệ làm gì (đọc mã, không chạy job): `scheduler.py:1507-1553` gọi lại `scrape_region` tối đa 30 lượt (30 giây × 5 rồi 60 giây ≈ 27,5 phút); hết lượt ⇒ nhật ký `[NO_RESULT_AFTER_RETRY]` + `_record_draw_availability(notes='no_result_after_retry')`, KHÔNG ghi `lottery_results`, dự đoán vẫn còn, chưa dò. Đường cào lại tay (`main.py:6963` · `scheduler.py:1280`) cũng qua `scrape_region` ⇒ cùng cổng ngày.
+
+THU_539C2=DAT · 32/32 ca · scraper.py sha dd6b3c448b420d32

@@ -1,0 +1,15 @@
+# RM-15 — thử chặn RL-117 · RL-118 · RL-119 (cổng `_v11085` như nay)
+  ✓ RL-117 «chặn sai ở gốc»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-117 «chặn giá trị sai ngay ở gốc»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-117 «Chặn ở gốc (539c»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-118 «chấm bằng **tiền thật**»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-118 «không có cách nào hơn may rủi»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-118 «tiền thật 133 ngày»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-118 «Đo 8 cách, không cách nào»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-119 «thay vì ×1,5»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-119 «lời chốt mạnh nhất»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ V11336 công khai đã chèn ⇒ cổng bắt 0 chỗ (phải 0)
+  ✓ V11339 công khai đã chèn ⇒ cổng bắt 0 chỗ (phải 0)
+  ✓ V11340 công khai đã chèn ⇒ cổng bắt 0 chỗ (phải 0)
+  ✓ V11341 công khai đã chèn ⇒ cổng bắt 0 chỗ (phải 0)
+THU_CHAN_RL117_119=DAT · 13/13
