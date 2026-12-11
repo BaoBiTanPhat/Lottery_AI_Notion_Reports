@@ -1,0 +1,7 @@
+THỬ CHẶN gộp ket_qua.json (fu525/dump_khop_bam.py) — thư mục tạm, không gọi máy chủ
+  G1 ĐẠT
+  G2 ĐẠT
+  G3 ĐẠT
+  G4 ĐẠT
+  G5 ĐẠT
+THU_GOP_KET_QUA=DAT · 5/5

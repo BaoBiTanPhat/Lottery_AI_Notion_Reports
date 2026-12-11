@@ -1,0 +1,36 @@
+(bản công khai của soat_gon_sach_1212_out.txt — dòng lịch chạy ngoài dự án thay bằng mô tả)
+SOÁT ĐỘ GỌN SẠCH — đo lúc 2026-12-12 01:36 · CHỈ ĐỌC
+
+MÁY CHỦ · ổ đĩa: dùng 20G/39G (52%) · DB chính 1125.8 MB
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+   ảnh chụp DB cũ trong data/: 2 tệp · 331M	total (FU-462 — dời hay giữ chờ anh)
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+   lịch chạy: 19 dòng
+      16 0 * * * · (tác vụ gia hạn chứng chỉ HTTPS của máy chủ — đã đọc nội dung + nhật ký «Successful», hợp lệ)
+      30 6 * * * · _v10646_retrain_guard.py
+      5 * * * * · _v10647_system_health.py
+      45 14 * * * · _v10660_no_lookahead_harness.py
+      10 8 * * 1 · _v10800_timetable_selfcheck.py
+      43 15 * * * · _v10834_lock_freeze.py
+      56 16 * * * · _v10834_lock_freeze.py
+      56 17 * * * · _v10834_lock_freeze.py
+      45 20 * * * · _v10861_runtime_contract_audit.py
+      2 18 * * * · _v10891_deadline_guard.py
+      5 18 * * * · _v10900_consistency_guard.py
+      10-59 5 * * * · _v10979_early_block.py
+      0-30 6 * * * · _v10979_early_block.py
+      30-59 16 * * * · _v10979_early_block.py
+      25-59 17 * * * · _v10979_early_block.py
+      0 19 * * * · _v10945_edge_gate.py
+      30 20 1 * * · _v11212_tong_ket.py
+      40 20 1 1 * · _v11212_kiem_nguon_xo.py
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+   dịch vụ hỏng: 0 · dòng lỗi nhật ký dịch vụ 24 giờ: 1 · Traceback 24 giờ: 0
+   bộ tự kiểm ngày 2026-12-11: OK 28
+   tệp .py trong web/backend máy chủ: 571
+
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+   tệp đã sửa chưa commit: ['artifacts/v11056/d2_mn.json', 'docs/SO_TUONG_TAC_OWNER.md', 'docs/_BRIEFING_DAU_PHIEN.txt']
+   tệp .py trong web/backend: 2066 · trong đó script một-lần dạng `_v1xxxx_*`: 1721
+
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*

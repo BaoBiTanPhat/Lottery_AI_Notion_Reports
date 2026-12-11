@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-12 01:23:59 (giờ VN) · **615 thư mục báo cáo**
+**Sinh lúc:** 2026-12-12 01:43:40 (giờ VN) · **616 thư mục báo cáo**
 
-**Mới nhất: `V11340`** — COMBO SUPER NHIP XEP HANG 8 CACH TOTAL 133 NGAY · 2026-12-12
+**Mới nhất: `V11341`** — TONG HOP VIEC TU LAM GON SACH 21 CAU CHO ANH CHOT · 2026-12-12
 
-- [REPORT_V11340.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11340_COMBO_SUPER_NHIP_XEP_HANG_8_CACH_TOTAL_133_NGAY_20261212/REPORT_V11340.md)
-- [CONVERSATION_CONTEXT_V11340_20261212.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11340_COMBO_SUPER_NHIP_XEP_HANG_8_CACH_TOTAL_133_NGAY_20261212/CONVERSATION_CONTEXT_V11340_20261212.md)
+- [REPORT_V11341.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11341_TONG_HOP_VIEC_TU_LAM_GON_SACH_21_CAU_CHO_ANH_CHOT_20261212/REPORT_V11341.md)
+- [CONVERSATION_CONTEXT_V11341_20261212.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11341_TONG_HOP_VIEC_TU_LAM_GON_SACH_21_CAU_CHO_ANH_CHOT_20261212/CONVERSATION_CONTEXT_V11341_20261212.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11341` | 2026-12-12 | TONG HOP VIEC TU LAM GON SACH 21 CAU CHO ANH CHOT | [REPORT_V11341.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11341_TONG_HOP_VIEC_TU_LAM_GON_SACH_21_CAU_CHO_ANH_CHOT_20261212/REPORT_V11341.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11341_TONG_HOP_VIEC_TU_LAM_GON_SACH_21_CAU_CHO_ANH_CHOT_20261212/CONVERSATION_CONTEXT_V11341_20261212.md) | ✓ |
 | `V11340` | 2026-12-12 | COMBO SUPER NHIP XEP HANG 8 CACH TOTAL 133 NGAY | [REPORT_V11340.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11340_COMBO_SUPER_NHIP_XEP_HANG_8_CACH_TOTAL_133_NGAY_20261212/REPORT_V11340.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11340_COMBO_SUPER_NHIP_XEP_HANG_8_CACH_TOTAL_133_NGAY_20261212/CONVERSATION_CONTEXT_V11340_20261212.md) | ✓ |
 | `V11339` | 2026-12-12 | VI SAO FINAL BO SO AI CACH TINH TOTAL 133 NGAY | [REPORT_V11339.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11339_VI_SAO_FINAL_BO_SO_AI_CACH_TINH_TOTAL_133_NGAY_20261212/REPORT_V11339.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11339_VI_SAO_FINAL_BO_SO_AI_CACH_TINH_TOTAL_133_NGAY_20261212/CONVERSATION_CONTEXT_V11339_20261212.md) | ✓ |
 | `V11338` | 2026-12-12 | MN MT TRUOT 1011 KHONG THAY DOI XSKT 0812 LA 0109 | [REPORT_V11338.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11338_MN_MT_TRUOT_1011_KHONG_THAY_DOI_XSKT_0812_LA_0109_20261212/REPORT_V11338.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11338_MN_MT_TRUOT_1011_KHONG_THAY_DOI_XSKT_0812_LA_0109_20261212/CONVERSATION_CONTEXT_V11338_20261212.md) | ✓ |
