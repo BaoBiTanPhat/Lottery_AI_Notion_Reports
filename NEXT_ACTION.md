@@ -2,17 +2,17 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-12 00:30:52 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-12 01:01:05 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
 | `FU-539` | `SC1012-1` | Kết quả xổ DB lệch — CA THẬT THỨ HAI cho 539c: trang xskt «8/12/2026»  | **12/12** | `OWNER_DECISION_NEEDED` |
+| `FU-531` | `QD1312-6` | Q12 — thêm bằng chứng cho A1: nhãn «CHOT_1_SO» của claude (18/33 câu t | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-524` | `QD1312-4` | Q7 ĐỦ 5 NGÀY 06–10/12 (15/15 miền-ngày qua bước 0): tắt PHASE 6 đổi 0/ | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-541` | `DO1312-2` | Audit đường MB — ĐO XONG: prompt AI MT có MN(D), MB có MT(D) (dump khớ | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-542` | `SC1312-8` | Hai lỗi tiềm ẩn phía AI — vế (i) bản vá ĐÃ CHUẨN BỊ (roster chỉ tính c | **13/12** | `OWNER_DECISION_NEEDED` |
-| `FU-531` | `QD1312-6` | Q12 — phép C27 CHẠY THẬT 18:05 09/12 ĐẠT (27 phép); C2a | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-494` | `DD1312-3` | (6) MB học / dự đoán lệch đặc trưng — 3 ML học MT tới D-1; LSTM cộng 0 | **13/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-540` | `QD1312-7` | Xiên 2 ngày ghi đè bạch thủ MN: theo hạng 1 + 2 (như nay) hay chứa bạc | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-538` | `KS1312-3` | Lịch sử /choi — ẢNH ĐỀ XUẤT hai tình huống (thiếu đài | **13/12** | `AWAITING_OWNER_OK` |
@@ -55,7 +55,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11338` — MN MT TRUOT 1011 KHONG THAY DOI XSKT 0812 LA 0109 (2026-12-12)
+**Báo cáo mới nhất:** `V11339` — VI SAO FINAL BO SO AI CACH TINH TOTAL 133 NGAY (2026-12-12)
 
 ---
 

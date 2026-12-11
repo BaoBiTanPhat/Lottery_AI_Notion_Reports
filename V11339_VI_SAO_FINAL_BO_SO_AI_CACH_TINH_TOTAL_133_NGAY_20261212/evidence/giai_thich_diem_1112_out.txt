@@ -1,0 +1,36 @@
+ĐIỂM FINAL TỪNG PHIẾU — đúng số đã lưu (final_bundles.source_predictions_json.score_breakdown) · CHỈ ĐỌC máy chủ
+
+2026-12-11 MN · 4 số đầu: [['48', 0.3], ['10', 0.232], ['78', 0.1478], ['25', 0.1258]]
+  số 48:
+     random-forest     top2 · trọng số BT30 0.0810 × strength/10 0.53 × nhãn 1.5 × lane 1.0 × vị trí 0.8 = 0.0515 (lưu 0.0515)
+     xgboost           top1 · trọng số BT30 0.0740 × strength/10 0.59 × nhãn 1.5 × lane 1.0 × vị trí 1.0 = 0.0655 (lưu 0.0655)
+     smart-ml          top1 · trọng số BT30 0.1010 × strength/10 0.72 × nhãn 1.5 × lane 1.0 × vị trí 1.0 = 0.1091 (lưu 0.1091)
+     smart-ensemble    top2 · trọng số BT30 0.1080 × strength/10 0.57 × nhãn 1.5 × lane 1.0 × vị trí 0.8 = 0.0739 (lưu 0.0739)
+     ⇒ cộng 0.3000
+  số 78:
+     combo-super       top1 · trọng số BT30 0.1080 × strength/10 0.42 × nhãn 0.7 × lane 1.0 × vị trí 1.0 = 0.0318 (lưu 0.0318)
+     gemini-2.5-flash  top1 · trọng số BT30 0.0740 × strength/10 0.87 × nhãn 1.5 × lane 1.0 × vị trí 1.0 = 0.0966 (lưu 0.0966)
+     claude-opus-4-6   top1 · trọng số BT30 0.0500 × strength/10 0.39 × nhãn 1.0 × lane 1.0 × vị trí 1.0 = 0.0195 (lưu 0.0195)
+     ⇒ cộng 0.1479
+  PP1 (giảm hội tụ): {"enabled": true, "factor": 0.85, "voters_threshold": 3, "events": []}
+  PP5 (thưởng đa dạng họ model): {"enabled": false, "factor": 1.15, "min_families": 2, "events": []}
+
+2026-12-10 MT · 4 số đầu: [['87', 0.5272], ['19', 0.1747], ['10', 0.0855], ['04', 0.0822]]
+  số 87:
+     combo-super       top1 · trọng số BT30 0.0830 × strength/10 0.52 × nhãn 0.7 × lane 0.95 × vị trí 1.0 = 0.0287 (lưu 0.0287)
+     gpt-oss-120b      top1 · trọng số BT30 0.0970 × strength/10 0.23 × nhãn 0.7 × lane 0.95 × vị trí 1.0 = 0.0148 (lưu 0.0148)
+     gemini-2.5-flash  top2 · trọng số BT30 0.0620 × strength/10 0.70 × nhãn 1.5 × lane 0.95 × vị trí 0.87 = 0.0538 (lưu 0.0538)
+     random-forest     top1 · trọng số BT30 0.1110 × strength/10 0.59 × nhãn 1.5 × lane 1.0 × vị trí 1.0 = 0.0982 (lưu 0.0982)
+     xgboost           top1 · trọng số BT30 0.0900 × strength/10 0.70 × nhãn 1.5 × lane 1.0 × vị trí 1.0 = 0.0945 (lưu 0.0945)
+     meta-learning     top1 · trọng số BT30 0.0620 × strength/10 0.70 × nhãn 1.5 × lane 1.0 × vị trí 1.0 = 0.0651 (lưu 0.0651)
+     smart-ml          top1 · trọng số BT30 0.0970 × strength/10 0.77 × nhãn 1.5 × lane 1.0 × vị trí 1.0 = 0.1120 (lưu 0.1120)
+     smart-ensemble    top1 · trọng số BT30 0.0690 × strength/10 0.58 × nhãn 1.5 × lane 1.0 × vị trí 1.0 = 0.0600 (lưu 0.0600)
+     ⇒ cộng 0.5271
+  số 78:
+     gemini-2.5-flash  top1 · trọng số BT30 0.0620 × strength/10 0.70 × nhãn 1.5 × lane 0.95 × vị trí 1.0 = 0.0618 (lưu 0.0618)
+     claude-opus-4-6   top1 · trọng số BT30 0.0610 × strength/10 0.35 × nhãn 1.0 × lane 0.95 × vị trí 1.0 = 0.0203 (lưu 0.0203)
+     ⇒ cộng 0.0821
+  PP1 (giảm hội tụ): {"enabled": true, "factor": 1.0, "voters_threshold": 3, "events": []}
+  PP5 (thưởng đa dạng họ model): {"enabled": false, "factor": 1.15, "min_families": 2, "events": []}
+
+GIAI_THICH_DIEM=XONG · phiếu tính lại lệch số đã lưu: 0
