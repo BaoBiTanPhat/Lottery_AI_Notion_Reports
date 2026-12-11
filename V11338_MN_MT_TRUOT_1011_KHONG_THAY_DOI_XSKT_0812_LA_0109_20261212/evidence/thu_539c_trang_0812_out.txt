@@ -1,0 +1,4 @@
+FU-539c — ca thật thứ hai: trang xskt «8/12/2026» MB (tiêu đề bảng «XSMB ngày 01/09»)
+  bản cũ: 1 đài · ĐB 05521 (= kết quả MB 01/09 trong DB) ⇒ nếu xskt trả lời trước, ngày 08/12 sẽ lưu nhầm kết quả 01/09
+  bản vá 539c (bản chép tạm, chưa cài): 0 đài ⇒ BỎ nguồn xskt lượt này
+THU_539C_TRANG_0812=DAT

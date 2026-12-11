@@ -1,0 +1,18 @@
+FU-525 · DUMP PROMPT TỪ HÀM ĐANG PHỤC VỤ ⇒ SO BĂM VỚI TRACE — ngày 2026-12-11 · miền MN,MT,MB
+dịch vụ: PID 3141846 · LLM_CONTEXT_ONLY_V2_LANE (biến của tiến trình) = all
+trace production (lượt chính thức, không shadow): 9 dòng
+   2026-12-11 05:15:03 MN gemini-2.5-flash   băm ce055670b175a24f… · 14869 ký tự · CONTEXT_ONLY_V2 · PB-22.0 · dấu ô nhiễm 0
+   2026-12-11 05:15:14 MN gpt-oss-120b       băm ce055670b175a24f… · 14869 ký tự · CONTEXT_ONLY_V2 · PB-22.0 · dấu ô nhiễm 0
+   2026-12-11 05:15:38 MN claude-opus-4-6    băm ce055670b175a24f… · 14869 ký tự · CONTEXT_ONLY_V2 · PB-22.0 · dấu ô nhiễm 0
+   2026-12-11 16:41:05 MT gemini-2.5-flash   băm d73d39b5879c723e… · 15181 ký tự · CONTEXT_ONLY_V2 · PB-22.0 · dấu ô nhiễm 0
+   2026-12-11 16:41:20 MT gpt-oss-120b       băm d73d39b5879c723e… · 15181 ký tự · CONTEXT_ONLY_V2 · PB-22.0 · dấu ô nhiễm 0
+   2026-12-11 16:42:01 MT claude-opus-4-6    băm d73d39b5879c723e… · 15181 ký tự · CONTEXT_ONLY_V2 · PB-22.0 · dấu ô nhiễm 0
+   2026-12-11 17:31:12 MB gemini-2.5-flash   băm 359c0f032940ff64… · 15360 ký tự · CONTEXT_ONLY_V2 · PB-22.0 · dấu ô nhiễm 0
+   2026-12-11 17:31:34 MB gpt-oss-120b       băm 359c0f032940ff64… · 15360 ký tự · CONTEXT_ONLY_V2 · PB-22.0 · dấu ô nhiễm 0
+   2026-12-11 17:32:21 MB claude-opus-4-6    băm 359c0f032940ff64… · 15360 ký tự · CONTEXT_ONLY_V2 · PB-22.0 · dấu ô nhiễm 0
+gpt_analyzer.py bản sao (= đang phục vụ) 86abf4e39358e95b · bản trong kho 86abf4e39358e95b · KHỚP
+nạp .env: FU519_NAP_ENV MB_PROMPT_DOCTRINE_ENABLE=1 · kết nối mạng bị chặn: 0 · tổng lần chụp: 9
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+
+⇒ 9/9 bản dump khớp băm trace — PAYLOAD THẬT
+DUMP_KHOP_BAM=DAT

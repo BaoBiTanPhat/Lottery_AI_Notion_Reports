@@ -1,0 +1,35 @@
+ĐỐI CHIẾU KẾT QUẢ XỔ ĐÃ LƯU với TỪNG NGUỒN — 2026-11-19 → 2026-12-11 · đo lúc 2026-12-12 00:28 (giờ VN)
+DB máy chủ (chỉ đọc): 151 dòng · nguồn tải trên máy dev bằng hàm production scraper.py (minhngoc · xskt · xsdp), cách ≥ 1 giây/trang
+
+Độ phủ — số (đài-ngày) theo số nguồn có đài đó:
+  MN: 3 nguồn 0 · 2 nguồn 65 · 1 nguồn 7 · 0 nguồn 0 · ô (đài-ngày-nhóm) đã so 648
+  MT: 3 nguồn 0 · 2 nguồn 53 · 1 nguồn 3 · 0 nguồn 0 · ô (đài-ngày-nhóm) đã so 504
+  MB: 3 nguồn 0 · 2 nguồn 23 · 1 nguồn 0 · 0 nguồn 0 · ô (đài-ngày-nhóm) đã so 184
+Trang không tải được / không có kết quả: xsdp MB 23 · xsdp MN 23 · xsdp MT 23 · xskt MN 1
+
+Ô LỆCH theo loại:
+  MN: DB_LECH_DA_SO 1
+  MT: DB_LECH_DA_SO 1
+  MB: NGUON_LECH_NHAU 8
+
+[DB_LECH_DA_SO] 2 ô
+  2026-11-19 MT Bình Định (id 16017) Giải Đặc Biệt: DB có mà nguồn không ['690583'] · nguồn có mà DB không ['690593'] · giống DB [] · khác DB ['minhngoc', 'xskt']
+  2026-11-21 MN Bình Phước (id 16029) Giải ba: DB có mà nguồn không ['09268'] · nguồn có mà DB không ['09269'] · giống DB [] · khác DB ['minhngoc', 'xskt']
+
+[DB_LECH_1_NGUON] 0 ô
+
+[DB_LECH_NGUON_CUNG_KHAC_NHAU] 0 ô
+
+[NGUON_LECH_NHAU] 8 ô
+  2026-12-08 MB Quảng Ninh (id 16145) Giải ba: DB có mà nguồn không ['11543', '31307', '69731', '82269', '85018', '99695'] · nguồn có mà DB không ['08302', '24697', '47610', '65670', '76719', '85931'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-12-08 MB Quảng Ninh (id 16145) Giải bảy: DB có mà nguồn không ['18', '26', '32', '73'] · nguồn có mà DB không ['51', '63', '68', '93'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-12-08 MB Quảng Ninh (id 16145) Giải nhì: DB có mà nguồn không ['04969', '25935'] · nguồn có mà DB không ['11984', '25698'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-12-08 MB Quảng Ninh (id 16145) Giải nhất: DB có mà nguồn không ['54608'] · nguồn có mà DB không ['69764'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-12-08 MB Quảng Ninh (id 16145) Giải năm: DB có mà nguồn không ['1066', '1156', '1553', '6998', '9535', '9719'] · nguồn có mà DB không ['2052', '5873', '6112', '6796', '8662', '9705'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-12-08 MB Quảng Ninh (id 16145) Giải sáu: DB có mà nguồn không ['026', '704', '911'] · nguồn có mà DB không ['177', '239', '874'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-12-08 MB Quảng Ninh (id 16145) Giải tư: DB có mà nguồn không ['0627', '1746', '3633', '9904'] · nguồn có mà DB không ['3768', '3944', '8080', '9017'] · giống DB ['minhngoc'] · khác DB ['xskt']
+  2026-12-08 MB Quảng Ninh (id 16145) Giải Đặc Biệt: DB có mà nguồn không ['72985'] · nguồn có mà DB không ['05521'] · giống DB ['minhngoc'] · khác DB ['xskt']
+
+PHÉP THỬ (RM-15) — ca đã biết 2026-11-19 MT Bình Định Giải Đặc Biệt: BẮT ĐƯỢC (DB_LECH_DA_SO) ⇒ phép so DÙNG ĐƯỢC
+
+DOI_CHIEU_NGUON_KET_QUA=XONG · 151 dòng · DB_LECH_DA_SO MN 1 · MT 1 · MB 0 · DB_LECH_1_NGUON 0 · NGUON_LECH_NHAU 8 · phép thử ĐẠT

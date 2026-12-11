@@ -1,0 +1,128 @@
+TIỀN BA MIỀN so với dải CHỌN NGẪU NHIÊN — 2026-08-01 → 2026-12-11 · đo lúc 2026-12-12 00:26 (giờ VN) · CHỈ ĐỌC DB máy chủ
+thước G6 (`_v11212_tong_ket.py`, sha khớp máy chủ): 50 điểm/số/đài · MN/MT 18.000đ · MB 27.000đ · nháy trả 98.000đ/điểm · kỳ vọng ngẫu nhiên −2,0% vòng quay
+PRJ-SELECTION-WINDOW: mọi lượt cược tính SAU lúc chọn số (bundle trước hạn §55, số khoá /choi trước giờ xổ) — đo ngoài cửa sổ chọn; không chấm model; không tuyên bố bạch thủ hay cách chọn nào hơn.
+số khoá /choi bị loại vì khoá sau giờ xổ (cả kho): {'MN': 1, 'MT': 5, 'MB': 9}
+
+[7 ngày gần nhất] 05/12 → 11/12
+  bạch thủ /du-doan:
+    MN 7 ngày · thật +9,6tr · ngẫu nhiên kỳ vọng -0,4tr ±9,7tr · z +1,03 · ngày có trúng 5 (ngẫu nhiên ~3,0)
+    MT 7 ngày · thật +4,3tr · ngẫu nhiên kỳ vọng -0,3tr ±8,5tr · z +0,54 · ngày có trúng 4 (ngẫu nhiên ~2,5)
+    MB 7 ngày · thật -4,5tr · ngẫu nhiên kỳ vọng -0,2tr ±6,7tr · z -0,65 · ngày có trúng 1 (ngẫu nhiên ~1,7)
+  lô 2 số /du-doan:
+    MN 7 ngày · thật +4,5tr · ngẫu nhiên kỳ vọng -0,8tr ±13,7tr · z +0,39 · ngày có trúng 5 (ngẫu nhiên ~4,8)
+    MT 7 ngày · thật +8,6tr · ngẫu nhiên kỳ vọng -0,6tr ±12,0tr · z +0,77 · ngày có trúng 6 (ngẫu nhiên ~4,1)
+    MB 7 ngày · thật -9,1tr · ngẫu nhiên kỳ vọng -0,4tr ±9,4tr · z -0,92 · ngày có trúng 2 (ngẫu nhiên ~2,9)
+  số khoá /choi:
+    MN 6 ngày · thật +8,3tr · ngẫu nhiên kỳ vọng -0,3tr ±8,8tr · z +0,98 · ngày có trúng 4 (ngẫu nhiên ~2,5)
+    MT 7 ngày · thật +8,6tr · ngẫu nhiên kỳ vọng -0,6tr ±12,0tr · z +0,77 · ngày có trúng 6 (ngẫu nhiên ~4,1)
+    MB 7 ngày · thật -9,1tr · ngẫu nhiên kỳ vọng -0,4tr ±9,4tr · z -0,92 · ngày có trúng 2 (ngẫu nhiên ~2,9)
+
+[từ khi nạp tiền 25/11] 25/11 → 11/12
+  bạch thủ /du-doan:
+    MN 17 ngày · thật -3,6tr · ngẫu nhiên kỳ vọng -1,0tr ±15,1tr · z -0,18 · ngày có trúng 7 (ngẫu nhiên ~7,3)
+    MT 17 ngày · thật +17,0tr · ngẫu nhiên kỳ vọng -0,7tr ±13,2tr · z +1,34 · ngày có trúng 10 (ngẫu nhiên ~6,0)
+    MB 17 ngày · thật -8,2tr · ngẫu nhiên kỳ vọng -0,5tr ±10,4tr · z -0,75 · ngày có trúng 3 (ngẫu nhiên ~4,0)
+  lô 2 số /du-doan:
+    MN 17 ngày · thật -17,0tr · ngẫu nhiên kỳ vọng -1,9tr ±21,2tr · z -0,71 · ngày có trúng 10 (ngẫu nhiên ~11,5)
+    MT 17 ngày · thật +14,4tr · ngẫu nhiên kỳ vọng -1,5tr ±18,6tr · z +0,85 · ngày có trúng 12 (ngẫu nhiên ~9,8)
+    MB 17 ngày · thật -11,6tr · ngẫu nhiên kỳ vọng -0,9tr ±14,7tr · z -0,73 · ngày có trúng 7 (ngẫu nhiên ~7,1)
+  số khoá /choi:
+    MN 15 ngày · thật -1,3tr · ngẫu nhiên kỳ vọng -0,8tr ±13,9tr · z -0,04 · ngày có trúng 6 (ngẫu nhiên ~6,3)
+    MT 17 ngày · thật +24,2tr · ngẫu nhiên kỳ vọng -1,5tr ±18,6tr · z +1,38 · ngày có trúng 13 (ngẫu nhiên ~9,8)
+    MB 17 ngày · thật -4,0tr · ngẫu nhiên kỳ vọng -0,9tr ±14,3tr · z -0,22 · ngày có trúng 8 (ngẫu nhiên ~6,8)
+
+[tháng 11] 01/11 → 30/11
+  bạch thủ /du-doan:
+    MN 30 ngày · thật -16,0tr · ngẫu nhiên kỳ vọng -1,7tr ±20,1tr · z -0,71 · ngày có trúng 11 (ngẫu nhiên ~12,9)
+    MT 30 ngày · thật +2,9tr · ngẫu nhiên kỳ vọng -1,3tr ±17,7tr · z +0,24 · ngày có trúng 12 (ngẫu nhiên ~10,6)
+    MB 30 ngày · thật -1,3tr · ngẫu nhiên kỳ vọng -0,8tr ±13,9tr · z -0,04 · ngày có trúng 7 (ngẫu nhiên ~7,1)
+  lô 2 số /du-doan:
+    MN 30 ngày · thật -2,6tr · ngẫu nhiên kỳ vọng -3,4tr ±28,2tr · z +0,03 · ngày có trúng 23 (ngẫu nhiên ~20,3)
+    MT 30 ngày · thật -13,8tr · ngẫu nhiên kỳ vọng -2,6tr ±24,9tr · z -0,45 · ngày có trúng 17 (ngẫu nhiên ~17,4)
+    MB 30 ngày · thật -22,2tr · ngẫu nhiên kỳ vọng -1,6tr ±19,5tr · z -1,05 · ngày có trúng 9 (ngẫu nhiên ~12,6)
+  số khoá /choi:
+    MN 26 ngày · thật -11,4tr · ngẫu nhiên kỳ vọng -1,4tr ±18,3tr · z -0,55 · ngày có trúng 9 (ngẫu nhiên ~10,9)
+    MT 30 ngày · thật -6,2tr · ngẫu nhiên kỳ vọng -2,6tr ±24,6tr · z -0,15 · ngày có trúng 16 (ngẫu nhiên ~17,2)
+    MB 30 ngày · thật -11,4tr · ngẫu nhiên kỳ vọng -1,4tr ±18,2tr · z -0,55 · ngày có trúng 11 (ngẫu nhiên ~11,2)
+
+[tháng 10] 01/10 → 31/10
+  bạch thủ /du-doan:
+    MN 31 ngày · thật +0,0tr · ngẫu nhiên kỳ vọng -1,8tr ±20,5tr · z +0,09 · ngày có trúng 16 (ngẫu nhiên ~13,5)
+    MT 31 ngày · thật +5,1tr · ngẫu nhiên kỳ vọng -1,4tr ±18,0tr · z +0,36 · ngày có trúng 12 (ngẫu nhiên ~11,0)
+    MB 31 ngày · thật +31,6tr · ngẫu nhiên kỳ vọng -0,8tr ±14,1tr · z +2,30 · ngày có trúng 15 (ngẫu nhiên ~7,4)
+  lô 2 số /du-doan:
+    MN 31 ngày · thật +29,4tr · ngẫu nhiên kỳ vọng -3,5tr ±28,8tr · z +1,14 · ngày có trúng 24 (ngẫu nhiên ~21,1)
+    MT 31 ngày · thật +15,1tr · ngẫu nhiên kỳ vọng -2,7tr ±25,4tr · z +0,70 · ngày có trúng 21 (ngẫu nhiên ~18,1)
+    MB 31 ngày · thật +19,2tr · ngẫu nhiên kỳ vọng -1,7tr ±19,8tr · z +1,05 · ngày có trúng 19 (ngẫu nhiên ~13,0)
+  số khoá /choi:
+    MN 26 ngày · thật -1,6tr · ngẫu nhiên kỳ vọng -1,4tr ±18,3tr · z -0,01 · ngày có trúng 12 (ngẫu nhiên ~10,9)
+    MT 31 ngày · thật +44,4tr · ngẫu nhiên kỳ vọng -2,1tr ±22,0tr · z +2,11 · ngày có trúng 17 (ngẫu nhiên ~14,5)
+    MB 29 ngày · thật +25,9tr · ngẫu nhiên kỳ vọng -1,5tr ±19,0tr · z +1,44 · ngày có trúng 18 (ngẫu nhiên ~12,0)
+
+[tháng 9] 01/09 → 30/09
+  bạch thủ /du-doan:
+    MN 30 ngày · thật +13,4tr · ngẫu nhiên kỳ vọng -1,7tr ±20,1tr · z +0,75 · ngày có trúng 15 (ngẫu nhiên ~12,9)
+    MT 30 ngày · thật -40,3tr · ngẫu nhiên kỳ vọng -1,3tr ±17,6tr · z -2,22 · ngày có trúng 5 (ngẫu nhiên ~10,5)
+    MB 30 ngày · thật +8,5tr · ngẫu nhiên kỳ vọng -0,8tr ±13,9tr · z +0,67 · ngày có trúng 8 (ngẫu nhiên ~7,1)
+  lô 2 số /du-doan:
+    MN 30 ngày · thật +21,9tr · ngẫu nhiên kỳ vọng -3,4tr ±28,2tr · z +0,90 · ngày có trúng 22 (ngẫu nhiên ~20,3)
+    MT 30 ngày · thật -16,9tr · ngẫu nhiên kỳ vọng -2,6tr ±24,7tr · z -0,58 · ngày có trúng 16 (ngẫu nhiên ~17,3)
+    MB 30 ngày · thật +21,9tr · ngẫu nhiên kỳ vọng -1,6tr ±19,5tr · z +1,20 · ngày có trúng 15 (ngẫu nhiên ~12,6)
+  số khoá /choi:
+    MN 26 ngày · thật +13,1tr · ngẫu nhiên kỳ vọng -1,4tr ±18,3tr · z +0,79 · ngày có trúng 12 (ngẫu nhiên ~10,9)
+    MT 26 ngày · thật +10,9tr · ngẫu nhiên kỳ vọng -2,2tr ±22,9tr · z +0,57 · ngày có trúng 18 (ngẫu nhiên ~14,8)
+    MB 29 ngày · thật -11,4tr · ngẫu nhiên kỳ vọng -1,4tr ±18,2tr · z -0,55 · ngày có trúng 10 (ngẫu nhiên ~11,1)
+
+[tháng 8] 01/08 → 31/08
+  bạch thủ /du-doan:
+    MN 31 ngày · thật -24,5tr · ngẫu nhiên kỳ vọng -1,8tr ±20,5tr · z -1,11 · ngày có trúng 13 (ngẫu nhiên ~13,5)
+    MT 31 ngày · thật +0,2tr · ngẫu nhiên kỳ vọng -1,4tr ±18,0tr · z +0,09 · ngày có trúng 11 (ngẫu nhiên ~11,0)
+    MB 31 ngày · thật -7,5tr · ngẫu nhiên kỳ vọng -0,8tr ±14,1tr · z -0,48 · ngày có trúng 7 (ngẫu nhiên ~7,4)
+  lô 2 số /du-doan:
+    MN 31 ngày · thật -58,8tr · ngẫu nhiên kỳ vọng -3,5tr ±28,8tr · z -1,92 · ngày có trúng 22 (ngẫu nhiên ~21,1)
+    MT 31 ngày · thật -9,4tr · ngẫu nhiên kỳ vọng -2,7tr ±25,4tr · z -0,26 · ngày có trúng 17 (ngẫu nhiên ~18,1)
+    MB 31 ngày · thật -24,9tr · ngẫu nhiên kỳ vọng -1,7tr ±19,8tr · z -1,17 · ngày có trúng 10 (ngẫu nhiên ~13,0)
+  số khoá /choi:
+    MN 26 ngày · thật -16,3tr · ngẫu nhiên kỳ vọng -1,4tr ±18,3tr · z -0,82 · ngày có trúng 11 (ngẫu nhiên ~10,9)
+    MT 22 ngày · thật -13,8tr · ngẫu nhiên kỳ vọng -1,7tr ±20,3tr · z -0,59 · ngày có trúng 11 (ngẫu nhiên ~11,7)
+    MB 22 ngày · thật -25,1tr · ngẫu nhiên kỳ vọng -1,2tr ±16,7tr · z -1,43 · ngày có trúng 6 (ngẫu nhiên ~9,2)
+
+[cả 01/08 → 11/12] 01/08 → 11/12
+  bạch thủ /du-doan:
+    MN 133 ngày · thật -18,5tr · ngẫu nhiên kỳ vọng -7,5tr ±42,3tr · z -0,26 · ngày có trúng 61 (ngẫu nhiên ~57,5)
+    MT 133 ngày · thật -26,1tr · ngẫu nhiên kỳ vọng -5,8tr ±37,2tr · z -0,55 · ngày có trúng 46 (ngẫu nhiên ~46,9)
+    MB 133 ngày · thật +21,4tr · ngẫu nhiên kỳ vọng -3,6tr ±29,2tr · z +0,85 · ngày có trúng 38 (ngẫu nhiên ~31,6)
+  lô 2 số /du-doan:
+    MN 133 ngày · thật -7,6tr · ngẫu nhiên kỳ vọng -15,0tr ±59,5tr · z +0,13 · ngày có trúng 99 (ngẫu nhiên ~90,3)
+    MT 133 ngày · thật -13,0tr · ngẫu nhiên kỳ vọng -11,6tr ±52,3tr · z -0,03 · ngày có trúng 79 (ngẫu nhiên ~77,1)
+    MB 133 ngày · thật -11,2tr · ngẫu nhiên kỳ vọng -7,2tr ±41,1tr · z -0,10 · ngày có trúng 58 (ngẫu nhiên ~55,9)
+  số khoá /choi:
+    MN 114 ngày · thật -8,9tr · ngẫu nhiên kỳ vọng -6,2tr ±38,3tr · z -0,07 · ngày có trúng 49 (ngẫu nhiên ~47,7)
+    MT 120 ngày · thật +47,3tr · ngẫu nhiên kỳ vọng -9,5tr ±47,4tr · z +1,20 · ngày có trúng 70 (ngẫu nhiên ~64,4)
+    MB 121 ngày · thật -27,1tr · ngẫu nhiên kỳ vọng -6,1tr ±38,0tr · z -0,55 · ngày có trúng 50 (ngẫu nhiên ~48,1)
+
+[CẤU TRÚC] cùng −2% kỳ vọng nhưng MB ít giải hơn ⇒ ngày TRẮNG nhiều hơn, chuỗi trắng dài hơn (bạch thủ, chọn ngẫu nhiên):
+    MN: số giải mỗi ngày [54, 72] · P(bạch thủ về ≥1 nháy) trung bình 43,3% ⇒ ngày trắng 57% · P(7 ngày liền trắng) 1,9% · P(≥4/7 ngày trắng) 64%
+    MT: số giải mỗi ngày [36, 54] · P(bạch thủ về ≥1 nháy) trung bình 35,3% ⇒ ngày trắng 65% · P(7 ngày liền trắng) 4,7% · P(≥4/7 ngày trắng) 80%
+    MB: số giải mỗi ngày [27] · P(bạch thủ về ≥1 nháy) trung bình 23,8% ⇒ ngày trắng 76% · P(7 ngày liền trắng) 15,0% · P(≥4/7 ngày trắng) 94%
+    MN: chuỗi bạch thủ trắng tính tới 11/12: 2 ngày · P(chuỗi ≥ 2 ngày ngay lúc này | ngẫu nhiên) 32,3%
+    MT: chuỗi bạch thủ trắng tính tới 11/12: 2 ngày · P(chuỗi ≥ 2 ngày ngay lúc này | ngẫu nhiên) 41,8%
+    MB: chuỗi bạch thủ trắng tính tới 11/12: 1 ngày · P(chuỗi ≥ 1 ngày ngay lúc này | ngẫu nhiên) 76,2%
+
+[SO CHỌN LỌC] owner chỉ ra miền TỆ NHẤT sau khi thấy số ⇒ hỏi đúng là «trong 3 miền, có miền nào tệ cỡ này» (RM-18 · PRJ-SELECTION-WINDOW):
+    7 ngày gần nhất · bạch thủ /du-doan: tệ nhất MB z -0,65 ⇒ P(riêng MB tệ cỡ này) 26% · P(có ít nhất 1/3 miền tệ cỡ này) 59%
+    7 ngày gần nhất · lô 2 số /du-doan: tệ nhất MB z -0,92 ⇒ P(riêng MB tệ cỡ này) 18% · P(có ít nhất 1/3 miền tệ cỡ này) 44%
+    7 ngày gần nhất · số khoá /choi: tệ nhất MB z -0,92 ⇒ P(riêng MB tệ cỡ này) 18% · P(có ít nhất 1/3 miền tệ cỡ này) 44%
+    từ khi nạp tiền 25/11 · bạch thủ /du-doan: tệ nhất MB z -0,75 ⇒ P(riêng MB tệ cỡ này) 23% · P(có ít nhất 1/3 miền tệ cỡ này) 54%
+    từ khi nạp tiền 25/11 · lô 2 số /du-doan: tệ nhất MB z -0,73 ⇒ P(riêng MB tệ cỡ này) 23% · P(có ít nhất 1/3 miền tệ cỡ này) 55%
+    từ khi nạp tiền 25/11 · số khoá /choi: tệ nhất MB z -0,22 ⇒ P(riêng MB tệ cỡ này) 41% · P(có ít nhất 1/3 miền tệ cỡ này) 80%
+
+[GIẢI PHẪU] từ khi nạp tiền 25/11 — bỏ 1 · 2 ngày lời đậm nhất thì còn bao nhiêu (số khoá /choi · bạch thủ):
+    choi MN: 15 ngày · tổng -1,3tr · bỏ 1 ngày đậm nhất -8,4tr · bỏ 2 ngày -15,5tr · ngày lời 6/15
+    choi MT: 17 ngày · tổng +24,2tr · bỏ 1 ngày đậm nhất +14,9tr · bỏ 2 ngày +8,7tr · ngày lời 10/17
+    choi MB: 17 ngày · tổng -4,0tr · bỏ 1 ngày đậm nhất -6,2tr · bỏ 2 ngày -8,4tr · ngày lời 8/17
+    bt   MN: 17 ngày · tổng -3,6tr · bỏ 1 ngày đậm nhất -10,7tr · bỏ 2 ngày -17,8tr · ngày lời 7/17
+    bt   MT: 17 ngày · tổng +17,0tr · bỏ 1 ngày đậm nhất +9,9tr · bỏ 2 ngày +6,8tr · ngày lời 10/17
+    bt   MB: 17 ngày · tổng -8,2tr · bỏ 1 ngày đậm nhất -11,8tr · bỏ 2 ngày -15,3tr · ngày lời 3/17
+
+TIEN_BA_MIEN=XONG · /choi 7 ngày: MN +8,3tr (z +0,98) · MT +8,6tr (z +0,77) · MB -9,1tr (z -0,92) · từ 25/11: MN -1,3tr (z -0,04) · MT +24,2tr (z +1,38) · MB -4,0tr (z -0,22)

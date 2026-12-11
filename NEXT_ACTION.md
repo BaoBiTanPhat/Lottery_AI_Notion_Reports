@@ -2,13 +2,13 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-10 18:59:36 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-12 00:30:52 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-539` | `SC1012-1` | Kết quả xổ DB lệch — bản vá 539c (soát ngày trang xskt) ĐÃ CHUẨN BỊ, t | **10/12** | `OWNER_DECISION_NEEDED` |
+| `FU-539` | `SC1012-1` | Kết quả xổ DB lệch — CA THẬT THỨ HAI cho 539c: trang xskt «8/12/2026»  | **12/12** | `OWNER_DECISION_NEEDED` |
 | `FU-524` | `QD1312-4` | Q7 ĐỦ 5 NGÀY 06–10/12 (15/15 miền-ngày qua bước 0): tắt PHASE 6 đổi 0/ | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-541` | `DO1312-2` | Audit đường MB — ĐO XONG: prompt AI MT có MN(D), MB có MT(D) (dump khớ | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-542` | `SC1312-8` | Hai lỗi tiềm ẩn phía AI — vế (i) bản vá ĐÃ CHUẨN BỊ (roster chỉ tính c | **13/12** | `OWNER_DECISION_NEEDED` |
@@ -38,6 +38,7 @@
 | `FU-294` | `KS1612` | ĐỔI THỂ THỨC: quét theo THỰC THỂ, không theo từ khoá — GIỮ — agent làm | **16/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-296` | `KS1612-1` | Cổng chặn luật cứng trỏ vào lớp chết — GIỮ — agent làm (rà mục quá hạn | **16/12** | `MEASURED_ROOT_CAUSE` |
 | `FU-533` | `DO1312-1` | B/C — kế hoạch A (đối chiếu nguồn) ĐÃ CHẠY 60 ngày × 3 miền ⇒ FU-539;  | **24/12** | `AWAITING_OWNER_OK` |
+| `FU-501` | `TK0201` | Bản tin tháng G6 (01/01): ghi điểm cắt /choi 02/12 + dòng cổng lợi thế | **01/01** | `MEASURED_BUT_NOT_FIXED` |
 
 ## ⚠ QUÁ HẠN — còn treo
 
@@ -54,7 +55,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11337` — Q7 5 NGAY FU524 TRINH DOI CHIEU 1012 MB TRUNG (2026-12-10)
+**Báo cáo mới nhất:** `V11338` — MN MT TRUOT 1011 KHONG THAY DOI XSKT 0812 LA 0109 (2026-12-12)
 
 ---
 
