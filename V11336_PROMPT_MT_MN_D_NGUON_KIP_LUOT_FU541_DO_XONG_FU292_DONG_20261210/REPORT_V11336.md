@@ -20,6 +20,8 @@
 
 > ⚠ **ĐÍNH CHÍNH RL-117 — câu «chặn giá trị sai ngay ở gốc bằng 539c (+ 539b)» ở mục này nói quá (V11342, 12/12/2026):** bộ cào chạy song song BA nguồn (minhngoc · xskt · xosodaiphat), nguồn trả kết quả trước thì thắng. 539c chỉ soát ngày trang xskt. Nguồn xosodaiphat KHÔNG soát ngày và là nguồn ghi DB đầu tiên ở 5/21 miền-ngày 05 → 11/12 (nhật ký máy chủ, chỉ đọc); minhngoc giữ bảng không đọc được ô ngày (thử: trang bỏ ô ngày ⇒ bản đang chạy trộn 22 đài của 7 ngày dưới nhãn 11/12). 539b đối soát D-1 chỉ cảnh báo SAU khi đã ghi, không chặn. ⇒ 539c + 539b chặn MỘT trong ba đường, chưa phải «ở gốc». Bản 539c v2 (đủ ba nguồn + bỏ nguồn không đọc được ngày) đã dựng, thử 32/32, CHƯA CÀI. Chưa quyết định nào của anh dựa trên câu này (FU-539 · FU-541 chờ anh). Chi tiết: `va_539c2_thu_out.txt` · REPORT_V11342 mục 3 · sổ rút lại (kho riêng) RL-117.
 
+> ⚠ **ĐÍNH CHÍNH RL-121 — con số «5/21 miền-ngày» trong ghi chú RL-117 trên sai số (V11343, 12/12/2026):** lượt GHI DB thật (lượt đủ đài đầu tiên — job cào chỉ ghi khi đủ đài) 05 → 11/12: xskt 15 · xosodaiphat **3** (05/12 MN · 05/12 MB · 09/12 MB) · minhngoc 3; hai lượt đầu còn lại của xosodaiphat (05/12 MT 2/3 đài · 11/12 MT 1/2 đài) bị cổng đếm đài chặn, xskt ghi. Phần còn lại của ghi chú RL-117 giữ nguyên. `dem_luot_ghi_db_out.txt` (evidence V11343) · sổ rút lại (kho riêng) RL-121.
+
 ## 2. Owner yêu cầu gì (nguyên văn)
 
 Không có lời owner mới sau 10/12 ~09:45. Phiên chiều làm tiếp đúng các lời đang mở:
@@ -92,6 +94,8 @@ Không có lời owner mới sau 10/12 ~09:45. Phiên chiều làm tiếp đúng
 - **Chuẩn bị sẵn bản vá 539c và 542 (i) trước khi anh quyết:** để nếu anh duyệt tối nay thì cài được ngay ở khung gần nhất (sau 18:45) với phiếu cài 6 mục. Chỉ chạy trên bản chép tạm, không đụng `web/backend` đang chạy. Anh không duyệt thì bỏ, không ảnh hưởng gì.
 
 > ⚠ **ĐÍNH CHÍNH RL-117 — «Chặn ở gốc (539c soát ngày trang xskt · 539b đối soát D-1)» ở mục này nói quá (V11342, 12/12/2026):** 539c chỉ phủ nguồn xskt; nguồn xosodaiphat (không soát ngày, ghi DB đầu tiên 5/21 miền-ngày 05 → 11/12) và minhngoc (giữ bảng không có ô ngày) vẫn hở; 539b chỉ cảnh báo sau khi ghi. Lý do khuyến nghị (a) của FU-541 vì thế yếu hơn đã viết — (a) vẫn là trạng thái đang chạy, không đổi số. Bản v2 ba nguồn: thử 32/32, chưa cài. Chi tiết: REPORT_V11342 mục 3 · sổ rút lại (kho riêng) RL-117.
+
+> ⚠ **ĐÍNH CHÍNH RL-121 — con số «ghi DB đầu tiên 5/21 miền-ngày» trong ghi chú RL-117 trên sai số (V11343, 12/12/2026):** lượt GHI DB thật (lượt đủ đài đầu tiên — job cào chỉ ghi khi đủ đài) 05 → 11/12: xskt 15 · xosodaiphat **3** (05/12 MN · 05/12 MB · 09/12 MB) · minhngoc 3; hai lượt đầu còn lại của xosodaiphat (05/12 MT 2/3 đài · 11/12 MT 1/2 đài) bị cổng đếm đài chặn, xskt ghi. Phần còn lại của ghi chú RL-117 giữ nguyên. `dem_luot_ghi_db_out.txt` (evidence V11343) · sổ rút lại (kho riêng) RL-121.
 
 ## 5. Đã làm gì
 

@@ -1,5 +1,7 @@
 # V11342 — Rạng sáng 12/12: owner «Xem tiếp dùm anh» (bài TanPhatAI thứ năm) — soát từng ý: bản vá 539c phải phủ ĐỦ BA nguồn cào (xosodaiphat không soát ngày, ghi DB đầu tiên 5/21 miền-ngày) ⇒ bản v2 thử 32/32, chưa cài; 11 dòng = 10 phiếu + combo-no-token; nhãn CHOT_1_SO không có căn cứ để tính ×1,5; so cặp 8 cách trên cùng tập ngày ⇒ chưa phân biệt được; rút lại 4 nhóm câu (RL-117 → RL-120); đề xuất 21 câu sửa lại
 
+> ⚠ **ĐÍNH CHÍNH RL-121 (tiêu đề) — «ghi DB đầu tiên 5/21 miền-ngày» sai số (V11343, 12/12/2026):** 5/21 là lượt ĐẦU, không phải lượt ghi; lượt GHI DB thật (lượt đủ đài đầu tiên — job cào chỉ ghi khi đủ đài) 05 → 11/12: xskt 15 · xosodaiphat **3** (05/12 MN · 05/12 MB · 09/12 MB) · minhngoc 3; hai lượt đầu còn lại của xosodaiphat (05/12 MT 2/3 đài · 11/12 MT 1/2 đài) bị cổng đếm đài chặn, xskt ghi. Kết luận xosodaiphat không soát ngày mà vẫn ghi DB thật giữ nguyên ⇒ 539c v2 vẫn phải phủ nguồn này. `dem_luot_ghi_db_out.txt` (evidence V11343) · sổ rút lại (kho riêng) RL-121.
+
 > Phiên: 12/12/2026 02:35 → 03:17 · Agent: Claude Code (Opus 5.5) · Tầng (RM-12): mọi kết luận = **REPORT_PROVEN** (đọc mã · đo chỉ đọc · thử trên bản chép). **Không cài gì, không đổi số, không đổi DB, máy chủ không đổi.**
 
 ## 1. Tóm tắt
@@ -8,6 +10,9 @@
 - **Kết quả soát 14 ý:** **10 ý em đồng ý** (có ý còn rộng hơn bài nói) · **3 ý là câu hỏi, đã trả lời** (10 phiếu hay 11 dòng · nền · C28) · **1 ý không tìm thấy nguồn** (câu «theo chỉ thị của anh, P&L chỉ để xem trực quan…» — mục 3.8).
 - **FU-539c — TanPhatAI đúng, và khe hở còn rộng hơn bài nói.** Bộ cào chạy song song **ba** nguồn (minhngoc · xskt · xosodaiphat), nguồn trả kết quả trước thì thắng. Bản vá 539c cũ chỉ soát ngày trang **xskt**.
   - **xosodaiphat không soát ngày ở đâu cả**, và là nguồn ghi DB đầu tiên ở **5/21 miền-ngày** từ 05 → 11/12 (nhật ký máy chủ, chỉ đọc).
+
+> ⚠ **ĐÍNH CHÍNH RL-121 (tóm tắt) — «là nguồn ghi DB đầu tiên ở 5/21 miền-ngày» sai số (V11343, 12/12/2026):** lượt GHI DB thật (lượt đủ đài đầu tiên — job cào chỉ ghi khi đủ đài) 05 → 11/12: xskt 15 · xosodaiphat **3** (05/12 MN · 05/12 MB · 09/12 MB) · minhngoc 3; hai lượt đầu còn lại của xosodaiphat (05/12 MT 2/3 đài · 11/12 MT 1/2 đài) bị cổng đếm đài chặn, xskt ghi. Kết luận xosodaiphat không soát ngày mà vẫn ghi DB thật giữ nguyên ⇒ 539c v2 vẫn phải phủ nguồn này. `dem_luot_ghi_db_out.txt` (evidence V11343) · sổ rút lại (kho riêng) RL-121.
+
   - **minhngoc** soát ô ngày nhưng **giữ** bảng không có ô ngày — thử trên trang thật bỏ ô ngày: bản đang chạy **trộn 22 đài của 7 ngày** dưới nhãn 11/12.
   - ⇒ Dựng **539c v2**: soát ngày đủ ba nguồn; nguồn **sai ngày hoặc không đọc được ngày** ⇒ bỏ nguồn đó cho lượt ấy, nguồn khác thắng; không nguồn nào qua ⇒ không ghi gì, vòng thử lại 30 lượt (~27,5 phút) rồi báo `[NO_RESULT_AFTER_RETRY]`. **Thử 32/32 trên bản chép** (sha `scraper.py` khớp máy chủ). **CHƯA CÀI.**
   - Còn **một phép trước khi trình cài:** trang xosodaiphat **cùng ngày** có tiêu đề mang ngày không. Máy đang chờ chụp lúc xổ tối nay (12/12). Nếu không có, v2 sẽ luôn bỏ nguồn đó.
@@ -53,6 +58,9 @@ Thêm hai ý trong bài, em đồng ý và đưa vào bảng 21 câu: **FU-462**
   - xosodaiphat: hai hàm phân tích MN/MT và MB **không soát ngày**.
   - minhngoc: soát ô `td.ngay`, nhưng bảng **không có** ô ngày thì **vẫn giữ**.
 - **Nhật ký máy chủ 05 → 11/12** (chỉ đọc): 21 miền-ngày có lượt cào thành công; nguồn thắng lượt ghi DB: **xskt 13 · xosodaiphat 5 · minhngoc 3**. Năm lượt xosodaiphat thắng: 05/12 MN · MT · MB, 09/12 MB, 11/12 MT.
+
+> ⚠ **ĐÍNH CHÍNH RL-121 (mục 3.1) — «nguồn thắng lượt ghi DB: xskt 13 · xosodaiphat 5 · minhngoc 3» và «năm lượt xosodaiphat thắng» là lượt ĐẦU, không phải lượt ghi (V11343, 12/12/2026):** lượt GHI DB thật (lượt đủ đài đầu tiên — job cào chỉ ghi khi đủ đài) 05 → 11/12: xskt 15 · xosodaiphat **3** (05/12 MN · 05/12 MB · 09/12 MB) · minhngoc 3; hai lượt đầu còn lại của xosodaiphat (05/12 MT 2/3 đài · 11/12 MT 1/2 đài) bị cổng đếm đài chặn, xskt ghi. Kết luận xosodaiphat không soát ngày mà vẫn ghi DB thật giữ nguyên ⇒ 539c v2 vẫn phải phủ nguồn này. `dem_luot_ghi_db_out.txt` (evidence V11343) · sổ rút lại (kho riêng) RL-121.
+
 - **Bản v2** (`chi_thi_1212/fu539c2/va_539c2.py` — chỉ là bản đề xuất, sửa trên bản chép tạm):
   - thêm `_ngay_trang` (đọc ngày dạng ISO trước, rồi dạng DD/MM[/YYYY]) và `_bo_nguon_ngay` (ghi nhật ký `[NGAY_LECH]` / `[NGAY_CHUA_XAC_MINH]`, bỏ nguồn trừ khi ngày khớp);
   - xskt MN/MT: soát ô đầu hàng tiêu đề; xskt MB: tiêu đề «XSMB ngày DD/MM» trước bảng;
@@ -167,6 +175,7 @@ Thêm hai ý trong bài, em đồng ý và đưa vào bảng 21 câu: **FU-462**
 |---|---|---|---|---|
 | 539c v2 (đề xuất, chưa cài) | bản 1: chỉ xskt; giữ bảng không đọc được ngày | đủ ba nguồn; sai ngày hoặc không đọc được ngày ⇒ bỏ nguồn | V11342 | `fu539c2/va_539c2.py --thu` ⇒ `THU_539C2=DAT · 32/32` |
 | nguồn thắng lượt cào trên máy chủ | chưa đo | xskt 13 · xosodaiphat 5 · minhngoc 3 (21 miền-ngày) | V11342 | `fu539c2/soat_nguon_cao_may_chu.py` (chỉ đọc, kho riêng) |
+| ⚠ **ĐÍNH CHÍNH RL-121** — hàng trên | «xskt 13 · xosodaiphat 5 · minhngoc 3» là nguồn thắng lượt ĐẦU, không phải lượt ghi DB | lượt GHI DB (đủ đài): xskt 15 · xosodaiphat 3 · minhngoc 3 | V11343 | `fu539c2/dem_luot_ghi_db.py` ⇒ `DEM_LUOT_GHI_DB=DAT` |
 | chụp trang cùng ngày | — | đang chạy nền tới 19:05 12/12 | V11342 | `fu539c2/chup_trang_cung_ngay.py` ⇒ `CHUP_CUNG_NGAY=DAT/XEM_LAI` |
 | phiếu thật vào FINAL | «10 phiếu» chưa giải thích 11 dòng | 10 phiếu + combo-no-token; 21/21 đủ, 0 loại | V11342 | `dong_phieu_0511.py` |
 | nền hai cách | chỉ một cách | hai cách, lệch < 0,4 điểm | V11342 | `nen_hai_cach_1212.py` |
@@ -240,6 +249,7 @@ Câu đánh dấu **(đổi)** là đề xuất khác V11341. Anh trả lời th
 | `OWNER_SAID` | 12/12 02:35 «Xem tiếp dùm anh» (kèm bài TanPhatAI) | `docs/SO_TUONG_TAC_OWNER.md` · `chi_thi_1212/BAI_TANPHATAI_1212_NGUYEN_VAN.md` (kho riêng) |
 | `CODE_DID` | bộ cào đua ba nguồn; xosodaiphat không soát ngày (thắng lượt ghi DB 5/21 miền-ngày); minhngoc giữ bảng không ngày; 10 phiếu + combo-no-token; trường decision không có danh sách nhãn; so cặp 1/21 \|z\| > 1,96, 0/21 Bonferroni | `scraper.py` · `main.py:9880-9888` · `gpt_analyzer.py:395-397 · :595 · :767` · `evidence/*_out.txt` |
 | `DOC_SAID` | V11336 · V11341 «chặn sai ở gốc» · V11340 «tiền thật» / «khai trước» / «không cách nào» · V11339 «thay vì ×1,5» / «Không, trên 133 ngày» · bài TanPhatAI «theo chỉ thị của anh, P&L chỉ để xem trực quan» | REPORT_V11336 · V11339 · V11340 · V11341 (đã chèn ghi chú RL-117 → RL-120) · bài TanPhatAI mục 3 |
+| ⚠ **ĐÍNH CHÍNH RL-121** (V11343) | «thắng lượt ghi DB 5/21 miền-ngày» ở hàng `CODE_DID` sai số — lượt GHI DB thật xosodaiphat 3/21 (lượt đầu 5/21 gồm 2 lượt thiếu đài bị cổng đếm đài chặn) | `fu539c2/dem_luot_ghi_db_out.txt` · RL-121 |
 | **lệch** | `DOC_SAID` ≠ `CODE_DID` ở 4 nhóm câu của em ⇒ rút lại. `DOC_SAID` (bài TanPhatAI) ≠ `OWNER_SAID` ở câu P&L ⇒ chưa tìm thấy nguồn — nhờ TanPhatAI dẫn | — |
 
 TanPhatAI cần làm: (1) ghi V11342 — RL-117 → RL-120 rút 4 nhóm câu ở V11336 · V11339 · V11340 · V11341 (ghi chú đã chèn cạnh câu sai, sổ rút lại 120 mục); 539c **v2** đủ ba nguồn thử 32/32, chưa cài, chờ phép trang xosodaiphat cùng ngày tối 12/12; FU-543 mới (19 miền-ngày không dựng lại được); bảng 21 câu mục 9 **thay** bảng V11341 · (2) đồng bộ «00 Current Control» trên Notion từ V11331 lên V11342 (việc của TanPhatAI — agent không ghi Notion, §57.1) · (3) câu «Theo chỉ thị của anh, P&L chỉ để anh xem trực quan… không là thước hay gate»: em không tìm thấy trong sổ tương tác / sổ quyết định, và QD-085 G6 đang dùng thước tiền để theo dõi tháng — nhờ dẫn nguồn (giờ + nguyên văn) hoặc rút câu · (4) theo dõi FU-539 tối 12/12: kết quả chụp trang cùng ngày (`CHUP_CUNG_NGAY`).

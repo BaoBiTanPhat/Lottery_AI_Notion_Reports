@@ -1,0 +1,13 @@
+FU-539 — cuộc đua ba nguồn: lượt ra kết quả THIẾU ĐÀI (nhật ký dịch vụ, chỉ đọc)
+nhật ký giữ từ: 2026-12-06T05:30:00+0700 · số dòng lọc: 79
+(ngày, miền) có lượt ghi DB: 21 · trong đó có ≥1 lượt đua THIẾU ĐÀI: 3
+lượt thiếu đài theo nguồn thắng lượt đó: {'xsdp': 10}
+theo miền — (ngày có ghi DB · ngày có lượt xsdp thiếu đài): MB 7/0 · MN 7/1 · MT 7/2
+ghi DB NGOÀI khung SLA (within_sla_window=NO): 0 · trong đó có lượt xsdp thiếu đài: 0
+thời gian kẹt (CẬN TRÊN: ghi DB − lượt xsdp thiếu đầu tiên), 3 (ngày, miền): trung vị 92 giây · lớn nhất 426 giây · ≥120 giây: 1
+10 ca lâu nhất (giây · ngày · miền · số lượt xsdp thiếu · SLA · nguồn ghi):
+  426 · 2026-12-12 · MN · 6 · YES · xskt
+  92 · 2026-12-12 · MT · 2 · YES · xskt
+  62 · 2026-12-11 · MT · 2 · YES · xskt
+
+12/12: {"2026-12-12 MN": {"thieu": [["xsdp", 1, "2026-12-12T16:34:43"], ["xsdp", 3, "2026-12-12T16:36:45"], ["xsdp", 3, "2026-12-12T16:37:46"], ["xsdp", 3, "2026-12-12T16:38:47"], ["xsdp", 3, "2026-12-12T16:39:47"], ["xsdp", 3, "2026-12-12T16:40:48"]], "ghi": "2026-12-12T16:41:49", "sla": "YES", "nguon_ghi": "xskt", "can": 4, "dai_ghi": 4}, "2026-12-12 MT": {"thieu": [["xsdp", 2, "2026-12-12T17:30:31"], ["xsdp", 2, "2026-12-12T17:31:02"]], "ghi": "2026-12-12T17:32:03", "sla": "YES", "nguon_ghi": "xskt", "can": 3, "dai_ghi": 3}, "2026-12-12 MB": {"thieu": [], "ghi": "2026-12-12T18:32:03", "sla": "N", "nguon_ghi": "xskt", "can": 1, "dai_ghi": 1}}

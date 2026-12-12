@@ -1,0 +1,12 @@
+RL-121 — nguồn GHI DB 05 → 11/12 (lượt [SCRAPE_OK] ĐỦ ĐÀI đầu tiên) so với nguồn thắng LƯỢT ĐẦU
+nguồn: soat_nguon_cao_may_chu_out.json (nhật ký giữ từ 2026-12-05T03:00:00+0700 ) · số đài kỳ vọng: scheduler.EXPECTED_STATION_COUNT (đọc AST)
+
+(ngày, miền): 21
+nguồn thắng LƯỢT ĐẦU : {'xsdp': 5, 'xskt': 13, 'minhngoc': 3}
+nguồn GHI DB (đủ đài): {'xsdp': 3, 'xskt': 15, 'minhngoc': 3}
+xosodaiphat GHI DB thật (3): ['05/12/2026 MN', '05/12/2026 MB', '09/12/2026 MB']
+(ngày, miền) mà lượt đầu thiếu đài / khác nguồn ghi DB:
+  05/12/2026 MN (cần 4 đài): lượt đầu xsdp 1 đài 16:34:36 · lượt ghi DB xsdp 4 đài 16:39:40
+  05/12/2026 MT (cần 3 đài): lượt đầu xsdp 2 đài 17:30:00 · lượt ghi DB xskt 3 đài 17:31:32
+  11/12/2026 MT (cần 2 đài): lượt đầu xsdp 1 đài 17:30:00 · lượt ghi DB xskt 2 đài 17:31:02
+DEM_LUOT_GHI_DB=DAT · xsdp ghi DB 3/21 (lượt đầu 5/21)

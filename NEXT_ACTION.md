@@ -2,13 +2,13 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-12 03:17:40 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-12 18:57:18 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-539` | `SC1012-1` | Kết quả xổ DB lệch — 539c phải phủ ĐỦ BA nguồn cào (xosodaiphat không  | **13/12** | `OWNER_DECISION_NEEDED` |
+| `FU-539` | `SC1012-1` | Kết quả xổ DB lệch — phép trang cùng ngày ĐẠT; thêm phần sửa cuộc đua  | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-541` | `DO1312-2` | Phép cộng đuôi ĐB MT vào LSTM MB — (a) tạm giữ như đang chạy trong lúc | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-516` | `KS1312-5` | 3 model token ACTIVE ngoài đội — đã ghi hiểm hoạ cửa khẩn cấp vào F05; | **13/12** | `OWNER_DECISION_NEEDED` |
 | `FU-434` | `SC1312-3` | Nhánh hết giờ không ghi dòng chẩn đoán — đọc mã: giả thuyết «dòng trùn | **13/12** | `MEASURED_ROOT_CAUSE_FOUND` |
@@ -54,7 +54,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11342` — XEM TIEP TANPHATAI 539C BA NGUON SO CAP RUT LAI RL117 120 (2026-12-12)
+**Báo cáo mới nhất:** `V11343` — FU539 TRANG CUNG NGAY DAT DUA NGUON THIEU DAI RL121 (2026-12-12)
 
 ---
 

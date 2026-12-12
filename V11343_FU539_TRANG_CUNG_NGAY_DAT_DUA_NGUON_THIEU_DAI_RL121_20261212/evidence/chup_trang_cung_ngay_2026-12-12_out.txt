@@ -1,0 +1,11 @@
+FU-539c v2 — trang CÙNG NGÀY 2026-12-12 (scraper.py sha dd6b3c448b420d32) · bộ phân tích cũ vs bản 2 trên chính trang đó
+  MN xsdp 16:40:06: cũ [('Bình Phước', '028403'), ('Hậu Giang', '619687'), ('Long An', '061555')] · bản 2 [('Bình Phước', '028403'), ('Hậu Giang', '619687'), ('Long An', '061555')] · GIỮ NHƯ CŨ · tiêu đề xsdp 'XSMN » XSMN Thứ 7 » XSMN 12/12/2026'
+  MN xskt 16:40:08: cũ [('Bình Phước', '028403'), ('Hậu Giang', '619687'), ('Long An', '061555'), ('TP. HCM', '991111')] · bản 2 [('Bình Phước', '028403'), ('Hậu Giang', '619687'), ('Long An', '061555'), ('TP. HCM', '991111')] · GIỮ NHƯ CŨ
+  MN minhngoc 16:43:10: cũ [('Bình Phước', '028403'), ('Hậu Giang', '619687'), ('Long An', '061555'), ('TP. HCM', '991111')] · bản 2 [('Bình Phước', '028403'), ('Hậu Giang', '619687'), ('Long An', '061555'), ('TP. HCM', '991111')] · GIỮ NHƯ CŨ
+  MT minhngoc 17:40:12: cũ [('Quảng Ngãi', '241147'), ('Đà Nẵng', '113525'), ('Đắk Nông', '446971')] · bản 2 [('Quảng Ngãi', '241147'), ('Đà Nẵng', '113525'), ('Đắk Nông', '446971')] · GIỮ NHƯ CŨ
+  MT xsdp 17:40:14: cũ [('Quảng Ngãi', '241147'), ('Đà Nẵng', '113525'), ('Đắk Nông', '446971')] · bản 2 [('Quảng Ngãi', '241147'), ('Đà Nẵng', '113525'), ('Đắk Nông', '446971')] · GIỮ NHƯ CŨ · tiêu đề xsdp 'XSMT » XSMT Thứ 7 » XSMT 12/12/2026'
+  MT xskt 17:40:16: cũ [('Quảng Ngãi', '241147'), ('Đà Nẵng', '113525'), ('Đắk Nông', '446971')] · bản 2 [('Quảng Ngãi', '241147'), ('Đà Nẵng', '113525'), ('Đắk Nông', '446971')] · GIỮ NHƯ CŨ
+  MB minhngoc 18:40:19: cũ [('Nam Định', '86211')] · bản 2 [('Nam Định', '86211')] · GIỮ NHƯ CŨ
+  MB xsdp 18:40:21: cũ [('Nam Định', '86211')] · bản 2 [('Nam Định', '86211')] · GIỮ NHƯ CŨ · tiêu đề xsdp 'XSMB » XSMB Thứ 7 » XSMB 12/12/2026'
+  MB xskt 18:40:23: cũ [('Nam Định', '86211')] · bản 2 [('Nam Định', '86211')] · GIỮ NHƯ CŨ
+CHUP_CUNG_NGAY=DAT

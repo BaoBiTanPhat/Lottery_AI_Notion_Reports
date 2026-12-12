@@ -1,0 +1,98 @@
+FU-539c v2 — ngày 2026-12-12: nhật ký cào + DB máy chủ (chỉ đọc) so với trang cùng ngày đã chụp
+
+NHẬT KÝ CÀO HÔM NAY (journalctl, lọc dòng cào / soát đủ):
+  2026-12-12T16:30:03+0700 2026-12-12 16:30:03,608 - WARNING - [SCRAPE_FAIL] MN 12/12/2026: all concurrent sources empty (3.5s) — errors: {'xskt': '[xskt] Không có kết quả MN ngày 12/12/2026', 'xsdp': '[xsdp] Không có kết quả MN ngày 12/12/2026', 'minhngoc': 'no data'}
+  2026-12-12T16:30:03+0700 [SCHEDULER] [SCRAPE_WAIT] MN no data (retry 1/30) -- waiting 30s...
+  2026-12-12T16:30:34+0700 2026-12-12 16:30:34,507 - WARNING - [SCRAPE_FAIL] MN 12/12/2026: all concurrent sources empty (0.9s) — errors: {'xskt': '[xskt] Không có kết quả MN ngày 12/12/2026', 'xsdp': '[xsdp] Không có kết quả MN ngày 12/12/2026', 'minhngoc': 'no data'}
+  2026-12-12T16:30:34+0700 [SCHEDULER] [SCRAPE_WAIT] MN no data (retry 2/30) -- waiting 30s...
+  2026-12-12T16:31:06+0700 2026-12-12 16:31:06,062 - WARNING - [SCRAPE_FAIL] MN 12/12/2026: all concurrent sources empty (1.5s) — errors: {'xskt': '[xskt] Không có kết quả MN ngày 12/12/2026', 'xsdp': '[xsdp] Không có kết quả MN ngày 12/12/2026', 'minhngoc': 'no data'}
+  2026-12-12T16:31:06+0700 [SCHEDULER] [SCRAPE_WAIT] MN no data (retry 3/30) -- waiting 30s...
+  2026-12-12T16:31:36+0700 2026-12-12 16:31:36,653 - WARNING - [SCRAPE_FAIL] MN 12/12/2026: all concurrent sources empty (0.6s) — errors: {'xskt': '[xskt] Không có kết quả MN ngày 12/12/2026', 'xsdp': '[xsdp] Không có kết quả MN ngày 12/12/2026', 'minhngoc': 'no data'}
+  2026-12-12T16:31:36+0700 [SCHEDULER] [SCRAPE_WAIT] MN no data (retry 4/30) -- waiting 30s...
+  2026-12-12T16:32:07+0700 2026-12-12 16:32:07,340 - WARNING - [SCRAPE_FAIL] MN 12/12/2026: all concurrent sources empty (0.7s) — errors: {'xskt': '[xskt] Không có kết quả MN ngày 12/12/2026', 'minhngoc': 'no data', 'xsdp': '[xsdp] Không có kết quả MN ngày 12/12/2026'}
+  2026-12-12T16:32:07+0700 [SCHEDULER] [SCRAPE_WAIT] MN no data (retry 5/30) -- waiting 30s...
+  2026-12-12T16:32:37+0700 2026-12-12 16:32:37,930 - WARNING - [SCRAPE_FAIL] MN 12/12/2026: all concurrent sources empty (0.5s) — errors: {'xskt': '[xskt] Không có kết quả MN ngày 12/12/2026', 'minhngoc': 'no data', 'xsdp': '[xsdp] Không có kết quả MN ngày 12/12/2026'}
+  2026-12-12T16:32:37+0700 [SCHEDULER] [SCRAPE_WAIT] MN no data (retry 6/30) -- waiting 60s...
+  2026-12-12T16:33:38+0700 2026-12-12 16:33:38,547 - WARNING - [SCRAPE_FAIL] MN 12/12/2026: all concurrent sources empty (0.6s) — errors: {'xskt': '[xskt] Không có kết quả MN ngày 12/12/2026', 'minhngoc': 'no data', 'xsdp': '[xsdp] Không có kết quả MN ngày 12/12/2026'}
+  2026-12-12T16:33:38+0700 [SCHEDULER] [SCRAPE_WAIT] MN no data (retry 7/30) -- waiting 60s...
+  2026-12-12T16:34:39+0700 2026-12-12 16:34:39,447 - INFO - [SCRAPE_OK] MN 12/12/2026: source=xsdp stations=1 elapsed=0.9s (concurrent first-success)
+  2026-12-12T16:34:43+0700 [SCHEDULER] [COMPLETENESS_RETRY] MN D1=1/4 D2=OK (retry 8/30) -- waiting 60s...
+  2026-12-12T16:35:44+0700 2026-12-12 16:35:44,547 - WARNING - [SCRAPE_FAIL] MN 12/12/2026: all concurrent sources empty (0.6s) — errors: {'xskt': '[xskt] Không có kết quả MN ngày 12/12/2026', 'minhngoc': 'no data', 'xsdp': '[xsdp] Không có kết quả MN ngày 12/12/2026'}
+  2026-12-12T16:35:44+0700 [SCHEDULER] [SCRAPE_WAIT] MN no data (retry 9/30) -- waiting 60s...
+  2026-12-12T16:36:44+0700 2026-12-12 16:36:44,972 - INFO - [SCRAPE_OK] MN 12/12/2026: source=xsdp stations=3 elapsed=0.4s (concurrent first-success)
+  2026-12-12T16:36:45+0700 [SCHEDULER] [COMPLETENESS_RETRY] MN D1=3/4 D2=OK (retry 10/30) -- waiting 60s...
+  2026-12-12T16:37:46+0700 2026-12-12 16:37:46,516 - INFO - [SCRAPE_OK] MN 12/12/2026: source=xsdp stations=3 elapsed=1.1s (concurrent first-success)
+  2026-12-12T16:37:46+0700 [SCHEDULER] [COMPLETENESS_RETRY] MN D1=3/4 D2=OK (retry 11/30) -- waiting 60s...
+  2026-12-12T16:38:47+0700 2026-12-12 16:38:47,136 - INFO - [SCRAPE_OK] MN 12/12/2026: source=xsdp stations=3 elapsed=0.5s (concurrent first-success)
+  2026-12-12T16:38:47+0700 [SCHEDULER] [COMPLETENESS_RETRY] MN D1=3/4 D2=OK (retry 12/30) -- waiting 60s...
+  2026-12-12T16:39:47+0700 2026-12-12 16:39:47,816 - INFO - [SCRAPE_OK] MN 12/12/2026: source=xsdp stations=3 elapsed=0.6s (concurrent first-success)
+  2026-12-12T16:39:47+0700 [SCHEDULER] [COMPLETENESS_RETRY] MN D1=3/4 D2=OK (retry 13/30) -- waiting 60s...
+  2026-12-12T16:40:48+0700 2026-12-12 16:40:48,274 - INFO - [SCRAPE_OK] MN 12/12/2026: source=xsdp stations=3 elapsed=0.4s (concurrent first-success)
+  2026-12-12T16:40:48+0700 [SCHEDULER] [COMPLETENESS_RETRY] MN D1=3/4 D2=OK (retry 14/30) -- waiting 60s...
+  2026-12-12T16:41:49+0700 2026-12-12 16:41:49,003 - INFO - [SCRAPE_OK] MN 12/12/2026: source=xskt stations=4 elapsed=0.4s (concurrent first-success)
+  2026-12-12T16:41:49+0700 [SCHEDULER] [SCRAPE_COMPLETE] MN: 4/4 stations OK, 14 retries (710s)
+  2026-12-12T16:41:49+0700 [SCHEDULER] ✅ Đã cào MN: 4 đài
+  2026-12-12T16:41:49+0700 [SCHEDULER] 🚦 [DATA_REFRESH_GATE] region=MN gate_phase=MN date=2026-12-12 vn_time=16:41:49 sla_target=16:41 window=16:30-16:42 within_sla_window=YES station_actual=4 station_expected=4 committed=4 pipeline_ready (TP. HCM, Long An, Bình Phước, Hậu Giang)
+  2026-12-12T17:30:00+0700 2026-12-12 17:30:00,829 - WARNING - [SCRAPE_FAIL] MT 12/12/2026: all concurrent sources empty (0.7s) — errors: {'xskt': '[xskt] Không có kết quả MT ngày 12/12/2026', 'xsdp': '[xsdp] Không có kết quả MT ngày 12/12/2026', 'minhngoc': 'no data'}
+  2026-12-12T17:30:00+0700 [SCHEDULER] [SCRAPE_WAIT] MT no data (retry 1/30) -- waiting 30s...
+  2026-12-12T17:30:31+0700 2026-12-12 17:30:31,413 - INFO - [SCRAPE_OK] MT 12/12/2026: source=xsdp stations=2 elapsed=0.6s (concurrent first-success)
+  2026-12-12T17:30:31+0700 [SCHEDULER] [COMPLETENESS_RETRY] MT D1=2/3 D2=OK (retry 2/30) -- waiting 30s...
+  2026-12-12T17:31:02+0700 2026-12-12 17:31:02,546 - INFO - [SCRAPE_OK] MT 12/12/2026: source=xsdp stations=2 elapsed=1.1s (concurrent first-success)
+  2026-12-12T17:31:02+0700 [SCHEDULER] [COMPLETENESS_RETRY] MT D1=2/3 D2=OK (retry 3/30) -- waiting 30s...
+  2026-12-12T17:31:33+0700 2026-12-12 17:31:33,196 - WARNING - [SCRAPE_FAIL] MT 12/12/2026: all concurrent sources empty (0.6s) — errors: {'xskt': '[xskt] Không có kết quả MT ngày 12/12/2026', 'xsdp': '[xsdp] Không có kết quả MT ngày 12/12/2026', 'minhngoc': 'no data'}
+  2026-12-12T17:31:33+0700 [SCHEDULER] [SCRAPE_WAIT] MT no data (retry 4/30) -- waiting 30s...
+  2026-12-12T17:32:03+0700 2026-12-12 17:32:03,597 - INFO - [SCRAPE_OK] MT 12/12/2026: source=xskt stations=3 elapsed=0.4s (concurrent first-success)
+  2026-12-12T17:32:03+0700 [SCHEDULER] [SCRAPE_COMPLETE] MT: 3/3 stations OK, 4 retries (124s)
+  2026-12-12T17:32:03+0700 [SCHEDULER] ✅ Đã cào MT: 3 đài
+  2026-12-12T17:32:03+0700 [SCHEDULER] 🚦 [DATA_REFRESH_GATE] region=MT gate_phase=MT date=2026-12-12 vn_time=17:32:03 sla_target=17:41 window=17:30-17:42 within_sla_window=YES station_actual=3 station_expected=3 committed=3 pipeline_ready (Đà Nẵng, Quảng Ngãi, Đắk Nông)
+  2026-12-12T18:30:01+0700 2026-12-12 18:30:01,395 - WARNING - [SCRAPE_FAIL] MB 12/12/2026: all concurrent sources empty (1.3s) — errors: {'xsdp': '[xsdp] Không có kết quả MB ngày 12/12/2026', 'xskt': '[xskt] Không có kết quả MB ngày 12/12/2026', 'minhngoc': 'no data'}
+  2026-12-12T18:30:01+0700 [SCHEDULER] [SCRAPE_WAIT] MB no data (retry 1/30) -- waiting 30s...
+  2026-12-12T18:30:31+0700 2026-12-12 18:30:31,939 - WARNING - [SCRAPE_FAIL] MB 12/12/2026: all concurrent sources empty (0.5s) — errors: {'minhngoc': 'no data', 'xskt': '[xskt] Không có kết quả MB ngày 12/12/2026', 'xsdp': '[xsdp] Không có kết quả MB ngày 12/12/2026'}
+  2026-12-12T18:30:31+0700 [SCHEDULER] [SCRAPE_WAIT] MB no data (retry 2/30) -- waiting 30s...
+  2026-12-12T18:31:02+0700 2026-12-12 18:31:02,581 - WARNING - [SCRAPE_FAIL] MB 12/12/2026: all concurrent sources empty (0.6s) — errors: {'xsdp': '[xsdp] Không có kết quả MB ngày 12/12/2026', 'xskt': '[xskt] Không có kết quả MB ngày 12/12/2026', 'minhngoc': 'no data'}
+  2026-12-12T18:31:02+0700 [SCHEDULER] [SCRAPE_WAIT] MB no data (retry 3/30) -- waiting 30s...
+  2026-12-12T18:31:33+0700 2026-12-12 18:31:33,234 - WARNING - [SCRAPE_FAIL] MB 12/12/2026: all concurrent sources empty (0.6s) — errors: {'xsdp': '[xsdp] Không có kết quả MB ngày 12/12/2026', 'xskt': '[xskt] Không có kết quả MB ngày 12/12/2026', 'minhngoc': 'no data'}
+  2026-12-12T18:31:33+0700 [SCHEDULER] [SCRAPE_WAIT] MB no data (retry 4/30) -- waiting 30s...
+  2026-12-12T18:32:03+0700 2026-12-12 18:32:03,704 - INFO - [SCRAPE_OK] MB 12/12/2026: source=xskt stations=1 elapsed=0.4s (concurrent first-success)
+  2026-12-12T18:32:03+0700 [SCHEDULER] [SCRAPE_COMPLETE] MB: 1/1 stations OK, 4 retries (124s)
+  2026-12-12T18:32:03+0700 [SCHEDULER] ✅ Đã cào MB: 1 đài
+  2026-12-12T18:32:03+0700 [SCHEDULER] 🚦 [DATA_REFRESH_GATE] region=MB gate_phase=MB date=2026-12-12 vn_time=18:32:03 sla_target=N/A window=N/A within_sla_window=N/A station_actual=1 station_expected=1 committed=1 pipeline_ready (Nam Định)
+
+DB máy chủ — lottery_results ngày này:
+  MB Nam Định       ĐB=86211 · ghi 2026-12-12T18:32:03.831476+07:00 · khoá giải ['Giải ba', 'Giải bảy', 'Giải nhì', 'Giải nhất', 'Giải năm', 'Giải sáu', 'Giải tư', 'Giải Đặc Biệt']
+  MN Bình Phước     ĐB=028403 · ghi 2026-12-12T16:41:49.856910+07:00 · khoá giải ['Giải ba', 'Giải bảy', 'Giải nhì', 'Giải nhất', 'Giải năm', 'Giải sáu', 'Giải tám', 'Giải tư', 'Giải Đặc Biệt']
+  MN Hậu Giang      ĐB=619687 · ghi 2026-12-12T16:41:49.869695+07:00 · khoá giải ['Giải ba', 'Giải bảy', 'Giải nhì', 'Giải nhất', 'Giải năm', 'Giải sáu', 'Giải tám', 'Giải tư', 'Giải Đặc Biệt']
+  MN Long An        ĐB=061555 · ghi 2026-12-12T16:41:49.845515+07:00 · khoá giải ['Giải ba', 'Giải bảy', 'Giải nhì', 'Giải nhất', 'Giải năm', 'Giải sáu', 'Giải tám', 'Giải tư', 'Giải Đặc Biệt']
+  MN TP. HCM        ĐB=991111 · ghi 2026-12-12T16:41:49.833388+07:00 · khoá giải ['Giải ba', 'Giải bảy', 'Giải nhì', 'Giải nhất', 'Giải năm', 'Giải sáu', 'Giải tám', 'Giải tư', 'Giải Đặc Biệt']
+  MT Quảng Ngãi     ĐB=241147 · ghi 2026-12-12T17:32:03.834932+07:00 · khoá giải ['Giải ba', 'Giải bảy', 'Giải nhì', 'Giải nhất', 'Giải năm', 'Giải sáu', 'Giải tám', 'Giải tư', 'Giải Đặc Biệt']
+  MT Đà Nẵng        ĐB=113525 · ghi 2026-12-12T17:32:03.806908+07:00 · khoá giải ['Giải ba', 'Giải bảy', 'Giải nhì', 'Giải nhất', 'Giải năm', 'Giải sáu', 'Giải tám', 'Giải tư', 'Giải Đặc Biệt']
+  MT Đắk Nông       ĐB=446971 · ghi 2026-12-12T17:32:03.849275+07:00 · khoá giải ['Giải ba', 'Giải bảy', 'Giải nhì', 'Giải nhất', 'Giải năm', 'Giải sáu', 'Giải tám', 'Giải tư', 'Giải Đặc Biệt']
+
+SO VỚI TRANG CÙNG NGÀY (bộ phân tích cũ trên trang đã chụp — mỗi nguồn):
+  MN xsdp      Bình Phước     trang=028403 · DB=028403 · KHỚP
+  MN xsdp      Hậu Giang      trang=619687 · DB=619687 · KHỚP
+  MN xsdp      Long An        trang=061555 · DB=061555 · KHỚP
+  MN xsdp      trang KHÔNG có đài DB có: ['TP. HCM']
+  MN xskt      Bình Phước     trang=028403 · DB=028403 · KHỚP
+  MN xskt      Hậu Giang      trang=619687 · DB=619687 · KHỚP
+  MN xskt      Long An        trang=061555 · DB=061555 · KHỚP
+  MN xskt      TP. HCM        trang=991111 · DB=991111 · KHỚP
+  MN minhngoc  Bình Phước     trang=028403 · DB=028403 · KHỚP
+  MN minhngoc  Hậu Giang      trang=619687 · DB=619687 · KHỚP
+  MN minhngoc  Long An        trang=061555 · DB=061555 · KHỚP
+  MN minhngoc  TP. HCM        trang=991111 · DB=991111 · KHỚP
+  MT minhngoc  Quảng Ngãi     trang=241147 · DB=241147 · KHỚP
+  MT minhngoc  Đà Nẵng        trang=113525 · DB=113525 · KHỚP
+  MT minhngoc  Đắk Nông       trang=446971 · DB=446971 · KHỚP
+  MT xsdp      Quảng Ngãi     trang=241147 · DB=241147 · KHỚP
+  MT xsdp      Đà Nẵng        trang=113525 · DB=113525 · KHỚP
+  MT xsdp      Đắk Nông       trang=446971 · DB=446971 · KHỚP
+  MT xskt      Quảng Ngãi     trang=241147 · DB=241147 · KHỚP
+  MT xskt      Đà Nẵng        trang=113525 · DB=113525 · KHỚP
+  MT xskt      Đắk Nông       trang=446971 · DB=446971 · KHỚP
+  MB minhngoc  Nam Định       trang=86211 · DB=86211 · KHỚP
+  MB xsdp      Nam Định       trang=86211 · DB=86211 · KHỚP
+  MB xskt      Nam Định       trang=86211 · DB=86211 · KHỚP
+
+số đài DB: {'MB': 1, 'MN': 4, 'MT': 3} · ô ĐB lệch trang: 0
+SOAT_CAO_1212=DAT

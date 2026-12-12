@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-12 03:17:40 (giờ VN) · **617 thư mục báo cáo**
+**Sinh lúc:** 2026-12-12 18:57:18 (giờ VN) · **618 thư mục báo cáo**
 
-**Mới nhất: `V11342`** — XEM TIEP TANPHATAI 539C BA NGUON SO CAP RUT LAI RL117 120 · 2026-12-12
+**Mới nhất: `V11343`** — FU539 TRANG CUNG NGAY DAT DUA NGUON THIEU DAI RL121 · 2026-12-12
 
-- [REPORT_V11342.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11342_XEM_TIEP_TANPHATAI_539C_BA_NGUON_SO_CAP_RUT_LAI_RL117_120_20261212/REPORT_V11342.md)
-- [CONVERSATION_CONTEXT_V11342_20261212.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11342_XEM_TIEP_TANPHATAI_539C_BA_NGUON_SO_CAP_RUT_LAI_RL117_120_20261212/CONVERSATION_CONTEXT_V11342_20261212.md)
+- [REPORT_V11343.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11343_FU539_TRANG_CUNG_NGAY_DAT_DUA_NGUON_THIEU_DAI_RL121_20261212/REPORT_V11343.md)
+- [CONVERSATION_CONTEXT_V11343_20261212.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11343_FU539_TRANG_CUNG_NGAY_DAT_DUA_NGUON_THIEU_DAI_RL121_20261212/CONVERSATION_CONTEXT_V11343_20261212.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11343` | 2026-12-12 | FU539 TRANG CUNG NGAY DAT DUA NGUON THIEU DAI RL121 | [REPORT_V11343.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11343_FU539_TRANG_CUNG_NGAY_DAT_DUA_NGUON_THIEU_DAI_RL121_20261212/REPORT_V11343.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11343_FU539_TRANG_CUNG_NGAY_DAT_DUA_NGUON_THIEU_DAI_RL121_20261212/CONVERSATION_CONTEXT_V11343_20261212.md) | ✓ |
 | `V11342` | 2026-12-12 | XEM TIEP TANPHATAI 539C BA NGUON SO CAP RUT LAI RL117 120 | [REPORT_V11342.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11342_XEM_TIEP_TANPHATAI_539C_BA_NGUON_SO_CAP_RUT_LAI_RL117_120_20261212/REPORT_V11342.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11342_XEM_TIEP_TANPHATAI_539C_BA_NGUON_SO_CAP_RUT_LAI_RL117_120_20261212/CONVERSATION_CONTEXT_V11342_20261212.md) | ✓ |
 | `V11341` | 2026-12-12 | TONG HOP VIEC TU LAM GON SACH 21 CAU CHO ANH CHOT | [REPORT_V11341.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11341_TONG_HOP_VIEC_TU_LAM_GON_SACH_21_CAU_CHO_ANH_CHOT_20261212/REPORT_V11341.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11341_TONG_HOP_VIEC_TU_LAM_GON_SACH_21_CAU_CHO_ANH_CHOT_20261212/CONVERSATION_CONTEXT_V11341_20261212.md) | ✓ |
 | `V11340` | 2026-12-12 | COMBO SUPER NHIP XEP HANG 8 CACH TOTAL 133 NGAY | [REPORT_V11340.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11340_COMBO_SUPER_NHIP_XEP_HANG_8_CACH_TOTAL_133_NGAY_20261212/REPORT_V11340.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11340_COMBO_SUPER_NHIP_XEP_HANG_8_CACH_TOTAL_133_NGAY_20261212/CONVERSATION_CONTEXT_V11340_20261212.md) | ✓ |

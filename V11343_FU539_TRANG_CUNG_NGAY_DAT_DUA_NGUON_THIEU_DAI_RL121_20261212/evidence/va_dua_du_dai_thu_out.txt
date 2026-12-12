@@ -1,0 +1,10 @@
+FU-539 đủ đài — thử trên bản chép (scraper.py sha dd6b3c448b420d32 · KHỚP máy chủ)
+  K1 ĐẠT · bản v2+đủ đài trừ khối đua = đúng bản v2
+  K2 ĐẠT · bản đủ đài trừ khối đua = đúng bản đang chạy
+  T1 ĐẠT · xsdp về trước 3 đài · xskt 4 đài · minhngoc 4 đài (ca 12/12) · cũ 3 đài từ xsdp · v2 3 đài từ xsdp · v2+đủ đài 4 đài từ xskt · đủ đài 4 đài từ xskt
+  T2 ĐẠT · cả ba đủ 4 đài ⇒ giữ nguồn về trước (y như nay) · cũ 4 đài từ xsdp · v2 4 đài từ xsdp · v2+đủ đài 4 đài từ xsdp · đủ đài 4 đài từ xsdp
+  T3 ĐẠT · chỉ xsdp có dữ liệu (3 đài) ⇒ vẫn trả 3 đài (cổng D1 của job cào xử như nay) · cũ 3 đài từ xsdp · v2 3 đài từ xsdp · v2+đủ đài 3 đài từ xsdp · đủ đài 3 đài từ xsdp
+  T4 ĐẠT · một nguồn lỗi (ngoại lệ) ⇒ bỏ qua, chọn trong nguồn còn lại · cũ 3 đài từ xsdp · v2 3 đài từ xsdp · v2+đủ đài 4 đài từ minhngoc · đủ đài 4 đài từ minhngoc
+  T5 ĐẠT · minhngoc chậm 2 giây có 4 đài ⇒ đo thời gian thực bản cũ vs bản mới · cũ 3 đài từ xsdp · v2 3 đài từ xsdp · v2+đủ đài 4 đài từ minhngoc · đủ đài 4 đài từ minhngoc · thời gian thực cũ 2.00s · mới 2.00s · chênh +0.00s
+  T6 ĐẠT · cả ba rỗng ⇒ ([], «cả 3 nguồn đều thất bại») ở bản cũ và bản mới
+THU_DUA_DU_DAI=DAT · 8/8 ca

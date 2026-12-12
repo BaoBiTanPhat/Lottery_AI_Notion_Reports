@@ -1,0 +1,12 @@
+# RM-15 — thử chặn RL-121 (cổng `_v11085` như nay)
+  ✓ «ghi DB đầu tiên 5/21 miền-ngày»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «ghi DB đầu tiên ở 5/21 miền-ngày»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «ghi DB đầu tiên ở **5/21 miền-ngày**»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «thắng lượt ghi DB 5/21 miền-ngày»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «thắng lượt ghi DB: **xskt 13 · xosodaiphat 5»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ «xskt 13 · xosodaiphat 5 · minhngoc 3 (21 miền-ngày)»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  · V11342 công khai chưa chèn ⇒ cổng bắt 1 chỗ
+  · V11342 CONTEXT công khai chưa chèn ⇒ cổng bắt 0 chỗ — tha sẵn bởi từ khoá rút lại lân cận (điểm mù FU-537)
+  · V11336 công khai chưa chèn ⇒ cổng bắt 0 chỗ — tha sẵn bởi từ khoá rút lại lân cận (điểm mù FU-537)
+  · V11341 công khai chưa chèn ⇒ cổng bắt 0 chỗ — tha sẵn bởi từ khoá rút lại lân cận (điểm mù FU-537)
+THU_CHAN_RL121=DAT · 6/6

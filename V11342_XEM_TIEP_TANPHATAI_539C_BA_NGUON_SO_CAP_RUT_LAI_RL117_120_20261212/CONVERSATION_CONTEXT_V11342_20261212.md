@@ -12,6 +12,9 @@ Bài dán là của **TanPhatAI**, tự ghi *«Lượt này em chưa sửa Notio
 ## Agent đã làm gì
 
 1. Đọc mã bộ cào `scraper.py` cả ba nguồn + vòng thử lại `scheduler.py`; đọc nhật ký máy chủ 05 → 11/12 (chỉ đọc) ⇒ xosodaiphat không soát ngày, thắng lượt ghi DB 5/21 miền-ngày.
+
+> ⚠ **ĐÍNH CHÍNH RL-121 — «thắng lượt ghi DB 5/21 miền-ngày» ở bước 1 sai số (V11343, 12/12/2026):** lượt GHI DB thật (lượt đủ đài đầu tiên — job cào chỉ ghi khi đủ đài) 05 → 11/12: xskt 15 · xosodaiphat **3** (05/12 MN · 05/12 MB · 09/12 MB) · minhngoc 3; hai lượt đầu còn lại của xosodaiphat (05/12 MT 2/3 đài · 11/12 MT 1/2 đài) bị cổng đếm đài chặn, xskt ghi. Kết luận xosodaiphat không soát ngày mà vẫn ghi DB thật giữ nguyên ⇒ 539c v2 vẫn phải phủ nguồn này. `dem_luot_ghi_db_out.txt` (evidence V11343) · sổ rút lại (kho riêng) RL-121.
+
 2. Tải trang thật ba nguồn; dựng **539c v2** (đủ ba nguồn, bỏ nguồn sai ngày hoặc không đọc được ngày) trên bản chép; thử 32/32. Chưa cài.
 3. Đặt máy chụp trang ba nguồn **cùng ngày** lúc xổ tối 12/12 (chạy nền), để biết trang xosodaiphat cùng ngày có tiêu đề ngày không.
 4. Bảng phiếu thật vào FINAL 05 → 11/12 (11 dòng = 10 phiếu + combo-no-token).
