@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-15 01:17:49 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-15 01:57:50 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | `FU-539` | `SC1012-1` | Bộ cào 539c v3 + lượt cài gộp — ĐÃ CÀI 14/12 20:31; chờ chạy tự nhiên  | **16/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-496` | `UI1012` | Bộ ảnh giao diện — 7 bộ ảnh chờ anh duyệt (tab «Hiệu quả» A/B | **17/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-501` | `TK0201` | G6 01/01 — bản tin tách trước/sau 02/12 + dòng cổng lợi thế; GỘP FU-32 | **30/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-501` | `TK0201` | G6 01/01 — ĐÃ CÀI 15/12 01:39: cổng nguồn rỗng (FU-327) | **02/01** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 
 ## ⚠ QUÁ HẠN — còn treo
 
@@ -24,7 +24,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11355` — FU493 F05 THU BAN CHEP (2026-12-15)
+**Báo cáo mới nhất:** `V11356` — FU501 G6 CONG NGUON TACH 0212 (2026-12-15)
 
 ---
 

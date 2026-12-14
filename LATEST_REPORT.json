@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-15 01:17:49",
- "tong_thu_muc": 630,
- "latest_version": "V11355",
+ "_sinh_luc_vn": "2026-12-15 01:57:50",
+ "tong_thu_muc": 631,
+ "latest_version": "V11356",
  "latest": {
-  "version": "V11355",
+  "version": "V11356",
   "ngay": "2026-12-15",
-  "chu_de": "FU493 F05 THU BAN CHEP",
-  "thu_muc": "V11355_FU493_F05_THU_BAN_CHEP_20261215",
+  "chu_de": "FU501 G6 CONG NGUON TACH 0212",
+  "thu_muc": "V11356_FU501_G6_CONG_NGUON_TACH_0212_20261215",
   "bao_cao": [
-   "V11355_FU493_F05_THU_BAN_CHEP_20261215/REPORT_V11355.md"
+   "V11356_FU501_G6_CONG_NGUON_TACH_0212_20261215/REPORT_V11356.md"
   ],
   "ngu_canh": [
-   "V11355_FU493_F05_THU_BAN_CHEP_20261215/CONVERSATION_CONTEXT_V11355_20261215.md"
+   "V11356_FU501_G6_CONG_NGUON_TACH_0212_20261215/CONVERSATION_CONTEXT_V11356_20261215.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11356",
+   "ngay": "2026-12-15",
+   "chu_de": "FU501 G6 CONG NGUON TACH 0212",
+   "thu_muc": "V11356_FU501_G6_CONG_NGUON_TACH_0212_20261215",
+   "bao_cao": [
+    "V11356_FU501_G6_CONG_NGUON_TACH_0212_20261215/REPORT_V11356.md"
+   ],
+   "ngu_canh": [
+    "V11356_FU501_G6_CONG_NGUON_TACH_0212_20261215/CONVERSATION_CONTEXT_V11356_20261215.md"
+   ]
+  },
   {
    "version": "V11355",
    "ngay": "2026-12-15",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11342_XEM_TIEP_TANPHATAI_539C_BA_NGUON_SO_CAP_RUT_LAI_RL117_120_20261212/CONVERSATION_CONTEXT_V11342_20261212.md"
-   ]
-  },
-  {
-   "version": "V11341",
-   "ngay": "2026-12-12",
-   "chu_de": "TONG HOP VIEC TU LAM GON SACH 21 CAU CHO ANH CHOT",
-   "thu_muc": "V11341_TONG_HOP_VIEC_TU_LAM_GON_SACH_21_CAU_CHO_ANH_CHOT_20261212",
-   "bao_cao": [
-    "V11341_TONG_HOP_VIEC_TU_LAM_GON_SACH_21_CAU_CHO_ANH_CHOT_20261212/REPORT_V11341.md"
-   ],
-   "ngu_canh": [
-    "V11341_TONG_HOP_VIEC_TU_LAM_GON_SACH_21_CAU_CHO_ANH_CHOT_20261212/CONVERSATION_CONTEXT_V11341_20261212.md"
    ]
   }
  ]

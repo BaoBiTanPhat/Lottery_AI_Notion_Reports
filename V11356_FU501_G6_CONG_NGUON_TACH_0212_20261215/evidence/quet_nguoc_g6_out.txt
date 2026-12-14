@@ -1,0 +1,36 @@
+| tệp | loại | xử lý |
+|---|---|---|
+| `CHANGELOG.md` | TAI_LIEU_LICH_SU | khối version cũ |
+| `docs/DUC_KET_HE_DU_DOAN_20261127.md` | TAI_LIEU_LICH_SU | đúc kết 27/11 |
+| `docs/FOLLOW_UP_TRACKER.md` | TAI_LIEU_LICH_SU | khối FU cũ; khối FU-501 mới prepend ở V11356 |
+| `docs/PLAYBOOK_PERIODIC_FULL_SYSTEM_CHECK.md` | TAI_LIEU_DA_BO_SUNG | dòng 20:30 / 20:40: cổng nguồn rỗng + hai dấu chặn + người đọc mới |
+| `docs/THIET_KE_HE_FINAL_20261130.md` | TAI_LIEU_DA_BO_SUNG | tiêu chí «mỗi tháng»: CHAN / KHONG_DO_DUOC = tháng không đạt |
+| `docs/_BRIEFING_DAU_PHIEN.txt` | SINH_TU_DONG | bản tin đầu phiên, sinh lại mỗi lần chạy _v10920 |
+| `docs/g2_20261129/g2a_cai_20261129.json` | TAI_LIEU_LICH_SU | bằng chứng cài G2a |
+| `docs/g2_20261129/g2a_cai_20261129_dau_ra.txt` | TAI_LIEU_LICH_SU | bằng chứng cài G2a |
+| `docs/phien_20261201/v11220/g6_tong_ket_thang_20261201.txt` | TAI_LIEU_LICH_SU | bản chép lượt 01/12 (định dạng cũ, không có dòng «◆») |
+| `docs/phien_20261202/v11221/soat_trang/du_doan_test/crontab_vps_20261202_0005.txt` | TAI_LIEU_LICH_SU | ảnh chụp crontab |
+| `docs/phien_20261202/v11221/soat_trang/monitoring_2/crontab_vps_20261202_0006.txt` | TAI_LIEU_LICH_SU | ảnh chụp crontab |
+| `docs/phien_20261202/v11226/thu_chan_dau_phien.py` | THU_CHAN_CHAY_LAI | chạy lại 15/12 ⇒ THU_CHAN_DAU_PHIEN_V11226=DAT 4/4 |
+| `docs/phien_20261206/phan_bien/kiem_nguoc.json` | TAI_LIEU_LICH_SU | kết quả phản biện 06/12 |
+| `docs/tong_ket_20261129/bao_cao_cuoi/bu/phuong_phap_goc_owner_107_vi_tri.md` | TAI_LIEU_LICH_SU | báo cáo tổng kết 29/11 |
+| `docs/tong_ket_20261129/bao_cao_cuoi/muc/m04.md` | TAI_LIEU_LICH_SU | báo cáo tổng kết 29/11 |
+| `docs/tong_ket_20261129/bao_cao_cuoi/muc2/m02.md` | TAI_LIEU_LICH_SU | báo cáo tổng kết 29/11 |
+| `docs/tong_ket_20261129/bao_cao_cuoi/muc2/m02_ghep.py` | CODE_LICH_SU | ghép báo cáo tổng kết 29/11 |
+| `docs/tong_ket_20261129/bao_cao_cuoi/muc2/m04.md` | TAI_LIEU_LICH_SU | báo cáo tổng kết 29/11 |
+| `docs/tong_ket_20261129/bao_cao_cuoi/thiet_ke/THIET_KE_FINAL.md` | TAI_LIEU_LICH_SU | thiết kế 29/11 (bản gốc của THIET_KE_HE_FINAL) |
+| `docs/tong_ket_20261129/bao_cao_cuoi/thiet_ke/tk_an_toan_va_rui_ro.md` | TAI_LIEU_LICH_SU | thiết kế 29/11 |
+| `docs/tong_ket_20261129/bao_cao_cuoi/thiet_ke/tk_trung_thuc_va_quyet_dinh_owner.md` | TAI_LIEU_LICH_SU | thiết kế 29/11 |
+| `docs/tong_ket_20261129/quy_luat/quy_luat.md` | TAI_LIEU_LICH_SU | báo cáo quy luật 29/11 |
+| `web/backend/_v10920_session_start.py` | CODE_DA_SUA | mục [7] đọc lượt cuối của bản chép, in dòng «◆», cảnh báo khi thiếu =XONG |
+| `web/backend/_v11212_ghi_tai_lieu.py` | CODE_LICH_SU | ghi tài liệu V11212 |
+| `web/backend/_v11212_kiem_nguon_xo.py` | CODE_DA_SUA | ghi NGUON_XO_V11212= / CONG_NGUON_XO= |
+| `web/backend/_v11212_tong_ket.py` | CODE_DA_SUA | ghi dấu XONG / CHAN_NGUON_RONG / KHONG_DO_DUOC |
+| `web/backend/_v11213_crontab_g2.py` | CODE_KHONG_DOI | chỉ chứa dòng cron + tên log; cron không đổi (md5 crontab giữ nguyên lúc cài) |
+| `web/backend/_v11217_ghi_tai_lieu.py` | CODE_LICH_SU | ghi tài liệu V11217 |
+| `web/backend/_v11217_rut_lai.py` | CODE_LICH_SU | pb_moi() chèn dòng PLAYBOOK một lần (V11217); không cổng nào đòi chữ cũ |
+| `web/backend/_v11220_g6_doc.py` | CODE_LICH_SU | chép log lượt 01/12 vào tệp 20261201 cứng; lượt 01/01 cần bước đọc riêng (FU-501) |
+| `web/backend/_v11226_ghi_tai_lieu.py` | CODE_LICH_SU | ghi tài liệu V11226 |
+
+đếm theo loại: CODE_DA_SUA 3 · CODE_KHONG_DOI 1 · CODE_LICH_SU 6 · SINH_TU_DONG 1 · TAI_LIEU_DA_BO_SUNG 2 · TAI_LIEU_LICH_SU 17 · THU_CHAN_CHAY_LAI 1
+QUET_NGUOC_G6=DAT · 31 tệp, 0 chưa phân loại

@@ -1,0 +1,19 @@
+DB mini 142 MB · kết quả mới nhất 2026-12-12 · ba ngày cuối 2026-12-10 → 2026-12-12
+  ĐẠT  TK1: cũ 0 · mới 0 · mục chung khác: không · [6] mới = [6] cũ tới 01/12: True · mục mới: ['0', '3b', '6b', '8', '9']
+  ĐẠT  TK2: cũ 0 · mới 0 · mục chung khác (kể cả [6]): không · mục mới: ['0', '3b', '8', '9']
+  ĐẠT  TK3: thoát 1 · CHAN True
+  ĐẠT  TK4: xoá 3 dòng · cũ thoát 0 XONG True (không thấy) · mới thoát 1 · bundle:MB = 0: True
+  ĐẠT  TK5: xoá 8 dòng · cũ thoát 0 XONG True (không thấy) · mới thoát 1 · ket_qua_xo:MT = 0: True
+  ĐẠT  TK6: --den 2026-12-20 · cũ thoát 0 XONG True · mới thoát 2 KHONG_DO_DUOC True
+  ĐẠT  TK7: thoát 2 · báo thiếu cổng True
+  ĐẠT  TK8: thoát 0 · ◆ 4 dòng: ◆ cổng nguồn rỗng: ĐẠT — 15/15 nguồn sống · 10/12 → 12/12 | ◆ /choi tách 02/12: trước 02/12 399 miền-ngày THẬT +8.4tr /  | ◆ soát bundle (FU-478): KHOP 479 · LECH 0 · KHONG_LOG 16 · 2 | ◆ cổng lợi thế (12/12, cửa sổ 90 ngày): ĐÓNG cả 3 miền — «mở
+  ĐẠT  XO1: cũ 0 · mới 0 · 65 dòng so · khác 0 dòng · kết luận: NGUON_XO_V11212=KHONG_CO_QUY_LUAT_KHAI_THAC
+  ĐẠT  XO2: thoát 0
+  ĐẠT  XO3: thoát 1
+  ĐẠT  XO4: xoá 8 dòng · cũ thoát 0 chạy hết True · mới thoát 1 không chạy phép True
+  ĐẠT  XO5: --den 2026-12-20 · thoát 2
+  ĐẠT  SS1: in 4/4 dòng ◆
+  ĐẠT  SS2: cảnh báo CHAN có
+  ĐẠT  SS4: chỉ đọc lượt cuối
+  ĐẠT  SS3: khối [7] trùng bản tin đầu phiên cũ
+THU_CHAN_G6=DAT 17/17
