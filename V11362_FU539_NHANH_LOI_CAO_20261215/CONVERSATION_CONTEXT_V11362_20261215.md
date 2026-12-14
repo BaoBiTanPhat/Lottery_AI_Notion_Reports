@@ -40,4 +40,17 @@ phần «kết quả cào tự nhiên từng miền» chờ lượt 15/12 (đọ
 
 ## Kết quả cổng
 
-(bảng kết quả cổng điền ở commit bổ sung, sau khi chạy đủ cổng tài liệu + bộ lọc công khai + cổng báo cáo)
+| cổng | kết quả |
+|---|---|
+| `fu539/thu_dau_cuoi_539.py` (chạy lại 05:21 → 05:25 sau khi sửa commit D7) | `THU_DAU_CUOI_539=DAT` · 14/14 |
+| đối chiếu máy chủ chỉ đọc (kho riêng) | `DOI_CHIEU_539=KHOP` |
+| ghi tài liệu `ghi_tai_lieu_v11362.py --ghi` | `GHI_TAI_LIEU_V11362=XONG` · bốn mặt · governance_seq 674 · mục treo 6 · quá hạn 0 |
+| `_v11062_nang_version.py --kiem` | `NANG_VERSION_V11062=ĐẠT` |
+| `_v11027_so_muc_quan_tri.py` | không mục nào biến mất · không điều mới nào thiếu mặt |
+| `_v20261214_kiem_qd101.py` | `KIEM_QD101=DAT` |
+| `_v10920_decision_ledger.py` | không quyết định nào trôi (1 phép không kết luận được — DB máy dev cũ, RM-01) |
+| `kiem_qd102.py` · `--thu-chan` | `KIEM_QD102=DAT` · `THU_CHAN_QD102=DAT` 8/8 |
+| bộ lọc công khai (so bản riêng ↔ công khai, bỏ CR) | báo cáo + ngữ cảnh: 2 dòng vận hành máy chủ được che · địa chỉ nội bộ được che 2 chỗ · tệp kết quả bộ thử khác 0 dòng |
+| `_v11085_cong_rut_lai.py --tep` · `_v11088_cong_cua_so_chon.py --tep` (bản công khai) | `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` |
+| cổng báo cáo ① toàn dải · ② `V11362` | ① 397/436 đạt + 39 bản nợ di sản miễn trừ · ② 1/1 |
+| commit | riêng `71fe8e5` · công khai `ee348cf` |
