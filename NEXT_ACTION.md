@@ -2,53 +2,29 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-14 17:51:47 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-14 19:05:34 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-537` | `KS1512` | Cổng rút lại — thêm ca V11344: cổng như nay tha 7/7 câu sai (4 vì «khô | **15/12** | `OWNER_DECISION_NEEDED` |
-| `FU-285` | `DO0709` | Bản đóng băng vs bản học lại ML — GIỮ MỞ BLOCKED (đối chiếu FU-459, V1 | **15/12** | `BLOCKED` |
-| `FU-154` | `TDLX-154` | V88 6 tab mới (Phase Checkpoints trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` | **15/12** | `MEASURED_ROOT_CAUSE` |
-| `FU-155` | `TDLX-155` | V89 6 tab (Phase Findings trống) — GIỮ MỞ `MEASURED_ROOT_CAUSE` (agent | **15/12** | `MEASURED_ROOT_CAUSE` |
-| `FU-318` | `KS0811` | M-C canh trôi đặc trưng (PSI) — GIỮ MỞ `READY_NOT_DEPLOYED` (đối chiếu | **15/12** | `READY_NOT_DEPLOYED` |
-| `FU-539` | `SC1012-1` | Kết quả xổ DB — v2 chưa đủ: 7 ca bộ cào chưa bắt (hai nguồn khác số cù | **16/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-524` | `QD1312-4` | Q7 — giữ nguyên ba lớp; số đúng (RL-122): tắt nóng/lạnh đổi ≥ 1 thẻ FI | **16/12** | `OWNER_DECISION_NEEDED` |
-| `FU-531` | `QD1312-6` | Q12 — đề xuất CHOT_1_SO «tính như CHỐT» RÚT (RL-119): hợp đồng nhãn th | **16/12** | `OWNER_DECISION_NEEDED` |
-| `FU-496` | `UI1012` | /app | **16/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-478` | `SC1612` | final_bundles.created_at là giờ tạo LẦN ĐẦU — thước _v11212.bundle() ( | **16/12** | `MEASURED_BUT_NOT_FIXED` |
-| `FU-294` | `KS1612` | ĐỔI THỂ THỨC: quét theo THỰC THỂ, không theo từ khoá — GIỮ — agent làm | **16/12** | `MEASURED_ROOT_CAUSE` |
-| `FU-296` | `KS1612-1` | Cổng chặn luật cứng trỏ vào lớp chết — GIỮ — agent làm (rà mục quá hạn | **16/12** | `MEASURED_ROOT_CAUSE` |
-| `FU-533` | `DO1312-1` | B/C — kế hoạch A (đối chiếu nguồn) ĐÃ CHẠY 60 ngày × 3 miền ⇒ FU-539;  | **24/12** | `AWAITING_OWNER_OK` |
-| `FU-501` | `TK0201` | Bản tin tháng G6 (01/01): ghi điểm cắt /choi 02/12 + dòng cổng lợi thế | **01/01** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-539` | `SC1012-1` | Bộ cào kết quả xổ 539c v3 + MỘT lượt cài gộp (FU-434 | **16/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-496` | `UI1012` | Bộ ảnh giao diện GỘP một lần duyệt — /app | **17/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-501` | `TK0201` | G6 01/01 — bản tin tách trước/sau 02/12 + dòng cổng lợi thế; GỘP FU-32 | **30/12** | `MEASURED_BUT_NOT_FIXED` |
 
 ## ⚠ QUÁ HẠN — còn treo
 
-**18 mục** quá hạn còn treo trong cửa sổ; in 14 mục cũ nhất.
+**0 mục** quá hạn còn treo trong cửa sổ; in 0 mục cũ nhất.
 
-| mã | mã đọc | việc | hạn | trạng thái |
-|---|---|---|---|---|
-| `FU-462` | `DD0912-4` | Dời ảnh chụp DB cũ — điều kiện 7/7 đêm ĐẠT; hồ sơ phạm vi: khuyến nghị | **QUÁ HẠN** 09/12 | `OWNER_DECISION_NEEDED` |
-| `FU-500` | `UI0912` | Trang Cài đặt — khoá theo QD + ô Fix 7 theo miền: ảnh khung ④ (FU-523  | **QUÁ HẠN** 09/12 | `OWNER_DECISION_NEEDED` |
-| `FU-488` | `DD1312-2` | Cấu hình chết mt_rerun_post_mn_boost (nhãn metadata trong bundle) + 3  | **QUÁ HẠN** 13/12 | `MEASURED_BUT_NOT_FIXED` |
-| `FU-541` | `DO1312-2` | Phép cộng đuôi ĐB MT vào LSTM MB — (a) tạm giữ như đang chạy trong lúc | **QUÁ HẠN** 13/12 | `OWNER_DECISION_NEEDED` |
-| `FU-516` | `KS1312-5` | 3 model token ACTIVE ngoài đội — đã ghi hiểm hoạ cửa khẩn cấp vào F05; | **QUÁ HẠN** 13/12 | `OWNER_DECISION_NEEDED` |
-| `FU-434` | `SC1312-3` | Nhánh hết giờ không ghi dòng chẩn đoán — đọc mã: giả thuyết «dòng trùn | **QUÁ HẠN** 13/12 | `MEASURED_ROOT_CAUSE_FOUND` |
-| `FU-263` | `DD1312` | Cấu hình web — tệp thừa lẫn trong cấu hình đang bật ĐÃ SẠCH (0 tệp); c | **QUÁ HẠN** 13/12 | `MEASURED_BUT_NOT_FIXED` |
-| `FU-542` | `SC1312-8` | Hai lỗi tiềm ẩn phía AI — vế (i) bản vá ĐÃ CHUẨN BỊ (roster chỉ tính c | **QUÁ HẠN** 13/12 | `OWNER_DECISION_NEEDED` |
-| `FU-540` | `QD1312-7` | Xiên 2 ngày ghi đè bạch thủ MN: theo hạng 1 + 2 (như nay) hay chứa bạc | **QUÁ HẠN** 13/12 | `OWNER_DECISION_NEEDED` |
-| `FU-538` | `KS1312-3` | Lịch sử /choi — ẢNH ĐỀ XUẤT hai tình huống (thiếu đài | **QUÁ HẠN** 13/12 | `AWAITING_OWNER_OK` |
-| `FU-493` | `KS1312-2` | Học lại: seed + cổng kiểm hợp lệ + lưới đỡ — QD-100 điểm 7: kế hoạch t | **QUÁ HẠN** 13/12 | `MEASURED_BUT_NOT_FIXED` |
-| `FU-523` | `UI1312` | Ảnh đề xuất v2 phần 1 — điều kiện ①–④ đã kiểm (QD-100 điểm 4), ảnh bản | **QUÁ HẠN** 13/12 | `AWAITING_OWNER_OK` |
-| `FU-529` | `QD1312-5` | Q10 «hai lựa chọn» — ảnh 4 lựa chọn bằng ví dụ thật + chi phí nếu chơi | **QUÁ HẠN** 13/12 | `OWNER_DECISION_NEEDED` |
-| `FU-429` | `SC1312-2` | Ghi đè MN V10640: bản ghi FINAL mô tả số TRƯỚC ghi đè — phạm vi mở rộn | **QUÁ HẠN** 13/12 | `MEASURED_ROOT_CAUSE_FOUND` |
+*Không có mục nào.*
+
+> 🔒 **1 mục vận hành / an toàn máy chủ** trong cửa sổ — chỉ ghi ở kho riêng, không in ở kho công khai.
 
 > ⚠ **Ngoài cửa sổ còn 1 mục quá hạn lâu hơn 14 ngày** (cũ nhất hạn 08/08/2026). `QD-066` xếp chúng vào việc *dọn sổ*, nên bảng trên không liệt kê — **không có nghĩa là hết nợ**. Danh sách đủ: `docs/FOLLOW_UP_TRACKER.md`.
 
 ---
 
-**Báo cáo mới nhất:** `V11345` — XEM TIEP TANPHATAI RUT LAI RL122 126 BA AI FU543 (2026-12-14)
+**Báo cáo mới nhất:** `V11346` — DON SO THEO DOI 34 CON 6 (2026-12-14)
 
 ---
 
