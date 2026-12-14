@@ -1,0 +1,33 @@
+FU-496 v2-11 (+ v2-6) — chạy NGUYÊN VĂN mã trang trong Node, đồng hồ giả. «đúng» = ô ngày ra đúng ngày lịch VN của mốc giờ.
+Mốc giờ VN: 15/12/2026 00:00 · 15/12/2026 03:00 · 15/12/2026 06:59 · 15/12/2026 07:00 · 15/12/2026 09:00 · 15/12/2026 23:59 · 01/01/2027 03:00 · 31/12/2026 23:59
+
+chỗ                                          múi giờ máy         TRƯỚC đúng  SAU đúng
+search.html ô «Ngày xổ» + 4 nút nhanh        Asia/Ho_Chi_Minh          4/8      8/8
+search.html ô «Ngày xổ» + 4 nút nhanh        UTC                       4/8      8/8
+search.html ô «Ngày xổ» + 4 nút nhanh        America/New_York          4/8      8/8
+accuracy.js «Từ ngày / Đến ngày»             Asia/Ho_Chi_Minh          4/8      8/8
+accuracy.js «Từ ngày / Đến ngày»             UTC                       4/8      8/8
+accuracy.js «Từ ngày / Đến ngày»             America/New_York          4/8      8/8
+pnl-tracker.html todayVN() ô «Ngày»          Asia/Ho_Chi_Minh          4/8      8/8
+pnl-tracker.html todayVN() ô «Ngày»          UTC                       8/8      8/8
+pnl-tracker.html todayVN() ô «Ngày»          America/New_York          6/8      8/8
+settings.js:926 ô ngày tab «Lý giải»         Asia/Ho_Chi_Minh          4/8      8/8
+settings.js:926 ô ngày tab «Lý giải»         UTC                       4/8      8/8
+settings.js:926 ô ngày tab «Lý giải»         America/New_York          4/8      8/8
+settings.js:1705 «hôm nay» trọng số nguồn    Asia/Ho_Chi_Minh          4/8      8/8
+settings.js:1705 «hôm nay» trọng số nguồn    UTC                       4/8      8/8
+settings.js:1705 «hôm nay» trọng số nguồn    America/New_York          4/8      8/8
+
+Ví dụ TRƯỚC sai (máy đặt giờ VN — như máy owner):
+  TRƯỚC search (máy giờ VN) mốc 15/12 00:00: ra {'homnay': '2026-12-14', 'q0': '2026-12-14', 'q1': '2026-12-13', 'q2': '2026-12-12', 'q7': '2026-12-07'} — đúng phải {'homnay': '2026-12-15', 'q0': '2026-12-15', 'q1': '2026-12-14', 'q2': '2026-12-13', 'q7': '2026-12-08'}
+  TRƯỚC search (máy giờ VN) mốc 15/12 03:00: ra {'homnay': '2026-12-14', 'q0': '2026-12-14', 'q1': '2026-12-13', 'q2': '2026-12-12', 'q7': '2026-12-07'} — đúng phải {'homnay': '2026-12-15', 'q0': '2026-12-15', 'q1': '2026-12-14', 'q2': '2026-12-13', 'q7': '2026-12-08'}
+  TRƯỚC accuracy (máy giờ VN) mốc 15/12 00:00: ra {'den': '2026-12-14', 'tu': '2026-11-14'} — đúng phải {'den': '2026-12-15', 'tu': '2026-11-15'}
+  TRƯỚC accuracy (máy giờ VN) mốc 15/12 03:00: ra {'den': '2026-12-14', 'tu': '2026-11-14'} — đúng phải {'den': '2026-12-15', 'tu': '2026-11-15'}
+  TRƯỚC pnl (máy giờ VN) mốc 15/12 00:00: ra {'homnay': '2026-12-14'} — đúng phải {'homnay': '2026-12-15'}
+  TRƯỚC pnl (máy giờ VN) mốc 15/12 03:00: ra {'homnay': '2026-12-14'} — đúng phải {'homnay': '2026-12-15'}
+  TRƯỚC set926 (máy giờ VN) mốc 15/12 00:00: ra {'homnay': '2026-12-14'} — đúng phải {'homnay': '2026-12-15'}
+  TRƯỚC set926 (máy giờ VN) mốc 15/12 03:00: ra {'homnay': '2026-12-14'} — đúng phải {'homnay': '2026-12-15'}
+  TRƯỚC set1705 (máy giờ VN) mốc 15/12 00:00: ra {'homnay': '2026-12-14'} — đúng phải {'homnay': '2026-12-15'}
+  TRƯỚC set1705 (máy giờ VN) mốc 15/12 03:00: ra {'homnay': '2026-12-14'} — đúng phải {'homnay': '2026-12-15'}
+
+TRƯỚC sai 20 ca ở máy giờ VN · SAU sai 0 ca trên cả 3 múi giờ
