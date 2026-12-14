@@ -38,3 +38,5 @@
 - `_v10920_decision_ledger.py` ⇒ không quyết định nào trôi; 23 đã bị thay; 1 phép không kết luận được vì DB local cũ (như các lượt trước, RM-01).
   - Lần chạy đầu agent gọi từ thư mục `web/backend` ⇒ công cụ không thấy sổ (đường dẫn tương đối) và báo lỗi; cổng báo cáo cũng đếm sai phạm vi. Chạy lại từ gốc kho thì đúng; lượt chạy nhầm không để lại tệp nào.
 - `_v10921_report_gate.py` ① trước khi đẩy công khai: thiếu đúng V11349 (đúng thứ tự — chưa đẩy).
+- Sau khi đẩy công khai (ee46690): ① toàn dải ⇒ **384/423 bản đạt** + 39 bản nợ di sản miễn trừ, mã thoát 0 · ② `V11349` ⇒ **ĐẠT**.
+- Bản riêng ↔ bản công khai: REPORT · CONTEXT · 3 tệp bằng chứng (`de_xuat_cai_dat.py` · `du_lieu_a3b.json` · `anh_a3b.png`) giống nhau; dòng «TanPhatAI cần làm:» = 1.
