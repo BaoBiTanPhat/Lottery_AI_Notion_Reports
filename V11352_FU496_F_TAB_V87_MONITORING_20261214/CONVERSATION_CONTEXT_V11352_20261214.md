@@ -40,6 +40,8 @@
 | `_v11027_so_muc_quan_tri.py` | không mất mục |
 | `_v20261214_kiem_qd101.py` | `KIEM_QD101=DAT` |
 | `_v10920_decision_ledger.py` | không mục nào trôi; 1 phép chưa kết luận được vì bản DB ở máy dev cũ (RM-01, như các phiên trước) |
-| `_v11085` · `_v11088` (`--tep`) | SẠCH trên báo cáo, bản ngữ cảnh và `de_xuat_f.py` |
+| `_v11085` · `_v11088` (`--tep`) | SẠCH trên báo cáo, bản ngữ cảnh và `de_xuat_f.py`; chạy lại trên bản công khai: SẠCH |
+| `_v10921_report_gate.py` ① sau khi đẩy | 387/426 bản đạt + 39 bản nợ di sản miễn trừ (QD-075 k7 · QD-086 C8) |
+| `_v10921_report_gate.py V11352` ② sau khi đẩy | 1/1 đạt — đủ 9 phần, đã commit, evidence 1 tệp (ảnh) |
 
 Bằng chứng công khai: `anh_f.png`. Chỉ ở kho riêng: `de_xuat_f.py` (bộ lọc công khai làm gãy — mục «Vấp ở đâu»), script đọc máy chủ, dữ liệu payload (`du_lieu_f.json`), script dựng ảnh (đường dẫn ổ đĩa) và tệp HTML ảnh.
