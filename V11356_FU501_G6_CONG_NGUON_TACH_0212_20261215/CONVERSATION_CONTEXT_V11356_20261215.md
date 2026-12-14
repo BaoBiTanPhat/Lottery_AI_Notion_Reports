@@ -54,7 +54,10 @@
 | `KIEM_QD101` (trong `ghi_tai_lieu`) | `DAT` |
 | `_v10920_decision_ledger.py` | không quyết định nào trôi; 1 phép không kết luận được — DB local cũ hơn 6 giờ (RM-01), không phải trôi |
 | `_v11085` · `_v11088 --tep` | `SACH` trên báo cáo (sau khi thêm ghi chú cửa sổ ở mục 3.4) |
-| bộ lọc công khai · cổng báo cáo ① ② · commit | điền sau khi đẩy |
+| bộ lọc công khai | `DAY_CONG_KHAI=SACH` · 5 tệp; REPORT bỏ đúng 2 dòng dự kiến (dòng vận hành / an toàn máy chủ ở mục 2 · mục 8) + che 1 đường dẫn máy dev; CONTEXT che 1 đường dẫn máy dev; 3 tệp bằng chứng khớp kho riêng từng chữ (bỏ qua ký tự CR) · `_v11085` · `_v11088` `SACH` trên bản công khai |
+| cổng báo cáo ① toàn dải | `391/430 BẢN ĐẠT` + 39 bản nợ di sản miễn trừ (QD-075 k7 · QD-086 C8) |
+| cổng báo cáo ② `V11356` | `1/1 BẢN ĐƯỢC CHỈ ĐỊNH ĐẠT` |
+| commit | kho riêng `beedfa8` (nhánh `fu438/admin-only-p0a`) · kho công khai `fcd61f0` (`main`) — cả hai đã đẩy |
 
 **Bằng chứng công khai:** `thu_chan_g6.py` · `thu_chan_g6_out.txt` · `quet_nguoc_g6_out.txt`.
 
