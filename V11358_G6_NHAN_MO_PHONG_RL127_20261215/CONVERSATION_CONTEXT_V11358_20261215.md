@@ -33,7 +33,18 @@
 
 ## Kết quả cổng
 
-*(điền sau khi chạy)*
+| cổng | kết quả |
+|---|---|
+| `ghi_tai_lieu_v11358.py` chạy khô → `--ghi` | `GHI_TAI_LIEU_V11358=XONG` · governance_seq 670 · 6 mục treo · quá hạn 0 |
+| `_v11062_nang_version.py --kiem` | `NANG_VERSION_V11062=ĐẠT` |
+| `_v11027_so_muc_quan_tri.py` | không mục nào biến mất |
+| `_v20261214_kiem_qd101.py` | `KIEM_QD101=DAT` (28/28 mục còn nhãn đóng) |
+| `_v10920_decision_ledger.py` | không quyết định nào trôi; 1 phép không kết luận được (DB local cũ — RM-01, không đọc thành trôi) |
+| bộ lọc công khai (`day_cong_khai.py`) | `DAY_CONG_KHAI=SACH`, 8 tệp; diff riêng ↔ công khai (bỏ CR): REPORT 0 · bằng chứng 0 · CONTEXT 1 dòng che (dòng «chỉ ở kho riêng», dự kiến) |
+| `_v11085` / `_v11088` trên bản công khai (REPORT + CONTEXT V11358, REPORT V11356 có ghi chú RL-127) | `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` |
+| cổng báo cáo ① toàn dải | 393/432 đạt + 39 bản nợ di sản miễn trừ |
+| cổng báo cáo ② V11358 | 1/1 |
+| commit | kho riêng `33744c9` · công khai `c846ab5` |
 
 **Bằng chứng công khai:** `thu_g6_nhan.py` · `thu_g6_nhan_out.txt` · `khoi7_ban_tin_cu_20261215_0247.txt` · `rut_lai_rl127.py` ·
 `thu_chan_rl127_truoc_chen_out.txt` · `thu_chan_rl127_out.txt`.
