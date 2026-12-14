@@ -1,0 +1,13 @@
+MN: 3 lượt AI chính thức · DAT
+   ✓ gemini-2.5-flash     CONTEXT_ONLY_V2 · PB-22.0 · contam 0 · rules True/17 · prompt 14849 ký tự · gói 585 · lane all
+   ✓ gpt-oss-120b         CONTEXT_ONLY_V2 · PB-22.0 · contam 0 · rules True/17 · prompt 14849 ký tự · gói 585 · lane all
+   ✓ claude-opus-4-6      CONTEXT_ONLY_V2 · PB-22.0 · contam 0 · rules True/17 · prompt 14849 ký tự · gói 585 · lane all
+MT: 3 lượt AI chính thức · DAT
+   ✓ gemini-2.5-flash     CONTEXT_ONLY_V2 · PB-22.0 · contam 0 · rules True/17 · prompt 15203 ký tự · gói 585 · lane all
+   ✓ gpt-oss-120b         CONTEXT_ONLY_V2 · PB-22.0 · contam 0 · rules True/17 · prompt 15203 ký tự · gói 585 · lane all
+   ✓ claude-opus-4-6      CONTEXT_ONLY_V2 · PB-22.0 · contam 0 · rules True/17 · prompt 15203 ký tự · gói 585 · lane all
+MB: 3 lượt AI chính thức · DAT
+   ✓ gemini-2.5-flash     CONTEXT_ONLY_V2 · PB-22.0 · contam 0 · rules True/17 · prompt 15352 ký tự · gói 692 · lane all
+   ✓ gpt-oss-120b         CONTEXT_ONLY_V2 · PB-22.0 · contam 0 · rules True/17 · prompt 15352 ký tự · gói 692 · lane all
+   ✓ claude-opus-4-6      CONTEXT_ONLY_V2 · PB-22.0 · contam 0 · rules True/17 · prompt 15352 ký tự · gói 692 · lane all
+KQ_TRACE_20261214=DAT · MN DAT · MT DAT · MB DAT

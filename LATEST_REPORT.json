@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-14 22:58:18",
- "tong_thu_muc": 627,
- "latest_version": "V11352",
+ "_sinh_luc_vn": "2026-12-14 23:36:39",
+ "tong_thu_muc": 628,
+ "latest_version": "V11353",
  "latest": {
-  "version": "V11352",
+  "version": "V11353",
   "ngay": "2026-12-14",
-  "chu_de": "FU496 F TAB V87 MONITORING",
-  "thu_muc": "V11352_FU496_F_TAB_V87_MONITORING_20261214",
+  "chu_de": "FU496 V2 3 DOCTRINE DU DOAN TEST",
+  "thu_muc": "V11353_FU496_V2_3_DOCTRINE_DU_DOAN_TEST_20261214",
   "bao_cao": [
-   "V11352_FU496_F_TAB_V87_MONITORING_20261214/REPORT_V11352.md"
+   "V11353_FU496_V2_3_DOCTRINE_DU_DOAN_TEST_20261214/REPORT_V11353.md"
   ],
   "ngu_canh": [
-   "V11352_FU496_F_TAB_V87_MONITORING_20261214/CONVERSATION_CONTEXT_V11352_20261214.md"
+   "V11353_FU496_V2_3_DOCTRINE_DU_DOAN_TEST_20261214/CONVERSATION_CONTEXT_V11353_20261214.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11353",
+   "ngay": "2026-12-14",
+   "chu_de": "FU496 V2 3 DOCTRINE DU DOAN TEST",
+   "thu_muc": "V11353_FU496_V2_3_DOCTRINE_DU_DOAN_TEST_20261214",
+   "bao_cao": [
+    "V11353_FU496_V2_3_DOCTRINE_DU_DOAN_TEST_20261214/REPORT_V11353.md"
+   ],
+   "ngu_canh": [
+    "V11353_FU496_V2_3_DOCTRINE_DU_DOAN_TEST_20261214/CONVERSATION_CONTEXT_V11353_20261214.md"
+   ]
+  },
   {
    "version": "V11352",
    "ngay": "2026-12-14",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11339_VI_SAO_FINAL_BO_SO_AI_CACH_TINH_TOTAL_133_NGAY_20261212/CONVERSATION_CONTEXT_V11339_20261212.md"
-   ]
-  },
-  {
-   "version": "V11338",
-   "ngay": "2026-12-12",
-   "chu_de": "MN MT TRUOT 1011 KHONG THAY DOI XSKT 0812 LA 0109",
-   "thu_muc": "V11338_MN_MT_TRUOT_1011_KHONG_THAY_DOI_XSKT_0812_LA_0109_20261212",
-   "bao_cao": [
-    "V11338_MN_MT_TRUOT_1011_KHONG_THAY_DOI_XSKT_0812_LA_0109_20261212/REPORT_V11338.md"
-   ],
-   "ngu_canh": [
-    "V11338_MN_MT_TRUOT_1011_KHONG_THAY_DOI_XSKT_0812_LA_0109_20261212/CONVERSATION_CONTEXT_V11338_20261212.md"
    ]
   }
  ]
