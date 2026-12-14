@@ -1,0 +1,231 @@
+FU-539 — job cào ĐẦU–CUỐI trên BẢN CHÉP (máy dev · khoá mạng · DB rỗng mới tạo · không đụng web/backend, không đụng máy chủ)
+  ngày thử 2026-12-12 (thứ Bảy: MN 4 đài · MT 3 · MB 1) · nguồn giả = bộ đọc thật trên trang thật đã lưu (chi_thi_1212/fu539c2/trang)
+  sha bản chép (= kho): scraper.py a054707384a43678 · scheduler.py 6f7097a987b891c8 · database.py 2279b9a538d4c51f · _v11180_lich_dai.py 9521725d04dc9c25 · station_identity.py 1ee0d2379f72f018 · vn_timezone.py 9941a053ac00aae7 · _v20261215_canh_bao_luot_ai.py 52011859471f9696 · _v10782_freeze.py 0e96816092d285fe · model_registry.py 4d421b4dedbfe949
+
+■ N0 · MN bình thường — ba nguồn khớp
+  · buoc=cào MN 16:30 · dong_ho_giay=0 · that_giay=2.0
+  · buoc=cổng thượng nguồn MT · mo=True · ghi_chu=MN:4/4,D2=OK
+  ghi lottery_results: MN 4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM']
+  daily_stats: {'mn_updated': 1, 'mn_verified': 1}
+  scrape_failures.log: 0 dòng · scheduler_logs WARNING/ERROR: 0
+  dấu STATION_COVERAGE ×1: 🏷️ [STATION_COVERAGE] MN T7: 4/4 = COMPLETE
+  dấu REGION_FROZEN_H2_ONLY ×1: 🔒 [REGION_FROZEN_H2_ONLY] MN 2026-12-12: verify complete, H2 rescrape path frozen. ⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).
+  system_alerts: KHÔNG dòng nào
+  lượt sau được gọi: verify_prediction(2026-12-12, MN) 16:30:00 · verify_final_bundle(2026-12-12, MN) 16:30:00 · classify_day_status(2026-12-12, MN, source=auto_verify) 16:30:00 · _v11210_bao_thieu_model(2026-12-12, MN) 16:30:00 · _materialize_closeout_measurements(2026-12-12, MN) 16:30:00 · _rerun_free_models_after_scrape(2026-12-12, trigger_region=MN) 16:30:00 · _run_ai_predict_job(MT, run_source=ai_chain) 16:30:00 [cổng thượng nguồn lúc gọi: MỞ (MN:4/4,D2=OK)]
+
+■ A1 · MN: nguồn về trước THIẾU đài (xsdp 3/4, về trước), hai nguồn kia đủ
+  · buoc=cào MN 16:30 · dong_ho_giay=0 · that_giay=2.0
+  · buoc=cổng thượng nguồn MT · mo=True · ghi_chu=MN:4/4,D2=OK
+  ghi lottery_results: MN 4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM']
+  daily_stats: {'mn_updated': 1, 'mn_verified': 1}
+  scrape_failures.log: 0 dòng · scheduler_logs WARNING/ERROR: 0
+  dấu STATION_COVERAGE ×1: 🏷️ [STATION_COVERAGE] MN T7: 4/4 = COMPLETE
+  dấu REGION_FROZEN_H2_ONLY ×1: 🔒 [REGION_FROZEN_H2_ONLY] MN 2026-12-12: verify complete, H2 rescrape path frozen. ⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).
+  system_alerts: KHÔNG dòng nào
+  lượt sau được gọi: verify_prediction(2026-12-12, MN) 16:30:00 · verify_final_bundle(2026-12-12, MN) 16:30:00 · classify_day_status(2026-12-12, MN, source=auto_verify) 16:30:00 · _v11210_bao_thieu_model(2026-12-12, MN) 16:30:00 · _materialize_closeout_measurements(2026-12-12, MN) 16:30:00 · _rerun_free_models_after_scrape(2026-12-12, trigger_region=MN) 16:30:00 · _run_ai_predict_job(MT, run_source=ai_chain) 16:30:00 [cổng thượng nguồn lúc gọi: MỞ (MN:4/4,D2=OK)]
+
+■ A2 · MN: MỌI nguồn thiếu TP. HCM suốt 30 phút (3/4) — rồi MT cào bình thường 17:30
+  · buoc=cào MN 16:30 · dong_ho_giay=1650 · that_giay=8.8
+  · buoc=cổng thượng nguồn MT · mo=False · ghi_chu=MN:3/4,D2=OK
+  · buoc=dự phòng MT 16:42 · goi=hàm thật (cổng đóng) · ghi_chu=MN:3/4,D2=OK
+  · buoc=D7 MT (lượt 16:53) · trang_thai=CHUA_CHAY · ghi=ghi AI_RUN_NOT_STARTED CRITICAL · cau=MT 2026-12-12: KHÔNG CÓ LƯỢT AI nào bắt đầu trước giờ phán 16:53 (không dấu RUNNING) · AI đã lưu 0/3 (thiếu claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b) · combo-super chưa có · bundle chưa có · dấu gần nhất: 05:22:03 [AI_TOKEN_STATE] MT 2026-12-12: state=BLOCKED_PRECONDITION run_id=MT_2026-12-12_65eb97a6 source=fallback reason=MN:3/4,D2=OK · hạn 16:58.
+  · buoc=cào MT 17:30 · dong_ho_giay=0 · that_giay=1.0
+  · buoc=cổng thượng nguồn MB · mo=False · ghi_chu=MN:3/4,D2=OK | MT:3/3,D2=OK
+  · buoc=dự phòng MB 17:42 · goi=hàm thật (cổng đóng) · ghi_chu=MN:3/4,D2=OK | MT:3/3,D2=OK
+  ghi lottery_results: MN 3 đài ['Bình Phước', 'Hậu Giang', 'Long An'] · MT 3 đài ['Quảng Ngãi', 'Đà Nẵng', 'Đắk Nông']
+  daily_stats: {'mn_updated': 1, 'mt_updated': 1, 'mt_verified': 1}
+  scrape_failures.log: 0 dòng · scheduler_logs WARNING/ERROR: 5
+  dấu COMPLETENESS_RETRY ×30: [COMPLETENESS_RETRY] MN D1=3/4 D2=OK (retry 30/30) -- waiting 60s...
+  dấu STATION_COVERAGE ×3: 🏷️ [STATION_COVERAGE] MT T7: 3/3 = COMPLETE
+  dấu STATION_INCOMPLETE ×1: ⚠️ [STATION_INCOMPLETE] MN 2026-12-12: got 3/4 stations. Missing: ['TP. HCM']. Present: ['Bình Phước', 'Hậu Giang', 'Long An']
+  dấu VERIFY_DEFERRED ×1: ⏳ [VERIFY_DEFERRED] MN 2026-12-12: station_coverage=PARTIAL (3/4). Chưa dò: H2 đã nghỉ (V17.11) ⇒ KHÔNG có lượt cào lại/dò theo lịch; dò xảy ra khi chạy tay _delayed_rescrape_job (cào lại + force_reverify — F05 · FU-527) hoặc khi 
+  dấu DOWNSTREAM_BLOCKED ×1: 🚫 [DOWNSTREAM_BLOCKED] MN 2026-12-12: rerun + AI chain BLOCKED (B-STRICT: _cov_flag=PARTIAL, requires COMPLETE). D1=3/4 D2=OK. Chuỗi rerun + AI KHÔNG tự chạy lại (H2 đã nghỉ — V17.11): chạy tay sau khi đủ đài (F05 · FU-527).
+  dấu REGION_FROZEN_H2_ONLY ×1: 🔒 [REGION_FROZEN_H2_ONLY] MT 2026-12-12: verify complete, H2 rescrape path frozen. ⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).
+  dấu FALLBACK_BLOCKED ×2: 🚫 [FALLBACK_BLOCKED] MB (2026-12-12): fallback cron BLOCKED. Upstream actuals not complete (MN:3/4,D2=OK | MT:3/3,D2=OK). B-STRICT policy: no predict on unverified upstream context. Will execute via H2 cascade or next main-flow co
+  dấu BLOCKED_PRECONDITION ×2: [AI_TOKEN_STATE] MB 2026-12-12: state=BLOCKED_PRECONDITION run_id=MB_2026-12-12_09911e74 source=fallback reason=MN:3/4,D2=OK | MT:3/3,D2=OK
+  system_alerts: AI_RUN_NOT_STARTED/CRITICAL: MT 2026-12-12: KHÔNG CÓ LƯỢT AI nào bắt đầu trước giờ phán 16:53 (không dấu RUNNING) · AI đã lưu 0/3 (thiếu claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b) · c
+  lượt sau được gọi: verify_prediction(2026-12-12, MT) 17:30:00 · verify_final_bundle(2026-12-12, MT) 17:30:00 · classify_day_status(2026-12-12, MT, source=auto_verify) 17:30:00 · _v11210_bao_thieu_model(2026-12-12, MT) 17:30:00 · _materialize_closeout_measurements(2026-12-12, MT) 17:30:00 · _rerun_free_models_after_scrape(2026-12-12, trigger_region=MT) 17:30:00 · _run_ai_predict_job(MB, run_source=ai_chain) 17:30:00 [cổng thượng nguồn lúc gọi: ĐÓNG (MN:3/4,D2=OK | MT:3/3,D2=OK)]
+
+■ B1 · MN: hai chọi một — xskt về trước sai một ô G4 Long An, xsdp + minhngoc khớp nhau
+  · buoc=cào MN 16:30 · dong_ho_giay=0 · that_giay=2.0
+  · buoc=cổng thượng nguồn MT · mo=True · ghi_chu=MN:4/4,D2=OK
+  ghi lottery_results: MN 4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM']
+  daily_stats: {'mn_updated': 1, 'mn_verified': 1}
+  scrape_failures.log: 0 dòng · scheduler_logs WARNING/ERROR: 0
+  dấu STATION_COVERAGE ×1: 🏷️ [STATION_COVERAGE] MN T7: 4/4 = COMPLETE
+  dấu REGION_FROZEN_H2_ONLY ×1: 🔒 [REGION_FROZEN_H2_ONLY] MN 2026-12-12: verify complete, H2 rescrape path frozen. ⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).
+  system_alerts: KHÔNG dòng nào
+  lượt sau được gọi: verify_prediction(2026-12-12, MN) 16:30:00 · verify_final_bundle(2026-12-12, MN) 16:30:00 · classify_day_status(2026-12-12, MN, source=auto_verify) 16:30:00 · _v11210_bao_thieu_model(2026-12-12, MN) 16:30:00 · _materialize_closeout_measurements(2026-12-12, MN) 16:30:00 · _rerun_free_models_after_scrape(2026-12-12, trigger_region=MN) 16:30:00 · _run_ai_predict_job(MT, run_source=ai_chain) 16:30:00 [cổng thượng nguồn lúc gọi: MỞ (MN:4/4,D2=OK)]
+
+■ B2 · MT: một chọi một — hai nguồn khác ĐB Đà Nẵng, nguồn thứ ba không có, suốt 30 phút
+  · buoc=cào MN 16:30 · dong_ho_giay=0 · that_giay=1.7
+  · buoc=cào MT 17:30 · dong_ho_giay=1650 · that_giay=13.9
+  · buoc=cổng thượng nguồn MB · mo=False · ghi_chu=MN:4/4,D2=OK | MT:0/3,D2=OK
+  · buoc=dự phòng MB 17:42 · goi=hàm thật (cổng đóng) · ghi_chu=MN:4/4,D2=OK | MT:0/3,D2=OK
+  · buoc=D7 MB (lượt 17:53) · trang_thai=CHUA_CHAY · ghi=ghi AI_RUN_NOT_STARTED CRITICAL · cau=MB 2026-12-12: KHÔNG CÓ LƯỢT AI nào bắt đầu trước giờ phán 17:53 (không dấu RUNNING) · AI đã lưu 0/3 (thiếu claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b) · combo-super chưa có · bundle chưa có · dấu gần nhất: 05:22:38 [AI_TOKEN_STATE] MB 2026-12-12: state=BLOCKED_PRECONDITION run_id=MB_2026-12-12_18b7cd4a source=fallback reason=MN:4/4,D2=OK | MT:0/3,D2=OK · hạn 17:58.
+  ghi lottery_results: MN 4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM']
+  daily_stats: {'mn_updated': 1, 'mn_verified': 1}
+  draw_availability_daily: {'region': 'MT', 'scrape_attempted': 0, 'result_rows': 0, 'expected_station_count': 3, 'result_status': 'AWAITING_SCRAPE', 'notes': 'no_result_after_retry'}
+  scrape_failures.log: 0 dòng · scheduler_logs WARNING/ERROR: 2
+  dấu SCRAPE_WAIT ×30: [SCRAPE_WAIT] MT no data (retry 30/30) -- waiting 60s...
+  dấu NO_RESULT_AFTER_RETRY ×1: ⚠️ [NO_RESULT_AFTER_RETRY] MT 2026-12-12: no result rows after 30 retry(s); prediction remains available, verification skipped. error=bộ cào v3 không nhận nguồn nào MT 12/12/2026: khong_nguon_dat loai=["xskt:xung_dot(khop=0,xung_v
+  dấu STATION_COVERAGE ×1: 🏷️ [STATION_COVERAGE] MN T7: 4/4 = COMPLETE
+  dấu REGION_FROZEN_H2_ONLY ×1: 🔒 [REGION_FROZEN_H2_ONLY] MN 2026-12-12: verify complete, H2 rescrape path frozen. ⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).
+  dấu FALLBACK_BLOCKED ×1: 🚫 [FALLBACK_BLOCKED] MB (2026-12-12): fallback cron BLOCKED. Upstream actuals not complete (MN:4/4,D2=OK | MT:0/3,D2=OK). B-STRICT policy: no predict on unverified upstream context. Will execute via H2 cascade or next main-flow co
+  dấu BLOCKED_PRECONDITION ×1: [AI_TOKEN_STATE] MB 2026-12-12: state=BLOCKED_PRECONDITION run_id=MB_2026-12-12_18b7cd4a source=fallback reason=MN:4/4,D2=OK | MT:0/3,D2=OK
+  system_alerts: AI_RUN_NOT_STARTED/CRITICAL: MB 2026-12-12: KHÔNG CÓ LƯỢT AI nào bắt đầu trước giờ phán 17:53 (không dấu RUNNING) · AI đã lưu 0/3 (thiếu claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b) · c
+  lượt sau được gọi: verify_prediction(2026-12-12, MN) 16:30:00 · verify_final_bundle(2026-12-12, MN) 16:30:00 · classify_day_status(2026-12-12, MN, source=auto_verify) 16:30:00 · _v11210_bao_thieu_model(2026-12-12, MN) 16:30:00 · _materialize_closeout_measurements(2026-12-12, MN) 16:30:00 · _rerun_free_models_after_scrape(2026-12-12, trigger_region=MN) 16:30:00 · _run_ai_predict_job(MT, run_source=ai_chain) 16:30:00 [cổng thượng nguồn lúc gọi: MỞ (MN:4/4,D2=OK)]
+
+■ C1 · MT: SAI NGÀY — chỉ xsdp trả, và trả bảng đài thứ Sáu 11/12 cho ngày thứ Bảy, suốt 30 phút
+  · buoc=cào MN 16:30 · dong_ho_giay=0 · that_giay=1.7
+  · buoc=cào MT 17:30 · dong_ho_giay=1650 · that_giay=10.7
+  · buoc=cổng thượng nguồn MB · mo=False · ghi_chu=MN:4/4,D2=OK | MT:0/3,D2=OK
+  · buoc=dự phòng MB 17:42 · goi=hàm thật (cổng đóng) · ghi_chu=MN:4/4,D2=OK | MT:0/3,D2=OK
+  · buoc=D7 MB (lượt 17:53) · trang_thai=CHUA_CHAY · ghi=ghi AI_RUN_NOT_STARTED CRITICAL · cau=MB 2026-12-12: KHÔNG CÓ LƯỢT AI nào bắt đầu trước giờ phán 17:53 (không dấu RUNNING) · AI đã lưu 0/3 (thiếu claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b) · combo-super chưa có · bundle chưa có · dấu gần nhất: 05:22:58 [AI_TOKEN_STATE] MB 2026-12-12: state=BLOCKED_PRECONDITION run_id=MB_2026-12-12_204b83d9 source=fallback reason=MN:4/4,D2=OK | MT:0/3,D2=OK · hạn 17:58.
+  ghi lottery_results: MN 4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM']
+  daily_stats: {'mn_updated': 1, 'mn_verified': 1}
+  draw_availability_daily: {'region': 'MT', 'scrape_attempted': 0, 'result_rows': 0, 'expected_station_count': 3, 'result_status': 'AWAITING_SCRAPE', 'notes': 'no_result_after_retry'}
+  scrape_failures.log: 0 dòng · scheduler_logs WARNING/ERROR: 2
+  dấu SCRAPE_WAIT ×30: [SCRAPE_WAIT] MT no data (retry 30/30) -- waiting 60s...
+  dấu NO_RESULT_AFTER_RETRY ×1: ⚠️ [NO_RESULT_AFTER_RETRY] MT 2026-12-12: no result rows after 30 retry(s); prediction remains available, verification skipped. error=bộ cào v3 không nhận nguồn nào MT 12/12/2026: khong_nguon_dat loai=["xsdp:ngoai_lich['Gia Lai', 
+  dấu STATION_COVERAGE ×1: 🏷️ [STATION_COVERAGE] MN T7: 4/4 = COMPLETE
+  dấu REGION_FROZEN_H2_ONLY ×1: 🔒 [REGION_FROZEN_H2_ONLY] MN 2026-12-12: verify complete, H2 rescrape path frozen. ⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).
+  dấu FALLBACK_BLOCKED ×1: 🚫 [FALLBACK_BLOCKED] MB (2026-12-12): fallback cron BLOCKED. Upstream actuals not complete (MN:4/4,D2=OK | MT:0/3,D2=OK). B-STRICT policy: no predict on unverified upstream context. Will execute via H2 cascade or next main-flow co
+  dấu BLOCKED_PRECONDITION ×1: [AI_TOKEN_STATE] MB 2026-12-12: state=BLOCKED_PRECONDITION run_id=MB_2026-12-12_204b83d9 source=fallback reason=MN:4/4,D2=OK | MT:0/3,D2=OK
+  system_alerts: AI_RUN_NOT_STARTED/CRITICAL: MB 2026-12-12: KHÔNG CÓ LƯỢT AI nào bắt đầu trước giờ phán 17:53 (không dấu RUNNING) · AI đã lưu 0/3 (thiếu claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b) · c
+  lượt sau được gọi: verify_prediction(2026-12-12, MN) 16:30:00 · verify_final_bundle(2026-12-12, MN) 16:30:00 · classify_day_status(2026-12-12, MN, source=auto_verify) 16:30:00 · _v11210_bao_thieu_model(2026-12-12, MN) 16:30:00 · _materialize_closeout_measurements(2026-12-12, MN) 16:30:00 · _rerun_free_models_after_scrape(2026-12-12, trigger_region=MN) 16:30:00 · _run_ai_predict_job(MT, run_source=ai_chain) 16:30:00 [cổng thượng nguồn lúc gọi: MỞ (MN:4/4,D2=OK)]
+
+■ C2 · MT: lịch ĐỔI THẬT — xsdp + xskt cùng trả 2 đài thứ Sáu, khớp số (bộ chọn nhận)
+  · buoc=cào MN 16:30 · dong_ho_giay=0 · that_giay=1.7
+  · buoc=cào MT 17:30 · dong_ho_giay=1650 · that_giay=11.0
+  · buoc=cổng thượng nguồn MB · mo=False · ghi_chu=MN:4/4,D2=OK | MT:2/3,D2=OK
+  · buoc=dự phòng MB 17:42 · goi=hàm thật (cổng đóng) · ghi_chu=MN:4/4,D2=OK | MT:2/3,D2=OK
+  · buoc=D7 MB (lượt 17:53) · trang_thai=CHUA_CHAY · ghi=ghi AI_RUN_NOT_STARTED CRITICAL · cau=MB 2026-12-12: KHÔNG CÓ LƯỢT AI nào bắt đầu trước giờ phán 17:53 (không dấu RUNNING) · AI đã lưu 0/3 (thiếu claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b) · combo-super chưa có · bundle chưa có · dấu gần nhất: 05:23:18 [AI_TOKEN_STATE] MB 2026-12-12: state=BLOCKED_PRECONDITION run_id=MB_2026-12-12_ebf993ba source=fallback reason=MN:4/4,D2=OK | MT:2/3,D2=OK · hạn 17:58.
+  ghi lottery_results: MN 4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'] · MT 2 đài ['Gia Lai', 'Ninh Thuận']
+  daily_stats: {'mn_updated': 1, 'mt_updated': 1, 'mn_verified': 1}
+  scrape_failures.log: 0 dòng · scheduler_logs WARNING/ERROR: 4
+  dấu COMPLETENESS_RETRY ×30: [COMPLETENESS_RETRY] MT D1=2/3 D2=OK (retry 30/30) -- waiting 60s...
+  dấu STATION_COVERAGE ×3: ⏳ [VERIFY_DEFERRED] MT 2026-12-12: station_coverage=PARTIAL (2/3). Chưa dò: H2 đã nghỉ (V17.11) ⇒ KHÔNG có lượt cào lại/dò theo lịch; dò xảy ra khi chạy tay _delayed_rescrape_job (cào lại + force_reverify — F05 · FU-527) hoặc khi 
+  dấu STATION_INCOMPLETE ×1: ⚠️ [STATION_INCOMPLETE] MT 2026-12-12: got 2/3 stations. Missing: ['Đà Nẵng', 'Quảng Ngãi', 'Đắk Nông']. Present: ['Gia Lai', 'Ninh Thuận']
+  dấu VERIFY_DEFERRED ×1: ⏳ [VERIFY_DEFERRED] MT 2026-12-12: station_coverage=PARTIAL (2/3). Chưa dò: H2 đã nghỉ (V17.11) ⇒ KHÔNG có lượt cào lại/dò theo lịch; dò xảy ra khi chạy tay _delayed_rescrape_job (cào lại + force_reverify — F05 · FU-527) hoặc khi 
+  dấu DOWNSTREAM_BLOCKED ×1: 🚫 [DOWNSTREAM_BLOCKED] MT 2026-12-12: rerun + AI chain BLOCKED (B-STRICT: _cov_flag=PARTIAL, requires COMPLETE). D1=2/3 D2=OK. Chuỗi rerun + AI KHÔNG tự chạy lại (H2 đã nghỉ — V17.11): chạy tay sau khi đủ đài (F05 · FU-527).
+  dấu REGION_FROZEN_H2_ONLY ×1: 🔒 [REGION_FROZEN_H2_ONLY] MN 2026-12-12: verify complete, H2 rescrape path frozen. ⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).
+  dấu FALLBACK_BLOCKED ×1: 🚫 [FALLBACK_BLOCKED] MB (2026-12-12): fallback cron BLOCKED. Upstream actuals not complete (MN:4/4,D2=OK | MT:2/3,D2=OK). B-STRICT policy: no predict on unverified upstream context. Will execute via H2 cascade or next main-flow co
+  dấu BLOCKED_PRECONDITION ×1: [AI_TOKEN_STATE] MB 2026-12-12: state=BLOCKED_PRECONDITION run_id=MB_2026-12-12_ebf993ba source=fallback reason=MN:4/4,D2=OK | MT:2/3,D2=OK
+  system_alerts: AI_RUN_NOT_STARTED/CRITICAL: MB 2026-12-12: KHÔNG CÓ LƯỢT AI nào bắt đầu trước giờ phán 17:53 (không dấu RUNNING) · AI đã lưu 0/3 (thiếu claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b) · c
+  lượt sau được gọi: verify_prediction(2026-12-12, MN) 16:30:00 · verify_final_bundle(2026-12-12, MN) 16:30:00 · classify_day_status(2026-12-12, MN, source=auto_verify) 16:30:00 · _v11210_bao_thieu_model(2026-12-12, MN) 16:30:00 · _materialize_closeout_measurements(2026-12-12, MN) 16:30:00 · _rerun_free_models_after_scrape(2026-12-12, trigger_region=MN) 16:30:00 · _run_ai_predict_job(MT, run_source=ai_chain) 16:30:00 [cổng thượng nguồn lúc gọi: MỞ (MN:4/4,D2=OK)]
+
+■ D1 · MN: một đài (Long An) thiếu 2 ô G4 ở MỌI nguồn suốt 30 phút
+  · buoc=cào MN 16:30 · dong_ho_giay=1650 · that_giay=12.0
+  · buoc=cổng thượng nguồn MT · mo=False · ghi_chu=MN:3/4,D2=OK
+  · buoc=dự phòng MT 16:42 · goi=hàm thật (cổng đóng) · ghi_chu=MN:3/4,D2=OK
+  · buoc=D7 MT (lượt 16:53) · trang_thai=CHUA_CHAY · ghi=ghi AI_RUN_NOT_STARTED CRITICAL · cau=MT 2026-12-12: KHÔNG CÓ LƯỢT AI nào bắt đầu trước giờ phán 16:53 (không dấu RUNNING) · AI đã lưu 0/3 (thiếu claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b) · combo-super chưa có · bundle chưa có · dấu gần nhất: 05:23:38 [AI_TOKEN_STATE] MT 2026-12-12: state=BLOCKED_PRECONDITION run_id=MT_2026-12-12_24e1ca6c source=fallback reason=MN:3/4,D2=OK · hạn 16:58.
+  ghi lottery_results: MN 3 đài ['Bình Phước', 'Hậu Giang', 'TP. HCM']
+  daily_stats: {'mn_updated': 1}
+  scrape_failures.log: 0 dòng · scheduler_logs WARNING/ERROR: 5
+  dấu COMPLETENESS_RETRY ×30: [COMPLETENESS_RETRY] MN D1=4/4 D2=INCOMPLETE D2_issues=['Long An:16/18'] (retry 30/30) -- waiting 60s...
+  dấu INCOMPLETE_NOT_WRITTEN ×1: ⚠️ [INCOMPLETE_NOT_WRITTEN] MN 2026-12-12: không ghi 1 đài thẻ giải chưa đủ: ['Long An']; ghi 3 đài đủ
+  dấu STATION_COVERAGE ×2: ⏳ [VERIFY_DEFERRED] MN 2026-12-12: station_coverage=PARTIAL (3/4). Chưa dò: H2 đã nghỉ (V17.11) ⇒ KHÔNG có lượt cào lại/dò theo lịch; dò xảy ra khi chạy tay _delayed_rescrape_job (cào lại + force_reverify — F05 · FU-527) hoặc khi 
+  dấu STATION_INCOMPLETE ×1: ⚠️ [STATION_INCOMPLETE] MN 2026-12-12: got 3/4 stations. Missing: ['Long An']. Present: ['Bình Phước', 'Hậu Giang', 'TP. HCM']
+  dấu VERIFY_DEFERRED ×1: ⏳ [VERIFY_DEFERRED] MN 2026-12-12: station_coverage=PARTIAL (3/4). Chưa dò: H2 đã nghỉ (V17.11) ⇒ KHÔNG có lượt cào lại/dò theo lịch; dò xảy ra khi chạy tay _delayed_rescrape_job (cào lại + force_reverify — F05 · FU-527) hoặc khi 
+  dấu DOWNSTREAM_BLOCKED ×1: 🚫 [DOWNSTREAM_BLOCKED] MN 2026-12-12: rerun + AI chain BLOCKED (B-STRICT: _cov_flag=PARTIAL, requires COMPLETE). D1=3/4 D2=OK. Chuỗi rerun + AI KHÔNG tự chạy lại (H2 đã nghỉ — V17.11): chạy tay sau khi đủ đài (F05 · FU-527).
+  dấu FALLBACK_BLOCKED ×1: 🚫 [FALLBACK_BLOCKED] MT (2026-12-12): fallback cron BLOCKED. Upstream actuals not complete (MN:3/4,D2=OK). B-STRICT policy: no predict on unverified upstream context. Will execute via H2 cascade or next main-flow completion.
+  dấu BLOCKED_PRECONDITION ×1: [AI_TOKEN_STATE] MT 2026-12-12: state=BLOCKED_PRECONDITION run_id=MT_2026-12-12_24e1ca6c source=fallback reason=MN:3/4,D2=OK
+  system_alerts: AI_RUN_NOT_STARTED/CRITICAL: MT 2026-12-12: KHÔNG CÓ LƯỢT AI nào bắt đầu trước giờ phán 16:53 (không dấu RUNNING) · AI đã lưu 0/3 (thiếu claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b) · c
+  lượt sau được gọi: KHÔNG hàm nào
+
+■ D2 · MN: CẢ BỐN đài thiếu ô G4 ở mọi nguồn suốt 30 phút
+  · buoc=cào MN 16:30 · dong_ho_giay=1650 · that_giay=11.7
+  · buoc=cổng thượng nguồn MT · mo=False · ghi_chu=MN:0/4,D2=OK
+  · buoc=dự phòng MT 16:42 · goi=hàm thật (cổng đóng) · ghi_chu=MN:0/4,D2=OK
+  · buoc=D7 MT (lượt 16:53) · trang_thai=CHUA_CHAY · ghi=ghi AI_RUN_NOT_STARTED CRITICAL · cau=MT 2026-12-12: KHÔNG CÓ LƯỢT AI nào bắt đầu trước giờ phán 16:53 (không dấu RUNNING) · AI đã lưu 0/3 (thiếu claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b) · combo-super chưa có · bundle chưa có · dấu gần nhất: 05:23:58 [AI_TOKEN_STATE] MT 2026-12-12: state=BLOCKED_PRECONDITION run_id=MT_2026-12-12_3a7d9ff3 source=fallback reason=MN:0/4,D2=OK · hạn 16:58.
+  ghi lottery_results: KHÔNG dòng nào
+  daily_stats: {}
+  draw_availability_daily: {'region': 'MN', 'scrape_attempted': 0, 'result_rows': 0, 'expected_station_count': 4, 'result_status': 'AWAITING_SCRAPE', 'notes': 'incomplete_after_retry'}
+  scrape_failures.log: 0 dòng · scheduler_logs WARNING/ERROR: 2
+  dấu COMPLETENESS_RETRY ×30: [COMPLETENESS_RETRY] MN D1=4/4 D2=INCOMPLETE D2_issues=['TP. HCM:16/18', 'Long An:16/18', 'Bình Phước:16/18', 'Hậu Giang:16/18'] (retry 30/30) -- waiting 60s...
+  dấu INCOMPLETE_NOT_WRITTEN ×1: ⚠️ [INCOMPLETE_NOT_WRITTEN] MN 2026-12-12: không ghi 4 đài thẻ giải chưa đủ: ['TP. HCM', 'Long An', 'Bình Phước', 'Hậu Giang']; ghi 0 đài đủ
+  dấu FALLBACK_BLOCKED ×1: 🚫 [FALLBACK_BLOCKED] MT (2026-12-12): fallback cron BLOCKED. Upstream actuals not complete (MN:0/4,D2=OK). B-STRICT policy: no predict on unverified upstream context. Will execute via H2 cascade or next main-flow completion.
+  dấu BLOCKED_PRECONDITION ×1: [AI_TOKEN_STATE] MT 2026-12-12: state=BLOCKED_PRECONDITION run_id=MT_2026-12-12_3a7d9ff3 source=fallback reason=MN:0/4,D2=OK
+  system_alerts: AI_RUN_NOT_STARTED/CRITICAL: MT 2026-12-12: KHÔNG CÓ LƯỢT AI nào bắt đầu trước giờ phán 16:53 (không dấu RUNNING) · AI đã lưu 0/3 (thiếu claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b) · c
+  lượt sau được gọi: KHÔNG hàm nào
+
+■ E1 · MB: không nguồn nào có dữ liệu suốt 30 phút (MN · MT bình thường)
+  · buoc=cào MN 16:30 · dong_ho_giay=0 · that_giay=1.7
+  · buoc=cào MT 17:30 · dong_ho_giay=0 · that_giay=0.9
+  · buoc=cào MB 18:30 · dong_ho_giay=1650 · that_giay=2.7
+  ghi lottery_results: MN 4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'] · MT 3 đài ['Quảng Ngãi', 'Đà Nẵng', 'Đắk Nông']
+  daily_stats: {'mn_updated': 1, 'mt_updated': 1, 'mn_verified': 1, 'mt_verified': 1}
+  draw_availability_daily: {'region': 'MB', 'scrape_attempted': 0, 'result_rows': 0, 'expected_station_count': 1, 'result_status': 'AWAITING_SCRAPE', 'notes': 'no_result_after_retry'}
+  scrape_failures.log: 0 dòng · scheduler_logs WARNING/ERROR: 1
+  dấu SCRAPE_WAIT ×30: [SCRAPE_WAIT] MB no data (retry 30/30) -- waiting 60s...
+  dấu NO_RESULT_AFTER_RETRY ×1: ⚠️ [NO_RESULT_AFTER_RETRY] MB 2026-12-12: no result rows after 30 retry(s); prediction remains available, verification skipped. error=Không thể tải dữ liệu MB ngày 12/12/2026 (cả 3 nguồn đều thất bại)
+  dấu STATION_COVERAGE ×2: 🏷️ [STATION_COVERAGE] MT T7: 3/3 = COMPLETE
+  dấu REGION_FROZEN_H2_ONLY ×2: 🔒 [REGION_FROZEN_H2_ONLY] MT 2026-12-12: verify complete, H2 rescrape path frozen. ⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).
+  system_alerts: KHÔNG dòng nào
+  lượt sau được gọi: verify_prediction(2026-12-12, MN) 16:30:00 · verify_final_bundle(2026-12-12, MN) 16:30:00 · classify_day_status(2026-12-12, MN, source=auto_verify) 16:30:00 · _v11210_bao_thieu_model(2026-12-12, MN) 16:30:00 · _materialize_closeout_measurements(2026-12-12, MN) 16:30:00 · _rerun_free_models_after_scrape(2026-12-12, trigger_region=MN) 16:30:00 · _run_ai_predict_job(MT, run_source=ai_chain) 16:30:00 [cổng thượng nguồn lúc gọi: MỞ (MN:4/4,D2=OK)] · verify_prediction(2026-12-12, MT) 17:30:00 · verify_final_bundle(2026-12-12, MT) 17:30:00 · classify_day_status(2026-12-12, MT, source=auto_verify) 17:30:00 · _v11210_bao_thieu_model(2026-12-12, MT) 17:30:00 · _materialize_closeout_measurements(2026-12-12, MT) 17:30:00 · _rerun_free_models_after_scrape(2026-12-12, trigger_region=MT) 17:30:00 · _run_ai_predict_job(MB, run_source=ai_chain) 17:30:00 [cổng thượng nguồn lúc gọi: MỞ (MN:4/4,D2=OK | MT:3/3,D2=OK)]
+
+■ F1 · MN: bộ chọn v3 ném lỗi (minhngoc không có, xsdp 3 đài, xskt 4 đài)
+  · buoc=cào MN 16:30 · dong_ho_giay=0 · that_giay=2.0
+  · buoc=cổng thượng nguồn MT · mo=True · ghi_chu=MN:4/4,D2=OK
+  ghi lottery_results: MN 4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM']
+  daily_stats: {'mn_updated': 1, 'mn_verified': 1}
+  scrape_failures.log: 0 dòng · scheduler_logs WARNING/ERROR: 0
+  dấu STATION_COVERAGE ×1: 🏷️ [STATION_COVERAGE] MN T7: 4/4 = COMPLETE
+  dấu REGION_FROZEN_H2_ONLY ×1: 🔒 [REGION_FROZEN_H2_ONLY] MN 2026-12-12: verify complete, H2 rescrape path frozen. ⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).
+  system_alerts: KHÔNG dòng nào
+  lượt sau được gọi: verify_prediction(2026-12-12, MN) 16:30:00 · verify_final_bundle(2026-12-12, MN) 16:30:00 · classify_day_status(2026-12-12, MN, source=auto_verify) 16:30:00 · _v11210_bao_thieu_model(2026-12-12, MN) 16:30:00 · _materialize_closeout_measurements(2026-12-12, MN) 16:30:00 · _rerun_free_models_after_scrape(2026-12-12, trigger_region=MN) 16:30:00 · _run_ai_predict_job(MT, run_source=ai_chain) 16:30:00 [cổng thượng nguồn lúc gọi: MỞ (MN:4/4,D2=OK)]
+
+■ F2 · MT: không đọc được lịch đài — chỉ xsdp trả bảng đài thứ Sáu
+  · buoc=cào MN 16:30 · dong_ho_giay=0 · that_giay=1.7
+  · buoc=cào MT 17:30 · dong_ho_giay=1650 · that_giay=10.8
+  · buoc=cổng thượng nguồn MB · mo=False · ghi_chu=MN:4/4,D2=OK | MT:2/3,D2=OK
+  ghi lottery_results: MN 4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'] · MT 2 đài ['Gia Lai', 'Ninh Thuận']
+  daily_stats: {'mn_updated': 1, 'mt_updated': 1, 'mn_verified': 1}
+  scrape_failures.log: 0 dòng · scheduler_logs WARNING/ERROR: 3
+  dấu COMPLETENESS_RETRY ×30: [COMPLETENESS_RETRY] MT D1=2/3 D2=OK (retry 30/30) -- waiting 60s...
+  dấu STATION_COVERAGE ×3: ⏳ [VERIFY_DEFERRED] MT 2026-12-12: station_coverage=PARTIAL (2/3). Chưa dò: H2 đã nghỉ (V17.11) ⇒ KHÔNG có lượt cào lại/dò theo lịch; dò xảy ra khi chạy tay _delayed_rescrape_job (cào lại + force_reverify — F05 · FU-527) hoặc khi 
+  dấu STATION_INCOMPLETE ×1: ⚠️ [STATION_INCOMPLETE] MT 2026-12-12: got 2/3 stations. Missing: ['Đà Nẵng', 'Quảng Ngãi', 'Đắk Nông']. Present: ['Gia Lai', 'Ninh Thuận']
+  dấu VERIFY_DEFERRED ×1: ⏳ [VERIFY_DEFERRED] MT 2026-12-12: station_coverage=PARTIAL (2/3). Chưa dò: H2 đã nghỉ (V17.11) ⇒ KHÔNG có lượt cào lại/dò theo lịch; dò xảy ra khi chạy tay _delayed_rescrape_job (cào lại + force_reverify — F05 · FU-527) hoặc khi 
+  dấu DOWNSTREAM_BLOCKED ×1: 🚫 [DOWNSTREAM_BLOCKED] MT 2026-12-12: rerun + AI chain BLOCKED (B-STRICT: _cov_flag=PARTIAL, requires COMPLETE). D1=2/3 D2=OK. Chuỗi rerun + AI KHÔNG tự chạy lại (H2 đã nghỉ — V17.11): chạy tay sau khi đủ đài (F05 · FU-527).
+  dấu REGION_FROZEN_H2_ONLY ×1: 🔒 [REGION_FROZEN_H2_ONLY] MN 2026-12-12: verify complete, H2 rescrape path frozen. ⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).
+  system_alerts: KHÔNG dòng nào
+  lượt sau được gọi: verify_prediction(2026-12-12, MN) 16:30:00 · verify_final_bundle(2026-12-12, MN) 16:30:00 · classify_day_status(2026-12-12, MN, source=auto_verify) 16:30:00 · _v11210_bao_thieu_model(2026-12-12, MN) 16:30:00 · _materialize_closeout_measurements(2026-12-12, MN) 16:30:00 · _rerun_free_models_after_scrape(2026-12-12, trigger_region=MN) 16:30:00 · _run_ai_predict_job(MT, run_source=ai_chain) 16:30:00 [cổng thượng nguồn lúc gọi: MỞ (MN:4/4,D2=OK)]
+
+■ G1 · MN: nguồn CHẬM — minhngoc trả sau 8 giây thật, hai nguồn kia khớp
+  · buoc=cào MN 16:30 · dong_ho_giay=0 · that_giay=9.4
+  · buoc=cổng thượng nguồn MT · mo=True · ghi_chu=MN:4/4,D2=OK
+  ghi lottery_results: MN 4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM']
+  daily_stats: {'mn_updated': 1, 'mn_verified': 1}
+  scrape_failures.log: 0 dòng · scheduler_logs WARNING/ERROR: 0
+  dấu STATION_COVERAGE ×1: 🏷️ [STATION_COVERAGE] MN T7: 4/4 = COMPLETE
+  dấu REGION_FROZEN_H2_ONLY ×1: 🔒 [REGION_FROZEN_H2_ONLY] MN 2026-12-12: verify complete, H2 rescrape path frozen. ⚠️ Scope: H2 blocked. V5.3 path NOT gated (P2 OPEN).
+  system_alerts: KHÔNG dòng nào
+  lượt sau được gọi: verify_prediction(2026-12-12, MN) 16:30:00 · verify_final_bundle(2026-12-12, MN) 16:30:00 · classify_day_status(2026-12-12, MN, source=auto_verify) 16:30:00 · _v11210_bao_thieu_model(2026-12-12, MN) 16:30:00 · _materialize_closeout_measurements(2026-12-12, MN) 16:30:00 · _rerun_free_models_after_scrape(2026-12-12, trigger_region=MN) 16:30:00 · _run_ai_predict_job(MT, run_source=ai_chain) 16:30:00 [cổng thượng nguồn lúc gọi: MỞ (MN:4/4,D2=OK)]
+
+■ H1 · MN: lỗi trong job — ghi DB ném lỗi
+  · buoc=cào MN 16:30 · dong_ho_giay=0 · that_giay=1.5
+  · buoc=cổng thượng nguồn MT · mo=False · ghi_chu=MN:0/4,D2=OK
+  ghi lottery_results: KHÔNG dòng nào
+  daily_stats: {}
+  scrape_failures.log: 0 dòng · scheduler_logs WARNING/ERROR: 3
+  dấu CYCLE_FAIL ×1: 🚨 [CYCLE_FAIL] MN: auto-update exception recorded to system_alerts
+  dấu Lỗi nghiêm trọng ×1: ❌ Lỗi nghiêm trọng khi auto-update MN: database is locked (giả)
+  system_alerts: SCHEDULER_CRASH/CRITICAL: Auto-update MN crashed: database is locked (giả)
+  lượt sau được gọi: KHÔNG hàm nào
+
+Ai đọc dấu lỗi cào? (đếm chuỗi trong mã đang phục vụ — main.py · trang web · bộ báo động D7 · hook đầu phiên; bỏ scheduler/database/scraper)
+  NO_RESULT_AFTER_RETRY: main.py 0 · web/frontend 0 · D7 _v20261215_canh_bao_luot_ai.py 0 · .claude/hooks/dau_phien.py 0 · _v10920_session_start.py 0
+  INCOMPLETE_NOT_WRITTEN: main.py 0 · web/frontend 0 · D7 _v20261215_canh_bao_luot_ai.py 0 · .claude/hooks/dau_phien.py 0 · _v10920_session_start.py 0
+  DOWNSTREAM_BLOCKED: main.py 0 · web/frontend 0 · D7 _v20261215_canh_bao_luot_ai.py 0 · .claude/hooks/dau_phien.py 0 · _v10920_session_start.py 0
+  VERIFY_DEFERRED: main.py 0 · web/frontend 0 · D7 _v20261215_canh_bao_luot_ai.py 0 · .claude/hooks/dau_phien.py 0 · _v10920_session_start.py 0
+  STATION_INCOMPLETE: main.py 0 · web/frontend 0 · D7 _v20261215_canh_bao_luot_ai.py 0 · .claude/hooks/dau_phien.py 0 · _v10920_session_start.py 0
+  FALLBACK_BLOCKED: main.py 0 · web/frontend 0 · D7 _v20261215_canh_bao_luot_ai.py 0 · .claude/hooks/dau_phien.py 0 · _v10920_session_start.py 0
+  draw_availability_daily: main.py 0 · web/frontend 0 · D7 _v20261215_canh_bao_luot_ai.py 0 · .claude/hooks/dau_phien.py 0 · _v10920_session_start.py 0
+  scrape_failures: main.py 0 · web/frontend 0 · D7 _v20261215_canh_bao_luot_ai.py 0 · .claude/hooks/dau_phien.py 0 · _v10920_session_start.py 0
+  lottery_results: main.py 64 · web/frontend 8 · D7 _v20261215_canh_bao_luot_ai.py 0 · .claude/hooks/dau_phien.py 0 · _v10920_session_start.py 0
+  SCHEDULER_CRASH: main.py 0 · web/frontend 0 · D7 _v20261215_canh_bao_luot_ai.py 0 · .claude/hooks/dau_phien.py 0 · _v10920_session_start.py 0
+  system_alerts: main.py 5 · web/frontend 2 · D7 _v20261215_canh_bao_luot_ai.py 9 · .claude/hooks/dau_phien.py 0 · _v10920_session_start.py 0
+  system-alerts: main.py 2 · web/frontend 4 · D7 _v20261215_canh_bao_luot_ai.py 0 · .claude/hooks/dau_phien.py 0 · _v10920_session_start.py 0
+
+THU_DAU_CUOI_539=DAT · 14/14 ca chạy xong

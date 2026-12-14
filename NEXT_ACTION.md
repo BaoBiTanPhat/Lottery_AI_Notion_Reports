@@ -2,13 +2,13 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-15 05:41:22 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-15 05:48:46 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-539` | `SC1012-1` | Bộ cào 539c v3 + lượt cài gộp — ĐÃ CÀI 14/12 20:31; chờ chạy tự nhiên  | **16/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
+| `FU-539` | `SC1012-1` | Bộ cào 539c v3 + lượt cài gộp — ĐÃ CÀI 14/12 20:31; nhánh lỗi đầu–cuối | **16/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-496` | `UI1012` | Bộ ảnh giao diện — ĐÃ CÀI đợt 1 15/12 02:32 (a3b | **17/12** | `OWNER_DECISION_NEEDED` |
 | `FU-493` | `KS1312-2` | Học lại an toàn (F05 F1–F4 | **19/12** | `OWNER_DECISION_NEEDED` |
 | `FU-501` | `TK0201` | G6 01/01 — ĐÃ CÀI 15/12 01:39 (cổng nguồn rỗng | **02/01** | `DEPLOYED_PENDING_LIVE_VERIFY` |
@@ -23,7 +23,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11361` — D7 BAO DONG LUOT AI (2026-12-15)
+**Báo cáo mới nhất:** `V11362` — FU539 NHANH LOI CAO (2026-12-15)
 
 ---
 
