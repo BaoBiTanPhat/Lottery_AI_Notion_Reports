@@ -1,0 +1,163 @@
+BẢNG 3 AI THEO GIAI ĐOẠN — đo lúc 2026-12-14 17:25 (giờ VN) · CHỈ ĐỌC máy chủ · cửa sổ 2026-08-01 → 2026-12-13
+Giai đoạn: G1 01/08 → 10/11 · G2 11/11 → 25/11 · G3 26/11 → 13/12
+
+runtime_reliability_model_daily: 14 dòng cho 3 AI · tổ hợp (component, trigger) → số dòng: official_ai_predict/ai_chain=10 · official_ai_predict/auto_daily=3 · shadow_auto_eval/auto_daily=1
+   ngày sớm nhất có dòng: 2026-08-01
+
+(1) CÓ MẶT + LÝ DO THIẾU — từng miền × giai đoạn (n = ngày có kết quả xổ)
+  MN G1 (n=102):
+     claude-opus-4-6   có mặt 102/102 · thiếu 0
+     gemini-2.5-flash  có mặt 102/102 · thiếu 0
+     gpt-oss-120b      có mặt  99/102 · thiếu 3 (khong_dong 1 · rong 2) — 01/08 khong_dong[không có bản ghi lượt gọi], 01/09 rong[EMPTY_PROVIDER_OUTPUT], 10/10 rong[EMPTY_PROVIDER_OUTPUT]
+  MN G2 (n=15):
+     claude-opus-4-6   có mặt   1/15  · thiếu 14 (khong_dong 14) — 12/11 khong_dong[không có bản ghi lượt gọi], 13/11 khong_dong[không có bản ghi lượt gọi], 14/11 khong_dong[không có bản ghi lượt gọi], 15/11 khong_dong[không có bản ghi lượt gọi], 16/11 khong_dong[không có bản ghi lượt gọi], 17/11 khong_dong[không có bản ghi lượt gọi], 18/11 khong_dong[không có bản ghi lượt gọi], 19/11 khong_dong[không có bản ghi lượt gọi], 20/11 khong_dong[không có bản ghi lượt gọi], 21/11 khong_dong[không có bản ghi lượt gọi], 22/11 khong_dong[không có bản ghi lượt gọi], 23/11 khong_dong[không có bản ghi lượt gọi], 24/11 khong_dong[không có bản ghi lượt gọi], 25/11 khong_dong[không có bản ghi lượt gọi]
+     gemini-2.5-flash  có mặt  15/15  · thiếu 0
+     gpt-oss-120b      có mặt  14/15  · thiếu 1 (rong 1) — 25/11 rong[ERROR]
+  MN G3 (n=18):
+     claude-opus-4-6   có mặt  18/18  · thiếu 0
+     gemini-2.5-flash  có mặt  18/18  · thiếu 0
+     gpt-oss-120b      có mặt  18/18  · thiếu 0
+  MT G1 (n=102):
+     claude-opus-4-6   có mặt 101/102 · thiếu 1 (khong_dong 1) — 28/08 khong_dong[không có bản ghi lượt gọi]
+     gemini-2.5-flash  có mặt 100/102 · thiếu 2 (khong_dong 1 · rong 1) — 28/08 khong_dong[không có bản ghi lượt gọi], 02/10 rong[ERROR]
+     gpt-oss-120b      có mặt  99/102 · thiếu 3 (rong 2 · khong_dong 1) — 15/08 rong[ERROR], 28/08 khong_dong[không có bản ghi lượt gọi], 09/09 rong[ERROR]
+  MT G2 (n=15):
+     claude-opus-4-6   có mặt   1/15  · thiếu 14 (rong 1 · khong_dong 13) — 11/11 rong[ERROR], 12/11 khong_dong[không có bản ghi lượt gọi], 13/11 khong_dong[không có bản ghi lượt gọi], 14/11 khong_dong[không có bản ghi lượt gọi], 15/11 khong_dong[không có bản ghi lượt gọi], 16/11 khong_dong[không có bản ghi lượt gọi], 17/11 khong_dong[không có bản ghi lượt gọi], 18/11 khong_dong[không có bản ghi lượt gọi], 19/11 khong_dong[không có bản ghi lượt gọi], 20/11 khong_dong[không có bản ghi lượt gọi], 21/11 khong_dong[không có bản ghi lượt gọi], 22/11 khong_dong[không có bản ghi lượt gọi], 23/11 khong_dong[không có bản ghi lượt gọi], 24/11 khong_dong[không có bản ghi lượt gọi]
+     gemini-2.5-flash  có mặt  15/15  · thiếu 0
+     gpt-oss-120b      có mặt  14/15  · thiếu 1 (rong 1) — 25/11 rong[ERROR]
+  MT G3 (n=18):
+     claude-opus-4-6   có mặt  18/18  · thiếu 0
+     gemini-2.5-flash  có mặt  18/18  · thiếu 0
+     gpt-oss-120b      có mặt  16/18  · thiếu 2 (rong 2) — 01/12 rong[EMPTY_PROVIDER_OUTPUT], 13/12 rong[EMPTY_PROVIDER_OUTPUT]
+  MB G1 (n=102):
+     claude-opus-4-6   có mặt 102/102 · thiếu 0
+     gemini-2.5-flash  có mặt 102/102 · thiếu 0
+     gpt-oss-120b      có mặt 101/102 · thiếu 1 (rong 1) — 09/10 rong[EMPTY_PROVIDER_OUTPUT]
+  MB G2 (n=15):
+     claude-opus-4-6   có mặt   1/15  · thiếu 14 (khong_dong 14) — 11/11 khong_dong[không có bản ghi lượt gọi], 12/11 khong_dong[không có bản ghi lượt gọi], 13/11 khong_dong[không có bản ghi lượt gọi], 14/11 khong_dong[không có bản ghi lượt gọi], 15/11 khong_dong[không có bản ghi lượt gọi], 16/11 khong_dong[không có bản ghi lượt gọi], 17/11 khong_dong[không có bản ghi lượt gọi], 18/11 khong_dong[không có bản ghi lượt gọi], 19/11 khong_dong[không có bản ghi lượt gọi], 20/11 khong_dong[không có bản ghi lượt gọi], 21/11 khong_dong[không có bản ghi lượt gọi], 22/11 khong_dong[không có bản ghi lượt gọi], 23/11 khong_dong[không có bản ghi lượt gọi], 24/11 khong_dong[không có bản ghi lượt gọi]
+     gemini-2.5-flash  có mặt  15/15  · thiếu 0
+     gpt-oss-120b      có mặt  13/15  · thiếu 2 (rong 2) — 17/11 rong[EMPTY_PROVIDER_OUTPUT], 25/11 rong[ERROR]
+  MB G3 (n=18):
+     claude-opus-4-6   có mặt  18/18  · thiếu 0
+     gemini-2.5-flash  có mặt  18/18  · thiếu 0
+     gpt-oss-120b      có mặt  18/18  · thiếu 0
+
+(2) THỜI GIAN PHẢN HỒI lượt gọi chính thức (giây; runtime_reliability_model_daily.latency_ms > 0) — gộp 3 miền theo giai đoạn
+  G1 claude-opus-4-6   không có dòng latency
+  G1 gemini-2.5-flash    1 lượt · trung vị    1.4 · p90    1.4 · lớn nhất    1.4 · > 150 giây 0 · kết cục: ERROR 1
+  G1 gpt-oss-120b        5 lượt · trung vị  364.8 · p90  715.2 · lớn nhất  715.2 · > 150 giây 4 · kết cục: EMPTY_PROVIDER_OUTPUT 3 · ERROR 2
+  G2 claude-opus-4-6     1 lượt · trung vị    1.4 · p90    1.4 · lớn nhất    1.4 · > 150 giây 0 · kết cục: ERROR 1
+  G2 gemini-2.5-flash  không có dòng latency
+  G2 gpt-oss-120b        4 lượt · trung vị    1.4 · p90   96.4 · lớn nhất   96.4 · > 150 giây 0 · kết cục: ERROR 3 · EMPTY_PROVIDER_OUTPUT 1
+  G3 claude-opus-4-6   không có dòng latency
+  G3 gemini-2.5-flash  không có dòng latency
+  G3 gpt-oss-120b        2 lượt · trung vị  167.2 · p90  177.5 · lớn nhất  177.5 · > 150 giây 2 · kết cục: EMPTY_PROVIDER_OUTPUT 2
+
+(3) NHÃN verdict của câu trả lời hợp lệ — bộ FINAL nhận: CHOT · CHOT_HA (×1,5) · SKIP · BO_QUA (×0,4/0,7); nhãn khác tính ×1,0
+  G1 claude-opus-4-6   305 câu · nhãn lạ 57 (19%) · SKIP 128 · CHOT_HA 120 · DE_XUAT 39 · DU_DOAN 12 · GỢI Ý 4 · CHOT_1_SO 1 · CHON_CAN_THAN 1
+  G1 gemini-2.5-flash  304 câu · nhãn lạ 4 (1%) · SKIP 176 · CHOT_HA 124 · CHON_CAN_THAN 3 · CHỌN_CẨN_THẬN 1
+  G1 gpt-oss-120b      299 câu · nhãn lạ 4 (1%) · CHOT_HA 200 · SKIP 95 · UNKNOWN 4
+  G2 claude-opus-4-6     3 câu · nhãn lạ 1 (33%) · CHOT_HA 2 · DE_XUAT 1
+  G2 gemini-2.5-flash   45 câu · nhãn lạ 0 (0%) · SKIP 29 · CHOT_HA 16
+  G2 gpt-oss-120b       41 câu · nhãn lạ 0 (0%) · CHOT_HA 24 · SKIP 17
+  G3 claude-opus-4-6    54 câu · nhãn lạ 29 (54%) · CHOT_1_SO 23 · SKIP 14 · CHOT_HA 11 · DE_XUAT 5 · DU_DOAN 1
+  G3 gemini-2.5-flash   54 câu · nhãn lạ 0 (0%) · CHOT_HA 46 · SKIP 8
+  G3 gpt-oss-120b       52 câu · nhãn lạ 1 (2%) · CHOT_HA 32 · SKIP 19 · UNKNOWN 1
+
+(4) TỈ LỆ BẠCH THỦ / LÔ 2 trên ngày cả 3 AI cùng có dòng hợp lệ — KTC95 Wilson · «±» = nửa độ rộng KTC95 (chênh nhỏ hơn mức này
+    không phân biệt được với mẫu hiện có)
+  G1 · MN: 99 miền-ngày chung · nền BT 43.1% · nền lô2 67.8%
+     claude-opus-4-6   BT  54/99  =  54.5% · KTC95 44.8–64.0% (±9.6) · z so nền +2.29 · lô2  68.7%
+     gemini-2.5-flash  BT  30/99  =  30.3% · KTC95 22.1–40.0% (±8.9) · z so nền -2.59 · lô2  60.6%
+     gpt-oss-120b      BT  41/99  =  41.4% · KTC95 32.2–51.3% (±9.5) · z so nền -0.35 · lô2  70.7%
+  G1 · MT: 98 miền-ngày chung · nền BT 35.4% · nền lô2 58.1%
+     claude-opus-4-6   BT  31/98  =  31.6% · KTC95 23.3–41.4% (±9.1) · z so nền -0.79 · lô2  58.2%
+     gemini-2.5-flash  BT  39/98  =  39.8% · KTC95 30.7–49.7% (±9.5) · z so nền +0.91 · lô2  58.2%
+     gpt-oss-120b      BT  38/98  =  38.8% · KTC95 29.7–48.7% (±9.5) · z so nền +0.70 · lô2  61.2%
+  G1 · MB: 101 miền-ngày chung · nền BT 23.8% · nền lô2 42.0%
+     claude-opus-4-6   BT  30/101 =  29.7% · KTC95 21.7–39.2% (±8.8) · z so nền +1.40 · lô2  44.6%
+     gemini-2.5-flash  BT  22/101 =  21.8% · KTC95 14.8–30.8% (±8.0) · z so nền -0.47 · lô2  39.6%
+     gpt-oss-120b      BT  22/101 =  21.8% · KTC95 14.8–30.8% (±8.0) · z so nền -0.47 · lô2  40.6%
+  G1 · 3 miền: 298 miền-ngày chung · nền BT 34.0% · nền lô2 55.9%
+     claude-opus-4-6   BT 115/298 =  38.6% · KTC95 33.2–44.2% (±5.5) · z so nền +1.69 · lô2  57.0%
+     gemini-2.5-flash  BT  91/298 =  30.5% · KTC95 25.6–36.0% (±5.2) · z so nền -1.30 · lô2  52.7%
+     gpt-oss-120b      BT 101/298 =  33.9% · KTC95 28.8–39.4% (±5.3) · z so nền -0.05 · lô2  57.4%
+       so cặp claude-opus-4-6 vs gemini-2.5-flash: 73 / 49 · p 0.04
+       so cặp claude-opus-4-6 vs gpt-oss-120b: 72 / 58 · p 0.25
+       so cặp gemini-2.5-flash vs gpt-oss-120b: 43 / 53 · p 0.36
+  G2 · MN: 1 miền-ngày chung · nền BT 41.9% · nền lô2 66.4%
+     claude-opus-4-6   BT   1/1   = 100.0% · KTC95 20.7–100.0% (±39.7) · z so nền +1.18 · lô2 100.0%
+     gemini-2.5-flash  BT   0/1   =   0.0% · KTC95  0.0–79.3% (±39.7) · z so nền -0.85 · lô2   0.0%
+     gpt-oss-120b      BT   0/1   =   0.0% · KTC95  0.0–79.3% (±39.7) · z so nền -0.85 · lô2   0.0%
+  G2 · 3 miền: 1 miền-ngày chung · nền BT 41.9% · nền lô2 66.4%
+     claude-opus-4-6   BT   1/1   = 100.0% · KTC95 20.7–100.0% (±39.7) · z so nền +1.18 · lô2 100.0%
+     gemini-2.5-flash  BT   0/1   =   0.0% · KTC95  0.0–79.3% (±39.7) · z so nền -0.85 · lô2   0.0%
+     gpt-oss-120b      BT   0/1   =   0.0% · KTC95  0.0–79.3% (±39.7) · z so nền -0.85 · lô2   0.0%
+       so cặp claude-opus-4-6 vs gemini-2.5-flash: 1 / 0 · p 1.00
+       so cặp claude-opus-4-6 vs gpt-oss-120b: 1 / 0 · p 1.00
+       so cặp gemini-2.5-flash vs gpt-oss-120b: 0 / 0 · p 1.00
+  G3 · MN: 18 miền-ngày chung · nền BT 43.5% · nền lô2 68.1%
+     claude-opus-4-6   BT   4/18  =  22.2% · KTC95  9.0–45.2% (±18.1) · z so nền -1.82 · lô2  44.4%
+     gemini-2.5-flash  BT   6/18  =  33.3% · KTC95 16.3–56.3% (±20.0) · z so nền -0.87 · lô2  50.0%
+     gpt-oss-120b      BT   6/18  =  33.3% · KTC95 16.3–56.3% (±20.0) · z so nền -0.87 · lô2  50.0%
+  G3 · MT: 16 miền-ngày chung · nền BT 36.1% · nền lô2 59.0%
+     claude-opus-4-6   BT   6/16  =  37.5% · KTC95 18.5–61.4% (±21.4) · z so nền +0.12 · lô2  50.0%
+     gemini-2.5-flash  BT   6/16  =  37.5% · KTC95 18.5–61.4% (±21.4) · z so nền +0.12 · lô2  56.2%
+     gpt-oss-120b      BT   5/16  =  31.2% · KTC95 14.2–55.6% (±20.7) · z so nền -0.41 · lô2  50.0%
+  G3 · MB: 18 miền-ngày chung · nền BT 23.8% · nền lô2 42.0%
+     claude-opus-4-6   BT   6/18  =  33.3% · KTC95 16.3–56.3% (±20.0) · z so nền +0.95 · lô2  44.4%
+     gemini-2.5-flash  BT   4/18  =  22.2% · KTC95  9.0–45.2% (±18.1) · z so nền -0.15 · lô2  55.6%
+     gpt-oss-120b      BT   7/18  =  38.9% · KTC95 20.3–61.4% (±20.5) · z so nền +1.51 · lô2  61.1%
+  G3 · 3 miền: 52 miền-ngày chung · nền BT 34.4% · nền lô2 56.3%
+     claude-opus-4-6   BT  16/52  =  30.8% · KTC95 19.9–44.3% (±12.2) · z so nền -0.56 · lô2  46.2%
+     gemini-2.5-flash  BT  16/52  =  30.8% · KTC95 19.9–44.3% (±12.2) · z so nền -0.56 · lô2  53.8%
+     gpt-oss-120b      BT  18/52  =  34.6% · KTC95 23.2–48.2% (±12.5) · z so nền +0.03 · lô2  53.8%
+       so cặp claude-opus-4-6 vs gemini-2.5-flash: 8 / 8 · p 1.00
+       so cặp claude-opus-4-6 vs gpt-oss-120b: 9 / 11 · p 0.82
+       so cặp gemini-2.5-flash vs gpt-oss-120b: 8 / 10 · p 0.81
+  GỘP · MN: 118 miền-ngày chung · nền BT 43.2% · nền lô2 67.8%
+     claude-opus-4-6   BT  59/118 =  50.0% · KTC95 41.1–58.9% (±8.9) · z so nền +1.50 · lô2  65.3%
+     gemini-2.5-flash  BT  36/118 =  30.5% · KTC95 22.9–39.3% (±8.2) · z so nền -2.79 · lô2  58.5%
+     gpt-oss-120b      BT  47/118 =  39.8% · KTC95 31.5–48.8% (±8.7) · z so nền -0.74 · lô2  66.9%
+  GỘP · MT: 114 miền-ngày chung · nền BT 35.5% · nền lô2 58.3%
+     claude-opus-4-6   BT  37/114 =  32.5% · KTC95 24.6–41.5% (±8.5) · z so nền -0.69 · lô2  57.0%
+     gemini-2.5-flash  BT  45/114 =  39.5% · KTC95 31.0–48.6% (±8.8) · z so nền +0.89 · lô2  57.9%
+     gpt-oss-120b      BT  43/114 =  37.7% · KTC95 29.4–46.9% (±8.8) · z so nền +0.50 · lô2  59.6%
+  GỘP · MB: 119 miền-ngày chung · nền BT 23.8% · nền lô2 42.0%
+     claude-opus-4-6   BT  36/119 =  30.3% · KTC95 22.7–39.0% (±8.1) · z so nền +1.66 · lô2  44.5%
+     gemini-2.5-flash  BT  26/119 =  21.8% · KTC95 15.4–30.1% (±7.4) · z so nền -0.49 · lô2  42.0%
+     gpt-oss-120b      BT  29/119 =  24.4% · KTC95 17.5–32.8% (±7.6) · z so nền +0.15 · lô2  43.7%
+  GỘP · 3 miền: 351 miền-ngày chung · nền BT 34.1% · nền lô2 56.0%
+     claude-opus-4-6   BT 132/351 =  37.6% · KTC95 32.7–42.8% (±5.0) · z so nền +1.41 · lô2  55.6%
+     gemini-2.5-flash  BT 107/351 =  30.5% · KTC95 25.9–35.5% (±4.8) · z so nền -1.46 · lô2  52.7%
+     gpt-oss-120b      BT 119/351 =  33.9% · KTC95 29.1–39.0% (±4.9) · z so nền -0.08 · lô2  56.7%
+       so cặp claude-opus-4-6 vs gemini-2.5-flash: 82 / 57 · p 0.04
+       so cặp claude-opus-4-6 vs gpt-oss-120b: 82 / 69 · p 0.33
+       so cặp gemini-2.5-flash vs gpt-oss-120b: 51 / 63 · p 0.30
+
+(5) THỜI GIAN PHẢN HỒI theo prediction_trace.jsonl (latency_seconds; bỏ lượt shadow; mỗi ngày–miền–model lấy lượt CUỐI tạo trước mốc
+    chốt) — trung vị · p90 · lớn nhất (giây) · số lượt > 150 giây · số lượt trace không có số đuôi
+  G1 MT     claude-opus-4-6   101 lượt · trung vị   55.1 · p90   59.6 · lớn nhất   67.9 · > 150 giây  0 · không số 0
+  G1 3 miền claude-opus-4-6   305 lượt · trung vị   53.7 · p90   59.0 · lớn nhất  116.0 · > 150 giây  0 · không số 0
+  G1 MT     gemini-2.5-flash  100 lượt · trung vị   36.8 · p90   45.3 · lớn nhất  241.3 · > 150 giây  1 · không số 0
+  G1 3 miền gemini-2.5-flash  304 lượt · trung vị   37.7 · p90   46.3 · lớn nhất  252.9 · > 150 giây  4 · không số 0
+  G1 MT     gpt-oss-120b       98 lượt · trung vị   64.5 · p90  153.2 · lớn nhất  472.6 · > 150 giây 10 · không số 0
+  G1 3 miền gpt-oss-120b      301 lượt · trung vị   78.1 · p90  193.9 · lớn nhất  710.4 · > 150 giây 55 · không số 3
+  G2 MT     claude-opus-4-6     1 lượt · trung vị   52.6 · p90   52.6 · lớn nhất   52.6 · > 150 giây  0 · không số 0
+  G2 3 miền claude-opus-4-6     3 lượt · trung vị   55.0 · p90   60.4 · lớn nhất   60.4 · > 150 giây  0 · không số 0
+  G2 MT     gemini-2.5-flash   15 lượt · trung vị   36.7 · p90   44.3 · lớn nhất   48.6 · > 150 giây  0 · không số 0
+  G2 3 miền gemini-2.5-flash   45 lượt · trung vị   36.7 · p90   46.5 · lớn nhất   54.8 · > 150 giây  0 · không số 0
+  G2 MT     gpt-oss-120b       14 lượt · trung vị   25.5 · p90   64.2 · lớn nhất   72.9 · > 150 giây  0 · không số 0
+  G2 3 miền gpt-oss-120b       41 lượt · trung vị   25.5 · p90   64.2 · lớn nhất  420.0 · > 150 giây  1 · không số 0
+  G3 MT     claude-opus-4-6    18 lượt · trung vị   54.2 · p90   85.6 · lớn nhất  134.8 · > 150 giây  0 · không số 0
+  G3 3 miền claude-opus-4-6    54 lượt · trung vị   52.7 · p90   71.8 · lớn nhất  134.8 · > 150 giây  0 · không số 0
+  G3 MT     gemini-2.5-flash   18 lượt · trung vị    3.4 · p90   38.9 · lớn nhất   39.1 · > 150 giây  0 · không số 0
+  G3 3 miền gemini-2.5-flash   54 lượt · trung vị    3.2 · p90   38.9 · lớn nhất   57.2 · > 150 giây  0 · không số 0
+  G3 MT     gpt-oss-120b       17 lượt · trung vị   25.4 · p90   45.5 · lớn nhất  177.3 · > 150 giây  1 · không số 1
+  G3 3 miền gpt-oss-120b       53 lượt · trung vị   24.5 · p90   45.5 · lớn nhất  227.8 · > 150 giây  2 · không số 1
+  (trace: 1390 lượt không shadow của 3 AI · ngày–miền–model có trace 1160 · có hơn 1 lượt 230)
+
+ĐỌC: «có mặt» và «thời gian» là độ TIN CẬY VẬN HÀNH (lượt gọi có ra câu trả lời đúng hạn không) — không nói gì về khả năng đoán. Tỉ lệ
+chỉ so trên ngày chung; khoảng ± cho biết chênh nhỏ nhất mẫu này có thể phân biệt — chênh nhỏ hơn thì «chưa phân biệt được», không phải
+«bằng nhau» (RM-04). Kiểm nguồn xổ 7 năm (QD-085 G1) là căn cứ cho kỳ vọng dài hạn, không phải bảng này.
+BA_AI_GIAI_DOAN_1412=XONG

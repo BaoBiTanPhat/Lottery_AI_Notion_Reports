@@ -1,0 +1,22 @@
+FU-537 — V11344 bản gốc (5e98614): chỗ trùng dấu hiệu RL-122 → RL-126 và phương án nào bắt được
+
+chỗ trùng dấu hiệu: 7
+  RL-122 dòng  28 «FINAL không đổi 15/15» ⇒ cổng như nay tha bởi từ khoá lân cận: ['rút lại']
+  RL-123 dòng   7 «đổi cách tổng hợp không làm trúng nhiều hơn» ⇒ cổng như nay tha bởi từ khoá lân cận: ['không phải']
+  RL-123 dòng  31 «so bằng tiền thật» ⇒ cổng như nay tha bởi từ khoá lân cận: ['rút lại']
+  RL-123 dòng  31 «dùng làm căn cứ «đổi FINAL không tăng trúng»» ⇒ cổng như nay tha bởi từ khoá lân cận: ['rút lại']
+  RL-124 dòng   7 «08/12 18:52 **không có lần cài nào**» ⇒ cổng như nay tha bởi từ khoá lân cận: ['không phải']
+  RL-125 dòng   9 «= bằng chọn bừa» ⇒ cổng như nay tha bởi từ khoá lân cận: ['không phải']
+  RL-126 dòng  12 «chậm và hay rơi nhất» ⇒ cổng như nay tha bởi từ khoá lân cận: ['không phải']
+
+  phương án a  : bắt 0/7 · 
+  phương án b1 : bắt 0/7 · 
+  phương án b2 : bắt 7/7 · RL-122@28, RL-123@7, RL-123@31, RL-124@7, RL-125@9, RL-126@12
+  phương án b  : bắt 7/7 · RL-122@28, RL-123@7, RL-123@31, RL-124@7, RL-125@9, RL-126@12
+  phương án c  : bắt 4/7 · RL-123@7, RL-124@7, RL-125@9, RL-126@12
+  phương án d  : bắt 4/7 · RL-123@7, RL-124@7, RL-125@9, RL-126@12
+  phương án e  : bắt 4/7 · RL-123@7, RL-124@7, RL-125@9, RL-126@12
+
+ĐỌC: cổng như nay (a) tha 7/7. Bốn chỗ tha vì «không phải» chữ thường trong câu bình thường («…, không phải để tăng trúng»); ba chỗ
+tha vì hàng bảng bên cạnh nói về việc rút lại ở V11342 («rút lại 4 nhóm câu»). Không sửa cổng — FU-537 owner quyết.
+DIEM_MU_V11344=XONG

@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-14 17:04:10 (giờ VN) · **619 thư mục báo cáo**
+**Sinh lúc:** 2026-12-14 17:51:47 (giờ VN) · **620 thư mục báo cáo**
 
-**Mới nhất: `V11344`** — PHAT HIEN FINAL TY LE GPT OSS COMBO MT · 2026-12-14
+**Mới nhất: `V11345`** — XEM TIEP TANPHATAI RUT LAI RL122 126 BA AI FU543 · 2026-12-14
 
-- [REPORT_V11344.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11344_PHAT_HIEN_FINAL_TY_LE_GPT_OSS_COMBO_MT_20261214/REPORT_V11344.md)
-- [CONVERSATION_CONTEXT_V11344_20261214.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11344_PHAT_HIEN_FINAL_TY_LE_GPT_OSS_COMBO_MT_20261214/CONVERSATION_CONTEXT_V11344_20261214.md)
+- [REPORT_V11345.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11345_XEM_TIEP_TANPHATAI_RUT_LAI_RL122_126_BA_AI_FU543_20261214/REPORT_V11345.md)
+- [CONVERSATION_CONTEXT_V11345_20261214.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11345_XEM_TIEP_TANPHATAI_RUT_LAI_RL122_126_BA_AI_FU543_20261214/CONVERSATION_CONTEXT_V11345_20261214.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11345` | 2026-12-14 | XEM TIEP TANPHATAI RUT LAI RL122 126 BA AI FU543 | [REPORT_V11345.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11345_XEM_TIEP_TANPHATAI_RUT_LAI_RL122_126_BA_AI_FU543_20261214/REPORT_V11345.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11345_XEM_TIEP_TANPHATAI_RUT_LAI_RL122_126_BA_AI_FU543_20261214/CONVERSATION_CONTEXT_V11345_20261214.md) | ✓ |
 | `V11344` | 2026-12-14 | PHAT HIEN FINAL TY LE GPT OSS COMBO MT | [REPORT_V11344.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11344_PHAT_HIEN_FINAL_TY_LE_GPT_OSS_COMBO_MT_20261214/REPORT_V11344.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11344_PHAT_HIEN_FINAL_TY_LE_GPT_OSS_COMBO_MT_20261214/CONVERSATION_CONTEXT_V11344_20261214.md) | ✓ |
 | `V11343` | 2026-12-12 | FU539 TRANG CUNG NGAY DAT DUA NGUON THIEU DAI RL121 | [REPORT_V11343.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11343_FU539_TRANG_CUNG_NGAY_DAT_DUA_NGUON_THIEU_DAI_RL121_20261212/REPORT_V11343.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11343_FU539_TRANG_CUNG_NGAY_DAT_DUA_NGUON_THIEU_DAI_RL121_20261212/CONVERSATION_CONTEXT_V11343_20261212.md) | ✓ |
 | `V11342` | 2026-12-12 | XEM TIEP TANPHATAI 539C BA NGUON SO CAP RUT LAI RL117 120 | [REPORT_V11342.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11342_XEM_TIEP_TANPHATAI_539C_BA_NGUON_SO_CAP_RUT_LAI_RL117_120_20261212/REPORT_V11342.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11342_XEM_TIEP_TANPHATAI_539C_BA_NGUON_SO_CAP_RUT_LAI_RL117_120_20261212/CONVERSATION_CONTEXT_V11342_20261212.md) | ✓ |

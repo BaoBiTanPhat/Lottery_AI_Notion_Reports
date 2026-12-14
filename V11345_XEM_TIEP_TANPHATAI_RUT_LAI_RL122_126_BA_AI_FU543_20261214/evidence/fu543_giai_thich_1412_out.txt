@@ -1,0 +1,55 @@
+FU-543 — giải thích từng ca · đo lúc 2026-12-14 17:33 (giờ VN) · CHỈ ĐỌC máy chủ
+
+  2026-08-06 MN: bạch thủ 95 · hạng 1 theo điểm 60 · cộng components đầu 60 · PP-1 giảm ['95'] · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-08-07 MN: bạch thủ 13 · hạng 1 theo điểm 60 · cộng components đầu 60 · PP-1 giảm — · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-08-09 MN: bạch thủ 54 · hạng 1 theo điểm 22 · cộng components đầu 22 · PP-1 giảm — · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-08-14 MN: bạch thủ 41 · hạng 1 theo điểm 14 · cộng components đầu 14 · PP-1 giảm — · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-08-16 MN: bạch thủ 71 · hạng 1 theo điểm 32 · cộng components đầu 32 · PP-1 giảm ['71'] · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-08-17 MN: bạch thủ 89 · hạng 1 theo điểm 96 · cộng components đầu 96 · PP-1 giảm — · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-08-19 MN: bạch thủ 56 · hạng 1 theo điểm 02 · cộng components đầu 02 · PP-1 giảm ['56'] · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-08-24 MN: bạch thủ 45 · hạng 1 theo điểm 50 · cộng components đầu 50 · PP-1 giảm — · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-09-09 MN: bạch thủ 39 · hạng 1 theo điểm 77 · cộng components đầu 77 · PP-1 giảm — · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-09-12 MN: bạch thủ 72 · hạng 1 theo điểm 99 · cộng components đầu 99 · PP-1 giảm ['72'] · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-09-15 MN: bạch thủ 00 · hạng 1 theo điểm 00 · cộng components đầu 20 (hoà ['00', '20']) · PP-1 giảm — · weighted_voting_wr
+      ⇒ G3 hoà ['00', '20'] — phép đo chọn 20, FINAL chọn 00
+  2026-10-10 MN: bạch thủ 70 · hạng 1 theo điểm 10 · cộng components đầu 10 · PP-1 giảm — · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-10-17 MN: bạch thủ 69 · hạng 1 theo điểm 73 · cộng components đầu 73 · PP-1 giảm — · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-10-26 MN: bạch thủ 35 · hạng 1 theo điểm 28 · cộng components đầu 28 · PP-1 giảm — · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-11-07 MN: bạch thủ 52 · hạng 1 theo điểm 65 · cộng components đầu 65 · PP-1 giảm — · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-11-11 MN: bạch thủ 04 · hạng 1 theo điểm 92 · cộng components đầu 92 · PP-1 giảm — · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-11-14 MN: bạch thủ 19 · hạng 1 theo điểm 85 · cộng components đầu 85 · PP-1 giảm — · weighted_voting_wr
+      ⇒ G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)
+  2026-08-30 MB: bạch thủ 62 · hạng 1 theo điểm 62 · cộng components đầu 34 · PP-1 giảm ['34'] · weighted_voting_wr
+      ⇒ G2 PP-1 giảm 34 (cộng components ra 34, điểm sau giảm xếp 62)
+  2026-08-31 MB: bạch thủ 42 · hạng 1 theo điểm 42 · cộng components đầu 46 · PP-1 giảm ['46'] · weighted_voting_wr
+      ⇒ G2 PP-1 giảm 46 (cộng components ra 46, điểm sau giảm xếp 42)
+  2026-08-23 MN: bạch thủ 73 · hạng 1 theo điểm 46 · cộng components đầu 73 · PP-1 giảm ['73'] · weighted_voting_wr
+      ⇒ ghi đè + bước 0 đạt vì PP-1 giảm chính bạch thủ
+  2026-09-02 MN: bạch thủ 39 · hạng 1 theo điểm 92 · cộng components đầu 39 · PP-1 giảm ['39'] · weighted_voting_wr
+      ⇒ ghi đè + bước 0 đạt vì PP-1 giảm chính bạch thủ
+  2026-09-06 MN: bạch thủ 73 · hạng 1 theo điểm 04 · cộng components đầu 73 · PP-1 giảm ['73'] · weighted_voting_wr
+      ⇒ ghi đè + bước 0 đạt vì PP-1 giảm chính bạch thủ
+
+TỔNG:
+  G1 ghi đè V10640: 16 — 06/08 MN, 07/08 MN, 09/08 MN, 14/08 MN, 16/08 MN, 17/08 MN, 19/08 MN, 24/08 MN, 09/09 MN, 12/09 MN, 10/10 MN, 17/10 MN, 26/10 MN, 07/11 MN, 11/11 MN, 14/11 MN
+  G3 hoà: 1 — 15/09 MN
+  G2 PP-1 giảm 34: 1 — 30/08 MB
+  G2 PP-1 giảm 46: 1 — 31/08 MB
+  ghi đè + bước 0 đạt vì PP-1 giảm chính b: 3 — 23/08 MN, 02/09 MN, 06/09 MN
+
+FU543_GIAI_THICH=XONG

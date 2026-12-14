@@ -1,0 +1,37 @@
+SO CẶP R1 … R5 với R0 trên tập chung của R0 … R5 (giữ ngày ghi đè V10640) — đọc lại chuỗi đã lưu V11340, không tính lại phiếu
+Thước: G6 bạch thủ trên phiếu ĐÃ LƯU — tiền GIẢ ĐỊNH theo thước, KHÔNG phải tiền đã chơi.
+
+[MN] so với tập chung 8 cách của V11342 (106 ngày): thêm 13 ngày ['2026-08-14', '2026-08-16', '2026-08-17', '2026-08-19', '2026-08-24', '2026-09-12', '2026-09-15', '2026-10-10', '2026-10-17', '2026-10-26', '2026-11-07', '2026-11-11', '2026-11-14']
+     ngày ghi đè V10640 cả cửa sổ: 19 · trong tập R0 … R5: 14 · trong tập 8 cách V11342: 2 ['2026-08-23', '2026-09-02'] · ngoài tập R0 … R5 (thiếu R4/R5 hoặc trước 11/08): ['2026-08-06', '2026-08-07', '2026-08-09', '2026-09-06', '2026-09-09']
+[MN] TẬP CHUNG R0 … R5: 119 ngày (2026-08-11 → 2026-12-11) · trong đó ngày ghi đè V10640: 14
+   R1 10 phiếu ngang nhau          chênh với R0   -14.7tr (-3 nháy / 119 ngày) · chênh TB -0.025 nháy/ngày, KTC95 [-0.126; +0.067] · z cặp -0.51
+      riêng 14 ngày ghi đè: chênh +1 nháy (+4.9tr)
+   R2 đa số AI                     chênh với R0    +9.8tr (+2 nháy / 119 ngày) · chênh TB +0.017 nháy/ngày, KTC95 [-0.160; +0.193] · z cặp +0.18
+      riêng 14 ngày ghi đè: chênh +1 nháy (+4.9tr)
+   R3 đa số ML                     chênh với R0   -34.3tr (-7 nháy / 119 ngày) · chênh TB -0.059 nháy/ngày, KTC95 [-0.185; +0.067] · z cặp -0.91
+      riêng 14 ngày ghi đè: chênh -1 nháy (-4.9tr)
+   R4 combo-super                  chênh với R0   +24.5tr (+5 nháy / 119 ngày) · chênh TB +0.042 nháy/ngày, KTC95 [-0.101; +0.193] · z cặp +0.55
+      riêng 14 ngày ghi đè: chênh +4 nháy (+19.6tr)
+   R5 model tốt nhất 30 ngày trước chênh với R0   -34.3tr (-7 nháy / 119 ngày) · chênh TB -0.059 nháy/ngày, KTC95 [-0.210; +0.084] · z cặp -0.78
+      riêng 14 ngày ghi đè: chênh -1 nháy (-4.9tr)
+
+[MT] so với tập chung 8 cách của V11342 (117 ngày): thêm 0 ngày []
+[MT] TẬP CHUNG R0 … R5: 117 ngày (2026-08-11 → 2026-12-11)
+   R1 10 phiếu ngang nhau          chênh với R0   +58.8tr (+12 nháy / 117 ngày) · chênh TB +0.103 nháy/ngày, KTC95 [+0.009; +0.197] · z cặp +2.09
+   R2 đa số AI                     chênh với R0   +34.3tr (+7 nháy / 117 ngày) · chênh TB +0.060 nháy/ngày, KTC95 [-0.085; +0.205] · z cặp +0.79
+   R3 đa số ML                     chênh với R0    -9.8tr (-2 nháy / 117 ngày) · chênh TB -0.017 nháy/ngày, KTC95 [-0.120; +0.085] · z cặp -0.32
+   R4 combo-super                  chênh với R0    +0.0tr (+0 nháy / 117 ngày) · chênh TB +0.000 nháy/ngày, KTC95 [-0.145; +0.145] · z cặp +0.00
+   R5 model tốt nhất 30 ngày trước chênh với R0   +24.5tr (+5 nháy / 117 ngày) · chênh TB +0.043 nháy/ngày, KTC95 [-0.094; +0.188] · z cặp +0.59
+
+[MB] so với tập chung 8 cách của V11342 (118 ngày): thêm 2 ngày ['2026-08-30', '2026-08-31']
+[MB] TẬP CHUNG R0 … R5: 120 ngày (2026-08-11 → 2026-12-11)
+   R1 10 phiếu ngang nhau          chênh với R0   -24.5tr (-5 nháy / 120 ngày) · chênh TB -0.042 nháy/ngày, KTC95 [-0.142; +0.050] · z cặp -0.84
+   R2 đa số AI                     chênh với R0   -14.7tr (-3 nháy / 120 ngày) · chênh TB -0.025 nháy/ngày, KTC95 [-0.133; +0.083] · z cặp -0.45
+   R3 đa số ML                     chênh với R0   -34.3tr (-7 nháy / 120 ngày) · chênh TB -0.058 nháy/ngày, KTC95 [-0.167; +0.050] · z cặp -1.02
+   R4 combo-super                  chênh với R0   -14.7tr (-3 nháy / 120 ngày) · chênh TB -0.025 nháy/ngày, KTC95 [-0.142; +0.092] · z cặp -0.42
+   R5 model tốt nhất 30 ngày trước chênh với R0   +19.6tr (+4 nháy / 120 ngày) · chênh TB +0.033 nháy/ngày, KTC95 [-0.075; +0.142] · z cặp +0.60
+
+ĐỌC: 15 phép · |z| > 1,96 (chưa hiệu chỉnh): 1 [('MT', 'R1', 2.09)] · |z| > 2,94 (Bonferroni 15 phép): 0 [].
+     KTC95 chứa 0 ⇒ CHƯA PHÂN BIỆT được với FINAL, không phải «bằng». So sánh với V11342 (tập chung 8 cách) để biết việc bỏ 19 ngày có
+     đổi kết luận hay không.
+SO_CAP_R0_R5=XONG

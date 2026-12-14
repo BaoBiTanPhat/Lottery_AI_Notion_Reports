@@ -1,0 +1,12 @@
+# RM-15 — thử chặn RL-122 → RL-126 (cổng `_v11085` như nay)
+  ✓ RL-122 «FINAL không đổi 15/15»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-123 «đổi cách tổng hợp không làm trúng nhiều hơn»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-123 «so bằng tiền thật»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-123 «dùng làm căn cứ «đổi FINAL không tăng trúng»»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-124 «08/12 18:52 **không có lần cài nào**»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-124 «Từ 08/12 18:52 không có lần cài nào»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-125 «= bằng chọn bừa»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ RL-126 «chậm và hay rơi nhất»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ V11344 riêng đã chèn ⇒ cổng bắt 0 chỗ (phải 0)
+  ✓ V11344 công khai đã chèn ⇒ cổng bắt 0 chỗ (phải 0)
+THU_CHAN_RL122_126=DAT · 10/10
