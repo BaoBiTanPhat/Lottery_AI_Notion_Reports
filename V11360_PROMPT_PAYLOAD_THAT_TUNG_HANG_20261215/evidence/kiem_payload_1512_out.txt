@@ -1,0 +1,363 @@
+QD-102 · KIỂM NỘI DUNG THẬT GỬI TỪNG HÃNG (prompt AI chính thức) — chỉ đọc, máy dev
+payload: 60 (ngày × miền × model) · ngày: 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14 · DB nguồn: 289 dòng · 18 dấu QD-094 BỎ: 18
+gpt_analyzer.py trong kho (bỏ CR): 86abf4e39358e95b · bản dùng khi dump: ['86abf4e39358e95b', 'ff0db2020a70cb0c']
+
+== K0 · băm tính lại trên máy dev = băm trace production (đúng ngày × miền × model)
+   60/60 khớp (băm + số ký tự)
+== K1 · ba model cùng ngày × miền nhận đúng một chuỗi
+   2026-12-05 MB: 3 model · 1 chuỗi · 15487 ký tự
+   2026-12-05 MN: 3 model · 1 chuỗi · 14910 ký tự
+   2026-12-05 MT: 3 model · 1 chuỗi · 15343 ký tự
+   2026-12-06 MB: 3 model · 1 chuỗi · 15642 ký tự
+   2026-12-06 MN: 3 model · 1 chuỗi · 14998 ký tự
+   2026-12-06 MT: 3 model · 1 chuỗi · 15539 ký tự
+   2026-12-07 MN: 3 model · 1 chuỗi · 14837 ký tự
+   2026-12-10 MB: 3 model · 1 chuỗi · 15333 ký tự
+   2026-12-11 MB: 3 model · 1 chuỗi · 15348 ký tự
+   2026-12-11 MN: 3 model · 1 chuỗi · 14857 ký tự
+   2026-12-11 MT: 3 model · 1 chuỗi · 15169 ký tự
+   2026-12-12 MB: 3 model · 1 chuỗi · 15487 ký tự
+   2026-12-12 MN: 3 model · 1 chuỗi · 14910 ký tự
+   2026-12-12 MT: 3 model · 1 chuỗi · 15343 ký tự
+   2026-12-13 MB: 3 model · 1 chuỗi · 15642 ký tự
+   2026-12-13 MN: 3 model · 1 chuỗi · 14998 ký tự
+   2026-12-13 MT: 3 model · 1 chuỗi · 15539 ký tự
+   2026-12-14 MB: 3 model · 1 chuỗi · 15340 ký tự
+   2026-12-14 MN: 3 model · 1 chuỗi · 14837 ký tự
+   2026-12-14 MT: 3 model · 1 chuỗi · 15191 ký tự
+== K2 · phần system + gói ngữ cảnh/bộ luật so với 06/12
+   phần system: 1 bản khác nhau trên 60 payload · 120 dòng
+   MN: gói ngữ cảnh + bộ luật 102 dòng · ngày khác 06/12: không
+   MT: gói ngữ cảnh + bộ luật 102 dòng · ngày khác 06/12: không
+   MB: gói ngữ cảnh + bộ luật 103 dòng · ngày khác 06/12: không
+   dòng chỉ có ở gói MB (so MN): 2 — ## 📊 CONTEXT PACK — THUẦN NGỮ CẢNH — MB (<THỨ>) | • MB = 1 đài/ngày → dữ kiện mỏng hơn MN/MT 3-4 lần; KHÔNG overclaim 'strong evidence' từ d
+== K3–K10 · điều kiện · nguồn · thời điểm · từng con số (mỗi ngày × miền)
+ ── 2026-12-05 (Thứ Bảy) MB
+   K3 miền · thứ · đài: ĐẠT — Nam Định (lịch: Nam Định)
+   K4 số đuôi · nền b: ĐẠT — 27 đuôi · b 23,8% (tính lại 27 · 23,8%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MN(D-1) 12-04 3 đài · N2 MT(D-1) 12-04 2 đài · N3 MB(D-1) 12-04 1 đài · N4 MN(D) 12-05 4 đài · N5 MT(D) 12-05 3 đài
+   K6 hạn chốt: ĐẠT — in 17:58 · giờ gọi (trace) 17:31:42–17:33:00
+   KN từng con số nguồn: ĐẠT — 83 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 3 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 0
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 1/1 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-05 (Thứ Bảy) MN
+   K3 miền · thứ · đài: ĐẠT — Bình Phước, Hậu Giang, Long An, TP. HCM (lịch: Bình Phước, Hậu Giang, Long An, TP. HCM)
+   K4 số đuôi · nền b: ĐẠT — 72 đuôi · b 51,5% (tính lại 72 · 51,5%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MB(D-1) 12-04 1 đài · N2 MT(D-1) 12-04 2 đài · N3 MN(D-1) 12-04 3 đài
+   K6 hạn chốt: ĐẠT — in 15:45 · giờ gọi (trace) 05:15:03–05:15:40
+   KN từng con số nguồn: ĐẠT — 41 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 12 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 2 — TP. HCM 11-30 (Thứ Hai), TP. HCM 11-23 (Thứ Hai)
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 3/3 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-05 (Thứ Bảy) MT
+   K3 miền · thứ · đài: ĐẠT — Quảng Ngãi, Đà Nẵng, Đắk Nông (lịch: Quảng Ngãi, Đà Nẵng, Đắk Nông)
+   K4 số đuôi · nền b: ĐẠT — 54 đuôi · b 41,9% (tính lại 54 · 41,9%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MN(D-1) 12-04 3 đài · N2 MT(D-1) 12-04 2 đài · N3 MB(D-1) 12-04 1 đài · N4 MN(D) 12-05 4 đài
+   K6 hạn chốt: ĐẠT — in 16:58 · giờ gọi (trace) 16:39:51–16:40:57
+   KN từng con số nguồn: ĐẠT — 65 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 9 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 2 — Đà Nẵng 12-02 (Thứ Tư), Đà Nẵng 11-25 (Thứ Tư)
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 2/2 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-06 (Chủ Nhật) MB
+   K3 miền · thứ · đài: ĐẠT — Thái Bình (lịch: Thái Bình)
+   K4 số đuôi · nền b: ĐẠT — 27 đuôi · b 23,8% (tính lại 27 · 23,8%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MN(D-1) 12-05 4 đài · N2 MT(D-1) 12-05 3 đài · N3 MB(D-1) 12-05 1 đài · N4 MN(D) 12-06 3 đài · N5 MT(D) 12-06 3 đài
+   K6 hạn chốt: ĐẠT — in 17:58 · giờ gọi (trace) 17:30:11–17:31:15
+   KN từng con số nguồn: ĐẠT — 89 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 3 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 0
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 1/1 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-06 (Chủ Nhật) MN
+   K3 miền · thứ · đài: ĐẠT — Kiên Giang, Tiền Giang, Đà Lạt (lịch: Kiên Giang, Tiền Giang, Đà Lạt)
+   K4 số đuôi · nền b: ĐẠT — 54 đuôi · b 41,9% (tính lại 54 · 41,9%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MB(D-1) 12-05 1 đài · N2 MT(D-1) 12-05 3 đài · N3 MN(D-1) 12-05 4 đài
+   K6 hạn chốt: ĐẠT — in 15:45 · giờ gọi (trace) 05:15:04–05:15:39
+   KN từng con số nguồn: ĐẠT — 53 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 9 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 0
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 3/4 đài — THIẾU TP. HCM
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-06 (Chủ Nhật) MT
+   K3 miền · thứ · đài: ĐẠT — Khánh Hòa, Kon Tum, Thừa Thiên Huế (lịch: Khánh Hòa, Kon Tum, Thừa Thiên Huế)
+   K4 số đuôi · nền b: ĐẠT — 54 đuôi · b 41,9% (tính lại 54 · 41,9%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MN(D-1) 12-05 4 đài · N2 MT(D-1) 12-05 3 đài · N3 MB(D-1) 12-05 1 đài · N4 MN(D) 12-06 3 đài
+   K6 hạn chốt: ĐẠT — in 16:58 · giờ gọi (trace) 16:38:48–16:39:28
+   KN từng con số nguồn: ĐẠT — 71 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 9 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 4 — Khánh Hòa 12-02 (Thứ Tư), Khánh Hòa 11-25 (Thứ Tư), Thừa Thiên Huế 11-30 (Thứ Hai), Thừa Thiên Huế 11-23 (Thứ Hai)
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 3/3 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-07 (Thứ Hai) MN
+   K3 miền · thứ · đài: ĐẠT — Cà Mau, TP. HCM, Đồng Tháp (lịch: Cà Mau, TP. HCM, Đồng Tháp)
+   K4 số đuôi · nền b: ĐẠT — 54 đuôi · b 41,9% (tính lại 54 · 41,9%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MB(D-1) 12-06 1 đài · N2 MT(D-1) 12-06 3 đài · N3 MN(D-1) 12-06 3 đài
+   K6 hạn chốt: ĐẠT — in 15:45 · giờ gọi (trace) 05:15:03–05:15:43
+   KN từng con số nguồn: ĐẠT — 47 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 9 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 2 — TP. HCM 12-05 (Thứ Bảy), TP. HCM 11-28 (Thứ Bảy)
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 3/3 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-10 (Thứ Năm) MB
+   K3 miền · thứ · đài: ĐẠT — Hà Nội (lịch: Hà Nội)
+   K4 số đuôi · nền b: ĐẠT — 27 đuôi · b 23,8% (tính lại 27 · 23,8%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MN(D-1) 12-09 3 đài · N2 MT(D-1) 12-09 2 đài · N3 MB(D-1) 12-09 1 đài · N4 MN(D) 12-10 3 đài · N5 MT(D) 12-10 3 đài
+   K6 hạn chốt: ĐẠT — in 17:58 · giờ gọi (trace) 17:30:12–17:31:05
+   KN từng con số nguồn: ĐẠT — 77 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 3 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 2 — Hà Nội 12-07 (Thứ Hai), Hà Nội 11-30 (Thứ Hai)
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 1/1 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-11 (Thứ Sáu) MB
+   K3 miền · thứ · đài: ĐẠT — Hải Phòng (lịch: Hải Phòng)
+   K4 số đuôi · nền b: ĐẠT — 27 đuôi · b 23,8% (tính lại 27 · 23,8%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MN(D-1) 12-10 3 đài · N2 MT(D-1) 12-10 3 đài · N3 MB(D-1) 12-10 1 đài · N4 MN(D) 12-11 3 đài · N5 MT(D) 12-11 2 đài
+   K6 hạn chốt: ĐẠT — in 17:58 · giờ gọi (trace) 17:31:12–17:32:21
+   KN từng con số nguồn: ĐẠT — 77 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 3 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 0
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 1/1 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-11 (Thứ Sáu) MN
+   K3 miền · thứ · đài: ĐẠT — Bình Dương, Trà Vinh, Vĩnh Long (lịch: Bình Dương, Trà Vinh, Vĩnh Long)
+   K4 số đuôi · nền b: ĐẠT — 54 đuôi · b 41,9% (tính lại 54 · 41,9%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MB(D-1) 12-10 1 đài · N2 MT(D-1) 12-10 3 đài · N3 MN(D-1) 12-10 3 đài
+   K6 hạn chốt: ĐẠT — in 15:45 · giờ gọi (trace) 05:15:03–05:15:38
+   KN từng con số nguồn: ĐẠT — 47 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 9 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 0
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 3/3 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-11 (Thứ Sáu) MT
+   K3 miền · thứ · đài: ĐẠT — Gia Lai, Ninh Thuận (lịch: Gia Lai, Ninh Thuận)
+   K4 số đuôi · nền b: ĐẠT — 36 đuôi · b 30,4% (tính lại 36 · 30,4%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MN(D-1) 12-10 3 đài · N2 MT(D-1) 12-10 3 đài · N3 MB(D-1) 12-10 1 đài · N4 MN(D) 12-11 3 đài
+   K6 hạn chốt: ĐẠT — in 16:58 · giờ gọi (trace) 16:41:05–16:42:01
+   KN từng con số nguồn: ĐẠT — 65 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 6 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 0
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 3/3 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-12 (Thứ Bảy) MB
+   K3 miền · thứ · đài: ĐẠT — Nam Định (lịch: Nam Định)
+   K4 số đuôi · nền b: ĐẠT — 27 đuôi · b 23,8% (tính lại 27 · 23,8%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MN(D-1) 12-11 3 đài · N2 MT(D-1) 12-11 2 đài · N3 MB(D-1) 12-11 1 đài · N4 MN(D) 12-12 4 đài · N5 MT(D) 12-12 3 đài
+   K6 hạn chốt: ĐẠT — in 17:58 · giờ gọi (trace) 17:32:13–17:33:32
+   KN từng con số nguồn: ĐẠT — 83 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 3 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 0
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 1/1 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-12 (Thứ Bảy) MN
+   K3 miền · thứ · đài: ĐẠT — Bình Phước, Hậu Giang, Long An, TP. HCM (lịch: Bình Phước, Hậu Giang, Long An, TP. HCM)
+   K4 số đuôi · nền b: ĐẠT — 72 đuôi · b 51,5% (tính lại 72 · 51,5%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MB(D-1) 12-11 1 đài · N2 MT(D-1) 12-11 2 đài · N3 MN(D-1) 12-11 3 đài
+   K6 hạn chốt: ĐẠT — in 15:45 · giờ gọi (trace) 05:15:03–05:15:38
+   KN từng con số nguồn: ĐẠT — 41 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 12 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 2 — TP. HCM 12-07 (Thứ Hai), TP. HCM 11-30 (Thứ Hai)
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 3/3 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-12 (Thứ Bảy) MT
+   K3 miền · thứ · đài: ĐẠT — Quảng Ngãi, Đà Nẵng, Đắk Nông (lịch: Quảng Ngãi, Đà Nẵng, Đắk Nông)
+   K4 số đuôi · nền b: ĐẠT — 54 đuôi · b 41,9% (tính lại 54 · 41,9%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MN(D-1) 12-11 3 đài · N2 MT(D-1) 12-11 2 đài · N3 MB(D-1) 12-11 1 đài · N4 MN(D) 12-12 4 đài
+   K6 hạn chốt: ĐẠT — in 16:58 · giờ gọi (trace) 16:41:58–16:42:30
+   KN từng con số nguồn: ĐẠT — 65 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 9 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 2 — Đà Nẵng 12-09 (Thứ Tư), Đà Nẵng 12-02 (Thứ Tư)
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 2/2 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-13 (Chủ Nhật) MB
+   K3 miền · thứ · đài: ĐẠT — Thái Bình (lịch: Thái Bình)
+   K4 số đuôi · nền b: ĐẠT — 27 đuôi · b 23,8% (tính lại 27 · 23,8%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MN(D-1) 12-12 4 đài · N2 MT(D-1) 12-12 3 đài · N3 MB(D-1) 12-12 1 đài · N4 MN(D) 12-13 3 đài · N5 MT(D) 12-13 3 đài
+   K6 hạn chốt: ĐẠT — in 17:58 · giờ gọi (trace) 17:30:14–17:30:55
+   KN từng con số nguồn: ĐẠT — 89 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 3 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 0
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 1/1 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-13 (Chủ Nhật) MN
+   K3 miền · thứ · đài: ĐẠT — Kiên Giang, Tiền Giang, Đà Lạt (lịch: Kiên Giang, Tiền Giang, Đà Lạt)
+   K4 số đuôi · nền b: ĐẠT — 54 đuôi · b 41,9% (tính lại 54 · 41,9%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MB(D-1) 12-12 1 đài · N2 MT(D-1) 12-12 3 đài · N3 MN(D-1) 12-12 4 đài
+   K6 hạn chốt: ĐẠT — in 15:45 · giờ gọi (trace) 05:15:03–05:15:59
+   KN từng con số nguồn: ĐẠT — 53 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 9 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 0
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 3/4 đài — THIẾU TP. HCM
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-13 (Chủ Nhật) MT
+   K3 miền · thứ · đài: ĐẠT — Khánh Hòa, Kon Tum, Thừa Thiên Huế (lịch: Khánh Hòa, Kon Tum, Thừa Thiên Huế)
+   K4 số đuôi · nền b: ĐẠT — 54 đuôi · b 41,9% (tính lại 54 · 41,9%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MN(D-1) 12-12 4 đài · N2 MT(D-1) 12-12 3 đài · N3 MB(D-1) 12-12 1 đài · N4 MN(D) 12-13 3 đài
+   K6 hạn chốt: ĐẠT — in 16:58 · giờ gọi (trace) 16:40:02–16:42:56
+   KN từng con số nguồn: ĐẠT — 71 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 9 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 4 — Khánh Hòa 12-09 (Thứ Tư), Khánh Hòa 12-02 (Thứ Tư), Thừa Thiên Huế 12-07 (Thứ Hai), Thừa Thiên Huế 11-30 (Thứ Hai)
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 3/3 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-14 (Thứ Hai) MB
+   K3 miền · thứ · đài: ĐẠT — Hà Nội (lịch: Hà Nội)
+   K4 số đuôi · nền b: ĐẠT — 27 đuôi · b 23,8% (tính lại 27 · 23,8%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MN(D-1) 12-13 3 đài · N2 MT(D-1) 12-13 3 đài · N3 MB(D-1) 12-13 1 đài · N4 MN(D) 12-14 3 đài · N5 MT(D) 12-14 2 đài
+   K6 hạn chốt: ĐẠT — in 17:58 · giờ gọi (trace) 17:30:12–17:31:28
+   KN từng con số nguồn: ĐẠT — 77 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 3 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 2 — Hà Nội 12-10 (Thứ Năm), Hà Nội 12-03 (Thứ Năm)
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 1/1 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-14 (Thứ Hai) MN
+   K3 miền · thứ · đài: ĐẠT — Cà Mau, TP. HCM, Đồng Tháp (lịch: Cà Mau, TP. HCM, Đồng Tháp)
+   K4 số đuôi · nền b: ĐẠT — 54 đuôi · b 41,9% (tính lại 54 · 41,9%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MB(D-1) 12-13 1 đài · N2 MT(D-1) 12-13 3 đài · N3 MN(D-1) 12-13 3 đài
+   K6 hạn chốt: ĐẠT — in 15:45 · giờ gọi (trace) 05:15:04–05:15:38
+   KN từng con số nguồn: ĐẠT — 47 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 9 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 2 — TP. HCM 12-12 (Thứ Bảy), TP. HCM 12-05 (Thứ Bảy)
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 3/3 đài
+   K10 không rò ngày đích: ĐẠT
+ ── 2026-12-14 (Thứ Hai) MT
+   K3 miền · thứ · đài: ĐẠT — Phú Yên, Thừa Thiên Huế (lịch: Phú Yên, Thừa Thiên Huế)
+   K4 số đuôi · nền b: ĐẠT — 36 đuôi · b 30,4% (tính lại 36 · 30,4%)
+   K5 nguồn + độ trễ: ĐẠT — N1 MN(D-1) 12-13 3 đài · N2 MT(D-1) 12-13 3 đài · N3 MB(D-1) 12-13 1 đài · N4 MN(D) 12-14 3 đài
+   K6 hạn chốt: ĐẠT — in 16:58 · giờ gọi (trace) 16:41:53–16:42:58
+   KN từng con số nguồn: ĐẠT — 65 số khớp DB đúng ngày · miền · đài · giải
+   K7 lịch sử đài hôm nay: 6 kỳ · trước ngày đích: ĐẠT · khớp DB: ĐẠT · kỳ KHÁC thứ: 2 — Thừa Thiên Huế 12-13 (Chủ Nhật), Thừa Thiên Huế 12-06 (Chủ Nhật)
+   K8 kết quả ngày trước: ngày ĐẠT · khớp DB ĐẠT · 3/3 đài
+   K10 không rò ngày đích: ĐẠT
+
+== KN tổng: 1306 số nguồn khớp DB · lệch 0 · tập giải đưa vào: MN/MT ['G1', 'G2', 'G5', 'G7', 'G8', 'ĐB'] · MB ['G1', 'G2', 'G6', 'G7', 'ĐB']
+   DB có đủ giải (18 MN/MT · 27 MB) ở 201/201 lượt đài-ngày nguồn ⇒ câu «Giải khác không đưa vào — giới hạn của dữ liệu» KHÔNG đúng sự thật: tập con do mã chọn (A-10 câu 1; gói sửa Q12 đã đóng ở FU-531 theo QD-101 «giữ như QD-094»)
+== KT · thời điểm nguồn CÙNG NGÀY (dòng DB có trước giờ gọi):
+   2026-12-05 MB ← MN(D) Bình Phước: DB ghi 16:39:40 · gọi 17:31:42 · TRƯỚC
+   2026-12-05 MB ← MN(D) Hậu Giang: DB ghi 16:39:40 · gọi 17:31:42 · TRƯỚC
+   2026-12-05 MB ← MN(D) Long An: DB ghi 16:39:40 · gọi 17:31:42 · TRƯỚC
+   2026-12-05 MB ← MN(D) TP. HCM: DB ghi 16:39:40 · gọi 17:31:42 · TRƯỚC
+   2026-12-05 MB ← MT(D) Quảng Ngãi: DB ghi 17:31:33 · gọi 17:31:42 · TRƯỚC
+   2026-12-05 MB ← MT(D) Đà Nẵng: DB ghi 17:31:33 · gọi 17:31:42 · TRƯỚC
+   2026-12-05 MB ← MT(D) Đắk Nông: DB ghi 17:31:33 · gọi 17:31:42 · TRƯỚC
+   2026-12-05 MT ← MN(D) Bình Phước: DB ghi 16:39:40 · gọi 16:39:51 · TRƯỚC
+   2026-12-05 MT ← MN(D) Hậu Giang: DB ghi 16:39:40 · gọi 16:39:51 · TRƯỚC
+   2026-12-05 MT ← MN(D) Long An: DB ghi 16:39:40 · gọi 16:39:51 · TRƯỚC
+   2026-12-05 MT ← MN(D) TP. HCM: DB ghi 16:39:40 · gọi 16:39:51 · TRƯỚC
+   2026-12-06 MB ← MN(D) Kiên Giang: DB ghi 16:38:38 · gọi 17:30:11 · TRƯỚC
+   2026-12-06 MB ← MN(D) Tiền Giang: DB ghi 16:38:38 · gọi 17:30:11 · TRƯỚC
+   2026-12-06 MB ← MN(D) Đà Lạt: DB ghi 16:38:38 · gọi 17:30:11 · TRƯỚC
+   2026-12-06 MB ← MT(D) Khánh Hòa: DB ghi 17:30:00 · gọi 17:30:11 · TRƯỚC
+   2026-12-06 MB ← MT(D) Kon Tum: DB ghi 17:30:00 · gọi 17:30:11 · TRƯỚC
+   2026-12-06 MB ← MT(D) Thừa Thiên Huế: DB ghi 17:30:00 · gọi 17:30:11 · TRƯỚC
+   2026-12-06 MT ← MN(D) Kiên Giang: DB ghi 16:38:38 · gọi 16:38:48 · TRƯỚC
+   2026-12-06 MT ← MN(D) Tiền Giang: DB ghi 16:38:38 · gọi 16:38:48 · TRƯỚC
+   2026-12-06 MT ← MN(D) Đà Lạt: DB ghi 16:38:38 · gọi 16:38:48 · TRƯỚC
+   2026-12-10 MB ← MN(D) An Giang: DB ghi 16:37:45 · gọi 17:30:12 · TRƯỚC
+   2026-12-10 MB ← MN(D) Bình Thuận: DB ghi 16:37:45 · gọi 17:30:12 · TRƯỚC
+   2026-12-10 MB ← MN(D) Tây Ninh: DB ghi 16:37:45 · gọi 17:30:12 · TRƯỚC
+   2026-12-10 MB ← MT(D) Bình Định: DB ghi 17:30:00 · gọi 17:30:12 · TRƯỚC
+   2026-12-10 MB ← MT(D) Quảng Bình: DB ghi 17:30:00 · gọi 17:30:12 · TRƯỚC
+   2026-12-10 MB ← MT(D) Quảng Trị: DB ghi 17:30:00 · gọi 17:30:12 · TRƯỚC
+   2026-12-11 MB ← MN(D) Bình Dương: DB ghi 16:40:55 · gọi 17:31:12 · TRƯỚC
+   2026-12-11 MB ← MN(D) Trà Vinh: DB ghi 16:40:55 · gọi 17:31:12 · TRƯỚC
+   2026-12-11 MB ← MN(D) Vĩnh Long: DB ghi 16:40:55 · gọi 17:31:12 · TRƯỚC
+   2026-12-11 MB ← MT(D) Gia Lai: DB ghi 17:31:02 · gọi 17:31:12 · TRƯỚC
+   2026-12-11 MB ← MT(D) Ninh Thuận: DB ghi 17:31:02 · gọi 17:31:12 · TRƯỚC
+   2026-12-11 MT ← MN(D) Bình Dương: DB ghi 16:40:55 · gọi 16:41:05 · TRƯỚC
+   2026-12-11 MT ← MN(D) Trà Vinh: DB ghi 16:40:55 · gọi 16:41:05 · TRƯỚC
+   2026-12-11 MT ← MN(D) Vĩnh Long: DB ghi 16:40:55 · gọi 16:41:05 · TRƯỚC
+   2026-12-12 MB ← MN(D) Bình Phước: DB ghi 16:41:49 · gọi 17:32:13 · TRƯỚC
+   2026-12-12 MB ← MN(D) Hậu Giang: DB ghi 16:41:49 · gọi 17:32:13 · TRƯỚC
+   2026-12-12 MB ← MN(D) Long An: DB ghi 16:41:49 · gọi 17:32:13 · TRƯỚC
+   2026-12-12 MB ← MN(D) TP. HCM: DB ghi 16:41:49 · gọi 17:32:13 · TRƯỚC
+   2026-12-12 MB ← MT(D) Quảng Ngãi: DB ghi 17:32:03 · gọi 17:32:13 · TRƯỚC
+   2026-12-12 MB ← MT(D) Đà Nẵng: DB ghi 17:32:03 · gọi 17:32:13 · TRƯỚC
+   2026-12-12 MB ← MT(D) Đắk Nông: DB ghi 17:32:03 · gọi 17:32:13 · TRƯỚC
+   2026-12-12 MT ← MN(D) Bình Phước: DB ghi 16:41:49 · gọi 16:41:58 · TRƯỚC
+   2026-12-12 MT ← MN(D) Hậu Giang: DB ghi 16:41:49 · gọi 16:41:58 · TRƯỚC
+   2026-12-12 MT ← MN(D) Long An: DB ghi 16:41:49 · gọi 16:41:58 · TRƯỚC
+   2026-12-12 MT ← MN(D) TP. HCM: DB ghi 16:41:49 · gọi 16:41:58 · TRƯỚC
+   2026-12-13 MB ← MN(D) Kiên Giang: DB ghi 16:39:51 · gọi 17:30:14 · TRƯỚC
+   2026-12-13 MB ← MN(D) Tiền Giang: DB ghi 16:39:51 · gọi 17:30:14 · TRƯỚC
+   2026-12-13 MB ← MN(D) Đà Lạt: DB ghi 16:39:51 · gọi 17:30:14 · TRƯỚC
+   2026-12-13 MB ← MT(D) Khánh Hòa: DB ghi 17:30:01 · gọi 17:30:14 · TRƯỚC
+   2026-12-13 MB ← MT(D) Kon Tum: DB ghi 17:30:01 · gọi 17:30:14 · TRƯỚC
+   2026-12-13 MB ← MT(D) Thừa Thiên Huế: DB ghi 17:30:01 · gọi 17:30:14 · TRƯỚC
+   2026-12-13 MT ← MN(D) Kiên Giang: DB ghi 16:39:51 · gọi 16:40:02 · TRƯỚC
+   2026-12-13 MT ← MN(D) Tiền Giang: DB ghi 16:39:51 · gọi 16:40:02 · TRƯỚC
+   2026-12-13 MT ← MN(D) Đà Lạt: DB ghi 16:39:51 · gọi 16:40:02 · TRƯỚC
+   2026-12-14 MB ← MN(D) Cà Mau: DB ghi 16:41:42 · gọi 17:30:12 · TRƯỚC
+   2026-12-14 MB ← MN(D) TP. HCM: DB ghi 16:41:42 · gọi 17:30:12 · TRƯỚC
+   2026-12-14 MB ← MN(D) Đồng Tháp: DB ghi 16:41:42 · gọi 17:30:12 · TRƯỚC
+   2026-12-14 MB ← MT(D) Phú Yên: DB ghi 17:30:00 · gọi 17:30:12 · TRƯỚC
+   2026-12-14 MB ← MT(D) Thừa Thiên Huế: DB ghi 17:30:00 · gọi 17:30:12 · TRƯỚC
+   2026-12-14 MT ← MN(D) Cà Mau: DB ghi 16:41:42 · gọi 16:41:53 · TRƯỚC
+   2026-12-14 MT ← MN(D) TP. HCM: DB ghi 16:41:42 · gọi 16:41:53 · TRƯỚC
+   2026-12-14 MT ← MN(D) Đồng Tháp: DB ghi 16:41:42 · gọi 16:41:53 · TRƯỚC
+   62/62 dòng nguồn cùng ngày có trước giờ gọi · sát nhất 9 giây (2026-12-05 MB ← MT(D) Quảng Ngãi)
+   (băm dump về sau = băm trace lúc gọi ⇒ dữ liệu cùng ngày lúc gọi ĐÃ đủ và giống hệt bản đọc về sau)
+== K7 tổng: 26 kỳ lịch sử KHÁC thứ ngày đích ở 11/20 ngày × miền (12-05 MN, 12-05 MT, 12-06 MT, 12-07 MN, 12-10 MB, 12-12 MN, 12-12 MT, 12-13 MT, 12-14 MB, 12-14 MN, 12-14 MT) — tiêu đề ghi «theo thứ», YÊU CẦU mục 4 «FOCUS VÀO THỨ»; xảy ra khi một đài xổ HAI thứ trong tuần
+== K8 tổng: 2 ngày × miền thiếu đài ở «KẾT QUẢ NGÀY TRƯỚC»: 2026-12-06 MN thiếu TP. HCM (in 3/4 đài); 2026-12-13 MN thiếu TP. HCM (in 3/4 đài)
+
+== K11 · phần NỐI THÊM lúc gọi hãng (ngoài băm trace) — đọc từ mã trong kho
+   claude-opus-4-6   anthropic · cuối system: dòng 3443 · 86 ký tự · «QUAN TRỌNG: Trả về ĐÚNG JSON format theo yêu cầu. KHÔNG trả về text thuần, chỉ JSON.»
+   gemini-2.5-flash  google · cuối system_instruction: dòng 3549 · 86 ký tự · «QUAN TRỌNG: Trả về ĐÚNG JSON format theo yêu cầu. KHÔNG trả về text thuần, chỉ JSON.»
+   gpt-oss-120b      openrouter · cuối user: dòng 4025 · 72 ký tự · «QUAN TRỌNG: Trả về JSON theo đúng format đã quy định. CHỈ trả về JSON.»
+   điều hướng: gpt-oss-120b ∈ OPENROUTER_MODELS_SET · claude-opus-4-6 / gemini-2.5-flash ∉ ⇒ gọi thẳng Anthropic / Google: ĐẠT
+   gemini-2.5-flash không có đường thay qua OpenRouter (GOOGLE_OPENROUTER_FALLBACK = ['gemini-3.5-flash', 'gemini-3.6-flash']): ĐẠT
+   PHASE_FIRST_CONTRACT_MODELS = set() (dòng [1236]) ⇒ nhánh sửa/bổ sung prompt theo hợp đồng pha KHÔNG chạy: ĐẠT
+   nhãn MODEL_DISTRIBUTION_POLICY: claude-opus-4-6=FULL_CONTEXT · gemini-2.5-flash=FULL_CONTEXT · gpt-oss-120b=FULL_CONTEXT — chỉ là NHÃN ghi vào vết (dùng ở dòng 1892, 1993), không điều khiển nội dung; nội dung kiểm bằng payload ở K0–K10
+   gpt-oss-120b: không thuộc nhóm reasoning riêng (dòng 4041: _MODELS_REASONING_HIGH = {'grok-4.20-multi-agent', 'gpt-5.5'; dòng 4043: _MODELS_REASONING_EXCLUDE = {'arcee-trinity', 'qwen3-max-thi) · max_tokens dòng 3941 = 24576 · lượt 1: json_object + temperature 0 (lượt sau chỉ bỏ tham số, không đổi chữ)
+   claude-opus-4-6: stream · temperature 0 (lỗi temperature ⇒ thử lại temperature 1, cùng chữ) · max_tokens 16384
+   gemini-2.5-flash: temperature 0 · top_p 0,95 · top_k 40 · max_output_tokens 65536 · response_mime_type application/json
+   payload GỬI THẬT = chuỗi đã băm + câu đuôi (băm riêng, gồm cả câu đuôi):
+   2026-12-05 MB: băm trace c93d36a59729 (15499) ⇒ claude 5027d9fbeacb (15585) · gemini 5027d9fbeacb (15585) · gpt dea744d68cfa (15571)
+   2026-12-05 MN: băm trace 1a47e9f908a2 (14922) ⇒ claude 8f2cbf68d0ae (15008) · gemini 8f2cbf68d0ae (15008) · gpt ba59157f2f4b (14994)
+   2026-12-05 MT: băm trace 70b30bef7b78 (15355) ⇒ claude c724ee6261c9 (15441) · gemini c724ee6261c9 (15441) · gpt b7c15a6126ab (15427)
+   2026-12-06 MB: băm trace 11307ab1bd90 (15654) ⇒ claude 2f3c18a5538d (15740) · gemini 2f3c18a5538d (15740) · gpt 8880ec9e2e13 (15726)
+   2026-12-06 MN: băm trace 55c24fef120a (15010) ⇒ claude 6bf6e4fea91f (15096) · gemini 6bf6e4fea91f (15096) · gpt 0f5903745559 (15082)
+   2026-12-06 MT: băm trace 3ac8c8689b76 (15551) ⇒ claude 8a580b895daa (15637) · gemini 8a580b895daa (15637) · gpt 087c2956a302 (15623)
+   2026-12-07 MN: băm trace f025d0854f00 (14849) ⇒ claude 0f46ebca0cfa (14935) · gemini 0f46ebca0cfa (14935) · gpt 4747712b0b10 (14921)
+   2026-12-10 MB: băm trace 232980bdad99 (15345) ⇒ claude 05da47f0bf6c (15431) · gemini 05da47f0bf6c (15431) · gpt 09a4b49c80ac (15417)
+   2026-12-11 MB: băm trace 359c0f032940 (15360) ⇒ claude 7f96d6df867d (15446) · gemini 7f96d6df867d (15446) · gpt 1217b8854642 (15432)
+   2026-12-11 MN: băm trace ce055670b175 (14869) ⇒ claude 0c904d06e927 (14955) · gemini 0c904d06e927 (14955) · gpt b9351c3227ad (14941)
+   2026-12-11 MT: băm trace d73d39b5879c (15181) ⇒ claude 38a5d7765fef (15267) · gemini 38a5d7765fef (15267) · gpt 3b77b90dfe97 (15253)
+   2026-12-12 MB: băm trace 00e816bac3ab (15499) ⇒ claude 1e7435e47ce1 (15585) · gemini 1e7435e47ce1 (15585) · gpt bb82d98f6287 (15571)
+   2026-12-12 MN: băm trace 09a1bdc8dc7f (14922) ⇒ claude b9c1b48efa14 (15008) · gemini b9c1b48efa14 (15008) · gpt 6ed8275ac4cf (14994)
+   2026-12-12 MT: băm trace 1c32de1c9e17 (15355) ⇒ claude 05cb108252d9 (15441) · gemini 05cb108252d9 (15441) · gpt 43ec9bf6858b (15427)
+   2026-12-13 MB: băm trace 36d01ac8a759 (15654) ⇒ claude e53e5d4675cb (15740) · gemini e53e5d4675cb (15740) · gpt 897396f9e971 (15726)
+   2026-12-13 MN: băm trace d8fa234b72fc (15010) ⇒ claude 82fdcb77d5d5 (15096) · gemini 82fdcb77d5d5 (15096) · gpt a3ddb28a323b (15082)
+   2026-12-13 MT: băm trace d6d5e3e135a6 (15551) ⇒ claude bc1495679463 (15637) · gemini bc1495679463 (15637) · gpt 91915550b9c7 (15623)
+   2026-12-14 MB: băm trace 186958df884a (15352) ⇒ claude f771eac25752 (15438) · gemini f771eac25752 (15438) · gpt f2225a32eafd (15424)
+   2026-12-14 MN: băm trace 2d69623c27e7 (14849) ⇒ claude ffbd8af5afa9 (14935) · gemini ffbd8af5afa9 (14935) · gpt db85f5572270 (14921)
+   2026-12-14 MT: băm trace 4ece39e983ff (15203) ⇒ claude 0aefc0b30879 (15289) · gemini 0aefc0b30879 (15289) · gpt 4dd20191cb21 (15275)
+   câu đuôi chỉ là lệnh định dạng — không số, không dữ kiện, không dấu xếp hạng/ưu tiên: ĐẠT
+== K12 · 18 dấu khối QD-094 BỎ
+   ĐẠT — 0 dấu ở 60 payload + câu đuôi
+
+== K13 · các lệch A-10 (MA_TRAN_A10.md 06/12) — CÒN / HẾT trên mọi payload (dòng = payload mới nhất, ưu tiên MN · system S / user U)
+   M1     CAO     CÒN (60/60 payload MB/MN/MT) · «CHỐT HẠ» bị ra lệnh · dòng (12-14 MN): U110 / S51 / S113
+   M1     CAO     CÒN (60/60 payload MB/MN/MT) · … và bị cấm · dòng (12-14 MN): U118 / U209
+   M2     CAO     CÒN (60/60 payload MB/MN/MT) · thang Strength cộng điểm độ dày / nhiều đài · dòng (12-14 MN): S29 / S30
+   M2     CAO     CÒN (60/60 payload MB/MN/MT) · … ngược «không có điểm thưởng» · dòng (12-14 MN): S40
+   M3     CAO     CÒN (60/60 payload MB/MN/MT) · ví dụ số phụ là đảo vị trí số chính · dòng (12-14 MN): S68 / S97
+   M3     CAO     CÒN (60/60 payload MB/MN/MT) · … luật cấm biến thể · dòng (12-14 MN): U124
+   M4     TB      CÒN (60/60 payload MB/MN/MT) · ba thang confidence ngược nhau · dòng (12-14 MN): U182 / U142
+   M5     THẤP–TB CÒN (60/60 payload MB/MN/MT) · «xác suất trúng CAO NHẤT» · dòng (12-14 MN): U179
+   M6     THẤP    CÒN (60/60 payload MB/MN/MT) · «pattern riêng» không câu rào · dòng (12-14 MN): U107
+   M7     TB      CÒN (60/60 payload MB/MN/MT) · Diversity / Recency không định nghĩa · dòng (12-14 MN): U157
+   M8     THẤP    CÒN (60/60 payload MB/MN/MT) · trỏ numbers[0] không có trong JSON mẫu · dòng (12-14 MN): U180,183
+   M9     THẤP    CÒN (60/60 payload MB/MN/MT) · «BẮT BUỘC … parser bỏ qua nếu thiếu» · dòng (12-14 MN): U192
+   M11    THẤP    CÒN (60/60 payload MB/MN/MT) · ghi reasoning TRƯỚC JSON ↔ câu đuôi «chỉ JSON» · dòng (12-14 MN): U185
+   M12    THẤP    CÒN (60/60 payload MB/MN/MT) · GAN «chỉ là thông tin tham khảo» (câu QD-037 GIỮ) · dòng (12-14 MN): S37
+   M13    THẤP    CÒN (60/60 payload MB/MN/MT) · «không chứa tỉ lệ thắng» ↔ trần % · dòng (12-14 MN): S9 / U212
+   M16    THẤP    CÒN (60/60 payload MB/MN/MT) · «G8 từ TẤT CẢ đài» — MB không có G8 · dòng (12-14 MN): S15
+   C1-47  VI_PHAM CÒN (60/60 payload MB/MN/MT) · câu «giới hạn của dữ liệu» sai sự thật · dòng (12-14 MN): S47
+   C1-DK  THIEU   CÒN (60/60 payload MB/MN/MT) · nói ĐIỀU KIỆN có «giải nguồn» (system dòng 8 · YÊU CẦU mục 2) · dòng (12-14 MN): S8 / U106
+   C1-MB  nhiễu   CÒN (39/39 payload MN/MT) · luật riêng MB in cả prompt MN/MT · dòng (12-14 MN): U130 / U212
+   C2-331 THẤP    CÒN (60/60 payload MB/MN/MT) · «số mạnh phổ biến» (bộ số đã gỡ) · dòng (12-14 MN): U201
+   C2-MB  THIEU   CÒN (21/21 payload MB) · «MB mỏng hơn MN/MT 3-4 lần» — theo số đuôi lô chỉ 2–2,7 lần (MN) · 1,3–2 lần (MT) · dòng (12-14 MB): U154
+   C1-DK  THIEU   CÒN (60/60 payload) · khối ĐIỀU KIỆN thật KHÔNG có danh sách giải nguồn (tập giải chỉ nằm ở system mục 7 dòng 47 + bộ luật §9)
+   MỚI-1  THẤP    CÒN (60/60 payload) · YÊU CẦU mục 6 trỏ «(mục 6)» trong khi có HAI mục «### 6.» (system: HỘI TỤ · bộ luật: XỬ LÝ BIẾN ĐỘNG) — chỉ khối ĐIỀU KIỆN ghi rõ «mục 6 phần phương pháp»
+
+== K14 · điều kiện CÓ CĂN CỨ còn đủ (QD-094 GIỮ / THÊM — không bỏ cho prompt ngắn)
+   CÒN 60/60 · dữ liệu nguồn (QD-094 GIỮ)
+   CÒN 60/60 · kết quả ngày trước (QD-094 GIỮ)
+   CÒN 60/60 · lịch sử đài hôm nay (QD-094 GIỮ)
+   CÒN 60/60 · ràng buộc miền (QD-094 GIỮ)
+   CÒN 60/60 · kỷ luật hình thức (QD-094 GIỮ)
+   CÒN 60/60 · hợp đồng đầu ra (QD-094 GIỮ)
+   CÒN 60/60 · trần confidence + không nói quá (QD-094 GIỮ)
+   CÒN 60/60 · khối ĐIỀU KIỆN (QD-094 THÊM)
+   CÒN 60/60 · nền b có công thức (QD-094 THÊM)
+   CÒN 60/60 · độ trễ từng nguồn (QD-094 THÊM)
+   CÒN 60/60 · trạng thái bằng chứng 0/42 (QD-094 THÊM)
+   CÒN 60/60 · trạng thái bằng chứng 60,0% vs 60,4% (QD-094 THÊM)
+   CÒN 60/60 · hội tụ đã đo — không cộng điểm (V11030)
+   CÒN 60/60 · prompt không chứa số chọn sẵn
+
+KIEM_PAYLOAD_1512=DAT

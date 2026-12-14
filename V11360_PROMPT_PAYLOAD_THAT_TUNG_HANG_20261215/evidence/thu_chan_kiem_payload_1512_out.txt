@@ -1,0 +1,12 @@
+ĐẠT · bản chép SẠCH 11/12 (9 payload) ⇒ KIEM_PAYLOAD_1512=DAT (thoát 0)
+ĐẠT · một con số nguồn sai (MN · An Giang G1 99334 → 99335) ⇒ thoát 1 · bắt bằng KN: KN: 2026-12-11 MN ["2026-12-10 MN An Giang G1: prompt ['99335'] · DB ['99334']"]
+ĐẠT · đài hôm nay sai (MN · Vĩnh Long → Long An) ⇒ thoát 1 · bắt bằng K3: K3: 2026-12-11 MN
+ĐẠT · nền b sai (41,9 → 42,9) ⇒ thoát 1 · bắt bằng K4: K4: 2026-12-11 MN
+ĐẠT · nguồn MN lẫn một nguồn cùng ngày (D) ⇒ thoát 1 · bắt bằng K5: K5: 2026-12-11 MN nguồn [(1, 'MB', 'D-1', '2026-12-10', 1), (2, 'MT', 'D-1', '2026-12-10', 3), (3, 'MN', 'D', 
+ĐẠT · hạn chốt sai (15:45 → 15:55) ⇒ thoát 1 · bắt bằng K6: K6: 2026-12-11 MN
+ĐẠT · lịch sử đài trùng ngày đích ⇒ thoát 1 · bắt bằng K7: K7: 2026-12-11 MN Bình Dương kỳ 2026-12-11 không trước ngày đích
+ĐẠT · kết quả ngày trước sai ĐB (An Giang 78 → 77) ⇒ thoát 1 · bắt bằng K8: K8: 2026-12-11 MN
+ĐẠT · rò ngày sau ngày đích vào dữ liệu ⇒ thoát 1 · bắt bằng K10: K10: 2026-12-11 MT ['dòng 104: 2026-12-12']
+ĐẠT · chèn lại dấu khối đã bỏ «win_rate» ⇒ thoát 1 · bắt bằng K12: K12: [('2026-12-11', 'MB', 'claude-opus-4-6', 'win_rate'), ('2026-12-11', 'MB', 'gemini-2.5-flash', 'win_rate'
+ĐẠT · bỏ khối «KẾT QUẢ NGÀY TRƯỚC» (điều kiện có căn cứ) ⇒ thoát 1 · bắt bằng K14: K14: kết quả ngày trước (QD-094 GIỮ) chỉ có ở 6/9
+THU_CHAN_KIEM_PAYLOAD=DAT 11/11
