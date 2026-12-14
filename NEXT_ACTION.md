@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-15 00:30:01 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-15 01:13:39 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -24,7 +24,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11354` — FU496 V2 5 V98 ANH CHUP (2026-12-15)
+**Báo cáo mới nhất:** `V11355` — FU493 F05 THU BAN CHEP (2026-12-15)
 
 ---
 

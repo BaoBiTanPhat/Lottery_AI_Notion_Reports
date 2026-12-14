@@ -1,0 +1,12 @@
+| ca | kết cục lượt | phép chặn trong ngày TRƯỚC | phép chặn trong ngày SAU | dòng AI MB hôm nay (sau) | bundle MB (sau) | nhật ký chặn / lưới đỡ |
+|---|---|---|---|---|---|---|
+| F3a | CHET_GIA: gia tien trinh chet o lan luu dong AI thu 2 | False no_token_rows_or_marker | True state=RUNNING lease_con=599s | claude-opus-4-6 | không | — |
+| F3b | XONG | True state=RUNNING lease_con=574s | True state=RUNNING lease_con=574s | claude-opus-4-6 | không | AI_ONCE_DAILY_BLOCK: state=RUNNING lease_con=574s |
+| F3c | XONG | True token_prediction_rows=1 | True token_prediction_rows=1 | claude-opus-4-6 | không | AI_ONCE_DAILY_BLOCK: token_prediction_rows=1 |
+| F3d | CHET_GIA: gia tien trinh chet o lan luu dong AI thu 1 | False no_token_rows_or_marker | True state=RUNNING lease_con=599s | 0 | không | — |
+| F3e | XONG | False no_token_rows_or_marker | True state=SUCCESS | claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b, combo-super | BT 79 · 4 phiếu · auto_ai_chain | — |
+| F3f | CHET_GIA: gia tien trinh chet o lan luu dong AI thu 1 | False no_token_rows_or_marker | True state=RUNNING lease_con=599s | 0 | không | — |
+| F3g | XONG | False no_token_rows_or_marker | False no_token_rows_or_marker | 0 | BT 27 · 6 phiếu · v10782_t10_chot | MB_WATCHDOG: MB AI chain already in progress; no duplicate run |
+
+Lớp chặn bản chép (RM-15): 8/8 phép đạt · tệp ngoài còn sót 0.
+TOM_TAT_F3=XONG · 7 ca
