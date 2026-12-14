@@ -1,0 +1,24 @@
+=== THỬ D7 trên DB tạm (<đường dẫn máy dev> · script _v20261215_canh_bao_luot_ai.py ===
+  ĐẠT  C1_xong_ca_ba
+  ĐẠT  C2_F3a_chet_sau_1_dong
+  ĐẠT  C3_chong_trung_theo_su_co
+  ĐẠT  C4_F3c_bi_chan
+  ĐẠT  C5_F3d_chet_0_dong
+  ĐẠT  C6_F3e_chet_roi_chay_lai_tron
+  ĐẠT  C7_F3g_luoi_do_bo_qua
+  ĐẠT  C8_dang_chay_roi_tu_dong
+  ĐẠT  C9_khong_co_luot
+  ĐẠT  C10_failed_retryable
+  ĐẠT  C11_cua_so_thoi_diem
+  ĐẠT  C12_bo_shadow
+  ĐẠT  C13_ngay_khac
+  ĐẠT  C14_chua_toi_gio_phan
+  ĐẠT  C15_chi_doc
+  ĐẠT  C16_dau_cu
+BẢN SẠCH: 16/16
+  ĐỘT BIẾN bo_lease: BẮT ĐƯỢC — ca trượt ['C2_F3a_chet_sau_1_dong', 'C4_F3c_bi_chan', 'C5_F3d_chet_0_dong', 'C7_F3g_luoi_do_bo_qua', 'C11_cua_so_thoi_diem', 'C13_ngay_khac', 'C15_chi_doc']
+  ĐỘT BIẾN bo_loc_thoi_diem: BẮT ĐƯỢC — ca trượt ['C11_cua_so_thoi_diem']
+  ĐỘT BIẾN bo_loc_shadow: BẮT ĐƯỢC — ca trượt ['C12_bo_shadow']
+  ĐỘT BIẾN bo_chong_trung_su_co: BẮT ĐƯỢC — ca trượt ['C3_chong_trung_theo_su_co']
+ĐỘT BIẾN BẮT ĐƯỢC: 4/4
+THU_D7=DAT

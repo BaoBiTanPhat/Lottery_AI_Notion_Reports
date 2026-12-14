@@ -1,0 +1,14 @@
+# Thử D7 trên bản chép dữ liệu thật 14/12 — script _v20261215_canh_bao_luot_ai.py
+BAN CHEP 14/12: dong {'scheduler_logs': 75, 'predictions': 33, 'final_bundles': 3}
+DAU AI 14/12: [('MN', 'state=RUNNING run_id=MN_2026-12-14_e8ce9749'), ('MN', 'state=SUCCESS run_id=MN_2026-12-14_e8ce9749'), ('MT', 'state=RUNNING run_id=MT_2026-12-14_f0480594'), ('MT', 'state=SUCCESS run_id=MT_2026-12-14_f0480594'), ('MB', 'state=RUNNING run_id=MB_2026-12-14_dad106e5'), ('MB', 'state=SUCCESS run_id=MB_2026-12-14_dad106e5')]
+A: CANH_BAO_LUOT_AI=XONG MN=XONG MT=XONG MB=XONG | canh bao: []
+B: lam hong — run_id that MB_2026-12-14_dad106e5 · xoa SUCCESS 1 · giu claude-opus-4-6 · xoa dong AI/combo 3 · xoa bundle 1
+B 17:53: [('AI_RUN_DIED', 'CRITICAL', 'MB 2026-12-14: LƯỢT AI CHẾT GIỮA CHỪNG — dấu RUNNING run_id=MB_2026-12-14_dad106e5 lúc 17:30:08 (giờ VN) quá 10 phút không có SUCCESS · AI đã lưu 1/3 (thiếu gemini-2.5-flash, gpt-oss-120b) · combo-super chưa có · bundle chưa có · dấu gần nhất: 17:42:00 [AI_ONCE_DAILY_BLOCK] MB (2026-12-14): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau · hạn 17:58. Lượt chạy lại trong ngày bị chặn nếu đã có dòng AI (một lần/ngày, F05).')]
+B 18:10 so dong: 1
+C: lam hong — xoa 17 dong nhat ky ai_predict MT · xoa 4 dong AI/combo MT
+C 16:53: [('AI_RUN_NOT_STARTED', 'CRITICAL', 'MT 2026-12-14: KHÔNG CÓ LƯỢT AI nào bắt đầu trước giờ phán 16:53 (không dấu RUNNING) · AI đã lưu 0/3 (thiếu claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b) · combo-super chưa có · bundle có · hạn 16:58.')]
+DAT   A_nguyen_trang_0_canh_bao
+DAT   B_F3a_that_AI_RUN_DIED
+DAT   B_chay_lai_khong_trung
+DAT   C_MT_khong_chay_AI_RUN_NOT_STARTED
+THU_D7_DU_LIEU_THAT=DAT
