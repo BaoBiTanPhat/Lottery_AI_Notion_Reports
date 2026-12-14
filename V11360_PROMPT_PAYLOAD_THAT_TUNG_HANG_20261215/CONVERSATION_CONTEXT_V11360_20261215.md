@@ -42,10 +42,10 @@
 | `_v11027_so_muc_quan_tri.py` | không mục nào biến mất |
 | `_v20261214_kiem_qd101.py` | `KIEM_QD101=DAT` |
 | `_v10920_decision_ledger.py` | không quyết định nào trôi; 1 phép không kết luận được (DB local cũ — RM-01) |
-| bộ lọc công khai (`day_cong_khai.py`) | (điền sau khi đẩy) |
-| `_v11085` / `_v11088` trên bản công khai | (điền sau khi đẩy) |
-| cổng báo cáo ① toàn dải · ② V11360 | (điền sau khi đẩy) |
-| commit | (điền sau khi đẩy) |
+| bộ lọc công khai (`day_cong_khai.py`) | `DAY_CONG_KHAI=SACH`, 6 tệp; diff riêng ↔ công khai (bỏ CR) = 0 ở cả 6; tệp điều hướng sinh lại, `DIEU_HUONG_KHOP_THU_MUC=DAT` |
+| `_v11085` / `_v11088` trên bản công khai (REPORT + CONTEXT + 2 tệp kết quả) | `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` |
+| cổng báo cáo ① toàn dải · ② V11360 | ① 395/434 đạt + 39 bản nợ di sản miễn trừ · ② 1/1 |
+| commit | kho riêng `78b934c` · công khai `94d312d` |
 
 **Bằng chứng công khai:** `kiem_payload_1512.py` · `kiem_payload_1512_out.txt` · `thu_chan_kiem_payload_1512.py` · `thu_chan_kiem_payload_1512_out.txt`.
 
