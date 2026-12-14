@@ -35,6 +35,16 @@
 | `tom_tat_f05.py` · `--chi-f3` | `TOM_TAT_F05=XONG · 16 ca` · `TOM_TAT_F3=XONG · 7 ca` |
 | `do_thoi_luong_ai.py` | `DO_THOI_LUONG_AI=XONG` · 45 lượt |
 | dọn bản chép | `DON_BAN_CHEP_F05=XONG`, còn 0 thư mục |
+| `ghi_tai_lieu_v11355.py --ghi` (01:08) | `GHI_TAI_LIEU_V11355=XONG` · ghi đủ bốn mặt · `governance_seq` → 667 · sổ treo 6 mục, 0 quá hạn, 0 mồ côi |
+| `_v11062_nang_version.py --kiem` | `NANG_VERSION_V11062=ĐẠT` (K1–K4) |
+| `_v11027_so_muc_quan_tri.py` | không mục nào mất |
+| `KIEM_QD101` (trong `ghi_tai_lieu`) | `DAT` |
+| `_v10920_decision_ledger.py` | 1 mục không kết luận được — DB local cũ hơn 6 giờ (RM-01), không phải trôi |
+| `_v11085` · `_v11088 --tep` | `SACH` trên 6 tệp kho riêng và 5 bản công khai |
+| bộ lọc công khai | bỏ đúng 4 dòng dự kiến của REPORT (đều là dòng vận hành / an toàn máy chủ, ở mục 2 · 3.6 · 7 · 9); CONTEXT · bằng chứng khớp kho riêng (bằng chứng chỉ khác ký tự CR) |
+| cổng báo cáo ① toàn dải | `390/429 BẢN ĐẠT` + 39 bản nợ di sản miễn trừ (QD-075 k7 · QD-086 C8) |
+| cổng báo cáo ② `V11355` | `1/1 BẢN ĐƯỢC CHỈ ĐỊNH ĐẠT` |
+| commit | kho riêng `157ee1c` (nhánh `fu438/admin-only-p0a`) · kho công khai `3f47b24` (`main`) — cả hai đã đẩy, khớp máy chủ git |
 
 Bằng chứng công khai: `tom_tat_f05.py` · `tom_tat_f3_out.txt` · `do_thoi_luong_ai_out.txt`. Chỉ ở kho riêng: biên bản F4, bảng 16 ca đầy đủ, kết quả từng ca (`ket_qua_f05_*.json`), các script chạy trên máy chủ.
 
