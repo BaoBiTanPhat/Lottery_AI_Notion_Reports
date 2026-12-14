@@ -47,6 +47,9 @@
 | `_v10920_decision_ledger.py` | không mục nào trôi; 1 phép chưa kết luận được vì bản DB ở máy dev cũ (RM-01, như các phiên trước) |
 | `_v11085` · `_v11088` (`--tep`) | báo cáo · bản ngữ cảnh · `de_xuat_v2_5.py` · `de_xuat_v2_5_out.txt`: SẠCH cả bốn |
 | bộ lọc công khai (soát trước khi đẩy) | báo cáo chỉ che đúng 1 dòng có chủ ý (một hàng theo dõi về an toàn máy chủ ở mục 9); `de_xuat_v2_5.py` · `de_xuat_v2_5_out.txt` không dòng nào bị che |
+| bản công khai — so riêng ↔ công khai | báo cáo khác đúng 1 dòng che có chủ ý; bản ngữ cảnh · `de_xuat_v2_5.py` · `de_xuat_v2_5_out.txt` giống hệt; ảnh `anh_v2_5.png` chép giữ nguyên tệp. Hai cổng `--tep` chạy lại trên bản công khai: SẠCH cả bốn tệp |
+| `_v10921_report_gate.py` ① sau khi đẩy | 389/428 bản đạt + 39 bản nợ di sản miễn trừ (QD-075 k7 · QD-086 C8) |
+| `_v10921_report_gate.py V11354` ② sau khi đẩy | 1/1 đạt — đủ 9 phần, đã commit, evidence 3 tệp |
 
 Bằng chứng công khai: `anh_v2_5.png` · `de_xuat_v2_5.py` · `de_xuat_v2_5_out.txt`. Chỉ ở kho riêng: script đọc máy chủ (`doc_du_lieu_v2_5.py`), dữ liệu đọc được (`du_lieu_v2_5.json`), script dựng ảnh và trang HTML dựng ảnh (đường dẫn ổ đĩa máy dev), script ghi tài liệu.
 
