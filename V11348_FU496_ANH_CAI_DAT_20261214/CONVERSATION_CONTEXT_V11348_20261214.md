@@ -42,4 +42,6 @@
 - `_v11062_nang_version.py --kiem` ⇒ ĐẠT · `_v11027_so_muc_quan_tri.py` ⇒ không mục nào biến mất · `_v20261214_kiem_qd101.py` ⇒ `KIEM_QD101=DAT`.
 - `_v11085_cong_rut_lai.py --tep` ⇒ SACH · `_v11088_cong_cua_so_chon.py --tep` ⇒ SACH.
 - `_v10920_decision_ledger.py` ⇒ không quyết định nào trôi; 23 đã bị thay; 1 phép không kết luận được vì DB local cũ (như các lượt trước, RM-01).
-- `_v10921_report_gate.py` ① trước khi đẩy công khai: thiếu đúng V11348 (đúng thứ tự — chưa đẩy). ① và ② sau khi đẩy: ghi ở mục dưới.
+- `_v10921_report_gate.py` ① trước khi đẩy công khai: thiếu đúng V11348 (đúng thứ tự — chưa đẩy).
+- Sau khi đẩy công khai (4cd1b96): ① toàn dải ⇒ **383/422 bản đạt** + 39 bản nợ di sản miễn trừ, mã thoát 0 · ② `V11348` ⇒ **ĐẠT**.
+- Bản riêng ↔ bản công khai: REPORT · CONTEXT · 4 tệp bằng chứng giống nhau; dòng «TanPhatAI cần làm:» = 1.
