@@ -2,7 +2,7 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-15 02:56:37 (giờ VN) · **632 thư mục báo cáo**
+**Sinh lúc:** 2026-12-15 02:57:18 (giờ VN) · **632 thư mục báo cáo**
 
 **Mới nhất: `V11357`** — FU496 DOT1 CAI 4 KHUNG · 2026-12-15
 

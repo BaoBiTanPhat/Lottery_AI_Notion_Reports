@@ -56,6 +56,10 @@
 | `_v10920_decision_ledger.py` | không quyết định nào trôi (QD-102 🟢 khớp 1/1); 1 phép không kết luận được — DB local cũ hơn 6 giờ (RM-01), không phải trôi |
 | `_v11085` · `_v11088 --tep` (REPORT + CONTEXT) | `SACH` · `SACH` |
 | commit kho riêng | `4356336` (nhánh `fu438/admin-only-p0a`), đã đẩy |
+| bộ lọc công khai | lần dựng đầu cắt 3 dòng (2 dòng ở báo cáo — câu khung giờ cài · hàng theo dõi có mã mục hoãn; 1 dòng trong `quet_nguoc_dot1.py`) ⇒ viết lại hai dòng báo cáo cho trung tính, để `quet_nguoc_dot1.py` ở kho riêng, dựng lại: `DAY_CONG_KHAI=SACH` · 7 tệp chữ bỏ 0 dòng, khớp kho riêng từng chữ (bỏ CR) + 4 ảnh · `_v11085` · `_v11088` `SACH` trên bản công khai |
+| cổng báo cáo ① toàn dải | `392/431 BẢN ĐẠT` + 39 bản nợ di sản miễn trừ (QD-075 k7 · QD-086 C8) |
+| cổng báo cáo ② `V11357` | `1/1 BẢN ĐƯỢC CHỈ ĐỊNH ĐẠT` |
+| commit kho công khai | `e53084f` (`main`), đã đẩy; tệp điều hướng sinh lại `DIEU_HUONG_KHOP_THU_MUC=DAT` |
 
 **Bằng chứng công khai:** `va_fu496_dot1.py` · `thu_fu496_dot1_out.txt` · `doc_du_lieu_dot1_out.txt` · `quet_nguoc_dot1_out.txt` · `kiem_qd102.py` · 4 ảnh đã trình (`anh_a3b.png` · `anh_ngay_vn.png` · `anh_g3.png` · `anh_v2_3.png`).
 
