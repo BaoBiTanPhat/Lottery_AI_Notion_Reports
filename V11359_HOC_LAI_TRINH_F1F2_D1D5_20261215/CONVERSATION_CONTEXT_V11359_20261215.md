@@ -29,7 +29,19 @@
 
 ## Kết quả cổng
 
-*(điền sau khi chạy)*
+| cổng | kết quả |
+|---|---|
+| phép đo `do_hien_trang_hoc_lai.py` (DB máy chủ chỉ đọc) | `DO_HIEN_TRANG_HOC_LAI=XONG` |
+| `ghi_tai_lieu_v11359.py` chạy khô → `--ghi` | `GHI_TAI_LIEU_V11359=XONG` · governance_seq 671 · 6 mục treo · quá hạn 0 |
+| `_v11062_nang_version.py --kiem` | `NANG_VERSION_V11062=ĐẠT` |
+| `_v11027_so_muc_quan_tri.py` | không mục nào biến mất |
+| `_v20261214_kiem_qd101.py` | `KIEM_QD101=DAT` |
+| `_v10920_decision_ledger.py` | không quyết định nào trôi; 1 phép không kết luận được (DB local cũ — RM-01) |
+| bộ lọc công khai (`day_cong_khai.py`) | `DAY_CONG_KHAI=SACH`, 4 tệp; diff riêng ↔ công khai (bỏ CR) = 0 ở cả 4 |
+| `_v11085` / `_v11088` trên bản công khai (REPORT + CONTEXT + bản trình) | `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` |
+| cổng báo cáo ① toàn dải | 394/433 đạt + 39 bản nợ di sản miễn trừ |
+| cổng báo cáo ② V11359 | 1/1 |
+| commit | kho riêng `b2c17f5` · công khai `6d3e2a2` |
 
 **Bằng chứng công khai:** `TRINH_HOC_LAI_F1F2_D1D5_20261215.md` · `do_hien_trang_hoc_lai_out.txt`.
 
