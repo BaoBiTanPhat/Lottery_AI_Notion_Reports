@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-14 23:38:32",
- "tong_thu_muc": 628,
- "latest_version": "V11353",
+ "_sinh_luc_vn": "2026-12-15 00:30:01",
+ "tong_thu_muc": 629,
+ "latest_version": "V11354",
  "latest": {
-  "version": "V11353",
-  "ngay": "2026-12-14",
-  "chu_de": "FU496 V2 3 DOCTRINE DU DOAN TEST",
-  "thu_muc": "V11353_FU496_V2_3_DOCTRINE_DU_DOAN_TEST_20261214",
+  "version": "V11354",
+  "ngay": "2026-12-15",
+  "chu_de": "FU496 V2 5 V98 ANH CHUP",
+  "thu_muc": "V11354_FU496_V2_5_V98_ANH_CHUP_20261215",
   "bao_cao": [
-   "V11353_FU496_V2_3_DOCTRINE_DU_DOAN_TEST_20261214/REPORT_V11353.md"
+   "V11354_FU496_V2_5_V98_ANH_CHUP_20261215/REPORT_V11354.md"
   ],
   "ngu_canh": [
-   "V11353_FU496_V2_3_DOCTRINE_DU_DOAN_TEST_20261214/CONVERSATION_CONTEXT_V11353_20261214.md"
+   "V11354_FU496_V2_5_V98_ANH_CHUP_20261215/CONVERSATION_CONTEXT_V11354_20261215.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11354",
+   "ngay": "2026-12-15",
+   "chu_de": "FU496 V2 5 V98 ANH CHUP",
+   "thu_muc": "V11354_FU496_V2_5_V98_ANH_CHUP_20261215",
+   "bao_cao": [
+    "V11354_FU496_V2_5_V98_ANH_CHUP_20261215/REPORT_V11354.md"
+   ],
+   "ngu_canh": [
+    "V11354_FU496_V2_5_V98_ANH_CHUP_20261215/CONVERSATION_CONTEXT_V11354_20261215.md"
+   ]
+  },
   {
    "version": "V11353",
    "ngay": "2026-12-14",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11340_COMBO_SUPER_NHIP_XEP_HANG_8_CACH_TOTAL_133_NGAY_20261212/CONVERSATION_CONTEXT_V11340_20261212.md"
-   ]
-  },
-  {
-   "version": "V11339",
-   "ngay": "2026-12-12",
-   "chu_de": "VI SAO FINAL BO SO AI CACH TINH TOTAL 133 NGAY",
-   "thu_muc": "V11339_VI_SAO_FINAL_BO_SO_AI_CACH_TINH_TOTAL_133_NGAY_20261212",
-   "bao_cao": [
-    "V11339_VI_SAO_FINAL_BO_SO_AI_CACH_TINH_TOTAL_133_NGAY_20261212/REPORT_V11339.md"
-   ],
-   "ngu_canh": [
-    "V11339_VI_SAO_FINAL_BO_SO_AI_CACH_TINH_TOTAL_133_NGAY_20261212/CONVERSATION_CONTEXT_V11339_20261212.md"
    ]
   }
  ]

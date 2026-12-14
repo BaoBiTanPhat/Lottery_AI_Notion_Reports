@@ -1,0 +1,40 @@
+K1 áp 6 chỗ backend · 5 chỗ trang · biên dịch True · node --check cũ/mới [True, True] ⇒ True
+   ✓ G4 tắt ⇒ 13 bảng g4 «đã dừng theo G4», nhãn có QD-085 · QD-089
+   ✓ G4 tắt ⇒ V81 «job gỡ ở V11210 (QD-083)»
+   ✓ G4 tắt ⇒ căn cứ ghi công tắc của tiến trình = False
+   ✓ G4 bật + ngày cuối hôm qua ⇒ «đang ghi»
+   ✓ G4 bật + ngày cuối 01/12 ⇒ «dữ liệu cũ — chưa rõ vì sao» (KHÔNG «đã dừng»)
+   ✓ G4 bật ⇒ V81 vẫn «đã dừng» (căn cứ quyết định, không phải công tắc)
+   ✓ G4 bật + thiếu bảng ⇒ «không xác định — không đọc được bảng»
+   ✓ G4 tắt + thiếu bảng ⇒ vẫn «đã dừng», số dòng None
+   ✓ không có scheduler trong tiến trình ⇒ đọc tệp scheduler.py (AST) = False ⇒ «đã dừng»
+   ✓ tệp có 2 phép gán ⇒ «không xác định — lỗi đọc công tắc»
+   ✓ không có tệp scheduler.py ⇒ «không xác định»
+   ✓ công tắc trong tiến trình không phải bool ⇒ không tin, rơi xuống đọc tệp (không có tệp ⇒ KXD)
+   ✓ P3 mã cũ (G4 tắt): 10 «❌ NOT FIRED» + 1 «UNCLEAR» (RM-15: phép trượt trên mã cũ)
+   ✓ P3 mã mới (G4 tắt): 0 «❌ NOT FIRED» · V81 «⏸ ĐÃ GỠ» · 10 «⏸ ĐÃ DỪNG (G4)»
+   ✓ P3 mã mới (G4 bật, không dòng hôm nay): về «❌ NOT FIRED» như cũ (trừ V81)
+   ✓ P3 mã mới: có dòng hôm nay ⇒ «✅ FIRED» dù G4 tắt (số thật thắng nhãn)
+K2 16/16 ⇒ True
+   ✓ TRƯỚC: 10 «❌ NOT FIRED»
+   ✓ TRƯỚC: không có bảng nguồn / không có <details>
+   ✓ SAU: 0 «❌ NOT FIRED»
+   ✓ SAU: bảng nguồn 14 dòng, 14 «⏸ đã dừng»
+   ✓ SAU: mọi «OWNER_GATE_REQUIRED» · «P0» của bảng cũ nằm trong <details> (ngoài chỉ còn câu giải thích ghi_chu_fu)
+   ✓ SAU: ngày cuối từng bảng hiện đúng (01/12/2026 · 02/12/2026 · 30/05/2026)
+   ✓ mã MỚI + payload CŨ (backend chưa cài): không lỗi, không bảng nguồn
+   ✓ SAU: meta có «ảnh chụp 2026-05-09»
+   ✓ SAU: không còn cụm «không phải lỗi đang mở»; ghi chú có «ảnh chụp, không cập nhật» + «tra sổ theo dõi» (V11285 lỗi #2)
+K3 9/9 ⇒ True
+   web/backend/_tmp_mon_0.js: BẢN CHÉP CŨ script trang — không phục vụ
+   web/backend/_v10823_js_check.js: BẢN CHÉP CŨ script trang — không phục vụ
+   web/backend/_v20261205_cai_qd096.py: BỘ CÀI QD-096 (đã cài 05/12) — phép sau-cài đọc khối P4, không đổi (K7)
+   web/backend/_v20261205_kiem_qd096.py: CỔNG QD-096 — chạy thử trên mã mới ở K7
+   web/backend/_v98_command_center.py: MÔ-ĐUN (sửa ở đây)
+   web/backend/main.py: ĐANG PHỤC VỤ — route chỉ gọi build_payload, không đọc khoá
+   web/frontend/monitoring.html: ĐANG PHỤC VỤ — giao diện (sửa ở đây)
+K4 7 tệp nhắc payload V98 / chuỗi P3 trong web/, chưa phân loại 0 ⇒ True
+K5 trang: 5 khối đổi, ngoài vùng khung V98 / hàm nạp: 0 ⇒ True
+K6 C22: load* 76→76 · setInterval 2→2 · byte 660,810→663,902 ⇒ True
+K7 `_panel_accuracy_root_cause` không đổi · cổng QD-096 trên mã cũ [('K1', True), ('K2', True), ('K3', True), ('K4', True), ('K5', True), ('K6', True)] · mã mới [('K1', True), ('K2', True), ('K3', True), ('K4', True), ('K5', True), ('K6', True)] (phải giống hệt) ⇒ True
+DE_XUAT_V2_5=AP_DUOC · K1 True · K2 True · K3 True · K4 True · K5 True · K6 True · K7 True
