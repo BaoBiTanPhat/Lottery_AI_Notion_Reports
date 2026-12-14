@@ -1,0 +1,18 @@
+đọc lúc 2026-12-15T02:29:00 · ngày route 2026-12-14 · đã xoá bản chép: True
+  web/frontend/settings.html               máy chủ ae95b543884d · kho ae95b543884d · máy chủ lf (CR 0/LF 3533) · kho crlf
+  web/frontend/settings.js                 máy chủ 610552bfd117 · kho 610552bfd117 · máy chủ lf (CR 0/LF 1846) · kho lf
+  web/frontend/search.html                 máy chủ 4345c91ff1f5 · kho 4345c91ff1f5 · máy chủ lf (CR 0/LF 1654) · kho crlf
+  web/frontend/accuracy.js                 máy chủ 49f9b64a9eeb · kho 49f9b64a9eeb · máy chủ lf (CR 0/LF 531) · kho lf
+  web/frontend/pnl-tracker.html            máy chủ bdee74d4bf64 · kho bdee74d4bf64 · máy chủ lf (CR 0/LF 2011) · kho crlf
+  web/backend/main.py                      máy chủ 245d0219cacf · kho 245d0219cacf · máy chủ lf (CR 0/LF 22422) · kho lf
+  web/frontend/app.js                      máy chủ cf0d5a484609 · kho cf0d5a484609 · máy chủ lf (CR 0/LF 2391) · kho lf
+  web/frontend/du-doan-test.html           máy chủ fded69562f38 · kho fded69562f38 · máy chủ lf (CR 0/LF 4260) · kho lf
+  web/frontend/index.html                  máy chủ 10cb552d3a06 · kho 10cb552d3a06 · máy chủ lf (CR 0/LF 1355) · kho crlf
+  web/frontend/accuracy.html               máy chủ 2a5447b02152 · kho 2a5447b02152 · máy chủ lf (CR 0/LF 1028) · kho crlf
+  web/backend/_v20261205_kiem_qd096.py     máy chủ 98214799325e · kho 98214799325e · máy chủ lf (CR 0/LF 323) · kho lf
+  main.py: cũ 245d0219cacf → ghép 5e0b7050eb0f (máy dev 5e0b7050eb0f)
+  G3: MINED_RULES_MODE cũ off · ghép off · che_do_luat ghép {'MN': 'off', 'MT': 'off', 'MB': 'off'} · bản cũ có trường {'MN': False, 'MT': False, 'MB': False} · số khuyến nghị cũ = ghép True · bản ghép còn «rules hỗ trợ» False
+  v2-3 MB: live_official cũ True → ghép False · trang_thai [('prompt', 'DA_DUNG'), ('xep_hang', 'DA_DUNG'), ('diem', 'DA_DUNG')] · số lane cũ = ghép True
+  v2-3 MN: live_official cũ None → ghép None · trang_thai [('prompt', 'KHONG_CO'), ('xep_hang', 'DA_DUNG'), ('ab', 'DA_DUNG'), ('diem', 'DA_DUNG')] · số lane cũ = ghép True
+  v2-3 MT: live_official cũ None → ghép None · trang_thai [('prompt', 'KHONG_CO'), ('xep_hang', 'DA_DUNG'), ('ab', 'DA_DUNG'), ('diem', 'DA_DUNG')] · số lane cũ = ghép True
+DOC_DU_LIEU_DOT1=DAT

@@ -1,0 +1,80 @@
+§60.3 quét ngược FU-496 đợt 1 — mỗi chỗ một nhãn (không đếm chuỗi thô)
+
+H1: CHU_THICH 7 · DA_SUA 8
+H2: KHUNG_CHO_DUYET 1
+H3: BO_GHEP 12 · CHU_THICH 1 · CONG_CA_THU 1 · KHAC_TEP 1 · LICH_SU 28
+H4: NHANH_LUAT_BAT 8
+H5: CHU_THICH 1 · LICH_SU 1
+
+  H1 web\frontend\accuracy.js:519 → CHU_THICH
+  H1 web\frontend\accuracy.js:524 → DA_SUA
+  H1 web\frontend\accuracy.js:525 → DA_SUA
+  H1 web\frontend\pnl-tracker.html:1105 → CHU_THICH
+  H1 web\frontend\pnl-tracker.html:1106 → CHU_THICH
+  H1 web\frontend\pnl-tracker.html:1107 → DA_SUA
+  H1 web\frontend\review-dashboard.html:931 → DA_SUA
+  H1 web\frontend\search.html:1231 → CHU_THICH
+  H1 web\frontend\search.html:1232 → DA_SUA
+  H1 web\frontend\search.html:1237 → CHU_THICH
+  H1 web\frontend\search.html:1240 → DA_SUA
+  H1 web\frontend\settings.js:925 → CHU_THICH
+  H1 web\frontend\settings.js:927 → DA_SUA
+  H1 web\frontend\settings.js:1705 → CHU_THICH
+  H1 web\frontend\settings.js:1706 → DA_SUA
+  H2 web\frontend\settings.html:2846 → KHUNG_CHO_DUYET
+  H3 docs/FOLLOW_UP_TRACKER.md:2887 → LICH_SU
+  H3 docs/phien_20261202/v11224/fu496_thay_doi.md:159 → LICH_SU
+  H3 docs/phien_20261202/v11224/fu496_thay_doi.md:509 → LICH_SU
+  H3 docs/phien_20261202/v11224/fu496_thay_doi.md:604 → LICH_SU
+  H3 docs/phien_20261205/bao_cao/REPORT_V11284.md:72 → LICH_SU
+  H3 docs/phien_20261205/qd096/cai_qd096_dau_ra.txt:43 → LICH_SU
+  H3 docs/phien_20261205/qd096/cai_qd096_dau_ra.txt:47 → LICH_SU
+  H3 docs/phien_20261205/qd096/cai_qd096_dau_ra.txt:53 → LICH_SU
+  H3 docs/phien_20261205/qd096/cai_qd096_thu_sau.txt:29 → LICH_SU
+  H3 docs/phien_20261205/qd096/cai_qd096_thu_sau.txt:33 → LICH_SU
+  H3 docs/phien_20261205/qd096/ghi_tai_lieu_qd096.py:81 → LICH_SU
+  H3 docs/phien_20261205/qd096/ghi_tai_lieu_qd096.py:186 → LICH_SU
+  H3 docs/phien_20261205/qd096/kiem_song_fu521.py:6 → LICH_SU
+  H3 docs/phien_20261205/qd096/kiem_song_fu521.py:101 → LICH_SU
+  H3 docs/phien_20261205/qd096/kiem_song_fu521.py:121 → LICH_SU
+  H3 docs/phien_20261205/qd096/kiem_song_fu521_0705.txt:3 → LICH_SU
+  H3 docs/phien_20261205/qd096/sua_qd096.py:9 → LICH_SU
+  H3 docs/phien_20261205/qd096/sua_qd096.py:192 → LICH_SU
+  H3 docs/phien_20261206/bao_cao/REPORT_V11292.md:9 → LICH_SU
+  H3 docs/phien_20261206/chi_thi_1512/fu496_dot1/quet_nguoc_dot1.py:5 → BO_GHEP
+  H3 docs/phien_20261206/chi_thi_1512/fu496_dot1/quet_nguoc_dot1.py:35 → BO_GHEP
+  H3 docs/phien_20261206/chi_thi_1512/fu496_dot1/quet_nguoc_dot1.py:96 → BO_GHEP
+  H3 docs/phien_20261206/chi_thi_1512/fu496_dot1/quet_nguoc_dot1.py:98 → BO_GHEP
+  H3 docs/phien_20261206/chi_thi_1512/fu496_dot1/va_fu496_dot1.py:65 → BO_GHEP
+  H3 docs/phien_20261206/chi_thi_1512/fu496_dot1/va_fu496_dot1.py:66 → BO_GHEP
+  H3 docs/phien_20261206/chi_thi_1512/fu496_dot1/va_fu496_dot1.py:67 → BO_GHEP
+  H3 docs/phien_20261206/chi_thi_1512/fu496_dot1/va_fu496_dot1.py:70 → BO_GHEP
+  H3 docs/phien_20261206/chi_thi_1512/fu496_dot1/va_fu496_dot1.py:72 → BO_GHEP
+  H3 docs/phien_20261206/chi_thi_1512/fu496_dot1/va_fu496_dot1.py:73 → BO_GHEP
+  H3 docs/phien_20261206/chi_thi_1512/fu496_dot1/va_fu496_dot1.py:75 → BO_GHEP
+  H3 docs/phien_20261206/chi_thi_1512/fu496_dot1/va_fu496_dot1.py:76 → BO_GHEP
+  H3 docs/phien_20261206/kiem_song/ghi_tai_lieu_v11292.py:43 → LICH_SU
+  H3 docs/phien_20261206/kiem_song/kiem_song_fu521_MB_1746.txt:3 → LICH_SU
+  H3 docs/phien_20261206/kiem_song/kiem_song_fu521_MN_0708.txt:3 → LICH_SU
+  H3 docs/phien_20261206/kiem_song/kiem_song_fu521_MT_1746.txt:3 → LICH_SU
+  H3 docs/phien_20261206/kiem_song/kiem_song_fu521_mien.py:7 → LICH_SU
+  H3 docs/phien_20261206/kiem_song/kiem_song_fu521_mien.py:105 → LICH_SU
+  H3 docs/phien_20261206/kiem_song/kiem_song_fu521_mien.py:125 → LICH_SU
+  H3 web/backend/_v20261205_cai_qd096.py:10 → LICH_SU
+  H3 web/backend/_v20261205_cai_qd096.py:279 → LICH_SU
+  H3 web/backend/_v20261205_kiem_qd096.py:13 → CHU_THICH
+  H3 web/backend/_v20261205_kiem_qd096.py:261 → CONG_CA_THU
+  H3 web/frontend/user-view.html:1056 → KHAC_TEP
+  H4 web/frontend/app.js:2163 «✅ Phù hợp» → NHANH_LUAT_BAT
+  H4 web/frontend/app.js:2163 «🟡 Tạm ổn» → NHANH_LUAT_BAT
+  H4 web/frontend/app.js:2211 «📐 RULES YẾU» → NHANH_LUAT_BAT
+  H4 web/frontend/app.js:2214 «📐 CÓ RULES» → NHANH_LUAT_BAT
+  H4 web/frontend/app.js:2234 «hỗ trợ quyết định» → NHANH_LUAT_BAT
+  H4 web/frontend/app.js:2309 «nên tin tưởng khuyến nghị» → NHANH_LUAT_BAT
+  H4 web/frontend/app.js:2310 «Rules ủng hộ trung bình» → NHANH_LUAT_BAT
+  H4 web/frontend/app.js:2311 «Rules yếu — cần thận trọng» → NHANH_LUAT_BAT
+  H5 web/backend/_v10990_ghi_so.py:71 «PHƯƠNG PHÁP MỚI» → LICH_SU
+  H5 web/backend/main.py:15333 «Số official MB hôm nay = đã có» → CHU_THICH
+
+chưa phân loại: 0
+QUET_NGUOC_DOT1=DAT

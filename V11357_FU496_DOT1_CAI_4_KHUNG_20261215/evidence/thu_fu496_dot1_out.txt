@@ -1,0 +1,98 @@
+FU-496 đợt 1 (QD-102) — a3b · v2-11 ngày VN (+ v2-6) · G3 chữ · v2-3 — thử trên máy dev, bản gốc = tệp trong kho (khớp máy chủ)
+
+T1 áp + không chồng nhau + CRLF
+  web/frontend/settings.html         a3b + phiên bản          áp  8/8  · crlf · sha 8ea0daaa65a3 → 8e6bb5527376
+  web/frontend/settings.js           a3b + v2-6               áp  4/4  · lf   · sha 610552bfd117 → 135df475da65
+  web/frontend/search.html           v2-11                    áp  2/2  · crlf · sha 9fc0fe357cdd → 5f1f82093158
+  web/frontend/accuracy.js           v2-11                    áp  1/1  · lf   · sha 49f9b64a9eeb → da3b1cfa4c26
+  web/frontend/pnl-tracker.html      v2-11                    áp  1/1  · crlf · sha 5f265ddbe05c → 2c862371ef3b
+  web/backend/main.py                G3 (2) + v2-3 (5)        áp  7/7  · lf   · sha 245d0219cacf → 5e0b7050eb0f
+  web/frontend/app.js                G3                       áp  8/8  · lf   · sha cf0d5a484609 → 782454265cdc
+  web/frontend/du-doan-test.html     v2-3                     áp  9/9  · lf   · sha fded69562f38 → 46e63e8a748b
+  web/frontend/index.html            phiên bản app.js         áp  1/1  · crlf · sha 6535b747ddfb → fecddd5e54d5
+  web/frontend/accuracy.html         phiên bản accuracy.js    áp  1/1  · crlf · sha 46be0bb04313 → 62bb8210bfe7
+  web/backend/_v20261205_kiem_qd096.py cổng QD-096 theo phiên bản áp  3/3  · lf   · sha 98214799325e → 99fde276f21f
+
+T2 cú pháp
+  main.py · _v20261205_kiem_qd096.py biên dịch được
+  settings.js · accuracy.js · app.js: node --check đạt
+  web/frontend/settings.html: 1 khối <script> nội tuyến · node --check cũ 1/1 · mới 1/1
+  web/frontend/search.html: 2 khối <script> nội tuyến · node --check cũ 2/2 · mới 2/2
+  web/frontend/pnl-tracker.html: 3 khối <script> nội tuyến · node --check cũ 3/3 · mới 3/3
+  web/frontend/du-doan-test.html: 2 khối <script> nội tuyến · node --check cũ 2/2 · mới 2/2
+  web/frontend/index.html: 2 khối <script> nội tuyến · node --check cũ 2/2 · mới 2/2
+  web/frontend/accuracy.html: 1 khối <script> nội tuyến · node --check cũ 1/1 · mới 1/1
+
+T3 a3b
+  chữ tô var(--accent): settings.html 6 → 1 (ô weight-manual-rules, khung «Hiệu quả» chưa duyệt) · settings.js 2 → 0
+  var(--chu-nhan): html 4 · js 2 · định nghĩa 1 · ô đếm luật #a78bfa cố định · nút Import chữ --accent-foreground
+
+T4 chuỗi cổng QD-096 K3
+  chuỗi cổng QD-096 K3: 5 trong settings.js + 4 trong settings.html, mỗi chuỗi đúng 1 lần
+
+T5 v2-11 ngày VN (Node, đồng hồ giả)
+  search.html ô «Ngày xổ» + 4 nút nhanh        Asia/Ho_Chi_Minh   cũ đúng 4/8 · mới đúng 8/8
+  search.html ô «Ngày xổ» + 4 nút nhanh        UTC                cũ đúng 4/8 · mới đúng 8/8
+  search.html ô «Ngày xổ» + 4 nút nhanh        America/New_York   cũ đúng 4/8 · mới đúng 8/8
+  accuracy.js «Từ ngày / Đến ngày»             Asia/Ho_Chi_Minh   cũ đúng 4/8 · mới đúng 8/8
+  accuracy.js «Từ ngày / Đến ngày»             UTC                cũ đúng 4/8 · mới đúng 8/8
+  accuracy.js «Từ ngày / Đến ngày»             America/New_York   cũ đúng 4/8 · mới đúng 8/8
+  pnl-tracker.html todayVN() ô «Ngày»          Asia/Ho_Chi_Minh   cũ đúng 4/8 · mới đúng 8/8
+  pnl-tracker.html todayVN() ô «Ngày»          UTC                cũ đúng 8/8 · mới đúng 8/8
+  pnl-tracker.html todayVN() ô «Ngày»          America/New_York   cũ đúng 6/8 · mới đúng 8/8
+  settings.js:926 ô ngày tab «Lý giải»         Asia/Ho_Chi_Minh   cũ đúng 4/8 · mới đúng 8/8
+  settings.js:926 ô ngày tab «Lý giải»         UTC                cũ đúng 4/8 · mới đúng 8/8
+  settings.js:926 ô ngày tab «Lý giải»         America/New_York   cũ đúng 4/8 · mới đúng 8/8
+  settings.js:1705 «hôm nay» trọng số nguồn    Asia/Ho_Chi_Minh   cũ đúng 4/8 · mới đúng 8/8
+  settings.js:1705 «hôm nay» trọng số nguồn    UTC                cũ đúng 4/8 · mới đúng 8/8
+  settings.js:1705 «hôm nay» trọng số nguồn    America/New_York   cũ đúng 4/8 · mới đúng 8/8
+  ⇒ cũ sai 20 ca ở máy giờ VN · mới sai 0 ca trên cả 3 múi giờ
+
+T6 G3 (de_xuat_g3.kiem trên bản ghép)
+  dữ liệu route: doc_du_lieu_dot1.py (main.py ghép)
+  main.py: áp 2/2 chỗ · biên dịch được · app.js: áp 8/8 chỗ · node --check đạt
+  K1 máy chủ cũ ⇒ y hệt · K2 luật bật ⇒ y hệt · K3 luật tắt ⇒ «⏸» 17 chỗ, không còn chữ cũ (mã cũ còn 4/8: nên tin tưởng khuyến nghị, hỗ trợ quyết định, 📐 CÓ RULES, ✅ Phù hợp) · dấu Rules-Model bảng WR 18 ⇒ 0 · K4 máy chủ chỉ thêm che_do_luat + bỏ 3 đoạn «rules hỗ trợ» khỏi lý do khuyến nghị
+
+T7 v2-3 (de_xuat_v2_3.main trên bản ghép, nền main.py đã có G3)
+  dữ liệu route: doc_du_lieu_dot1.py (main.py ghép)
+  K1 áp: main.py 5/5 · du-doan-test.html 9/9 · main.py biên dịch True · node --check cũ 2/2 · mới 2/2
+  K2 ma trận trạng thái: 19/19 ca · thứ tự dòng MB ['prompt', 'xep_hang', 'diem'] · MN ['prompt', 'xep_hang', 'ab', 'diem']
+  K3 ma trận hiển thị: 16/16
+     K4 «ĐANG CHẠY OFFICIAL THẬT» (tiêu đề MB): mã cũ 1 → mới 0 · trang mới 0
+     K4 «MN/MT đang mượn về thử ngầm» (dòng MB «nguồn của phương pháp»): mã cũ 1 → mới 0 · trang mới 0
+     K4 «Official MB hôm nay (đã áp doctrine)» (dòng số hôm nay): mã cũ 1 → mới 0 · trang mới 0
+     K4 «Lịch tự động: xếp hạng rules 20:35» (lịch MN/MT): mã cũ 1 → mới 0 · trang mới 0
+     K4 «Quyết per-miền ~24/06 (GO nếu ≥ +5pp bền)» (ghi chú MN): mã cũ 1 → mới 0 · trang mới 0
+     K4 «official MT chốt số bằng override nt_consens» (ghi chú MT): mã cũ 1 → mới 0 · trang mới 0
+     K4 «Số official MB hôm nay = đã có doctrine» (ghi chú MB): mã cũ 1 → mới 0 · trang mới 0
+     K4 «MB doctrine chạy TRONG official thật (bật 05» (lịch MB): mã cũ 1 → mới 0 · trang mới 0
+     K4 «lượt ĐẦU TIÊN: MN 05:00 / MT 16:50 sáng mai» (câu chưa có ngày đo): mã cũ 1 → mới 0 · trang mới 0
+     K4 «PHƯƠNG PHÁP MỚI» (tiêu đề thẻ): mã cũ 2 → mới 0 · trang mới 0
+  K5 vùng đổi: html 11 khối trong (helper g4DeadBox · khối dab) = True · main.py 8 khối trong _build_doctrine_ab_watch … _build_mb_doctrine_live = True
+  K6 payload thật (2026-12-15T02:29:00): chữ cũ TRƯỚC {"MB": ["ĐANG CHẠY OFFICIAL THẬT", "MN/MT đang mượn về thử ngầm", "Official MB hôm nay (đã áp doctrine)", "Số official MB hôm nay = đã có doctrine", "PHƯƠNG PHÁP MỚI"], "MN": ["Lịch tự động: xếp hạng rules 20:35", "Quyết per-miền ~24/06 (GO nếu ≥ +5pp bền)", "PHƯƠNG PHÁP MỚI"], "MT": ["Lịch tự động: xếp hạng rules 20:35", "official MT chốt số bằng override nt_consensus (CHỈ", "PHƯƠNG PHÁP MỚI"]}
+     SAU còn {"MB": [], "MN": [], "MT": []} · trạng thái {"MB": [["prompt", "DA_DUNG"], ["xep_hang", "DA_DUNG"], ["diem", "DA_DUNG"]], "MN": [["prompt", "KHONG_CO"], ["xep_hang", "DA_DUNG"], ["ab", "DA_DUNG"], ["diem", "DA_DUNG"]], "MT": [["prompt", "KHONG_CO"], ["xep_hang", "DA_DUNG"], ["ab", "DA_DUNG"], ["diem", "DA_DUNG"]]}
+  DE_XUAT_V2_3=AP_DUOC {"K1": true, "K2": true, "K3": true, "K4": true, "K5": true, "K6": true}
+
+T8 chuỗi phiên bản
+  web/frontend/index.html: app.js?v=20261215-fu496d1
+  web/frontend/accuracy.html: /accuracy.js?v=20261215-fu496d1
+  web/frontend/settings.html: /settings.js?v=20261215-fu496d1
+
+T9 cổng QD-096 trên cây tạm
+  KIEM_QD096=DAT
+  [thu_chan] 10/10 · THU_CHAN_QD096=DAT
+
+sha bản mới (bỏ CR — so được với sha máy chủ tính kiểu bỏ CR):
+  web/frontend/settings.html         6f4a7df5c707ad48b853e95d13c41d78b3eed14c633a44d743f9630a75096384
+  web/frontend/settings.js           135df475da650f5167d8ea22fc9c9a2ef1965b76803a6d305c44bc3ab80f50a8
+  web/frontend/search.html           4668bab57f02194ef8f6ab904a89e66550d8248be4747b6c81de6a396b1aee23
+  web/frontend/accuracy.js           da3b1cfa4c2662dad250d57a023e8b173c0d53cc78683c089a08cca3a5a013e4
+  web/frontend/pnl-tracker.html      87fb0442a983dd554453a3b936e913f9ca3228a3c9f61e1426b371c675a960b4
+  web/backend/main.py                5e0b7050eb0fbd585fe62318c74b85aaa2b87525883cbe46c6fb99bc742647df
+  web/frontend/app.js                782454265cdca0a1ba03b2787ff971f61b274d351aea2b57368b560d18bdadd2
+  web/frontend/du-doan-test.html     46e63e8a748bbfe0944165b13d87d20c84470cc9fc9cea3bc3ff9d9125eb4607
+  web/frontend/index.html            9f84b2f8ba32b3849822bad87cc1b504fc86863d5908273e304296224f3dedd4
+  web/frontend/accuracy.html         32583b490e3fc0b38563ba2525c2a74641a528aaee95c739a393e0e8fbf01c22
+  web/backend/_v20261205_kiem_qd096.py 99fde276f21f5b404dbb6fecc504ef13cbcc21f8b00aca50c19b71163aadb98b
+
+THU_FU496_DOT1=DAT
