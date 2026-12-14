@@ -48,3 +48,8 @@
 | `_v20261214_kiem_qd101.py` | `KIEM_QD101=DAT` |
 | `_v10920_decision_ledger.py` | không mục nào trôi; 1 phép chưa kết luận được vì bản DB ở máy dev cũ (RM-01, như các phiên trước) |
 | `_v11085` · `_v11088` (`--tep`) | bản ngữ cảnh + `de_xuat_v2_3.py`: SẠCH ngay. Báo cáo: `_v11088` bắt dòng 47 (mục 3.3, kéo theo số A/B cũ ở mục 3.5) ⇒ sửa câu 3.5 ⇒ SẠCH |
+| bản công khai — so riêng ↔ công khai | lượt đầu bộ lọc che bước 5 mục 5 (tên hàm chép của sqlite3 trùng một chữ trong danh sách chỉ-kho-riêng) ⇒ viết lại thành «hàm chép trực tuyến của sqlite3»; còn đúng 1 dòng che có chủ ý (một hàng theo dõi về an toàn máy chủ ở mục 9). Hai cổng `--tep` chạy lại trên bản công khai: SẠCH |
+| `_v10921_report_gate.py` ① sau khi đẩy | 388/427 bản đạt + 39 bản nợ di sản miễn trừ (QD-075 k7 · QD-086 C8) |
+| `_v10921_report_gate.py V11353` ② sau khi đẩy | 1/1 đạt — đủ 9 phần, đã commit, evidence 3 tệp |
+
+Bằng chứng công khai: `anh_v2_3.png` · `de_xuat_v2_3.py` · `trace_v2_3_20261214_out.txt`. Chỉ ở kho riêng: script đọc bản chép máy chủ (`doc_du_lieu_v2_3.py`), dữ liệu đọc được (`du_lieu_v2_3.json`), script dựng ảnh và trang HTML dựng ảnh (đường dẫn ổ đĩa máy dev), script ghi tài liệu.

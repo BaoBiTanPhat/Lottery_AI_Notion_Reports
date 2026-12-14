@@ -2,7 +2,7 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-14 23:36:39 (giờ VN) · **628 thư mục báo cáo**
+**Sinh lúc:** 2026-12-14 23:38:32 (giờ VN) · **628 thư mục báo cáo**
 
 **Mới nhất: `V11353`** — FU496 V2 3 DOCTRINE DU DOAN TEST · 2026-12-14
 
