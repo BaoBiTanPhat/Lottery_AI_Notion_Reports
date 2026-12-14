@@ -39,3 +39,5 @@
 - `_v10920_decision_ledger.py` ⇒ không quyết định nào trôi; 1 phép không kết luận được vì DB local cũ (như các lượt trước, RM-01).
 - `_v10921_report_gate.py` ① trước khi đẩy công khai: thiếu đúng V11350 (đúng thứ tự — chưa đẩy).
 - Bằng chứng công khai: `de_xuat_ngay_vn.py` · `de_xuat_cai_dat.py` · `thu_ngay_vn.txt` · `anh_ngay_vn.png`. `du_lieu_ngay_vn.json` (ngày giờ khoá từng lệnh cược thật) chỉ ở kho riêng — báo cáo mục 3.3 đã tóm đủ số.
+- Sau khi đẩy công khai (653b4d1): ① toàn dải ⇒ **385/424 bản đạt** + 39 bản nợ di sản miễn trừ, mã thoát 0 · ② `V11350` ⇒ **ĐẠT**.
+- Bản riêng ↔ bản công khai: REPORT · CONTEXT · 4 tệp bằng chứng giống nhau; dòng «TanPhatAI cần làm:» = 1.
