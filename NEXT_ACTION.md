@@ -2,14 +2,14 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-14 21:22:37 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-14 21:39:48 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
 | `FU-539` | `SC1012-1` | Bộ cào 539c v3 + lượt cài gộp — ĐÃ CÀI 14/12 20:31; chờ chạy tự nhiên  | **16/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
-| `FU-496` | `UI1012` | Bộ ảnh giao diện — đợt 1 trang Cài đặt › tab «Hiệu quả» (S1–S3) chờ an | **17/12** | `MEASURED_BUT_NOT_FIXED` |
+| `FU-496` | `UI1012` | Bộ ảnh giao diện — trang Cài đặt đủ ảnh chờ anh duyệt (tab «Hiệu quả»  | **17/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-501` | `TK0201` | G6 01/01 — bản tin tách trước/sau 02/12 + dòng cổng lợi thế; GỘP FU-32 | **30/12** | `MEASURED_BUT_NOT_FIXED` |
 
 ## ⚠ QUÁ HẠN — còn treo
@@ -24,7 +24,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11348` — FU496 ANH CAI DAT (2026-12-14)
+**Báo cáo mới nhất:** `V11349` — FU496 ANH A3B (2026-12-14)
 
 ---
 
