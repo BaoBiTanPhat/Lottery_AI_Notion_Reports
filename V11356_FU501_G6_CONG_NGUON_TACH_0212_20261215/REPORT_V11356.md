@@ -74,6 +74,8 @@ Mục kế tiếp là **FU-501 (30/12) — bản này**. Hai script G6 là công
 | 3 miền | trước 02/12 | 399 | 1.236tr | +8,4tr | −24,7tr | 76,4tr | +0,43 |
 | 3 miền | từ 02/12 | 37 | 122tr | +19,7tr | −2,4tr | 24,0tr | +0,92 |
 
+> ⚠ **GHI CHÚ NHÃN (V11358, 15/12/2026 · QD-102 (f)):** cột «THẬT» trong bảng trên (và ở mục 1) là tiền **mô phỏng** theo kết quả đã ghi, tính bằng thước giả định 50 điểm/số/đài — không phải tiền chơi thật, không dùng làm cổng; `/pnl-tracker` là sổ anh tự nhập, không phải thước đo. Số không đổi; script G6 nay in nhãn «mô phỏng» (cài lại 15/12 03:07).
+
 - **Cách đọc:** mọi hàng đều có |z| < 2, tức trong vùng may rủi. Đoạn từ 02/12 chỉ có 11–13 ngày mỗi miền ⇒ **chưa được phép kết luận** (RM-04).
 - **Tự kiểm:** khoá /choi từ 02/12 trùng số chính thức của bundle — MN 11/11 · MT 13/13 · MB 13/13.
 
@@ -83,6 +85,8 @@ Mục kế tiếp là **FU-501 (30/12) — bản này**. Hai script G6 là công
 - `save_final_bundle` tăng `bundle_version` ở **mỗi lần ghi**; nhánh ghi đè giữ nguyên `created_at`.
 - Ảnh chụp lúc chốt là job `t10_chot`: nó ghi «BT=xx (vN)» vào `scheduler_logs`. Cột giờ của bảng này lưu UTC ⇒ +7 giờ (§55).
 - Cùng bạch thủ + cùng phiên bản với ảnh chụp ⇒ sau lúc chốt không có lần ghi nào.
+
+> ⚠ **ĐÍNH CHÍNH RL-127 — «sau lúc chốt không có lần ghi nào» nói quá (V11358, 15/12/2026):** phép [8] chỉ so **hai trường** (bạch thủ · `bundle_version`) của dòng `final_bundles` G6 dùng với ảnh chụp `t10_chot` ⇒ KHỚP 485 · LỆCH 0 nghĩa là hai trường này lúc G6 đọc trùng lúc chốt; sau giờ xổ bước chấm (`database.py:4942`) vẫn ghi 5 cột trạng thái + `verified_at` + `updated_at` mà không tăng phiên bản, các trường số khác (lô 2 số, xiên …) chưa so, 16 lượt không có ảnh chụp (07–08/2026) không soát được ⇒ không nói được «bundle chưa từng đổi». Con số KHỚP 485 · LỆCH 0 · không ảnh chụp 16 giữ nguyên; chú giải [8] trong `_v11212_tong_ket.py` đã sửa và cài lại 15/12 03:07. Không quyết định nào của anh dựa trên câu này. kết quả cài G6 đổi nhãn 15/12 03:07 (báo cáo V11358) · sổ rút lại (kho riêng) RL-127.
 
 | tháng | KHỚP | LỆCH | không có ảnh chụp |
 |---|---|---|---|

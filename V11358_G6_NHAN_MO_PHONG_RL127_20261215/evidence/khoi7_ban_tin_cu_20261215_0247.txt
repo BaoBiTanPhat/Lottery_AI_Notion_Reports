@@ -1,0 +1,8 @@
+# khối [7] của bản tin đầu phiên do mã CŨ in (_v10920_session_start.py bản beedfa8 = c1f47db) — chép nguyên từ docs/_BRIEFING_DAU_PHIEN.txt
+# Sinh tự động lúc 2026-12-15 02:47:04 (hook SessionStart của Claude Code — V11226)
+[7] G6 — TỔNG KẾT THÁNG / KIỂM NGUỒN NĂM (QD-085 · FU-477)
+    lượt 01/12/2026 20:30: đã có bản chép đọc — docs/phien_20261201/v11220/g6_tong_ket_thang_20261201.txt
+      BT   3 miền · 462 miền-ngày · vòng quay 980tr · THẬT -73.6tr · ngẫu nhiên kỳ vọng -19.6tr · ±1 độ lệch 68.3tr · z -0.79
+      LO2  3 miền · 462 miền-ngày · vòng quay 1,960tr · THẬT -132.5tr · ngẫu nhiên kỳ vọng -39.2tr · ±1 độ lệch 96.0tr · z -0.97
+      CHOI 3 miền · 399 miền-ngày · vòng quay 1,236tr · THẬT +8.4tr · ngẫu nhiên kỳ vọng -24.7tr · ±1 độ lệch 76.4tr · z +0.43
+      ⇒ ngắn hạn thắng/thua là MAY RỦI (P(lời) một tháng gần 50%); càng đánh lâu, phần thiệt 2% càng chắc chắn.

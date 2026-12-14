@@ -1,0 +1,8 @@
+DB mini (từ DB local, chỉ so cơ chế) · kết quả mới nhất 2026-12-12 · bản cũ ghim c1f47db
+  ĐẠT  N1: --den 2026-12-12 · thoát cũ 0 / mới 0 · mục khác sau khi thay nhãn: không · 20 dòng đổi chữ {'2': 9, '3': 3, '3b': 2, '6': 3, '6b': 2, '8': 1} + 1 dòng ghi chú
+  ĐẠT  N2: --den 2026-12-01 · thoát cũ 0 / mới 0 · mục khác sau khi thay nhãn: không · 18 dòng đổi chữ {'2': 9, '3': 3, '3b': 2, '6': 3, '8': 1} + 1 dòng ghi chú
+  ĐẠT  N3: đầu ra mới sạch nhãn cũ, có ghi chú, chú giải [8] đúng phạm vi
+  ĐẠT  N4: thử chặn: phép N3 trên đầu ra CŨ bắt 22 lỗi (phải > 0) — vd «nhãn cũ: BT   MB: thật -9.6tr · ngẫu nhiên kỳ vọng -0.5tr · ±1 độ lệch»
+  ĐẠT  N5: khối [7] mã mới = bản tin cũ sau khi thay nhãn · 3 dòng đổi (phải 3)
+  ĐẠT  N6: thử chặn: khối [7] cũ chưa thay nhãn ≠ mã mới
+THU_G6_NHAN=DAT 6/6

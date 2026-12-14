@@ -1,0 +1,5 @@
+# RM-15 — thử chặn RL-127 (cổng `_v11085` như nay)
+  ✓ «sau lúc chốt không có lần ghi nào»: không nhãn ⇒ CHẶN · kèm ghi chú ⇒ QUA
+  ✓ V11356 riêng đã chèn ⇒ cổng bắt 0 chỗ (phải 0) · ghi chú nhãn có
+  ✓ V11356 công khai đã chèn ⇒ cổng bắt 0 chỗ (phải 0) · ghi chú nhãn có
+THU_CHAN_RL127=DAT · 3/3
