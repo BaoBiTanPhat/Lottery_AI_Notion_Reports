@@ -35,4 +35,16 @@ AI» (được làm ngay: dựng + thử trên bản chép, cài theo phiếu) v
 
 ## Kết quả cổng
 
-(bảng kết quả cổng điền ở commit bổ sung, sau khi chạy đủ cổng tài liệu + bộ lọc công khai + cổng báo cáo)
+| cổng | kết quả |
+|---|---|
+| lượt tự nhiên D7 05:30 (`d7/doc_tu_nhien_d7.py --luot 0530`, kho riêng) | `TU_NHIEN_D7_0530=DAT` — `MN: XONG` · 0 Traceback · cron D7 3 · `system_alerts` (12, 20) không đổi |
+| ghi tài liệu `ghi_tai_lieu_v11361.py --ghi` | `GHI_TAI_LIEU_V11361=XONG` · bốn mặt · governance_seq 673 · mục treo 6 · quá hạn 0 |
+| `_v11062_nang_version.py --kiem` | `NANG_VERSION_V11062=ĐẠT` |
+| `_v11027_so_muc_quan_tri.py` | không mục nào biến mất · không điều mới nào thiếu mặt |
+| `_v20261214_kiem_qd101.py` | `KIEM_QD101=DAT` |
+| `_v10920_decision_ledger.py` | không quyết định nào trôi (1 phép không kết luận được — DB máy dev cũ, RM-01) |
+| `kiem_qd102.py` · `--thu-chan` | `KIEM_QD102=DAT` · `THU_CHAN_QD102=DAT` 8/8 |
+| bộ lọc công khai (so bản riêng ↔ công khai, bỏ CR) | báo cáo: 2 dòng vận hành máy chủ được che · bảng việc mở: 1 dòng hạ tầng bỏ · `thu_d7_ban_chep_out.txt`: đường dẫn máy dev che · 3 tệp còn lại khác 0 dòng |
+| `_v11085_cong_rut_lai.py --tep` · `_v11088_cong_cua_so_chon.py --tep` (bản công khai) | `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` |
+| cổng báo cáo ① toàn dải · ② `V11361` | ① 396/435 đạt + 39 bản nợ di sản miễn trừ · ② 1/1 |
+| commit | riêng `9ef9ee6` · công khai `3f6f766` |
