@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-14 21:57:42 (giờ VN) · **625 thư mục báo cáo**
+**Sinh lúc:** 2026-12-14 22:28:44 (giờ VN) · **626 thư mục báo cáo**
 
-**Mới nhất: `V11350`** — FU496 ANH NGAY VN · 2026-12-14
+**Mới nhất: `V11351`** — FU496 G3 BANG LUAT TRANG CHU · 2026-12-14
 
-- [REPORT_V11350.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11350_FU496_ANH_NGAY_VN_20261214/REPORT_V11350.md)
-- [CONVERSATION_CONTEXT_V11350_20261214.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11350_FU496_ANH_NGAY_VN_20261214/CONVERSATION_CONTEXT_V11350_20261214.md)
+- [REPORT_V11351.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11351_FU496_G3_BANG_LUAT_TRANG_CHU_20261214/REPORT_V11351.md)
+- [CONVERSATION_CONTEXT_V11351_20261214.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11351_FU496_G3_BANG_LUAT_TRANG_CHU_20261214/CONVERSATION_CONTEXT_V11351_20261214.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11351` | 2026-12-14 | FU496 G3 BANG LUAT TRANG CHU | [REPORT_V11351.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11351_FU496_G3_BANG_LUAT_TRANG_CHU_20261214/REPORT_V11351.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11351_FU496_G3_BANG_LUAT_TRANG_CHU_20261214/CONVERSATION_CONTEXT_V11351_20261214.md) | ✓ |
 | `V11350` | 2026-12-14 | FU496 ANH NGAY VN | [REPORT_V11350.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11350_FU496_ANH_NGAY_VN_20261214/REPORT_V11350.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11350_FU496_ANH_NGAY_VN_20261214/CONVERSATION_CONTEXT_V11350_20261214.md) | ✓ |
 | `V11349` | 2026-12-14 | FU496 ANH A3B | [REPORT_V11349.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11349_FU496_ANH_A3B_20261214/REPORT_V11349.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11349_FU496_ANH_A3B_20261214/CONVERSATION_CONTEXT_V11349_20261214.md) | ✓ |
 | `V11348` | 2026-12-14 | FU496 ANH CAI DAT | [REPORT_V11348.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11348_FU496_ANH_CAI_DAT_20261214/REPORT_V11348.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11348_FU496_ANH_CAI_DAT_20261214/CONVERSATION_CONTEXT_V11348_20261214.md) | ✓ |

@@ -1,0 +1,15 @@
+FU-496 G3 · nhóm 2 · dữ liệu route thật lúc 2026-12-14T22:12:24 (mã đang phục vụ, công tắc luật 'off')
+
+MN: khuyến nghị xgboost WR 93.3% · đa dạng medium · điểm luật TB 119.3 (= +29.8 điểm, trần danh nghĩa 25 — điểm luật > 100 nên vượt trần)
+    «⭐ Điểm tổng hợp» 96/100 · bỏ phần luật ⇒ 66/75 · «Tin cậy» CAO ⇒ bỏ phần luật CAO · thẻ «✅ AN TOÀN» có (điều kiện có vế «luật mạnh/TB» — luật đã dừng)
+MT: khuyến nghị combo-no-token WR 86.7% · đa dạng low · điểm luật TB 108.3 (= +27.1 điểm, trần danh nghĩa 25 — điểm luật > 100 nên vượt trần)
+    «⭐ Điểm tổng hợp» 94/100 · bỏ phần luật ⇒ 67/75 · «Tin cậy» CAO ⇒ bỏ phần luật CAO · thẻ «✅ AN TOÀN» có (điều kiện có vế «luật mạnh/TB» — luật đã dừng)
+MB: khuyến nghị lstm WR 66.7% · đa dạng medium · điểm luật TB 102.1 (= +25.5 điểm, trần danh nghĩa 25 — điểm luật > 100 nên vượt trần)
+    «⭐ Điểm tổng hợp» 76/100 · bỏ phần luật ⇒ 50/75 · «Tin cậy» CAO ⇒ bỏ phần luật TB · thẻ «✅ AN TOÀN» có (điều kiện có vế «luật mạnh/TB» — luật đã dừng)
+
+KIỂM công thức dựng lại = rec_score máy chủ: 33/33 model (3 miền)
+Bỏ phần luật (kiểm bằng sort như main.py:5051, đối chiếu khuyến nghị + 2 thay thế máy chủ trả): khuyến nghị + 2 thay thế (thứ trang hiện) giữ nguyên 3/3 miền · thứ tự ĐẦY ĐỦ giữ nguyên 1/3 miền — phần luật bằng nhau cho mọi model CÓ dòng alignment, nhưng model không có dòng đó không được cộng luật nên dịch chỗ:
+    MN: claude-sonnet-4-6 (không có dòng alignment ⇒ main.py:5048 chấm bằng WR trần, không cộng luật) hạng 12 ⇒ 8
+    MT: glm-5.1 (không có dòng alignment ⇒ main.py:5048 chấm bằng WR trần, không cộng luật) hạng 12 ⇒ 9
+⇒ việc cần QD: bỏ phần luật khỏi «Điểm tổng hợp»/«Tin cậy» và bỏ vế luật khỏi «AN TOÀN» khi công tắc 'off' — hay giữ nguyên.
+NHOM2_G3=XONG
