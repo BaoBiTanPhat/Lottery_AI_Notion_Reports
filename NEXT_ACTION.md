@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-15 03:23:20 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-15 03:37:49 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | `FU-539` | `SC1012-1` | Bộ cào 539c v3 + lượt cài gộp — ĐÃ CÀI 14/12 20:31; chờ chạy tự nhiên  | **16/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-496` | `UI1012` | Bộ ảnh giao diện — ĐÃ CÀI đợt 1 15/12 02:32 (a3b | **17/12** | `OWNER_DECISION_NEEDED` |
+| `FU-493` | `KS1312-2` | Học lại an toàn (F05 F1–F4 | **19/12** | `OWNER_DECISION_NEEDED` |
 | `FU-501` | `TK0201` | G6 01/01 — ĐÃ CÀI 15/12 01:39 (cổng nguồn rỗng | **02/01** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 
 ## ⚠ QUÁ HẠN — còn treo
@@ -18,13 +19,11 @@
 
 *Không có mục nào.*
 
-> 🔒 **1 mục vận hành / an toàn máy chủ** trong cửa sổ — chỉ ghi ở kho riêng, không in ở kho công khai.
-
 > ⚠ **Ngoài cửa sổ còn 1 mục quá hạn lâu hơn 14 ngày** (cũ nhất hạn 08/08/2026). `QD-066` xếp chúng vào việc *dọn sổ*, nên bảng trên không liệt kê — **không có nghĩa là hết nợ**. Danh sách đủ: `docs/FOLLOW_UP_TRACKER.md`.
 
 ---
 
-**Báo cáo mới nhất:** `V11358` — G6 NHAN MO PHONG RL127 (2026-12-15)
+**Báo cáo mới nhất:** `V11359` — HOC LAI TRINH F1F2 D1D5 (2026-12-15)
 
 ---
 

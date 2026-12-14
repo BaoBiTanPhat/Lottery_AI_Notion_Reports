@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-15 03:23:20",
- "tong_thu_muc": 633,
- "latest_version": "V11358",
+ "_sinh_luc_vn": "2026-12-15 03:37:49",
+ "tong_thu_muc": 634,
+ "latest_version": "V11359",
  "latest": {
-  "version": "V11358",
+  "version": "V11359",
   "ngay": "2026-12-15",
-  "chu_de": "G6 NHAN MO PHONG RL127",
-  "thu_muc": "V11358_G6_NHAN_MO_PHONG_RL127_20261215",
+  "chu_de": "HOC LAI TRINH F1F2 D1D5",
+  "thu_muc": "V11359_HOC_LAI_TRINH_F1F2_D1D5_20261215",
   "bao_cao": [
-   "V11358_G6_NHAN_MO_PHONG_RL127_20261215/REPORT_V11358.md"
+   "V11359_HOC_LAI_TRINH_F1F2_D1D5_20261215/REPORT_V11359.md"
   ],
   "ngu_canh": [
-   "V11358_G6_NHAN_MO_PHONG_RL127_20261215/CONVERSATION_CONTEXT_V11358_20261215.md"
+   "V11359_HOC_LAI_TRINH_F1F2_D1D5_20261215/CONVERSATION_CONTEXT_V11359_20261215.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11359",
+   "ngay": "2026-12-15",
+   "chu_de": "HOC LAI TRINH F1F2 D1D5",
+   "thu_muc": "V11359_HOC_LAI_TRINH_F1F2_D1D5_20261215",
+   "bao_cao": [
+    "V11359_HOC_LAI_TRINH_F1F2_D1D5_20261215/REPORT_V11359.md"
+   ],
+   "ngu_canh": [
+    "V11359_HOC_LAI_TRINH_F1F2_D1D5_20261215/CONVERSATION_CONTEXT_V11359_20261215.md"
+   ]
+  },
   {
    "version": "V11358",
    "ngay": "2026-12-15",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11345_XEM_TIEP_TANPHATAI_RUT_LAI_RL122_126_BA_AI_FU543_20261214/CONVERSATION_CONTEXT_V11345_20261214.md"
-   ]
-  },
-  {
-   "version": "V11344",
-   "ngay": "2026-12-14",
-   "chu_de": "PHAT HIEN FINAL TY LE GPT OSS COMBO MT",
-   "thu_muc": "V11344_PHAT_HIEN_FINAL_TY_LE_GPT_OSS_COMBO_MT_20261214",
-   "bao_cao": [
-    "V11344_PHAT_HIEN_FINAL_TY_LE_GPT_OSS_COMBO_MT_20261214/REPORT_V11344.md"
-   ],
-   "ngu_canh": [
-    "V11344_PHAT_HIEN_FINAL_TY_LE_GPT_OSS_COMBO_MT_20261214/CONVERSATION_CONTEXT_V11344_20261214.md"
    ]
   }
  ]
