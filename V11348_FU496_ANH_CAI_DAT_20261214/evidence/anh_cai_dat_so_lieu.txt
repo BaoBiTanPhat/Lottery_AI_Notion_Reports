@@ -1,0 +1,25 @@
+# FU-496 · trang Cài đặt › tab Hiệu quả — số liệu ảnh · đọc DB máy chủ 2026-12-14T21:02:41 (chỉ đọc) · du_lieu_cai_dat.json
+
+## pattern_effectiveness — cộng dồn như loadEffectiveness() (mọi miền · mọi thứ)
+| khoá | dòng | lượt dùng | lượt đúng | đúng÷dùng | thẻ trên trang | cập nhật lần cuối |
+|---|---|---|---|---|---|---|
+| ai_confirm | 21 | 1921 | 884 | 46.0% | AI Confirm WR | 2026-12-14T18:31 |
+| cross_region | 21 | 1751 | 752 | 42.9% | Cross Region WR | 2026-12-14T18:31 |
+| hot_cold | 21 | 1045 | 487 | 46.6% | Hot/Cold WR | 2026-12-14T18:31 |
+| hot_streak | 3 | 3 | 1 | 33.3% | KHÔNG thẻ nào đọc | 2026-02-20T01:48 |
+| manual_rule | 5 | 5 | 4 | 80.0% | KHÔNG thẻ nào đọc | 2026-02-20T01:48 |
+| ml_consensus | 21 | 2066 | 1029 | 49.8% | ML Consensus WR | 2026-12-14T18:31 |
+| manual_rules (thẻ «Manual Rules WR» đọc) | 0 | — | — | — | Manual Rules WR ⇒ luôn «-» | — |
+
+## lý giải combo-super 2026-12-14 (predictions.reasoning_json)
+- MN 05:15:39 · source_weights {'prompt': 0.37, 'ai_learned': 0.4, 'manual_rules': 0.23} · trang_thai_luat TAT
+- MT 16:42:59 · source_weights {'prompt': 0.36, 'ai_learned': 0.4, 'manual_rules': 0.24} · trang_thai_luat TAT
+- MB 17:31:29 · source_weights {'prompt': 0.36, 'ai_learned': 0.2, 'manual_rules': 0.44} · trang_thai_luat TAT
+
+## app_settings (giá trị · cập nhật)
+- ai_predict_mn_time: 05:15 · 2026-07-31T14:51
+- free_predict_time: 05:00 · 2026-07-31T14:51
+- retrain_time: 02:00 · 2026-04-05T11:51
+- retrain_day: sun · 2026-04-05T11:51
+
+## đơn vị đếm (V11285 §3.2): bộ chấm hằng ngày cộng tối đa 1 lượt «dùng» mỗi miền-ngày ⇒ từ 04/02 (ngày có lý giải đầu tiên) tới 14/12 tối đa 942; ml_consensus có 2066 ⇒ ít nhất 1124 lượt đến từ bộ ghi THEO TỪNG SỐ (run_backfill_training.update_effectiveness) ⇒ «đúng÷dùng» trộn hai định nghĩa, không phải tỉ lệ trúng

@@ -1,0 +1,1109 @@
+{
+ "doc_luc": "2026-12-14T21:02:41",
+ "ngay": "2026-12-14",
+ "cot": [
+  "id",
+  "factor_type",
+  "region",
+  "day_of_week",
+  "times_used",
+  "times_correct",
+  "win_rate",
+  "avg_score_when_win",
+  "last_updated"
+ ],
+ "eff": [
+  {
+   "id": 128,
+   "factor_type": "hot_streak",
+   "region": "MN",
+   "day_of_week": 6,
+   "times_used": 1,
+   "times_correct": 1,
+   "win_rate": 100.0,
+   "avg_score_when_win": 0.622,
+   "last_updated": "2026-02-20T01:48:42.981894+07:00"
+  },
+  {
+   "id": 130,
+   "factor_type": "manual_rule",
+   "region": "MN",
+   "day_of_week": 0,
+   "times_used": 1,
+   "times_correct": 1,
+   "win_rate": 100.0,
+   "avg_score_when_win": 0.35,
+   "last_updated": "2026-02-20T01:48:42.996049+07:00"
+  },
+  {
+   "id": 132,
+   "factor_type": "manual_rule",
+   "region": "MN",
+   "day_of_week": 1,
+   "times_used": 1,
+   "times_correct": 1,
+   "win_rate": 100.0,
+   "avg_score_when_win": 0.35,
+   "last_updated": "2026-02-20T01:48:43.004674+07:00"
+  },
+  {
+   "id": 133,
+   "factor_type": "manual_rule",
+   "region": "MN",
+   "day_of_week": 2,
+   "times_used": 1,
+   "times_correct": 1,
+   "win_rate": 100.0,
+   "avg_score_when_win": 0.35,
+   "last_updated": "2026-02-20T01:48:43.012298+07:00"
+  },
+  {
+   "id": 134,
+   "factor_type": "manual_rule",
+   "region": "MN",
+   "day_of_week": 3,
+   "times_used": 1,
+   "times_correct": 1,
+   "win_rate": 100.0,
+   "avg_score_when_win": 0.35,
+   "last_updated": "2026-02-20T01:48:43.019293+07:00"
+  },
+  {
+   "id": 112,
+   "factor_type": "ml_consensus",
+   "region": "MN",
+   "day_of_week": 5,
+   "times_used": 100,
+   "times_correct": 69,
+   "win_rate": 69.0,
+   "avg_score_when_win": 0.3448,
+   "last_updated": "2026-12-12T18:32:04.676214+07:00"
+  },
+  {
+   "id": 49,
+   "factor_type": "hot_cold",
+   "region": "MT",
+   "day_of_week": 6,
+   "times_used": 48,
+   "times_correct": 33,
+   "win_rate": 68.75,
+   "avg_score_when_win": 0.5818,
+   "last_updated": "2026-12-13T18:33:36.929304+07:00"
+  },
+  {
+   "id": 115,
+   "factor_type": "cross_region",
+   "region": "MN",
+   "day_of_week": 5,
+   "times_used": 84,
+   "times_correct": 57,
+   "win_rate": 67.86,
+   "avg_score_when_win": 0.2139,
+   "last_updated": "2026-11-28T18:31:37.594945+07:00"
+  },
+  {
+   "id": 114,
+   "factor_type": "hot_cold",
+   "region": "MN",
+   "day_of_week": 5,
+   "times_used": 56,
+   "times_correct": 37,
+   "win_rate": 66.07,
+   "avg_score_when_win": 0.4519,
+   "last_updated": "2026-12-12T18:32:04.697430+07:00"
+  },
+  {
+   "id": 47,
+   "factor_type": "ml_consensus",
+   "region": "MT",
+   "day_of_week": 6,
+   "times_used": 100,
+   "times_correct": 66,
+   "win_rate": 66.0,
+   "avg_score_when_win": 0.3249,
+   "last_updated": "2026-12-13T18:33:36.900365+07:00"
+  },
+  {
+   "id": 113,
+   "factor_type": "ai_confirm",
+   "region": "MN",
+   "day_of_week": 5,
+   "times_used": 95,
+   "times_correct": 61,
+   "win_rate": 64.21,
+   "avg_score_when_win": 0.3043,
+   "last_updated": "2026-12-12T18:32:04.686569+07:00"
+  },
+  {
+   "id": 124,
+   "factor_type": "hot_cold",
+   "region": "MN",
+   "day_of_week": 0,
+   "times_used": 56,
+   "times_correct": 34,
+   "win_rate": 60.71,
+   "avg_score_when_win": 0.5882,
+   "last_updated": "2026-12-14T18:31:34.296828+07:00"
+  },
+  {
+   "id": 43,
+   "factor_type": "ml_consensus",
+   "region": "MN",
+   "day_of_week": 6,
+   "times_used": 99,
+   "times_correct": 60,
+   "win_rate": 60.61,
+   "avg_score_when_win": 0.3497,
+   "last_updated": "2026-12-13T18:33:36.792515+07:00"
+  },
+  {
+   "id": 48,
+   "factor_type": "ai_confirm",
+   "region": "MT",
+   "day_of_week": 6,
+   "times_used": 93,
+   "times_correct": 56,
+   "win_rate": 60.22,
+   "avg_score_when_win": 0.3788,
+   "last_updated": "2026-12-13T18:33:36.913076+07:00"
+  },
+  {
+   "id": 79,
+   "factor_type": "hot_cold",
+   "region": "MN",
+   "day_of_week": 2,
+   "times_used": 49,
+   "times_correct": 29,
+   "win_rate": 59.18,
+   "avg_score_when_win": 0.4964,
+   "last_updated": "2026-12-09T18:33:36.388768+07:00"
+  },
+  {
+   "id": 78,
+   "factor_type": "ai_confirm",
+   "region": "MN",
+   "day_of_week": 2,
+   "times_used": 87,
+   "times_correct": 51,
+   "win_rate": 58.62,
+   "avg_score_when_win": 0.3244,
+   "last_updated": "2026-12-09T18:33:36.358749+07:00"
+  },
+  {
+   "id": 89,
+   "factor_type": "ml_consensus",
+   "region": "MN",
+   "day_of_week": 3,
+   "times_used": 96,
+   "times_correct": 56,
+   "win_rate": 58.33,
+   "avg_score_when_win": 0.3123,
+   "last_updated": "2026-12-10T18:31:39.000669+07:00"
+  },
+  {
+   "id": 91,
+   "factor_type": "hot_cold",
+   "region": "MN",
+   "day_of_week": 3,
+   "times_used": 50,
+   "times_correct": 29,
+   "win_rate": 58.0,
+   "avg_score_when_win": 0.4413,
+   "last_updated": "2026-12-10T18:31:39.038771+07:00"
+  },
+  {
+   "id": 66,
+   "factor_type": "ml_consensus",
+   "region": "MN",
+   "day_of_week": 1,
+   "times_used": 96,
+   "times_correct": 55,
+   "win_rate": 57.29,
+   "avg_score_when_win": 0.2889,
+   "last_updated": "2026-12-08T18:31:33.897035+07:00"
+  },
+  {
+   "id": 77,
+   "factor_type": "ml_consensus",
+   "region": "MN",
+   "day_of_week": 2,
+   "times_used": 96,
+   "times_correct": 55,
+   "win_rate": 57.29,
+   "avg_score_when_win": 0.2972,
+   "last_updated": "2026-12-09T18:33:36.345206+07:00"
+  },
+  {
+   "id": 93,
+   "factor_type": "ml_consensus",
+   "region": "MT",
+   "day_of_week": 3,
+   "times_used": 98,
+   "times_correct": 56,
+   "win_rate": 57.14,
+   "avg_score_when_win": 0.3287,
+   "last_updated": "2026-12-10T18:31:39.092981+07:00"
+  },
+  {
+   "id": 50,
+   "factor_type": "cross_region",
+   "region": "MT",
+   "day_of_week": 6,
+   "times_used": 85,
+   "times_correct": 48,
+   "win_rate": 56.47,
+   "avg_score_when_win": 0.223,
+   "last_updated": "2026-12-06T18:30:32.090967+07:00"
+  },
+  {
+   "id": 80,
+   "factor_type": "cross_region",
+   "region": "MN",
+   "day_of_week": 2,
+   "times_used": 80,
+   "times_correct": 45,
+   "win_rate": 56.25,
+   "avg_score_when_win": 0.1933,
+   "last_updated": "2026-12-09T18:33:36.372733+07:00"
+  },
+  {
+   "id": 67,
+   "factor_type": "ai_confirm",
+   "region": "MN",
+   "day_of_week": 1,
+   "times_used": 84,
+   "times_correct": 47,
+   "win_rate": 55.95,
+   "avg_score_when_win": 0.3233,
+   "last_updated": "2026-12-08T18:31:33.911844+07:00"
+  },
+  {
+   "id": 44,
+   "factor_type": "ai_confirm",
+   "region": "MN",
+   "day_of_week": 6,
+   "times_used": 97,
+   "times_correct": 54,
+   "win_rate": 55.67,
+   "avg_score_when_win": 0.3521,
+   "last_updated": "2026-12-13T18:33:36.811463+07:00"
+  },
+  {
+   "id": 55,
+   "factor_type": "ml_consensus",
+   "region": "MN",
+   "day_of_week": 0,
+   "times_used": 99,
+   "times_correct": 55,
+   "win_rate": 55.56,
+   "avg_score_when_win": 0.4052,
+   "last_updated": "2026-12-14T18:31:34.252268+07:00"
+  },
+  {
+   "id": 60,
+   "factor_type": "hot_cold",
+   "region": "MT",
+   "day_of_week": 0,
+   "times_used": 45,
+   "times_correct": 25,
+   "win_rate": 55.56,
+   "avg_score_when_win": 0.64,
+   "last_updated": "2026-12-14T18:31:34.406517+07:00"
+  },
+  {
+   "id": 126,
+   "factor_type": "hot_cold",
+   "region": "MT",
+   "day_of_week": 3,
+   "times_used": 40,
+   "times_correct": 22,
+   "win_rate": 55.0,
+   "avg_score_when_win": 0.7635,
+   "last_updated": "2026-12-10T18:31:39.131603+07:00"
+  },
+  {
+   "id": 46,
+   "factor_type": "cross_region",
+   "region": "MN",
+   "day_of_week": 6,
+   "times_used": 91,
+   "times_correct": 50,
+   "win_rate": 54.95,
+   "avg_score_when_win": 0.228,
+   "last_updated": "2026-12-13T18:33:36.825872+07:00"
+  },
+  {
+   "id": 90,
+   "factor_type": "ai_confirm",
+   "region": "MN",
+   "day_of_week": 3,
+   "times_used": 93,
+   "times_correct": 51,
+   "win_rate": 54.84,
+   "avg_score_when_win": 0.3089,
+   "last_updated": "2026-12-10T18:31:39.012879+07:00"
+  },
+  {
+   "id": 45,
+   "factor_type": "hot_cold",
+   "region": "MN",
+   "day_of_week": 6,
+   "times_used": 53,
+   "times_correct": 29,
+   "win_rate": 54.72,
+   "avg_score_when_win": 0.5517,
+   "last_updated": "2026-12-13T18:33:36.839715+07:00"
+  },
+  {
+   "id": 116,
+   "factor_type": "ml_consensus",
+   "region": "MT",
+   "day_of_week": 5,
+   "times_used": 100,
+   "times_correct": 54,
+   "win_rate": 54.0,
+   "avg_score_when_win": 0.3364,
+   "last_updated": "2026-12-12T18:32:04.743620+07:00"
+  },
+  {
+   "id": 118,
+   "factor_type": "hot_cold",
+   "region": "MT",
+   "day_of_week": 5,
+   "times_used": 51,
+   "times_correct": 27,
+   "win_rate": 52.94,
+   "avg_score_when_win": 0.5925,
+   "last_updated": "2026-12-12T18:32:04.765740+07:00"
+  },
+  {
+   "id": 56,
+   "factor_type": "ai_confirm",
+   "region": "MN",
+   "day_of_week": 0,
+   "times_used": 93,
+   "times_correct": 49,
+   "win_rate": 52.69,
+   "avg_score_when_win": 0.4353,
+   "last_updated": "2026-12-14T18:31:34.270471+07:00"
+  },
+  {
+   "id": 100,
+   "factor_type": "ml_consensus",
+   "region": "MN",
+   "day_of_week": 4,
+   "times_used": 97,
+   "times_correct": 51,
+   "win_rate": 52.58,
+   "avg_score_when_win": 0.3587,
+   "last_updated": "2026-12-11T18:33:36.784644+07:00"
+  },
+  {
+   "id": 58,
+   "factor_type": "ml_consensus",
+   "region": "MT",
+   "day_of_week": 0,
+   "times_used": 100,
+   "times_correct": 52,
+   "win_rate": 52.0,
+   "avg_score_when_win": 0.3757,
+   "last_updated": "2026-12-14T18:31:34.354347+07:00"
+  },
+  {
+   "id": 59,
+   "factor_type": "ai_confirm",
+   "region": "MT",
+   "day_of_week": 0,
+   "times_used": 81,
+   "times_correct": 42,
+   "win_rate": 51.85,
+   "avg_score_when_win": 0.4565,
+   "last_updated": "2026-12-14T18:31:34.372515+07:00"
+  },
+  {
+   "id": 69,
+   "factor_type": "cross_region",
+   "region": "MN",
+   "day_of_week": 1,
+   "times_used": 79,
+   "times_correct": 40,
+   "win_rate": 50.63,
+   "avg_score_when_win": 0.1925,
+   "last_updated": "2026-11-17T18:32:18.950619+07:00"
+  },
+  {
+   "id": 92,
+   "factor_type": "cross_region",
+   "region": "MN",
+   "day_of_week": 3,
+   "times_used": 87,
+   "times_correct": 44,
+   "win_rate": 50.57,
+   "avg_score_when_win": 0.1683,
+   "last_updated": "2026-12-10T18:31:39.025480+07:00"
+  },
+  {
+   "id": 70,
+   "factor_type": "ml_consensus",
+   "region": "MT",
+   "day_of_week": 1,
+   "times_used": 98,
+   "times_correct": 49,
+   "win_rate": 50.0,
+   "avg_score_when_win": 0.385,
+   "last_updated": "2026-12-08T18:31:33.964114+07:00"
+  },
+  {
+   "id": 117,
+   "factor_type": "ai_confirm",
+   "region": "MT",
+   "day_of_week": 5,
+   "times_used": 90,
+   "times_correct": 45,
+   "win_rate": 50.0,
+   "avg_score_when_win": 0.3705,
+   "last_updated": "2026-12-12T18:32:04.754660+07:00"
+  },
+  {
+   "id": 83,
+   "factor_type": "hot_cold",
+   "region": "MT",
+   "day_of_week": 2,
+   "times_used": 45,
+   "times_correct": 22,
+   "win_rate": 48.89,
+   "avg_score_when_win": 0.5454,
+   "last_updated": "2026-12-09T18:33:36.473568+07:00"
+  },
+  {
+   "id": 94,
+   "factor_type": "ai_confirm",
+   "region": "MT",
+   "day_of_week": 3,
+   "times_used": 87,
+   "times_correct": 42,
+   "win_rate": 48.28,
+   "avg_score_when_win": 0.3983,
+   "last_updated": "2026-12-10T18:31:39.104843+07:00"
+  },
+  {
+   "id": 119,
+   "factor_type": "cross_region",
+   "region": "MT",
+   "day_of_week": 5,
+   "times_used": 79,
+   "times_correct": 38,
+   "win_rate": 48.1,
+   "avg_score_when_win": 0.2238,
+   "last_updated": "2026-12-05T18:33:36.998743+07:00"
+  },
+  {
+   "id": 68,
+   "factor_type": "hot_cold",
+   "region": "MN",
+   "day_of_week": 1,
+   "times_used": 50,
+   "times_correct": 24,
+   "win_rate": 48.0,
+   "avg_score_when_win": 0.4666,
+   "last_updated": "2026-12-08T18:31:33.922667+07:00"
+  },
+  {
+   "id": 71,
+   "factor_type": "ai_confirm",
+   "region": "MT",
+   "day_of_week": 1,
+   "times_used": 92,
+   "times_correct": 43,
+   "win_rate": 46.74,
+   "avg_score_when_win": 0.4188,
+   "last_updated": "2026-12-08T18:31:33.976254+07:00"
+  },
+  {
+   "id": 72,
+   "factor_type": "cross_region",
+   "region": "MT",
+   "day_of_week": 1,
+   "times_used": 86,
+   "times_correct": 40,
+   "win_rate": 46.51,
+   "avg_score_when_win": 0.2676,
+   "last_updated": "2026-12-08T18:31:33.993937+07:00"
+  },
+  {
+   "id": 95,
+   "factor_type": "cross_region",
+   "region": "MT",
+   "day_of_week": 3,
+   "times_used": 78,
+   "times_correct": 36,
+   "win_rate": 46.15,
+   "avg_score_when_win": 0.2499,
+   "last_updated": "2026-12-10T18:31:39.117056+07:00"
+  },
+  {
+   "id": 104,
+   "factor_type": "ml_consensus",
+   "region": "MT",
+   "day_of_week": 4,
+   "times_used": 99,
+   "times_correct": 45,
+   "win_rate": 45.45,
+   "avg_score_when_win": 0.2562,
+   "last_updated": "2026-12-11T18:33:36.872302+07:00"
+  },
+  {
+   "id": 125,
+   "factor_type": "hot_cold",
+   "region": "MT",
+   "day_of_week": 1,
+   "times_used": 44,
+   "times_correct": 20,
+   "win_rate": 45.45,
+   "avg_score_when_win": 0.6799,
+   "last_updated": "2026-12-08T18:31:34.008292+07:00"
+  },
+  {
+   "id": 101,
+   "factor_type": "ai_confirm",
+   "region": "MN",
+   "day_of_week": 4,
+   "times_used": 93,
+   "times_correct": 42,
+   "win_rate": 45.16,
+   "avg_score_when_win": 0.3322,
+   "last_updated": "2026-12-11T18:33:36.796347+07:00"
+  },
+  {
+   "id": 107,
+   "factor_type": "cross_region",
+   "region": "MT",
+   "day_of_week": 4,
+   "times_used": 82,
+   "times_correct": 37,
+   "win_rate": 45.12,
+   "avg_score_when_win": 0.2081,
+   "last_updated": "2026-12-11T18:33:36.900353+07:00"
+  },
+  {
+   "id": 81,
+   "factor_type": "ml_consensus",
+   "region": "MT",
+   "day_of_week": 2,
+   "times_used": 100,
+   "times_correct": 44,
+   "win_rate": 44.0,
+   "avg_score_when_win": 0.3649,
+   "last_updated": "2026-12-09T18:33:36.433944+07:00"
+  },
+  {
+   "id": 57,
+   "factor_type": "cross_region",
+   "region": "MN",
+   "day_of_week": 0,
+   "times_used": 86,
+   "times_correct": 37,
+   "win_rate": 43.02,
+   "avg_score_when_win": 0.2432,
+   "last_updated": "2026-12-14T18:31:34.283815+07:00"
+  },
+  {
+   "id": 103,
+   "factor_type": "cross_region",
+   "region": "MN",
+   "day_of_week": 4,
+   "times_used": 80,
+   "times_correct": 34,
+   "win_rate": 42.5,
+   "avg_score_when_win": 0.1736,
+   "last_updated": "2026-12-11T18:33:36.809962+07:00"
+  },
+  {
+   "id": 98,
+   "factor_type": "hot_cold",
+   "region": "MB",
+   "day_of_week": 3,
+   "times_used": 51,
+   "times_correct": 21,
+   "win_rate": 41.18,
+   "avg_score_when_win": 0.4952,
+   "last_updated": "2026-12-10T18:31:39.222183+07:00"
+  },
+  {
+   "id": 120,
+   "factor_type": "ml_consensus",
+   "region": "MB",
+   "day_of_week": 5,
+   "times_used": 99,
+   "times_correct": 40,
+   "win_rate": 40.4,
+   "avg_score_when_win": 0.2826,
+   "last_updated": "2026-12-12T18:32:04.810620+07:00"
+  },
+  {
+   "id": 102,
+   "factor_type": "hot_cold",
+   "region": "MN",
+   "day_of_week": 4,
+   "times_used": 52,
+   "times_correct": 21,
+   "win_rate": 40.38,
+   "avg_score_when_win": 0.4952,
+   "last_updated": "2026-12-11T18:33:36.823894+07:00"
+  },
+  {
+   "id": 82,
+   "factor_type": "ai_confirm",
+   "region": "MT",
+   "day_of_week": 2,
+   "times_used": 92,
+   "times_correct": 37,
+   "win_rate": 40.22,
+   "avg_score_when_win": 0.3777,
+   "last_updated": "2026-12-09T18:33:36.447012+07:00"
+  },
+  {
+   "id": 73,
+   "factor_type": "ml_consensus",
+   "region": "MB",
+   "day_of_week": 1,
+   "times_used": 97,
+   "times_correct": 39,
+   "win_rate": 40.21,
+   "avg_score_when_win": 0.3149,
+   "last_updated": "2026-12-08T18:31:34.058683+07:00"
+  },
+  {
+   "id": 96,
+   "factor_type": "ml_consensus",
+   "region": "MB",
+   "day_of_week": 3,
+   "times_used": 97,
+   "times_correct": 39,
+   "win_rate": 40.21,
+   "avg_score_when_win": 0.3409,
+   "last_updated": "2026-12-10T18:31:39.180584+07:00"
+  },
+  {
+   "id": 61,
+   "factor_type": "cross_region",
+   "region": "MT",
+   "day_of_week": 0,
+   "times_used": 71,
+   "times_correct": 28,
+   "win_rate": 39.44,
+   "avg_score_when_win": 0.2107,
+   "last_updated": "2026-12-14T18:31:34.391226+07:00"
+  },
+  {
+   "id": 97,
+   "factor_type": "ai_confirm",
+   "region": "MB",
+   "day_of_week": 3,
+   "times_used": 92,
+   "times_correct": 36,
+   "win_rate": 39.13,
+   "avg_score_when_win": 0.3612,
+   "last_updated": "2026-12-10T18:31:39.194894+07:00"
+  },
+  {
+   "id": 51,
+   "factor_type": "ml_consensus",
+   "region": "MB",
+   "day_of_week": 6,
+   "times_used": 100,
+   "times_correct": 39,
+   "win_rate": 39.0,
+   "avg_score_when_win": 0.3724,
+   "last_updated": "2026-12-13T18:33:37.009813+07:00"
+  },
+  {
+   "id": 105,
+   "factor_type": "ai_confirm",
+   "region": "MT",
+   "day_of_week": 4,
+   "times_used": 93,
+   "times_correct": 36,
+   "win_rate": 38.71,
+   "avg_score_when_win": 0.278,
+   "last_updated": "2026-12-11T18:33:36.886283+07:00"
+  },
+  {
+   "id": 53,
+   "factor_type": "hot_cold",
+   "region": "MB",
+   "day_of_week": 6,
+   "times_used": 58,
+   "times_correct": 22,
+   "win_rate": 37.93,
+   "avg_score_when_win": 0.4727,
+   "last_updated": "2026-12-13T18:33:37.045229+07:00"
+  },
+  {
+   "id": 74,
+   "factor_type": "ai_confirm",
+   "region": "MB",
+   "day_of_week": 1,
+   "times_used": 90,
+   "times_correct": 34,
+   "win_rate": 37.78,
+   "avg_score_when_win": 0.4011,
+   "last_updated": "2026-12-08T18:31:34.069347+07:00"
+  },
+  {
+   "id": 62,
+   "factor_type": "ml_consensus",
+   "region": "MB",
+   "day_of_week": 0,
+   "times_used": 98,
+   "times_correct": 37,
+   "win_rate": 37.76,
+   "avg_score_when_win": 0.349,
+   "last_updated": "2026-12-14T18:31:34.461627+07:00"
+  },
+  {
+   "id": 121,
+   "factor_type": "ai_confirm",
+   "region": "MB",
+   "day_of_week": 5,
+   "times_used": 94,
+   "times_correct": 35,
+   "win_rate": 37.23,
+   "avg_score_when_win": 0.3192,
+   "last_updated": "2026-12-12T18:32:04.827173+07:00"
+  },
+  {
+   "id": 52,
+   "factor_type": "ai_confirm",
+   "region": "MB",
+   "day_of_week": 6,
+   "times_used": 95,
+   "times_correct": 35,
+   "win_rate": 36.84,
+   "avg_score_when_win": 0.412,
+   "last_updated": "2026-12-13T18:33:37.030611+07:00"
+  },
+  {
+   "id": 75,
+   "factor_type": "hot_cold",
+   "region": "MB",
+   "day_of_week": 1,
+   "times_used": 57,
+   "times_correct": 21,
+   "win_rate": 36.84,
+   "avg_score_when_win": 0.5714,
+   "last_updated": "2026-12-08T18:31:34.081354+07:00"
+  },
+  {
+   "id": 84,
+   "factor_type": "cross_region",
+   "region": "MT",
+   "day_of_week": 2,
+   "times_used": 85,
+   "times_correct": 31,
+   "win_rate": 36.47,
+   "avg_score_when_win": 0.2322,
+   "last_updated": "2026-12-09T18:33:36.459978+07:00"
+  },
+  {
+   "id": 64,
+   "factor_type": "hot_cold",
+   "region": "MB",
+   "day_of_week": 0,
+   "times_used": 53,
+   "times_correct": 19,
+   "win_rate": 35.85,
+   "avg_score_when_win": 0.5474,
+   "last_updated": "2026-12-14T18:31:34.491604+07:00"
+  },
+  {
+   "id": 85,
+   "factor_type": "ml_consensus",
+   "region": "MB",
+   "day_of_week": 2,
+   "times_used": 98,
+   "times_correct": 35,
+   "win_rate": 35.71,
+   "avg_score_when_win": 0.2995,
+   "last_updated": "2026-12-09T18:33:36.535773+07:00"
+  },
+  {
+   "id": 123,
+   "factor_type": "cross_region",
+   "region": "MB",
+   "day_of_week": 5,
+   "times_used": 85,
+   "times_correct": 30,
+   "win_rate": 35.29,
+   "avg_score_when_win": 0.2233,
+   "last_updated": "2026-12-12T18:32:04.837723+07:00"
+  },
+  {
+   "id": 63,
+   "factor_type": "ai_confirm",
+   "region": "MB",
+   "day_of_week": 0,
+   "times_used": 92,
+   "times_correct": 31,
+   "win_rate": 33.7,
+   "avg_score_when_win": 0.3465,
+   "last_updated": "2026-12-14T18:31:34.476916+07:00"
+  },
+  {
+   "id": 108,
+   "factor_type": "ml_consensus",
+   "region": "MB",
+   "day_of_week": 4,
+   "times_used": 99,
+   "times_correct": 33,
+   "win_rate": 33.33,
+   "avg_score_when_win": 0.2266,
+   "last_updated": "2026-12-11T18:33:36.966232+07:00"
+  },
+  {
+   "id": 99,
+   "factor_type": "cross_region",
+   "region": "MB",
+   "day_of_week": 3,
+   "times_used": 86,
+   "times_correct": 28,
+   "win_rate": 32.56,
+   "avg_score_when_win": 0.1965,
+   "last_updated": "2026-12-10T18:31:39.209074+07:00"
+  },
+  {
+   "id": 76,
+   "factor_type": "cross_region",
+   "region": "MB",
+   "day_of_week": 1,
+   "times_used": 84,
+   "times_correct": 27,
+   "win_rate": 32.14,
+   "avg_score_when_win": 0.2221,
+   "last_updated": "2026-12-01T18:34:07.292073+07:00"
+  },
+  {
+   "id": 65,
+   "factor_type": "cross_region",
+   "region": "MB",
+   "day_of_week": 0,
+   "times_used": 83,
+   "times_correct": 26,
+   "win_rate": 31.33,
+   "avg_score_when_win": 0.2,
+   "last_updated": "2026-12-07T18:31:34.113255+07:00"
+  },
+  {
+   "id": 111,
+   "factor_type": "cross_region",
+   "region": "MB",
+   "day_of_week": 4,
+   "times_used": 84,
+   "times_correct": 26,
+   "win_rate": 30.95,
+   "avg_score_when_win": 0.1732,
+   "last_updated": "2026-12-11T18:33:36.989128+07:00"
+  },
+  {
+   "id": 109,
+   "factor_type": "ai_confirm",
+   "region": "MB",
+   "day_of_week": 4,
+   "times_used": 92,
+   "times_correct": 28,
+   "win_rate": 30.43,
+   "avg_score_when_win": 0.2465,
+   "last_updated": "2026-12-11T18:33:36.977573+07:00"
+  },
+  {
+   "id": 106,
+   "factor_type": "hot_cold",
+   "region": "MT",
+   "day_of_week": 4,
+   "times_used": 43,
+   "times_correct": 13,
+   "win_rate": 30.23,
+   "avg_score_when_win": 0.5538,
+   "last_updated": "2026-12-11T18:33:36.913257+07:00"
+  },
+  {
+   "id": 86,
+   "factor_type": "ai_confirm",
+   "region": "MB",
+   "day_of_week": 2,
+   "times_used": 96,
+   "times_correct": 29,
+   "win_rate": 30.21,
+   "avg_score_when_win": 0.3019,
+   "last_updated": "2026-12-09T18:33:36.554903+07:00"
+  },
+  {
+   "id": 110,
+   "factor_type": "hot_cold",
+   "region": "MB",
+   "day_of_week": 4,
+   "times_used": 47,
+   "times_correct": 14,
+   "win_rate": 29.79,
+   "avg_score_when_win": 0.4572,
+   "last_updated": "2026-12-11T18:33:37.000505+07:00"
+  },
+  {
+   "id": 54,
+   "factor_type": "cross_region",
+   "region": "MB",
+   "day_of_week": 6,
+   "times_used": 87,
+   "times_correct": 25,
+   "win_rate": 28.74,
+   "avg_score_when_win": 0.2201,
+   "last_updated": "2026-12-06T18:30:32.167348+07:00"
+  },
+  {
+   "id": 87,
+   "factor_type": "hot_cold",
+   "region": "MB",
+   "day_of_week": 2,
+   "times_used": 49,
+   "times_correct": 14,
+   "win_rate": 28.57,
+   "avg_score_when_win": 0.4572,
+   "last_updated": "2026-12-09T18:33:36.572157+07:00"
+  },
+  {
+   "id": 88,
+   "factor_type": "cross_region",
+   "region": "MB",
+   "day_of_week": 2,
+   "times_used": 89,
+   "times_correct": 25,
+   "win_rate": 28.09,
+   "avg_score_when_win": 0.1799,
+   "last_updated": "2026-12-09T18:33:36.588553+07:00"
+  },
+  {
+   "id": 122,
+   "factor_type": "hot_cold",
+   "region": "MB",
+   "day_of_week": 5,
+   "times_used": 48,
+   "times_correct": 11,
+   "win_rate": 22.92,
+   "avg_score_when_win": 0.7273,
+   "last_updated": "2026-12-12T18:32:04.849359+07:00"
+  },
+  {
+   "id": 127,
+   "factor_type": "hot_streak",
+   "region": "MB",
+   "day_of_week": 6,
+   "times_used": 1,
+   "times_correct": 0,
+   "win_rate": 0.0,
+   "avg_score_when_win": 0.0,
+   "last_updated": "2026-02-20T01:48:42.975576+07:00"
+  },
+  {
+   "id": 129,
+   "factor_type": "manual_rule",
+   "region": "MN",
+   "day_of_week": 6,
+   "times_used": 1,
+   "times_correct": 0,
+   "win_rate": 0.0,
+   "avg_score_when_win": 0.0,
+   "last_updated": "2026-02-20T01:48:42.984327+07:00"
+  },
+  {
+   "id": 131,
+   "factor_type": "hot_streak",
+   "region": "MN",
+   "day_of_week": 0,
+   "times_used": 1,
+   "times_correct": 0,
+   "win_rate": 0.0,
+   "avg_score_when_win": 0.0,
+   "last_updated": "2026-02-20T01:48:42.997309+07:00"
+  }
+ ],
+ "ly_giai": {
+  "MN": {
+   "co_dong": true,
+   "created_at": "2026-12-14T05:15:39.491683+07:00",
+   "reasoning": {
+    "source_weights": {
+     "prompt": 0.37,
+     "ai_learned": 0.4,
+     "manual_rules": 0.23
+    },
+    "trang_thai_luat": {
+     "trang_thai": "TAT",
+     "mined_rules_mode": "off",
+     "pham_vi": "all",
+     "can_cu": "QD-091 14b · QD-095"
+    }
+   }
+  },
+  "MT": {
+   "co_dong": true,
+   "created_at": "2026-12-14T16:42:59.345808+07:00",
+   "reasoning": {
+    "source_weights": {
+     "prompt": 0.36,
+     "ai_learned": 0.4,
+     "manual_rules": 0.24
+    },
+    "trang_thai_luat": {
+     "trang_thai": "TAT",
+     "mined_rules_mode": "off",
+     "pham_vi": "all",
+     "can_cu": "QD-091 14b · QD-095"
+    }
+   }
+  },
+  "MB": {
+   "co_dong": true,
+   "created_at": "2026-12-14T17:31:29.118039+07:00",
+   "reasoning": {
+    "source_weights": {
+     "prompt": 0.36,
+     "ai_learned": 0.2,
+     "manual_rules": 0.44
+    },
+    "trang_thai_luat": {
+     "trang_thai": "TAT",
+     "mined_rules_mode": "off",
+     "pham_vi": "all",
+     "can_cu": "QD-091 14b · QD-095"
+    }
+   }
+  }
+ },
+ "cai_dat": {
+  "ai_predict_mn_time": [
+   "05:15",
+   "2026-07-31T14:51:04.431876+07:00",
+   "system"
+  ],
+  "free_predict_time": [
+   "05:00",
+   "2026-07-31T14:51:04.403790+07:00",
+   "system"
+  ],
+  "retrain_time": [
+   "02:00",
+   "2026-04-05T11:51:30.668381+07:00",
+   "system"
+  ],
+  "retrain_day": [
+   "sun",
+   "2026-04-05T11:51:30.670894+07:00",
+   "system"
+  ]
+ },
+ "pham_vi_ngay": {
+  "cot": "last_updated",
+  "min": "2026-02-20T01:48:42.975576+07:00",
+  "max": "2026-12-14T18:31:34.491604+07:00"
+ }
+}
