@@ -1,0 +1,24 @@
+FU-534 — đo lúc 2026-12-14 16:55 · CHỈ ĐỌC máy chủ · cột ['id', 'run_at', 'n_fail', 'detail_json']
+
+  2026-12-14T08:10:01 · n_fail 0 · có «(ghi …)» False · còn «15:43 thứ Hai» False
+      phép: {"check": "10.weekly_lock_tuan_truoc", "ok": true, "detail": "tuần 2026-12-07 regions=3 · tuần này 2026-12-14 regions=0 (chưa ghi — khoá ghi ở lần đầu bảng vốn /choi được tính trong tuần)"}
+  2026-12-07T08:10:01 · n_fail 0 · có «(ghi …)» False · còn «15:43 thứ Hai» True
+      phép: {"check": "10.weekly_lock_tuan_truoc", "ok": true, "detail": "tuần 2026-11-30 regions=3 · tuần này 2026-12-07 regions=3 (tạo 15:43 thứ Hai)"}
+  2026-11-30T08:10:01 · n_fail 0 · có «(ghi …)» False · còn «15:43 thứ Hai» True
+      phép: {"check": "10.weekly_lock_tuan_truoc", "ok": true, "detail": "tuần 2026-11-23 regions=3 · tuần này 2026-11-30 regions=0 (tạo 15:43 thứ Hai)"}
+  2026-11-23T08:10:01 · n_fail 4 · có «(ghi …)» False · còn «15:43 thứ Hai» False
+      phép: {"check": "10.weekly_lock_current", "ok": false, "detail": "week=2026-11-23 regions=0"}
+  2026-11-16T08:10:01 · n_fail 4 · có «(ghi …)» False · còn «15:43 thứ Hai» False
+      phép: {"check": "10.weekly_lock_current", "ok": false, "detail": "week=2026-11-16 regions=0"}
+  2026-11-09T08:10:01 · n_fail 4 · có «(ghi …)» False · còn «15:43 thứ Hai» False
+      phép: {"check": "10.weekly_lock_current", "ok": false, "detail": "week=2026-11-09 regions=0"}
+
+  money_board_lock tuần 07/12 và 14/12 (locked_at):
+    2026-12-07 MB 2026-12-07T00:07:09+07:00
+    2026-12-07 MN 2026-12-07T00:07:09+07:00
+    2026-12-07 MT 2026-12-07T00:07:09+07:00
+    2026-12-14 MB 2026-12-14T15:37:01+07:00
+    2026-12-14 MN 2026-12-14T15:37:01+07:00
+    2026-12-14 MT 2026-12-14T15:37:01+07:00
+  khoá tuần 14/12: 3 dòng · trước 08:10:01: 0 ⇒ nhánh phải in «(chưa ghi …)» · in đúng nhánh True
+FU534_PHEP10=DAT · lượt mới nhất n_fail 0

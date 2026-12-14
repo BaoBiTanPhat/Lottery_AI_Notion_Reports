@@ -1,0 +1,192 @@
+TỈ LỆ MODEL · COMBO-SUPER MT — đo lúc 2026-12-14 16:53 · CHỈ ĐỌC máy chủ · tỉ lệ 2026-08-01 → 2026-12-13 · mốc chốt {'MN': '15:45', 'MT': '16:58', 'MB': '17:58'}
+
+(A) TỈ LỆ TỪNG MODEL — bạch thủ (số đầu) và lô 2 số, so NỀN của chính miền-ngày
+  ── MN · gpt-oss có dòng hợp lệ đầu tiên 2026-08-02 · 134 ngày có KQ từ đó · 118 ngày cả 3 AI đều có dòng (nửa đầu < 2026-10-01 ≤ nửa sau)
+    claude-opus-4-6   BT  59/118 =  50.0% (nền 43.2% · trên nền  +6.8 điểm · z +1.50 · KTC95 41–59%) · lô2  65.3% (nền 67.8% · z -0.59)
+      ổn định: nửa đầu +12.7 · nửa sau  +0.9 điểm · 17 tuần: lệch chuẩn 21.3 điểm, 9/17 tuần trên nền · BT 30 ngày trượt 22% (12-13) → 71% (08-18), biên độ 48 điểm, hiện 22% (nền 43%) · có mặt 120/134 ngày (30 ngày cuối thiếu 12)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 24–52 điểm (quan sát 48 ở phân vị 91%) · lệch chuẩn tuần 90% trong 13.4–23.5 (quan sát 21.3 ở phân vị 82%)
+    gemini-2.5-flash  BT  36/118 =  30.5% (nền 43.2% · trên nền -12.7 điểm · z -2.79 · KTC95 23–39%) · lô2  58.5% (nền 67.8% · z -2.17)
+      ổn định: nửa đầu -17.8 · nửa sau  -7.6 điểm · 17 tuần: lệch chuẩn 19.6 điểm, 3/17 tuần trên nền · BT 30 ngày trượt 6% (12-02) → 48% (11-01), biên độ 42 điểm, hiện 33% (nền 43%) · có mặt 134/134 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 24–52 điểm (quan sát 42 ở phân vị 75%) · lệch chuẩn tuần 90% trong 13.4–23.5 (quan sát 19.6 ở phân vị 66%)
+    gpt-oss-120b      BT  47/118 =  39.8% (nền 43.2% · trên nền  -3.4 điểm · z -0.74 · KTC95 31–49%) · lô2  66.9% (nền 67.8% · z -0.20)
+      ổn định: nửa đầu  -7.6 · nửa sau  +0.9 điểm · 17 tuần: lệch chuẩn 21.4 điểm, 5/17 tuần trên nền · BT 30 ngày trượt 21% (09-13) → 60% (11-10), biên độ 39 điểm, hiện 33% (nền 43%) · có mặt 131/134 ngày (30 ngày cuối thiếu 1)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 24–52 điểm (quan sát 39 ở phân vị 65%) · lệch chuẩn tuần 90% trong 13.4–23.5 (quan sát 21.4 ở phân vị 83%)
+    meta-learning     BT  56/134 =  41.8% (nền 43.2% · trên nền  -1.5 điểm · z -0.34 · KTC95 34–50%) · lô2  70.9% (nền 67.9% · z +0.75)
+      ổn định: nửa đầu  -8.2 · nửa sau  +4.0 điểm · 19 tuần: lệch chuẩn 19.9 điểm, 7/19 tuần trên nền · BT 30 ngày trượt 23% (09-30) → 65% (08-18), biên độ 41 điểm, hiện 50% (nền 43%) · có mặt 134/134 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–47 điểm (quan sát 41 ở phân vị 86%) · lệch chuẩn tuần 90% trong 13.3–22.7 (quan sát 19.9 ở phân vị 75%)
+    lstm              BT  59/134 =  44.0% (nền 43.2% · trên nền  +0.8 điểm · z +0.18 · KTC95 36–52%) · lô2  71.6% (nền 67.9% · z +0.94)
+      ổn định: nửa đầu  -1.5 · nửa sau  +2.6 điểm · 19 tuần: lệch chuẩn 21.7 điểm, 8/19 tuần trên nền · BT 30 ngày trượt 20% (09-13) → 60% (08-16), biên độ 40 điểm, hiện 50% (nền 43%) · có mặt 134/134 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–47 điểm (quan sát 40 ở phân vị 86%) · lệch chuẩn tuần 90% trong 13.3–22.7 (quan sát 21.7 ở phân vị 91%)
+    xgboost           BT  56/134 =  41.8% (nền 43.2% · trên nền  -1.5 điểm · z -0.34 · KTC95 34–50%) · lô2  72.4% (nền 67.9% · z +1.13)
+      ổn định: nửa đầu  +3.5 · nửa sau  -5.5 điểm · 19 tuần: lệch chuẩn 19.4 điểm, 7/19 tuần trên nền · BT 30 ngày trượt 30% (11-23) → 57% (09-10), biên độ 27 điểm, hiện 30% (nền 43%) · có mặt 134/134 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–47 điểm (quan sát 27 ở phân vị 27%) · lệch chuẩn tuần 90% trong 13.3–22.7 (quan sát 19.4 ở phân vị 68%)
+    random-forest     BT  61/134 =  45.5% (nền 43.2% · trên nền  +2.3 điểm · z +0.53 · KTC95 37–54%) · lô2  75.4% (nền 67.9% · z +1.87)
+      ổn định: nửa đầu  +6.8 · nửa sau  -1.4 điểm · 19 tuần: lệch chuẩn 22.5 điểm, 8/19 tuần trên nền · BT 30 ngày trượt 37% (09-05) → 67% (10-05), biên độ 30 điểm, hiện 37% (nền 43%) · có mặt 134/134 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–47 điểm (quan sát 30 ở phân vị 48%) · lệch chuẩn tuần 90% trong 13.3–22.7 (quan sát 22.5 ở phân vị 94%)
+    smart-ml          BT  61/134 =  45.5% (nền 43.2% · trên nền  +2.3 điểm · z +0.53 · KTC95 37–54%) · lô2  73.1% (nền 67.9% · z +1.31)
+      ổn định: nửa đầu  -3.2 · nửa sau  +6.7 điểm · 19 tuần: lệch chuẩn 17.1 điểm, 9/19 tuần trên nền · BT 30 ngày trượt 30% (09-04) → 60% (11-01), biên độ 30 điểm, hiện 50% (nền 43%) · có mặt 134/134 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–47 điểm (quan sát 30 ở phân vị 46%) · lệch chuẩn tuần 90% trong 13.3–22.7 (quan sát 17.1 ở phân vị 37%)
+    smart-ensemble    BT  60/134 =  44.8% (nền 43.2% · trên nền  +1.5 điểm · z +0.36 · KTC95 37–53%) · lô2  68.7% (nền 67.9% · z +0.20)
+      ổn định: nửa đầu  +0.2 · nửa sau  +2.6 điểm · 19 tuần: lệch chuẩn 13.3 điểm, 8/19 tuần trên nền · BT 30 ngày trượt 37% (10-08) → 57% (12-09), biên độ 20 điểm, hiện 50% (nền 43%) · có mặt 134/134 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–47 điểm (quan sát 20 ở phân vị 6%) · lệch chuẩn tuần 90% trong 13.3–22.7 (quan sát 13.3 ở phân vị 5%)
+    combo-super       BT  63/134 =  47.0% (nền 43.2% · trên nền  +3.8 điểm · z +0.88 · KTC95 39–55%) · lô2  67.2% (nền 67.9% · z -0.17)
+      ổn định: nửa đầu  -3.2 · nửa sau  +9.4 điểm · 19 tuần: lệch chuẩn 18.6 điểm, 11/19 tuần trên nền · BT 30 ngày trượt 23% (09-05) → 63% (10-09), biên độ 40 điểm, hiện 60% (nền 43%) · có mặt 134/134 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–47 điểm (quan sát 40 ở phân vị 86%) · lệch chuẩn tuần 90% trong 13.3–22.7 (quan sát 18.6 ở phân vị 58%)
+    so cặp bạch thủ gpt-oss vs claude-opus-4-6: gpt trúng/kia trượt 25 · kia trúng/gpt trượt 37 · p hai phía 0.16
+    so cặp bạch thủ gpt-oss vs gemini-2.5-flash: gpt trúng/kia trượt 25 · kia trúng/gpt trượt 14 · p hai phía 0.11
+  ── MT · gpt-oss có dòng hợp lệ đầu tiên 2026-08-01 · 135 ngày có KQ từ đó · 114 ngày cả 3 AI đều có dòng (nửa đầu < 2026-09-30 ≤ nửa sau)
+    claude-opus-4-6   BT  37/114 =  32.5% (nền 35.5% · trên nền  -3.1 điểm · z -0.69 · KTC95 25–42%) · lô2  57.0% (nền 58.3% · z -0.27)
+      ổn định: nửa đầu  +3.2 · nửa sau  -9.3 điểm · 17 tuần: lệch chuẩn 20.3 điểm, 6/17 tuần trên nền · BT 30 ngày trượt 7% (11-29) → 48% (10-10), biên độ 42 điểm, hiện 38% (nền 36%) · có mặt 120/135 ngày (30 ngày cuối thiếu 11)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 22–50 điểm (quan sát 42 ở phân vị 80%) · lệch chuẩn tuần 90% trong 13.1–23.3 (quan sát 20.3 ở phân vị 77%)
+    gemini-2.5-flash  BT  45/114 =  39.5% (nền 35.5% · trên nền  +4.0 điểm · z +0.89 · KTC95 31–49%) · lô2  57.9% (nền 58.3% · z -0.08)
+      ổn định: nửa đầu  +6.7 · nửa sau  +1.2 điểm · 17 tuần: lệch chuẩn 20.6 điểm, 10/17 tuần trên nền · BT 30 ngày trượt 20% (11-26) → 67% (08-16), biên độ 47 điểm, hiện 38% (nền 36%) · có mặt 133/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 22–50 điểm (quan sát 47 ở phân vị 91%) · lệch chuẩn tuần 90% trong 13.1–23.3 (quan sát 20.6 ở phân vị 79%)
+    gpt-oss-120b      BT  43/114 =  37.7% (nền 35.5% · trên nền  +2.2 điểm · z +0.50 · KTC95 29–47%) · lô2  59.6% (nền 58.3% · z +0.30)
+      ổn định: nửa đầu  +3.2 · nửa sau  +1.2 điểm · 17 tuần: lệch chuẩn 16.0 điểm, 8/17 tuần trên nền · BT 30 ngày trượt 27% (11-03) → 48% (10-16), biên độ 22 điểm, hiện 31% (nền 36%) · có mặt 129/135 ngày (30 ngày cuối thiếu 3)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 22–50 điểm (quan sát 22 ở phân vị 4%) · lệch chuẩn tuần 90% trong 13.1–23.3 (quan sát 16.0 ở phân vị 26%)
+    meta-learning     BT  40/135 =  29.6% (nền 35.4% · trên nền  -5.8 điểm · z -1.41 · KTC95 23–38%) · lô2  52.6% (nền 58.1% · z -1.32)
+      ổn định: nửa đầu  -0.4 · nửa sau -10.1 điểm · 19 tuần: lệch chuẩn 16.6 điểm, 6/19 tuần trên nền · BT 30 ngày trượt 13% (10-15) → 47% (09-15), biên độ 33 điểm, hiện 30% (nền 36%) · có mặt 135/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–45 điểm (quan sát 33 ở phân vị 66%) · lệch chuẩn tuần 90% trong 12.6–21.9 (quan sát 16.6 ở phân vị 43%)
+    lstm              BT  58/135 =  43.0% (nền 35.4% · trên nền  +7.6 điểm · z +1.85 · KTC95 35–51%) · lô2  60.7% (nền 58.1% · z +0.62)
+      ổn định: nửa đầu  +6.3 · nửa sau  +8.6 điểm · 19 tuần: lệch chuẩn 19.4 điểm, 12/19 tuần trên nền · BT 30 ngày trượt 13% (08-15) → 60% (09-17), biên độ 47 điểm, hiện 37% (nền 36%) · có mặt 135/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–45 điểm (quan sát 47 ở phân vị 97%) · lệch chuẩn tuần 90% trong 12.6–21.9 (quan sát 19.4 ở phân vị 79%)
+    xgboost           BT  45/135 =  33.3% (nền 35.4% · trên nền  -2.1 điểm · z -0.50 · KTC95 26–42%) · lô2  62.2% (nền 58.1% · z +0.98)
+      ổn định: nửa đầu  -3.7 · nửa sau  -0.8 điểm · 19 tuần: lệch chuẩn 14.1 điểm, 9/19 tuần trên nền · BT 30 ngày trượt 17% (10-07) → 43% (12-07), biên độ 27 điểm, hiện 43% (nền 36%) · có mặt 135/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–45 điểm (quan sát 27 ở phân vị 36%) · lệch chuẩn tuần 90% trong 12.6–21.9 (quan sát 14.1 ở phân vị 12%)
+    random-forest     BT  50/135 =  37.0% (nền 35.4% · trên nền  +1.6 điểm · z +0.40 · KTC95 29–45%) · lô2  58.5% (nền 58.1% · z +0.10)
+      ổn định: nửa đầu  -2.0 · nửa sau  +4.6 điểm · 19 tuần: lệch chuẩn 13.3 điểm, 10/19 tuần trên nền · BT 30 ngày trượt 23% (09-18) → 53% (12-08), biên độ 30 điểm, hiện 50% (nền 36%) · có mặt 135/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–45 điểm (quan sát 30 ở phân vị 54%) · lệch chuẩn tuần 90% trong 12.6–21.9 (quan sát 13.3 ở phân vị 8%)
+    smart-ml          BT  50/135 =  37.0% (nền 35.4% · trên nền  +1.6 điểm · z +0.40 · KTC95 29–45%) · lô2  61.5% (nền 58.1% · z +0.80)
+      ổn định: nửa đầu  -3.7 · nửa sau  +5.9 điểm · 19 tuần: lệch chuẩn 20.4 điểm, 10/19 tuần trên nền · BT 30 ngày trượt 20% (10-06) → 47% (08-19), biên độ 27 điểm, hiện 47% (nền 36%) · có mặt 135/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–45 điểm (quan sát 27 ở phân vị 37%) · lệch chuẩn tuần 90% trong 12.6–21.9 (quan sát 20.4 ở phân vị 87%)
+    smart-ensemble    BT  50/135 =  37.0% (nền 35.4% · trên nền  +1.6 điểm · z +0.40 · KTC95 29–45%) · lô2  67.4% (nền 58.1% · z +2.21)
+      ổn định: nửa đầu  -2.0 · nửa sau  +4.6 điểm · 19 tuần: lệch chuẩn 23.3 điểm, 12/19 tuần trên nền · BT 30 ngày trượt 13% (08-15) → 57% (10-26), biên độ 43 điểm, hiện 30% (nền 36%) · có mặt 135/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–45 điểm (quan sát 43 ở phân vị 93%) · lệch chuẩn tuần 90% trong 12.6–21.9 (quan sát 23.3 ở phân vị 98%)
+    combo-super       BT  51/133 =  38.3% (nền 35.5% · trên nền  +2.9 điểm · z +0.70 · KTC95 31–47%) · lô2  61.7% (nền 58.2% · z +0.81)
+      ổn định: nửa đầu  +0.7 · nửa sau  +4.6 điểm · 19 tuần: lệch chuẩn 22.2 điểm, 8/19 tuần trên nền · BT 30 ngày trượt 27% (10-13) → 56% (08-16), biên độ 30 điểm, hiện 37% (nền 36%) · có mặt 133/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–45 điểm (quan sát 30 ở phân vị 42%) · lệch chuẩn tuần 90% trong 12.8–21.9 (quan sát 22.2 ở phân vị 96%)
+    so cặp bạch thủ gpt-oss vs claude-opus-4-6: gpt trúng/kia trượt 26 · kia trúng/gpt trượt 20 · p hai phía 0.46
+    so cặp bạch thủ gpt-oss vs gemini-2.5-flash: gpt trúng/kia trượt 22 · kia trúng/gpt trượt 24 · p hai phía 0.88
+  ── MB · gpt-oss có dòng hợp lệ đầu tiên 2026-08-01 · 135 ngày có KQ từ đó · 119 ngày cả 3 AI đều có dòng (nửa đầu < 2026-09-29 ≤ nửa sau)
+    claude-opus-4-6   BT  36/119 =  30.3% (nền 23.8% · trên nền  +6.5 điểm · z +1.66 · KTC95 23–39%) · lô2  44.5% (nền 42.0% · z +0.55)
+      ổn định: nửa đầu  -3.4 · nửa sau +16.2 điểm · 17 tuần: lệch chuẩn 19.7 điểm, 11/17 tuần trên nền · BT 30 ngày trượt 0% (08-15) → 52% (10-16), biên độ 52 điểm, hiện 33% (nền 24%) · có mặt 121/135 ngày (30 ngày cuối thiếu 11)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–46 điểm (quan sát 52 ở phân vị 99%) · lệch chuẩn tuần 90% trong 11.8–20.4 (quan sát 19.7 ở phân vị 92%)
+    gemini-2.5-flash  BT  26/119 =  21.8% (nền 23.8% · trên nền  -1.9 điểm · z -0.49 · KTC95 15–30%) · lô2  42.0% (nền 42.0% · z -0.01)
+      ổn định: nửa đầu  +1.7 · nửa sau  -5.4 điểm · 17 tuần: lệch chuẩn 16.1 điểm, 8/17 tuần trên nền · BT 30 ngày trượt 9% (08-23) → 40% (09-21), biên độ 31 điểm, hiện 22% (nền 24%) · có mặt 135/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–46 điểm (quan sát 31 ở phân vị 56%) · lệch chuẩn tuần 90% trong 11.8–20.4 (quan sát 16.1 ở phân vị 58%)
+    gpt-oss-120b      BT  29/119 =  24.4% (nền 23.8% · trên nền  +0.6 điểm · z +0.15 · KTC95 18–33%) · lô2  43.7% (nền 42.0% · z +0.37)
+      ổn định: nửa đầu  -3.4 · nửa sau  +4.6 điểm · 17 tuần: lệch chuẩn 17.5 điểm, 9/17 tuần trên nền · BT 30 ngày trượt 10% (08-20) → 39% (12-13), biên độ 29 điểm, hiện 39% (nền 24%) · có mặt 132/135 ngày (30 ngày cuối thiếu 2)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 20–46 điểm (quan sát 29 ở phân vị 41%) · lệch chuẩn tuần 90% trong 11.8–20.4 (quan sát 17.5 ở phân vị 74%)
+    meta-learning     BT  33/135 =  24.4% (nền 23.8% · trên nền  +0.7 điểm · z +0.19 · KTC95 18–32%) · lô2  43.0% (nền 42.0% · z +0.22)
+      ổn định: nửa đầu  +3.4 · nửa sau  -1.4 điểm · 19 tuần: lệch chuẩn 16.7 điểm, 10/19 tuần trên nền · BT 30 ngày trượt 17% (11-21) → 33% (08-30), biên độ 17 điểm, hiện 17% (nền 24%) · có mặt 135/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 17–40 điểm (quan sát 17 ở phân vị 7%) · lệch chuẩn tuần 90% trong 11.4–19.8 (quan sát 16.7 ở phân vị 70%)
+    lstm              BT  33/135 =  24.4% (nền 23.8% · trên nền  +0.7 điểm · z +0.19 · KTC95 18–32%) · lô2  42.2% (nền 42.0% · z +0.04)
+      ổn định: nửa đầu  -3.4 · nửa sau  +3.9 điểm · 19 tuần: lệch chuẩn 13.8 điểm, 9/19 tuần trên nền · BT 30 ngày trượt 10% (09-26) → 37% (10-26), biên độ 27 điểm, hiện 23% (nền 24%) · có mặt 135/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 17–40 điểm (quan sát 27 ở phân vị 50%) · lệch chuẩn tuần 90% trong 11.4–19.8 (quan sát 13.8 ở phân vị 26%)
+    xgboost           BT  24/135 =  17.8% (nền 23.8% · trên nền  -6.0 điểm · z -1.63 · KTC95 12–25%) · lô2  41.5% (nền 42.0% · z -0.13)
+      ổn định: nửa đầu  -5.1 · nửa sau  -6.7 điểm · 19 tuần: lệch chuẩn 13.0 điểm, 9/19 tuần trên nền · BT 30 ngày trượt 3% (11-23) → 30% (10-06), biên độ 27 điểm, hiện 20% (nền 24%) · có mặt 135/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 17–40 điểm (quan sát 27 ở phân vị 56%) · lệch chuẩn tuần 90% trong 11.4–19.8 (quan sát 13.0 ở phân vị 16%)
+    random-forest     BT  34/135 =  25.2% (nền 23.8% · trên nền  +1.4 điểm · z +0.39 · KTC95 19–33%) · lô2  43.7% (nền 42.0% · z +0.39)
+      ổn định: nửa đầu  -0.0 · nửa sau  +2.6 điểm · 19 tuần: lệch chuẩn 18.3 điểm, 12/19 tuần trên nền · BT 30 ngày trượt 3% (11-29) → 47% (10-29), biên độ 43 điểm, hiện 17% (nền 24%) · có mặt 135/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 17–40 điểm (quan sát 43 ở phân vị 98%) · lệch chuẩn tuần 90% trong 11.4–19.8 (quan sát 18.3 ở phân vị 87%)
+    smart-ml          BT  37/135 =  27.4% (nền 23.8% · trên nền  +3.6 điểm · z +0.99 · KTC95 21–35%) · lô2  48.1% (nền 42.0% · z +1.44)
+      ổn định: nửa đầu  +3.4 · nửa sau  +3.9 điểm · 19 tuần: lệch chuẩn 16.0 điểm, 12/19 tuần trên nền · BT 30 ngày trượt 10% (11-28) → 47% (10-10), biên độ 37 điểm, hiện 20% (nền 24%) · có mặt 135/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 17–40 điểm (quan sát 37 ở phân vị 92%) · lệch chuẩn tuần 90% trong 11.4–19.8 (quan sát 16.0 ở phân vị 60%)
+    smart-ensemble    BT  32/135 =  23.7% (nền 23.8% · trên nền  -0.1 điểm · z -0.02 · KTC95 17–32%) · lô2  43.0% (nền 42.0% · z +0.22)
+      ổn định: nửa đầu  -3.4 · nửa sau  +2.6 điểm · 19 tuần: lệch chuẩn 13.2 điểm, 9/19 tuần trên nền · BT 30 ngày trượt 12% (08-16) → 37% (10-17), biên độ 24 điểm, hiện 23% (nền 24%) · có mặt 135/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 17–40 điểm (quan sát 24 ở phân vị 39%) · lệch chuẩn tuần 90% trong 11.4–19.8 (quan sát 13.2 ở phân vị 18%)
+    combo-super       BT  34/135 =  25.2% (nền 23.8% · trên nền  +1.4 điểm · z +0.39 · KTC95 19–33%) · lô2  45.2% (nền 42.0% · z +0.74)
+      ổn định: nửa đầu  +1.7 · nửa sau  +1.2 điểm · 19 tuần: lệch chuẩn 13.6 điểm, 11/19 tuần trên nền · BT 30 ngày trượt 13% (11-04) → 40% (08-20), biên độ 27 điểm, hiện 30% (nền 24%) · có mặt 135/135 ngày (30 ngày cuối thiếu 0)
+      chọn bừa (2000 lượt, hạt 20261214): biên độ 30 ngày 90% trong 17–40 điểm (quan sát 27 ở phân vị 50%) · lệch chuẩn tuần 90% trong 11.4–19.8 (quan sát 13.6 ở phân vị 25%)
+    so cặp bạch thủ gpt-oss vs claude-opus-4-6: gpt trúng/kia trượt 18 · kia trúng/gpt trượt 25 · p hai phía 0.36
+    so cặp bạch thủ gpt-oss vs gemini-2.5-flash: gpt trúng/kia trượt 16 · kia trúng/gpt trượt 13 · p hai phía 0.71
+  ── gộp 3 miền (3 AI, ngày chung của từng miền):
+    claude-opus-4-6   BT 132/351 = 37.6% (nền 34.1% · trên nền +3.5 điểm · z +1.41) · lô2 55.6% (nền 56.0% · z -0.16)
+    gemini-2.5-flash  BT 107/351 = 30.5% (nền 34.1% · trên nền -3.6 điểm · z -1.46) · lô2 52.7% (nền 56.0% · z -1.27)
+    gpt-oss-120b      BT 119/351 = 33.9% (nền 34.1% · trên nền -0.2 điểm · z -0.08) · lô2 56.7% (nền 56.0% · z +0.28)
+  ⇒ 60 phép (model × miền × bạch thủ/lô2); |z| > 2: 3 — chọn bừa kỳ vọng ~2.7 phép vượt |z|>2 do may.
+  ⇒ ổn định: 60 phép (biên độ 30 ngày + lệch chuẩn tuần, 30 model-miền); rơi vào 10% hai đuôi của chọn bừa: 6 — chọn bừa kỳ vọng ~6.
+
+  Thứ FINAL đang dùng để chấm phiếu (model_bt — tỉ lệ bạch thủ 30 ngày lưu trong final_bundles mới nhất):
+    MN 2026-12-14: meta-learning 50% · lstm 50% · gemini-2.5-flash 43% · random-forest 37% · xgboost 30% · gpt-oss-120b 27% · claude-opus-4-6 22%
+    MT 2026-12-14: random-forest 50% · claude-opus-4-6 47% · xgboost 43% · gpt-oss-120b 43% · lstm 37% · gemini-2.5-flash 33% · meta-learning 30%
+    MB 2026-12-13: claude-opus-4-6 33% · gpt-oss-120b 27% · gemini-2.5-flash 27% · xgboost 20% · lstm 20% · random-forest 17% · meta-learning 17%
+
+(B) COMBO-SUPER MT 2026-12-08 → 2026-12-14 — mỗi dòng: model = run_source giờ-tạo (✗ = sau mốc chốt hoặc late)
+  ── MT:
+    2026-12-08 · KQ MN ghi 16:36 · FINAL tạo 16:37 sửa 17:30
+      ML: meta-learning=auto_daily 05:00 · lstm=auto_daily 05:00 · xgboost=auto_daily 05:00 · random-forest=auto_daily 05:00
+      AI: claude-opus-4-6=ai_chain 16:37 · gemini-2.5-flash=ai_chain 16:37 · gpt-oss-120b=ai_chain 16:37
+      combo-super ai_chain 16:37 · chọn ['random-forest', 'xgboost', 'claude-opus-4-6'] · đọc dòng: random-forest=auto_daily 05:00 số ['76', '14'] · xgboost=auto_daily 05:00 số ['76', '14'] · claude-opus-4-6=ai_chain 16:37 số ['82']
+    2026-12-09 · KQ MN ghi 16:33 · FINAL tạo 16:35 sửa 17:30
+      ML: meta-learning=auto_daily 05:00 · lstm=auto_daily 05:00 · xgboost=auto_daily 05:00 · random-forest=auto_daily 05:00
+      AI: claude-opus-4-6=ai_chain 16:35 · gemini-2.5-flash=ai_chain 16:35 · gpt-oss-120b=ai_chain 16:35
+      combo-super ai_chain 16:35 · chọn ['random-forest', 'xgboost', 'gemini-2.5-flash'] · đọc dòng: random-forest=auto_daily 05:00 số ['76', '67'] · xgboost=auto_daily 05:00 số ['04', '14'] · gemini-2.5-flash=ai_chain 16:35 số ['25']
+    2026-12-10 · KQ MN ghi 16:37 · FINAL tạo 16:39 sửa 17:30
+      ML: meta-learning=auto_daily 05:00 · lstm=auto_daily 05:00 · xgboost=auto_daily 05:00 · random-forest=auto_daily 05:00
+      AI: claude-opus-4-6=ai_chain 16:39 · gemini-2.5-flash=ai_chain 16:39 · gpt-oss-120b=ai_chain 16:39
+      combo-super ai_chain 16:39 · chọn ['random-forest', 'xgboost', 'gpt-oss-120b'] · đọc dòng: random-forest=auto_daily 05:00 số ['87', '10'] · xgboost=auto_daily 05:00 số ['87', '04'] · gpt-oss-120b=ai_chain 16:39 số ['87']
+    2026-12-11 · KQ MN ghi 16:40 · FINAL tạo 16:42 sửa 17:31
+      ML: meta-learning=auto_daily 05:00 · lstm=auto_daily 05:00 · xgboost=auto_daily 05:00 · random-forest=auto_daily 05:00
+      AI: claude-opus-4-6=ai_chain 16:42 · gemini-2.5-flash=ai_chain 16:42 · gpt-oss-120b=ai_chain 16:42
+      combo-super ai_chain 16:42 · chọn ['random-forest', 'gemini-2.5-flash', 'gpt-oss-120b'] · đọc dòng: random-forest=auto_daily 05:00 số ['07', '86'] · gemini-2.5-flash=ai_chain 16:42 số ['09', '73'] · gpt-oss-120b=ai_chain 16:42 số ['24', '09']
+    2026-12-12 · KQ MN ghi 16:41 · FINAL tạo 16:42 sửa 17:32
+      ML: meta-learning=auto_daily 05:00 · lstm=auto_daily 05:00 · xgboost=auto_daily 05:00 · random-forest=auto_daily 05:00
+      AI: claude-opus-4-6=ai_chain 16:42 · gemini-2.5-flash=ai_chain 16:42 · gpt-oss-120b=ai_chain 16:42
+      combo-super ai_chain 16:42 · chọn ['random-forest', 'gemini-2.5-flash', 'gpt-oss-120b'] · đọc dòng: random-forest=auto_daily 05:00 số ['69', '86'] · gemini-2.5-flash=ai_chain 16:42 số ['26'] · gpt-oss-120b=ai_chain 16:42 số ['62', '84']
+    2026-12-13 · KQ MN ghi 16:39 · FINAL tạo 16:42 sửa 17:30
+      ML: meta-learning=auto_daily 05:00 · lstm=auto_daily 05:00 · xgboost=auto_daily 05:00 · random-forest=auto_daily 05:00
+      AI: claude-opus-4-6=ai_chain 16:40 · gemini-2.5-flash=ai_chain 16:40 · gpt-oss-120b=ai_chain 16:42(RỖNG)
+      combo-super ai_chain 16:42 · chọn ['random-forest', 'gemini-2.5-flash', 'claude-opus-4-6'] · đọc dòng: random-forest=auto_daily 05:00 số ['86', '25'] · gemini-2.5-flash=ai_chain 16:40 số ['79', '87'] · claude-opus-4-6=ai_chain 16:40 số ['83'] · thiếu câu trả lời ['gpt-oss-120b']
+    2026-12-14 · KQ MN ghi 16:41 · FINAL tạo 16:42 sửa 16:42
+      ML: meta-learning=auto_daily 05:00 · lstm=auto_daily 05:00 · xgboost=auto_daily 05:00 · random-forest=auto_daily 05:00
+      AI: claude-opus-4-6=ai_chain 16:42 · gemini-2.5-flash=ai_chain 16:42 · gpt-oss-120b=ai_chain 16:42
+      combo-super ai_chain 16:42 · chọn ['random-forest', 'claude-opus-4-6', 'gpt-oss-120b'] · đọc dòng: random-forest=auto_daily 05:00 số ['87', '26'] · claude-opus-4-6=ai_chain 16:42 số ['79'] · gpt-oss-120b=ai_chain 16:42 số ['12', '78']
+  ── MB:
+    2026-12-08 · KQ MN ghi 16:36 · KQ MT ghi 17:30 · FINAL tạo 17:32 sửa 18:31
+      ML: meta-learning=rerun_post_mt 17:30 · lstm=rerun_post_mt 17:30 · xgboost=rerun_post_mt 17:30 · random-forest=rerun_post_mt 17:30
+      AI: claude-opus-4-6=ai_chain 17:32 · gemini-2.5-flash=ai_chain 17:32 · gpt-oss-120b=ai_chain 17:32
+      combo-super ai_chain 17:32 · chọn ['claude-opus-4-6', 'xgboost', 'random-forest'] · đọc dòng: claude-opus-4-6=ai_chain 17:32 số ['72', '61'] · xgboost=rerun_post_mt 17:30 số ['75', '55'] · random-forest=rerun_post_mt 17:30 số ['55', '27']
+    2026-12-09 · KQ MN ghi 16:33 · KQ MT ghi 17:30 · FINAL tạo 17:31 sửa 18:33
+      ML: meta-learning=rerun_post_mt 17:30 · lstm=rerun_post_mt 17:30 · xgboost=rerun_post_mt 17:30 · random-forest=rerun_post_mt 17:30
+      AI: claude-opus-4-6=ai_chain 17:31 · gemini-2.5-flash=ai_chain 17:31 · gpt-oss-120b=ai_chain 17:31
+      combo-super ai_chain 17:31 · chọn ['claude-opus-4-6', 'xgboost', 'random-forest'] · đọc dòng: claude-opus-4-6=ai_chain 17:31 số ['04', '85'] · xgboost=rerun_post_mt 17:30 số ['05', '55'] · random-forest=rerun_post_mt 17:30 số ['16', '80']
+    2026-12-10 · KQ MN ghi 16:37 · KQ MT ghi 17:30 · FINAL tạo 17:31 sửa 18:31
+      ML: meta-learning=rerun_post_mt 17:30 · lstm=rerun_post_mt 17:30 · xgboost=rerun_post_mt 17:30 · random-forest=rerun_post_mt 17:30
+      AI: claude-opus-4-6=ai_chain 17:31 · gemini-2.5-flash=ai_chain 17:31 · gpt-oss-120b=ai_chain 17:31
+      combo-super ai_chain 17:31 · chọn ['random-forest', 'xgboost', 'claude-opus-4-6'] · đọc dòng: random-forest=rerun_post_mt 17:30 số ['49', '78'] · xgboost=rerun_post_mt 17:30 số ['78', '27'] · claude-opus-4-6=ai_chain 17:31 số ['04']
+    2026-12-11 · KQ MN ghi 16:40 · KQ MT ghi 17:31 · FINAL tạo 17:32 sửa 18:33
+      ML: meta-learning=rerun_post_mt 17:31 · lstm=rerun_post_mt 17:31 · xgboost=rerun_post_mt 17:31 · random-forest=rerun_post_mt 17:31
+      AI: claude-opus-4-6=ai_chain 17:32 · gemini-2.5-flash=ai_chain 17:32 · gpt-oss-120b=ai_chain 17:32
+      combo-super ai_chain 17:32 · chọn ['claude-opus-4-6', 'gemini-2.5-flash', 'xgboost'] · đọc dòng: claude-opus-4-6=ai_chain 17:32 số ['78'] · gemini-2.5-flash=ai_chain 17:32 số ['61'] · xgboost=rerun_post_mt 17:31 số ['19', '66']
+    2026-12-12 · KQ MN ghi 16:41 · KQ MT ghi 17:32 · FINAL tạo 17:33 sửa 18:32
+      ML: meta-learning=rerun_post_mt 17:32 · lstm=rerun_post_mt 17:32 · xgboost=rerun_post_mt 17:32 · random-forest=rerun_post_mt 17:32
+      AI: claude-opus-4-6=ai_chain 17:33 · gemini-2.5-flash=ai_chain 17:33 · gpt-oss-120b=ai_chain 17:33
+      combo-super ai_chain 17:33 · chọn ['claude-opus-4-6', 'gpt-oss-120b', 'lstm'] · đọc dòng: claude-opus-4-6=ai_chain 17:33 số ['08'] · gpt-oss-120b=ai_chain 17:33 số ['08', '71'] · lstm=rerun_post_mt 17:32 số ['71', '47']
+    2026-12-13 · KQ MN ghi 16:39 · KQ MT ghi 17:30 · FINAL tạo 17:30 sửa 18:33
+      ML: meta-learning=rerun_post_mt 17:30 · lstm=rerun_post_mt 17:30 · xgboost=rerun_post_mt 17:30 · random-forest=rerun_post_mt 17:30
+      AI: claude-opus-4-6=ai_chain 17:30 · gemini-2.5-flash=ai_chain 17:30 · gpt-oss-120b=ai_chain 17:30
+      combo-super ai_chain 17:30 · chọn ['claude-opus-4-6', 'gpt-oss-120b', 'lstm'] · đọc dòng: claude-opus-4-6=ai_chain 17:30 số ['83', '49'] · gpt-oss-120b=ai_chain 17:30 số ['08'] · lstm=rerun_post_mt 17:30 số ['52', '83']
+    2026-12-14 · KQ MN ghi 16:41 · KQ MT ghi - · FINAL tạo - sửa -
+      ML: meta-learning=rerun_post_mn 16:41 · lstm=rerun_post_mn 16:41 · xgboost=rerun_post_mn 16:41 · random-forest=rerun_post_mn 16:41
+      AI: claude-opus-4-6:— · gemini-2.5-flash:— · gpt-oss-120b:—
+      combo-super: không có dòng
+
+  Phân bố run_source + giờ tạo của dòng ML chính thức (01/11 → 13/12):
+    MN: auto_daily [sáng <12h] 172
+    MT: auto_daily [sáng <12h] 172
+    MB: rerun_post_mt [chiều/tối ≥12h] 172
+
+(C) SỨC KHOẺ 12 → 14/12
+    2026-12-12: MN FINAL bạch thủ 77 trượt · 10/10 model hợp lệ · 1 lượt ghi KQ | MT FINAL bạch thủ 12 VỀ · 10/10 model hợp lệ · 1 lượt ghi KQ | MB FINAL bạch thủ 71 trượt · 10/10 model hợp lệ · 1 lượt ghi KQ
+    2026-12-13: MN FINAL bạch thủ 24 trượt · 10/10 model hợp lệ · 1 lượt ghi KQ | MT FINAL bạch thủ 25 trượt · 9/10 model hợp lệ · 1 lượt ghi KQ | MB FINAL bạch thủ 98 trượt · 10/10 model hợp lệ · 1 lượt ghi KQ
+    2026-12-14: MN FINAL bạch thủ 10 VỀ · 10/10 model hợp lệ · 1 lượt ghi KQ | MT FINAL bạch thủ 26 (chưa xổ) · 10/10 model hợp lệ · 0 lượt ghi KQ | MB FINAL bạch thủ - · 6/10 model hợp lệ · 0 lượt ghi KQ
+    tự kiểm 18:05 ngày 2026-12-08: {'OK': 26}
+    tự kiểm 18:05 ngày 2026-12-09: {'OK': 27}
+    tự kiểm 18:05 ngày 2026-12-10: {'OK': 28}
+    tự kiểm 18:05 ngày 2026-12-11: {'OK': 28}
+    tự kiểm 18:05 ngày 2026-12-12: {'OK': 28}
+    tự kiểm 18:05 ngày 2026-12-13: {'OK': 28}
+
+ĐỌC: «nền» = xác suất một số chọn bừa có mặt trong đuôi lô hôm đó. KTC95 chứa nền ⇒ không phân biệt được với chọn bừa. Chọn «model tốt nhất» sau khi xem cả bảng là chọn sau khi biết kết quả — phải xem nửa sau có giữ được thứ hạng không.
+TY_LE_COMBO_MT_1412=XONG
