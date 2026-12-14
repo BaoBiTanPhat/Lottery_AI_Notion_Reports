@@ -1,0 +1,20 @@
+FU-539c v3 — CHẠY TỰ NHIÊN ngày 2026-12-14 (nhật ký dịch vụ 16:25–18:50 + DB máy chủ, chỉ đọc)
+
+MN: DB 3/3 đài · giờ tạo ['16:41:42', '16:41:42', '16:41:42'] · đài thẻ giải thiếu [] · dòng v3 0 · dòng bản cũ 1 · nguồn bị loại 0
+MT: DB 2/2 đài · giờ tạo ['17:30:00', '17:30:00'] · đài thẻ giải thiếu [] · dòng v3 0 · dòng bản cũ 1 · nguồn bị loại 0
+MB: DB 1/1 đài · giờ tạo ['18:31:33'] · đài thẻ giải thiếu [] · dòng v3 0 · dòng bản cũ 1 · nguồn bị loại 0
+[SCRAPE_V3_ERR]: 0
+[SCRAPE_V3_LICH]: 0
+Traceback: 0
+[SCRAPE_TIME_BUDGET]: 0
+[INCOMPLETE_NOT_WRITTEN]: 0
+[COMPLETENESS_RETRY]: 0
+[NO_RESULT_AFTER_RETRY]: 0
+
+  ✗ MN: không có dòng [SCRAPE_OK] … (concurrent v3) — đường cào mới chưa chạy
+  ✗ MN: còn dòng «concurrent first-success» của bản cũ — máy chủ chạy bản cũ?
+  ✗ MT: không có dòng [SCRAPE_OK] … (concurrent v3) — đường cào mới chưa chạy
+  ✗ MT: còn dòng «concurrent first-success» của bản cũ — máy chủ chạy bản cũ?
+  ✗ MB: không có dòng [SCRAPE_OK] … (concurrent v3) — đường cào mới chưa chạy
+  ✗ MB: còn dòng «concurrent first-success» của bản cũ — máy chủ chạy bản cũ?
+TU_NHIEN_539C3=TRUOT · ngày 2026-12-14

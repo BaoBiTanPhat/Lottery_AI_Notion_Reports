@@ -1,0 +1,45 @@
+FU-539c v3 + lượt cài gộp — thử trên BẢN CHÉP TẠM (không đụng web/backend · không ghi DB · không gọi mạng)
+  sha bản đang có: scraper.py dd6b3c448b420d32 · scheduler.py d22966be1484e0ba · _v11185_roster_goi_token.py dcd25647bb132d6f · prediction_guard.py df0198ec2880abed
+  sha bản mới:     scraper.py a054707384a43678 · scheduler.py 6f7097a987b891c8 · _v11185_roster_goi_token.py 25f01539213f6964 · prediction_guard.py a69a388552cc4345
+K. cấu trúc
+  K1-scraper.py ĐẠT · scraper.py bản mới biên dịch được
+  K1-scheduler.py ĐẠT · scheduler.py bản mới biên dịch được
+  K1-_v11185_roster_goi_token.py ĐẠT · _v11185_roster_goi_token.py bản mới biên dịch được
+  K1-prediction_guard.py ĐẠT · prediction_guard.py bản mới biên dịch được
+  K2 ĐẠT · scraper bản mới chứa đủ 7 chỗ sửa ngày của 539c v2 (thiếu: [])
+  K3 ĐẠT · scraper bản mới trừ phần v3 = đúng bản v2 (không sửa gì ngoài danh sách)
+  K4 ĐẠT · scheduler bản mới trừ 10 chỗ sửa = đúng bản đang có
+  K5 ĐẠT · roster bản mới = bản đang có + đúng bản vá FU-542 (i)
+     số khúc khác (diff n=0): {'scraper.py': 17, 'scheduler.py': 10, '_v11185_roster_goi_token.py': 3, 'prediction_guard.py': 1}
+  K6 ĐẠT · bộ thử FU-542 (i) có sẵn chạy lại: thoát 0 · THU_542_I=DAT · 7/7 ca · bản cũ giữ TRANSIENT hết hạn (K1 · K5 — lỗi), bản vá trùng kiem() mọi ca
+  dữ liệu thật 12/12: MN/minhngoc 4 đài · MN/xskt 4 đài · MN/xsdp 3 đài · MT/minhngoc 3 đài · MT/xskt 3 đài · MT/xsdp 3 đài · MB/minhngoc 1 đài · MB/xskt 1 đài · MB/xsdp 1 đài · MT 11/12 (thứ Sáu) 2 đài ['Gia Lai', 'Ninh Thuận']
+A. scrape_region đầu-cuối — bản đang chạy vs bản v3 (nguồn giả = kết quả bộ đọc thật trên trang thật 12/12, có sửa có chủ ý)
+  T1 ĐẠT · MN: xsdp về trước 3 đài · xskt 4 · minhngoc 4 ⇒ cũ 3 đài ['Bình Phước', 'Hậu Giang', 'Long An'] · v3 4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'] (mong v3 4 đài, cũ 3 = lỗ hổng thật)
+  T2 ĐẠT · (a) MN: xskt về trước, sửa Long An G4[0] 91766→99999; xsdp + minhngoc khớp nhau ⇒ cũ ghi 99999 · v3 ghi 91766 (4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'])
+  T3 ĐẠT · (a) MT: chỉ hai nguồn, khác ĐB Đà Nẵng ⇒ cũ 3 đài ['Quảng Ngãi', 'Đà Nẵng', 'Đắk Nông'] (ĐB 000000) · v3 RỖNG (bộ cào v3 không nhận nguồn nào MT 12/12/2026: khong_nguon_dat loai=["xskt:xung_dot(khop=0,) · ghi sổ cào hỏng 1 lần
+  T4 ĐẠT · (b) MN: xskt về trước, G8 TP. HCM thành 3 chữ số ⇒ cũ ghi 123 · v3 ghi 07 (4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'])
+  T5 ĐẠT · (c) MT 12/12 (thứ Bảy): chỉ xsdp trả bảng đài thứ Sáu ⇒ cũ 2 đài ['Gia Lai', 'Ninh Thuận'] · v3 RỖNG (bộ cào v3 không nhận nguồn nào MT 12/12/2026: khong_nguon_dat loai=["xsdp:ngoai_lich['Gia )
+  T6 ĐẠT · (c) lịch đổi thật: xsdp + xskt cùng trả 2 đài ngoài lịch, khớp số ⇒ cũ 2 đài ['Gia Lai', 'Ninh Thuận'] · v3 2 đài ['Gia Lai', 'Ninh Thuận'] (KHÔNG chặn — giữ cào được ngày áp lịch mới)
+  T7 ĐẠT · (d) MT: xsdp về trước với 4 dòng (một đài lặp) ⇒ cũ 4 đài ['Quảng Ngãi', 'Đà Nẵng', 'Đà Nẵng', 'Đắk Nông'] · v3 3 đài ['Quảng Ngãi', 'Đà Nẵng', 'Đắk Nông']
+  T8-MN ĐẠT · ngày thường MN 12/12 (minhngoc đủ về trước) ⇒ v3 trả ĐÚNG kết quả bản cũ (4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'])
+  T8-MT ĐẠT · ngày thường MT 12/12 (minhngoc đủ về trước) ⇒ v3 trả ĐÚNG kết quả bản cũ (3 đài ['Quảng Ngãi', 'Đà Nẵng', 'Đắk Nông'])
+  T8-MB ĐẠT · ngày thường MB 12/12 (minhngoc đủ về trước) ⇒ v3 trả ĐÚNG kết quả bản cũ (1 đài ['Nam Định'])
+  T9 ĐẠT · bộ chọn v3 ném lỗi ⇒ không sập lượt cào, chọn nhiều đài nhất (4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'])
+  T10 ĐẠT · không đọc được lịch ⇒ bỏ soát tập đài lượt đó, cào như bản cũ (2 đài ['Gia Lai', 'Ninh Thuận']) — có dòng cảnh báo [SCRAPE_V3_LICH]
+  T11 ĐẠT · nhánh tuần tự: minhngoc trả đài thứ Sáu cho ngày thứ Bảy ⇒ cũ 2 đài ['Gia Lai', 'Ninh Thuận'] · v3 bỏ minhngoc, lấy xskt 3 đài ['Quảng Ngãi', 'Đà Nẵng', 'Đắk Nông']
+  T12 ĐẠT · thời gian thực khi một nguồn chậm 2 giây: cũ 2.00s · v3 2.25s (bản cũ cũng phải chờ — shutdown(wait=True))
+B. scheduler.py (e) — trích đúng đoạn «Lan dau cao … Cập nhật Excel» của bản cũ / bản mới, chạy với đồng hồ giả
+  E1 ĐẠT · đủ 4 đài ở lượt 3 ⇒ cũ ghi 4 đài sau 3 lượt · mới ghi 4 sau 3 lượt (y hệt)
+  E2 ĐẠT · mỗi lần cào tốn 90 giây, thiếu 1 đài mãi ⇒ cũ chờ 4440s (31 lượt) · mới 1890s (14 lượt) · ['[SCRAPE_TIME_BUDGET] MN 2026-12-12: hết 1800s sau 14 lượt — dừng chờ']
+  E3 ĐẠT · Đài 3 thiếu 2 ô G4 suốt 30 phút ⇒ cũ ghi 4 đài (gồm đài thiếu ô) · mới ghi ['Đài 0', 'Đài 1', 'Đài 2']
+  E4 ĐẠT · cả 4 đài thiếu ô ⇒ cũ ghi 4 · mới ghi 0, ghi trạng thái ['incomplete_after_retry']
+  E5 ĐẠT · không nguồn nào có dữ liệu ⇒ cả hai: không ghi, trạng thái ['no_result_after_retry'] (cũ 1681s · mới 1681s)
+C. scheduler.py (e3) — lượt bổ sung V5.3 (đã có đài trong DB, chưa verify): trích đúng đoạn, chạy với hàm giả
+  E6 ĐẠT · V5.3 thấy 2 đài mới (Đài 3 thiếu 3 ô) ⇒ cũ thêm ['Đài 2', 'Đài 3'] · mới chỉ thêm ['Đài 2']
+D. FU-434 — trích đúng hàm lồng `_process_ai_model_result`, gọi với kết quả hết giờ
+  E7 ĐẠT · model hết giờ ⇒ cũ ghi bảng chẩn đoán 0 dòng · mới 1 dòng (TIMEOUT, latency 301200 ms) · dòng rỗng vào predictions: cũ 0 · mới 0
+E. chữ (FU-488 · docstring prediction_guard)
+  E8 ĐẠT · 5 câu cũ FU-488 có ở bản đang chạy, hết ở bản mới (còn: [])
+  E9 ĐẠT · docstring «Default 5.0» ⇒ hằng thật 2.5; chỉ đổi đúng một dòng, giữ kiểu xuống dòng (397 CR cũ · 397 CR mới)
+
+THU_539C3=DAT · 32/32 ca

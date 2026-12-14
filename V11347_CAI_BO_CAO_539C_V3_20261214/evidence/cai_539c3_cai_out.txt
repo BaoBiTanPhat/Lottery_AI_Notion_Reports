@@ -1,0 +1,19 @@
+# Cài FU-539c v3 + lượt gộp (FU-434 · FU-488 · FU-542 (i) · chữ prediction_guard) — chế độ cai · 14/12/2026 20:31:18
+  máy chủ: PID 3141846 · active · health 200 · khách /choi 401 · bảng vốn 401
+  scraper.py: máy chủ dd6b3c448b420d32 · kho dd6b3c448b420d32 · bản sửa a054707384a43678
+  scheduler.py: máy chủ d22966be1484e0ba · kho d22966be1484e0ba · bản sửa 6f7097a987b891c8
+  _v11185_roster_goi_token.py: máy chủ dcd25647bb132d6f · kho dcd25647bb132d6f · bản sửa 25f01539213f6964
+  prediction_guard.py: máy chủ 7314b4416675cf52 · kho 7314b4416675cf52 · bản sửa e232171f59ff9660
+  phụ thuộc _v11180_lich_dai.py: máy chủ 9521725d04dc9c25 · kho 9521725d04dc9c25
+  phụ thuộc station_identity.py: máy chủ cb79a48eeadc403f · kho cb79a48eeadc403f
+  khung giờ bây giờ: được cài
+  đã thay scraper.py 20:31:32 · giữ bản cũ trên máy chủ
+  đã thay scheduler.py 20:31:33 · giữ bản cũ trên máy chủ
+  đã thay _v11185_roster_goi_token.py 20:31:33 · giữ bản cũ trên máy chủ
+  đã thay prediction_guard.py 20:31:34 · giữ bản cũ trên máy chủ
+  khởi động lại lúc 2026-12-14 20:31:34
+  sau · sha ['a054707384a43678', '6f7097a987b891c8', '25f01539213f6964', 'e232171f59ff9660'] · PID 3141846 → 3898037 · Added job 19 (mong 19) · Traceback 0 · health 200 · khách /choi 401 · bảng vốn 401 · dòng mới: predictions 0 · final_bundles 0 · lottery_results 0
+  nạp v3 trên máy chủ (kết quả DB hôm nay, hai nguồn giống hệt): {"MN": {"dong": 3, "lich": ["Cà Mau", "TP. HCM", "Đồng Tháp"], "nhan": 3, "ghi": "candidates=[('db', 3, 1), ('db2', 3, 1)]"}, "MT": {"dong": 2, "lich": ["Phú Yên", "Thừa Thiên Huế"], "nhan": 2, "ghi": "candidates=[('db', 2, 1), ('db2', 2, 1)]"}, "MB": {"dong": 1, "lich": ["Hà Nội"], "nhan": 1, "ghi": "candidates=[('db', 1, 1), ('db2', 1, 1)]"}, "roster_doc_cach_ly": ["gpt-5-mini", "gpt-5.4"]}
+  4 bảng khoá: nội dung dòng cũ GIỮ NGUYÊN (predictions fbccdd21a006f483, final_bundles a4278c042fdfa840, lottery_results 4ac3d8a3174eb1ba · model_daily_eval 927bc9c8d5abd25a)
+  kho: web/backend/<4 tệp> ← bản sửa (kho = máy chủ; commit cùng báo cáo)
+CAI_539C3=DAT · ĐÃ CÀI (DEPLOYED) — chạy tự nhiên: job cào MN 16:30 · MT 17:30 · MB 18:30 ngày 15/12 (dòng [SCRAPE_OK] … (concurrent v3) candidates=…) ⇒ kiem_tu_nhien_539c3.py · gỡ về: python docs/phien_20261206/chi_thi_1412/fu539c3/cai_539c3.py --go-ve

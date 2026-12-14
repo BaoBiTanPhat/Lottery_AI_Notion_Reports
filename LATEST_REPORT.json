@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-14 19:05:34",
- "tong_thu_muc": 621,
- "latest_version": "V11346",
+ "_sinh_luc_vn": "2026-12-14 20:39:50",
+ "tong_thu_muc": 622,
+ "latest_version": "V11347",
  "latest": {
-  "version": "V11346",
+  "version": "V11347",
   "ngay": "2026-12-14",
-  "chu_de": "DON SO THEO DOI 34 CON 6",
-  "thu_muc": "V11346_DON_SO_THEO_DOI_34_CON_6_20261214",
+  "chu_de": "CAI BO CAO 539C V3",
+  "thu_muc": "V11347_CAI_BO_CAO_539C_V3_20261214",
   "bao_cao": [
-   "V11346_DON_SO_THEO_DOI_34_CON_6_20261214/REPORT_V11346.md"
+   "V11347_CAI_BO_CAO_539C_V3_20261214/REPORT_V11347.md"
   ],
   "ngu_canh": [
-   "V11346_DON_SO_THEO_DOI_34_CON_6_20261214/CONVERSATION_CONTEXT_V11346_20261214.md"
+   "V11347_CAI_BO_CAO_539C_V3_20261214/CONVERSATION_CONTEXT_V11347_20261214.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11347",
+   "ngay": "2026-12-14",
+   "chu_de": "CAI BO CAO 539C V3",
+   "thu_muc": "V11347_CAI_BO_CAO_539C_V3_20261214",
+   "bao_cao": [
+    "V11347_CAI_BO_CAO_539C_V3_20261214/REPORT_V11347.md"
+   ],
+   "ngu_canh": [
+    "V11347_CAI_BO_CAO_539C_V3_20261214/CONVERSATION_CONTEXT_V11347_20261214.md"
+   ]
+  },
   {
    "version": "V11346",
    "ngay": "2026-12-14",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11333_Q7_0912_CONG_DON_LSTM_1911_LECH_DO_FU506_20261209/CONVERSATION_CONTEXT_V11333_20261209.md"
-   ]
-  },
-  {
-   "version": "V11332",
-   "ngay": "2026-12-09",
-   "chu_de": "C27 CHAY THAT DONG FU535 TACH TANG CONG LIEN MIEN CHI MB",
-   "thu_muc": "V11332_C27_CHAY_THAT_DONG_FU535_TACH_TANG_CONG_LIEN_MIEN_CHI_MB_20261209",
-   "bao_cao": [
-    "V11332_C27_CHAY_THAT_DONG_FU535_TACH_TANG_CONG_LIEN_MIEN_CHI_MB_20261209/REPORT_V11332.md"
-   ],
-   "ngu_canh": [
-    "V11332_C27_CHAY_THAT_DONG_FU535_TACH_TANG_CONG_LIEN_MIEN_CHI_MB_20261209/CONVERSATION_CONTEXT_V11332_20261209.md"
    ]
   }
  ]

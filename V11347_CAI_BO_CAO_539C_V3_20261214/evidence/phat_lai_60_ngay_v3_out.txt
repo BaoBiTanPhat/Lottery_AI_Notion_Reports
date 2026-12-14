@@ -1,0 +1,7 @@
+FU-539c v3 — phát lại bộ chọn trên lottery_results máy chủ 2026-10-16 → 2026-12-14 (chỉ đọc) · 180 miền-ngày
+
+  hai nguồn giống hệt ⇒ NHẬN đủ đài: 180/180
+  theo (miền, thứ 0=T2): MB0:9/9 · MB1:8/8 · MB2:8/8 · MB3:8/8 · MB4:9/9 · MB5:9/9 · MB6:9/9 · MN0:9/9 · MN1:8/8 · MN2:8/8 · MN3:8/8 · MN4:9/9 · MN5:9/9 · MN6:9/9 · MT0:9/9 · MT1:8/8 · MT2:8/8 · MT3:8/8 · MT4:9/9 · MT5:9/9 · MT6:9/9
+  đổi một ô của nguồn thứ hai (1 chọi 1) ⇒ KHÔNG nhận: 180/180
+
+PHAT_LAI_60_V3=DAT

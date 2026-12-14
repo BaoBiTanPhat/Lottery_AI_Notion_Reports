@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-14 19:05:34 (giờ VN) · **621 thư mục báo cáo**
+**Sinh lúc:** 2026-12-14 20:39:50 (giờ VN) · **622 thư mục báo cáo**
 
-**Mới nhất: `V11346`** — DON SO THEO DOI 34 CON 6 · 2026-12-14
+**Mới nhất: `V11347`** — CAI BO CAO 539C V3 · 2026-12-14
 
-- [REPORT_V11346.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11346_DON_SO_THEO_DOI_34_CON_6_20261214/REPORT_V11346.md)
-- [CONVERSATION_CONTEXT_V11346_20261214.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11346_DON_SO_THEO_DOI_34_CON_6_20261214/CONVERSATION_CONTEXT_V11346_20261214.md)
+- [REPORT_V11347.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11347_CAI_BO_CAO_539C_V3_20261214/REPORT_V11347.md)
+- [CONVERSATION_CONTEXT_V11347_20261214.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11347_CAI_BO_CAO_539C_V3_20261214/CONVERSATION_CONTEXT_V11347_20261214.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11347` | 2026-12-14 | CAI BO CAO 539C V3 | [REPORT_V11347.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11347_CAI_BO_CAO_539C_V3_20261214/REPORT_V11347.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11347_CAI_BO_CAO_539C_V3_20261214/CONVERSATION_CONTEXT_V11347_20261214.md) | ✓ |
 | `V11346` | 2026-12-14 | DON SO THEO DOI 34 CON 6 | [REPORT_V11346.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11346_DON_SO_THEO_DOI_34_CON_6_20261214/REPORT_V11346.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11346_DON_SO_THEO_DOI_34_CON_6_20261214/CONVERSATION_CONTEXT_V11346_20261214.md) | ✓ |
 | `V11345` | 2026-12-14 | XEM TIEP TANPHATAI RUT LAI RL122 126 BA AI FU543 | [REPORT_V11345.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11345_XEM_TIEP_TANPHATAI_RUT_LAI_RL122_126_BA_AI_FU543_20261214/REPORT_V11345.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11345_XEM_TIEP_TANPHATAI_RUT_LAI_RL122_126_BA_AI_FU543_20261214/CONVERSATION_CONTEXT_V11345_20261214.md) | ✓ |
 | `V11344` | 2026-12-14 | PHAT HIEN FINAL TY LE GPT OSS COMBO MT | [REPORT_V11344.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11344_PHAT_HIEN_FINAL_TY_LE_GPT_OSS_COMBO_MT_20261214/REPORT_V11344.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11344_PHAT_HIEN_FINAL_TY_LE_GPT_OSS_COMBO_MT_20261214/CONVERSATION_CONTEXT_V11344_20261214.md) | ✓ |
