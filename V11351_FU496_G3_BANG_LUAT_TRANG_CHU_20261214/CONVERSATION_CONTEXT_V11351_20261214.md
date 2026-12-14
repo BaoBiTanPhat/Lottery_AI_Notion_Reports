@@ -31,3 +31,22 @@
 > *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
 
 ## Kết quả cổng (chạy 14/12 sau khi ghi tài liệu)
+
+| phép | kết quả |
+|---|---|
+| `de_xuat_g3.py` | `DE_XUAT_G3=AP_DUOC` — main.py 2/2 chỗ áp được + biên dịch được; app.js 8/8 chỗ + `node --check` đạt; K1 (mã mới + dữ liệu cũ = cũ) · K2 (`'soft'` = cũ) · K3 (mã mới + `off`: 0 câu khuyên theo luật, ⏸ 17 chỗ; mã cũ còn 4/8 câu — RM-15) · K4 (dữ liệu route chỉ thêm `che_do_luat`, bỏ 3 đoạn «rules hỗ trợ») |
+| đọc dữ liệu route trên bản chép | `DOC_DU_LIEU_G3=XONG` lúc 22:12; bản chép đã xoá (`don=True`); công tắc luật `off` |
+| so băm trang đang phục vụ | 7 tệp KHỚP (main.py · app.js · index.html · combo_super.py · model_registry.py · model-names.js · styles.css) |
+| `nhom2_g3.py` | `NHOM2_G3=XONG` — công thức dựng lại khớp 33/33 model |
+| `anh_g3.py` | 3 ảnh (máy tính · điện thoại · giao diện sáng) đã dựng và đã xem |
+| `ghi_tai_lieu_v11351.py --ghi` | XONG — `governance_seq` 663 · 6 mục treo · 0 quá hạn |
+| `_v11062_nang_version.py --kiem` | ĐẠT |
+| `_v11027_so_muc_quan_tri.py` | không mất mục |
+| `_v20261214_kiem_qd101.py` | `KIEM_QD101=DAT` |
+| `_v10920_decision_ledger.py` | không mục nào trôi; 1 mục chưa kết luận được vì bản DB ở máy dev cũ (RM-01, như các phiên trước) |
+| `_v11085` · `_v11088` (`--tep`) | SẠCH trên báo cáo, bản ngữ cảnh và 3 tệp bằng chứng (sau hai lần sửa ghi ở mục «Vấp ở đâu») |
+| `_v10921_report_gate.py` ① trước khi đẩy | chỉ thiếu V11351 (đúng dự kiến) |
+| `_v10921_report_gate.py` ① sau khi đẩy | 386/425 bản đạt + 39 bản nợ di sản miễn trừ (QD-075 k7 · QD-086 C8) |
+| `_v10921_report_gate.py V11351` ② sau khi đẩy | 1/1 đạt — đủ 9 phần, đã commit, evidence 6 tệp |
+
+Bằng chứng công khai: `de_xuat_g3.py` · `nhom2_g3.py` · `nhom2_g3.txt` · `anh_g3.png` · `anh_g3_mb.png` · `anh_g3_sang.png`. Dữ liệu route (`du_lieu_g3.json`), tệp HTML dựng ảnh và các script đọc máy chủ / đường dẫn ổ đĩa chỉ ở kho riêng.
