@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-15 19:33:11",
- "tong_thu_muc": 644,
- "latest_version": "V11369",
+ "_sinh_luc_vn": "2026-12-15 19:39:53",
+ "tong_thu_muc": 645,
+ "latest_version": "V11370",
  "latest": {
-  "version": "V11369",
+  "version": "V11370",
   "ngay": "2026-12-15",
-  "chu_de": "HERMES BAT BAN CHEP DA CO CHUA CO",
-  "thu_muc": "V11369_HERMES_BAT_BAN_CHEP_DA_CO_CHUA_CO_20261215",
+  "chu_de": "QD104 HERMES FU493 PHU THUOC D7",
+  "thu_muc": "V11370_QD104_HERMES_FU493_PHU_THUOC_D7_20261215",
   "bao_cao": [
-   "V11369_HERMES_BAT_BAN_CHEP_DA_CO_CHUA_CO_20261215/REPORT_V11369.md"
+   "V11370_QD104_HERMES_FU493_PHU_THUOC_D7_20261215/REPORT_V11370.md"
   ],
   "ngu_canh": [
-   "V11369_HERMES_BAT_BAN_CHEP_DA_CO_CHUA_CO_20261215/CONVERSATION_CONTEXT_V11369_20261215.md"
+   "V11370_QD104_HERMES_FU493_PHU_THUOC_D7_20261215/CONVERSATION_CONTEXT_V11370_20261215.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11370",
+   "ngay": "2026-12-15",
+   "chu_de": "QD104 HERMES FU493 PHU THUOC D7",
+   "thu_muc": "V11370_QD104_HERMES_FU493_PHU_THUOC_D7_20261215",
+   "bao_cao": [
+    "V11370_QD104_HERMES_FU493_PHU_THUOC_D7_20261215/REPORT_V11370.md"
+   ],
+   "ngu_canh": [
+    "V11370_QD104_HERMES_FU493_PHU_THUOC_D7_20261215/CONVERSATION_CONTEXT_V11370_20261215.md"
+   ]
+  },
   {
    "version": "V11369",
    "ngay": "2026-12-15",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11356_FU501_G6_CONG_NGUON_TACH_0212_20261215/CONVERSATION_CONTEXT_V11356_20261215.md"
-   ]
-  },
-  {
-   "version": "V11355",
-   "ngay": "2026-12-15",
-   "chu_de": "FU493 F05 THU BAN CHEP",
-   "thu_muc": "V11355_FU493_F05_THU_BAN_CHEP_20261215",
-   "bao_cao": [
-    "V11355_FU493_F05_THU_BAN_CHEP_20261215/REPORT_V11355.md"
-   ],
-   "ngu_canh": [
-    "V11355_FU493_F05_THU_BAN_CHEP_20261215/CONVERSATION_CONTEXT_V11355_20261215.md"
    ]
   }
  ]

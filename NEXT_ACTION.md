@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-15 19:33:11 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-15 19:39:53 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -24,7 +24,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11369` — HERMES BAT BAN CHEP DA CO CHUA CO (2026-12-15)
+**Báo cáo mới nhất:** `V11370` — QD104 HERMES FU493 PHU THUOC D7 (2026-12-15)
 
 ---
 

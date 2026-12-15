@@ -1,0 +1,24 @@
+FU-493 D7 — lượt tự nhiên 1653 · đọc lúc 2026-12-15 18:53:13 giờ VN máy chủ (chỉ đọc)
+  nhật ký cron: 20 dòng · sửa lần cuối 2026-12-15 18:10:01 · Traceback 0
+    | MT: XONG
+    | MB: XONG
+    | CANH_BAO_LUOT_AI=XONG MN=XONG MT=XONG MB=XONG
+    | === D7 canh bao luot AI · 2026-12-15 18:10:01 gio VN · GHI ===
+    | MN: XONG
+    | MT: XONG
+    | MB: XONG
+    | CANH_BAO_LUOT_AI=XONG MN=XONG MT=XONG MB=XONG
+  crontab: 3 dòng D7 đang bật
+  system_alerts: 12 dòng · id lớn nhất 20 · dòng AI_RUN_*: 0
+  dấu AI_ONCE_DAILY hôm nay (2026-12-15): 6
+    · MN 2026-12-14 22:15:00 UTC · [AI_ONCE_DAILY_ATTEMPT] MN 2026-12-15: source=auto_daily state=RUNNING run_id=MN_2026-12-15_7869fdec
+    · MN 2026-12-14 22:15:44 UTC · [AI_ONCE_DAILY_ATTEMPT] MN 2026-12-15: source=auto_daily state=SUCCESS run_id=MN_2026-12-15_7869fdec
+    · MT 2026-12-15 09:38:00 UTC · [AI_ONCE_DAILY_ATTEMPT] MT 2026-12-15: source=ai_chain state=RUNNING run_id=MT_2026-12-15_e2a30f21
+    · MT 2026-12-15 09:38:49 UTC · [AI_ONCE_DAILY_ATTEMPT] MT 2026-12-15: source=ai_chain state=SUCCESS run_id=MT_2026-12-15_e2a30f21
+    · MB 2026-12-15 10:30:09 UTC · [AI_ONCE_DAILY_ATTEMPT] MB 2026-12-15: source=ai_chain state=RUNNING run_id=MB_2026-12-15_455a5f4a
+    · MB 2026-12-15 10:31:29 UTC · [AI_ONCE_DAILY_ATTEMPT] MB 2026-12-15: source=ai_chain state=SUCCESS run_id=MB_2026-12-15_455a5f4a
+  lần chạy của lượt 16:53 (cửa sổ 16:53–16:55 ngày 2026-12-15): 1
+    | === D7 canh bao luot AI · 2026-12-15 16:53:01 gio VN · GHI ===
+    |   CANH_BAO_LUOT_AI=XONG MN=XONG MT=XONG
+    |   Traceback trong lần này: 0
+TU_NHIEN_D7_1653=DAT · dòng kết quả của lượt: CANH_BAO_LUOT_AI=XONG MN=XONG MT=XONG

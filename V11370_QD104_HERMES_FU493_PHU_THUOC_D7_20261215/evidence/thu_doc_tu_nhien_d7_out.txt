@@ -1,0 +1,18 @@
+Thử bộ đọc D7 sau sửa tối 15/12 (RM-15) — dữ liệu giả
+  DAT  D0 sạch: lượt 16:53 có lần chạy 16:53 ⇒ DAT · ra DAT
+        TU_NHIEN_D7_1653=DAT · dòng kết quả của lượt: CANH_BAO_LUOT_AI=XONG MN=XONG MT=XONG MB=XONG
+  DAT  D1 ca đạt giả cũ: đọc 16:53 lúc 18:50, nhật ký chỉ có 18:10 ⇒ TRUOT · ra TRUOT
+        TU_NHIEN_D7_1653=TRUOT · dòng kết quả của lượt: (không có)
+  DAT  D2 lần chạy của lượt không có dòng kết quả ⇒ TRUOT · ra TRUOT
+        TU_NHIEN_D7_1753=TRUOT · dòng kết quả của lượt: (không có)
+  DAT  D3 lần chạy của lượt có Traceback ⇒ TRUOT · ra TRUOT
+        TU_NHIEN_D7_1753=TRUOT · dòng kết quả của lượt: CANH_BAO_LUOT_AI=XONG MN=XONG MT=XONG MB=XONG
+  DAT  D4 hai lần chạy trong cửa sổ lượt ⇒ TRUOT · ra TRUOT
+        TU_NHIEN_D7_1753=TRUOT · dòng kết quả của lượt: CANH_BAO_LUOT_AI=XONG MN=XONG MT=XONG MB=XONG
+  DAT  D5 đọc trước giờ (17:54 < 17:55) ⇒ CHUA_TOI_GIO · ra CHUA_TOI_GIO
+        TU_NHIEN_D7_1753=CHUA_TOI_GIO · máy chủ 2026-12-15 17:54:10 < 2026-12-15 17:55 — KHÔNG ghi tệp
+  DAT  D6 crontab thiếu một dòng ⇒ TRUOT · ra TRUOT
+        TU_NHIEN_D7_1810=TRUOT · dòng kết quả của lượt: CANH_BAO_LUOT_AI=XONG MN=XONG MT=XONG MB=XONG
+  DAT  D7 lần chạy cùng giờ nhưng NGÀY HÔM TRƯỚC ⇒ TRUOT · ra TRUOT
+        TU_NHIEN_D7_1810=TRUOT · dòng kết quả của lượt: (không có)
+THU_DOC_D7=DAT (8/8)
