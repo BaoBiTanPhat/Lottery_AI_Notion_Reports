@@ -26,9 +26,9 @@ chạy đúng một tiến trình. Không có lời owner nào khác trong kho�
 | phép | kết quả |
 |---|---|
 | `fu539/soat_mot_tien_trinh_1512.py` | `MOT_TIEN_TRINH=CO` |
-| ghi tài liệu `ghi_tai_lieu_v11373.py` | (điền sau khi chạy) |
-| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | (điền sau khi chạy) |
-| stage sổ tương tác | (điền sau khi chạy) |
-| bộ lọc công khai · `_v11085` · `_v11088` | (điền sau khi chạy) |
-| cổng báo cáo ① toàn dải · ② `V11373` | (điền sau khi chạy) |
-| commit | (điền sau khi chạy) |
+| ghi tài liệu `ghi_tai_lieu_v11373.py` | `GHI_TAI_LIEU_V11373=XONG` · governance_seq 685 · 7 mục mở, 0 quá hạn |
+| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | `_v11062` ĐẠT · `_v11027` «Không mục nào biến mất» · `KIEM_QD101=DAT` · `KIEM_QD104=DAT` · `_v10920` không mục trôi, 1 mục chưa kết luận được (DB cũ) |
+| stage sổ tương tác | diff `docs/SO_TUONG_TAC_OWNER.md` chỉ có một dòng V11373 |
+| bộ lọc công khai · `_v11085` · `_v11088` | 3 tệp, lệch riêng↔công khai 0 · `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` · `DIEU_HUONG_KHOP=DAT` · không tên máy, không địa chỉ |
+| cổng báo cáo ① toàn dải · ② `V11373` | ① 408/447 bản đạt, thoát 0 · ② 1/1, thoát 0 |
+| commit | kho riêng `227ce9f` · kho công khai `8aac0c8` |
