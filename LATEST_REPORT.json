@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-15 15:11:11",
- "tong_thu_muc": 642,
- "latest_version": "V11367",
+ "_sinh_luc_vn": "2026-12-15 15:26:47",
+ "tong_thu_muc": 643,
+ "latest_version": "V11368",
  "latest": {
-  "version": "V11367",
+  "version": "V11368",
   "ngay": "2026-12-15",
-  "chu_de": "PHAN BIEN 21 CAU PROMPT",
-  "thu_muc": "V11367_PHAN_BIEN_21_CAU_PROMPT_20261215",
+  "chu_de": "FU496 THU GO VE BAN CHEP",
+  "thu_muc": "V11368_FU496_THU_GO_VE_BAN_CHEP_20261215",
   "bao_cao": [
-   "V11367_PHAN_BIEN_21_CAU_PROMPT_20261215/REPORT_V11367.md"
+   "V11368_FU496_THU_GO_VE_BAN_CHEP_20261215/REPORT_V11368.md"
   ],
   "ngu_canh": [
-   "V11367_PHAN_BIEN_21_CAU_PROMPT_20261215/CONVERSATION_CONTEXT_V11367_20261215.md"
+   "V11368_FU496_THU_GO_VE_BAN_CHEP_20261215/CONVERSATION_CONTEXT_V11368_20261215.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11368",
+   "ngay": "2026-12-15",
+   "chu_de": "FU496 THU GO VE BAN CHEP",
+   "thu_muc": "V11368_FU496_THU_GO_VE_BAN_CHEP_20261215",
+   "bao_cao": [
+    "V11368_FU496_THU_GO_VE_BAN_CHEP_20261215/REPORT_V11368.md"
+   ],
+   "ngu_canh": [
+    "V11368_FU496_THU_GO_VE_BAN_CHEP_20261215/CONVERSATION_CONTEXT_V11368_20261215.md"
+   ]
+  },
   {
    "version": "V11367",
    "ngay": "2026-12-15",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11354_FU496_V2_5_V98_ANH_CHUP_20261215/CONVERSATION_CONTEXT_V11354_20261215.md"
-   ]
-  },
-  {
-   "version": "V11353",
-   "ngay": "2026-12-14",
-   "chu_de": "FU496 V2 3 DOCTRINE DU DOAN TEST",
-   "thu_muc": "V11353_FU496_V2_3_DOCTRINE_DU_DOAN_TEST_20261214",
-   "bao_cao": [
-    "V11353_FU496_V2_3_DOCTRINE_DU_DOAN_TEST_20261214/REPORT_V11353.md"
-   ],
-   "ngu_canh": [
-    "V11353_FU496_V2_3_DOCTRINE_DU_DOAN_TEST_20261214/CONVERSATION_CONTEXT_V11353_20261214.md"
    ]
   }
  ]

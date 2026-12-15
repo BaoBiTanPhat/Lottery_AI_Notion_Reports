@@ -1,0 +1,15 @@
+# FU-496 — thử gỡ thật từng đợt trên bản chép (thư mục tạm máy chủ) · 15/12/2026 15:14:55
+mẫu lệnh trả tệp: soát có nguyên văn trong go_ve() của cả hai bộ cài ⇒ bài thử chạy đúng chuỗi đó, bỏ vế khởi động lại
+R0 đang phục vụ: 14/14 tệp là bản đợt mới nhất ⇒ ĐẠT
+R1 dot1: bản giữ 11/11 tên có đúng 1 tệp và sha = bản «cũ» của bộ cài ⇒ ĐẠT
+R1 dot2: bản giữ 6/6 tên có đúng 1 tệp và sha = bản «cũ» của bộ cài ⇒ ĐẠT
+R2a gỡ đợt 2 trên bản chép: mã 0 · 6/6 tệp về bản trước đợt 2 · 8/8 tệp khác giữ nguyên ⇒ ĐẠT
+R2b chốt đợt 1 sau khi gỡ đợt 2: chặn 0 tệp ⇒ ĐẠT
+R2c gỡ đợt 1 tiếp: mã 0 · 11/11 tệp về bản trước đợt 1 · 3/3 tệp chỉ-đợt-2 giữ bản trước đợt 2 ⇒ ĐẠT
+R2d 4 tệp .py sau hai lần gỡ qua ast.parse bằng python venv máy chủ: AST_OK 4 ⇒ ĐẠT
+R3a bản chép mới, gỡ đợt 1 trước: chốt chặn ['web/backend/_v20261205_kiem_qd096.py', 'web/frontend/settings.html', 'web/frontend/settings.js'] ⇒ ĐẠT (phải gỡ đợt 2 trước)
+R3b bản chép thiếu bản giữ của web/backend/_v20261205_kiem_qd096.py: mã 1 (≠ 0 ⇒ bộ cài không chạy vế khởi động lại) · tệp thiếu giữ nguyên True · đã bị trả trước khi dừng 5/5 ⇒ ĐẠT (dừng đúng chỗ thiếu)
+     ⚠ ghi nhận: lệnh trả tệp từng tệp một — thiếu bản giữ ở giữa chừng thì 5 tệp trước đó ĐÃ về bản cũ (tệp tĩnh có hiệu lực ngay, không cần khởi động lại) ⇒ trước khi gỡ thật phải soát đủ bản giữ (phép R1) — R1 hôm nay đạt cả hai đợt
+R4 xoá thư mục tạm: còn 0 thư mục ⇒ ĐẠT
+bản đang phục vụ sau bài thử: không đổi (14 tệp so trước / sau)
+THU_GO_VE_BAN_CHEP_FU496=DAT
