@@ -45,8 +45,8 @@ chờ (FU-493 D3 / D4 / D2 · FU-539 K1–K3 · E2 · FU-496).
 |---|---|
 | bộ đọc lượt 04:45 | `TU_NHIEN_539D_0445=DAT` · mã thoát 0 |
 | đường đọc riêng 04:55 | mã thoát 0 · 6/6 đài đủ · cột số không đổi · cùng PID |
-| ghi tài liệu `ghi_tai_lieu_v11378.py` | điền sau khi chạy |
-| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | điền sau khi chạy |
-| bộ lọc công khai · `_v11085` · `_v11088` | điền sau khi chạy |
-| cổng báo cáo ① toàn dải · ② `V11378` | điền sau khi chạy |
-| commit | điền sau khi chạy |
+| ghi tài liệu `ghi_tai_lieu_v11378.py` | chạy khô đạt · `GHI_TAI_LIEU_V11378=XONG` · governance_seq 690 · 7 mục mở, 0 quá hạn |
+| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | `_v11062` ĐẠT · `_v11027` «Không mục nào biến mất» · `KIEM_QD101=DAT` · `KIEM_QD104=DAT` · `_v10920` không mục trôi, 1 mục chưa kết luận được (DB cũ) · sổ tương tác và `AUTOMATION_HISTORY.jsonl` mỗi tệp thêm đúng một dòng V11378 |
+| bộ lọc công khai · `_v11085` · `_v11088` | `DAY_CONG_KHAI=SACH` 4 tệp, bỏ 0 dòng · lệch riêng↔công khai 0 dòng · `PRJ_RETRACTION=SACH` ×4 · `PRJ_WINDOW=SACH` ×4 · `DIEU_HUONG_KHOP_THU_MUC=DAT` (653 thư mục, mới nhất V11378) · không tên máy, không địa chỉ |
+| cổng báo cáo ① toàn dải · ② `V11378` | ① 413/452 bản đạt (+ 39 bản nợ di sản miễn trừ) · ② 1/1 |
+| commit | kho riêng `afa0207` · kho công khai `085cbf1` |
