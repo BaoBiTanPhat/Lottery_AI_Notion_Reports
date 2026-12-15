@@ -1,0 +1,12 @@
+FU-539 · soát nhánh V5.3 so tên đài thô — DB máy chủ chỉ đọc · 16081 dòng lottery_results · 2020-01-01 → 2026-12-14
+  P1 tên đã lưu chưa quy chuẩn: theo canonical_station 1 dòng · theo canonical_station_by_context 1 dòng
+    · canonical_station   MT «Đắc Nông» → «Đắk Nông» × 1
+    · by_context          MT «Đắc Nông» → «Đắk Nông» × 1
+  P2 tách danh tính (≥ 2 dòng cùng ngày-miền quy về một đài): canonical_station 1 · by_context 1
+    · 2021-08-21 MT → «Đắk Nông»: ['Đắc Nông', 'Đắk Nông']
+    · 2021-08-21 MT → «Đắk Nông»: ['Đắc Nông', 'Đắk Nông']
+  P3 nhánh V5.3 đã thêm đài (dòng «🆕 Bổ sung … đài mới»): theo năm [['2026', 2]] · 5 tên được thêm · tên CHƯA quy chuẩn trong số đó 0
+    · 10 lần thêm gần nhất: 2026-03-28 10:07 MN TP. HCM; 2026-03-28 10:07 MN Long An; 2026-03-28 10:07 MN Bình Phước; 2026-03-28 10:38 MT Đà Nẵng; 2026-03-28 10:38 MT Đắk Nông
+  Ghi chú: P1 > 0 với by_context mà P2 = 0 nghĩa là tên lưu theo một cách quy chuẩn, chưa phải tách danh tính.
+GHI_DE_V53=KHONG_THAY_DAU_HIEU · nhánh V5.3 thêm 5 tên, 0 tên chưa quy chuẩn
+TRUNG_DANH_TINH_TRONG_DU_LIEU=1 ngày-miền (2021-08-21 MT)

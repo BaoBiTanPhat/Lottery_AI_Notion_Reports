@@ -1,0 +1,27 @@
+FU-539 · ngày vắng kết quả trong lịch sử — DB máy chủ chỉ đọc (lottery_results) · đối chiếu MB_LOTTERY_HOLIDAYS (scheduler.py)
+  MN: dữ liệu 2020-01-01 → 2026-12-14 · 2511 ngày có kết quả · 29 ngày VẮNG hẳn
+    · 2020-04-01 → 2020-04-08 (8 ngày)
+    · 2020-04-10 → 2020-04-23 (14 ngày)
+    · 2021-07-28 → 2021-07-28 (1 ngày)
+    · 2021-07-31 → 2021-08-02 (3 ngày)
+    · 2021-08-04 → 2021-08-04 (1 ngày)
+    · 2021-08-07 → 2021-08-08 (2 ngày)
+  MT: dữ liệu 2020-01-01 → 2026-12-14 · 2511 ngày có kết quả · 29 ngày VẮNG hẳn
+    · 2020-04-01 → 2020-04-08 (8 ngày)
+    · 2020-04-10 → 2020-04-23 (14 ngày)
+    · 2021-07-28 → 2021-07-28 (1 ngày)
+    · 2021-07-31 → 2021-08-02 (3 ngày)
+    · 2021-08-04 → 2021-08-04 (1 ngày)
+    · 2021-08-07 → 2021-08-08 (2 ngày)
+  MB: dữ liệu 2020-01-01 → 2026-12-14 · 2490 ngày có kết quả · 50 ngày VẮNG hẳn
+    · 2020-01-24 → 2020-01-27 (4 ngày) · quanh mùng 1 Tết 2020 (2020-01-25) · trong MB_LOTTERY_HOLIDAYS 0/4
+    · 2020-04-01 → 2020-04-22 (22 ngày) · trong MB_LOTTERY_HOLIDAYS 0/22
+    · 2021-02-11 → 2021-02-14 (4 ngày) · quanh mùng 1 Tết 2021 (2021-02-12) · trong MB_LOTTERY_HOLIDAYS 0/4
+    · 2022-01-31 → 2022-02-03 (4 ngày) · quanh mùng 1 Tết 2022 (2022-02-01) · trong MB_LOTTERY_HOLIDAYS 0/4
+    · 2023-01-21 → 2023-01-24 (4 ngày) · quanh mùng 1 Tết 2023 (2023-01-22) · trong MB_LOTTERY_HOLIDAYS 0/4
+    · 2024-02-09 → 2024-02-12 (4 ngày) · quanh mùng 1 Tết 2024 (2024-02-10) · trong MB_LOTTERY_HOLIDAYS 0/4
+    · 2025-01-28 → 2025-01-31 (4 ngày) · quanh mùng 1 Tết 2025 (2025-01-29) · trong MB_LOTTERY_HOLIDAYS 4/4
+    · 2026-02-16 → 2026-02-19 (4 ngày) · quanh mùng 1 Tết 2026 (2026-02-17) · trong MB_LOTTERY_HOLIDAYS 4/4
+  MB_LOTTERY_HOLIDAYS có các năm: 2025 (10 ngày), 2026 (8 ngày), 2027 (9 ngày)
+  Ngày trong MB_LOTTERY_HOLIDAYS (trong khoảng có dữ liệu) mà MB VẪN CÓ kết quả: 10 ['2025-02-01', '2025-02-02', '2025-04-07', '2025-04-30', '2025-05-01', '2025-09-02', '2026-04-26', '2026-04-30', '2026-05-01', '2026-09-02']
+NGAY_VANG=108 · TRONG_LICH_NGHI_MB=8 · NGOAI_LICH_NGHI=100

@@ -1,0 +1,185 @@
+{
+ "ca": {
+  "C0": {
+   "giay": 9.71,
+   "trang_thai": "CHUA_CO_MOC",
+   "moc": null,
+   "lech": [],
+   "nap_loi": {},
+   "khop_checkpoint": null,
+   "in": "model ML CHUA_CO_MOC · mốc chưa có mốc sau học · tập model hiện tại không khớp trọn checkpoint nào"
+  },
+  "C1c": {
+   "checkpoint_moi": [
+    "20261215_142357__pre_retrain"
+   ],
+   "so_loi": 0,
+   "co_checkpoint_sau": false,
+   "kiem_sau": {
+    "trang_thai": "CHUA_CO_MOC",
+    "moc": null,
+    "lech": []
+   },
+   "detail": "checkpoint=20261215_142357__pre_retrain n_tep=28 sha=b28838d20b89; retrain_all rc=0; lstm_MN=ok; lstm_MT=ok; lstm_MB=ok",
+   "dat_lai_khop_goc": true
+  },
+  "C1": {
+   "checkpoint_moi": [
+    "20261215_142400__pre_retrain",
+    "20261215_142401__post_retrain"
+   ],
+   "so_loi": 0,
+   "GIU_CHECKPOINT": 12,
+   "post_khop_hien_tai": 18,
+   "pre_khop_goc": 18,
+   "model_doi_so_voi_goc": 18,
+   "detail": "checkpoint=20261215_142400__pre_retrain n_tep=28 sha=145bb263a56d; retrain_all rc=0; lstm_MN=ok; lstm_MT=ok; lstm_MB=ok; checkpoint_sau=20261215_142401__post_retrain n_tep=28 sha=2dbd4072881b"
+  },
+  "C2": {
+   "giay": 1.24,
+   "trang_thai": "KHOP",
+   "moc": "20261215_142401__post_retrain",
+   "lech": [],
+   "nap_loi": {},
+   "khop_checkpoint": "20261215_142401__post_retrain",
+   "in": "model ML KHOP · mốc 20261215_142401__post_retrain · tập model hiện tại khớp trọn checkpoint 20261215_142401__post_retrain"
+  },
+  "C3": {
+   "giay": 1.33,
+   "trang_thai": "LECH",
+   "moc": "20261215_142401__post_retrain",
+   "lech": [
+    "meta_learner_MN.pkl",
+    "lstm_MN.pt",
+    "xgboost_MN.joblib",
+    "xgboost_MN_scaler.joblib",
+    "random-forest_MN.joblib",
+    "random-forest_MN_scaler.joblib"
+   ],
+   "nap_loi": {},
+   "khop_checkpoint": null,
+   "in": "MODEL ML KHÁC BẢN CHỤP SAU HỌC 6/18 tệp — ['meta_learner_MN.pkl', 'lstm_MN.pt', 'xgboost_MN.joblib', 'xgboost_MN_scaler.joblib', 'random-forest_MN.joblib', 'random-forest_MN_scaler.joblib'] · mốc 20261215_142401__post_retrain · tập model hiện tại không khớp trọn checkpoint nào. Model vẫn nạp được nên lượt sáng vẫn chạy; nếu không ai thay tay thì model đang dùng KHÔNG phải model vừa học."
+  },
+  "C4": {
+   "giay": 1.32,
+   "trang_thai": "KHOP",
+   "moc": "20261215_142401__post_retrain",
+   "lech": [],
+   "nap_loi": {},
+   "khop_checkpoint": "20261215_142401__post_retrain",
+   "in": "model ML KHOP · mốc 20261215_142401__post_retrain · tập model hiện tại khớp trọn checkpoint 20261215_142401__post_retrain",
+   "da_go": [
+    "lstm_MN.pt",
+    "meta_learner_MN.pkl",
+    "random-forest_MN.joblib",
+    "random-forest_MN_scaler.joblib",
+    "xgboost_MN.joblib",
+    "xgboost_MN_scaler.joblib"
+   ],
+   "bang_model_vua_hoc": true
+  },
+  "C5": {
+   "lan1": {
+    "trang_thai": "NAP_LOI",
+    "nap_loi": {
+     "xgboost_MN.joblib": "KeyError: 229"
+    },
+    "in": "=== D4 van tay model · 2026-12-15 14:24 gio VN · GHI ===\nMODEL ML NẠP LỖI 1/18 tệp — xgboost_MN.joblib: KeyError: 229. Lượt sáng sẽ mất phiếu model đó (hoặc huỷ cả lượt nếu tệp rỗng / thiếu). Mốc so: 20261215_142401__post_retrain · tập model hiện tại không khớp trọn checkpoint nào.\n  ghi MODEL_LOAD_FAIL CRITICAL\nVAN_TAY_MODEL=NAP_LOI · moc=20261215_142401__post_retrain · lech=1 · nap_loi=1 · khop_checkpoint=None\n"
+   },
+   "lan2_in": "mất phiếu model đó (hoặc huỷ cả lượt nếu tệp rỗng / thiếu). Mốc so: 20261215_142401__post_retrain · tập model hiện tại không khớp trọn checkpoint nào.\n  MODEL_LOAD_FAIL đã có cho sự cố này (bỏ qua)\nVAN_TAY_MODEL=NAP_LOI · moc=20261215_142401__post_retrain · lech=1 · nap_loi=1 · khop_checkpoint=None\n",
+   "dong_canh_bao": [
+    1,
+    "CRITICAL",
+    "MODEL ML NẠP LỖI 1/18 tệp — xgboost_MN.joblib: KeyError: 229. Lượt sáng sẽ mất phiếu model đó (hoặc huỷ cả lượt nếu tệp rỗng / thiếu). Mốc so: 20261215_142401__"
+   ]
+  },
+  "C6": {
+   "giay": 1.23,
+   "trang_thai": "NAP_LOI",
+   "moc": "20261215_142401__post_retrain",
+   "lech": [
+    "lstm_MT.pt",
+    "xgboost_MN.joblib"
+   ],
+   "nap_loi": {
+    "lstm_MT.pt": "tệp rỗng",
+    "xgboost_MN.joblib": "KeyError: 229"
+   },
+   "khop_checkpoint": null,
+   "in": "MODEL ML NẠP LỖI 2/18 tệp — lstm_MT.pt: tệp rỗng; xgboost_MN.joblib: KeyError: 229. Lượt sáng sẽ mất phiếu model đó (hoặc huỷ cả lượt nếu tệp rỗng / thiếu). Mốc so: 20261215_142401__post_retrain · tập model hiện tại không khớp trọn checkpoint nào."
+  },
+  "C7": {
+   "giay": 1.25,
+   "trang_thai": "KHOP",
+   "moc": "20261215_142401__post_retrain",
+   "lech": [],
+   "nap_loi": {},
+   "khop_checkpoint": "20261215_142401__post_retrain",
+   "in": "model ML KHOP · mốc 20261215_142401__post_retrain · tập model hiện tại khớp trọn checkpoint 20261215_142401__post_retrain",
+   "da_go": [
+    "lstm_MT.pt",
+    "xgboost_MN.joblib"
+   ],
+   "bang_model_vua_hoc": true
+  },
+  "C8": {
+   "giay": 1.35,
+   "trang_thai": "LECH",
+   "moc": "20261215_142401__post_retrain",
+   "lech": [
+    "meta_learner_MN.pkl",
+    "meta_learner_MT.pkl",
+    "meta_learner_MB.pkl",
+    "lstm_MN.pt",
+    "lstm_MT.pt",
+    "lstm_MB.pt",
+    "xgboost_MN.joblib",
+    "xgboost_MT.joblib",
+    "xgboost_MB.joblib",
+    "xgboost_MN_scaler.joblib",
+    "xgboost_MT_scaler.joblib",
+    "xgboost_MB_scaler.joblib",
+    "random-forest_MN.joblib",
+    "random-forest_MT.joblib",
+    "random-forest_MB.joblib",
+    "random-forest_MN_scaler.joblib",
+    "random-forest_MT_scaler.joblib",
+    "random-forest_MB_scaler.joblib"
+   ],
+   "nap_loi": {},
+   "khop_checkpoint": "20261215_142400__pre_retrain",
+   "in": "MODEL ML KHÁC BẢN CHỤP SAU HỌC 18/18 tệp — ['meta_learner_MN.pkl', 'meta_learner_MT.pkl', 'meta_learner_MB.pkl', 'lstm_MN.pt', 'lstm_MT.pt', 'lstm_MB.pt', 'xgboost_MN.joblib', 'xgboost_MT.joblib'] · mốc 20261215_142401__post_retrain · tập model hiện tại khớp trọn checkpoint 20261215_142400__pre_retrain. Model vẫn nạp được nên lượt sáng vẫn chạy; nếu không ai thay tay thì model đang dùng KHÔNG phải model vừa học.",
+   "bang_model_goc": true
+  },
+  "C9": {
+   "so_loi": 0,
+   "co_dau_that_bai": true,
+   "detail": "checkpoint=20261215_142418__pre_retrain n_tep=28 sha=58d8cc82179d; retrain_all rc=0; lstm_MN=ok; lstm_MT=ok; lstm_MB=ok; CHECKPOINT_SAU_THAT_BAI OSError('gia loi ghi checkpoint sau')",
+   "goc_chup": "None"
+  },
+  "C10": {
+   "da_xoa": [
+    "20261110_020000__pre_retrain",
+    "20261110_020005__post_retrain",
+    "20261111_020000__pre_retrain",
+    "20261111_020005__post_retrain"
+   ],
+   "con_lai": 12,
+   "cu_nhat_con": "20261112_020000__pre_retrain",
+   "moi_nhat_con": "20261117_020005__post_retrain"
+  }
+ },
+ "chan": [],
+ "nguon_hoc_gia": "20261206_020000__pre_retrain",
+ "PRE": "20261215_142400__pre_retrain",
+ "POST": "20261215_142401__post_retrain",
+ "checkpoint_cuoi": [
+  "20261206_020000__pre_retrain",
+  "20261213_020000__pre_retrain",
+  "20261215_142400__pre_retrain",
+  "20261215_142401__post_retrain",
+  "20261215_142418__pre_retrain"
+ ],
+ "stderr_cuoi": "",
+ "guard_kho_khop_phuc_vu": true
+}

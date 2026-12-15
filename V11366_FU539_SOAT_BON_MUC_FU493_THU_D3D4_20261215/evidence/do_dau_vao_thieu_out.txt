@@ -1,0 +1,4 @@
+FU-539 · miền sau dự đoán khi miền trước thiếu đài — dấu [UPSTREAM_COVERAGE] trong scheduler_logs (giờ log_time là UTC naive, cộng 7 để ra giờ VN) · 494 dòng · 2026-04-12 10:32 → 2026-12-14 10:30 UTC
+  đủ (✅ và không dấu thiếu) theo tháng: 2026-04 39, 2026-05 62, 2026-06 60, 2026-07 62, 2026-08 61, 2026-09 60, 2026-10 62, 2026-11 60, 2026-12 28
+  KHÔNG đủ theo tháng: không có
+DAU_VAO_THIEU=0 · DAU_VAO_DU=494

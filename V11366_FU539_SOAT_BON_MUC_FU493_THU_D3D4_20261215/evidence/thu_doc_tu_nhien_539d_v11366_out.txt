@@ -1,0 +1,32 @@
+  ✓ C0 đọc 12:33 chưa lượt nào chạy (ca đạt giả cũ): CHUA_TOI_GIO (mong CHUA_TOI_GIO)
+  ✓ C1 đọc 17:16 đủ MN 17:05 + cảnh báo 17:10: DAT (mong DAT)
+  ✓ C2 thiếu lần chạy cảnh báo 17:10: TRUOT (mong TRUOT) · cảnh báo 17:10: 0 lần chạy xét ngày 2026-12-15 (phải 1)
+  ✓ C3 thiếu dòng kết quả MN 17:05: TRUOT (mong TRUOT) · lượt bổ sung 17:05 MN (sau_tran): 0 dòng kết quả (phải 1)
+  ✓ C4 hai dòng kết quả MN 17:05 (chạy chồng): TRUOT (mong TRUOT) · lượt bổ sung 17:05 MN (sau_tran): 2 dòng kết quả (phải 1)
+  ✓ C5 Traceback trong lần chạy cảnh báo: TRUOT (mong TRUOT) · Traceback 1 trong nhật ký cron; cảnh báo 17:10: kết quả ['CANH_BAO_CAO=XONG MN=DU MT=DU MB=DU'] · Traceback 1
+  ✓ C6 cảnh báo LOI_NGUON (không XONG): TRUOT (mong TRUOT) · cảnh báo 17:10: kết quả ['CANH_BAO_CAO=LOI_NGUON x'] · Traceback 0
+  ✓ C7 có BO_SUNG_DAI_LOI: TRUOT (mong TRUOT) · có dòng BO_SUNG_DAI_LOI
+  ✓ C8 crontab còn 2 dòng: TRUOT (mong TRUOT) · crontab 2/3 dòng
+  ✓ C9 khởi động lại mất job (4/5): TRUOT (mong TRUOT) · nhật ký khởi động hiện tại có 4/5 job bổ sung
+  ✓ C10 đọc 17:08: MN 17:05 đã quá 5 phút? chưa ⇒ chỉ xét phần đã tới: TRUOT (mong TRUOT) · không có mốc nào đã tới giờ để xét
+  ✓ C11 lượt sáng 04:45 đủ cả ngày: DAT (mong DAT)
+  ✓ C12 lượt sáng thiếu dòng MB 04:40: TRUOT (mong TRUOT) · lượt bổ sung 04:40 hôm sau MB (sang_hom_sau): 0 dòng kết quả (phải 1)
+  ✓ C13 lượt sáng: cảnh báo 04:45 xét SAI ngày: TRUOT (mong TRUOT) · cảnh báo 04:45 hôm sau: 0 lần chạy xét ngày 2026-12-15 (phải 1)
+  ✓ C14 đọc lượt sáng khi mới 19:50 hôm trước: CHUA_TOI_GIO (mong CHUA_TOI_GIO)
+  ✓ L1 đủ + đã dò ⇒ ĐỦ NGAY: ĐỦ NGAY — không cào (mong «ĐỦ NGAY…»)
+  ✓ L2 thêm đài rồi dò ⇒ PHẢI BỔ SUNG: PHẢI BỔ SUNG — đã thêm đài, đã dò (mong «PHẢI BỔ SUNG…»)
+  ✓ L3 đủ sẵn chưa dò ⇒ ĐỦ SẴN NHƯNG CHƯA DÒ: ĐỦ SẴN NHƯNG CHƯA DÒ — lượt này đã dò (mong «ĐỦ SẴN…»)
+  ✓ L4 còn thiếu: CÒN THIẾU (mong «CÒN THIẾU…»)
+  ✓ L5 thêm một phần vẫn thiếu: CÒN THIẾU (đã thêm một phần) (mong «CÒN THIẾU (đã thêm một phần)…»)
+  ✓ L6 lỗi: LỖI (mong «LỖI…»)
+  ✓ L7 dòng khoá (miền rỗng) ⇒ BỎ QUA lượt khác đang chạy: BỎ QUA — lượt bổ sung khác đang chạy (mong «BỎ QUA — lượt bổ sung khác…»)
+  ✓ L8 job chính đang chạy: BỎ QUA — job cào chính đang chạy (mong «BỎ QUA — job cào chính…»)
+  ✓ S1 không đổi gì ⇒ không lỗi, đủ 3 miền có kết luận: lỗi 0 · miền không kết luận 0 (mong lỗi 0 · 0)
+  ✓ S2 bundle MN đổi số sau chụp ⇒ LỖI: lỗi 1 · miền không kết luận 0 (mong lỗi ≥1 · 0)
+  ✓ S3 dự đoán MB biến mất ⇒ LỖI: lỗi 1 · miền không kết luận 0 (mong lỗi ≥1 · 0)
+  ✓ S4 dòng dự đoán mới sau chụp ⇒ chỉ ghi ra, không lỗi: lỗi 0 · miền không kết luận 0 (mong lỗi 0 · 0)
+  ✓ S5 chụp 15:40 (trước hạn MN) + 17:30 (sau lượt bổ sung MN) ⇒ MN không kết luận: lỗi 0 · miền không kết luận 1 (mong lỗi 0 · 1)
+  ✓ S6 chụp MN lúc 17:06 (sau lượt bổ sung) ⇒ MN không kết luận dù số đổi: lỗi 0 · miền không kết luận 1 (mong lỗi 0 · 1)
+  ✓ S7 lúc chụp MB chưa có dòng ⇒ MB không kết luận: lỗi 0 · miền không kết luận 1 (mong lỗi 0 · 1)
+  ✓ S8 không có bản chụp nào ⇒ cả 3 miền không kết luận, không lỗi giả: lỗi 0 · miền không kết luận 3 (mong lỗi 0 · 3)
+THU_DOC_TU_NHIEN_539D=DAT · 31/31
