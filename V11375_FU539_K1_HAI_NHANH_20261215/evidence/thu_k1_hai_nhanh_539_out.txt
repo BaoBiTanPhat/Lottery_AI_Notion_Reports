@@ -1,0 +1,648 @@
+FU-539 K1 · QD-104 — chạy tới HAI NHÁNH CHƯA THỬ của bản vá thử E1+E2 (hết trần chờ khoá ⇒ chạy không khoá · hai lưới soát lại trước ghi / trước dò), cả ba miền, trên BẢN CHÉP (máy dev · khoá mạng · DB rỗng theo lược đồ production · không đụng web/backend, không đụng máy chủ). Chưa cài.
+  ngày thử 2026-12-12 (thứ Bảy: MN 4 đài · MT 3 · MB 1) · khung dùng lại: thu_dong_thoi_539.py sha 90d5175a86d8baab
+  sha mã GỐC (= kho): scheduler.py 42624287ff805250 · database.py 2279b9a538d4c51f · scraper.py a054707384a43678
+  trần chờ khoá trong bản chép: 1.5s (bản vá thử gốc 120s) · bản «va» với trần đặt lại 120 = đúng bản vá thử của thu_dong_thoi_539: ĐÚNG · bản «va_khong_luoi» không còn hai lưới: ĐÚNG
+  sha scheduler.py bản chép: va 693a8b253cc01cd3 · va_khong_luoi 7eabdf3e499b1398
+  thư mục tạm đã xoá: 4/4
+
+■ C7a_MN · MN có 3/4 (thiếu TP. HCM); lượt bổ sung 17:05 giữ khoá miền, nguồn của nó đứng chờ tới khi job cào chính bắt đầu cào; job cào chính chờ khoá quá trần 1.5s ⇒ chạy tiếp KHÔNG khoá (nguồn của nó đứng chờ lượt bổ sung xong) ⇒ lượt bổ sung phải bỏ ngay trước khi ghi; hai nguồn KHÁC nhau một ô Giải tư của TP. HCM
+  KẾT bản va: AN_TOAN
+    ✓ G1 không có dòng trùng (ngày, miền, đài) — kể cả trùng sau quy chuẩn tên
+    ✓ G2 đài có sẵn trước khi các luồng chạy: nội dung + giờ tạo GIỮ NGUYÊN
+    ✓ G3 nội dung cuối mỗi đài = đúng một bản nguồn hợp lệ của ca (băm prizes_json)
+    ✓ G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối
+    ✓ G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò
+    ✓ G5a trạng thái chấm predictions cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G5b trạng thái chấm final_bundles cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G6 không lần chấm nào khi còn thiếu đài
+    ✓ G7 lần chấm CUỐI (dự đoán + bundle) dùng bộ đuôi KHỚP dữ liệu cuối DB
+    ✓ G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại»
+    ✓ G9 lần chốt sổ cuối (closeout: bảng vốn chấm nháy đọc lại DB) chạy SAU lần ghi cuối
+    ✓ G10 luồng bổ sung không gọi hàm dự đoán nào (QD-103)
+    ✓ G11 không lỗi văng ra ngoài luồng; không luồng nào treo
+    ✓ G12 cờ mn_verified = 1 KHI VÀ CHỈ KHI dữ liệu cuối đủ đài + đủ thẻ giải (không khoá L1 lúc còn thiếu, không bỏ sót dò)
+    ✓ G13 cờ mn_updated = 1 khi DB đã có kết quả miền (main.py:18295 coi cờ 0 khi đủ là «cờ cũ»)
+    ✓ DUNG dựng được: job cào chính hết trần chờ 1.5s, chạy tiếp không khoá và gọi nguồn trong lúc nguồn của lượt bổ sung đang đứng chờ nó
+    ✓ S1 lượt bổ sung soát lại ngay trước khi ghi ⇒ dấu SKIP «soát lại trước khi ghi», KHÔNG ghi, KHÔNG chấm
+    ✓ S2 job cào chính ghi TP. HCM và chấm
+    ✓ S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+  [va] dòng thời gian (ms thật từ đầu ca · giờ giả VN · luồng):
+         159.7ms 17:05:00.000 [B         ] bat_dau: _run_bo_sung_dai_job(MN, sau_tran)
+         444.7ms 17:05:00.281 [B         ] doc: MN: 3 đài (lần đọc thứ 1 của luồng)
+         451.8ms 17:05:00.297 [B         ] cao_bat_dau: MN
+         452.7ms 17:05:00.297 [MainThread] dieu_phoi: bắt đầu luồng A sau mốc «B_dang_cao»: đã có
+         453.0ms 17:05:00.297 [A         ] bat_dau: job cào chính _sync_auto_update(MN)
+        2057.1ms 17:05:01.891 [A         ] doc: MN: 3 đài (lần đọc thứ 1 của luồng)
+        2064.4ms 17:05:01.906 [A         ] cao_bat_dau: MN
+        2065.3ms 17:05:01.906 [B         ] nguon_cho: xsdp chờ «A_dang_cao»: đã có
+        2117.9ms 17:05:01.953 [B         ] cao_xong: MN: 4 đài · lỗi=không
+        2153.8ms 17:05:02.000 [B         ] ket_thuc: 
+        2153.9ms 17:05:02.000 [A         ] nguon_cho: xsdp chờ «B_xong»: đã có
+        2206.5ms 17:05:02.047 [A         ] cao_xong: MN: 4 đài · lỗi=không
+        2237.8ms 17:05:02.078 [A         ] ghi: MN TP. HCM sha=94145867eaaf
+        2277.2ms 17:05:02.109 [A         ] doc: MN: 4 đài (lần đọc thứ 2 của luồng)
+        2277.3ms 17:05:02.109 [A         ] cham_du_doan: MN: 72 đuôi sha=99b48bf38a63 · 4 đài · force_reverify
+        2443.0ms 17:05:02.281 [A         ] cham_du_doan_xong: MN: 4 model · khoá (giữ kết quả cũ) 0
+        2595.2ms 17:05:02.437 [A         ] cham_du_doan: MN: 72 đuôi sha=99b48bf38a63 · 4 đài
+        2603.2ms 17:05:02.437 [A         ] cham_du_doan_xong: MN: 4 model · khoá (giữ kết quả cũ) 4
+        2603.4ms 17:05:02.437 [A         ] cham_bundle: MN: 72 đuôi sha=99b48bf38a63 · 4 đài
+        2794.0ms 17:05:02.641 [A         ] co: mn_verified=1
+        2941.4ms 17:05:02.781 [A         ] ket_thuc: 
+  [va] số lần chấm MN: A: dự đoán 2 / bundle 1
+  [va] lottery_results cuối MN: Bình Phước sha=65dcdaf5de5d tạo=16:59:00.031 · Hậu Giang sha=a812ad246680 tạo=16:59:00.062 · Long An sha=2394092cb015 tạo=16:59:00+07: · TP. HCM sha=94145867eaaf tạo=17:05:02.047
+  [va] bản nguồn: MN_P[TP. HCM]=94145867eaaf · MN_XB[TP. HCM]=ccceaee4854c
+  [va] daily_stats MN: {'mn_updated': 1, 'mn_verified': 1}
+  [va] nhật ký bổ sung WARNING: [BO_SUNG_DAI_SKIP] MN 2026-12-12 (lượt sau_tran): soát lại trước khi ghi: job cào chính đã bắt đầu hoặc miền đã dò trong lúc lượt này cào — không ghi, không dò
+  [va] nhật ký job chính: [FU539_KHOA_MIEN] MN: lượt bổ sung giữ khoá miền quá 1.5s — job cào chính chạy tiếp KHÔNG khoá (lượt bổ sung soát lại cờ trước khi ghi / dò)
+  [va] nhật ký job chính: 🆕 Bổ sung 1 đài mới cho MN: ['TP. HCM'] (tổng: 4 đài)
+  [va] nhật ký job chính: 🔄 Re-verify MN với 4 đài đầy đủ (force_reverify=True)
+  KẾT bản va_khong_luoi: RUI_RO — mức NẶNG: G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối · G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò · G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · S1 lượt bổ sung soát lại ngay trước khi ghi ⇒ dấu SKIP «soát lại trước khi ghi», KHÔNG ghi, KHÔNG chấm · S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+    ✓ G1 không có dòng trùng (ngày, miền, đài) — kể cả trùng sau quy chuẩn tên
+    ✓ G2 đài có sẵn trước khi các luồng chạy: nội dung + giờ tạo GIỮ NGUYÊN
+    ✓ G3 nội dung cuối mỗi đài = đúng một bản nguồn hợp lệ của ca (băm prizes_json)
+    ✗ G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối
+    ✗ G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò
+    ✓ G5a trạng thái chấm predictions cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G5b trạng thái chấm final_bundles cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G6 không lần chấm nào khi còn thiếu đài
+    ✓ G7 lần chấm CUỐI (dự đoán + bundle) dùng bộ đuôi KHỚP dữ liệu cuối DB
+    ✗ G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại»
+    ✓ G9 lần chốt sổ cuối (closeout: bảng vốn chấm nháy đọc lại DB) chạy SAU lần ghi cuối
+    ✓ G10 luồng bổ sung không gọi hàm dự đoán nào (QD-103)
+    ✓ G11 không lỗi văng ra ngoài luồng; không luồng nào treo
+    ✓ G12 cờ mn_verified = 1 KHI VÀ CHỈ KHI dữ liệu cuối đủ đài + đủ thẻ giải (không khoá L1 lúc còn thiếu, không bỏ sót dò)
+    ✓ G13 cờ mn_updated = 1 khi DB đã có kết quả miền (main.py:18295 coi cờ 0 khi đủ là «cờ cũ»)
+    ✓ DUNG dựng được: job cào chính hết trần chờ 1.5s, chạy tiếp không khoá và gọi nguồn trong lúc nguồn của lượt bổ sung đang đứng chờ nó
+    ✗ S1 lượt bổ sung soát lại ngay trước khi ghi ⇒ dấu SKIP «soát lại trước khi ghi», KHÔNG ghi, KHÔNG chấm
+    ✓ S2 job cào chính ghi TP. HCM và chấm
+    ✗ S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+  [va_khong_luoi] dòng thời gian (ms thật từ đầu ca · giờ giả VN · luồng):
+         154.2ms 17:05:00.000 [B         ] bat_dau: _run_bo_sung_dai_job(MN, sau_tran)
+         460.9ms 17:05:00.297 [B         ] doc: MN: 3 đài (lần đọc thứ 1 của luồng)
+         468.6ms 17:05:00.313 [B         ] cao_bat_dau: MN
+         469.4ms 17:05:00.313 [MainThread] dieu_phoi: bắt đầu luồng A sau mốc «B_dang_cao»: đã có
+         469.7ms 17:05:00.313 [A         ] bat_dau: job cào chính _sync_auto_update(MN)
+        2061.7ms 17:05:01.906 [A         ] doc: MN: 3 đài (lần đọc thứ 1 của luồng)
+        2068.9ms 17:05:01.906 [A         ] cao_bat_dau: MN
+        2069.8ms 17:05:01.906 [B         ] nguon_cho: xskt chờ «A_dang_cao»: đã có
+        2122.8ms 17:05:01.969 [B         ] cao_xong: MN: 4 đài · lỗi=không
+        2130.1ms 17:05:01.969 [B         ] doc: MN: 3 đài (lần đọc thứ 2 của luồng)
+        2153.2ms 17:05:02.000 [B         ] ghi: MN TP. HCM sha=ccceaee4854c
+        2190.5ms 17:05:02.031 [B         ] doc: MN: 4 đài (lần đọc thứ 3 của luồng)
+        2190.7ms 17:05:02.031 [B         ] cham_du_doan: MN: 72 đuôi sha=8557379a001e · 4 đài
+        2302.7ms 17:05:02.141 [B         ] cham_du_doan_xong: MN: 4 model · khoá (giữ kết quả cũ) 0
+        2302.9ms 17:05:02.141 [B         ] cham_bundle: MN: 72 đuôi sha=8557379a001e · 4 đài
+        2363.5ms 17:05:02.203 [B         ] co: mn_updated=1
+        2395.3ms 17:05:02.234 [B         ] co: mn_verified=1
+        2483.2ms 17:05:02.328 [B         ] ket_thuc: 
+        2483.4ms 17:05:02.328 [A         ] nguon_cho: minhngoc chờ «B_xong»: đã có
+        2535.7ms 17:05:02.375 [A         ] cao_xong: MN: 4 đài · lỗi=không
+        2566.7ms 17:05:02.406 [A         ] ghi: MN TP. HCM sha=94145867eaaf
+        2606.0ms 17:05:02.453 [A         ] doc: MN: 4 đài (lần đọc thứ 2 của luồng)
+        2606.2ms 17:05:02.453 [A         ] cham_du_doan: MN: 72 đuôi sha=99b48bf38a63 · 4 đài · force_reverify
+        2756.0ms 17:05:02.594 [A         ] cham_du_doan_xong: MN: 4 model · khoá (giữ kết quả cũ) 0
+        2943.2ms 17:05:02.781 [A         ] cham_du_doan: MN: 72 đuôi sha=99b48bf38a63 · 4 đài
+        2955.3ms 17:05:02.797 [A         ] cham_du_doan_xong: MN: 4 model · khoá (giữ kết quả cũ) 4
+        2955.6ms 17:05:02.797 [A         ] cham_bundle: MN: 72 đuôi sha=99b48bf38a63 · 4 đài
+        3080.1ms 17:05:02.922 [A         ] co: mn_verified=1
+        3162.4ms 17:05:03.000 [A         ] ket_thuc: 
+  [va_khong_luoi] số lần chấm MN: A: dự đoán 2 / bundle 1 · B: dự đoán 1 / bundle 1
+  [va_khong_luoi] lottery_results cuối MN: Bình Phước sha=65dcdaf5de5d tạo=16:59:00.016 · Hậu Giang sha=a812ad246680 tạo=16:59:00.047 · Long An sha=2394092cb015 tạo=16:59:00+07: · TP. HCM sha=94145867eaaf tạo=17:05:02.375
+  [va_khong_luoi] bản nguồn: MN_P[TP. HCM]=94145867eaaf · MN_XB[TP. HCM]=ccceaee4854c
+  [va_khong_luoi] daily_stats MN: {'mn_updated': 1, 'mn_verified': 1}
+  [va_khong_luoi] nhật ký bổ sung INFO: [BO_SUNG_DAI_INSERTED] MN 2026-12-12 (lượt sau_tran): thêm 1 đài ['TP. HCM'] (trước 3/4) · nguồn trả 4 đài
+  [va_khong_luoi] nhật ký bổ sung INFO: [BO_SUNG_DAI_VERIFIED] MN 2026-12-12 (lượt sau_tran): đủ 4/4 đài · đã dò · thêm ['TP. HCM'] · KHÔNG gọi dự đoán (QD-103: lượt bổ sung chỉ điền kết quả + dò)
+  [va_khong_luoi] nhật ký job chính: [FU539_KHOA_MIEN] MN: lượt bổ sung giữ khoá miền quá 1.5s — job cào chính chạy tiếp KHÔNG khoá (lượt bổ sung soát lại cờ trước khi ghi / dò)
+  [va_khong_luoi] nhật ký job chính: 🆕 Bổ sung 1 đài mới cho MN: ['TP. HCM'] (tổng: 4 đài)
+  [va_khong_luoi] nhật ký job chính: 🔄 Re-verify MN với 4 đài đầy đủ (force_reverify=True)
+
+■ C7b_MN · MN có 3/4; lượt bổ sung 17:05 giữ khoá miền, cào + ghi TP. HCM rồi đứng chờ sau lần đọc DB thứ 3 (trước khi dò) tới khi job cào chính xong; job cào chính hết trần chờ 1.5s, chạy KHÔNG khoá và dò ⇒ lượt bổ sung phải bỏ ngay trước khi dò; hai nguồn KHÁC nhau một ô Giải tư của TP. HCM
+  KẾT bản va: AN_TOAN
+    ✓ G1 không có dòng trùng (ngày, miền, đài) — kể cả trùng sau quy chuẩn tên
+    ✓ G2 đài có sẵn trước khi các luồng chạy: nội dung + giờ tạo GIỮ NGUYÊN
+    ✓ G3 nội dung cuối mỗi đài = đúng một bản nguồn hợp lệ của ca (băm prizes_json)
+    ✓ G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối
+    ✓ G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò
+    ✓ G5a trạng thái chấm predictions cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G5b trạng thái chấm final_bundles cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G6 không lần chấm nào khi còn thiếu đài
+    ✓ G7 lần chấm CUỐI (dự đoán + bundle) dùng bộ đuôi KHỚP dữ liệu cuối DB
+    ✓ G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại»
+    ✓ G9 lần chốt sổ cuối (closeout: bảng vốn chấm nháy đọc lại DB) chạy SAU lần ghi cuối
+    ✓ G10 luồng bổ sung không gọi hàm dự đoán nào (QD-103)
+    ✓ G11 không lỗi văng ra ngoài luồng; không luồng nào treo
+    ✓ G12 cờ mn_verified = 1 KHI VÀ CHỈ KHI dữ liệu cuối đủ đài + đủ thẻ giải (không khoá L1 lúc còn thiếu, không bỏ sót dò)
+    ✓ G13 cờ mn_updated = 1 khi DB đã có kết quả miền (main.py:18295 coi cờ 0 khi đủ là «cờ cũ»)
+    ✓ DUNG dựng được: lượt bổ sung ghi TP. HCM rồi đứng chờ trước khi dò; job cào chính hết trần chờ 1.5s, chạy không khoá và dò trong lúc đó
+    ✓ S1 lượt bổ sung soát lại ngay trước khi dò ⇒ dấu SKIP «soát lại trước khi dò», KHÔNG chấm
+    ✓ S2 job cào chính dò (≥1 lần chấm bundle)
+    ✓ S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+  [va] dòng thời gian (ms thật từ đầu ca · giờ giả VN · luồng):
+         134.1ms 17:05:00.000 [B         ] bat_dau: _run_bo_sung_dai_job(MN, sau_tran)
+         460.7ms 17:05:00.328 [B         ] doc: MN: 3 đài (lần đọc thứ 1 của luồng)
+         470.4ms 17:05:00.328 [B         ] cao_bat_dau: MN
+         471.1ms 17:05:00.328 [MainThread] dieu_phoi: bắt đầu luồng A sau mốc «B_dang_cao»: đã có
+         471.4ms 17:05:00.328 [A         ] bat_dau: job cào chính _sync_auto_update(MN)
+         523.9ms 17:05:00.391 [B         ] cao_xong: MN: 4 đài · lỗi=không
+         538.0ms 17:05:00.406 [B         ] doc: MN: 3 đài (lần đọc thứ 2 của luồng)
+         556.6ms 17:05:00.422 [B         ] ghi: MN TP. HCM sha=ccceaee4854c
+         580.9ms 17:05:00.438 [B         ] doc: MN: 4 đài (lần đọc thứ 3 của luồng)
+        2074.0ms 17:05:01.938 [A         ] doc: MN: 4 đài (lần đọc thứ 1 của luồng)
+        2081.3ms 17:05:01.938 [A         ] cao_bat_dau: MN
+        2134.4ms 17:05:02.000 [A         ] cao_xong: MN: 4 đài · lỗi=không
+        2252.5ms 17:05:02.110 [A         ] cham_du_doan: MN: 72 đuôi sha=8557379a001e · 4 đài
+        2383.6ms 17:05:02.250 [A         ] cham_du_doan_xong: MN: 4 model · khoá (giữ kết quả cũ) 0
+        2383.8ms 17:05:02.250 [A         ] cham_bundle: MN: 72 đuôi sha=8557379a001e · 4 đài
+        2538.7ms 17:05:02.406 [A         ] co: mn_verified=1
+        2654.6ms 17:05:02.516 [A         ] ket_thuc: 
+        2654.7ms 17:05:02.516 [B         ] dung_chen: TRỄ CHÈN sau lần đọc thứ 3 (khe đọc lại → ghi): chờ «A_xong» đã có
+        2688.0ms 17:05:02.547 [B         ] ket_thuc: 
+  [va] số lần chấm MN: A: dự đoán 1 / bundle 1
+  [va] lottery_results cuối MN: Bình Phước sha=65dcdaf5de5d tạo=16:59:00.015 · Hậu Giang sha=a812ad246680 tạo=16:59:00.047 · Long An sha=2394092cb015 tạo=16:59:00+07: · TP. HCM sha=ccceaee4854c tạo=17:05:00.406
+  [va] bản nguồn: MN_P[TP. HCM]=94145867eaaf · MN_XB[TP. HCM]=ccceaee4854c
+  [va] daily_stats MN: {'mn_updated': 1, 'mn_verified': 1}
+  [va] nhật ký bổ sung INFO: [BO_SUNG_DAI_INSERTED] MN 2026-12-12 (lượt sau_tran): thêm 1 đài ['TP. HCM'] (trước 3/4) · nguồn trả 4 đài
+  [va] nhật ký bổ sung WARNING: [BO_SUNG_DAI_SKIP] MN 2026-12-12 (lượt sau_tran): soát lại trước khi dò: miền đã dò hoặc job cào chính đang chạy — không dò lại
+  [va] nhật ký job chính: [FU539_KHOA_MIEN] MN: lượt bổ sung giữ khoá miền quá 1.5s — job cào chính chạy tiếp KHÔNG khoá (lượt bổ sung soát lại cờ trước khi ghi / dò)
+  KẾT bản va_khong_luoi: RUI_RO — mức NẶNG: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · S1 lượt bổ sung soát lại ngay trước khi dò ⇒ dấu SKIP «soát lại trước khi dò», KHÔNG chấm · S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+    ✓ G1 không có dòng trùng (ngày, miền, đài) — kể cả trùng sau quy chuẩn tên
+    ✓ G2 đài có sẵn trước khi các luồng chạy: nội dung + giờ tạo GIỮ NGUYÊN
+    ✓ G3 nội dung cuối mỗi đài = đúng một bản nguồn hợp lệ của ca (băm prizes_json)
+    ✓ G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối
+    ✓ G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò
+    ✓ G5a trạng thái chấm predictions cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G5b trạng thái chấm final_bundles cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G6 không lần chấm nào khi còn thiếu đài
+    ✓ G7 lần chấm CUỐI (dự đoán + bundle) dùng bộ đuôi KHỚP dữ liệu cuối DB
+    ✗ G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại»
+    ✓ G9 lần chốt sổ cuối (closeout: bảng vốn chấm nháy đọc lại DB) chạy SAU lần ghi cuối
+    ✓ G10 luồng bổ sung không gọi hàm dự đoán nào (QD-103)
+    ✓ G11 không lỗi văng ra ngoài luồng; không luồng nào treo
+    ✓ G12 cờ mn_verified = 1 KHI VÀ CHỈ KHI dữ liệu cuối đủ đài + đủ thẻ giải (không khoá L1 lúc còn thiếu, không bỏ sót dò)
+    ✓ G13 cờ mn_updated = 1 khi DB đã có kết quả miền (main.py:18295 coi cờ 0 khi đủ là «cờ cũ»)
+    ✓ DUNG dựng được: lượt bổ sung ghi TP. HCM rồi đứng chờ trước khi dò; job cào chính hết trần chờ 1.5s, chạy không khoá và dò trong lúc đó
+    ✗ S1 lượt bổ sung soát lại ngay trước khi dò ⇒ dấu SKIP «soát lại trước khi dò», KHÔNG chấm
+    ✓ S2 job cào chính dò (≥1 lần chấm bundle)
+    ✗ S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+  [va_khong_luoi] dòng thời gian (ms thật từ đầu ca · giờ giả VN · luồng):
+         106.2ms 17:05:00.000 [B         ] bat_dau: _run_bo_sung_dai_job(MN, sau_tran)
+         441.5ms 17:05:00.328 [B         ] doc: MN: 3 đài (lần đọc thứ 1 của luồng)
+         455.4ms 17:05:00.344 [B         ] cao_bat_dau: MN
+         456.5ms 17:05:00.344 [MainThread] dieu_phoi: bắt đầu luồng A sau mốc «B_dang_cao»: đã có
+         456.9ms 17:05:00.344 [A         ] bat_dau: job cào chính _sync_auto_update(MN)
+         509.3ms 17:05:00.391 [B         ] cao_xong: MN: 4 đài · lỗi=không
+         517.3ms 17:05:00.406 [B         ] doc: MN: 3 đài (lần đọc thứ 2 của luồng)
+         536.8ms 17:05:00.422 [B         ] ghi: MN TP. HCM sha=ccceaee4854c
+         568.1ms 17:05:00.453 [B         ] doc: MN: 4 đài (lần đọc thứ 3 của luồng)
+        2064.2ms 17:05:01.953 [A         ] doc: MN: 4 đài (lần đọc thứ 1 của luồng)
+        2073.3ms 17:05:01.953 [A         ] cao_bat_dau: MN
+        2126.6ms 17:05:02.016 [A         ] cao_xong: MN: 4 đài · lỗi=không
+        2258.6ms 17:05:02.141 [A         ] cham_du_doan: MN: 72 đuôi sha=8557379a001e · 4 đài
+        2377.7ms 17:05:02.266 [A         ] cham_du_doan_xong: MN: 4 model · khoá (giữ kết quả cũ) 0
+        2377.9ms 17:05:02.266 [A         ] cham_bundle: MN: 72 đuôi sha=8557379a001e · 4 đài
+        2537.5ms 17:05:02.422 [A         ] co: mn_verified=1
+        2688.8ms 17:05:02.578 [A         ] ket_thuc: 
+        2689.0ms 17:05:02.578 [B         ] dung_chen: TRỄ CHÈN sau lần đọc thứ 3 (khe đọc lại → ghi): chờ «A_xong» đã có
+        2689.3ms 17:05:02.578 [B         ] cham_du_doan: MN: 72 đuôi sha=8557379a001e · 4 đài
+        2697.0ms 17:05:02.578 [B         ] cham_du_doan_xong: MN: 4 model · khoá (giữ kết quả cũ) 4
+        2697.2ms 17:05:02.578 [B         ] cham_bundle: MN: 72 đuôi sha=8557379a001e · 4 đài
+        2740.4ms 17:05:02.625 [B         ] co: mn_updated=1
+        2763.8ms 17:05:02.656 [B         ] co: mn_verified=1
+        2817.9ms 17:05:02.703 [B         ] ket_thuc: 
+  [va_khong_luoi] số lần chấm MN: A: dự đoán 1 / bundle 1 · B: dự đoán 1 / bundle 1
+  [va_khong_luoi] lottery_results cuối MN: Bình Phước sha=65dcdaf5de5d tạo=16:59:00.016 · Hậu Giang sha=a812ad246680 tạo=16:59:00.032 · Long An sha=2394092cb015 tạo=16:59:00+07: · TP. HCM sha=ccceaee4854c tạo=17:05:00.406
+  [va_khong_luoi] bản nguồn: MN_P[TP. HCM]=94145867eaaf · MN_XB[TP. HCM]=ccceaee4854c
+  [va_khong_luoi] daily_stats MN: {'mn_updated': 1, 'mn_verified': 1}
+  [va_khong_luoi] nhật ký bổ sung INFO: [BO_SUNG_DAI_INSERTED] MN 2026-12-12 (lượt sau_tran): thêm 1 đài ['TP. HCM'] (trước 3/4) · nguồn trả 4 đài
+  [va_khong_luoi] nhật ký bổ sung INFO: [BO_SUNG_DAI_VERIFIED] MN 2026-12-12 (lượt sau_tran): đủ 4/4 đài · đã dò · thêm ['TP. HCM'] · KHÔNG gọi dự đoán (QD-103: lượt bổ sung chỉ điền kết quả + dò)
+  [va_khong_luoi] nhật ký job chính: [FU539_KHOA_MIEN] MN: lượt bổ sung giữ khoá miền quá 1.5s — job cào chính chạy tiếp KHÔNG khoá (lượt bổ sung soát lại cờ trước khi ghi / dò)
+
+■ C7a_MT · MT có 2/3 (thiếu Đắk Nông); lượt bổ sung 18:05 giữ khoá miền, nguồn của nó đứng chờ tới khi job cào chính bắt đầu cào; job cào chính chờ khoá quá trần 1.5s ⇒ chạy tiếp KHÔNG khoá (nguồn của nó đứng chờ lượt bổ sung xong) ⇒ lượt bổ sung phải bỏ ngay trước khi ghi; hai nguồn KHÁC nhau một ô Giải tư của Đắk Nông
+  KẾT bản va: AN_TOAN
+    ✓ G1 không có dòng trùng (ngày, miền, đài) — kể cả trùng sau quy chuẩn tên
+    ✓ G2 đài có sẵn trước khi các luồng chạy: nội dung + giờ tạo GIỮ NGUYÊN
+    ✓ G3 nội dung cuối mỗi đài = đúng một bản nguồn hợp lệ của ca (băm prizes_json)
+    ✓ G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối
+    ✓ G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò
+    ✓ G5a trạng thái chấm predictions cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G5b trạng thái chấm final_bundles cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G6 không lần chấm nào khi còn thiếu đài
+    ✓ G7 lần chấm CUỐI (dự đoán + bundle) dùng bộ đuôi KHỚP dữ liệu cuối DB
+    ✓ G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại»
+    ✓ G9 lần chốt sổ cuối (closeout: bảng vốn chấm nháy đọc lại DB) chạy SAU lần ghi cuối
+    ✓ G10 luồng bổ sung không gọi hàm dự đoán nào (QD-103)
+    ✓ G11 không lỗi văng ra ngoài luồng; không luồng nào treo
+    ✓ G12 cờ mt_verified = 1 KHI VÀ CHỈ KHI dữ liệu cuối đủ đài + đủ thẻ giải (không khoá L1 lúc còn thiếu, không bỏ sót dò)
+    ✓ G13 cờ mt_updated = 1 khi DB đã có kết quả miền (main.py:18295 coi cờ 0 khi đủ là «cờ cũ»)
+    ✓ DUNG dựng được: job cào chính hết trần chờ 1.5s, chạy tiếp không khoá và gọi nguồn trong lúc nguồn của lượt bổ sung đang đứng chờ nó
+    ✓ S1 lượt bổ sung soát lại ngay trước khi ghi ⇒ dấu SKIP «soát lại trước khi ghi», KHÔNG ghi, KHÔNG chấm
+    ✓ S2 job cào chính ghi Đắk Nông và chấm
+    ✓ S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+  [va] dòng thời gian (ms thật từ đầu ca · giờ giả VN · luồng):
+          89.0ms 18:05:00.000 [B         ] bat_dau: _run_bo_sung_dai_job(MT, sau_tran)
+         378.7ms 18:05:00.281 [B         ] doc: MT: 2 đài (lần đọc thứ 1 của luồng)
+         389.6ms 18:05:00.296 [B         ] cao_bat_dau: MT
+         390.5ms 18:05:00.296 [MainThread] dieu_phoi: bắt đầu luồng A sau mốc «B_dang_cao»: đã có
+         391.0ms 18:05:00.296 [A         ] bat_dau: job cào chính _sync_auto_update(MT)
+        1980.4ms 18:05:01.890 [A         ] doc: MT: 2 đài (lần đọc thứ 1 của luồng)
+        1990.1ms 18:05:01.890 [A         ] cao_bat_dau: MT
+        1991.1ms 18:05:01.890 [B         ] nguon_cho: xsdp chờ «A_dang_cao»: đã có
+        2043.4ms 18:05:01.953 [B         ] cao_xong: MT: 3 đài · lỗi=không
+        2066.9ms 18:05:01.968 [B         ] ket_thuc: 
+        2067.1ms 18:05:01.968 [A         ] nguon_cho: xsdp chờ «B_xong»: đã có
+        2119.6ms 18:05:02.031 [A         ] cao_xong: MT: 3 đài · lỗi=không
+        2151.1ms 18:05:02.062 [A         ] ghi: MT Đắk Nông sha=a5f25969f909
+        2187.5ms 18:05:02.093 [A         ] doc: MT: 3 đài (lần đọc thứ 2 của luồng)
+        2187.7ms 18:05:02.093 [A         ] cham_du_doan: MT: 54 đuôi sha=30c7da8f6a27 · 3 đài · force_reverify
+        2326.8ms 18:05:02.234 [A         ] cham_du_doan_xong: MT: 4 model · khoá (giữ kết quả cũ) 0
+        2472.1ms 18:05:02.375 [A         ] cham_du_doan: MT: 54 đuôi sha=30c7da8f6a27 · 3 đài
+        2480.6ms 18:05:02.390 [A         ] cham_du_doan_xong: MT: 4 model · khoá (giữ kết quả cũ) 4
+        2480.8ms 18:05:02.390 [A         ] cham_bundle: MT: 54 đuôi sha=30c7da8f6a27 · 3 đài
+        2606.4ms 18:05:02.515 [A         ] co: mt_verified=1
+        2745.0ms 18:05:02.656 [A         ] ket_thuc: 
+  [va] số lần chấm MT: A: dự đoán 2 / bundle 1
+  [va] lottery_results cuối MT: Quảng Ngãi sha=3f6c7679a425 tạo=17:59:00.016 · Đà Nẵng sha=fd7decc927f0 tạo=17:59:00+07: · Đắk Nông sha=a5f25969f909 tạo=18:05:02.031
+  [va] bản nguồn: MT_P[Đắk Nông]=a5f25969f909 · MT_XB[Đắk Nông]=969d477b4879
+  [va] daily_stats MT: {'mt_updated': 1, 'mt_verified': 1}
+  [va] nhật ký bổ sung WARNING: [BO_SUNG_DAI_SKIP] MT 2026-12-12 (lượt sau_tran): soát lại trước khi ghi: job cào chính đã bắt đầu hoặc miền đã dò trong lúc lượt này cào — không ghi, không dò
+  [va] nhật ký job chính: [FU539_KHOA_MIEN] MT: lượt bổ sung giữ khoá miền quá 1.5s — job cào chính chạy tiếp KHÔNG khoá (lượt bổ sung soát lại cờ trước khi ghi / dò)
+  [va] nhật ký job chính: 🆕 Bổ sung 1 đài mới cho MT: ['Đắk Nông'] (tổng: 3 đài)
+  [va] nhật ký job chính: 🔄 Re-verify MT với 3 đài đầy đủ (force_reverify=True)
+  KẾT bản va_khong_luoi: RUI_RO — mức NẶNG: G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối · G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò · G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · S1 lượt bổ sung soát lại ngay trước khi ghi ⇒ dấu SKIP «soát lại trước khi ghi», KHÔNG ghi, KHÔNG chấm · S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+    ✓ G1 không có dòng trùng (ngày, miền, đài) — kể cả trùng sau quy chuẩn tên
+    ✓ G2 đài có sẵn trước khi các luồng chạy: nội dung + giờ tạo GIỮ NGUYÊN
+    ✓ G3 nội dung cuối mỗi đài = đúng một bản nguồn hợp lệ của ca (băm prizes_json)
+    ✗ G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối
+    ✗ G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò
+    ✓ G5a trạng thái chấm predictions cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G5b trạng thái chấm final_bundles cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G6 không lần chấm nào khi còn thiếu đài
+    ✓ G7 lần chấm CUỐI (dự đoán + bundle) dùng bộ đuôi KHỚP dữ liệu cuối DB
+    ✗ G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại»
+    ✓ G9 lần chốt sổ cuối (closeout: bảng vốn chấm nháy đọc lại DB) chạy SAU lần ghi cuối
+    ✓ G10 luồng bổ sung không gọi hàm dự đoán nào (QD-103)
+    ✓ G11 không lỗi văng ra ngoài luồng; không luồng nào treo
+    ✓ G12 cờ mt_verified = 1 KHI VÀ CHỈ KHI dữ liệu cuối đủ đài + đủ thẻ giải (không khoá L1 lúc còn thiếu, không bỏ sót dò)
+    ✓ G13 cờ mt_updated = 1 khi DB đã có kết quả miền (main.py:18295 coi cờ 0 khi đủ là «cờ cũ»)
+    ✓ DUNG dựng được: job cào chính hết trần chờ 1.5s, chạy tiếp không khoá và gọi nguồn trong lúc nguồn của lượt bổ sung đang đứng chờ nó
+    ✗ S1 lượt bổ sung soát lại ngay trước khi ghi ⇒ dấu SKIP «soát lại trước khi ghi», KHÔNG ghi, KHÔNG chấm
+    ✓ S2 job cào chính ghi Đắk Nông và chấm
+    ✗ S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+  [va_khong_luoi] dòng thời gian (ms thật từ đầu ca · giờ giả VN · luồng):
+          97.6ms 18:05:00.000 [B         ] bat_dau: _run_bo_sung_dai_job(MT, sau_tran)
+         400.7ms 18:05:00.297 [B         ] doc: MT: 2 đài (lần đọc thứ 1 của luồng)
+         413.3ms 18:05:00.313 [B         ] cao_bat_dau: MT
+         414.3ms 18:05:00.313 [MainThread] dieu_phoi: bắt đầu luồng A sau mốc «B_dang_cao»: đã có
+         415.0ms 18:05:00.313 [A         ] bat_dau: job cào chính _sync_auto_update(MT)
+        2050.1ms 18:05:01.953 [A         ] doc: MT: 2 đài (lần đọc thứ 1 của luồng)
+        2060.4ms 18:05:01.969 [A         ] cao_bat_dau: MT
+        2061.4ms 18:05:01.969 [B         ] nguon_cho: xskt chờ «A_dang_cao»: đã có
+        2113.6ms 18:05:02.016 [B         ] cao_xong: MT: 3 đài · lỗi=không
+        2121.1ms 18:05:02.016 [B         ] doc: MT: 2 đài (lần đọc thứ 2 của luồng)
+        2138.6ms 18:05:02.047 [B         ] ghi: MT Đắk Nông sha=969d477b4879
+        2163.4ms 18:05:02.063 [B         ] doc: MT: 3 đài (lần đọc thứ 3 của luồng)
+        2163.6ms 18:05:02.063 [B         ] cham_du_doan: MT: 54 đuôi sha=11084dce8713 · 3 đài
+        2270.4ms 18:05:02.172 [B         ] cham_du_doan_xong: MT: 4 model · khoá (giữ kết quả cũ) 0
+        2270.7ms 18:05:02.172 [B         ] cham_bundle: MT: 54 đuôi sha=11084dce8713 · 3 đài
+        2316.8ms 18:05:02.219 [B         ] co: mt_updated=1
+        2347.7ms 18:05:02.250 [B         ] co: mt_verified=1
+        2455.7ms 18:05:02.360 [B         ] ket_thuc: 
+        2455.9ms 18:05:02.360 [A         ] nguon_cho: minhngoc chờ «B_xong»: đã có
+        2508.2ms 18:05:02.406 [A         ] cao_xong: MT: 3 đài · lỗi=không
+        2532.3ms 18:05:02.438 [A         ] ghi: MT Đắk Nông sha=a5f25969f909
+        2571.4ms 18:05:02.469 [A         ] doc: MT: 3 đài (lần đọc thứ 2 của luồng)
+        2571.6ms 18:05:02.469 [A         ] cham_du_doan: MT: 54 đuôi sha=30c7da8f6a27 · 3 đài · force_reverify
+        2700.6ms 18:05:02.610 [A         ] cham_du_doan_xong: MT: 4 model · khoá (giữ kết quả cũ) 0
+        2836.2ms 18:05:02.735 [A         ] cham_du_doan: MT: 54 đuôi sha=30c7da8f6a27 · 3 đài
+        2843.8ms 18:05:02.750 [A         ] cham_du_doan_xong: MT: 4 model · khoá (giữ kết quả cũ) 4
+        2844.1ms 18:05:02.750 [A         ] cham_bundle: MT: 54 đuôi sha=30c7da8f6a27 · 3 đài
+        2990.7ms 18:05:02.891 [A         ] co: mt_verified=1
+        3107.6ms 18:05:03.016 [A         ] ket_thuc: 
+  [va_khong_luoi] số lần chấm MT: A: dự đoán 2 / bundle 1 · B: dự đoán 1 / bundle 1
+  [va_khong_luoi] lottery_results cuối MT: Quảng Ngãi sha=3f6c7679a425 tạo=17:59:00.016 · Đà Nẵng sha=fd7decc927f0 tạo=17:59:00+07: · Đắk Nông sha=a5f25969f909 tạo=18:05:02.406
+  [va_khong_luoi] bản nguồn: MT_P[Đắk Nông]=a5f25969f909 · MT_XB[Đắk Nông]=969d477b4879
+  [va_khong_luoi] daily_stats MT: {'mt_updated': 1, 'mt_verified': 1}
+  [va_khong_luoi] nhật ký bổ sung INFO: [BO_SUNG_DAI_INSERTED] MT 2026-12-12 (lượt sau_tran): thêm 1 đài ['Đắk Nông'] (trước 2/3) · nguồn trả 3 đài
+  [va_khong_luoi] nhật ký bổ sung INFO: [BO_SUNG_DAI_VERIFIED] MT 2026-12-12 (lượt sau_tran): đủ 3/3 đài · đã dò · thêm ['Đắk Nông'] · KHÔNG gọi dự đoán (QD-103: lượt bổ sung chỉ điền kết quả + dò)
+  [va_khong_luoi] nhật ký job chính: [FU539_KHOA_MIEN] MT: lượt bổ sung giữ khoá miền quá 1.5s — job cào chính chạy tiếp KHÔNG khoá (lượt bổ sung soát lại cờ trước khi ghi / dò)
+  [va_khong_luoi] nhật ký job chính: 🆕 Bổ sung 1 đài mới cho MT: ['Đắk Nông'] (tổng: 3 đài)
+  [va_khong_luoi] nhật ký job chính: 🔄 Re-verify MT với 3 đài đầy đủ (force_reverify=True)
+
+■ C7b_MT · MT có 2/3; lượt bổ sung 18:05 giữ khoá miền, cào + ghi Đắk Nông rồi đứng chờ sau lần đọc DB thứ 3 (trước khi dò) tới khi job cào chính xong; job cào chính hết trần chờ 1.5s, chạy KHÔNG khoá và dò ⇒ lượt bổ sung phải bỏ ngay trước khi dò; hai nguồn KHÁC nhau một ô Giải tư của Đắk Nông
+  KẾT bản va: AN_TOAN
+    ✓ G1 không có dòng trùng (ngày, miền, đài) — kể cả trùng sau quy chuẩn tên
+    ✓ G2 đài có sẵn trước khi các luồng chạy: nội dung + giờ tạo GIỮ NGUYÊN
+    ✓ G3 nội dung cuối mỗi đài = đúng một bản nguồn hợp lệ của ca (băm prizes_json)
+    ✓ G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối
+    ✓ G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò
+    ✓ G5a trạng thái chấm predictions cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G5b trạng thái chấm final_bundles cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G6 không lần chấm nào khi còn thiếu đài
+    ✓ G7 lần chấm CUỐI (dự đoán + bundle) dùng bộ đuôi KHỚP dữ liệu cuối DB
+    ✓ G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại»
+    ✓ G9 lần chốt sổ cuối (closeout: bảng vốn chấm nháy đọc lại DB) chạy SAU lần ghi cuối
+    ✓ G10 luồng bổ sung không gọi hàm dự đoán nào (QD-103)
+    ✓ G11 không lỗi văng ra ngoài luồng; không luồng nào treo
+    ✓ G12 cờ mt_verified = 1 KHI VÀ CHỈ KHI dữ liệu cuối đủ đài + đủ thẻ giải (không khoá L1 lúc còn thiếu, không bỏ sót dò)
+    ✓ G13 cờ mt_updated = 1 khi DB đã có kết quả miền (main.py:18295 coi cờ 0 khi đủ là «cờ cũ»)
+    ✓ DUNG dựng được: lượt bổ sung ghi Đắk Nông rồi đứng chờ trước khi dò; job cào chính hết trần chờ 1.5s, chạy không khoá và dò trong lúc đó
+    ✓ S1 lượt bổ sung soát lại ngay trước khi dò ⇒ dấu SKIP «soát lại trước khi dò», KHÔNG chấm
+    ✓ S2 job cào chính dò (≥1 lần chấm bundle)
+    ✓ S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+  [va] dòng thời gian (ms thật từ đầu ca · giờ giả VN · luồng):
+          95.0ms 18:05:00.000 [B         ] bat_dau: _run_bo_sung_dai_job(MT, sau_tran)
+         363.7ms 18:05:00.266 [B         ] doc: MT: 2 đài (lần đọc thứ 1 của luồng)
+         372.4ms 18:05:00.281 [B         ] cao_bat_dau: MT
+         373.3ms 18:05:00.281 [MainThread] dieu_phoi: bắt đầu luồng A sau mốc «B_dang_cao»: đã có
+         373.6ms 18:05:00.281 [A         ] bat_dau: job cào chính _sync_auto_update(MT)
+         425.6ms 18:05:00.328 [B         ] cao_xong: MT: 3 đài · lỗi=không
+         439.7ms 18:05:00.344 [B         ] doc: MT: 2 đài (lần đọc thứ 2 của luồng)
+         457.6ms 18:05:00.359 [B         ] ghi: MT Đắk Nông sha=969d477b4879
+         483.4ms 18:05:00.391 [B         ] doc: MT: 3 đài (lần đọc thứ 3 của luồng)
+        1949.8ms 18:05:01.859 [A         ] doc: MT: 3 đài (lần đọc thứ 1 của luồng)
+        1957.8ms 18:05:01.859 [A         ] cao_bat_dau: MT
+        2010.6ms 18:05:01.922 [A         ] cao_xong: MT: 3 đài · lỗi=không
+        2138.4ms 18:05:02.047 [A         ] cham_du_doan: MT: 54 đuôi sha=11084dce8713 · 3 đài
+        2293.9ms 18:05:02.203 [A         ] cham_du_doan_xong: MT: 4 model · khoá (giữ kết quả cũ) 0
+        2294.1ms 18:05:02.203 [A         ] cham_bundle: MT: 54 đuôi sha=11084dce8713 · 3 đài
+        2406.5ms 18:05:02.313 [A         ] co: mt_verified=1
+        2533.9ms 18:05:02.438 [A         ] ket_thuc: 
+        2534.1ms 18:05:02.438 [B         ] dung_chen: TRỄ CHÈN sau lần đọc thứ 3 (khe đọc lại → ghi): chờ «A_xong» đã có
+        2573.7ms 18:05:02.484 [B         ] ket_thuc: 
+  [va] số lần chấm MT: A: dự đoán 1 / bundle 1
+  [va] lottery_results cuối MT: Quảng Ngãi sha=3f6c7679a425 tạo=17:59:00.031 · Đà Nẵng sha=fd7decc927f0 tạo=17:59:00+07: · Đắk Nông sha=969d477b4879 tạo=18:05:00.344
+  [va] bản nguồn: MT_P[Đắk Nông]=a5f25969f909 · MT_XB[Đắk Nông]=969d477b4879
+  [va] daily_stats MT: {'mt_updated': 1, 'mt_verified': 1}
+  [va] nhật ký bổ sung INFO: [BO_SUNG_DAI_INSERTED] MT 2026-12-12 (lượt sau_tran): thêm 1 đài ['Đắk Nông'] (trước 2/3) · nguồn trả 3 đài
+  [va] nhật ký bổ sung WARNING: [BO_SUNG_DAI_SKIP] MT 2026-12-12 (lượt sau_tran): soát lại trước khi dò: miền đã dò hoặc job cào chính đang chạy — không dò lại
+  [va] nhật ký job chính: [FU539_KHOA_MIEN] MT: lượt bổ sung giữ khoá miền quá 1.5s — job cào chính chạy tiếp KHÔNG khoá (lượt bổ sung soát lại cờ trước khi ghi / dò)
+  KẾT bản va_khong_luoi: RUI_RO — mức NẶNG: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · S1 lượt bổ sung soát lại ngay trước khi dò ⇒ dấu SKIP «soát lại trước khi dò», KHÔNG chấm · S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+    ✓ G1 không có dòng trùng (ngày, miền, đài) — kể cả trùng sau quy chuẩn tên
+    ✓ G2 đài có sẵn trước khi các luồng chạy: nội dung + giờ tạo GIỮ NGUYÊN
+    ✓ G3 nội dung cuối mỗi đài = đúng một bản nguồn hợp lệ của ca (băm prizes_json)
+    ✓ G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối
+    ✓ G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò
+    ✓ G5a trạng thái chấm predictions cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G5b trạng thái chấm final_bundles cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G6 không lần chấm nào khi còn thiếu đài
+    ✓ G7 lần chấm CUỐI (dự đoán + bundle) dùng bộ đuôi KHỚP dữ liệu cuối DB
+    ✗ G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại»
+    ✓ G9 lần chốt sổ cuối (closeout: bảng vốn chấm nháy đọc lại DB) chạy SAU lần ghi cuối
+    ✓ G10 luồng bổ sung không gọi hàm dự đoán nào (QD-103)
+    ✓ G11 không lỗi văng ra ngoài luồng; không luồng nào treo
+    ✓ G12 cờ mt_verified = 1 KHI VÀ CHỈ KHI dữ liệu cuối đủ đài + đủ thẻ giải (không khoá L1 lúc còn thiếu, không bỏ sót dò)
+    ✓ G13 cờ mt_updated = 1 khi DB đã có kết quả miền (main.py:18295 coi cờ 0 khi đủ là «cờ cũ»)
+    ✓ DUNG dựng được: lượt bổ sung ghi Đắk Nông rồi đứng chờ trước khi dò; job cào chính hết trần chờ 1.5s, chạy không khoá và dò trong lúc đó
+    ✗ S1 lượt bổ sung soát lại ngay trước khi dò ⇒ dấu SKIP «soát lại trước khi dò», KHÔNG chấm
+    ✓ S2 job cào chính dò (≥1 lần chấm bundle)
+    ✗ S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+  [va_khong_luoi] dòng thời gian (ms thật từ đầu ca · giờ giả VN · luồng):
+          98.8ms 18:05:00.000 [B         ] bat_dau: _run_bo_sung_dai_job(MT, sau_tran)
+         326.5ms 18:05:00.219 [B         ] doc: MT: 2 đài (lần đọc thứ 1 của luồng)
+         333.6ms 18:05:00.235 [B         ] cao_bat_dau: MT
+         334.4ms 18:05:00.235 [MainThread] dieu_phoi: bắt đầu luồng A sau mốc «B_dang_cao»: đã có
+         334.8ms 18:05:00.235 [A         ] bat_dau: job cào chính _sync_auto_update(MT)
+         387.7ms 18:05:00.282 [B         ] cao_xong: MT: 3 đài · lỗi=không
+         403.3ms 18:05:00.297 [B         ] doc: MT: 2 đài (lần đọc thứ 2 của luồng)
+         471.1ms 18:05:00.375 [B         ] ghi: MT Đắk Nông sha=969d477b4879
+         537.4ms 18:05:00.438 [B         ] doc: MT: 3 đài (lần đọc thứ 3 của luồng)
+        1935.6ms 18:05:01.828 [A         ] doc: MT: 3 đài (lần đọc thứ 1 của luồng)
+        1943.5ms 18:05:01.844 [A         ] cao_bat_dau: MT
+        1997.7ms 18:05:01.891 [A         ] cao_xong: MT: 3 đài · lỗi=không
+        2161.0ms 18:05:02.063 [A         ] cham_du_doan: MT: 54 đuôi sha=11084dce8713 · 3 đài
+        2271.7ms 18:05:02.172 [A         ] cham_du_doan_xong: MT: 4 model · khoá (giữ kết quả cũ) 0
+        2272.0ms 18:05:02.172 [A         ] cham_bundle: MT: 54 đuôi sha=11084dce8713 · 3 đài
+        2425.3ms 18:05:02.328 [A         ] co: mt_verified=1
+        2560.9ms 18:05:02.453 [A         ] ket_thuc: 
+        2561.0ms 18:05:02.453 [B         ] dung_chen: TRỄ CHÈN sau lần đọc thứ 3 (khe đọc lại → ghi): chờ «A_xong» đã có
+        2561.3ms 18:05:02.453 [B         ] cham_du_doan: MT: 54 đuôi sha=11084dce8713 · 3 đài
+        2568.9ms 18:05:02.469 [B         ] cham_du_doan_xong: MT: 4 model · khoá (giữ kết quả cũ) 4
+        2569.1ms 18:05:02.469 [B         ] cham_bundle: MT: 54 đuôi sha=11084dce8713 · 3 đài
+        2604.1ms 18:05:02.500 [B         ] co: mt_updated=1
+        2645.3ms 18:05:02.547 [B         ] co: mt_verified=1
+        2714.7ms 18:05:02.610 [B         ] ket_thuc: 
+  [va_khong_luoi] số lần chấm MT: A: dự đoán 1 / bundle 1 · B: dự đoán 1 / bundle 1
+  [va_khong_luoi] lottery_results cuối MT: Quảng Ngãi sha=3f6c7679a425 tạo=17:59:00.016 · Đà Nẵng sha=fd7decc927f0 tạo=17:59:00+07: · Đắk Nông sha=969d477b4879 tạo=18:05:00.297
+  [va_khong_luoi] bản nguồn: MT_P[Đắk Nông]=a5f25969f909 · MT_XB[Đắk Nông]=969d477b4879
+  [va_khong_luoi] daily_stats MT: {'mt_updated': 1, 'mt_verified': 1}
+  [va_khong_luoi] nhật ký bổ sung INFO: [BO_SUNG_DAI_INSERTED] MT 2026-12-12 (lượt sau_tran): thêm 1 đài ['Đắk Nông'] (trước 2/3) · nguồn trả 3 đài
+  [va_khong_luoi] nhật ký bổ sung INFO: [BO_SUNG_DAI_VERIFIED] MT 2026-12-12 (lượt sau_tran): đủ 3/3 đài · đã dò · thêm ['Đắk Nông'] · KHÔNG gọi dự đoán (QD-103: lượt bổ sung chỉ điền kết quả + dò)
+  [va_khong_luoi] nhật ký job chính: [FU539_KHOA_MIEN] MT: lượt bổ sung giữ khoá miền quá 1.5s — job cào chính chạy tiếp KHÔNG khoá (lượt bổ sung soát lại cờ trước khi ghi / dò)
+
+■ C7a_MB · MB có 0/1 (thiếu Nam Định); lượt bổ sung 19:05 giữ khoá miền, nguồn của nó đứng chờ tới khi job cào chính bắt đầu cào; job cào chính chờ khoá quá trần 1.5s ⇒ chạy tiếp KHÔNG khoá (nguồn của nó đứng chờ lượt bổ sung xong) ⇒ lượt bổ sung phải bỏ ngay trước khi ghi; hai nguồn KHÁC nhau một ô Giải ba của Nam Định
+  KẾT bản va: AN_TOAN
+    ✓ G1 không có dòng trùng (ngày, miền, đài) — kể cả trùng sau quy chuẩn tên
+    ✓ G2 đài có sẵn trước khi các luồng chạy: nội dung + giờ tạo GIỮ NGUYÊN
+    ✓ G3 nội dung cuối mỗi đài = đúng một bản nguồn hợp lệ của ca (băm prizes_json)
+    ✓ G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối
+    ✓ G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò
+    ✓ G5a trạng thái chấm predictions cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G5b trạng thái chấm final_bundles cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G6 không lần chấm nào khi còn thiếu đài
+    ✓ G7 lần chấm CUỐI (dự đoán + bundle) dùng bộ đuôi KHỚP dữ liệu cuối DB
+    ✓ G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại»
+    ✓ G9 lần chốt sổ cuối (closeout: bảng vốn chấm nháy đọc lại DB) chạy SAU lần ghi cuối
+    ✓ G10 luồng bổ sung không gọi hàm dự đoán nào (QD-103)
+    ✓ G11 không lỗi văng ra ngoài luồng; không luồng nào treo
+    ✓ G12 cờ mb_verified = 1 KHI VÀ CHỈ KHI dữ liệu cuối đủ đài + đủ thẻ giải (không khoá L1 lúc còn thiếu, không bỏ sót dò)
+    ✓ G13 cờ mb_updated = 1 khi DB đã có kết quả miền (main.py:18295 coi cờ 0 khi đủ là «cờ cũ»)
+    ✓ DUNG dựng được: job cào chính hết trần chờ 1.5s, chạy tiếp không khoá và gọi nguồn trong lúc nguồn của lượt bổ sung đang đứng chờ nó
+    ✓ S1 lượt bổ sung soát lại ngay trước khi ghi ⇒ dấu SKIP «soát lại trước khi ghi», KHÔNG ghi, KHÔNG chấm
+    ✓ S2 job cào chính ghi Nam Định và chấm
+    ✓ S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+  [va] dòng thời gian (ms thật từ đầu ca · giờ giả VN · luồng):
+          45.6ms 19:05:00.000 [B         ] bat_dau: _run_bo_sung_dai_job(MB, sau_tran)
+         329.5ms 19:05:00.281 [B         ] doc: MB: 0 đài (lần đọc thứ 1 của luồng)
+         338.8ms 19:05:00.297 [B         ] cao_bat_dau: MB
+         339.6ms 19:05:00.297 [MainThread] dieu_phoi: bắt đầu luồng A sau mốc «B_dang_cao»: đã có
+         339.9ms 19:05:00.297 [A         ] bat_dau: job cào chính _sync_auto_update(MB)
+        1975.3ms 19:05:01.938 [A         ] doc: MB: 0 đài (lần đọc thứ 1 của luồng)
+        1975.5ms 19:05:01.938 [A         ] cao_bat_dau: MB
+        1976.5ms 19:05:01.938 [B         ] nguon_cho: minhngoc chờ «A_dang_cao»: đã có
+        2031.8ms 19:05:01.984 [B         ] cao_xong: MB: 1 đài · lỗi=không
+        2072.1ms 19:05:02.031 [B         ] ket_thuc: 
+        2072.3ms 19:05:02.031 [A         ] nguon_cho: minhngoc chờ «B_xong»: đã có
+        2127.8ms 19:05:02.078 [A         ] cao_xong: MB: 1 đài · lỗi=không
+        2305.6ms 19:05:02.266 [A         ] ghi: MB Nam Định sha=1e714797a9ce
+        2358.8ms 19:05:02.313 [A         ] co: mb_updated=1
+        2482.2ms 19:05:02.438 [A         ] cham_du_doan: MB: 27 đuôi sha=376807a1af37 · 1 đài
+        2620.5ms 19:05:02.578 [A         ] cham_du_doan_xong: MB: 4 model · khoá (giữ kết quả cũ) 0
+        2620.6ms 19:05:02.578 [A         ] cham_bundle: MB: 27 đuôi sha=376807a1af37 · 1 đài
+        2757.3ms 19:05:02.719 [A         ] co: mb_verified=1
+        3034.1ms 19:05:02.984 [A         ] ket_thuc: 
+  [va] số lần chấm MB: A: dự đoán 1 / bundle 1
+  [va] lottery_results cuối MB: Nam Định sha=1e714797a9ce tạo=19:05:02.078
+  [va] bản nguồn: MB_P[Nam Định]=1e714797a9ce · MB_XB[Nam Định]=f1540c0cc8fb
+  [va] daily_stats MB: {'mb_updated': 1, 'mb_verified': 1}
+  [va] nhật ký bổ sung WARNING: [BO_SUNG_DAI_SKIP] MB 2026-12-12 (lượt sau_tran): soát lại trước khi ghi: job cào chính đã bắt đầu hoặc miền đã dò trong lúc lượt này cào — không ghi, không dò
+  [va] nhật ký job chính: [FU539_KHOA_MIEN] MB: lượt bổ sung giữ khoá miền quá 1.5s — job cào chính chạy tiếp KHÔNG khoá (lượt bổ sung soát lại cờ trước khi ghi / dò)
+  [va] nhật ký job chính: ✅ Đã cào MB: 1 đài
+  KẾT bản va_khong_luoi: RUI_RO — mức NẶNG: G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối · G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò · G5a trạng thái chấm predictions cuối = chấm lại bằng hàm thật trên dữ liệu cuối · G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · S1 lượt bổ sung soát lại ngay trước khi ghi ⇒ dấu SKIP «soát lại trước khi ghi», KHÔNG ghi, KHÔNG chấm · S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+    ✓ G1 không có dòng trùng (ngày, miền, đài) — kể cả trùng sau quy chuẩn tên
+    ✓ G2 đài có sẵn trước khi các luồng chạy: nội dung + giờ tạo GIỮ NGUYÊN
+    ✓ G3 nội dung cuối mỗi đài = đúng một bản nguồn hợp lệ của ca (băm prizes_json)
+    ✗ G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối
+    ✗ G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò
+    ✗ G5a trạng thái chấm predictions cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G5b trạng thái chấm final_bundles cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G6 không lần chấm nào khi còn thiếu đài
+    ✓ G7 lần chấm CUỐI (dự đoán + bundle) dùng bộ đuôi KHỚP dữ liệu cuối DB
+    ✗ G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại»
+    ✓ G9 lần chốt sổ cuối (closeout: bảng vốn chấm nháy đọc lại DB) chạy SAU lần ghi cuối
+    ✓ G10 luồng bổ sung không gọi hàm dự đoán nào (QD-103)
+    ✓ G11 không lỗi văng ra ngoài luồng; không luồng nào treo
+    ✓ G12 cờ mb_verified = 1 KHI VÀ CHỈ KHI dữ liệu cuối đủ đài + đủ thẻ giải (không khoá L1 lúc còn thiếu, không bỏ sót dò)
+    ✓ G13 cờ mb_updated = 1 khi DB đã có kết quả miền (main.py:18295 coi cờ 0 khi đủ là «cờ cũ»)
+    ✓ DUNG dựng được: job cào chính hết trần chờ 1.5s, chạy tiếp không khoá và gọi nguồn trong lúc nguồn của lượt bổ sung đang đứng chờ nó
+    ✗ S1 lượt bổ sung soát lại ngay trước khi ghi ⇒ dấu SKIP «soát lại trước khi ghi», KHÔNG ghi, KHÔNG chấm
+    ✓ S2 job cào chính ghi Nam Định và chấm
+    ✗ S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+  [va_khong_luoi] dòng thời gian (ms thật từ đầu ca · giờ giả VN · luồng):
+          34.1ms 19:05:00.000 [B         ] bat_dau: _run_bo_sung_dai_job(MB, sau_tran)
+         287.7ms 19:05:00.266 [B         ] doc: MB: 0 đài (lần đọc thứ 1 của luồng)
+         294.4ms 19:05:00.266 [B         ] cao_bat_dau: MB
+         295.3ms 19:05:00.266 [MainThread] dieu_phoi: bắt đầu luồng A sau mốc «B_dang_cao»: đã có
+         295.5ms 19:05:00.266 [A         ] bat_dau: job cào chính _sync_auto_update(MB)
+        2023.8ms 19:05:02.000 [A         ] doc: MB: 0 đài (lần đọc thứ 1 của luồng)
+        2023.9ms 19:05:02.000 [A         ] cao_bat_dau: MB
+        2024.7ms 19:05:02.000 [B         ] nguon_cho: minhngoc chờ «A_dang_cao»: đã có
+        2076.6ms 19:05:02.047 [B         ] cao_xong: MB: 1 đài · lỗi=không
+        2084.1ms 19:05:02.063 [B         ] doc: MB: 0 đài (lần đọc thứ 2 của luồng)
+        2103.3ms 19:05:02.078 [B         ] ghi: MB Nam Định sha=f1540c0cc8fb
+        2140.1ms 19:05:02.109 [B         ] co: mb_updated=1
+        2176.6ms 19:05:02.141 [B         ] doc: MB: 1 đài (lần đọc thứ 3 của luồng)
+        2176.8ms 19:05:02.141 [B         ] cham_du_doan: MB: 27 đuôi sha=c6121f81228e · 1 đài
+        2308.6ms 19:05:02.281 [B         ] cham_du_doan_xong: MB: 4 model · khoá (giữ kết quả cũ) 0
+        2308.7ms 19:05:02.281 [B         ] cham_bundle: MB: 27 đuôi sha=c6121f81228e · 1 đài
+        2376.3ms 19:05:02.344 [B         ] co: mb_updated=1
+        2415.7ms 19:05:02.391 [B         ] co: mb_verified=1
+        2479.4ms 19:05:02.453 [B         ] ket_thuc: 
+        2479.5ms 19:05:02.453 [A         ] nguon_cho: xskt chờ «B_xong»: đã có
+        2531.2ms 19:05:02.500 [A         ] cao_xong: MB: 1 đài · lỗi=không
+        2568.9ms 19:05:02.547 [A         ] ghi: MB Nam Định sha=1e714797a9ce
+        2595.0ms 19:05:02.563 [A         ] co: mb_updated=1
+        2752.9ms 19:05:02.719 [A         ] cham_du_doan: MB: 27 đuôi sha=376807a1af37 · 1 đài
+        2765.4ms 19:05:02.734 [A         ] cham_du_doan_xong: MB: 4 model · khoá (giữ kết quả cũ) 4
+        2765.6ms 19:05:02.734 [A         ] cham_bundle: MB: 27 đuôi sha=376807a1af37 · 1 đài
+        2903.5ms 19:05:02.875 [A         ] co: mb_verified=1
+        3157.3ms 19:05:03.125 [A         ] ket_thuc: 
+  [va_khong_luoi] số lần chấm MB: A: dự đoán 1 / bundle 1 · B: dự đoán 1 / bundle 1
+  [va_khong_luoi] lottery_results cuối MB: Nam Định sha=1e714797a9ce tạo=19:05:02.500
+  [va_khong_luoi] bản nguồn: MB_P[Nam Định]=1e714797a9ce · MB_XB[Nam Định]=f1540c0cc8fb
+  [va_khong_luoi] daily_stats MB: {'mb_updated': 1, 'mb_verified': 1}
+  [va_khong_luoi] nhật ký bổ sung INFO: [BO_SUNG_DAI_INSERTED] MB 2026-12-12 (lượt sau_tran): thêm 1 đài ['Nam Định'] (trước 0/1) · nguồn trả 1 đài
+  [va_khong_luoi] nhật ký bổ sung INFO: [BO_SUNG_DAI_VERIFIED] MB 2026-12-12 (lượt sau_tran): đủ 1/1 đài · đã dò · thêm ['Nam Định'] · KHÔNG gọi dự đoán (QD-103: lượt bổ sung chỉ điền kết quả + dò)
+  [va_khong_luoi] nhật ký job chính: [FU539_KHOA_MIEN] MB: lượt bổ sung giữ khoá miền quá 1.5s — job cào chính chạy tiếp KHÔNG khoá (lượt bổ sung soát lại cờ trước khi ghi / dò)
+  [va_khong_luoi] nhật ký job chính: ✅ Đã cào MB: 1 đài
+
+■ C7b_MB · MB có 0/1; lượt bổ sung 19:05 giữ khoá miền, cào + ghi Nam Định rồi đứng chờ sau lần đọc DB thứ 3 (trước khi dò) tới khi job cào chính xong; job cào chính hết trần chờ 1.5s, chạy KHÔNG khoá và dò ⇒ lượt bổ sung phải bỏ ngay trước khi dò; hai nguồn KHÁC nhau một ô Giải ba của Nam Định
+  KẾT bản va: AN_TOAN
+    ✓ G1 không có dòng trùng (ngày, miền, đài) — kể cả trùng sau quy chuẩn tên
+    ✓ G2 đài có sẵn trước khi các luồng chạy: nội dung + giờ tạo GIỮ NGUYÊN
+    ✓ G3 nội dung cuối mỗi đài = đúng một bản nguồn hợp lệ của ca (băm prizes_json)
+    ✓ G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối
+    ✓ G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò
+    ✓ G5a trạng thái chấm predictions cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G5b trạng thái chấm final_bundles cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G6 không lần chấm nào khi còn thiếu đài
+    ✓ G7 lần chấm CUỐI (dự đoán + bundle) dùng bộ đuôi KHỚP dữ liệu cuối DB
+    ✓ G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại»
+    ✓ G9 lần chốt sổ cuối (closeout: bảng vốn chấm nháy đọc lại DB) chạy SAU lần ghi cuối
+    ✓ G10 luồng bổ sung không gọi hàm dự đoán nào (QD-103)
+    ✓ G11 không lỗi văng ra ngoài luồng; không luồng nào treo
+    ✓ G12 cờ mb_verified = 1 KHI VÀ CHỈ KHI dữ liệu cuối đủ đài + đủ thẻ giải (không khoá L1 lúc còn thiếu, không bỏ sót dò)
+    ✓ G13 cờ mb_updated = 1 khi DB đã có kết quả miền (main.py:18295 coi cờ 0 khi đủ là «cờ cũ»)
+    ✓ DUNG dựng được: lượt bổ sung ghi Nam Định rồi đứng chờ trước khi dò; job cào chính hết trần chờ 1.5s, chạy không khoá và dò trong lúc đó
+    ✓ S1 lượt bổ sung soát lại ngay trước khi dò ⇒ dấu SKIP «soát lại trước khi dò», KHÔNG chấm
+    ✓ S2 job cào chính dò (≥1 lần chấm bundle)
+    ✓ S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+  [va] dòng thời gian (ms thật từ đầu ca · giờ giả VN · luồng):
+          39.6ms 19:05:00.000 [B         ] bat_dau: _run_bo_sung_dai_job(MB, sau_tran)
+         334.2ms 19:05:00.297 [B         ] doc: MB: 0 đài (lần đọc thứ 1 của luồng)
+         343.0ms 19:05:00.313 [B         ] cao_bat_dau: MB
+         343.8ms 19:05:00.313 [MainThread] dieu_phoi: bắt đầu luồng A sau mốc «B_dang_cao»: đã có
+         344.3ms 19:05:00.313 [A         ] bat_dau: job cào chính _sync_auto_update(MB)
+         397.1ms 19:05:00.360 [B         ] cao_xong: MB: 1 đài · lỗi=không
+         412.3ms 19:05:00.375 [B         ] doc: MB: 0 đài (lần đọc thứ 2 của luồng)
+         434.8ms 19:05:00.407 [B         ] ghi: MB Nam Định sha=f1540c0cc8fb
+         455.9ms 19:05:00.422 [B         ] co: mb_updated=1
+         495.5ms 19:05:00.469 [B         ] doc: MB: 1 đài (lần đọc thứ 3 của luồng)
+        2141.0ms 19:05:02.110 [A         ] doc: MB: 1 đài (lần đọc thứ 1 của luồng)
+        2148.8ms 19:05:02.110 [A         ] cao_bat_dau: MB
+        2201.7ms 19:05:02.172 [A         ] cao_xong: MB: 1 đài · lỗi=không
+        2364.1ms 19:05:02.328 [A         ] cham_du_doan: MB: 27 đuôi sha=c6121f81228e · 1 đài
+        2498.9ms 19:05:02.469 [A         ] cham_du_doan_xong: MB: 4 model · khoá (giữ kết quả cũ) 0
+        2499.0ms 19:05:02.469 [A         ] cham_bundle: MB: 27 đuôi sha=c6121f81228e · 1 đài
+        2621.8ms 19:05:02.594 [A         ] co: mb_verified=1
+        2902.6ms 19:05:02.875 [A         ] ket_thuc: 
+        2902.7ms 19:05:02.875 [B         ] dung_chen: TRỄ CHÈN sau lần đọc thứ 3 (khe đọc lại → ghi): chờ «A_xong» đã có
+        2939.8ms 19:05:02.907 [B         ] ket_thuc: 
+  [va] số lần chấm MB: A: dự đoán 1 / bundle 1
+  [va] lottery_results cuối MB: Nam Định sha=f1540c0cc8fb tạo=19:05:00.375
+  [va] bản nguồn: MB_P[Nam Định]=1e714797a9ce · MB_XB[Nam Định]=f1540c0cc8fb
+  [va] daily_stats MB: {'mb_updated': 1, 'mb_verified': 1}
+  [va] nhật ký bổ sung INFO: [BO_SUNG_DAI_INSERTED] MB 2026-12-12 (lượt sau_tran): thêm 1 đài ['Nam Định'] (trước 0/1) · nguồn trả 1 đài
+  [va] nhật ký bổ sung WARNING: [BO_SUNG_DAI_SKIP] MB 2026-12-12 (lượt sau_tran): soát lại trước khi dò: miền đã dò hoặc job cào chính đang chạy — không dò lại
+  [va] nhật ký job chính: [FU539_KHOA_MIEN] MB: lượt bổ sung giữ khoá miền quá 1.5s — job cào chính chạy tiếp KHÔNG khoá (lượt bổ sung soát lại cờ trước khi ghi / dò)
+  KẾT bản va_khong_luoi: RUI_RO — mức NẶNG: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · S1 lượt bổ sung soát lại ngay trước khi dò ⇒ dấu SKIP «soát lại trước khi dò», KHÔNG chấm · S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+    ✓ G1 không có dòng trùng (ngày, miền, đài) — kể cả trùng sau quy chuẩn tên
+    ✓ G2 đài có sẵn trước khi các luồng chạy: nội dung + giờ tạo GIỮ NGUYÊN
+    ✓ G3 nội dung cuối mỗi đài = đúng một bản nguồn hợp lệ của ca (băm prizes_json)
+    ✓ G4a BẤT BIẾN SAU DÒ (L1) — nội dung: ảnh chụp lúc cờ _verified bật lần đầu = cuối
+    ✓ G4b BẤT BIẾN SAU DÒ (L1) — giờ tạo: không đài nào bị ghi lại sau khi miền đã dò
+    ✓ G5a trạng thái chấm predictions cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G5b trạng thái chấm final_bundles cuối = chấm lại bằng hàm thật trên dữ liệu cuối
+    ✓ G6 không lần chấm nào khi còn thiếu đài
+    ✓ G7 lần chấm CUỐI (dự đoán + bundle) dùng bộ đuôi KHỚP dữ liệu cuối DB
+    ✗ G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại»
+    ✓ G9 lần chốt sổ cuối (closeout: bảng vốn chấm nháy đọc lại DB) chạy SAU lần ghi cuối
+    ✓ G10 luồng bổ sung không gọi hàm dự đoán nào (QD-103)
+    ✓ G11 không lỗi văng ra ngoài luồng; không luồng nào treo
+    ✓ G12 cờ mb_verified = 1 KHI VÀ CHỈ KHI dữ liệu cuối đủ đài + đủ thẻ giải (không khoá L1 lúc còn thiếu, không bỏ sót dò)
+    ✓ G13 cờ mb_updated = 1 khi DB đã có kết quả miền (main.py:18295 coi cờ 0 khi đủ là «cờ cũ»)
+    ✓ DUNG dựng được: lượt bổ sung ghi Nam Định rồi đứng chờ trước khi dò; job cào chính hết trần chờ 1.5s, chạy không khoá và dò trong lúc đó
+    ✗ S1 lượt bổ sung soát lại ngay trước khi dò ⇒ dấu SKIP «soát lại trước khi dò», KHÔNG chấm
+    ✓ S2 job cào chính dò (≥1 lần chấm bundle)
+    ✗ S3 chỉ MỘT luồng dò miền (không có chuyện cả job cào chính lẫn lượt bổ sung cùng dò) · bundle chấm đúng một lần
+  [va_khong_luoi] dòng thời gian (ms thật từ đầu ca · giờ giả VN · luồng):
+          39.1ms 19:05:00.000 [B         ] bat_dau: _run_bo_sung_dai_job(MB, sau_tran)
+         312.4ms 19:05:00.281 [B         ] doc: MB: 0 đài (lần đọc thứ 1 của luồng)
+         319.8ms 19:05:00.281 [B         ] cao_bat_dau: MB
+         320.6ms 19:05:00.281 [MainThread] dieu_phoi: bắt đầu luồng A sau mốc «B_dang_cao»: đã có
+         321.0ms 19:05:00.281 [A         ] bat_dau: job cào chính _sync_auto_update(MB)
+         373.0ms 19:05:00.328 [B         ] cao_xong: MB: 1 đài · lỗi=không
+         380.5ms 19:05:00.343 [B         ] doc: MB: 0 đài (lần đọc thứ 2 của luồng)
+         401.5ms 19:05:00.359 [B         ] ghi: MB Nam Định sha=f1540c0cc8fb
+         419.5ms 19:05:00.375 [B         ] co: mb_updated=1
+         444.6ms 19:05:00.406 [B         ] doc: MB: 1 đài (lần đọc thứ 3 của luồng)
+        2106.8ms 19:05:02.062 [A         ] doc: MB: 1 đài (lần đọc thứ 1 của luồng)
+        2114.5ms 19:05:02.078 [A         ] cao_bat_dau: MB
+        2167.2ms 19:05:02.125 [A         ] cao_xong: MB: 1 đài · lỗi=không
+        2309.4ms 19:05:02.265 [A         ] cham_du_doan: MB: 27 đuôi sha=c6121f81228e · 1 đài
+        2436.4ms 19:05:02.406 [A         ] cham_du_doan_xong: MB: 4 model · khoá (giữ kết quả cũ) 0
+        2436.6ms 19:05:02.406 [A         ] cham_bundle: MB: 27 đuôi sha=c6121f81228e · 1 đài
+        2565.3ms 19:05:02.531 [A         ] co: mb_verified=1
+        2856.3ms 19:05:02.812 [A         ] ket_thuc: 
+        2856.5ms 19:05:02.812 [B         ] dung_chen: TRỄ CHÈN sau lần đọc thứ 3 (khe đọc lại → ghi): chờ «A_xong» đã có
+        2856.7ms 19:05:02.812 [B         ] cham_du_doan: MB: 27 đuôi sha=c6121f81228e · 1 đài
+        2866.2ms 19:05:02.828 [B         ] cham_du_doan_xong: MB: 4 model · khoá (giữ kết quả cũ) 4
+        2866.3ms 19:05:02.828 [B         ] cham_bundle: MB: 27 đuôi sha=c6121f81228e · 1 đài
+        2904.0ms 19:05:02.859 [B         ] co: mb_updated=1
+        2930.8ms 19:05:02.890 [B         ] co: mb_verified=1
+        3013.4ms 19:05:02.968 [B         ] ket_thuc: 
+  [va_khong_luoi] số lần chấm MB: A: dự đoán 1 / bundle 1 · B: dự đoán 1 / bundle 1
+  [va_khong_luoi] lottery_results cuối MB: Nam Định sha=f1540c0cc8fb tạo=19:05:00.343
+  [va_khong_luoi] bản nguồn: MB_P[Nam Định]=1e714797a9ce · MB_XB[Nam Định]=f1540c0cc8fb
+  [va_khong_luoi] daily_stats MB: {'mb_updated': 1, 'mb_verified': 1}
+  [va_khong_luoi] nhật ký bổ sung INFO: [BO_SUNG_DAI_INSERTED] MB 2026-12-12 (lượt sau_tran): thêm 1 đài ['Nam Định'] (trước 0/1) · nguồn trả 1 đài
+  [va_khong_luoi] nhật ký bổ sung INFO: [BO_SUNG_DAI_VERIFIED] MB 2026-12-12 (lượt sau_tran): đủ 1/1 đài · đã dò · thêm ['Nam Định'] · KHÔNG gọi dự đoán (QD-103: lượt bổ sung chỉ điền kết quả + dò)
+  [va_khong_luoi] nhật ký job chính: [FU539_KHOA_MIEN] MB: lượt bổ sung giữ khoá miền quá 1.5s — job cào chính chạy tiếp KHÔNG khoá (lượt bổ sung soát lại cờ trước khi ghi / dò)
+
+BẢNG TÓM TẮT (ca · bản vá thử đủ hai lưới · bản vá thử bỏ hai lưới):
+  C7a_MN   va=AN_TOAN          va_khong_luoi=RUI_RO
+  C7b_MN   va=AN_TOAN          va_khong_luoi=RUI_RO
+  C7a_MT   va=AN_TOAN          va_khong_luoi=RUI_RO
+  C7b_MT   va=AN_TOAN          va_khong_luoi=RUI_RO
+  C7a_MB   va=AN_TOAN          va_khong_luoi=RUI_RO
+  C7b_MB   va=AN_TOAN          va_khong_luoi=RUI_RO
+THU_K1_HAI_NHANH_539: bản vá đủ lưới 6/6 AN_TOAN · bản bỏ lưới 6/6 RUI_RO · 0 lượt KHONG_DUNG_DUOC · HAI_NHANH_DAT=CO · 84 giây
