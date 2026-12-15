@@ -44,9 +44,9 @@ phụ thuộc model (V11370) còn lại sau V11376, những mục phải đọc 
 | phép | kết quả |
 |---|---|
 | bộ đọc máy chủ | mã thoát 0 · 20/20 khớp · 11/11 khung `predictions 0 · final_bundles 0` |
-| ghi tài liệu `ghi_tai_lieu_v11377.py` | (điền sau khi chạy) |
-| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | (điền sau khi chạy) |
-| stage sổ tương tác | (điền sau khi chạy) |
-| bộ lọc công khai · `_v11085` · `_v11088` | (điền sau khi chạy) |
-| cổng báo cáo ① toàn dải · ② `V11377` | (điền sau khi chạy) |
-| commit | (điền sau khi chạy) |
+| ghi tài liệu `ghi_tai_lieu_v11377.py` | chạy khô đạt · `GHI_TAI_LIEU_V11377=XONG` · governance_seq 689 · 7 mục mở, 0 quá hạn |
+| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | `_v11062` ĐẠT · `_v11027` «Không mục nào biến mất» · `KIEM_QD101=DAT` · `KIEM_QD104=DAT` · `_v10920` không mục trôi, 1 mục chưa kết luận được (DB cũ) |
+| stage sổ tương tác | diff `docs/SO_TUONG_TAC_OWNER.md` chỉ có một dòng V11377 · `AUTOMATION_HISTORY.jsonl` chỉ một dòng V11377 |
+| bộ lọc công khai · `_v11085` · `_v11088` | 4 tệp mới + 2 tệp đăng lại (sơ đồ V11370 · biên bản V11376), lệch riêng↔công khai 0 dòng · `PRJ_RETRACTION=SACH` ×6 · `PRJ_WINDOW=SACH` ×6 · `DIEU_HUONG_KHOP=DAT` · không tên máy, không địa chỉ · bộ đọc máy chủ chỉ kho riêng |
+| cổng báo cáo ① toàn dải · ② `V11377` | ① 412/451 bản đạt (+ 39 bản nợ di sản miễn trừ), thoát 0 · ② 1/1, thoát 0 |
+| commit | kho riêng `49f9637` · kho công khai `2e8569b` |
