@@ -54,3 +54,14 @@ Không có lời anh mới kể từ V11366.
 | `prompt/do_nen_nhan_strength_1512.py` | `NEN_NHAN_STRENGTH=XONG · n=90` |
 | `prompt/thu_hop_dong_nhan_1512.py` | `THU_HOP_DONG_NHAN=XONG · 40 tổ hợp · băm khớp máy chủ` |
 | `_v11085 --tep` · `_v11088 --tep` (bản phản biện + 2 tệp đầu ra, trước khi ghi) | `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` cả 3 |
+| ghi tài liệu `ghi_tai_lieu_v11367.py` (chạy khô rồi `--ghi`; giữ khoá ghi kho có chủ ý từ 15:04:27 tới sau commit bổ sung) | `GHI_TAI_LIEU_V11367=XONG` · bốn mặt · governance_seq 679 · sổ theo dõi không đổi · mục treo 6 · quá hạn 0 · bảng việc mở: dòng prompt trỏ bản phản biện |
+| `_v11062_nang_version.py --kiem` | `NANG_VERSION_V11062=ĐẠT` |
+| `_v11027_so_muc_quan_tri.py` | không mục nào biến mất · không điều mới nào thiếu mặt |
+| `_v20261214_kiem_qd101.py` · `_v10920_decision_ledger.py` | `KIEM_QD101=DAT` · không quyết định nào trôi (1 phép QD-056 không kết luận được — DB máy dev cũ, RM-01) |
+| stage sổ tương tác | chỉ mục git = bản HEAD + 1 dòng «(… kết quả · V11367)»; 4 dòng của phiên Hermes (14:3x → 14:57) đang chờ trong tệp làm việc — **không** stage |
+| bộ lọc công khai (so bản riêng ↔ công khai, bỏ CR) | 6 tệp khác 0 dòng (báo cáo · ngữ cảnh · bản phản biện · 2 tệp đầu ra · tệp 21 chỗ); hai tệp đo `.py` mở kết nối máy chủ nên chỉ để kho riêng |
+| rút lại đúng chỗ gốc (PRJ-RETRACTION-001) | bản công khai `V11363_FU496_DOT2_CAI_3_KHUNG_20261215/evidence/21_CAU_LECH_PROMPT_20261215.md` thay bằng bản đã qua bộ lọc có ghi chú rút — khác bản cũ đúng 2 dòng thêm |
+| `_v11085_cong_rut_lai.py --tep` · `_v11088_cong_cua_so_chon.py --tep` (6 tệp công khai V11367 + bản V11363 vừa sửa) | `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` cả 7 |
+| đẩy công khai | `DAY_CONG_KHAI=SACH` · 6 tệp · `DIEU_HUONG_KHOP_THU_MUC=DAT` (sinh lại lần nữa sau khi sửa bản V11363) |
+| cổng báo cáo ① toàn dải · ② `V11367` | ① 402/441 đạt + 39 bản nợ di sản miễn trừ · ② 1/1 |
+| commit | riêng `0e2826b` · công khai `8a54dc6` (+ commit bổ sung bảng này) |
