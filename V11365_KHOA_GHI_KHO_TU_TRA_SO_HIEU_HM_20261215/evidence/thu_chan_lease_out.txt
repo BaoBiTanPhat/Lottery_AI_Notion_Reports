@@ -1,0 +1,46 @@
+==============================================================================================
+  V11120 — THỬ CHẶN KHOÁ PHIÊN GHI, HAI CHIỀU (RM-15)
+==============================================================================================
+
+[S1] SẠCH — không có lease thì phải CHO QUA và sinh đủ trường
+  ✓ S1 · lease trống → CHO QUA, đủ 11 trường — thoát 0 · thiếu=[]
+
+[D4] CÙNG PHIÊN — gọi lại phải CHO QUA, không tự chặn chính mình
+  ✓ D4 · cùng phiên → CHO QUA — thoát 0
+
+[D1] BẨN — phiên KHÁC đang giữ, tiến trình còn sống ⇒ phải CHẶN
+  ✓ D1 · phiên khác giữ → CHẶN (thoát 2) — thoát 2
+  ✓ D1 · thông báo nêu ĐỦ chủ / PID / việc / thời gian còn lại
+
+[D2] BẨN-TREO — nhịp tim tắt NHƯNG tiến trình còn sống ⇒ VẪN phải CHẶN
+  ✓ D2 · hết nhịp tim + PID sống → VẪN CHẶN, gọi đúng tên «phiên treo» — thoát 2
+
+[D3] THU HỒI — PID đã chết ⇒ cho qua và GHI SỔ
+  ✓ D3 · PID chết → THU HỒI, cho qua — thoát 0
+  ✓ D3 · có ghi dòng `LEASE_THU_HOI` vào sổ điểm danh (append-only)
+
+[S2] SẠCH — trả xong phải lấy lại được ngay
+  ✓ S2 · trả → lấy lại được — trả=0 lấy=0
+
+[A1] TỰ TRẢ — lease kiểu cổng commit (`--tu-tra`) ⇒ `--tra-neu-cong` phải TRẢ
+  ✓ A1 · lease cổng lấy → trả ngay, lease trống — lấy=0 cờ=True trả=0 còn_lease=False
+
+[A2] GIỮ CÓ CHỦ Ý — agent `--lay` trước, cổng `--lay --tu-tra` sau ⇒ KHÔNG được biến thành tự trả
+  ✓ A2 · lease giữ có chủ ý → cổng không đổi cờ/việc, `--tra-neu-cong` không trả — cờ=False việc='THU_CHAN_LEASE_V11120 a2' còn_lease=True
+
+[A4] GIÀNH LẠI — cổng lấy (`tu_tra`), rồi agent `--lay` có chủ ý ⇒ hết tự trả
+  ✓ A4 · agent giành lại có chủ ý → cờ False, không bị trả — cờ=False việc='THU_CHAN_LEASE_V11120 a4b'
+
+[A3] PHIÊN KHÁC — lease phiên khác mang `tu_tra` ⇒ `--tra-neu-cong` KHÔNG đụng
+  ✓ A3 · lease phiên khác → nội dung tệp y nguyên — thoát 0
+
+[A5] HOOK — đẩy JSON vào tra_khoa_sau_commit.py như Claude Code gửi
+  ✓ A5 · lệnh không phải commit → hook không trả — thoát 0
+  ✓ A5 · `git commit` xong → hook TRẢ lease cổng lấy — thoát 0
+  ✓ A5 · `git commit` trên lease giữ có chủ ý → hook KHÔNG trả — thoát 0
+  ✓ A5 · sổ điểm danh có dòng `TRA_KHOA_SAU_COMMIT DA_TRA` + `LEASE_TU_TRA` (chứng minh hook đã chạy)
+
+==============================================================================================
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+  ✓ ĐẠT 16/16 phép — [cổng] LEASE_GATE=DAT
+==============================================================================================

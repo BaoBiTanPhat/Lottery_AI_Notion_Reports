@@ -1,0 +1,14 @@
+CHẶN COMMIT — 1 cổng TRƯỢT:
+
+  ✗ giả trượt  (cong_gia_truot.py)
+
+Sửa nguyên nhân rồi commit lại. Cần bỏ qua có chủ ý: đặt BO_QUA_CONG_COMMIT=1 và GHI LÝ DO vào commit message.
+CHẶN COMMIT — 1 cổng TRƯỢT:
+
+  ✗ giả trượt  (cong_gia_truot.py)
+
+Sửa nguyên nhân rồi commit lại. Cần bỏ qua có chủ ý: đặt BO_QUA_CONG_COMMIT=1 và GHI LÝ DO vào commit message.
+  ✓ C1 cổng chặn ⇒ trả lease ngay — main=2 còn_lease=False
+  ✓ C2 cổng sạch ⇒ lease còn, cờ tu_tra; hook sau-commit ⇒ trống — main=0 cờ=True hook=0 còn_lease=False
+  ✓ C3 cổng chặn trên lease giữ có chủ ý ⇒ KHÔNG trả — main=2 lease=còn cờ=False
+THU_CONG_TRA_KHOA=DAT 3/3

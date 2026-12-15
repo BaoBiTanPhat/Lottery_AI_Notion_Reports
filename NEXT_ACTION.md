@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-15 12:50:04 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-15 13:18:24 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -23,7 +23,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11364` — FU539 BO SUNG DAI CANH BAO CAO (2026-12-15)
+**Báo cáo mới nhất:** `V11365` — KHOA GHI KHO TU TRA SO HIEU HM (2026-12-15)
 
 ---
 
