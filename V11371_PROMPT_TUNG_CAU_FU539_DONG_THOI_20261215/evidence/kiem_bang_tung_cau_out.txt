@@ -1,0 +1,38 @@
+SỐ DÒNG: {'A-1': 33, 'A-2': 16, 'B': 6, 'C': 12}
+ĐOẠN KHÔNG CÓ TRONG DUMP (xem tay — có thể là tên mã, không phải câu prompt):
+    ('A-2', '**1 · 21** · A2-04', '6. Đưa ra CHỐT HẠ rõ ràng — cân CHẤT LƯỢNG từng bằng chứng, KHÔNG cộng điểm vì số xuất hiệ')
+    ('B', '**19** · B-03', 'ORDER BY date DESC LIMIT 3')
+    ('B', '**20** · B-05', 'last_results[:3]')
+    ('C', 'C-02 *(đợt 0)*', 'score_truoc_tran_mb')
+    ('C', 'thêm (+14) · C-09 *(chỉ nêu)*', 'rule_skip_threshold')
+    ('C', 'thêm (+14) · C-09 *(chỉ nêu)*', 'rule_confirm_threshold')
+    ('C', 'thêm (+14) · C-09 *(chỉ nêu)*', 'rule_min_strength_for_chot_*')
+    ('C', 'N2c · C-11 *(chỉ nêu)*', 'strength_weight = strength / 10.0')
+    ('C', 'thêm · C-12 *(đi cùng C-01)*', "verdict = 'CHOT_HA'")
+ĐOẠN CÓ TRONG DUMP NHƯNG Ở DÒNG KHÁC DÒNG GHI (±3):
+PHỤ LỤC exit 0
+{'decision': 'CHOT_HA'} | lưu 'SKIP' | soát True | CONV -1.5 | hệ số × 0.7
+{'decision': 'CHOT'} | lưu 'SKIP' | soát True | CONV -1.5 | hệ số × 0.7
+{'decision': 'SKIP'} | lưu 'SKIP' | soát False | CONV -1.5 | hệ số × 0.7
+{'decision': 'BO_QUA'} | lưu 'BO_QUA' | soát False | CONV -1.5 | hệ số × 0.7
+{'decision': 'chot_ha'} | lưu 'chot_ha' | soát False | CONV -1.5 | hệ số × 1.5
+{'decision': 'Chot_Ha'} | lưu 'Chot_Ha' | soát False | CONV -1.5 | hệ số × 1.5
+{'decision': 'skip'} | lưu 'skip' | soát False | CONV -1.5 | hệ số × 0.7
+{'decision': ' CHOT_HA'} | lưu ' CHOT_HA' | soát False | CONV -1.5 | hệ số × 1.0
+{'decision': 'CHOT_HA '} | lưu 'CHOT_HA ' | soát False | CONV -1.5 | hệ số × 1.0
+{'decision': 'CHOT_HA\n'} | lưu 'CHOT_HA\n' | soát False | CONV -1.5 | hệ số × 1.0
+{'decision': 'CHỐT_HẠ'} | lưu 'CHỐT_HẠ' | soát False | CONV -1.5 | hệ số × 1.0
+{'decision': 'CHOT HA'} | lưu 'CHOT HA' | soát False | CONV -1.5 | hệ số × 1.0
+{'decision': 'CHOT-HA'} | lưu 'CHOT-HA' | soát False | CONV -1.5 | hệ số × 1.0
+{'decision': 'CHOT_1_SO'} | lưu 'CHOT_1_SO' | soát False | CONV -1.5 | hệ số × 1.0
+{'decision': 'DE_XUAT'} | lưu 'DE_XUAT' | soát False | CONV -1.5 | hệ số × 1.0
+{'decision': 'GỢI Ý'} | lưu 'GỢI Ý' | soát False | CONV -1.5 | hệ số × 1.0
+{'decision': 'CHON_CAN_THAN'} | lưu 'CHON_CAN_THAN' | soát False | CONV -1.5 | hệ số × 1.0
+{'decision': ''} | lưu '' | soát False | CONV -1.5 | hệ số × 1.0
+{'decision': None} | lưu '' | soát False | CONV -1.5 | hệ số × 1.0
+{} | lưu 'UNKNOWN' | soát False | CONV -1.5 | hệ số × 1.0
+{'decision': ['CHOT_HA']} | lưu 'SKIP' | soát True | CONV -1.5 | hệ số × 0.7
+{'decision': ['CHOT_HA', 'SKIP']} | lưu 'CHOT_HA,SKIP' | soát False | CONV -1.5 | hệ số × 1.0
+{'decision': 1} | lưu '1' | soát False | CONV -1.5 | hệ số × 1.0
+'CHOT_HA' LỖI 'str' object has no attribute 'get'
+

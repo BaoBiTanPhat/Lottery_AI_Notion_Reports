@@ -1,0 +1,82 @@
+_to_str cắt từ scheduler.py:4868 · dòng .upper() main.py:10060
+| ca | giá trị lưu (sau _to_str + guard) | guard soát Fix1/7? | CONV áp? | hệ số FINAL (WR 45%, strength 5,0) |
+|---|---|---|---|---|
+[GUARD] claude-opus-4-6@MN WR=45.0% → PASS
+[GUARD] Fix7: strength=5.0 → SKIP (below 6.0)
+[GUARD] claude-opus-4-6@MN WR=45.0% → PASS
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| hợp lệ CHOT_HA | 'SKIP' | CÓ | CÓ -1.5 | ×0.7 |
+[GUARD] claude-opus-4-6@MN WR=45.0% → PASS
+[GUARD] Fix7: strength=5.0 → SKIP (below 6.0)
+[GUARD] claude-opus-4-6@MN WR=45.0% → PASS
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| hợp lệ CHOT | 'SKIP' | CÓ | CÓ -1.5 | ×0.7 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| hợp lệ SKIP | 'SKIP' | không | CÓ -1.5 | ×0.7 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| hợp lệ BO_QUA | 'BO_QUA' | không | CÓ -1.5 | ×0.7 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| viết thường chot_ha | 'chot_ha' | không | CÓ -1.5 | ×1.5 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| hoa thường lẫn Chot_Ha | 'Chot_Ha' | không | CÓ -1.5 | ×1.5 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| viết thường skip | 'skip' | không | CÓ -1.5 | ×0.7 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| khoảng trắng đầu ' CHOT_HA' | ' CHOT_HA' | không | CÓ -1.5 | ×1.0 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| khoảng trắng cuối 'CHOT_HA ' | 'CHOT_HA ' | không | CÓ -1.5 | ×1.0 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| xuống dòng cuối 'CHOT_HA\n' | 'CHOT_HA\n' | không | CÓ -1.5 | ×1.0 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| có dấu CHỐT_HẠ | 'CHỐT_HẠ' | không | CÓ -1.5 | ×1.0 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| dấu cách 'CHOT HA' | 'CHOT HA' | không | CÓ -1.5 | ×1.0 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| gạch ngang CHOT-HA | 'CHOT-HA' | không | CÓ -1.5 | ×1.0 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| lạ CHOT_1_SO | 'CHOT_1_SO' | không | CÓ -1.5 | ×1.0 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| lạ DE_XUAT | 'DE_XUAT' | không | CÓ -1.5 | ×1.0 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| lạ GỢI Ý | 'GỢI Ý' | không | CÓ -1.5 | ×1.0 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| lạ CHON_CAN_THAN | 'CHON_CAN_THAN' | không | CÓ -1.5 | ×1.0 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| rỗng '' | '' | không | CÓ -1.5 | ×1.0 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| None | '' | không | CÓ -1.5 | ×1.0 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| thiếu khoá decision | 'UNKNOWN' | không | CÓ -1.5 | ×1.0 |
+[GUARD] claude-opus-4-6@MN WR=45.0% → PASS
+[GUARD] Fix7: strength=5.0 → SKIP (below 6.0)
+[GUARD] claude-opus-4-6@MN WR=45.0% → PASS
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| danh sách ['CHOT_HA'] | 'SKIP' | CÓ | CÓ -1.5 | ×0.7 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| danh sách ['CHOT_HA','SKIP'] | 'CHOT_HA,SKIP' | không | CÓ -1.5 | ×1.0 |
+[GUARD] Fix3-V2: HIGH CONVERGENCE — '64' chosen by 10 other models! (threshold=4)
+[GUARD] V10.3: CONV strength penalty: 64 × 11 models → str-1.5
+| số 1 | '1' | không | CÓ -1.5 | ×1.0 |
+| verdict là chuỗi 'CHOT_HA' (không phải object) | LỖI AttributeError: 'str' object has no attribute 'get' | — | — | — |

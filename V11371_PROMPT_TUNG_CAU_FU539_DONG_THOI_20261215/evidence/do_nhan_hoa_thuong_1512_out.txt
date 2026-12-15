@@ -1,0 +1,96 @@
+Nhãn verdict NGUYÊN CHỮ (không viết hoa) · 2026-08-01 → 2026-12-14 · dòng chính thức (không late, không shadow) · DB máy chủ mode=ro
+tổng dòng: 5313 · có cột verdict khác rỗng: 5313
+
+| model | miền | dòng | có nhãn lưu | A. nhãn LƯU lạ | có nhãn thô đọc được | B. nhãn THÔ lạ |
+|---|---|---|---|---|---|---|
+| claude-opus-4-6 | MB | 122 | 122 | 0 | 122 | 0 |
+| claude-opus-4-6 | MN | 122 | 122 | 0 | 122 | 0 |
+| claude-opus-4-6 | MT | 122 | 122 | 0 | 121 | 0 |
+| claude-sonnet-4-6 | MB | 44 | 44 | 0 | 44 | 0 |
+| claude-sonnet-4-6 | MN | 110 | 110 | 0 | 109 | 0 |
+| claude-sonnet-4-6 | MT | 43 | 43 | 0 | 43 | 0 |
+| combo-no-token | MB | 136 | 136 | 0 | 0 | 0 |
+| combo-no-token | MN | 136 | 136 | 0 | 0 | 0 |
+| combo-no-token | MT | 136 | 136 | 0 | 0 | 0 |
+| combo-super | MB | 136 | 136 | 0 | 0 | 0 |
+| combo-super | MN | 136 | 136 | 0 | 0 | 0 |
+| combo-super | MT | 134 | 134 | 0 | 0 | 0 |
+| deepseek-reasoner | MB | 44 | 44 | 0 | 41 | 0 |
+| deepseek-reasoner | MN | 43 | 43 | 0 | 39 | 0 |
+| deepseek-reasoner | MT | 43 | 43 | 0 | 38 | 0 |
+| gemini-2.5-flash | MB | 136 | 136 | 0 | 136 | 0 |
+| gemini-2.5-flash | MN | 136 | 136 | 0 | 136 | 0 |
+| gemini-2.5-flash | MT | 135 | 135 | 0 | 134 | 0 |
+| gemini-2.5-pro | MB | 44 | 44 | 0 | 44 | 0 |
+| gemini-2.5-pro | MN | 44 | 44 | 0 | 44 | 0 |
+| gemini-2.5-pro | MT | 43 | 43 | 0 | 43 | 0 |
+| glm-5.1 | MB | 122 | 122 | 0 | 118 | 0 |
+| glm-5.1 | MN | 42 | 42 | 0 | 39 | 0 |
+| glm-5.1 | MT | 120 | 120 | 0 | 115 | 0 |
+| gpt-5-mini | MN | 1 | 1 | 0 | 1 | 0 |
+| gpt-5.4 | MB | 43 | 43 | 0 | 42 | 0 |
+| gpt-5.4 | MN | 44 | 44 | 0 | 44 | 0 |
+| gpt-5.4 | MT | 42 | 42 | 0 | 42 | 0 |
+| gpt-oss-120b | MB | 136 | 136 | 0 | 128 | 0 |
+| gpt-oss-120b | MN | 135 | 135 | 0 | 132 | 0 |
+| gpt-oss-120b | MT | 135 | 135 | 0 | 130 | 0 |
+| lstm | MB | 136 | 136 | 0 | 136 | VERDICT_KHONG_PHAI_OBJECT:str 136 |
+| lstm | MN | 136 | 136 | 0 | 136 | VERDICT_KHONG_PHAI_OBJECT:str 136 |
+| lstm | MT | 136 | 136 | 0 | 136 | VERDICT_KHONG_PHAI_OBJECT:str 136 |
+| meta-learning | MB | 136 | 136 | 0 | 136 | VERDICT_KHONG_PHAI_OBJECT:str 136 |
+| meta-learning | MN | 136 | 136 | 0 | 136 | VERDICT_KHONG_PHAI_OBJECT:str 136 |
+| meta-learning | MT | 136 | 136 | 0 | 136 | VERDICT_KHONG_PHAI_OBJECT:str 136 |
+| random-forest | MB | 136 | 136 | 0 | 136 | VERDICT_KHONG_PHAI_OBJECT:str 136 |
+| random-forest | MN | 136 | 136 | 0 | 136 | VERDICT_KHONG_PHAI_OBJECT:str 136 |
+| random-forest | MT | 136 | 136 | 0 | 136 | VERDICT_KHONG_PHAI_OBJECT:str 136 |
+| smart-ensemble | MB | 136 | 136 | 0 | 0 | 0 |
+| smart-ensemble | MN | 136 | 136 | 0 | 0 | 0 |
+| smart-ensemble | MT | 136 | 136 | 0 | 0 | 0 |
+| smart-ml | MB | 136 | 136 | 0 | 0 | 0 |
+| smart-ml | MN | 136 | 136 | 0 | 0 | 0 |
+| smart-ml | MT | 136 | 136 | 0 | 0 | 0 |
+| xgboost | MB | 136 | 136 | 0 | 136 | VERDICT_KHONG_PHAI_OBJECT:str 136 |
+| xgboost | MN | 136 | 136 | 0 | 136 | VERDICT_KHONG_PHAI_OBJECT:str 136 |
+| xgboost | MT | 136 | 136 | 0 | 136 | VERDICT_KHONG_PHAI_OBJECT:str 136 |
+
+ví dụ (tối đa 3 mỗi nhóm):
+  THÔ lstm MB 2026-08-01 'CHOT_HA'
+  THÔ lstm MB 2026-08-02 'CHOT_HA'
+  THÔ lstm MB 2026-08-03 'CHOT_HA'
+  THÔ lstm MN 2026-08-01 'CHOT_HA'
+  THÔ lstm MN 2026-08-02 'CHOT_HA'
+  THÔ lstm MN 2026-08-03 'CHOT_HA'
+  THÔ lstm MT 2026-08-01 'CHOT_HA'
+  THÔ lstm MT 2026-08-02 'CHOT_HA'
+  THÔ lstm MT 2026-08-03 'CHOT_HA'
+  THÔ meta-learning MB 2026-08-01 'CHOT_HA'
+  THÔ meta-learning MB 2026-08-02 'CHOT_HA'
+  THÔ meta-learning MB 2026-08-03 'CHOT_HA'
+  THÔ meta-learning MN 2026-08-01 'CHOT_HA'
+  THÔ meta-learning MN 2026-08-02 'CHOT_HA'
+  THÔ meta-learning MN 2026-08-03 'CHOT_HA'
+  THÔ meta-learning MT 2026-08-01 'CHOT_HA'
+  THÔ meta-learning MT 2026-08-02 'CHOT_HA'
+  THÔ meta-learning MT 2026-08-03 'CHOT_HA'
+  THÔ random-forest MB 2026-08-01 'CHOT_HA'
+  THÔ random-forest MB 2026-08-02 'CHOT_HA'
+  THÔ random-forest MB 2026-08-03 'CHOT_HA'
+  THÔ random-forest MN 2026-08-01 'CHOT_HA'
+  THÔ random-forest MN 2026-08-02 'CHOT_HA'
+  THÔ random-forest MN 2026-08-03 'CHOT_HA'
+  THÔ random-forest MT 2026-08-01 'CHOT_HA'
+  THÔ random-forest MT 2026-08-02 'CHOT_HA'
+  THÔ random-forest MT 2026-08-03 'CHOT_HA'
+  THÔ xgboost MB 2026-08-01 'CHOT_HA'
+  THÔ xgboost MB 2026-08-02 'CHOT_HA'
+  THÔ xgboost MB 2026-08-03 'CHOT_HA'
+  THÔ xgboost MN 2026-08-01 'CHOT_HA'
+  THÔ xgboost MN 2026-08-02 'CHOT_HA'
+  THÔ xgboost MN 2026-08-03 'CHOT_HA'
+  THÔ xgboost MT 2026-08-01 'CHOT_HA'
+  THÔ xgboost MT 2026-08-02 'CHOT_HA'
+  THÔ xgboost MT 2026-08-03 'CHOT_HA'
+
+TONG: nhãn lưu lạ 0 · nhãn thô lạ 1632 (trong đó model không phải 4 ML: 0 trên 2007 dòng có nhãn thô đọc được)
+ghi chú: 4 ML ghi `verdict` dạng chuỗi vào analysis_text — bộ ghi ML, không đi qua _to_str của lượt AI; không phải ca lỗi AttributeError
+NHAN_HOA_THUONG=XONG
