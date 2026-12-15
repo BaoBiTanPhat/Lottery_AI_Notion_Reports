@@ -38,9 +38,9 @@ Không có lời owner nào khác trong khoảng này.
 | `fu496_go_ve/thu_go_ve_loi_giua_chung_fu496.py` mã V11368 (20:16:15) | 8/14 phép đạt · `TRUOT` |
 | cùng bài, mã vá (20:18:49) | 14/14 · `THU_LOI_GIUA_CHUNG_FU496=DAT` · thư mục tạm còn 0 · bản đang phục vụ không đổi |
 | `fu496_go_ve/chay_lai_hai_bai_cu_sau_va_ba_pha.py` | `THU_GO_VE_BAN_CHEP_FU496=DAT` · `THU_GO_VE_HAI_DOT=DAT` · `CHAY_LAI_HAI_BAI_CU=DAT` |
-| ghi tài liệu `ghi_tai_lieu_v11372.py` | (điền sau khi chạy) |
-| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | (điền sau khi chạy) |
-| stage sổ tương tác | (điền sau khi chạy) |
-| bộ lọc công khai · `_v11085` · `_v11088` | (điền sau khi chạy) |
-| cổng báo cáo ① toàn dải · ② `V11372` | (điền sau khi chạy) |
-| commit | (điền sau khi chạy) |
+| ghi tài liệu `ghi_tai_lieu_v11372.py` | chạy khô đạt mọi phép · `--ghi`: «ghi đủ BỐN mặt cho V11372» · `governance_seq` → 684 · `GHI_TAI_LIEU_V11372=XONG` · 7 mục treo, 0 quá hạn |
+| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | `NANG_VERSION_V11062=ĐẠT` · «Không mục nào biến mất · không điều mới nào thiếu mặt» · `KIEM_QD101=DAT` · `KIEM_QD104=DAT` · `_v10920`: không quyết định nào trôi (1 phép chưa kết luận được vì DB máy dev cũ — RM-01) |
+| stage sổ tương tác | diff chỉ có đúng một dòng mới («15/12 18:52:23 (kết quả · V11372)») ⇒ `git add` thẳng |
+| bộ lọc công khai · `_v11085` · `_v11088` | biên bản đổi chữ hai chỗ trước khi chép (mục «Vấp ở đâu») · `DAY_CONG_KHAI=SACH` · 7 tệp · bỏ 0 dòng · `DIEU_HUONG_KHOP_THU_MUC=DAT` · lệch riêng↔công khai 0 dòng cả 7 tệp · `_v11085` `PRJ_RETRACTION=SACH` 7/7 · `_v11088` `PRJ_WINDOW=SACH` 7/7 · dò tên máy / IP / đường máy chủ: 0 · ba script gọi máy chủ (bài thử · chạy lại hai bài cũ · ghi tài liệu không gọi nhưng nằm cùng chỗ) chỉ để kho riêng |
+| cổng báo cáo ① toàn dải · ② `V11372` | ① 407/446 đạt + 39 bản nợ di sản miễn trừ, thoát 0 · ② 1/1 đạt, thoát 0 (kèm cảnh báo «không phải kết luận về toàn kho») |
+| commit | kho riêng `f81a44c` (19 tệp) · kho công khai `770d4ec` · bản bổ sung này: commit riêng ghi bảng |
