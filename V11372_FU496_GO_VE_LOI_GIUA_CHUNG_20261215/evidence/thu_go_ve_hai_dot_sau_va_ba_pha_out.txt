@@ -1,0 +1,7 @@
+# Thử gỡ về hai đợt FU-496 (không gỡ thật)
+G1 dot1: chế độ go_ve · nạp bộ ghép False · số tệp 11 ⇒ ĐẠT
+G1 dot2: chế độ go_ve · nạp bộ ghép False · số tệp 6 ⇒ ĐẠT
+G2 máy chủ thật: đợt 1 chặn ['web/backend/_v20261205_kiem_qd096.py', 'web/frontend/settings.html', 'web/frontend/settings.js'] · đợt 2 chặn []
+G3 dot1: toàn mới chặn 0 · toàn cũ chặn 0 · lạ ở web/backend/_v20261205_kiem_qd096.py ⇒ chặn ['web/backend/_v20261205_kiem_qd096.py']
+G3 dot2: toàn mới chặn 0 · toàn cũ chặn 0 · lạ ở web/backend/_v20261205_kiem_qd096.py ⇒ chặn ['web/backend/_v20261205_kiem_qd096.py']
+THU_GO_VE_HAI_DOT=DAT

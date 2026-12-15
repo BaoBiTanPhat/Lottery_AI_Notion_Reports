@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-15 20:09:18 (giờ VN) · **646 thư mục báo cáo**
+**Sinh lúc:** 2026-12-15 20:31:49 (giờ VN) · **647 thư mục báo cáo**
 
-**Mới nhất: `V11371`** — PROMPT TUNG CAU FU539 DONG THOI · 2026-12-15
+**Mới nhất: `V11372`** — FU496 GO VE LOI GIUA CHUNG · 2026-12-15
 
-- [REPORT_V11371.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11371_PROMPT_TUNG_CAU_FU539_DONG_THOI_20261215/REPORT_V11371.md)
-- [CONVERSATION_CONTEXT_V11371_20261215.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11371_PROMPT_TUNG_CAU_FU539_DONG_THOI_20261215/CONVERSATION_CONTEXT_V11371_20261215.md)
+- [REPORT_V11372.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11372_FU496_GO_VE_LOI_GIUA_CHUNG_20261215/REPORT_V11372.md)
+- [CONVERSATION_CONTEXT_V11372_20261215.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11372_FU496_GO_VE_LOI_GIUA_CHUNG_20261215/CONVERSATION_CONTEXT_V11372_20261215.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11372` | 2026-12-15 | FU496 GO VE LOI GIUA CHUNG | [REPORT_V11372.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11372_FU496_GO_VE_LOI_GIUA_CHUNG_20261215/REPORT_V11372.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11372_FU496_GO_VE_LOI_GIUA_CHUNG_20261215/CONVERSATION_CONTEXT_V11372_20261215.md) | ✓ |
 | `V11371` | 2026-12-15 | PROMPT TUNG CAU FU539 DONG THOI | [REPORT_V11371.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11371_PROMPT_TUNG_CAU_FU539_DONG_THOI_20261215/REPORT_V11371.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11371_PROMPT_TUNG_CAU_FU539_DONG_THOI_20261215/CONVERSATION_CONTEXT_V11371_20261215.md) | ✓ |
 | `V11370` | 2026-12-15 | QD104 HERMES FU493 PHU THUOC D7 | [REPORT_V11370.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11370_QD104_HERMES_FU493_PHU_THUOC_D7_20261215/REPORT_V11370.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11370_QD104_HERMES_FU493_PHU_THUOC_D7_20261215/CONVERSATION_CONTEXT_V11370_20261215.md) | ✓ |
 | `V11369` | 2026-12-15 | HERMES BAT BAN CHEP DA CO CHUA CO | [REPORT_V11369.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11369_HERMES_BAT_BAN_CHEP_DA_CO_CHUA_CO_20261215/REPORT_V11369.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11369_HERMES_BAT_BAN_CHEP_DA_CO_CHUA_CO_20261215/CONVERSATION_CONTEXT_V11369_20261215.md) | — |

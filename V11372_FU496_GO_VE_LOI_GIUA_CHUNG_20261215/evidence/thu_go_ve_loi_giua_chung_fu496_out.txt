@@ -1,0 +1,26 @@
+# FU-496 — thử gỡ về khi lỗi giữa chừng trên bản chép (thư mục tạm máy chủ) · 15/12/2026 20:18:49
+bộ cài: ĐÃ VÁ — trả hai pha (soát đủ + đúng băm · chép hết ra .go_ve và soát băm · rồi mới đổi tên) · bỏ vế khởi động lại
+bản đang phục vụ: 14/14 tệp là bản đợt mới nhất
+
+## dot2 — 6 tệp · lỗi gây ở tệp thứ k = 4 (web/backend/_v87_master_board.py)
+L0 không lỗi: mã 0 · 6/6 tệp về bản cũ · .go_ve còn 0 ⇒ ĐẠT
+L1 bản giữ _v87_master_board.py sai băm: mã 2 · tệp đang phục vụ đã đổi 0/6 · tệp sai băm bị đưa vào 0 ⇒ AN TOÀN (dừng trước khi đổi tệp nào) · stderr «GO_VE_DUNG pha 1: thiếu hoặc sai băm bản giữ — chưa đổi tệp nào»
+L2 lỗi ghi khi chép tệp thứ 4: mã 3 · tệp đã đổi 0/6 · .go_ve còn 0 ⇒ AN TOÀN
+L3 dừng khi chép tệp thứ 4: mã 255 · tệp đã đổi 0/6 · .go_ve còn 3 (không phục vụ) ⇒ AN TOÀN
+    chạy lại không lỗi: chốt chặn 0 tệp · mã 0 · 6/6 về bản cũ · .go_ve còn 0 ⇒ HỒI PHỤC ĐỦ
+L4 dừng khi đổi tên tệp thứ 4: mã 255 · tệp đã đổi 3/6 · .go_ve còn 3
+    chạy lại không lỗi: chốt chặn 0 tệp · mã 0 · 6/6 về bản cũ · .go_ve còn 0 ⇒ HỒI PHỤC ĐỦ
+
+## dot1 — 11 tệp · lỗi gây ở tệp thứ k = 6 (web/backend/main.py)
+L0 không lỗi: mã 0 · 11/11 tệp về bản cũ · .go_ve còn 0 ⇒ ĐẠT
+L1 bản giữ main.py sai băm: mã 2 · tệp đang phục vụ đã đổi 0/11 · tệp sai băm bị đưa vào 0 ⇒ AN TOÀN (dừng trước khi đổi tệp nào) · stderr «GO_VE_DUNG pha 1: thiếu hoặc sai băm bản giữ — chưa đổi tệp nào»
+L2 lỗi ghi khi chép tệp thứ 6: mã 3 · tệp đã đổi 0/11 · .go_ve còn 0 ⇒ AN TOÀN
+L3 dừng khi chép tệp thứ 6: mã 255 · tệp đã đổi 0/11 · .go_ve còn 5 (không phục vụ) ⇒ AN TOÀN
+    chạy lại không lỗi: chốt chặn 0 tệp · mã 0 · 11/11 về bản cũ · .go_ve còn 0 ⇒ HỒI PHỤC ĐỦ
+L4 dừng khi đổi tên tệp thứ 6: mã 255 · tệp đã đổi 5/11 · .go_ve còn 6
+    chạy lại không lỗi: chốt chặn 0 tệp · mã 0 · 11/11 về bản cũ · .go_ve còn 0 ⇒ HỒI PHỤC ĐỦ
+
+xoá 10 thư mục tạm: còn 0 ⇒ ĐẠT
+bản đang phục vụ sau bài thử: không đổi (14 tệp so trước / sau)
+tổng: 14/14 phép đạt
+THU_LOI_GIUA_CHUNG_FU496=DAT
