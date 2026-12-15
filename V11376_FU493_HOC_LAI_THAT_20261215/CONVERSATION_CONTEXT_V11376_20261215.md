@@ -42,9 +42,9 @@ chạy.» Bản này cũng làm 6 trong 12 mục chưa xác minh của sơ đồ
 |---|---|
 | lượt chính | `KET_QUA: 21/21 phép ĐẠT · đang phục vụ không đổi=True` · `CHAN 0` · 7 tiến trình nạp lớp chặn |
 | H3b | `KET_QUA: 6/6 phép ĐẠT · đang phục vụ không đổi=True` · phép `giet_xay_ra` ĐẠT · `CHAN 0` |
-| ghi tài liệu `ghi_tai_lieu_v11376.py` | (điền sau khi chạy) |
-| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | (điền sau khi chạy) |
-| stage sổ tương tác | (điền sau khi chạy) |
-| bộ lọc công khai · `_v11085` · `_v11088` | (điền sau khi chạy) |
-| cổng báo cáo ① toàn dải · ② `V11376` | (điền sau khi chạy) |
-| commit | (điền sau khi chạy) |
+| ghi tài liệu `ghi_tai_lieu_v11376.py` | chạy khô đạt · `GHI_TAI_LIEU_V11376=XONG` · governance_seq 688 · 7 mục mở, 0 quá hạn |
+| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | `_v11062` ĐẠT · `_v11027` «Không mục nào biến mất» · `KIEM_QD101=DAT` · `KIEM_QD104=DAT` · `_v10920` không mục trôi, 1 mục chưa kết luận được (DB cũ) |
+| stage sổ tương tác | diff `docs/SO_TUONG_TAC_OWNER.md` chỉ có một dòng V11376 · `AUTOMATION_HISTORY.jsonl` chỉ một dòng V11376 |
+| bộ lọc công khai · `_v11085` · `_v11088` | 8 tệp, lệch riêng↔công khai chỉ ở chỗ che đường dẫn tạm (0 dòng bị bỏ) · `PRJ_RETRACTION=SACH` ×6 · `PRJ_WINDOW=SACH` ×6 · `DIEU_HUONG_KHOP=DAT` · không tên máy, không địa chỉ · bộ điều khiển chỉ kho riêng |
+| cổng báo cáo ① toàn dải · ② `V11376` | ① 411/450 bản đạt (+ 39 bản nợ di sản miễn trừ), thoát 0 · ② 1/1, thoát 0 |
+| commit | kho riêng `391742d` · kho công khai `504505f` |
