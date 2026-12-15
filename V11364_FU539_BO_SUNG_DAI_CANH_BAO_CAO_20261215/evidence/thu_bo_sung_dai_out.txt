@@ -1,0 +1,310 @@
+FU-539 3(a) + đề xuất 1 (QD-103) — lượt bổ sung đài thiếu + cảnh báo cào, ĐẦU–CUỐI trên BẢN CHÉP (máy dev · khoá mạng · DB mới theo lược đồ thật · không đụng web/backend, không đụng máy chủ)
+  ngày thử 2026-12-12 (thứ Bảy: MN 4 đài · MT 3 · MB 1) · nguồn giả = bộ đọc thật trên trang thật đã lưu (chi_thi_1212/fu539c2/trang)
+  sha mã MỚI (= kho, chưa commit): scheduler.py 42624287ff805250 · _v20261215_canh_bao_cao.py 9e835b03d98ce918 · scraper.py a054707384a43678 · database.py 2279b9a538d4c51f · _v11180_lich_dai.py 9521725d04dc9c25 · station_identity.py 1ee0d2379f72f018 · vn_timezone.py 9941a053ac00aae7
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+
+■ N0 · Ngày thường: job cào MN 16:30 đủ 4/4 (job thật) — lượt bổ sung 17:05 thoát rẻ, cảnh báo 17:10 im
+  KẾT: ĐẠT — mã mới 8/8 phép đạt · mã cũ 2/8 phép trượt (đúng: mã cũ không làm được)
+    ✓ lượt bổ sung MN thoát (SKIP «đã dò»)   [mã cũ: trượt]
+    ✓ lượt bổ sung KHÔNG cào   [mã cũ: đạt]
+    ✓ không dò lại   [mã cũ: đạt]
+    ✓ MN giữ 4 đài job chính ghi   [mã cũ: đạt]
+    ✓ cảnh báo 17:10 im (system_alerts rỗng)   [mã cũ: đạt]
+    ✓ cảnh báo chạy và in MN=DU   [mã cũ: trượt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+    ✓ không có BO_SUNG_DAI_LOI / lỗi ra ngoài job   [mã cũ: đạt]
+  · job cào chính MN 16:30 · đồng hồ +0s · để lại ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM']
+  · bổ sung MN sau_tran 17:05 · cào không · gọi không hàm nào
+  · cảnh báo cào 17:10 · MN: DU | CANH_BAO_CAO=XONG MN=DU
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM']
+  daily_stats: {'mn_updated': 1, 'mn_verified': 1}
+  nhật ký INFO 2026-12-12 10:05:00Z: [BO_SUNG_DAI_SKIP] MN 2026-12-12 (lượt sau_tran): đủ 4/4 đài, đủ thẻ giải, đã dò — không cào
+
+■ A2L · MN: mọi nguồn thiếu TP. HCM suốt vòng chờ job 16:30 (job thật) — 17:05 nguồn đã đủ
+  KẾT: ĐẠT — mã mới 10/10 phép đạt · mã cũ 6/10 phép trượt (đúng: mã cũ không làm được)
+    ✓ job chính để lại 3/4 (không TP. HCM)   [mã cũ: đạt]
+    ✓ lượt bổ sung thêm đúng TP. HCM   [mã cũ: trượt]
+    ✓ MN đủ 4 đài   [mã cũ: trượt]
+    ✓ dò MN trong lượt bổ sung (verify_prediction)   [mã cũ: trượt]
+    ✓ cờ mn_verified = 1   [mã cũ: trượt]
+    ✓ nhật ký VERIFIED   [mã cũ: trượt]
+    ✓ cảnh báo SCRAPE_FILLED INFO cho MN   [mã cũ: trượt]
+    ✓ không cảnh báo thiếu nào còn mở   [mã cũ: đạt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+    ✓ không có BO_SUNG_DAI_LOI / lỗi ra ngoài job   [mã cũ: đạt]
+  · job cào chính MN 16:30 · đồng hồ +1650s · để lại ['Bình Phước', 'Hậu Giang', 'Long An']
+  · bổ sung MN sau_tran 17:05 · cào {'MN': 1} · gọi ['verify_prediction', 'verify_final_bundle', 'classify_day_status', '_v11210_bao_thieu_model', '_materialize_closeout_measurements']
+  · cảnh báo cào 17:10 · MN: DU — MN 2026-12-12: ĐÃ ĐỦ ĐÀI 4/4 — lượt bổ sung đài thiếu điền lúc 12/12 17:05. | MN: đủ · ghi SCRAPE_FILLED INFO | CANH_BAO_CAO=XONG MN=DU
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM']
+  daily_stats: {'mn_updated': 1, 'mn_verified': 1}
+  nhật ký INFO 2026-12-12 10:05:00Z: [BO_SUNG_DAI_INSERTED] MN 2026-12-12 (lượt sau_tran): thêm 1 đài ['TP. HCM'] (trước 3/4) · nguồn trả 4 đài
+  nhật ký INFO 2026-12-12 10:05:00Z: [BO_SUNG_DAI_VERIFIED] MN 2026-12-12 (lượt sau_tran): đủ 4/4 đài · đã dò · thêm ['TP. HCM'] · KHÔNG gọi dự đoán (QD-103: lượt bổ sung chỉ điền kết quả + dò)
+  system_alerts SCRAPE_FILLED/INFO resolved=0: MN 2026-12-12: ĐÃ ĐỦ ĐÀI 4/4 — lượt bổ sung đài thiếu điền lúc 12/12 17:05.
+  draw_availability_daily: {'region': 'MN', 'result_rows': 4, 'result_status': 'RESULT_CONFIRMED', 'notes': 'bo_sung_dai_du'}
+
+■ A2N · MN: TP. HCM thiếu MÃI (3/4) — bổ sung 17:05 · 19:40 · 04:40 hôm sau đều không có; cảnh báo 17:10 · 19:45 · 04:45
+  KẾT: ĐẠT — mã mới 9/9 phép đạt · mã cũ 5/9 phép trượt (đúng: mã cũ không làm được)
+    ✓ MN vẫn 3 đài (không thêm gì)   [mã cũ: đạt]
+    ✓ không dò MN   [mã cũ: đạt]
+    ✓ VAN_THIEU MN ở cả 3 lượt (17:05 · 19:40 · 04:40)   [mã cũ: trượt]
+    ✓ cảnh báo SCRAPE_INCOMPLETE WARNING lúc 17:10   [mã cũ: trượt]
+    ✓ lần cuối 19:45 ⇒ CRITICAL, 04:45 không ghi trùng (đúng 1)   [mã cũ: trượt]
+    ✓ MT / MB đủ + đã dò ⇒ SKIP, KHÔNG cào   [mã cũ: trượt]
+    ✓ lượt 04:40 xét ngày 12/12   [mã cũ: trượt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+    ✓ không có BO_SUNG_DAI_LOI / lỗi ra ngoài job   [mã cũ: đạt]
+  · nạp MN MN_minhngoc 16:59 bỏ ['TP. HCM']
+  · nạp MT MT_minhngoc 17:31 · cờ đã dò
+  · nạp MB MB_minhngoc 18:31 · cờ đã dò
+  · bổ sung MN sau_tran 17:05 · cào {'MN': 1} · gọi không hàm nào
+  · cảnh báo cào 17:10 · MN: THIEU — MN 2026-12-12: THIẾU ĐÀI — 3/4 đài · thiếu ['TP. HCM'] · dấu gần nhất: 12/12 17:05 [BO_SUNG_DAI_VAN_THIEU] MN 2026-12-12 (lượt sau_tran): còn 3/4 đài · thiếu ['TP. HCM'] · thiếu ô [] · nguồn trả 3 đài · không có đài mới hợp lệ — chưa dò. Chưa dò miền này; lượt bổ sung đài thiếu còn chạy 19:40 / 04:40. | MN: ghi SCRAPE_INCOMPLETE WARNING | CANH_BAO_CAO=XONG MN=THIEU
+  · bổ sung ALL cuoi_ngay 19:40 · cào {'MN': 1} · gọi không hàm nào
+  · cảnh báo cào 19:45 · MN: THIEU — MN 2026-12-12: THIẾU ĐÀI — 3/4 đài · thiếu ['TP. HCM'] · dấu gần nhất: 12/12 19:40 [BO_SUNG_DAI_VAN_THIEU] MN 2026-12-12 (lượt cuoi_ngay): còn 3/4 đài · thiếu ['TP. HCM'] · thiếu ô [] · nguồn trả 3 đài · không có đài mới hợp lệ — chưa dò. Chưa dò miền này — lần xét cuối, lượt bổ sung không điền được. | MT: DU | MB: DU | MN: ghi SCRAPE_INCOMPLETE CRITICAL | MT: đủ | MB: đủ | CANH_BAO_CAO=XONG MN=THIEU MT=DU MB=DU
+  · bổ sung ALL sang_hom_sau 2026-12-13 04:40 · cào {'MN': 1} · gọi không hàm nào
+  · cảnh báo cào 2026-12-13 04:45 · MN: THIEU — MN 2026-12-12: THIẾU ĐÀI — 3/4 đài · thiếu ['TP. HCM'] · dấu gần nhất: 13/12 04:40 [BO_SUNG_DAI_VAN_THIEU] MN 2026-12-12 (lượt sang_hom_sau): còn 3/4 đài · thiếu ['TP. HCM'] · thiếu ô [] · nguồn trả 3 đài · không có đài mới hợp lệ — chưa dò. Chưa dò miền này — lần xét cuối, lượt bổ sung không điền được. | MT: DU | MB: DU | MN: SCRAPE_INCOMPLETE CRITICAL đã có cho sự cố này (bỏ qua) | MT: đủ | MB: đủ | CANH_BAO_CAO=XONG MN=THIEU MT=DU MB=DU
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An'] · MT ['Quảng Ngãi', 'Đà Nẵng', 'Đắk Nông'] · MB ['Nam Định']
+  daily_stats: {'mn_updated': 1, 'mt_updated': 1, 'mb_updated': 1, 'mt_verified': 1, 'mb_verified': 1}
+  nhật ký WARNING 2026-12-12 10:05:00Z: [BO_SUNG_DAI_VAN_THIEU] MN 2026-12-12 (lượt sau_tran): còn 3/4 đài · thiếu ['TP. HCM'] · thiếu ô [] · nguồn trả 3 đài · không có đài mới hợp lệ — chưa dò
+  nhật ký WARNING 2026-12-12 12:40:00Z: [BO_SUNG_DAI_VAN_THIEU] MN 2026-12-12 (lượt cuoi_ngay): còn 3/4 đài · thiếu ['TP. HCM'] · thiếu ô [] · nguồn trả 3 đài · không có đài mới hợp lệ — chưa dò
+  nhật ký INFO 2026-12-12 12:40:00Z: [BO_SUNG_DAI_SKIP] MT 2026-12-12 (lượt cuoi_ngay): đủ 3/3 đài, đủ thẻ giải, đã dò — không cào
+  nhật ký INFO 2026-12-12 12:40:00Z: [BO_SUNG_DAI_SKIP] MB 2026-12-12 (lượt cuoi_ngay): đủ 1/1 đài, đủ thẻ giải, đã dò — không cào
+  nhật ký WARNING 2026-12-12 21:40:00Z: [BO_SUNG_DAI_VAN_THIEU] MN 2026-12-12 (lượt sang_hom_sau): còn 3/4 đài · thiếu ['TP. HCM'] · thiếu ô [] · nguồn trả 3 đài · không có đài mới hợp lệ — chưa dò
+  nhật ký INFO 2026-12-12 21:40:00Z: [BO_SUNG_DAI_SKIP] MT 2026-12-12 (lượt sang_hom_sau): đủ 3/3 đài, đủ thẻ giải, đã dò — không cào
+  nhật ký INFO 2026-12-12 21:40:00Z: [BO_SUNG_DAI_SKIP] MB 2026-12-12 (lượt sang_hom_sau): đủ 1/1 đài, đủ thẻ giải, đã dò — không cào
+  system_alerts SCRAPE_INCOMPLETE/WARNING resolved=0: MN 2026-12-12: THIẾU ĐÀI — 3/4 đài · thiếu ['TP. HCM'] · dấu gần nhất: 12/12 17:05 [BO_SUNG_DAI_VAN_THIEU] MN 2026-12-12 (lượt sau_tran): còn 3/4 đài · thiếu ['TP. HCM'] · thiếu ô [] · nguồn trả 3 đài · không có đài mới hợp lệ — chưa dò. Chưa dò miền này; lượt
+  system_alerts SCRAPE_INCOMPLETE/CRITICAL resolved=0: MN 2026-12-12: THIẾU ĐÀI — 3/4 đài · thiếu ['TP. HCM'] · dấu gần nhất: 12/12 19:40 [BO_SUNG_DAI_VAN_THIEU] MN 2026-12-12 (lượt cuoi_ngay): còn 3/4 đài · thiếu ['TP. HCM'] · thiếu ô [] · nguồn trả 3 đài · không có đài mới hợp lệ — chưa dò. Chưa dò miền này — lầ
+
+■ R1 · Khởi động lại giữa vòng chờ: MN có sẵn 3/4 (không job chính chạy tiếp) — 17:05 nguồn đủ
+  KẾT: ĐẠT — mã mới 7/7 phép đạt · mã cũ 4/7 phép trượt (đúng: mã cũ không làm được)
+    ✓ lượt bổ sung thêm đúng TP. HCM   [mã cũ: trượt]
+    ✓ MN đủ 4 đài   [mã cũ: trượt]
+    ✓ 3 đài có sẵn KHÔNG bị ghi lại (sha + giờ tạo giữ nguyên)   [mã cũ: đạt]
+    ✓ dò MN + cờ mn_verified = 1   [mã cũ: trượt]
+    ✓ cảnh báo SCRAPE_FILLED INFO cho MN   [mã cũ: trượt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+    ✓ không có BO_SUNG_DAI_LOI / lỗi ra ngoài job   [mã cũ: đạt]
+  · nạp MN MN_minhngoc 16:45 bỏ ['TP. HCM']
+  · bổ sung MN sau_tran 17:05 · cào {'MN': 1} · gọi ['verify_prediction', 'verify_final_bundle', 'classify_day_status', '_v11210_bao_thieu_model', '_materialize_closeout_measurements']
+  · cảnh báo cào 17:10 · MN: DU — MN 2026-12-12: ĐÃ ĐỦ ĐÀI 4/4 — lượt bổ sung đài thiếu điền lúc 12/12 17:05. | MN: đủ · ghi SCRAPE_FILLED INFO | CANH_BAO_CAO=XONG MN=DU
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM']
+  daily_stats: {'mn_updated': 1, 'mn_verified': 1}
+  nhật ký INFO 2026-12-12 10:05:00Z: [BO_SUNG_DAI_INSERTED] MN 2026-12-12 (lượt sau_tran): thêm 1 đài ['TP. HCM'] (trước 3/4) · nguồn trả 4 đài
+  nhật ký INFO 2026-12-12 10:05:00Z: [BO_SUNG_DAI_VERIFIED] MN 2026-12-12 (lượt sau_tran): đủ 4/4 đài · đã dò · thêm ['TP. HCM'] · KHÔNG gọi dự đoán (QD-103: lượt bổ sung chỉ điền kết quả + dò)
+  system_alerts SCRAPE_FILLED/INFO resolved=0: MN 2026-12-12: ĐÃ ĐỦ ĐÀI 4/4 — lượt bổ sung đài thiếu điền lúc 12/12 17:05.
+  draw_availability_daily: {'region': 'MN', 'result_rows': 4, 'result_status': 'RESULT_CONFIRMED', 'notes': 'bo_sung_dai_du'}
+
+■ F2L · MT: bảng kết quả có 2 đài thứ Sáu (ngày khác / lịch đổi) — bổ sung không thêm, không dò; cảnh báo lệch lịch
+  KẾT: ĐẠT — mã mới 8/8 phép đạt · mã cũ 2/8 phép trượt (đúng: mã cũ không làm được)
+    ✓ MT giữ nguyên 2 đài thứ Sáu (không thêm)   [mã cũ: đạt]
+    ✓ không cào MT   [mã cũ: đạt]
+    ✓ VAN_THIEU nêu đài NGOÀI lịch   [mã cũ: trượt]
+    ✓ không dò MT   [mã cũ: đạt]
+    ✓ cảnh báo SCRAPE_SCHEDULE_MISMATCH CRITICAL cho MT   [mã cũ: trượt]
+    ✓ MN đủ ⇒ không cảnh báo MN   [mã cũ: đạt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+    ✓ không có BO_SUNG_DAI_LOI / lỗi ra ngoài job   [mã cũ: đạt]
+  · nạp MN MN_minhngoc 16:31 · cờ đã dò
+  · nạp MT MT_1112 17:31
+  · bổ sung MT sau_tran 18:05 · cào không · gọi không hàm nào
+  · cảnh báo cào 18:10 · MN: DU | MT: LECH_LICH — MT 2026-12-12: TÊN ĐÀI LỆCH LỊCH — có ['Gia Lai', 'Ninh Thuận'] không thuộc lịch thứ này (lịch: thiếu ['Quảng Ngãi', 'Đà Nẵng', 'Đắk Nông']) · 2/3 đài · dấu gần nhất: 12/12 18:05 [BO_SUNG_DAI_VAN_THIEU] MT 2026-12-12 (lượt sau_tran): 2/3 đài · bảng kết quả có đài NGOÀI lịch thứ này ['Gia Lai', 'Ninh Thuận'] (dữ liệu ngày khác hay lịch đổi thật) ⇒ . Có thể là dữ liệu ngày khác hoặc lịch đổi thật — cần người xem, máy không tự sửa. | MN: đủ | MT: ghi SCRAPE_SCHEDULE_MISMATCH CRITICAL | CANH_BAO_CAO=XONG MN=DU MT=LECH_LICH
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'] · MT ['Gia Lai', 'Ninh Thuận']
+  daily_stats: {'mn_updated': 1, 'mt_updated': 1, 'mn_verified': 1}
+  nhật ký WARNING 2026-12-12 11:05:00Z: [BO_SUNG_DAI_VAN_THIEU] MT 2026-12-12 (lượt sau_tran): 2/3 đài · bảng kết quả có đài NGOÀI lịch thứ này ['Gia Lai', 'Ninh Thuận'] (dữ liệu ngày khác hay lịch đổi thật) ⇒ KHÔNG cào / thêm / dò — cần người xem
+  system_alerts SCRAPE_SCHEDULE_MISMATCH/CRITICAL resolved=0: MT 2026-12-12: TÊN ĐÀI LỆCH LỊCH — có ['Gia Lai', 'Ninh Thuận'] không thuộc lịch thứ này (lịch: thiếu ['Quảng Ngãi', 'Đà Nẵng', 'Đắk Nông']) · 2/3 đài · dấu gần nhất: 12/12 18:05 [BO_SUNG_DAI_VAN_THIEU] MT 2026-12-12 (lượt sau_tran): 2/3 đài · bảng kết quả có 
+
+■ F2X · MT 2/3 đúng lịch; nguồn lúc bổ sung trả bảng đài thứ Sáu (xsdp + xskt khớp nhau) — không thêm đài ngoài lịch
+  KẾT: ĐẠT — mã mới 7/7 phép đạt · mã cũ 2/7 phép trượt (đúng: mã cũ không làm được)
+    ✓ không thêm đài thứ Sáu   [mã cũ: đạt]
+    ✓ MT vẫn 2 đài   [mã cũ: đạt]
+    ✓ VAN_THIEU MT (nêu lý do không thêm)   [mã cũ: trượt]
+    ✓ không dò MT   [mã cũ: đạt]
+    ✓ cảnh báo SCRAPE_INCOMPLETE WARNING cho MT   [mã cũ: trượt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+    ✓ không có BO_SUNG_DAI_LOI / lỗi ra ngoài job   [mã cũ: đạt]
+  · nạp MN MN_minhngoc 16:31 · cờ đã dò
+  · nạp MT MT_minhngoc 17:31 bỏ ['Đắk Nông']
+  · bổ sung MT sau_tran 18:05 · cào {'MT': 1} · gọi không hàm nào
+  · cảnh báo cào 18:10 · MN: DU | MT: THIEU — MT 2026-12-12: THIẾU ĐÀI — 2/3 đài · thiếu ['Đắk Nông'] · dấu gần nhất: 12/12 18:05 [BO_SUNG_DAI_VAN_THIEU] MT 2026-12-12 (lượt sau_tran): còn 2/3 đài · thiếu ['Đắk Nông'] · thiếu ô [] · nguồn trả 2 đài · bỏ ngoài lịch ['Gia Lai', 'Ninh Thuận'] · không c. Chưa dò miền này; lượt bổ sung đài thiếu còn chạy 19:40 / 04:40. | MN: đủ | MT: ghi SCRAPE_INCOMPLETE WARNING | CANH_BAO_CAO=XONG MN=DU MT=THIEU
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'] · MT ['Quảng Ngãi', 'Đà Nẵng']
+  daily_stats: {'mn_updated': 1, 'mt_updated': 1, 'mn_verified': 1}
+  nhật ký WARNING 2026-12-12 11:05:00Z: [BO_SUNG_DAI_VAN_THIEU] MT 2026-12-12 (lượt sau_tran): còn 2/3 đài · thiếu ['Đắk Nông'] · thiếu ô [] · nguồn trả 2 đài · bỏ ngoài lịch ['Gia Lai', 'Ninh Thuận'] · không có đài mới hợp lệ — chưa dò
+  system_alerts SCRAPE_INCOMPLETE/WARNING resolved=0: MT 2026-12-12: THIẾU ĐÀI — 2/3 đài · thiếu ['Đắk Nông'] · dấu gần nhất: 12/12 18:05 [BO_SUNG_DAI_VAN_THIEU] MT 2026-12-12 (lượt sau_tran): còn 2/3 đài · thiếu ['Đắk Nông'] · thiếu ô [] · nguồn trả 2 đài · bỏ ngoài lịch ['Gia Lai', 'Ninh Thuận'] · không c. Chưa
+
+■ D1F · MN: Long An thiếu 2 ô G4 ở mọi nguồn lúc 17:05 (không thêm) — 19:40 nguồn đủ (thêm + dò, đóng cảnh báo)
+  KẾT: ĐẠT — mã mới 8/8 phép đạt · mã cũ 6/8 phép trượt (đúng: mã cũ không làm được)
+    ✓ 17:05 KHÔNG thêm Long An thiếu ô   [mã cũ: trượt]
+    ✓ 19:40 thêm Long An đủ ô   [mã cũ: trượt]
+    ✓ MN đủ 4 đài cuối ngày   [mã cũ: trượt]
+    ✓ dò MN + cờ mn_verified = 1   [mã cũ: trượt]
+    ✓ cảnh báo thiếu 17:10 đã được ĐÓNG lúc 19:45   [mã cũ: trượt]
+    ✓ cảnh báo SCRAPE_FILLED INFO cho MN   [mã cũ: trượt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+    ✓ không có BO_SUNG_DAI_LOI / lỗi ra ngoài job   [mã cũ: đạt]
+  · nạp MN MN_minhngoc 16:59 bỏ ['Long An']
+  · nạp MT MT_minhngoc 17:31 · cờ đã dò
+  · nạp MB MB_minhngoc 18:31 · cờ đã dò
+  · bổ sung MN sau_tran 17:05 · cào {'MN': 1} · gọi không hàm nào
+  · cảnh báo cào 17:10 · MN: THIEU — MN 2026-12-12: THIẾU ĐÀI — 3/4 đài · thiếu ['Long An'] · dấu gần nhất: 12/12 17:05 [BO_SUNG_DAI_VAN_THIEU] MN 2026-12-12 (lượt sau_tran): còn 3/4 đài · thiếu ['Long An'] · thiếu ô [] · nguồn trả 4 đài · bỏ thiếu ô ['Long An'] · không có đài mới hợp lệ —. Chưa dò miền này; lượt bổ sung đài thiếu còn chạy 19:40 / 04:40. | MN: ghi SCRAPE_INCOMPLETE WARNING | CANH_BAO_CAO=XONG MN=THIEU
+  · bổ sung ALL cuoi_ngay 19:40 · cào {'MN': 1} · gọi ['verify_prediction', 'verify_final_bundle', 'classify_day_status', '_v11210_bao_thieu_model', '_materialize_closeout_measurements']
+  · cảnh báo cào 19:45 · MN: DU — MN 2026-12-12: ĐÃ ĐỦ ĐÀI 4/4 — lượt bổ sung đài thiếu điền lúc 12/12 19:40. | MT: DU | MB: DU | MN: đóng 1 cảnh báo thiếu · ghi SCRAPE_FILLED INFO | MT: đủ | MB: đủ | CANH_BAO_CAO=XONG MN=DU MT=DU MB=DU
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'] · MT ['Quảng Ngãi', 'Đà Nẵng', 'Đắk Nông'] · MB ['Nam Định']
+  daily_stats: {'mn_updated': 1, 'mt_updated': 1, 'mb_updated': 1, 'mn_verified': 1, 'mt_verified': 1, 'mb_verified': 1}
+  nhật ký WARNING 2026-12-12 10:05:00Z: [BO_SUNG_DAI_VAN_THIEU] MN 2026-12-12 (lượt sau_tran): còn 3/4 đài · thiếu ['Long An'] · thiếu ô [] · nguồn trả 4 đài · bỏ thiếu ô ['Long An'] · không có đài mới hợp lệ — chưa dò
+  nhật ký INFO 2026-12-12 12:40:00Z: [BO_SUNG_DAI_INSERTED] MN 2026-12-12 (lượt cuoi_ngay): thêm 1 đài ['Long An'] (trước 3/4) · nguồn trả 4 đài
+  nhật ký INFO 2026-12-12 12:40:00Z: [BO_SUNG_DAI_VERIFIED] MN 2026-12-12 (lượt cuoi_ngay): đủ 4/4 đài · đã dò · thêm ['Long An'] · KHÔNG gọi dự đoán (QD-103: lượt bổ sung chỉ điền kết quả + dò)
+  nhật ký INFO 2026-12-12 12:40:00Z: [BO_SUNG_DAI_SKIP] MT 2026-12-12 (lượt cuoi_ngay): đủ 3/3 đài, đủ thẻ giải, đã dò — không cào
+  nhật ký INFO 2026-12-12 12:40:00Z: [BO_SUNG_DAI_SKIP] MB 2026-12-12 (lượt cuoi_ngay): đủ 1/1 đài, đủ thẻ giải, đã dò — không cào
+  system_alerts SCRAPE_INCOMPLETE/WARNING resolved=1: MN 2026-12-12: THIẾU ĐÀI — 3/4 đài · thiếu ['Long An'] · dấu gần nhất: 12/12 17:05 [BO_SUNG_DAI_VAN_THIEU] MN 2026-12-12 (lượt sau_tran): còn 3/4 đài · thiếu ['Long An'] · thiếu ô [] · nguồn trả 4 đài · bỏ thiếu ô ['Long An'] · không có đài mới hợp lệ —. Chưa 
+  system_alerts SCRAPE_FILLED/INFO resolved=0: MN 2026-12-12: ĐÃ ĐỦ ĐÀI 4/4 — lượt bổ sung đài thiếu điền lúc 12/12 19:40.
+  draw_availability_daily: {'region': 'MN', 'result_rows': 4, 'result_status': 'RESULT_CONFIRMED', 'notes': 'bo_sung_dai_du'}
+
+■ SK · Đã đủ + đã dò cả ba miền — mọi lượt bổ sung thoát, KHÔNG cào; cảnh báo không ghi gì
+  KẾT: ĐẠT — mã mới 7/7 phép đạt · mã cũ 2/7 phép trượt (đúng: mã cũ không làm được)
+    ✓ không cào lần nào   [mã cũ: đạt]
+    ✓ 4 dòng SKIP (MN 17:05 + 3 miền 19:40)   [mã cũ: trượt]
+    ✓ không dò lại   [mã cũ: đạt]
+    ✓ system_alerts rỗng   [mã cũ: đạt]
+    ✓ cảnh báo không mở kết nối ghi (không dòng «  MN: …»)   [mã cũ: trượt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+    ✓ không có BO_SUNG_DAI_LOI / lỗi ra ngoài job   [mã cũ: đạt]
+  · nạp MN MN_minhngoc 16:31 · cờ đã dò
+  · nạp MT MT_minhngoc 17:31 · cờ đã dò
+  · nạp MB MB_minhngoc 18:31 · cờ đã dò
+  · bổ sung MN sau_tran 17:05 · cào không · gọi không hàm nào
+  · bổ sung ALL cuoi_ngay 19:40 · cào không · gọi không hàm nào
+  · cảnh báo cào 19:45 · MN: DU | MT: DU | MB: DU | CANH_BAO_CAO=XONG MN=DU MT=DU MB=DU
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'] · MT ['Quảng Ngãi', 'Đà Nẵng', 'Đắk Nông'] · MB ['Nam Định']
+  daily_stats: {'mn_updated': 1, 'mt_updated': 1, 'mb_updated': 1, 'mn_verified': 1, 'mt_verified': 1, 'mb_verified': 1}
+  nhật ký INFO 2026-12-12 10:05:00Z: [BO_SUNG_DAI_SKIP] MN 2026-12-12 (lượt sau_tran): đủ 4/4 đài, đủ thẻ giải, đã dò — không cào
+  nhật ký INFO 2026-12-12 12:40:00Z: [BO_SUNG_DAI_SKIP] MN 2026-12-12 (lượt cuoi_ngay): đủ 4/4 đài, đủ thẻ giải, đã dò — không cào
+  nhật ký INFO 2026-12-12 12:40:00Z: [BO_SUNG_DAI_SKIP] MT 2026-12-12 (lượt cuoi_ngay): đủ 3/3 đài, đủ thẻ giải, đã dò — không cào
+  nhật ký INFO 2026-12-12 12:40:00Z: [BO_SUNG_DAI_SKIP] MB 2026-12-12 (lượt cuoi_ngay): đủ 1/1 đài, đủ thẻ giải, đã dò — không cào
+
+■ E1F · MB: không nguồn nào có dữ liệu (job thật 18:30) · 19:05 vẫn rỗng — 19:10 báo KHÔNG CÓ KẾT QUẢ; 19:40 nguồn có ⇒ điền + đóng
+  KẾT: ĐẠT — mã mới 8/8 phép đạt · mã cũ 6/8 phép trượt (đúng: mã cũ không làm được)
+    ✓ 19:10 báo SCRAPE_NO_RESULT CRITICAL cho MB   [mã cũ: trượt]
+    ✓ 19:45 đóng cảnh báo KHÔNG CÓ KẾT QUẢ   [mã cũ: trượt]
+    ✓ MB 1 đài cuối   [mã cũ: trượt]
+    ✓ cờ mb_updated = 1 + mb_verified = 1   [mã cũ: trượt]
+    ✓ dò MB trong lượt 19:40   [mã cũ: trượt]
+    ✓ cảnh báo SCRAPE_FILLED INFO cho MB   [mã cũ: trượt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+    ✓ không có BO_SUNG_DAI_LOI / lỗi ra ngoài job   [mã cũ: đạt]
+  · nạp MN MN_minhngoc 16:31 · cờ đã dò
+  · nạp MT MT_minhngoc 17:31 · cờ đã dò
+  · job cào chính MB 18:30 · đồng hồ +1650s · để lại []
+  · bổ sung MB sau_tran 19:05 · cào {'MB': 1} · gọi không hàm nào
+  · cảnh báo cào 19:10 · MN: DU | MT: DU | MB: KHONG_CO — MB 2026-12-12: KHÔNG CÓ KẾT QUẢ — 0/1 đài trong bảng kết quả sau job cào và lượt bổ sung đài thiếu · dấu gần nhất: 12/12 19:05 [BO_SUNG_DAI_VAN_THIEU] MB 2026-12-12 (lượt sau_tran): 0/1 đài — cào bổ sung không có dữ liệu (lỗi=Không thể tải dữ liệu MB ngày 12/12/2026 (cả 3 nguồn đều thất bại)). Không dò được; đánh giá ngày thiếu miền này. | MN: đủ | MT: đủ | MB: ghi SCRAPE_NO_RESULT CRITICAL | CANH_BAO_CAO=XONG MN=DU MT=DU MB=KHONG_CO
+  · bổ sung ALL cuoi_ngay 19:40 · cào {'MB': 1} · gọi ['verify_prediction', 'verify_final_bundle', 'classify_day_status', '_v11210_bao_thieu_model', '_materialize_closeout_measurements']
+  · cảnh báo cào 19:45 · MN: DU | MT: DU | MB: DU — MB 2026-12-12: ĐÃ ĐỦ ĐÀI 1/1 — lượt bổ sung đài thiếu điền lúc 12/12 19:40. | MN: đủ | MT: đủ | MB: đóng 1 cảnh báo thiếu · ghi SCRAPE_FILLED INFO | CANH_BAO_CAO=XONG MN=DU MT=DU MB=DU
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'] · MT ['Quảng Ngãi', 'Đà Nẵng', 'Đắk Nông'] · MB ['Nam Định']
+  daily_stats: {'mn_updated': 1, 'mt_updated': 1, 'mb_updated': 1, 'mn_verified': 1, 'mt_verified': 1, 'mb_verified': 1}
+  nhật ký WARNING 2026-12-12 12:05:00Z: [BO_SUNG_DAI_VAN_THIEU] MB 2026-12-12 (lượt sau_tran): 0/1 đài — cào bổ sung không có dữ liệu (lỗi=Không thể tải dữ liệu MB ngày 12/12/2026 (cả 3 nguồn đều thất bại))
+  nhật ký INFO 2026-12-12 12:40:00Z: [BO_SUNG_DAI_SKIP] MN 2026-12-12 (lượt cuoi_ngay): đủ 4/4 đài, đủ thẻ giải, đã dò — không cào
+  nhật ký INFO 2026-12-12 12:40:00Z: [BO_SUNG_DAI_SKIP] MT 2026-12-12 (lượt cuoi_ngay): đủ 3/3 đài, đủ thẻ giải, đã dò — không cào
+  nhật ký INFO 2026-12-12 12:40:00Z: [BO_SUNG_DAI_INSERTED] MB 2026-12-12 (lượt cuoi_ngay): thêm 1 đài ['Nam Định'] (trước 0/1) · nguồn trả 1 đài
+  nhật ký INFO 2026-12-12 12:40:00Z: [BO_SUNG_DAI_VERIFIED] MB 2026-12-12 (lượt cuoi_ngay): đủ 1/1 đài · đã dò · thêm ['Nam Định'] · KHÔNG gọi dự đoán (QD-103: lượt bổ sung chỉ điền kết quả + dò)
+  system_alerts SCRAPE_NO_RESULT/CRITICAL resolved=1: MB 2026-12-12: KHÔNG CÓ KẾT QUẢ — 0/1 đài trong bảng kết quả sau job cào và lượt bổ sung đài thiếu · dấu gần nhất: 12/12 19:05 [BO_SUNG_DAI_VAN_THIEU] MB 2026-12-12 (lượt sau_tran): 0/1 đài — cào bổ sung không có dữ liệu (lỗi=Không thể tải dữ liệu MB ngày 12/1
+  system_alerts SCRAPE_FILLED/INFO resolved=0: MB 2026-12-12: ĐÃ ĐỦ ĐÀI 1/1 — lượt bổ sung đài thiếu điền lúc 12/12 19:40.
+  draw_availability_daily: {'region': 'MB', 'result_rows': 1, 'result_status': 'RESULT_CONFIRMED', 'notes': 'bo_sung_dai_du'}
+
+■ KL · Khoá L1: cờ mn_verified = 1 nhưng MN 3/4 — không cào / không thêm / không dò
+  KẾT: ĐẠT — mã mới 6/6 phép đạt · mã cũ 1/6 phép trượt (đúng: mã cũ không làm được)
+    ✓ VAN_THIEU khoá L1   [mã cũ: trượt]
+    ✓ không cào   [mã cũ: đạt]
+    ✓ MN vẫn 3 đài   [mã cũ: đạt]
+    ✓ không dò   [mã cũ: đạt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+    ✓ không có BO_SUNG_DAI_LOI / lỗi ra ngoài job   [mã cũ: đạt]
+  · nạp MN MN_minhngoc 16:59 bỏ ['TP. HCM'] · cờ đã dò
+  · bổ sung MN sau_tran 17:05 · cào không · gọi không hàm nào
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An']
+  daily_stats: {'mn_updated': 1, 'mn_verified': 1}
+  nhật ký WARNING 2026-12-12 10:05:00Z: [BO_SUNG_DAI_VAN_THIEU] MN 2026-12-12 (lượt sau_tran): cờ mn_verified = 1 (khoá L1 V17.11) nhưng 3/4 đài · thiếu ô [] — không cào / không thêm / không dò lại; cần người xem
+
+■ JC · Job cào chính MN đang chạy (17:05) · lượt bổ sung khác đang giữ khoá (19:40) — cả hai bỏ lượt
+  KẾT: ĐẠT — mã mới 6/6 phép đạt · mã cũ 2/6 phép trượt (đúng: mã cũ không làm được)
+    ✓ 17:05 SKIP vì job cào chính đang chạy   [mã cũ: trượt]
+    ✓ 19:40 SKIP vì lượt bổ sung khác đang giữ khoá   [mã cũ: trượt]
+    ✓ không cào   [mã cũ: đạt]
+    ✓ MN vẫn 3 đài   [mã cũ: đạt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+    ✓ không có BO_SUNG_DAI_LOI / lỗi ra ngoài job   [mã cũ: đạt]
+  · nạp MN MN_minhngoc 16:59 bỏ ['TP. HCM']
+  · bổ sung MN sau_tran 17:05 [job_chinh_chay] · cào không · gọi không hàm nào
+  · bổ sung ALL cuoi_ngay 19:40 [khoa_lock] · cào không · gọi không hàm nào
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An']
+  daily_stats: {'mn_updated': 1}
+  nhật ký INFO 2026-12-12 10:05:00Z: [BO_SUNG_DAI_SKIP] MN 2026-12-12 (lượt sau_tran): job cào chính của miền này đang chạy — không chạy chồng
+  nhật ký WARNING 2026-12-12 12:40:00Z: [BO_SUNG_DAI_SKIP] ALL 2026-12-12 (lượt cuoi_ngay): lượt bổ sung khác đang chạy — bỏ lượt này
+
+■ TC · Nguồn trả TP. HCM dưới tên «HCM» với một ô G4 KHÁC — không ghi đè đài đã có; chỉ thêm Long An
+  KẾT: ĐẠT — mã mới 6/6 phép đạt · mã cũ 3/6 phép trượt (đúng: mã cũ không làm được)
+    ✓ thêm Long An   [mã cũ: trượt]
+    ✓ MN đủ 4 đài, không có dòng «HCM» thứ hai   [mã cũ: trượt]
+    ✓ TP. HCM KHÔNG bị ghi đè (sha + giờ tạo như lúc nạp)   [mã cũ: đạt]
+    ✓ dò MN   [mã cũ: trượt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+    ✓ không có BO_SUNG_DAI_LOI / lỗi ra ngoài job   [mã cũ: đạt]
+  · nạp MN MN_minhngoc 16:59 bỏ ['Long An']
+  · bổ sung MN sau_tran 17:05 · cào {'MN': 1} · gọi ['verify_prediction', 'verify_final_bundle', 'classify_day_status', '_v11210_bao_thieu_model', '_materialize_closeout_measurements']
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM']
+  daily_stats: {'mn_updated': 1, 'mn_verified': 1}
+  nhật ký INFO 2026-12-12 10:05:00Z: [BO_SUNG_DAI_INSERTED] MN 2026-12-12 (lượt sau_tran): thêm 1 đài ['Long An'] (trước 3/4) · nguồn trả 4 đài
+  nhật ký INFO 2026-12-12 10:05:00Z: [BO_SUNG_DAI_VERIFIED] MN 2026-12-12 (lượt sau_tran): đủ 4/4 đài · đã dò · thêm ['Long An'] · KHÔNG gọi dự đoán (QD-103: lượt bổ sung chỉ điền kết quả + dò)
+  draw_availability_daily: {'region': 'MN', 'result_rows': 4, 'result_status': 'RESULT_CONFIRMED', 'notes': 'bo_sung_dai_du'}
+
+■ SA · Lượt sáng 04:40 hôm sau điền ngày HÔM QUA; lượt 04:56 dừng (không chồng lượt sáng 05:00)
+  KẾT: ĐẠT — mã mới 6/6 phép đạt · mã cũ 4/6 phép trượt (đúng: mã cũ không làm được)
+    ✓ MN ngày 12/12 đủ 4 đài (điền lúc 04:40 ngày 13/12)   [mã cũ: trượt]
+    ✓ nhật ký lượt sáng ghi ngày HÔM QUA   [mã cũ: trượt]
+    ✓ lượt 04:56 dừng (đã 04:55)   [mã cũ: trượt]
+    ✓ cảnh báo 04:45 ghi SCRAPE_FILLED cho MN 12/12   [mã cũ: trượt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+    ✓ không có BO_SUNG_DAI_LOI / lỗi ra ngoài job   [mã cũ: đạt]
+  · nạp MN MN_minhngoc 16:59 bỏ ['TP. HCM']
+  · nạp MT MT_minhngoc 17:31 · cờ đã dò
+  · nạp MB MB_minhngoc 18:31 · cờ đã dò
+  · bổ sung ALL sang_hom_sau 2026-12-13 04:40 · cào {'MN': 1} · gọi ['verify_prediction', 'verify_final_bundle', 'classify_day_status', '_v11210_bao_thieu_model', '_materialize_closeout_measurements']
+  · cảnh báo cào 2026-12-13 04:45 · MN: DU — MN 2026-12-12: ĐÃ ĐỦ ĐÀI 4/4 — lượt bổ sung đài thiếu điền lúc 13/12 04:40. | MT: DU | MB: DU | MN: đủ · ghi SCRAPE_FILLED INFO | MT: đủ | MB: đủ | CANH_BAO_CAO=XONG MN=DU MT=DU MB=DU
+  · bổ sung ALL sang_hom_sau 2026-12-13 04:56 · cào không · gọi không hàm nào
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'] · MT ['Quảng Ngãi', 'Đà Nẵng', 'Đắk Nông'] · MB ['Nam Định']
+  daily_stats: {'mn_updated': 1, 'mt_updated': 1, 'mb_updated': 1, 'mn_verified': 1, 'mt_verified': 1, 'mb_verified': 1}
+  nhật ký INFO 2026-12-12 21:40:00Z: [BO_SUNG_DAI_INSERTED] MN 2026-12-12 (lượt sang_hom_sau): thêm 1 đài ['TP. HCM'] (trước 3/4) · nguồn trả 4 đài
+  nhật ký INFO 2026-12-12 21:40:00Z: [BO_SUNG_DAI_VERIFIED] MN 2026-12-12 (lượt sang_hom_sau): đủ 4/4 đài · đã dò · thêm ['TP. HCM'] · KHÔNG gọi dự đoán (QD-103: lượt bổ sung chỉ điền kết quả + dò)
+  nhật ký INFO 2026-12-12 21:40:00Z: [BO_SUNG_DAI_SKIP] MT 2026-12-12 (lượt sang_hom_sau): đủ 3/3 đài, đủ thẻ giải, đã dò — không cào
+  nhật ký INFO 2026-12-12 21:40:00Z: [BO_SUNG_DAI_SKIP] MB 2026-12-12 (lượt sang_hom_sau): đủ 1/1 đài, đủ thẻ giải, đã dò — không cào
+  nhật ký WARNING 2026-12-12 21:56:00Z: [BO_SUNG_DAI_SKIP] MN 2026-12-12 (lượt sang_hom_sau): đã 04:55 — dừng để không chồng lượt sáng
+  system_alerts SCRAPE_FILLED/INFO resolved=0: MN 2026-12-12: ĐÃ ĐỦ ĐÀI 4/4 — lượt bổ sung đài thiếu điền lúc 13/12 04:40.
+  draw_availability_daily: {'region': 'MN', 'result_rows': 4, 'result_status': 'RESULT_CONFIRMED', 'notes': 'bo_sung_dai_du'}
+
+■ LO · Ghi DB ném lỗi ở MN và MT — job ghi BO_SUNG_DAI_LOI, KHÔNG sập, vẫn chạy MB
+  KẾT: ĐẠT — mã mới 5/5 phép đạt · mã cũ 2/5 phép trượt (đúng: mã cũ không làm được)
+    ✓ BO_SUNG_DAI_LOI cho MN và MT   [mã cũ: trượt]
+    ✓ job KHÔNG sập (không lỗi ra ngoài)   [mã cũ: đạt]
+    ✓ MB vẫn được xét sau lỗi MN / MT   [mã cũ: trượt]
+    ✓ không thêm đài nào   [mã cũ: đạt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+  · nạp MN MN_minhngoc 16:59 bỏ ['TP. HCM']
+  · nạp MT MT_minhngoc 17:31 bỏ ['Đắk Nông']
+  · bổ sung ALL cuoi_ngay 19:40 [ghi_loi] · cào {'MN': 1, 'MT': 1, 'MB': 1} · gọi không hàm nào
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An'] · MT ['Quảng Ngãi', 'Đà Nẵng']
+  daily_stats: {'mn_updated': 1, 'mt_updated': 1}
+  nhật ký ERROR 2026-12-12 12:40:00Z: [BO_SUNG_DAI_LOI] MN 2026-12-12 (lượt cuoi_ngay): database is locked (giả)
+  nhật ký ERROR 2026-12-12 12:40:00Z: [BO_SUNG_DAI_LOI] MT 2026-12-12 (lượt cuoi_ngay): database is locked (giả)
+  nhật ký WARNING 2026-12-12 12:40:00Z: [BO_SUNG_DAI_VAN_THIEU] MB 2026-12-12 (lượt cuoi_ngay): 0/1 đài — cào bổ sung không có dữ liệu (lỗi=Không thể tải dữ liệu MB ngày 12/12/2026 (cả 3 nguồn đều thất bại))
+
+■ KL2 · Không đọc được lịch đài — không cào, không thêm
+  KẾT: ĐẠT — mã mới 5/5 phép đạt · mã cũ 1/5 phép trượt (đúng: mã cũ không làm được)
+    ✓ VAN_THIEU «không đọc được lịch»   [mã cũ: trượt]
+    ✓ không cào   [mã cũ: đạt]
+    ✓ MN vẫn 3 đài   [mã cũ: đạt]
+    ✓ không gọi hàm dự đoán nào trong lượt bổ sung (QD-103)   [mã cũ: đạt]
+    ✓ không có BO_SUNG_DAI_LOI / lỗi ra ngoài job   [mã cũ: đạt]
+  · nạp MN MN_minhngoc 16:59 bỏ ['TP. HCM']
+  · bổ sung MN sau_tran 17:05 [lich_loi] · cào không · gọi không hàm nào
+  lottery_results cuối: MN ['Bình Phước', 'Hậu Giang', 'Long An']
+  daily_stats: {'mn_updated': 1}
+  nhật ký WARNING 2026-12-12 10:05:00Z: [BO_SUNG_DAI_VAN_THIEU] MN 2026-12-12 (lượt sau_tran): 3/4 đài — không đọc được lịch đài thứ này ⇒ KHÔNG cào / thêm / dò bổ sung (không làm khi chưa soát được lịch)
+
+THU_BO_SUNG_DAI=DAT · 15/15 ca (mỗi ca: mã mới đạt MỌI phép VÀ mã cũ trượt ít nhất một phép) · 276 giây

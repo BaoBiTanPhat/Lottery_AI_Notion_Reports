@@ -1,0 +1,12 @@
+# Cài FU-539 3(a) + đề xuất 1 (lượt bổ sung đài thiếu + cảnh báo cào) — chế độ sau_cai · 15/12/2026 12:32:55
+  web/backend/scheduler.py                 bản cũ 6f7097a987b891c8 · bản cài 42624287ff805250 · bat_buoc
+  web/backend/_v20261215_canh_bao_cao.py   bản cũ KHONG_CO · bản cài 9e835b03d98ce918 · bat_buoc
+  web/backend/_v20261207_kiem_qd099.py     bản cũ a3a448aeb38c64f0 · bản cài d946011c3af66f2c · neu_co
+  phép thử: THU_BO_SUNG_DAI=DAT · THU_DANG_KY_JOB=DAT · KIEM_QD103=DAT · KIEM_QD099=DAT (đúng bản cài)
+  máy chủ · sha {"web/backend/scheduler.py": "42624287ff805250", "web/backend/_v20261215_canh_bao_cao.py": "9e835b03d98ce918", "web/backend/_v20261207_kiem_qd099.py": "KHONG_CO"} · cron «FU-539 canh bao cao» 3 / 181 dòng · PID 4045961 · active · http {"/api/health": "200", "/choi": "401", "/api/admin/money-board": "401", "/api/admin/master-board": "401"}
+  khung giờ: được cài
+  lần khởi động hiện tại: «Added job» 24 · job bổ sung 5/5 · Traceback 0
+  sau · sha {"web/backend/scheduler.py": "42624287ff805250", "web/backend/_v20261215_canh_bao_cao.py": "9e835b03d98ce918", "web/backend/_v20261207_kiem_qd099.py": "KHONG_CO"} · cron «FU-539 canh bao cao» 3 · crontab 178 → 181 · PID 4028123 → 4045961 · active · http {"/api/health": "200", "/choi": "401", "/api/admin/money-board": "401", "/api/admin/master-board": "401"} · Added job 24 (mong 24) · job bổ sung 5/5 · Traceback 0
+  cảnh báo cào trên máy chủ (14/12 19:45, chỉ đọc): === Canh bao cao · 2026-12-14 19:45:00 gio VN · xet ngay 2026-12-14 ['MN', 'MT', 'MB'] · lan cuoi · CHI DOC === | MN: DU | MT: DU | MB: DU | CANH_BAO_CAO=XONG MN=DU MT=DU MB=DU
+  cảnh báo cào trên máy chủ (bây giờ, chỉ đọc):     === Canh bao cao · 2026-12-15 12:33:00 gio VN · xet ngay 2026-12-15 [] · giua chung · CHI DOC === | CANH_BAO_CAO=XONG chua_toi_gio_phan
+SAU_CAI_FU539D=DAT

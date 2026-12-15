@@ -1,0 +1,17 @@
+# Cài FU-539 3(a) + đề xuất 1 (lượt bổ sung đài thiếu + cảnh báo cào) — chế độ cai · 15/12/2026 12:28:29
+  web/backend/scheduler.py                 bản cũ 6f7097a987b891c8 · bản cài 42624287ff805250 · bat_buoc
+  web/backend/_v20261215_canh_bao_cao.py   bản cũ KHONG_CO · bản cài 9e835b03d98ce918 · bat_buoc
+  web/backend/_v20261207_kiem_qd099.py     bản cũ a3a448aeb38c64f0 · bản cài d946011c3af66f2c · neu_co
+  phép thử: THU_BO_SUNG_DAI=DAT · THU_DANG_KY_JOB=DAT · KIEM_QD103=DAT · KIEM_QD099=DAT (đúng bản cài)
+  máy chủ · sha {"web/backend/scheduler.py": "6f7097a987b891c8", "web/backend/_v20261215_canh_bao_cao.py": "KHONG_CO", "web/backend/_v20261207_kiem_qd099.py": "KHONG_CO"} · cron «FU-539 canh bao cao» 0 / 178 dòng · PID 4028123 · active · http {"/api/health": "200", "/choi": "401", "/api/admin/money-board": "401", "/api/admin/master-board": "401"}
+  khung giờ: được cài
+  lần khởi động hiện tại: «Added job» 19 · job bổ sung 0/5 · Traceback 0
+  đã đặt web/backend/scheduler.py 12:28:43 · giữ bản cũ trên máy chủ
+  đã đặt web/backend/_v20261215_canh_bao_cao.py 12:28:43
+  đã thêm 3 dòng cron 12:28:44
+  khởi động lại lúc 2026-12-15 12:28:44
+  sau · sha {"web/backend/scheduler.py": "42624287ff805250", "web/backend/_v20261215_canh_bao_cao.py": "9e835b03d98ce918", "web/backend/_v20261207_kiem_qd099.py": "KHONG_CO"} · cron «FU-539 canh bao cao» 3 · crontab 178 → 181 · PID 4028123 → 4045961 · active · http {"/api/health": "200", "/choi": "401", "/api/admin/money-board": "401", "/api/admin/master-board": "401"} · Added job 24 (mong 24) · job bổ sung 5/5 · Traceback 0
+  cảnh báo cào trên máy chủ (14/12 19:45, chỉ đọc): === Canh bao cao · 2026-12-14 19:45:00 gio VN · xet ngay 2026-12-14 ['MN', 'MT', 'MB'] · lan cuoi · CHI DOC === | MN: DU | MT: DU | MB: DU | CANH_BAO_CAO=XONG MN=DU MT=DU MB=DU
+  cảnh báo cào trên máy chủ (bây giờ, chỉ đọc):     === Canh bao cao · 2026-12-15 12:31:53 gio VN · xet ngay 2026-12-15 [] · giua chung · CHI DOC === | CANH_BAO_CAO=XONG chua_toi_gio_phan
+  4 bảng khoá: nội dung dòng cũ GIỮ NGUYÊN (predictions 4b65c7f7bb9fd916, final_bundles ccf975c5338e7a93, lottery_results 4ac3d8a3174eb1ba · model_daily_eval 9b7083332f315c54)
+CAI_FU539D=DAT · ĐÃ CÀI (DEPLOYED) · ĐÃ KIỂM SAU CÀI — lượt chạy thật đầu tiên: bổ sung 04:40 + cảnh báo 04:45 ngày mai (xét ngày hôm nay); gỡ về: python docs/phien_20261206/chi_thi_1512/fu539/cai_fu539d.py --go-ve

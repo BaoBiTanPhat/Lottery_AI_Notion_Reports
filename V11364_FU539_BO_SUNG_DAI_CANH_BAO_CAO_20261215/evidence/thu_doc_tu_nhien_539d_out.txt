@@ -1,0 +1,16 @@
+  ✓ C0 đọc 12:33 chưa lượt nào chạy (ca đạt giả cũ): CHUA_TOI_GIO (mong CHUA_TOI_GIO)
+  ✓ C1 đọc 17:16 đủ MN 17:05 + cảnh báo 17:10: DAT (mong DAT)
+  ✓ C2 thiếu lần chạy cảnh báo 17:10: TRUOT (mong TRUOT) · cảnh báo 17:10: 0 lần chạy xét ngày 2026-12-15 (phải 1)
+  ✓ C3 thiếu dòng kết quả MN 17:05: TRUOT (mong TRUOT) · lượt bổ sung 17:05 MN (sau_tran): 0 dòng kết quả (phải 1)
+  ✓ C4 hai dòng kết quả MN 17:05 (chạy chồng): TRUOT (mong TRUOT) · lượt bổ sung 17:05 MN (sau_tran): 2 dòng kết quả (phải 1)
+  ✓ C5 Traceback trong lần chạy cảnh báo: TRUOT (mong TRUOT) · Traceback 1 trong nhật ký cron; cảnh báo 17:10: kết quả ['CANH_BAO_CAO=XONG MN=DU MT=DU MB=DU'] · Traceback 1
+  ✓ C6 cảnh báo LOI_NGUON (không XONG): TRUOT (mong TRUOT) · cảnh báo 17:10: kết quả ['CANH_BAO_CAO=LOI_NGUON x'] · Traceback 0
+  ✓ C7 có BO_SUNG_DAI_LOI: TRUOT (mong TRUOT) · có dòng BO_SUNG_DAI_LOI
+  ✓ C8 crontab còn 2 dòng: TRUOT (mong TRUOT) · crontab 2/3 dòng
+  ✓ C9 khởi động lại mất job (4/5): TRUOT (mong TRUOT) · nhật ký khởi động hiện tại có 4/5 job bổ sung
+  ✓ C10 đọc 17:08: MN 17:05 đã quá 5 phút? chưa ⇒ chỉ xét phần đã tới: TRUOT (mong TRUOT) · không có mốc nào đã tới giờ để xét
+  ✓ C11 lượt sáng 04:45 đủ cả ngày: DAT (mong DAT)
+  ✓ C12 lượt sáng thiếu dòng MB 04:40: TRUOT (mong TRUOT) · lượt bổ sung 04:40 hôm sau MB (sang_hom_sau): 0 dòng kết quả (phải 1)
+  ✓ C13 lượt sáng: cảnh báo 04:45 xét SAI ngày: TRUOT (mong TRUOT) · cảnh báo 04:45 hôm sau: 0 lần chạy xét ngày 2026-12-15 (phải 1)
+  ✓ C14 đọc lượt sáng khi mới 19:50 hôm trước: CHUA_TOI_GIO (mong CHUA_TOI_GIO)
+THU_DOC_TU_NHIEN_539D=DAT · 15/15

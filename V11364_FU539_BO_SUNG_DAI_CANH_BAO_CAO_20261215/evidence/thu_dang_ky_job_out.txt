@@ -1,0 +1,17 @@
+FU-539 3(a) — phép đăng ký job: init_scheduler() THẬT trên bản chép (APScheduler start(paused=True), lượt bù khởi động rỗng, khoá mạng)
+  sha mã mới: scheduler.py 42624287ff805250 · mã cũ: scheduler.py 6f7097a987b891c8
+  số job: mã cũ 20 · mã mới 25
+  bo_sung_dai_mn: {"id": "bo_sung_dai_mn", "ham": "_run_bo_sung_dai_job", "args": ["MN", "sau_tran"], "trigger": "cron[hour='17', minute='5']", "ke": "17:05", "max_instances": 1, "coalesce": true, "misfire": 600}
+  bo_sung_dai_mt: {"id": "bo_sung_dai_mt", "ham": "_run_bo_sung_dai_job", "args": ["MT", "sau_tran"], "trigger": "cron[hour='18', minute='5']", "ke": "18:05", "max_instances": 1, "coalesce": true, "misfire": 600}
+  bo_sung_dai_mb: {"id": "bo_sung_dai_mb", "ham": "_run_bo_sung_dai_job", "args": ["MB", "sau_tran"], "trigger": "cron[hour='19', minute='5']", "ke": "19:05", "max_instances": 1, "coalesce": true, "misfire": 600}
+  bo_sung_dai_cuoi_ngay: {"id": "bo_sung_dai_cuoi_ngay", "ham": "_run_bo_sung_dai_job", "args": ["ALL", "cuoi_ngay"], "trigger": "cron[hour='19', minute='40']", "ke": "19:40", "max_instances": 1, "coalesce": true, "misfire": 600}
+  bo_sung_dai_sang_hom_sau: {"id": "bo_sung_dai_sang_hom_sau", "ham": "_run_bo_sung_dai_job", "args": ["ALL", "sang_hom_sau"], "trigger": "cron[hour='4', minute='40']", "ke": "04:40", "max_instances": 1, "coalesce": true, "misfire": 600}
+  ✓ job mới − job cũ = đúng 5 job bổ sung
+  ✓ job cũ − job mới = rỗng (không mất job nào)
+  ✓ mọi job chung giữ nguyên hàm + tham số + trigger + max/coalesce/misfire
+  ✓ bo_sung_dai_mn: 17:05 · _run_bo_sung_dai_job('MN', 'sau_tran') · max 1 · coalesce · misfire 600
+  ✓ bo_sung_dai_mt: 18:05 · _run_bo_sung_dai_job('MT', 'sau_tran') · max 1 · coalesce · misfire 600
+  ✓ bo_sung_dai_mb: 19:05 · _run_bo_sung_dai_job('MB', 'sau_tran') · max 1 · coalesce · misfire 600
+  ✓ bo_sung_dai_cuoi_ngay: 19:40 · _run_bo_sung_dai_job('ALL', 'cuoi_ngay') · max 1 · coalesce · misfire 600
+  ✓ bo_sung_dai_sang_hom_sau: 04:40 · _run_bo_sung_dai_job('ALL', 'sang_hom_sau') · max 1 · coalesce · misfire 600
+THU_DANG_KY_JOB=DAT · 8/8 phép
