@@ -43,11 +43,15 @@ Tin đến ngay sau khi em báo: khoá ghi kho của phiên này (sót từ comm
 | `khoa_ghi_kho/thu_cong_chan_tra_khoa.py` | `THU_CONG_TRA_KHOA=DAT` · 3/3 |
 | `_v20261207_thu_chan_gio_cam.py` | `THU_CHAN_GIO_CAM=DAT` · 146/146 |
 | hook trong phiên thật (commit `41a6b40`) | `LEASE_TU_TRA` · `TRA_KHOA_SAU_COMMIT DA_TRA` 13:04:26 |
-| ghi tài liệu `ghi_tai_lieu_v11365.py` | chờ — điền ở commit bổ sung |
-| `_v11062_nang_version.py --kiem` | chờ — điền ở commit bổ sung |
-| `_v11027_so_muc_quan_tri.py` | chờ — điền ở commit bổ sung |
-| `_v20261214_kiem_qd101.py` · `_v10920_decision_ledger.py` | chờ — điền ở commit bổ sung |
-| stage sổ tương tác | chờ — điền ở commit bổ sung |
-| bộ lọc công khai · `_v11085` · `_v11088` | chờ — điền ở commit bổ sung |
-| cổng báo cáo ① · ② `V11365` | chờ — điền ở commit bổ sung |
-| commit (+ khoá tự trả trong phiên này) | chờ — điền ở commit bổ sung |
+| ghi tài liệu `ghi_tai_lieu_v11365.py` (chạy khô rồi `--ghi`, giữ khoá ghi kho có chủ ý 13:12:30 → sau commit riêng + đẩy) | `GHI_TAI_LIEU_V11365=XONG` · bốn mặt · governance_seq 677 · mục treo 6 · quá hạn 0 · không đổi sổ theo dõi / sổ quyết định |
+| `_v11062_nang_version.py --kiem` | `NANG_VERSION_V11062=ĐẠT` |
+| `_v11027_so_muc_quan_tri.py` | không mục nào biến mất · không điều mới nào thiếu mặt |
+| `_v20261214_kiem_qd101.py` · `_v10920_decision_ledger.py` | `KIEM_QD101=DAT` · không quyết định nào trôi (1 phép QD-056 không kết luận được — DB máy dev cũ, RM-01) |
+| stage sổ tương tác | chỉ mục git = bản HEAD + 1 dòng «(… kết quả · V11365)»; dòng ~13:13 của phiên Hermes để ngoài commit (phiên đó commit ở HM-04 `5de8ac5`) |
+| chỉ mục git chung | phiên Hermes báo đã thao tác chỉ mục ~13:19 (stage rồi gỡ); commit V11365 chạy 13:16:50 → 13:17:05, TRƯỚC đó — `git show --stat 67a3c5e` đúng 19 tệp, sổ tương tác chỉ dòng V11365. Hai phiên thống nhất: stage + commit trong CÙNG một lệnh (khoá chỉ chặn `git commit`, không chặn `git add`) |
+| bộ lọc công khai (so bản riêng ↔ công khai, bỏ CR) | báo cáo · ngữ cảnh · `thu_cong_chan_tra_khoa.py` + đầu ra · trích sổ điểm danh khác 0 dòng; `thu_chan_lease_out.txt` che 1 dòng (dòng trả lại nguyên trạng) · `ghi_tai_lieu_v11365.py` che 1 dòng (bảng hạn mục treo có mã mục chỉ-kho-riêng) |
+| `_v11085_cong_rut_lai.py --tep` · `_v11088_cong_cua_so_chon.py --tep` (7 tệp công khai) | `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` cả 7 |
+| đẩy công khai | lần đầu truyền thiếu tên thư mục (tạo thư mục `KHOA_GHI_KHO_…` không số V + sinh lại điều hướng) ⇒ gỡ thư mục đó, trả 4 tệp điều hướng về bản commit, chạy lại đúng tên `V11365_KHOA_GHI_KHO_TU_TRA_SO_HIEU_HM_20261215` ⇒ `DAY_CONG_KHAI=SACH` 7 tệp · điều hướng khớp V11365 |
+| cổng báo cáo ① toàn dải · ② `V11365` | ① 400/439 đạt + 39 bản nợ di sản miễn trừ · ② 1/1 |
+| commit | riêng `67a3c5e` · công khai `fa08f32` (+ commit bổ sung bảng này) |
+| hook trong phiên này | commit `67a3c5e` 13:17:05 ⇒ `TRA_KHOA_SAU_COMMIT KHONG_CO_GI_DE_TRA` (đúng: khoá giữ có chủ ý không tự trả); `--tra` tay sau đẩy ⇒ TRỐNG |
