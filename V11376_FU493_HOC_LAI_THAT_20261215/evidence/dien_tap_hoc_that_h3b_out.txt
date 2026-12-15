@@ -1,0 +1,28 @@
+DIEN_TAP_HOC_THAT (FU-493 · QD-104 chỉ thị 3) — học lại THẬT trên bản chép cô lập, máy chủ, giới hạn 1500 MB + 1 CPU
+
+[H3b] mã thoát 137 · 303.4 giây · RSS con lớn nhất (cộng dồn) 425 MB · checkpoint mới ['20261215_220750__pre_retrain'] · training_history +0
+    kiem_sau_hong: NAP_LOI · mốc 20261215_220414__post_manual · lệch 18 · nạp lỗi ['lstm_MB.pt'] · 1.28 giây
+    kiem_sau_phuc_hoi: KHOP · mốc 20261215_221256__post_manual · lệch 0 · nạp lỗi [] · 1.38 giây
+    tệp khác H1 sau khi hỏng: ['lstm_MB.pt', 'lstm_MN.pt', 'lstm_MT.pt', 'meta_learner_MB.pkl', 'meta_learner_MN.pkl', 'meta_learner_MT.pkl', 'random-forest_MB.joblib', 'random-forest_MB_scaler.joblib', 'random-forest_MN.joblib', 'random-forest_MN_scaler.joblib', 'random-forest_MT.joblib', 'random-forest_MT_scaler.joblib', 'xgboost_MB.joblib', 'xgboost_MB_scaler.joblib', 'xgboost_MN.joblib', 'xgboost_MN_scaler.joblib', 'xgboost_MT.joblib', 'xgboost_MT_scaler.joblib']
+    tệp bị giết giữa lúc ghi: {'co_byte': 106624, 'nap': 'RuntimeError: PytorchStreamReader failed reading zip archive: failed finding central directory. This is an internal miniz error. If yo'}
+    checkpoint post của lượt hỏng: []
+    phục hồi: {'go_ve_da_go': 28, 'go_ve_khong_khop': [], 'go_ve_bo_qua': 0, 'moc_post_manual': '20261215_221256__post_manual'}
+    PHÉP giet_xay_ra: ĐẠT
+    PHÉP co_pre_retrain: ĐẠT
+    PHÉP phuc_hoi_18_bang_h1: ĐẠT
+    PHÉP go_ve_khong_lech_bam: ĐẠT
+    PHÉP nap_18_sau_phuc_hoi: ĐẠT
+    PHÉP kiem_KHOP_sau_phuc_hoi: ĐẠT
+
+PHÉP: 6/6 ĐẠT
+
+LỚP CHẶN: 13 dòng · CHAN 0 · GIET_GIA 2 · nạp lớp chặn 10 tiến trình
+checkpoint cuối trong bản chép: ['20261206_020000__pre_retrain', '20261213_020000__pre_retrain', '20261215_214918__pre_retrain', '20261215_215431__post_retrain', '20261215_215436__pre_retrain', '20261215_215854__post_retrain_partial', '20261215_215858__post_manual', '20261215_215901__pre_retrain', '20261215_220410__post_retrain', '20261215_220414__post_manual', '20261215_220750__pre_retrain', '20261215_221256__post_manual']
+
+TRẠNG THÁI ĐANG PHỤC VỤ (chỉ đọc, chụp trước khi dựng và sau khi chạy xong):
+    PV_MODEL: trước aa56fe90d3a22b64 · sau aa56fe90d3a22b64
+    PV_CHECKPOINT: trước 3641050f867d8d88 · sau 3641050f867d8d88
+    PV_SO_CHECKPOINT: trước 6 · sau 6
+    PV_PID: trước 4045961 · sau 4045961
+PHUC_VU_KHONG_DOI=True · bộ học lại trong kho khớp bản đang phục vụ=True · mã thoát scope 0
+KET_QUA: 6/6 phép ĐẠT · đang phục vụ không đổi=True

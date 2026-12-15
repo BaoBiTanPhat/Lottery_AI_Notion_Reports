@@ -1,0 +1,62 @@
+DIEN_TAP_HOC_THAT (FU-493 · QD-104 chỉ thị 3) — học lại THẬT trên bản chép cô lập, máy chủ, giới hạn 1500 MB + 1 CPU
+
+[H0]
+    kiem: CHUA_CO_MOC · mốc None · lệch 0 · nạp lỗi [] · 8.24 giây
+[H1] mã thoát 0 · 316.4 giây · RSS con lớn nhất (cộng dồn) 437 MB · checkpoint mới ['20261215_214918__pre_retrain', '20261215_215431__post_retrain'] · training_history +12
+    dòng sổ bộ học lại: RETRAINED · forced: so_model_loi=0/12; checkpoint=20261215_214918__pre_retrain n_tep=28 sha=b73094792272; retrain_all rc=0; lstm_MN=ok; lstm_MT=ok; lstm_MB=ok; checkpoint_sau=20261215_215431__post_retrain n_tep=28 sha=2460fbded453
+    kiem: KHOP · mốc 20261215_215431__post_retrain · lệch 0 · nạp lỗi [] · 1.3 giây
+    training_history thêm: [('MN', 'meta-learning', 'OK', '_retrain_all'), ('MN', 'xgboost', 'OK', '_retrain_all'), ('MN', 'random-forest', 'OK', '_retrain_all'), ('MT', 'meta-learning', 'OK', '_retrain_all'), ('MT', 'xgboost', 'OK', '_retrain_all'), ('MT', 'random-forest', 'OK', '_retrain_all'), ('MB', 'meta-learning', 'OK', '_retrain_all'), ('MB', 'xgboost', 'OK', '_retrain_all'), ('MB', 'random-forest', 'OK', '_retrain_all'), ('MN', 'lstm', 'OK', 'guard'), ('MT', 'lstm', 'OK', 'guard'), ('MB', 'lstm', 'OK', 'guard')]
+    tệp đổi so với lúc đầu: 18/18 · bản chụp sau học khớp hiện tại 18/18
+    PHÉP rc_0: ĐẠT
+    PHÉP co_pre_va_post: ĐẠT
+    PHÉP post_khop_18: ĐẠT
+    PHÉP model_doi: ĐẠT
+    PHÉP kiem_KHOP: ĐẠT
+    PHÉP nap_18: ĐẠT
+    PHÉP th_12_OK: ĐẠT
+[H2] mã thoát 1 · 260.7 giây · RSS con lớn nhất (cộng dồn) 437 MB · checkpoint mới ['20261215_215436__pre_retrain', '20261215_215854__post_retrain_partial'] · training_history +0
+    dòng sổ bộ học lại: RETRAINED_PARTIAL · forced: so_model_loi=1/12; checkpoint=20261215_215436__pre_retrain n_tep=28 sha=baf93a739b67; retrain_all rc=137; retrain_all so_model_loi=0; lstm_MN=ok; lstm_MT=ok; lstm_MB=ok; checkpoint_sau=20261215_215854__post_retra
+    kiem_sau_hong: NAP_LOI · mốc 20261215_215854__post_retrain_partial · lệch 0 · nạp lỗi ['xgboost_MT.joblib'] · 1.24 giây
+    kiem_sau_phuc_hoi: KHOP · mốc 20261215_215858__post_manual · lệch 0 · nạp lỗi [] · 1.44 giây
+    tệp khác H1 sau khi hỏng: ['lstm_MB.pt', 'lstm_MN.pt', 'lstm_MT.pt', 'meta_learner_MN.pkl', 'meta_learner_MT.pkl', 'random-forest_MN.joblib', 'random-forest_MN_scaler.joblib', 'xgboost_MN.joblib', 'xgboost_MN_scaler.joblib', 'xgboost_MT.joblib']
+    tệp bị giết giữa lúc ghi: {'co_byte': 0, 'nap': 'tệp rỗng'}
+    checkpoint post của lượt hỏng: ['20261215_215854__post_retrain_partial']
+    phục hồi: {'go_ve_da_go': 28, 'go_ve_khong_khop': [], 'go_ve_bo_qua': 0, 'moc_post_manual': '20261215_215858__post_manual'}
+    PHÉP co_pre_retrain: ĐẠT
+    PHÉP phuc_hoi_18_bang_h1: ĐẠT
+    PHÉP go_ve_khong_lech_bam: ĐẠT
+    PHÉP nap_18_sau_phuc_hoi: ĐẠT
+    PHÉP kiem_KHOP_sau_phuc_hoi: ĐẠT
+[H3] mã thoát 0 · 312.0 giây · RSS con lớn nhất (cộng dồn) 437 MB · checkpoint mới ['20261215_215901__pre_retrain', '20261215_220410__post_retrain'] · training_history +0
+    dòng sổ bộ học lại: RETRAINED · forced: so_model_loi=0/12; checkpoint=20261215_215901__pre_retrain n_tep=28 sha=f982447f8e49; retrain_all rc=0; lstm_MN=ok; lstm_MT=ok; lstm_MB=ok; checkpoint_sau=20261215_220410__post_retrain n_tep=28 sha=0731978a8c30
+    kiem_sau_hong: KHOP · mốc 20261215_220410__post_retrain · lệch 0 · nạp lỗi [] · 1.18 giây
+    kiem_sau_phuc_hoi: KHOP · mốc 20261215_220414__post_manual · lệch 0 · nạp lỗi [] · 1.07 giây
+    tệp khác H1 sau khi hỏng: ['lstm_MB.pt', 'lstm_MN.pt', 'lstm_MT.pt', 'meta_learner_MB.pkl', 'meta_learner_MN.pkl', 'meta_learner_MT.pkl', 'random-forest_MB.joblib', 'random-forest_MB_scaler.joblib', 'random-forest_MN.joblib', 'random-forest_MN_scaler.joblib', 'random-forest_MT.joblib', 'random-forest_MT_scaler.joblib', 'xgboost_MB.joblib', 'xgboost_MB_scaler.joblib', 'xgboost_MN.joblib', 'xgboost_MN_scaler.joblib', 'xgboost_MT.joblib', 'xgboost_MT_scaler.joblib']
+    tệp bị giết giữa lúc ghi: {'co_byte': 920719, 'nap': None}
+    checkpoint post của lượt hỏng: ['20261215_220410__post_retrain']
+    phục hồi: {'go_ve_da_go': 28, 'go_ve_khong_khop': [], 'go_ve_bo_qua': 0, 'moc_post_manual': '20261215_220414__post_manual'}
+    PHÉP co_pre_retrain: ĐẠT
+    PHÉP phuc_hoi_18_bang_h1: ĐẠT
+    PHÉP go_ve_khong_lech_bam: ĐẠT
+    PHÉP nap_18_sau_phuc_hoi: ĐẠT
+    PHÉP kiem_KHOP_sau_phuc_hoi: ĐẠT
+[H4]
+    kiem_khi_thieu: NAP_LOI · mốc 20261215_220414__post_manual · lệch 1 · nạp lỗi ['xgboost_MN_scaler.joblib'] · 1.3 giây
+    kiem_sau: KHOP · mốc 20261215_220414__post_manual · lệch 0 · nạp lỗi [] · 1.51 giây
+    PHÉP bao_thieu: ĐẠT
+    PHÉP tra_dung_1_tep: ĐẠT
+    PHÉP kiem_KHOP_sau: ĐẠT
+    PHÉP bang_h1: ĐẠT
+
+PHÉP: 21/21 ĐẠT
+
+LỚP CHẶN: 8 dòng · CHAN 0 · GIET_GIA 1 · nạp lớp chặn 7 tiến trình
+checkpoint cuối trong bản chép: ['20261206_020000__pre_retrain', '20261213_020000__pre_retrain', '20261215_214918__pre_retrain', '20261215_215431__post_retrain', '20261215_215436__pre_retrain', '20261215_215854__post_retrain_partial', '20261215_215858__post_manual', '20261215_215901__pre_retrain', '20261215_220410__post_retrain', '20261215_220414__post_manual']
+
+TRẠNG THÁI ĐANG PHỤC VỤ (chỉ đọc, chụp trước khi dựng và sau khi chạy xong):
+    PV_MODEL: trước aa56fe90d3a22b64 · sau aa56fe90d3a22b64
+    PV_CHECKPOINT: trước 3641050f867d8d88 · sau 3641050f867d8d88
+    PV_SO_CHECKPOINT: trước 6 · sau 6
+    PV_PID: trước 4045961 · sau 4045961
+PHUC_VU_KHONG_DOI=True · bộ học lại trong kho khớp bản đang phục vụ=True · mã thoát scope 0
+KET_QUA: 21/21 phép ĐẠT · đang phục vụ không đổi=True
