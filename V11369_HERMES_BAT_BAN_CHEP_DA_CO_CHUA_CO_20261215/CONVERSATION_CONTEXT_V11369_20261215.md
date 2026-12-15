@@ -53,4 +53,15 @@ chưa có» (trang Notion Hermes mục 4) thuộc phiên này.
 
 ## Kết quả cổng
 
-(điền sau khi chạy)
+| cổng | kết quả |
+|---|---|
+| `ghi_tai_lieu_v11369.py` chạy khô rồi `--ghi` | XONG · bốn mặt · `governance_seq` 681 · FU-544 `OWNER_DECISION_NEEDED` hạn 18/12 · mục treo 6 → 7 · 0 mồ côi · K1 QD-101 đạt |
+| `_v11062_nang_version.py --kiem` | ĐẠT — bốn mặt đi cùng nhau |
+| `_v11027_so_muc_quan_tri.py` | không mục nào biến mất |
+| `_v10920_decision_ledger.py` | sổ quyết định không trôi; 1 phép không kết luận được vì DB máy dev đã cũ (RM-01 — không đọc thành TRÔI) |
+| bộ lọc công khai `_v11218` | mỗi tệp bỏ 1 hàng: câu nguyên văn ~17:18 có chữ chỉ-kho-riêng (đã thêm dòng ghi chú thay); 5 dòng mô tả của agent đổi chữ trước khi dựng lại |
+| `_v11085_cong_rut_lai.py` · `_v11088_cong_cua_so_chon.py` | SẠCH · SẠCH |
+| `_v10921_report_gate.py` ① toàn dải | 404/443 đạt + 39 bản nợ di sản miễn trừ |
+| `_v10921_report_gate.py V11369` ② | 1/1 |
+| kho riêng | commit «V11369: …» ngay sau HM-07 `9524afe` · sổ tương tác chỉ stage dòng V11369 (dòng 18:52:23 của phiên khác để nguyên) · sổ quyết định không stage (QD-104 trong tệp làm việc là của phiên «Đo kiểm tổng lực», chưa commit) |
+| kho công khai | `e220757` + commit bổ sung điền bảng này |
