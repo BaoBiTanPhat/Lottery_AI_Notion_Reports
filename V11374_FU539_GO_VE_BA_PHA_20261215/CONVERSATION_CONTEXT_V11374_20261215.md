@@ -35,9 +35,9 @@ trên bản chép (chỉ thị 5: thử gỡ về với lỗi giữa chừng). K
 | phép | kết quả |
 |---|---|
 | bài thử mã vá · mã cũ | `THU_LOI_GIUA_CHUNG_539=DAT` 20/20 · `TRUOT` 11/20 |
-| ghi tài liệu `ghi_tai_lieu_v11374.py` | (điền sau khi chạy) |
-| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | (điền sau khi chạy) |
-| stage sổ tương tác | (điền sau khi chạy) |
-| bộ lọc công khai · `_v11085` · `_v11088` | (điền sau khi chạy) |
-| cổng báo cáo ① toàn dải · ② `V11374` | (điền sau khi chạy) |
-| commit | (điền sau khi chạy) |
+| ghi tài liệu `ghi_tai_lieu_v11374.py` | `GHI_TAI_LIEU_V11374=XONG` · governance_seq 686 · 7 mục mở, 0 quá hạn |
+| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | `_v11062` ĐẠT · `_v11027` «Không mục nào biến mất» · `KIEM_QD101=DAT` · `KIEM_QD104=DAT` · `_v10920` không mục trôi, 1 mục chưa kết luận được (DB cũ) |
+| stage sổ tương tác | diff `docs/SO_TUONG_TAC_OWNER.md` chỉ có một dòng V11374 · `AUTOMATION_HISTORY.jsonl` chỉ một dòng V11374 |
+| bộ lọc công khai · `_v11085` · `_v11088` | 6 tệp, lệch riêng↔công khai 0 · `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` · `DIEU_HUONG_KHOP=DAT` · không tên máy, không địa chỉ · hai script gọi máy chủ chỉ ở kho riêng |
+| cổng báo cáo ① toàn dải · ② `V11374` | ① 409/448 bản đạt, thoát 0 · ② 1/1, thoát 0 |
+| commit | kho riêng `40ecbc4` · kho công khai `a5b8bde` |
