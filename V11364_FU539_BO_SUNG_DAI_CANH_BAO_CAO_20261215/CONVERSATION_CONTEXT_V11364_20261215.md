@@ -51,8 +51,13 @@ Hermes) nằm ở **phiên song song** «Hostinger KVM 2 cho Hermes»; phiên đ
 | `kiem_qd102.py` | `KIEM_QD102=DAT` |
 | `cai_fu539d.py` kiểm trước · `--cai` · `--sau-cai` (kho riêng) | `KIEM_TRUOC_FU539D=DAT` · `CAI_FU539D=DAT` · `SAU_CAI_FU539D=DAT` |
 | `fu539/thu_doc_tu_nhien_539d.py` | `THU_DOC_TU_NHIEN_539D=DAT` · 15/15 |
-| ghi tài liệu `ghi_tai_lieu_v11364.py` (chạy khô rồi `--ghi`) | điền ở commit bổ sung |
-| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `_v10920_decision_ledger.py` | điền ở commit bổ sung |
-| bộ lọc công khai · `_v11085` · `_v11088` | điền ở commit bổ sung |
-| cổng báo cáo ① toàn dải · ② `V11364` | điền ở commit bổ sung |
-| commit | điền ở commit bổ sung |
+| ghi tài liệu `ghi_tai_lieu_v11364.py` (chạy khô rồi `--ghi`, giữ khoá ghi kho `_v11120` 12:42:55 → sau đẩy công khai) | `GHI_TAI_LIEU_V11364=XONG` · bốn mặt · governance_seq 676 · mục treo 6 · quá hạn 0 |
+| `_v11062_nang_version.py --kiem` | `NANG_VERSION_V11062=ĐẠT` |
+| `_v11027_so_muc_quan_tri.py` | không mục nào biến mất · không điều mới nào thiếu mặt |
+| `_v20261214_kiem_qd101.py` | `KIEM_QD101=DAT` |
+| `_v10920_decision_ledger.py` | không quyết định nào trôi · QD-102 🟢 1/1 · QD-103 🟢 1/1 (1 phép QD-056 không kết luận được — DB máy dev cũ, RM-01) |
+| stage sổ tương tác | chỉ mục git = bản HEAD + 1 dòng «(kết quả · V11364)»; 4 dòng ~12:10–12:24 của phiên Hermes để nguyên trong tệp, ngoài commit (phiên đó tự commit) |
+| bộ lọc công khai (so bản riêng ↔ công khai, bỏ CR) | báo cáo · ngữ cảnh · phiếu cài · đầu ra cài / sau cài / đăng ký job / thử chặn bộ đọc khác 0 dòng; `thu_bo_sung_dai_out.txt` bộ lọc che 1 dòng (đường dẫn bản giữ của mã cũ — sha mã cũ vẫn ở REPORT mục 5); script mở kết nối máy chủ (`cai_fu539d.py` · `doc_tu_nhien_539d.py` · `kiem_qd103.py`) và bộ thử chứa đường dẫn bản giữ (`thu_bo_sung_dai.py`) để kho riêng |
+| `_v11085_cong_rut_lai.py --tep` · `_v11088_cong_cua_so_chon.py --tep` (8 tệp công khai) | `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` cả 8 |
+| cổng báo cáo ① toàn dải · ② `V11364` | ① 399/438 đạt + 39 bản nợ di sản miễn trừ · ② 1/1 |
+| commit | riêng `e3f19d5` · công khai `ce90bba` (+ commit bổ sung bảng này) |
