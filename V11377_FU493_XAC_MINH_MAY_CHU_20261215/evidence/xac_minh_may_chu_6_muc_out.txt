@@ -1,0 +1,70 @@
+XAC_MINH_MAY_CHU_6_MUC (FU-493 · sơ đồ phụ thuộc §5 mục 1 · 2 · 3 · 4 · 5 · 12) — chỉ đọc
+
+[1] băm mã máy chủ (bỏ CR) so với kho:
+    KHỚP web/backend/scheduler.py · máy chủ 42624287ff805250 · kho 42624287ff805250
+    KHỚP web/backend/main.py · máy chủ 5e0b7050eb0fbd58 · kho 5e0b7050eb0fbd58
+    KHỚP web/backend/database.py · máy chủ 2279b9a538d4c51f · kho 2279b9a538d4c51f
+    KHỚP web/backend/combo_super.py · máy chủ 6d609660a47ac218 · kho 6d609660a47ac218
+    KHỚP web/backend/model_registry.py · máy chủ 4d421b4dedbfe949 · kho 4d421b4dedbfe949
+    KHỚP web/backend/ml_models.py · máy chủ cf5d46a6c63acf40 · kho cf5d46a6c63acf40
+    KHỚP web/backend/meta_learner.py · máy chủ af48f7b446d7b2a4 · kho af48f7b446d7b2a4
+    KHỚP web/backend/lstm_model.py · máy chủ b41e29d23cf38010 · kho b41e29d23cf38010
+    KHỚP web/backend/lstm_predict.py · máy chủ 5851eabf98cd4639 · kho 5851eabf98cd4639
+    KHỚP web/backend/_v10646_retrain_guard.py · máy chủ aaa22a642f70d93b · kho aaa22a642f70d93b
+    KHỚP web/backend/_v11185_roster_goi_token.py · máy chủ 25f01539213f6964 · kho 25f01539213f6964
+    KHỚP web/backend/_v10640_official_perslice_override.py · máy chủ 390de693c3e7fd77 · kho 390de693c3e7fd77
+    KHỚP web/backend/_materialize_experimental_preview_shadow.py · máy chủ c66a036f7328103c · kho c66a036f7328103c
+    KHỚP web/backend/_retrain_all.py · máy chủ af3fbb69751a3e6c · kho af3fbb69751a3e6c
+    KHỚP web/backend/_v10952_training_journal.py · máy chủ 021722cb5fe2f58c · kho 021722cb5fe2f58c
+    KHỚP web/backend/_v11184_retrain_an_toan.py · máy chủ 1398da7fba124ddb · kho 1398da7fba124ddb
+    KHỚP web/backend/_v10883_official_connector.py · máy chủ 511e88e1b5d2afbc · kho 511e88e1b5d2afbc
+    KHỚP web/backend/ml_predict.py · máy chủ d982806c3ffb21e3 · kho d982806c3ffb21e3
+    KHỚP web/backend/meta_predict.py · máy chủ bef7f4df0cf812f0 · kho bef7f4df0cf812f0
+    KHỚP web/frontend/du-doan.html · máy chủ 9d7e8c7d91db8521 · kho 9d7e8c7d91db8521
+    ⇒ 20/20 khớp · 0 lệch
+[2] công tắc V10883 (official_connector):
+    None
+[3] giờ thiết lập (system):
+    ai_predict_mb_time = 17:42
+    ai_predict_mn_time = 05:15
+    ai_predict_mt_time = 16:42
+    daily_eval_time = 20:00
+    free_predict_time = 05:00
+    retrain_day = sun
+    retrain_time = 02:00
+    weight_optimizer_time = 03:00
+[4] thứ tự giờ tạo MN:
+    2026-12-01 ML 4 05:00:08 05:00:09 | combo 05:17:18 | smart 05:00:07 | combo_truoc_ML_cuoi False
+    2026-12-02 ML 4 05:00:14 05:00:15 | combo 05:16:22 | smart 05:00:13 | combo_truoc_ML_cuoi False
+    2026-12-03 ML 4 05:00:13 05:00:14 | combo 05:15:58 | smart 05:00:12 | combo_truoc_ML_cuoi False
+    2026-12-04 ML 4 05:00:13 05:00:15 | combo 05:15:39 | smart 05:00:12 | combo_truoc_ML_cuoi False
+    2026-12-05 ML 4 05:00:13 05:00:14 | combo 05:15:41 | smart 05:00:11 | combo_truoc_ML_cuoi False
+    2026-12-06 ML 4 05:00:12 05:00:13 | combo 05:15:40 | smart 05:00:10 | combo_truoc_ML_cuoi False
+    2026-12-07 ML 4 05:00:14 05:00:15 | combo 05:15:44 | smart 05:00:12 | combo_truoc_ML_cuoi False
+    2026-12-08 ML 4 05:00:13 05:00:14 | combo 05:15:41 | smart 05:00:11 | combo_truoc_ML_cuoi False
+    2026-12-09 ML 4 05:00:14 05:00:15 | combo 05:15:42 | smart 05:00:12 | combo_truoc_ML_cuoi False
+    2026-12-10 ML 4 05:00:08 05:00:10 | combo 05:16:07 | smart 05:00:07 | combo_truoc_ML_cuoi False
+    2026-12-11 ML 4 05:00:09 05:00:11 | combo 05:15:39 | smart 05:00:07 | combo_truoc_ML_cuoi False
+    2026-12-12 ML 4 05:00:08 05:00:10 | combo 05:15:39 | smart 05:00:06 | combo_truoc_ML_cuoi False
+    2026-12-13 ML 4 05:00:09 05:00:11 | combo 05:16:00 | smart 05:00:08 | combo_truoc_ML_cuoi False
+    2026-12-14 ML 4 05:00:09 05:00:11 | combo 05:15:39 | smart 05:00:08 | combo_truoc_ML_cuoi False
+    2026-12-15 ML 4 05:00:15 05:00:16 | combo 05:15:44 | smart 05:00:13 | combo_truoc_ML_cuoi False
+[5] crontab (dòng gọi bộ học lại / guard):
+    8:30 6 * * * cd <GOC>/web/backend && <GOC>/venv/bin/python3 _v10646_retrain_guard.py >> <GOC>/web/backend/logs/retrain_guard.log 2>&1
+    10:# [QD-095 (A) DỪNG 04/12 — job luật đóng băng] 0 7 * * * cd <GOC>/web/backend && <GOC>/venv/bin/python3 _v10648_weekly_guard.py >> <GOC>/web/backend/logs/weekly_guard.log 2>&1
+    120:2 18 * * * cd <GOC>/web/backend && <GOC>/venv/bin/python3 _v10891_deadline_guard.py >> <GOC>/logs/v10891_guard.log 2>&1
+    121:5 18 * * * cd <GOC>/web/backend && <GOC>/venv/bin/python3 _v10900_consistency_guard.py >> <GOC>/logs/v10900_consistency.log 2>&1
+    M5_TONG 25
+[12] dự đoán / bundle tạo trong lúc học lại:
+    2026-10-11 khung 01:55:33 -> 02:02:47 dong_hoc 12 nguon ['_retrain_all', 'guard'] | predictions 0  | final_bundles 0
+    2026-10-18 khung 01:55:35 -> 02:02:59 dong_hoc 12 nguon ['_retrain_all', 'guard'] | predictions 0  | final_bundles 0
+    2026-10-25 khung 01:55:36 -> 02:02:57 dong_hoc 12 nguon ['_retrain_all', 'guard'] | predictions 0  | final_bundles 0
+    2026-11-01 khung 01:55:43 -> 02:03:31 dong_hoc 12 nguon ['_retrain_all', 'guard'] | predictions 0  | final_bundles 0
+    2026-11-08 khung 01:55:33 -> 02:03:05 dong_hoc 12 nguon ['_retrain_all', 'guard'] | predictions 0  | final_bundles 0
+    2026-11-15 khung 01:55:35 -> 02:03:00 dong_hoc 12 nguon ['_retrain_all', 'guard'] | predictions 0  | final_bundles 0
+    2026-11-22 khung 01:55:38 -> 02:03:08 dong_hoc 12 nguon ['_retrain_all', 'guard'] | predictions 0  | final_bundles 0
+    2026-11-29 khung 01:55:43 -> 02:03:29 dong_hoc 12 nguon ['_retrain_all', 'guard'] | predictions 0  | final_bundles 0
+    2026-12-02 khung 09:25:06 -> 09:31:01 dong_hoc 3 nguon ['v11222_chi_lstm'] | predictions 0  | final_bundles 0
+    2026-12-06 khung 01:55:38 -> 02:03:11 dong_hoc 12 nguon ['_retrain_all', 'guard'] | predictions 0  | final_bundles 0
+    2026-12-13 khung 01:55:38 -> 02:03:16 dong_hoc 12 nguon ['_retrain_all', 'guard'] | predictions 0  | final_bundles 0
+rc 0

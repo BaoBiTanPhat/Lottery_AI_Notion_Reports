@@ -6,6 +6,8 @@
 nên **không phải** `RUNTIME_PROVEN`. Theo RM-13, mọi câu dưới đây đúng cho mã trong kho. Trước khi dùng làm căn cứ quyết định, phải so sha
 các tệp nêu ở đây với tệp trên máy chủ.
 
+> **Cập nhật 15/12/2026 ~22:30 (V11377):** 12/12 mục «chưa xác minh» ở §5 đã có câu trả lời (`XAC_MINH_MA_6_MUC_20261215.md` · `XAC_MINH_MAY_CHU_6_MUC_20261215.md`); băm 20/20 tệp mã trên máy chủ trùng kho ⇒ các câu dưới đây áp cho bản đang chạy. **Nhãn «lượt 04:00» trong sơ đồ là tên đặt trong mã; giờ chạy thật là 05:00** (thiết lập `free_predict_time`), combo-super MN chạy thật 05:15. Cơ chế không đổi.
+
 **Câu hỏi owner đặt ra:** trước khi đề xuất «bỏ một model hỏng rồi để các model còn lại chạy tiếp», phải biết bộ gộp và 10 phiếu official
 phụ thuộc vào model đó thế nào, để hệ **không bao giờ báo «đủ» khi đang thiếu model**.
 

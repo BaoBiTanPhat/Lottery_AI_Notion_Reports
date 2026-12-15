@@ -68,7 +68,7 @@ và cùng ngày với H1 nên mọi dòng đã có sẵn. Bảng `training_histo
 (`_v10952_training_journal.py:145-180`), nên con số «+0 dòng» ở H2 / H3 **không đo được gì**.
 
 **Hệ quả cho bản đang phục vụ:** nếu chuyện này xảy ra thật, thư mục model đang phục vụ sẽ ở trạng thái trộn kèm một tệp rỗng, và **không có gì tự trả
-về** (đúng thiết kế «không tự gỡ về, chờ owner quyết»). Sơ đồ phụ thuộc V11370 đã ghi: thiếu / hỏng tệp ML lúc 04:00 dừng cả lượt ML ba miền
+về** (đúng thiết kế «không tự gỡ về, chờ owner quyết»). Sơ đồ phụ thuộc V11370 đã ghi: thiếu / hỏng tệp ML ở lượt ML buổi sáng (mã gọi là «lượt 04:00»; chạy thật 05:00 theo thiết lập — V11377) dừng cả lượt ML ba miền
 (`scheduler.py:6805-6812`).
 
 ### Ca H3b — bộ học lại chết giữa lúc ghi LSTM MB
