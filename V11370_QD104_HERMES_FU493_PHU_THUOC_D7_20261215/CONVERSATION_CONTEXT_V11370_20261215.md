@@ -61,9 +61,10 @@ Anh kèm một bài phân tích của TanPhatAI, dán nguyên khối (không ph�
 | `d7/thu_doc_tu_nhien_d7.py` (chạy lại sau khi bỏ số hiệu khỏi chú thích) | `THU_DOC_D7=DAT (8/8)` |
 | `d7/doc_tu_nhien_d7.py` ba lượt (đọc 18:53) | `TU_NHIEN_D7_1653=DAT` · `_1753=DAT` · `_1810=DAT` — mỗi lượt đúng 1 lần chạy, 0 Traceback, crontab 3 dòng, `AI_RUN_*` 0 |
 | `_v10920_decision_ledger.py` sau khi ghi QD-104 | không quyết định nào trôi · QD-104 🟢 khớp 1/1 · 1 phép không kết luận được (DB máy dev cũ, RM-01) |
-| ghi tài liệu `ghi_tai_lieu_v11370.py` | <<chạy sau>> |
-| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | <<chạy sau>> |
-| stage sổ tương tác | <<chạy sau>> |
-| bộ lọc công khai · `_v11085` · `_v11088` | <<chạy sau>> |
-| cổng báo cáo ① toàn dải · ② `V11370` | <<chạy sau>> |
-| commit | <<chạy sau>> |
+| ghi tài liệu `ghi_tai_lieu_v11370.py` (chạy khô rồi `--ghi`; giữ khoá ghi kho có chủ ý từ 19:34:17 tới sau commit bổ sung) | `GHI_TAI_LIEU_V11370=XONG` · bốn mặt · governance_seq 682 · FU-493 giữ `OWNER_DECISION_NEEDED` hạn 19/12 · mục treo 7 (gồm FU-544 của phiên Hermes) · quá hạn 0 · bảng việc mở nhắc V11370 ở dòng FU-493 và FU-539 |
+| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | `NANG_VERSION_V11062=ĐẠT` · không mục nào biến mất, không điều mới nào thiếu mặt · `KIEM_QD101=DAT` · `KIEM_QD104=DAT` · `_v10920` không quyết định nào trôi (1 phép không kết luận được — DB máy dev cũ, RM-01) |
+| stage sổ tương tác | phiên Hermes đã commit dòng của nó ở V11369 ⇒ bản làm việc còn đúng 2 dòng của phiên này (18:52:23 và «kết quả · V11370») nhưng dòng 18:52:23 nằm trước các dòng Hermes ⇒ xếp lại thành bản HEAD + 2 dòng ở cuối (cùng tập dòng, không sửa dòng nào) rồi stage |
+| bộ lọc công khai (so bản riêng ↔ công khai, bỏ CR) | báo cáo · ngữ cảnh · `kiem_qd104.py` · sơ đồ phụ thuộc · 4 tệp D7 khác 0 dòng · bài TanPhatAI chép nguyên văn khác 14 dòng (đường link bị thay bằng nhãn che + 1 dòng về vận hành chỉ để kho riêng) · hồ sơ lịch Tết khác 34 dòng (đường link nguồn bị che — tên bài, ngày đăng vẫn còn). Bộ đọc D7 và bộ thử D7 (`.py`) mở kết nối máy chủ nên chỉ để kho riêng |
+| `_v11085_cong_rut_lai.py --tep` · `_v11088_cong_cua_so_chon.py --tep` (10 tệp công khai) | `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` cả 10 · đẩy công khai `DIEU_HUONG_KHOP_THU_MUC=DAT` |
+| cổng báo cáo ① toàn dải · ② `V11370` | ① 405/444 đạt + 39 bản nợ di sản miễn trừ · ② 1/1 |
+| commit | riêng `61bc2da` · công khai `f71c732` (+ commit bổ sung bảng này) |
