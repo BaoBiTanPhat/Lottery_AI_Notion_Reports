@@ -54,4 +54,14 @@ Tin kèm **hai bài phân tích dán vào**. Đó là tài liệu anh chuyển, 
 |---|---|
 | `fu539/thu_doc_tu_nhien_539d.py` | 31/31 · `THU_DOC_TU_NHIEN_539D=DAT` |
 | thử D3/D4 trên bản chép | 12/12 ca đúng mong đợi (11 mã mới + C1c mã cũ) · 0 lần chặn · bản chép đã xoá |
-| ghi tài liệu · `_v11062 --kiem` · `_v11027` · `kiem_qd101` · `_v10920` · bộ lọc công khai · `_v11085` · `_v11088` · cổng báo cáo ① ② · commit | điền ở commit bổ sung ngay sau khi chạy |
+| ghi tài liệu `ghi_tai_lieu_v11366.py` (chạy khô rồi `--ghi`, giữ khoá ghi kho có chủ ý từ 14:37:26 tới sau commit bổ sung) | `GHI_TAI_LIEU_V11366=XONG` · bốn mặt · governance_seq 678 · mục treo 6 · quá hạn 0 · bảng việc mở nhắc V11366 ở dòng FU-539 và FU-493 |
+| `_v11062_nang_version.py --kiem` | `NANG_VERSION_V11062=ĐẠT` |
+| `_v11027_so_muc_quan_tri.py` | không mục nào biến mất · không điều mới nào thiếu mặt |
+| `_v20261214_kiem_qd101.py` · `_v10920_decision_ledger.py` | `KIEM_QD101=DAT` · không quyết định nào trôi (1 phép QD-056 không kết luận được — DB máy dev cũ, RM-01) |
+| stage sổ tương tác | chỉ mục git = bản HEAD + 1 dòng «(… kết quả · V11366)»; không có dòng nào của phiên khác đang chờ |
+| bộ lọc công khai (so bản riêng ↔ công khai, bỏ CR) | ngữ cảnh · `_v20261215_van_tay_model.py` · `ket_qua_d3d4.json` khác 0 dòng; báo cáo bỏ 4 hàng bảng nhắc tệp chỉ để kho riêng; biên bản FU-539 · biên bản D3/D4 · gói Current Control mỗi tệp che 1 dòng chỉ ghi ở kho riêng (cố ý) |
+| `_v11088_cong_cua_so_chon.py --tep` lần đầu | bắt 1 chỗ trong gói Current Control: hàng RL-127 của bảng liệt kê ghi chú rút lại (không phải tuyên bố hiệu quả) ⇒ thêm câu nói rõ bảng chỉ liệt kê rút lại, cửa sổ đo ghi ở chỗ gốc ⇒ dựng lại thư mục |
+| `_v11085_cong_rut_lai.py --tep` · `_v11088_cong_cua_so_chon.py --tep` (11 tệp công khai, sau khi dựng lại) | `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` cả 11 |
+| đẩy công khai | `DAY_CONG_KHAI=SACH` · 11 tệp · `DIEU_HUONG_KHOP_THU_MUC=DAT` |
+| cổng báo cáo ① toàn dải · ② `V11366` | ① 401/440 đạt + 39 bản nợ di sản miễn trừ · ② 1/1 |
+| commit | riêng `3d447fb` · công khai `e28e4b0` (+ commit bổ sung bảng này, câu bộ lọc và câu chú thích gói Current Control) |
