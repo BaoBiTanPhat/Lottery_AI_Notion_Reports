@@ -5,6 +5,8 @@
 > Tài liệu chỉ đọc — **không sửa prompt nào**. Mọi câu trích dưới đây lấy từ **prompt thật gửi 3 model ngày 14/12/2026** (dựng lại từ hàm đang phục vụ,
 > băm khớp vết lượt chạy thật — mục 6). Phép kiểm chạy lại được: `python docs/phien_20261206/chi_thi_1512/prompt/kiem_21_cau_1412.py` →
 > `kiem_21_cau_1412_out.txt` (`KIEM_21_CAU_1412=DAT`).
+>
+> **Cập nhật 15/12/2026 chiều — đã có bản phản biện `PHAN_BIEN_21_CAU_THEO_NHOM_20261215.md` (đọc bản đó trước khi chọn):** đề xuất mục 1 (M1 — đổi chữ «CHỐT HẠ» thành «CHỌN», giữ nhãn máy) và đề xuất số phụ 27 ở mục 3 (M3) **đã rút** — thử mã thật cho thấy nhãn model tự đặt đi qua guard không bị soát và tính ×1,0, còn «hai đài khác nguồn» vẫn là đếm nguồn. Cột «vào máy?» dưới đây chỉ có nghĩa «bộ đọc không đọc thẳng trường đó» — không phải «không ảnh hưởng AI». Bảng phương án mục 4 được thay bằng mục 5 của bản phản biện.
 
 ## 1. 21 chỗ này là gì
 

@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-15 14:47:51 (giờ VN) · **641 thư mục báo cáo**
+**Sinh lúc:** 2026-12-15 15:09:44 (giờ VN) · **642 thư mục báo cáo**
 
-**Mới nhất: `V11366`** — FU539 SOAT BON MUC FU493 THU D3D4 · 2026-12-15
+**Mới nhất: `V11367`** — PHAN BIEN 21 CAU PROMPT · 2026-12-15
 
-- [REPORT_V11366.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11366_FU539_SOAT_BON_MUC_FU493_THU_D3D4_20261215/REPORT_V11366.md)
-- [CONVERSATION_CONTEXT_V11366_20261215.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11366_FU539_SOAT_BON_MUC_FU493_THU_D3D4_20261215/CONVERSATION_CONTEXT_V11366_20261215.md)
+- [REPORT_V11367.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11367_PHAN_BIEN_21_CAU_PROMPT_20261215/REPORT_V11367.md)
+- [CONVERSATION_CONTEXT_V11367_20261215.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11367_PHAN_BIEN_21_CAU_PROMPT_20261215/CONVERSATION_CONTEXT_V11367_20261215.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11367` | 2026-12-15 | PHAN BIEN 21 CAU PROMPT | [REPORT_V11367.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11367_PHAN_BIEN_21_CAU_PROMPT_20261215/REPORT_V11367.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11367_PHAN_BIEN_21_CAU_PROMPT_20261215/CONVERSATION_CONTEXT_V11367_20261215.md) | ✓ |
 | `V11366` | 2026-12-15 | FU539 SOAT BON MUC FU493 THU D3D4 | [REPORT_V11366.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11366_FU539_SOAT_BON_MUC_FU493_THU_D3D4_20261215/REPORT_V11366.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11366_FU539_SOAT_BON_MUC_FU493_THU_D3D4_20261215/CONVERSATION_CONTEXT_V11366_20261215.md) | ✓ |
 | `V11365` | 2026-12-15 | KHOA GHI KHO TU TRA SO HIEU HM | [REPORT_V11365.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11365_KHOA_GHI_KHO_TU_TRA_SO_HIEU_HM_20261215/REPORT_V11365.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11365_KHOA_GHI_KHO_TU_TRA_SO_HIEU_HM_20261215/CONVERSATION_CONTEXT_V11365_20261215.md) | ✓ |
 | `V11364` | 2026-12-15 | FU539 BO SUNG DAI CANH BAO CAO | [REPORT_V11364.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11364_FU539_BO_SUNG_DAI_CANH_BAO_CAO_20261215/REPORT_V11364.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11364_FU539_BO_SUNG_DAI_CANH_BAO_CAO_20261215/CONVERSATION_CONTEXT_V11364_20261215.md) | ✓ |

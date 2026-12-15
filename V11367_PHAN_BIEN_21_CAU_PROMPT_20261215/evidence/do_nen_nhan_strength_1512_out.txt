@@ -1,0 +1,52 @@
+CUA_SO 2026-12-05 -> 2026-12-14 · dòng chính thức 3 model AI: 90 · analysis_text lỗi JSON: 0
+
+A. NHÃN decision THÔ (AI trả) theo model:
+   claude-opus-4-6 {'CHOT_1_SO': 21, 'CHOT_HA': 8, 'DU_DOAN': 1}
+   gemini-2.5-flash {'CHOT_HA': 30}
+   gpt-oss-120b {'CHOT_HA': 29, '(TRỐNG)': 1}
+
+A2. NHÃN ĐÃ LƯU (sau guard) theo model:
+   claude-opus-4-6 {'CHOT_1_SO': 21, 'SKIP': 5, 'CHOT_HA': 3, 'DU_DOAN': 1}
+   gemini-2.5-flash {'CHOT_HA': 28, 'SKIP': 2}
+   gpt-oss-120b {'CHOT_HA': 16, 'SKIP': 14}
+
+A3. CHUYỂN thô -> lưu (chỉ các cặp khác nhau):
+   claude-opus-4-6 {'CHOT_HA -> SKIP': 5}
+   gemini-2.5-flash {'CHOT_HA -> SKIP': 2}
+   gpt-oss-120b {'CHOT_HA -> SKIP': 13, '(TRỐNG) -> SKIP': 1}
+
+B. NHÓM TRỌNG SỐ PHIẾU FINAL theo nhãn đã lưu:
+   claude-opus-4-6 {'x1,0 (nhãn khác)': 22, 'x0,7|x0,4 (SKIP)': 5, 'x1,5 (CHOT/CHOT_HA)': 3}
+   gemini-2.5-flash {'x1,5 (CHOT/CHOT_HA)': 28, 'x0,7|x0,4 (SKIP)': 2}
+   gpt-oss-120b {'x1,5 (CHOT/CHOT_HA)': 16, 'x0,7|x0,4 (SKIP)': 14}
+
+C. STRENGTH thô (AI trả) | đã lưu — theo model × miền:
+   claude-opus-4-6    MN  thô: n=10 · min 5.0 · p25 5.0 · trung vị 5.5 · p75 5.5 · max 5.5
+                          lưu: n=10 · min 3.8 · p25 3.9 · trung vị 4.1 · p75 4.1 · max 4.4
+   claude-opus-4-6    MT  thô: n=10 · min 4.5 · p25 5.5 · trung vị 5.5 · p75 8.0 · max 8.5
+                          lưu: n=10 · min 3.4 · p25 4.1 · trung vị 4.3 · p75 6.1 · max 6.4
+   claude-opus-4-6    MB  thô: n=10 · min 3.5 · p25 4.5 · trung vị 5.5 · p75 6.0 · max 6.0
+                          lưu: n=10 · min 4.6 · p25 6.0 · trung vị 6.0 · p75 6.0 · max 6.0
+   gemini-2.5-flash   MN  thô: n=10 · min 5.5 · p25 6.5 · trung vị 6.5 · p75 6.5 · max 7.5
+                          lưu: n=10 · min 6.3 · p25 7.2 · trung vị 8.4 · p75 8.7 · max 10.0
+   gemini-2.5-flash   MT  thô: n=10 · min 5.5 · p25 6.5 · trung vị 6.5 · p75 6.5 · max 6.8
+                          lưu: n=10 · min 5.2 · p25 6.2 · trung vị 6.8 · p75 8.6 · max 9.2
+   gemini-2.5-flash   MB  thô: n=10 · min 4.5 · p25 5.0 · trung vị 5.0 · p75 5.5 · max 6.0
+                          lưu: n=10 · min 5.6 · p25 6.0 · trung vị 6.0 · p75 6.0 · max 6.0
+   gpt-oss-120b       MN  thô: n=10 · min 4.0 · p25 5.0 · trung vị 6.5 · p75 8.0 · max 8.0
+                          lưu: n=10 · min 4.1 · p25 5.2 · trung vị 7.8 · p75 8.1 · max 10.0
+   gpt-oss-120b       MT  thô: n=9 · min 4.0 · p25 5.0 · trung vị 7.0 · p75 7.0 · max 8.0
+                          lưu: n=10 · min 0.0 · p25 2.8 · trung vị 5.0 · p75 5.3 · max 7.8
+   gpt-oss-120b       MB  thô: n=10 · min 4.0 · p25 6.0 · trung vị 6.0 · p75 6.0 · max 6.0
+                          lưu: n=10 · min 4.9 · p25 6.0 · trung vị 6.0 · p75 6.0 · max 6.0
+
+D. SỐ PHỤ LÀ BIẾN THỂ CỦA SỐ CHÍNH (đảo · ±1 một chữ số):
+   claude-opus-4-6 {'chỉ 1 số': 27, 'có số phụ': 3}
+   gemini-2.5-flash {'có số phụ': 23, 'biến thể đảo': 2, 'chỉ 1 số': 7, 'biến thể ±1': 5}
+   gpt-oss-120b {'có số phụ': 23, 'chỉ 1 số': 7, 'biến thể đảo': 1, 'biến thể ±1': 1}
+
+E. verdict.confidence THÔ theo miền (8 giá trị nhiều nhất):
+   MN {'THẤP': 13, 'TRUNG BÌNH': 12, 'CAO': 5}
+   MT {'TRUNG BÌNH': 19, 'THẤP': 8, 'CAO': 2, '(trống)': 1}
+   MB {'TRUNG BÌNH': 15, 'THẤP': 13, 'CAO': 2}
+NEN_NHAN_STRENGTH=XONG · n=90

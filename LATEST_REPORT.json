@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-15 14:47:51",
- "tong_thu_muc": 641,
- "latest_version": "V11366",
+ "_sinh_luc_vn": "2026-12-15 15:09:44",
+ "tong_thu_muc": 642,
+ "latest_version": "V11367",
  "latest": {
-  "version": "V11366",
+  "version": "V11367",
   "ngay": "2026-12-15",
-  "chu_de": "FU539 SOAT BON MUC FU493 THU D3D4",
-  "thu_muc": "V11366_FU539_SOAT_BON_MUC_FU493_THU_D3D4_20261215",
+  "chu_de": "PHAN BIEN 21 CAU PROMPT",
+  "thu_muc": "V11367_PHAN_BIEN_21_CAU_PROMPT_20261215",
   "bao_cao": [
-   "V11366_FU539_SOAT_BON_MUC_FU493_THU_D3D4_20261215/REPORT_V11366.md"
+   "V11367_PHAN_BIEN_21_CAU_PROMPT_20261215/REPORT_V11367.md"
   ],
   "ngu_canh": [
-   "V11366_FU539_SOAT_BON_MUC_FU493_THU_D3D4_20261215/CONVERSATION_CONTEXT_V11366_20261215.md"
+   "V11367_PHAN_BIEN_21_CAU_PROMPT_20261215/CONVERSATION_CONTEXT_V11367_20261215.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11367",
+   "ngay": "2026-12-15",
+   "chu_de": "PHAN BIEN 21 CAU PROMPT",
+   "thu_muc": "V11367_PHAN_BIEN_21_CAU_PROMPT_20261215",
+   "bao_cao": [
+    "V11367_PHAN_BIEN_21_CAU_PROMPT_20261215/REPORT_V11367.md"
+   ],
+   "ngu_canh": [
+    "V11367_PHAN_BIEN_21_CAU_PROMPT_20261215/CONVERSATION_CONTEXT_V11367_20261215.md"
+   ]
+  },
   {
    "version": "V11366",
    "ngay": "2026-12-15",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11353_FU496_V2_3_DOCTRINE_DU_DOAN_TEST_20261214/CONVERSATION_CONTEXT_V11353_20261214.md"
-   ]
-  },
-  {
-   "version": "V11352",
-   "ngay": "2026-12-14",
-   "chu_de": "FU496 F TAB V87 MONITORING",
-   "thu_muc": "V11352_FU496_F_TAB_V87_MONITORING_20261214",
-   "bao_cao": [
-    "V11352_FU496_F_TAB_V87_MONITORING_20261214/REPORT_V11352.md"
-   ],
-   "ngu_canh": [
-    "V11352_FU496_F_TAB_V87_MONITORING_20261214/CONVERSATION_CONTEXT_V11352_20261214.md"
    ]
   }
  ]

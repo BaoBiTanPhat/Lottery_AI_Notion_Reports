@@ -1,0 +1,61 @@
+THỬ HỢP ĐỒNG NHÃN decision — mã trong kho · khối trọng số main.py:10148-10159 · guard prediction_guard.apply_prediction_guard
+
+băm bỏ CR — main.py kho 5e0b7050eb0fbd58 · máy chủ 5e0b7050eb0fbd58 | prediction_guard.py kho e232171f59ff9660 · máy chủ e232171f59ff9660 ⇒ KHỚP bản đang phục vụ
+
+| nhãn AI trả | strength | WR model | nhãn sau guard | guard có soát? | hệ số phiếu FINAL |
+|---|---|---|---|---|---|
+| `CHOT_HA` | 5.0 | 35% | `SKIP` | CÓ | ×0.4 |
+| `CHOT_HA` | 5.0 | 45% | `SKIP` | CÓ | ×0.7 |
+| `CHOT_HA` | 7.0 | 35% | `SKIP` | CÓ | ×0.4 |
+| `CHOT_HA` | 7.0 | 45% | `CHOT_HA` | không | ×1.5 |
+| `CHOT` | 5.0 | 35% | `SKIP` | CÓ | ×0.4 |
+| `CHOT` | 5.0 | 45% | `SKIP` | CÓ | ×0.7 |
+| `CHOT` | 7.0 | 35% | `SKIP` | CÓ | ×0.4 |
+| `CHOT` | 7.0 | 45% | `CHOT` | không | ×1.5 |
+| `SKIP` | 5.0 | 35% | `SKIP` | không | ×0.4 |
+| `SKIP` | 5.0 | 45% | `SKIP` | không | ×0.7 |
+| `SKIP` | 7.0 | 35% | `SKIP` | không | ×0.4 |
+| `SKIP` | 7.0 | 45% | `SKIP` | không | ×0.7 |
+| `BO_QUA` | 5.0 | 35% | `BO_QUA` | không | ×0.4 |
+| `BO_QUA` | 5.0 | 45% | `BO_QUA` | không | ×0.7 |
+| `BO_QUA` | 7.0 | 35% | `BO_QUA` | không | ×0.4 |
+| `BO_QUA` | 7.0 | 45% | `BO_QUA` | không | ×0.7 |
+| `CHOT_1_SO` | 5.0 | 35% | `CHOT_1_SO` | không | ×1.0 |
+| `CHOT_1_SO` | 5.0 | 45% | `CHOT_1_SO` | không | ×1.0 |
+| `CHOT_1_SO` | 7.0 | 35% | `CHOT_1_SO` | không | ×1.0 |
+| `CHOT_1_SO` | 7.0 | 45% | `CHOT_1_SO` | không | ×1.0 |
+| `DU_DOAN` | 5.0 | 35% | `DU_DOAN` | không | ×1.0 |
+| `DU_DOAN` | 5.0 | 45% | `DU_DOAN` | không | ×1.0 |
+| `DU_DOAN` | 7.0 | 35% | `DU_DOAN` | không | ×1.0 |
+| `DU_DOAN` | 7.0 | 45% | `DU_DOAN` | không | ×1.0 |
+| `DE_XUAT` | 5.0 | 35% | `DE_XUAT` | không | ×1.0 |
+| `DE_XUAT` | 5.0 | 45% | `DE_XUAT` | không | ×1.0 |
+| `DE_XUAT` | 7.0 | 35% | `DE_XUAT` | không | ×1.0 |
+| `DE_XUAT` | 7.0 | 45% | `DE_XUAT` | không | ×1.0 |
+| `(rỗng)` | 5.0 | 35% | `(rỗng)` | không | ×1.0 |
+| `(rỗng)` | 5.0 | 45% | `(rỗng)` | không | ×1.0 |
+| `(rỗng)` | 7.0 | 35% | `(rỗng)` | không | ×1.0 |
+| `(rỗng)` | 7.0 | 45% | `(rỗng)` | không | ×1.0 |
+| `CHON` | 5.0 | 35% | `CHON` | không | ×1.0 |
+| `CHON` | 5.0 | 45% | `CHON` | không | ×1.0 |
+| `CHON` | 7.0 | 35% | `CHON` | không | ×1.0 |
+| `CHON` | 7.0 | 45% | `CHON` | không | ×1.0 |
+| `CHON_1_SO` | 5.0 | 35% | `CHON_1_SO` | không | ×1.0 |
+| `CHON_1_SO` | 5.0 | 45% | `CHON_1_SO` | không | ×1.0 |
+| `CHON_1_SO` | 7.0 | 35% | `CHON_1_SO` | không | ×1.0 |
+| `CHON_1_SO` | 7.0 | 45% | `CHON_1_SO` | không | ×1.0 |
+
+TÓM TẮT theo nhãn (các cặp «nhãn sau guard · hệ số» gặp được qua 4 tổ hợp strength × WR):
+  CHOT_HA    → CHOT_HA ×1.5 · SKIP ×0.4 · SKIP ×0.7
+  CHOT       → CHOT ×1.5 · SKIP ×0.4 · SKIP ×0.7
+  SKIP       → SKIP ×0.4 · SKIP ×0.7
+  BO_QUA     → BO_QUA ×0.4 · BO_QUA ×0.7
+  CHOT_1_SO  → CHOT_1_SO ×1.0
+  DU_DOAN    → DU_DOAN ×1.0
+  DE_XUAT    → DE_XUAT ×1.0
+  (rỗng)     → (rỗng) ×1.0
+  CHON       → CHON ×1.0
+  CHON_1_SO  → CHON_1_SO ×1.0
+
+KET_LUAN_MAY: nhãn ngoài 4 nhãn mã biết LUÔN đi qua guard không bị soát và tính ×1,0 (CHOT_1_SO, DU_DOAN, DE_XUAT, (rỗng), CHON, CHON_1_SO); CHOT_HA/CHOT bị soát WR + ngưỡng strength ⇒ ×1,5 hoặc SKIP ×0,4/×0,7
+THU_HOP_DONG_NHAN=XONG · 40 tổ hợp · băm khớp máy chủ
