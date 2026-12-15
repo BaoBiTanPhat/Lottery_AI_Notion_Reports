@@ -1,0 +1,27 @@
+FU-539 — đối chiếu thô (đường đọc riêng) · ngày xét 2026-12-15 · đọc lúc 2026-12-16 04:55:02 giờ VN máy chủ (chỉ đọc)
+  A. NỘI DUNG kết quả xổ (prizes_json từng đài — bộ đọc không mở cột này):
+    · MB Quảng Ninh: 27 con số · ĐỦ · tail_db khớp · tail_g8 không có giải tám · tạo 2026-12-15T18:33:36.091427+07:00
+    · MN Bạc Liêu: 18 con số · ĐỦ · tail_db khớp · tail_g8 khớp · tạo 2026-12-15T16:37:44.896114+07:00
+    · MN Bến Tre: 18 con số · ĐỦ · tail_db khớp · tail_g8 khớp · tạo 2026-12-15T16:37:44.866987+07:00
+    · MN Vũng Tàu: 18 con số · ĐỦ · tail_db khớp · tail_g8 khớp · tạo 2026-12-15T16:37:44.881715+07:00
+    · MT Quảng Nam: 18 con số · ĐỦ · tail_db khớp · tail_g8 khớp · tạo 2026-12-15T17:30:01.030537+07:00
+    · MT Đắk Lắk: 18 con số · ĐỦ · tail_db khớp · tail_g8 khớp · tạo 2026-12-15T17:30:01.014253+07:00
+  B. SỐ ĐÃ CHỐT so TỪNG CỘT với bản chụp của chính tệp này (doi_chieu_tho_chup_*.json):
+    bản chụp 2026-12-15 17:18:30:
+      · final_bundles: 2 dòng lúc chụp · mất 0 · dòng mới 1 (MB) · CỘT SỐ đổi: không · cột khác đổi: bach_thu_status 1 dòng (MT); lo2_status 1 dòng (MT); lo3_status 1 dòng (MT); updated_at 1 dòng (MT); verified_at 1 dòng (MT); xien2_status 1 dòng (MT)
+      · predictions: 29 dòng lúc chụp · mất 7 (MB rerun_post_mn ×7) · dòng mới 11 (MB) · CỘT SỐ đổi: không · cột khác đổi: hit_count 5 dòng (MT); hit_details 11 dòng (MT); hit_level 5 dòng (MT); hit_numbers 11 dòng (MT); status 11 dòng (MT); verified_at 11 dòng (MT); verified_station_count 11 dòng (MT)
+      ⚠ bản chụp này làm TRƯỚC hạn chốt của MB — với miền đó nó KHÔNG phải mốc số chốt (dự đoán còn được chạy lại tới hạn); chỉ đọc phần của các miền đã qua hạn
+    bản chụp 2026-12-15 18:01:01:
+      · final_bundles: 3 dòng lúc chụp · mất 0 · dòng mới 0 · CỘT SỐ đổi: không · cột khác đổi: bach_thu_status 1 dòng (MB); lo2_status 1 dòng (MB); lo3_status 1 dòng (MB); updated_at 1 dòng (MB); verified_at 1 dòng (MB); xien2_status 1 dòng (MB); xien3_status 1 dòng (MB)
+      · predictions: 33 dòng lúc chụp · mất 0 · dòng mới 0 · CỘT SỐ đổi: không · cột khác đổi: hit_count 4 dòng (MB); hit_details 11 dòng (MB); hit_level 4 dòng (MB); hit_numbers 11 dòng (MB); pre_result_hit_count 7 dòng (MB); pre_result_status 7 dòng (MB); repredict_verdict 7 dòng (MB); status 11 dòng (MB); verified_at 11 dòng (MB); verified_station_count 11 dòng (MB)
+  C. NHẬT KÝ TIẾN TRÌNH (journal từ 00:00 ngày xét, 6854 dòng) — dòng có [BO_SUNG_DAI_:
+    | 2026-12-15T17:05:00+0700 [pid 4045961] [SCHEDULER] [BO_SUNG_DAI_SKIP] MN 2026-12-15 (lượt sau_tran): đủ 3/3 đài, đủ thẻ giải, đã dò — không cào
+    | 2026-12-15T18:05:00+0700 [pid 4045961] [SCHEDULER] [BO_SUNG_DAI_SKIP] MT 2026-12-15 (lượt sau_tran): đủ 2/2 đài, đủ thẻ giải, đã dò — không cào
+    | 2026-12-15T19:05:00+0700 [pid 4045961] [SCHEDULER] [BO_SUNG_DAI_SKIP] MB 2026-12-15 (lượt sau_tran): đủ 1/1 đài, đủ thẻ giải, đã dò — không cào
+    | 2026-12-15T19:40:00+0700 [pid 4045961] [SCHEDULER] [BO_SUNG_DAI_SKIP] MN 2026-12-15 (lượt cuoi_ngay): đủ 3/3 đài, đủ thẻ giải, đã dò — không cào
+    | 2026-12-15T19:40:00+0700 [pid 4045961] [SCHEDULER] [BO_SUNG_DAI_SKIP] MT 2026-12-15 (lượt cuoi_ngay): đủ 2/2 đài, đủ thẻ giải, đã dò — không cào
+    | 2026-12-15T19:40:00+0700 [pid 4045961] [SCHEDULER] [BO_SUNG_DAI_SKIP] MB 2026-12-15 (lượt cuoi_ngay): đủ 1/1 đài, đủ thẻ giải, đã dò — không cào
+    | 2026-12-16T04:40:00+0700 [pid 4045961] [SCHEDULER] [BO_SUNG_DAI_SKIP] MN 2026-12-15 (lượt sang_hom_sau): đủ 3/3 đài, đủ thẻ giải, đã dò — không cào
+    | 2026-12-16T04:40:00+0700 [pid 4045961] [SCHEDULER] [BO_SUNG_DAI_SKIP] MT 2026-12-15 (lượt sang_hom_sau): đủ 2/2 đài, đủ thẻ giải, đã dò — không cào
+    | 2026-12-16T04:40:00+0700 [pid 4045961] [SCHEDULER] [BO_SUNG_DAI_SKIP] MB 2026-12-15 (lượt sang_hom_sau): đủ 1/1 đài, đủ thẻ giải, đã dò — không cào
+  D. tiến trình đang phục vụ: MainPID=4045961 · ActiveEnterTimestamp=Tue 2026-12-15 12:28:44 +07

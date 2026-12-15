@@ -1,0 +1,49 @@
+FU-539 3(a) + đề xuất 1 — lượt tự nhiên 0445 · ngày xét 2026-12-15 · đọc lúc 2026-12-16 04:54:25 giờ VN máy chủ (chỉ đọc)
+  nhật ký khởi động hiện tại: 5/5 job bổ sung · crontab: 3 dòng «FU-539 canh bao cao» đang bật
+  lottery_results: MB 1 đài (tạo 18:33:36–18:33:36) · MN 3 đài (tạo 16:37:44–16:37:44) · MT 2 đài (tạo 17:30:01–17:30:01)
+  daily_stats: {'mn_updated': 1, 'mt_updated': 1, 'mb_updated': 1, 'mn_verified': 1, 'mt_verified': 1, 'mb_verified': 1}
+  tên đài trong bảng kết quả so với lịch thứ đó (quy chuẩn tên như bộ cào):
+    · MN: có 3/3 đài lịch
+    · MT: có 2/2 đài lịch
+    · MB: có 1/1 đài lịch
+  XẾP LOẠI từng lượt bổ sung (đủ ngay / phải bổ sung / còn thiếu / lỗi — từ dòng nhật ký thật):
+    · MN · lượt sau_tran · ĐỦ NGAY — không cào · 15/12 17:05:00
+    · MT · lượt sau_tran · ĐỦ NGAY — không cào · 15/12 18:05:00
+    · MB · lượt sau_tran · ĐỦ NGAY — không cào · 15/12 19:05:00
+    · MN · lượt cuoi_ngay · ĐỦ NGAY — không cào · 15/12 19:40:00
+    · MT · lượt cuoi_ngay · ĐỦ NGAY — không cào · 15/12 19:40:00
+    · MB · lượt cuoi_ngay · ĐỦ NGAY — không cào · 15/12 19:40:00
+    · MN · lượt sang_hom_sau · ĐỦ NGAY — không cào · 16/12 04:40:00
+    · MT · lượt sang_hom_sau · ĐỦ NGAY — không cào · 16/12 04:40:00
+    · MB · lượt sang_hom_sau · ĐỦ NGAY — không cào · 16/12 04:40:00
+  SỐ ĐÃ CHỐT có đổi sau hạn chốt không (cột số bundle chốt + dự đoán so với bản chụp chup_final_*):
+    · MN bundle chốt: 1 dòng lúc chụp 15:50 · đổi số 0 · mất 0 · dòng mới sau chụp 0
+    · MN dự đoán: 11 dòng lúc chụp 15:50 · đổi số 0 · mất 0 · dòng mới sau chụp 0
+    · MT bundle chốt: 1 dòng lúc chụp 17:00 · đổi số 0 · mất 0 · dòng mới sau chụp 0
+    · MT dự đoán: 11 dòng lúc chụp 17:00 · đổi số 0 · mất 0 · dòng mới sau chụp 0
+    · MB bundle chốt: 1 dòng lúc chụp 18:00 · đổi số 0 · mất 0 · dòng mới sau chụp 0
+    · MB dự đoán: 11 dòng lúc chụp 18:00 · đổi số 0 · mất 0 · dòng mới sau chụp 0
+  nhật ký lượt bổ sung (9 dòng, giờ VN):
+    · 15/12 17:05:00 INFO [BO_SUNG_DAI_SKIP] MN 2026-12-15 (lượt sau_tran): đủ 3/3 đài, đủ thẻ giải, đã dò — không cào
+    · 15/12 18:05:00 INFO [BO_SUNG_DAI_SKIP] MT 2026-12-15 (lượt sau_tran): đủ 2/2 đài, đủ thẻ giải, đã dò — không cào
+    · 15/12 19:05:00 INFO [BO_SUNG_DAI_SKIP] MB 2026-12-15 (lượt sau_tran): đủ 1/1 đài, đủ thẻ giải, đã dò — không cào
+    · 15/12 19:40:00 INFO [BO_SUNG_DAI_SKIP] MN 2026-12-15 (lượt cuoi_ngay): đủ 3/3 đài, đủ thẻ giải, đã dò — không cào
+    · 15/12 19:40:00 INFO [BO_SUNG_DAI_SKIP] MT 2026-12-15 (lượt cuoi_ngay): đủ 2/2 đài, đủ thẻ giải, đã dò — không cào
+    · 15/12 19:40:00 INFO [BO_SUNG_DAI_SKIP] MB 2026-12-15 (lượt cuoi_ngay): đủ 1/1 đài, đủ thẻ giải, đã dò — không cào
+    · 16/12 04:40:00 INFO [BO_SUNG_DAI_SKIP] MN 2026-12-15 (lượt sang_hom_sau): đủ 3/3 đài, đủ thẻ giải, đã dò — không cào
+    · 16/12 04:40:00 INFO [BO_SUNG_DAI_SKIP] MT 2026-12-15 (lượt sang_hom_sau): đủ 2/2 đài, đủ thẻ giải, đã dò — không cào
+    · 16/12 04:40:00 INFO [BO_SUNG_DAI_SKIP] MB 2026-12-15 (lượt sang_hom_sau): đủ 1/1 đài, đủ thẻ giải, đã dò — không cào
+  system_alerts SCRAPE_* ngày 2026-12-15: 0
+  logs/canh_bao_cao.log: 22 dòng · sửa lần cuối 2026-12-16 04:45:04 · Traceback 0
+    | === Canh bao cao · 2026-12-15 17:10:01 gio VN · xet ngay 2026-12-15 ['MN'] · giua chung · GHI ===
+    |   CANH_BAO_CAO=XONG MN=DU
+    | === Canh bao cao · 2026-12-15 18:10:01 gio VN · xet ngay 2026-12-15 ['MN', 'MT'] · giua chung · GHI ===
+    |   CANH_BAO_CAO=XONG MN=DU MT=DU
+    | === Canh bao cao · 2026-12-15 19:10:01 gio VN · xet ngay 2026-12-15 ['MN', 'MT', 'MB'] · giua chung · GHI ===
+    |   CANH_BAO_CAO=XONG MN=DU MT=DU MB=DU
+    | === Canh bao cao · 2026-12-15 19:45:01 gio VN · xet ngay 2026-12-15 ['MN', 'MT', 'MB'] · lan cuoi · GHI ===
+    |   CANH_BAO_CAO=XONG MN=DU MT=DU MB=DU
+    | === Canh bao cao · 2026-12-16 04:45:01 gio VN · xet ngay 2026-12-15 ['MN', 'MT', 'MB'] · lan cuoi · GHI ===
+    |   CANH_BAO_CAO=XONG MN=DU MT=DU MB=DU
+  mốc đã xét: bổ sung 17:05 MN: 1 dòng kết quả · bổ sung 18:05 MT: 1 dòng kết quả · bổ sung 19:05 MB: 1 dòng kết quả · bổ sung 19:40 MN: 1 dòng kết quả · bổ sung 19:40 MT: 1 dòng kết quả · bổ sung 19:40 MB: 1 dòng kết quả · bổ sung 04:40 hôm sau MN: 1 dòng kết quả · bổ sung 04:40 hôm sau MT: 1 dòng kết quả · bổ sung 04:40 hôm sau MB: 1 dòng kết quả · cảnh báo 17:10: 1 lần chạy · cảnh báo 18:10: 1 lần chạy · cảnh báo 19:10: 1 lần chạy · cảnh báo 19:45: 1 lần chạy · cảnh báo 04:45 hôm sau: 1 lần chạy
+TU_NHIEN_539D_0445=DAT
