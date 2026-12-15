@@ -1,0 +1,96 @@
+FU-496 đợt 2 (QD-103) — «Hiệu quả» B · F A · v2-5 A — thử trên máy dev, bản gốc = tệp trong kho (khớp máy chủ)
+
+T1 áp + không chồng nhau + CRLF
+  web/frontend/settings.html           «Hiệu quả» B + phiên bản   áp  9/9  · crlf · sha 8e6bb5527376 → 2cebadddedeb
+  web/frontend/settings.js             «Hiệu quả» B               áp  5/5  · lf   · sha 135df475da65 → 223892855058
+  web/frontend/monitoring.html         F (A) + v2-5 (A)           áp 18/18 · lf   · sha 0bb71d13d4ea → bcb0dd625f64
+  web/backend/_v87_master_board.py     F (A) builder              áp  5/5  · crlf · sha c2c55dc868de → 0e4d48dfcc51
+  web/backend/_v98_command_center.py   v2-5 (A) backend           áp  6/6  · crlf · sha 60ad4b9754ce → 8d5ff1a67398
+  web/backend/_v20261205_kiem_qd096.py cổng QD-096 theo phiên bản áp  3/3  · lf   · sha 99fde276f21f → 7a875ce6eff0
+
+T2 cú pháp
+  _v87_master_board.py · _v98_command_center.py · _v20261205_kiem_qd096.py biên dịch được
+  settings.js: node --check đạt
+  web/frontend/settings.html: 1 khối <script> nội tuyến · node --check cũ 1/1 · mới 1/1
+  web/frontend/monitoring.html: 2 khối <script> nội tuyến · node --check cũ 2/2 · mới 2/2
+
+T3 «Hiệu quả» B (Node, mã trang nguyên văn, dữ liệu máy chủ 14/12)
+  bản cũ (14/12 21:00, dữ liệu máy chủ): 4 thẻ ['49.8%', '46.0%', '42.9%', '46.6%'] · thẻ 5 '-' · trọng số 37%/40%/TẮT
+  bản mới: 4/4 thẻ «—» + «chưa đủ cơ sở hiển thị» (còn lại «chưa có dữ liệu»: []) · thẻ 5 «TẮT» · cập nhật lần cuối 14/12/2026 18:31 · trọng số 37%/40%/TẮT
+  ngày không có lý giải: cũ 70%/0%/30% · mới —/—/— + «Chưa có lý giải combo-super ngày 2026-12-14 (lượt đầu: MN 05…» · thẻ 5 «không xác định»
+  chuỗi cổng QD-096 K3 đúng 1 lần · chữ tô var(--accent): html 1 → 0 · js 0 · nhãn «AI MN (05:15)» · chú giải eff-chu-giai có
+
+T4 F (de_xuat_f.kiem trên nền đã có v2-5)
+  K1 áp được: A monitoring 13/13 chỗ · builder 5/5 chỗ (biên dịch được) · B monitoring 14/14 chỗ · node --check 2/2 khối <script> đạt (cũ · A · B)
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+  K5 B: hai tab Phase rỗng ⇒ «Máy chủ không có tệp nào» (mã cũ: bảng trống «0 files» dưới nhãn «(116)») · có dòng ⇒ bảng Y HỆT mã cũ
+  K3 quét ngược A: 0/6 dấu vết trong monitoring.html · 0/6 trong builder (mã cũ có đủ 6+6) · khoá payload 36 → 33 = bỏ đúng 3
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+  DE_XUAT_F=AP_DUOC
+
+T5 v2-5 (de_xuat_v2_5.main trên nền đã có F)
+  K1 áp 6 chỗ backend · 5 chỗ trang · biên dịch True · node --check cũ/mới [True, True] ⇒ True
+     ✓ G4 tắt ⇒ 13 bảng g4 «đã dừng theo G4», nhãn có QD-085 · QD-089
+     ✓ G4 tắt ⇒ V81 «job gỡ ở V11210 (QD-083)»
+     ✓ G4 tắt ⇒ căn cứ ghi công tắc của tiến trình = False
+     ✓ G4 bật + ngày cuối hôm qua ⇒ «đang ghi»
+     ✓ G4 bật + ngày cuối 01/12 ⇒ «dữ liệu cũ — chưa rõ vì sao» (KHÔNG «đã dừng»)
+     ✓ G4 bật ⇒ V81 vẫn «đã dừng» (căn cứ quyết định, không phải công tắc)
+     ✓ G4 bật + thiếu bảng ⇒ «không xác định — không đọc được bảng»
+     ✓ G4 tắt + thiếu bảng ⇒ vẫn «đã dừng», số dòng None
+     ✓ không có scheduler trong tiến trình ⇒ đọc tệp scheduler.py (AST) = False ⇒ «đã dừng»
+     ✓ tệp có 2 phép gán ⇒ «không xác định — lỗi đọc công tắc»
+     ✓ không có tệp scheduler.py ⇒ «không xác định»
+     ✓ công tắc trong tiến trình không phải bool ⇒ không tin, rơi xuống đọc tệp (không có tệp ⇒ KXD)
+     ✓ P3 mã cũ (G4 tắt): 10 «❌ NOT FIRED» + 1 «UNCLEAR» (RM-15: phép trượt trên mã cũ)
+     ✓ P3 mã mới (G4 tắt): 0 «❌ NOT FIRED» · V81 «⏸ ĐÃ GỠ» · 10 «⏸ ĐÃ DỪNG (G4)»
+     ✓ P3 mã mới (G4 bật, không dòng hôm nay): về «❌ NOT FIRED» như cũ (trừ V81)
+     ✓ P3 mã mới: có dòng hôm nay ⇒ «✅ FIRED» dù G4 tắt (số thật thắng nhãn)
+  K2 16/16 ⇒ True
+     ✓ TRƯỚC: 10 «❌ NOT FIRED»
+     ✓ TRƯỚC: không có bảng nguồn / không có <details>
+     ✓ SAU: 0 «❌ NOT FIRED»
+     ✓ SAU: bảng nguồn 14 dòng, 14 «⏸ đã dừng»
+     ✓ SAU: mọi «OWNER_GATE_REQUIRED» · «P0» của bảng cũ nằm trong <details> (ngoài chỉ còn câu giải thích ghi_chu_fu)
+     ✓ SAU: ngày cuối từng bảng hiện đúng (01/12/2026 · 02/12/2026 · 30/05/2026)
+     ✓ mã MỚI + payload CŨ (backend chưa cài): không lỗi, không bảng nguồn
+     ✓ SAU: meta có «ảnh chụp 2026-05-09»
+     ✓ SAU: không còn cụm «không phải lỗi đang mở»; ghi chú có «ảnh chụp, không cập nhật» + «tra sổ theo dõi» (V11285 lỗi #2)
+  K3 9/9 ⇒ True
+     web/backend/_tmp_mon_0.js: BẢN CHÉP CŨ script trang — không phục vụ
+     web/backend/_v10823_js_check.js: BẢN CHÉP CŨ script trang — không phục vụ
+     web/backend/_v20261205_cai_qd096.py: BỘ CÀI QD-096 (đã cài 05/12) — phép sau-cài đọc khối P4, không đổi (K7)
+     web/backend/_v20261205_kiem_qd096.py: CỔNG QD-096 — chạy thử trên mã mới ở K7
+     web/backend/_v98_command_center.py: MÔ-ĐUN (sửa ở đây)
+     web/backend/main.py: ĐANG PHỤC VỤ — route chỉ gọi build_payload, không đọc khoá
+     web/frontend/monitoring.html: ĐANG PHỤC VỤ — giao diện (sửa ở đây)
+  K4 7 tệp nhắc payload V98 / chuỗi P3 trong web/, chưa phân loại 0 ⇒ True
+  K5 trang: 5 khối đổi, ngoài vùng khung V98 / hàm nạp: 0 ⇒ True
+  K6 C22: load* 76→76 · setInterval 2→2 · byte 659,404→662,496 ⇒ True
+  K7 `_panel_accuracy_root_cause` không đổi · cổng QD-096 trên mã cũ [('K1', True), ('K2', True), ('K3', True), ('K4', True), ('K5', True), ('K6', True)] · mã mới [('K1', True), ('K2', True), ('K3', True), ('K4', True), ('K5', True), ('K6', True)] (phải giống hệt) ⇒ True
+  DE_XUAT_V2_5=AP_DUOC · K1 True · K2 True · K3 True · K4 True · K5 True · K6 True · K7 True
+
+T6 C22
+  monitoring.html (bỏ CR như máy chủ): load* 76→76 · setInterval 2→2 · byte 651,031→652,714 (+0.26%, ngưỡng C22 tụt < 10% so mốc cao nhất)
+
+T7 quét ngược khoá payload F gỡ
+> *(một dòng về vận hành / an toàn máy chủ — chỉ ghi ở kho riêng)*
+  web/backend/_v11207_ghi_tai_lieu.py: ['phase_checkpoints', 'phase_findings', '_phase_findings_block'] — KHÔNG ĐỌC PAYLOAD — chữ tài liệu (khối CHANGELOG / theo dõi FU-154 · FU-155)
+  web/backend/main.py: ['phase_checkpoints'] — KHÔNG ĐỌC PAYLOAD — chỉ chuỗi đường dẫn tài liệu cũ «artifacts/phase_checkpoints/V52_…md» trong payload khác (:12519 · :16173)
+
+T8 chuỗi phiên bản
+  settings.html: /settings.js?v=20261215-fu496d2
+
+T9 cổng QD-096 trên cây tạm
+  KIEM_QD096=DAT
+  [thu_chan] 10/10 · THU_CHAN_QD096=DAT
+
+sha bản mới (bỏ CR — so được với sha máy chủ tính kiểu bỏ CR):
+  web/frontend/settings.html           af614917371dc7d3f465ea15cfc65a1782c1eae4d66b83098bc102dab8d73f38
+  web/frontend/settings.js             22389285505888f3321e033fd81d14e95a2fa509431efa4ed143759a3025c89f
+  web/frontend/monitoring.html         bcb0dd625f64bb5deae62a8f750ca06a73ba95d9c406bdf3309d63b884675dd9
+  web/backend/_v87_master_board.py     709863242a1ac593e19a743b86ca58a254c6ec065151db65bad4200835c1c2e1
+  web/backend/_v98_command_center.py   5f51b3f56de68b3c30263b1ff2099a8f2175e84baf8e4fcf283327012e77fa20
+  web/backend/_v20261205_kiem_qd096.py 7a875ce6eff0ad64ccc18ff464b3ebf4e6f7ce912b5651656bb7f18fcbde4345
+
+THU_FU496_DOT2=DAT

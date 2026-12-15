@@ -1,0 +1,98 @@
+# Kiểm 21 câu lệch prompt trên prompt THẬT 14/12/2026 (dump từ hàm đang phục vụ) — chỉ đọc
+== P1 · băm tính lại = băm trace · P2 · ghi toàn văn
+   MN: 14849 ký tự · băm 2d69623c27e703c0 · trace 2d69623c27e703c0/14849 ⇒ KHỚP · tệp prompt_day_du_MN_20261214.txt sha256 2d69623c27e703c0 = băm
+   MT: 15203 ký tự · băm 4ece39e983ff0c80 · trace 4ece39e983ff0c80/15203 ⇒ KHỚP · tệp prompt_day_du_MT_20261214.txt sha256 4ece39e983ff0c80 = băm
+   MB: 15352 ký tự · băm 186958df884ab75b · trace 186958df884ab75b/15352 ⇒ KHỚP · tệp prompt_day_du_MB_20261214.txt sha256 186958df884ab75b = băm
+== P3 · 21 mục — câu trích có trong prompt thật 14/12 (dòng theo từng miền; S = system · U = user)
+   [1 · M1] mức CAO
+      MN S51 · MT S51 · MB S51 :: - Strength ≥ 8: CHỐT HẠ 1 SỐ — chỉ thêm số 2 nếu có evidence ĐỘC LẬP riêng
+      MN S52 · MT S52 · MB S52 :: - Strength 6-7.9: CHỐT HẠ 1-2 SỐ — số 2 chỉ giữ khi có lý do riêng, KHÔNG bịa thêm
+      MN S68 · MT S68 · MB S68 :: → CHỐT HẠ: 64 (chính), 46 (phụ — evidence độc lập: ảnh đối) — TÍN HIỆU MẠNH
+      MN S113 · MT S113 · MB S113 :: "decision": "CHOT_HA",
+      MN S74 · MT S74 · MB S74 :: → CHỐT HẠ: 47 (chính) — CHỌN CẨN THẬN (74 bỏ: không có evidence độc lập)
+      MN U110 · MT U131 · MB U142 :: 6. Đưa ra CHỐT HẠ rõ ràng — cân CHẤT LƯỢNG từng bằng chứng, KHÔNG cộng điểm vì số xuất hiện ở nhiều nguồn (mục 6)
+      MN U118 · MT U139 · MB U150 :: • KHÔNG "chắc chắn"/"chốt hạ" — DỰ ĐOÁN chưa verify
+      MN U209 · MT U230 · MB U242 :: - KHÔNG dùng "chắc chắn", "chốt hạ", "tin cậy cao", "nên theo" cho dự đoán **chưa có kết quả**.
+   [2 · M2] mức CAO
+      MN S29 · MT S29 · MB S29 :: - Trùng pha (nhiều đài báo cùng trục/biên): 0-2đ
+      MN S30 · MT S30 · MB S30 :: - Độ dày đuôi giải phụ (≥3 lần:2, 2 lần:1, ≤1:0): 0-2đ
+      MN S32 · MT S32 · MB S32 :: - Nhịp chu kỳ (liên tiếp): 0-2đ
+      MN S110 · MT S110 · MB S110 :: "convergence_count": 4
+      MN U109 · MT U130 · MB U141 :: 5. Tính điểm Strength chi tiết
+      MN U168 · MT U189 · MB U201 :: - Giải nhiều số (MB G7 4 số · G6 3 số · G2 2 số) cho nhiều đuôi hơn trong cùng một giải — tính điều này khi đếm độ dày.
+      MN S21 · MT S21 · MB S21 :: - BIÊN MẠNH = số lặp nhiều nhất
+      MN S40 · MT S40 · MB S40 :: - Đếm "nguồn evidence" cho mỗi ứng viên chỉ để BẠN thấy độ dày bằng chứng — KHÔNG có điểm thưởng.
+      MN S36 · MT S36 · MB S36 :: - Kết quả ngày trước và lịch sử đài hôm nay là DỮ KIỆN bối cảnh. Mỗi lượt xổ độc lập
+   [3 · M3] mức CAO
+      MN S68 · MT S68 · MB S68 :: → CHỐT HẠ: 64 (chính), 46 (phụ — evidence độc lập: ảnh đối) — TÍN HIỆU MẠNH
+      MN S97 · MT S97 · MB S97 :: "secondary_number": "46",
+      MN U124 · MT U145 · MB U157 :: - SỐ PHỤ không được là BIẾN THỂ của số chính — đảo vị trí (34→43) hoặc ±1 một chữ số (34→35/33/44/24).
+   [4 · M4] mức TB
+      MN U142 · MT U163 · MB U175 :: - HIGH: chỉ khi có ≥2 loại evidence độc lập trong dữ kiện
+      MN U182 · MT U203 · MB U215 :: - Nếu evidence mạnh chỉ cho 1 số → confidence = CAO. KHÔNG bịa thêm số 2
+      MN S116 · MT S116 · MB S116 :: "confidence": "CAO / TRUNG BÌNH / THẤP",
+      MN U212 · MT U233 · MB U245 :: - Trần confidence cho MB: **52%** với model AI · **60%** với nhóm no-token. Không vượt.
+   [5 · M5] mức THẤP–TB
+      MN U179 · MT U200 · MB U212 :: MỤC TIÊU SỐ 1 = chọn 1 SỐ DUY NHẤT cho BẠCH THỦ có xác suất trúng lô CAO NHẤT.
+      MN S53 · MT S53 · MB S53 :: - Strength < 6: TÍN HIỆU YẾU — vẫn phải chốt 1 số (chọn có xác suất cao nhất) + ghi rõ rủi ro
+      MN U10 · MT U10 · MB U10 :: - Trạng thái bằng chứng: CHƯA có quy luật nào được kiểm chứng ngoài cửa sổ chọn.
+   [6 · M6] mức THẤP
+      MN U107 · MT U128 · MB U139 :: 3. **FOCUS SÂU VÀO ĐÀI**: Phân tích pattern riêng của từng đài xổ hôm nay
+      MN S10 · MT S10 · MB S10 :: - Chưa có quy luật nào được kiểm chứng ngoài cửa sổ chọn.
+   [7 · M7] mức TB
+      MN U157 · MT U178 · MB U190 :: - Thứ tự áp dụng khi các kỷ luật xung nhau (cao→thấp): Width > Diversity > Recency > Caution
+   [8 · M8] mức THẤP
+      MN U180 · MT U201 · MB U213 :: - numbers[0] = BẠCH THỦ — ĐÂY LÀ KPI BẮT BUỘC, primary output
+      MN U183 · MT U204 · MB U216 :: - Nếu xung đột giữa BT (numbers[0]) và secondary (numbers[1]) → BT THẮNG
+      MN U197 · MT U218 · MB U230 :: (nếu main_numbers[1] tồn tại)
+      MN S96 · MT S96 · MB S96 :: "main_number": "64",
+   [9 · M9] mức THẤP
+      MN U192 · MT U213 · MB U225 :: OUTPUT BẮT BUỘC (thêm vào JSON response — được parser bỏ qua nếu thiếu, nhưng nên có):
+   [10 · M11] mức THẤP
+      MN U185 · MT U206 · MB U218 :: - BẮT BUỘC ghi reasoning: "🎯 BT pick: XX — lý do: ..." TRƯỚC khi format output
+   [11 · M12] mức THẤP
+      MN S37 · MT S37 · MB S37 :: - GAN cao KHÔNG có nghĩa "sắp ra" — chỉ là thông tin tham khảo
+   [12 · M13] mức THẤP
+      MN S9 · MT S9 · MB S9 :: - Prompt không chứa thành tích của model nào, không chứa tỉ lệ thắng, không chứa số do hệ thống hay model khác chọn sẵn.
+      MN U115 · MT U136 · MB U147 :: Gói này chỉ còn nguyên tắc trình bày — không chứa thành tích model, tỉ lệ thắng hay số chọn sẵn.
+      MN U210 · MT U231 · MB U243 :: - KHÔNG tự khai tỉ lệ thắng — prompt không cung cấp số đó và bạn không có số đó.
+      MN U12 · MT U12 · MB U12 :: · Luật đào đo tiến 3/6 → 29/11/2026: trúng 60,0% so với nền 60,4% — không hơn nền.
+      MN U212 · MT U233 · MB U245 :: - Trần confidence cho MB: **52%** với model AI · **60%** với nhóm no-token. Không vượt.
+   [13 · M16] mức THẤP
+      MN S15 · MT S15 · MB S15 :: - Đuôi Giải ĐB và G8 từ TẤT CẢ đài nguồn
+   [14 · C1-47] mức SAI SỰ THẬT
+      MN S47 · MT S47 · MB S47 :: Giải khác không đưa vào — giới hạn của dữ liệu, không phải nhận định.
+   [15 · C1-ĐK] mức THIẾU
+      MN S8 · MT S8 · MB S8 :: - Prompt chỉ gồm DỮ KIỆN (kết quả xổ thật của các nguồn, kết quả ngày trước, lịch sử đài hôm nay) và ĐIỀU KIỆN (miền · thứ · đài · giải nguồn · độ trễ · giờ chốt · nền b).
+      MN U106 · MT U127 · MB U138 :: 2. Đọc khối ĐIỀU KIỆN: miền · thứ · đài · giải nguồn · độ trễ · giờ chốt · nền b
+   [16 · C1-MB] mức NHIỄU
+      MN U130 · MT U151 · MB U163 :: - MB: 1 đài/ngày (27 giải) — dữ kiện mỏng hơn MN/MT; LUÔN thận trọng, không bao giờ tự tin cao ở MB.
+      MN U145 · MT U166 · MB U178 :: - MB: KHÔNG BAO GIỜ bắt đầu từ HIGH. Max khởi điểm = MEDIUM.
+      MN U153 · MT U174 · MB U186 :: - MB mặc định mode thận trọng
+      MN U163 · MT U184 · MB U196 :: - MB ngày D = MN D + MT D + MT D-1 + MB D-1 + MN D-1
+   [17 · C2-331] mức THẤP
+      MN U201 · MT U222 · MB U234 :: - Không được copy số mạnh phổ biến vào main mà không ghi justification.
+   [18 · C2-MB] mức THIẾU
+      MB U154 :: • MB = 1 đài/ngày → dữ kiện mỏng hơn MN/MT 3-4 lần; KHÔNG overclaim 'strong evidence' từ dữ liệu một đài
+   [19 · lịch sử khác thứ] mức DỮ LIỆU
+      MN U108 · MT U129 · MB U140 :: 4. **FOCUS VÀO THỨ**: Thứ Hai — xem lịch sử các đài xổ hôm nay
+   [20 · KQ ngày trước cắt đài] mức DỮ LIỆU
+      MN U78 · MT U104 · MB U122 :: 📅 KẾT QUẢ NGÀY TRƯỚC (2026-12-13):
+      MN U139 · MT U160 · MB U172 :: - Hai dấu hiệu cùng gốc (cùng đài, cùng giải) là MỘT bằng chứng, không phải hai.
+      MN S31 · MT S31 · MB S31 :: - Có mặt ở ĐB/G8 nguồn: 0-2đ
+   [21 · MỚI-1] mức THẤP
+      MN U110 · MT U131 · MB U142 :: KHÔNG cộng điểm vì số xuất hiện ở nhiều nguồn (mục 6)
+      MN S39 · MT S39 · MB S39 :: ### 6. HỘI TỤ NHIỀU NGUỒN (đã đo — không cộng điểm):
+      MN U152 · MT U173 · MB U185 :: ### 6. XỬ LÝ BIẾN ĐỘNG / THẬN TRỌNG (Volatility Rules)
+== P4a · lịch sử «theo thứ» 14/12 (Thứ Hai) — kỳ khác thứ
+   MN · TP. HCM · kỳ 2026-12-12 = Thứ Bảy (khác thứ)
+   MN · TP. HCM · kỳ 2026-12-05 = Thứ Bảy (khác thứ)
+   MT · Thừa Thiên Huế · kỳ 2026-12-13 = Chủ Nhật (khác thứ)
+   MT · Thừa Thiên Huế · kỳ 2026-12-06 = Chủ Nhật (khác thứ)
+   MB · Hà Nội · kỳ 2026-12-10 = Thứ Năm (khác thứ)
+   MB · Hà Nội · kỳ 2026-12-03 = Thứ Năm (khác thứ)
+   tổng kỳ khác thứ trong prompt 14/12: 6
+== P4b · «KẾT QUẢ NGÀY TRƯỚC» MN 13/12 (Chủ Nhật) so với khối ĐIỀU KIỆN
+   ĐIỀU KIỆN ghi NGUỒN 3 MN(D-1) 4 đài · NGUỒN 3 in 4 đài ['Bình Phước', 'Hậu Giang', 'Long An', 'TP. HCM'] · KẾT QUẢ NGÀY TRƯỚC in 3 đài ['Bình Phước', 'Hậu Giang', 'Long An'] · thiếu ['TP. HCM']
+
+KIEM_21_CAU_1412=DAT
