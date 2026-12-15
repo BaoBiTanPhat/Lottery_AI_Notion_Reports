@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-15 15:28:19",
- "tong_thu_muc": 643,
- "latest_version": "V11368",
+ "_sinh_luc_vn": "2026-12-15 19:26:34",
+ "tong_thu_muc": 644,
+ "latest_version": "V11369",
  "latest": {
-  "version": "V11368",
+  "version": "V11369",
   "ngay": "2026-12-15",
-  "chu_de": "FU496 THU GO VE BAN CHEP",
-  "thu_muc": "V11368_FU496_THU_GO_VE_BAN_CHEP_20261215",
+  "chu_de": "HERMES BAT BAN CHEP DA CO CHUA CO",
+  "thu_muc": "V11369_HERMES_BAT_BAN_CHEP_DA_CO_CHUA_CO_20261215",
   "bao_cao": [
-   "V11368_FU496_THU_GO_VE_BAN_CHEP_20261215/REPORT_V11368.md"
+   "V11369_HERMES_BAT_BAN_CHEP_DA_CO_CHUA_CO_20261215/REPORT_V11369.md"
   ],
   "ngu_canh": [
-   "V11368_FU496_THU_GO_VE_BAN_CHEP_20261215/CONVERSATION_CONTEXT_V11368_20261215.md"
+   "V11369_HERMES_BAT_BAN_CHEP_DA_CO_CHUA_CO_20261215/CONVERSATION_CONTEXT_V11369_20261215.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11369",
+   "ngay": "2026-12-15",
+   "chu_de": "HERMES BAT BAN CHEP DA CO CHUA CO",
+   "thu_muc": "V11369_HERMES_BAT_BAN_CHEP_DA_CO_CHUA_CO_20261215",
+   "bao_cao": [
+    "V11369_HERMES_BAT_BAN_CHEP_DA_CO_CHUA_CO_20261215/REPORT_V11369.md"
+   ],
+   "ngu_canh": [
+    "V11369_HERMES_BAT_BAN_CHEP_DA_CO_CHUA_CO_20261215/CONVERSATION_CONTEXT_V11369_20261215.md"
+   ]
+  },
   {
    "version": "V11368",
    "ngay": "2026-12-15",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11355_FU493_F05_THU_BAN_CHEP_20261215/CONVERSATION_CONTEXT_V11355_20261215.md"
-   ]
-  },
-  {
-   "version": "V11354",
-   "ngay": "2026-12-15",
-   "chu_de": "FU496 V2 5 V98 ANH CHUP",
-   "thu_muc": "V11354_FU496_V2_5_V98_ANH_CHUP_20261215",
-   "bao_cao": [
-    "V11354_FU496_V2_5_V98_ANH_CHUP_20261215/REPORT_V11354.md"
-   ],
-   "ngu_canh": [
-    "V11354_FU496_V2_5_V98_ANH_CHUP_20261215/CONVERSATION_CONTEXT_V11354_20261215.md"
    ]
   }
  ]
