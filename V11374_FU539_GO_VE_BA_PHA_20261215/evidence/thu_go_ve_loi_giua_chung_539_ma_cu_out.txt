@@ -1,0 +1,35 @@
+# FU-539 — thử gỡ về khi lỗi giữa chừng trên bản chép (thư mục tạm máy chủ), hai bộ cài · 15/12/2026 21:02:22
+mã: CŨ (commit 227ce9f) — 539c3: trả từng tệp, không soát băm, không chốt chặn · FU-539d: gỡ cron TRƯỚC rồi trả từng tệp (có soát băm)
+bản đang phục vụ: 6/6 tệp đúng trạng thái đo ở soat_go_ve_539_1512 (539c3 cài · FU-539d cài · kiem_qd099 không có)
+
+## FU-539d — trả web/backend/scheduler.py (bản giữ) · chuyển _v20261215_canh_bao_cao.py đi (bản cũ = không có tệp) · bỏ 3 dòng cron «FU-539 canh bao cao»
+   lỗi gây ở: cp lần 1 (chép bản giữ scheduler.py) · mv lần 2 (chuyển tệp cảnh báo, sau khi scheduler.py đã đổi tên)
+   crontab (bản chép của crontab thật): 181 dòng · 3 dòng mang dấu
+L0 không lỗi: mã 0 · gỡ đủ True (scheduler.py bản cũ · tệp cảnh báo đã chuyển · cron 3→0 dòng dấu, 181→178 dòng) · .go_ve còn 0 · .moi còn 0 ⇒ ĐẠT
+L1 bản giữ scheduler.py sai băm: mã 1 · đã đổi ['cron'] · .go_ve còn 0 · .moi còn 0 · khởi động lại không ⇒ KHÔNG AN TOÀN (nửa cũ nửa mới)
+L2 lỗi ghi khi chép bản giữ (cp lần 1): mã 1 · đã đổi ['cron'] · .go_ve còn 0 · .moi còn 0 · khởi động lại không ⇒ KHÔNG AN TOÀN (nửa cũ nửa mới)
+L3 dừng khi chép bản giữ (cp lần 1): mã 255 · đã đổi ['cron'] · .go_ve còn 0 · .moi còn 0 · khởi động lại không ⇒ KHÔNG AN TOÀN (nửa cũ nửa mới)
+    chạy lại không lỗi: mã 0 · gỡ đủ True · cron 0 dòng dấu, 178 dòng · .go_ve còn 0 · .moi còn 0 ⇒ HỒI PHỤC ĐỦ
+L4 dừng khi chuyển tệp cảnh báo (mv lần 2): mã 255 · đã đổi ['web/backend/scheduler.py', 'cron'] · .go_ve còn 0
+    chạy lại không lỗi: mã 0 · gỡ đủ True · cron 0 dòng dấu, 178 dòng · .go_ve còn 0 · .moi còn 0 ⇒ HỒI PHỤC ĐỦ
+L5 lỗi khi cài crontab: mã 1 · đã đổi không gì · .go_ve còn 0 · .moi còn 0 · khởi động lại không ⇒ AN TOÀN (không đổi gì đang phục vụ)
+    chạy lại không lỗi: mã 0 · gỡ đủ True · cron 0 dòng dấu, 178 dòng · .go_ve còn 0 · .moi còn 0 ⇒ HỒI PHỤC ĐỦ
+L6 bản chép crontab cụt (lần đọc đầu 3 dòng, mã 0): mã 0 · đã đổi ['web/backend/scheduler.py', 'web/backend/_v20261215_canh_bao_cao.py', 'cron'] · .go_ve còn 0 · .moi còn 0 · khởi động lại CHẠY ⇒ KHÔNG AN TOÀN (nửa cũ nửa mới)
+     ⚠ crontab đang chạy còn 3/181 dòng — MẤT 178 dòng cron không liên quan FU-539d
+    chạy lại không lỗi: mã 0 · gỡ đủ False · cron 0 dòng dấu, 3 dòng · .go_ve còn 0 · .moi còn 0 ⇒ TRƯỢT
+
+## 539c3 — 4 tệp · lỗi gây ở tệp thứ k = 3 (web/backend/_v11185_roster_goi_token.py)
+C0 FU-539d còn cài: KHÔNG chặn — gửi lệnh, mã 0 · scheduler.py 42624287ff805250 → d22966be1484e0ba (= bản 13/12: XOÁ thay đổi của FU-539d — 5 job; cron + tệp cảnh báo FU-539d vẫn nằm lại) ⇒ KHÔNG AN TOÀN
+L0 không lỗi (sau khi gỡ FU-539d trên bản chép): mã 0 · 4/4 tệp về bản cũ · .go_ve còn 0 ⇒ ĐẠT
+L1 bản giữ _v11185_roster_goi_token.py sai băm: mã 0 · tệp đã đổi 4/4 · tệp sai băm bị đưa vào 1 · khởi động lại CHẠY ⇒ KHÔNG AN TOÀN
+     ⚠ trả SAI mà không báo: mã 0 ⇒ go_ve() chạy tiếp vế khởi động lại với tệp sai
+L2 lỗi ghi khi chép tệp thứ 3: mã 1 · tệp đã đổi 2/4 · .go_ve còn 0 · khởi động lại không ⇒ KHÔNG AN TOÀN (nửa cũ nửa mới)
+L3 dừng khi chép tệp thứ 3: mã 255 · tệp đã đổi 2/4 · .go_ve còn 0 · khởi động lại không ⇒ KHÔNG AN TOÀN (nửa cũ nửa mới)
+    chạy lại không lỗi: mã 0 · 4/4 về bản cũ · .go_ve còn 0 ⇒ HỒI PHỤC ĐỦ
+L4 dừng khi đổi tên tệp thứ 3: mã 255 · tệp đã đổi 2/4 · .go_ve còn 1
+    chạy lại không lỗi: mã 0 · 4/4 về bản cũ · .go_ve còn 0 ⇒ HỒI PHỤC ĐỦ
+
+xoá 13 thư mục tạm: còn 0 ⇒ ĐẠT
+bản đang phục vụ sau bài thử: không đổi (6 tệp so trước / sau) · crontab thật: không đổi (băm 292b311a362cff2e → 292b311a362cff2e)
+tổng: 11/20 phép đạt · trượt: 539d L1, 539d L2, 539d L3, 539d L6, 539d L6 chạy lại, 539c3 C0 chặn khi đợt sau còn cài, 539c3 L1, 539c3 L2, 539c3 L3
+THU_LOI_GIUA_CHUNG_539=TRUOT

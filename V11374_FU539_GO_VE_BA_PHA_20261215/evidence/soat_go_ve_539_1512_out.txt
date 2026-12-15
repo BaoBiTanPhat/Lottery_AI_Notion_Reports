@@ -1,0 +1,18 @@
+# FU-539 — soát chỉ đọc trước khi vá lệnh gỡ về hai bộ cài · 15/12/2026 20:47:56
+
+## bộ cài 539c3 — 4 tệp · đuôi bản giữ pre_539c3_1412
+  web/backend/scraper.py: máy chủ a054707384a43678 · cũ dd6b3c448b420d32 · cài a054707384a43678 ⇒ BẢN CÀI ĐỢT NÀY · 1 bản giữ · mới nhất scraper.py.pre_539c3_1412_20261214_2031 băm dd6b3c448b420d32 = bản cũ
+  web/backend/scheduler.py: máy chủ 42624287ff805250 · cũ d22966be1484e0ba · cài 6f7097a987b891c8 ⇒ ĐỢT SAU ĐÃ ĐỔI · 1 bản giữ · mới nhất scheduler.py.pre_539c3_1412_20261214_2031 băm d22966be1484e0ba = bản cũ
+  web/backend/_v11185_roster_goi_token.py: máy chủ 25f01539213f6964 · cũ dcd25647bb132d6f · cài 25f01539213f6964 ⇒ BẢN CÀI ĐỢT NÀY · 1 bản giữ · mới nhất _v11185_roster_goi_token.py.pre_539c3_1412_20261214_2031 băm dcd25647bb132d6f = bản cũ
+  web/backend/prediction_guard.py: máy chủ e232171f59ff9660 · cũ 7314b4416675cf52 · cài e232171f59ff9660 ⇒ BẢN CÀI ĐỢT NÀY · 1 bản giữ · mới nhất prediction_guard.py.pre_539c3_1412_20261214_2031 băm 7314b4416675cf52 = bản cũ
+
+## bộ cài 539d — 3 tệp · đuôi bản giữ pre_fu539d_1512
+  web/backend/scheduler.py: máy chủ 42624287ff805250 · cũ 6f7097a987b891c8 · cài 42624287ff805250 ⇒ BẢN CÀI ĐỢT NÀY · 1 bản giữ · mới nhất scheduler.py.pre_fu539d_1512_20261215_1228 băm 6f7097a987b891c8 = bản cũ
+  web/backend/_v20261215_canh_bao_cao.py: máy chủ 9e835b03d98ce918 · cũ KHONG_CO · cài 9e835b03d98ce918 ⇒ BẢN CÀI ĐỢT NÀY · bản cũ = không có tệp (gỡ về = chuyển tệp đi)
+  web/backend/_v20261207_kiem_qd099.py: máy chủ KHONG_CO · cũ a3a448aeb38c64f0 · cài d946011c3af66f2c ⇒ KHÔNG CÀI (kiểu neu_co, máy chủ không có tệp) · gỡ về bỏ qua tệp này
+
+cron: CRON FU-539_canh_bao_cao 3
+
+tệp đã bị đợt sau đổi: 1 — 539c3 web/backend/scheduler.py
+⇒ chạy «--go-ve» của bộ cài có tệp ở dòng trên mà bộ cài đó KHÔNG soát tệp đã bị đợt sau đổi = xoá thay đổi của đợt sau (RM-07)
+SOAT_GO_VE_539=XONG
