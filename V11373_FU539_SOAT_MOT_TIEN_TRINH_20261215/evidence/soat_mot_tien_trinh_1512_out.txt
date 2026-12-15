@@ -1,0 +1,18 @@
+# FU-539 K1 — soát dịch vụ chạy một tiến trình (chỉ đọc) · 15/12/2026 20:37:31
+  PID              4045961
+  WORKERS          khong_khai
+  CO_UVICORN       0
+  CO_GUNICORN      0
+  CON              0
+  CON_PY           0
+  LUONG            13
+  CHAY_UNG_DUNG    2
+  TRONG_CGROUP     13
+  KHOI_DONG        2026-12-15 12:28:44
+  ADDED_JOB        24
+  SCHED_STARTED    1
+  STARTUP_COMPLETE 1
+
+đọc: WORKERS không khai hoặc 1 · không gunicorn · tiến trình chính không có con python · «Application startup complete» đúng 1 lần · số tác vụ trong nhóm dịch vụ (TRONG_CGROUP) = số luồng tiến trình chính (LUONG) ⇒ trong dịch vụ không còn tiến trình nào khác ⇒ một tiến trình
+  (CHAY_UNG_DUNG đếm theo chuỗi lệnh, có thể gồm cả lệnh soát này — chỉ để tham khảo) · mã lệnh nối máy chủ 0
+MOT_TIEN_TRINH=CO
