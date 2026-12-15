@@ -53,4 +53,12 @@ từ 10:53:58 tới lúc viết bản này.
 | `kiem_qd102.py` · `--thu-chan` | `KIEM_QD102=DAT` · 9/9 |
 | `kiem_qd103.py` · `--thu-chan` | `KIEM_QD103=DAT` · 8/8 |
 | `prompt/kiem_21_cau_1412.py` | `KIEM_21_CAU_1412=DAT` |
-| cổng tài liệu · bộ lọc công khai · cổng báo cáo · commit | ghi ở commit bổ sung sau khi chạy |
+| ghi tài liệu `ghi_tai_lieu_v11363.py` (chạy khô rồi `--ghi`) | `GHI_TAI_LIEU_V11363=XONG` · bốn mặt · governance_seq 675 · mục treo 6 · quá hạn 0 |
+| `_v11062_nang_version.py --kiem` | `NANG_VERSION_V11062=ĐẠT` |
+| `_v11027_so_muc_quan_tri.py` | không mục nào biến mất · không điều mới nào thiếu mặt |
+| `_v20261214_kiem_qd101.py` | `KIEM_QD101=DAT` |
+| `_v10920_decision_ledger.py` | không quyết định nào trôi · QD-102 🟢 1/1 · QD-103 🟢 1/1 (1 phép QD-056 không kết luận được — DB máy dev cũ, RM-01) |
+| bộ lọc công khai (so bản riêng ↔ công khai, bỏ CR) | lượt 1 cắt dòng tóm tắt mục 1 + 4 dòng bảng tệp của báo cáo + 1 dòng phiếu cài (chữ tên tab cũ và tên lệnh kết nối) ⇒ viết lại các câu đó ở bản riêng, đẩy lại: báo cáo · ngữ cảnh · phiếu cài · tệp 21 chỗ lệch khác 0 dòng; `thu_fu496_dot2_out.txt` giữ nguyên văn, bộ lọc che 3 chỗ (tên tab cũ); `kiem_qd103.py` để kho riêng |
+| `_v11085_cong_rut_lai.py --tep` · `_v11088_cong_cua_so_chon.py --tep` (bản công khai) | lượt 1 `_v11088` bắt `21_CAU_LECH_PROMPT_20261215.md:247` (câu đề xuất chỗ ghi lý do chọn bạch thủ — không phải tuyên bố hiệu quả) ⇒ ghi rõ nhãn `PRJ-SELECTION-WINDOW` tại câu, bộ sinh soát lại `GHI_21_CAU_MD=DAT` (76 dòng trích trượt 0) · lượt 2: `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` |
+| cổng báo cáo ① toàn dải · ② `V11363` | ① 398/437 đạt + 39 bản nợ di sản miễn trừ · ② 1/1 |
+| commit | riêng `659a1a2` · công khai `b374518` (+ commit bổ sung bảng này) |
