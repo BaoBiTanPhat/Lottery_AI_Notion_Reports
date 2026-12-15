@@ -40,3 +40,13 @@ phiên này kể từ V11366.
 | `fu496_go_ve/thu_go_ve_ban_chep_fu496.py` mã cũ (15:14:55) | `THU_GO_VE_BAN_CHEP_FU496=DAT` · R3b 5/5 tệp bị trả trước khi dừng |
 | `fu496_go_ve/thu_go_ve_ban_chep_fu496.py` mã mới (15:17:26) | `THU_GO_VE_BAN_CHEP_FU496=DAT` · R3b 0/5 · bản đang phục vụ không đổi · thư mục tạm còn 0 |
 | `fu496_dot2/thu_go_ve_hai_dot.py` chạy lại | `THU_GO_VE_HAI_DOT=DAT` (G1–G3) |
+| ghi tài liệu `ghi_tai_lieu_v11368.py` (chạy khô rồi `--ghi`; giữ khoá ghi kho có chủ ý từ 15:21:56 tới sau commit bổ sung) | `GHI_TAI_LIEU_V11368=XONG` · bốn mặt · governance_seq 680 · FU-496 giữ `DEPLOYED_PENDING_LIVE_VERIFY` hạn 17/12 · mục treo 6 · quá hạn 0 · bảng việc mở nhắc V11368 ở dòng FU-496 |
+| `_v11062_nang_version.py --kiem` | `NANG_VERSION_V11062=ĐẠT` |
+| `_v11027_so_muc_quan_tri.py` | không mục nào biến mất · không điều mới nào thiếu mặt |
+| `_v20261214_kiem_qd101.py` · `_v10920_decision_ledger.py` | `KIEM_QD101=DAT` · không quyết định nào trôi (1 phép QD-056 không kết luận được — DB máy dev cũ, RM-01) |
+| stage sổ tương tác | chỉ mục git = bản HEAD + 1 dòng «(… kết quả · V11368)»; 4 dòng của phiên Hermes đang chờ — **không** stage. Lần dựng đầu lỗi mã hoá khi in ⇒ tệp stage không được ghi, chỉ mục nhận bản bằng HEAD (không hại) ⇒ dựng lại |
+| bộ lọc công khai (so bản riêng ↔ công khai, bỏ CR) | lần đầu: biên bản che 1 dòng có chữ về đăng nhập ⇒ đổi chữ ⇒ dựng lại: 6 tệp khác 0 dòng; bài thử `.py` mở kết nối máy chủ nên chỉ để kho riêng |
+| `_v11085_cong_rut_lai.py --tep` · `_v11088_cong_cua_so_chon.py --tep` (6 tệp công khai) | `PRJ_RETRACTION=SACH` · `PRJ_WINDOW=SACH` cả 6 |
+| đẩy công khai | `DAY_CONG_KHAI=SACH` · 6 tệp · `DIEU_HUONG_KHOP_THU_MUC=DAT` |
+| cổng báo cáo ① toàn dải · ② `V11368` | trước commit công khai: trượt «2 file chưa commit» (đúng kỳ vọng) ⇒ sau commit: ① 403/442 đạt + 39 bản nợ di sản miễn trừ · ② 1/1 |
+| commit | riêng `7af264f` · công khai `83e8a85` (+ commit bổ sung bảng này và câu biên bản) |
