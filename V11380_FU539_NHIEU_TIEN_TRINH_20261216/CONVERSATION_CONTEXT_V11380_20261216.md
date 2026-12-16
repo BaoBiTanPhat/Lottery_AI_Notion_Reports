@@ -45,8 +45,8 @@
 |---|---|
 | bộ thử 313 lượt | thoát 0 · `KHONG_DUNG_DUOC` 0 · hồi quy 15/15 (K1-DB, K1 + K2 + K1-DB) · mã kho trước = sau |
 | chạy lại hai ca · `tong_hop_539.py` | khớp |
-| ghi tài liệu `ghi_tai_lieu_v11380.py` | điền sau khi chạy |
-| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` · `_v10920` | điền sau khi chạy |
-| bộ lọc công khai · `_v11085` · `_v11088` | điền sau khi chạy |
-| cổng báo cáo ① toàn dải · ② `V11380` | điền sau khi chạy |
-| commit | điền sau khi chạy |
+| ghi tài liệu `ghi_tai_lieu_v11380.py` | chạy khô đạt (bảng tổng hợp khớp 8/8 dòng · hồi quy 15/15 × 2 · mã kho không đổi) · `GHI_TAI_LIEU_V11380=XONG` · governance_seq 692 · 6 mục treo, 0 quá hạn |
+| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` · `_v10920` | `NANG_VERSION_V11062=ĐẠT` · `_v11027` «Không mục nào biến mất» · `KIEM_QD101=DAT` · `KIEM_QD104=DAT` · `_v10920` «KHÔNG CÓ QUYẾT ĐỊNH NÀO BỊ TRÔI», 1 phép chưa kết luận được (DB local cũ) · sổ tương tác thêm đúng một dòng |
+| bộ lọc công khai · `_v11085` · `_v11088` | `DAY_CONG_KHAI=SACH` 8 tệp, bỏ 0 dòng · lệch riêng↔công khai 0 dòng (báo cáo · context · hồ sơ · hai tệp đầu ra) · `PRJ_RETRACTION=SACH` ×3 · `PRJ_WINDOW=SACH` ×3 · `DIEU_HUONG_KHOP_THU_MUC=DAT` (mới nhất V11380) · không tên máy, không địa chỉ; hai chữ `@` chỉ nằm trong câu mô tả phép soát · bộ thử `.py` chỉ kho riêng |
+| cổng báo cáo ① toàn dải · ② `V11380` | ① 415/454 bản đạt (+ 39 bản nợ di sản miễn trừ) · ② 1/1 |
+| commit | kho riêng `652eafd` · kho công khai `234e5ec` |
