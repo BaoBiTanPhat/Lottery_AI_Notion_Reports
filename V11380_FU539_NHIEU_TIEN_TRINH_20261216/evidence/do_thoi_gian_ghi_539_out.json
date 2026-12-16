@@ -1,0 +1,71 @@
+{
+ "ghi_chu": "máy dev, bản chép, DB rỗng lược đồ production + WAL; số ms là thời gian một lần gọi save_lottery_result",
+ "ban": {
+  "goc": {
+   "ghi_moi": {
+    "n": 200,
+    "trung_vi_ms": 22.812,
+    "p95_ms": 27.225,
+    "lon_nhat_ms": 102.284
+   },
+   "ghi_da_co": {
+    "n": 200,
+    "trung_vi_ms": 22.002,
+    "p95_ms": 30.312,
+    "lon_nhat_ms": 41.677
+   },
+   "so_hang_cuoi": 200,
+   "tra_ve_ghi_moi": [
+    "None"
+   ],
+   "tra_ve_ghi_da_co": [
+    "None"
+   ],
+   "tranh_chap_2_tien_trinh": {
+    "n": 200,
+    "trung_vi_ms": 14.975,
+    "p95_ms": 42.333,
+    "lon_nhat_ms": 75.457
+   },
+   "tranh_chap_loi": [],
+   "sha": {
+    "scheduler.py": "42624287ff805250",
+    "database.py": "2279b9a538d4c51f"
+   }
+  },
+  "k1db": {
+   "ghi_moi": {
+    "n": 200,
+    "trung_vi_ms": 22.212,
+    "p95_ms": 26.159,
+    "lon_nhat_ms": 36.014
+   },
+   "ghi_da_co": {
+    "n": 200,
+    "trung_vi_ms": 11.506,
+    "p95_ms": 29.354,
+    "lon_nhat_ms": 41.965
+   },
+   "so_hang_cuoi": 200,
+   "tra_ve_ghi_moi": [
+    "True"
+   ],
+   "tra_ve_ghi_da_co": [
+    "False"
+   ],
+   "tranh_chap_2_tien_trinh": {
+    "n": 200,
+    "trung_vi_ms": 15.264,
+    "p95_ms": 62.316,
+    "lon_nhat_ms": 475.077
+   },
+   "tranh_chap_loi": [],
+   "sha": {
+    "database_k1db": "c0e862ba75d023e3",
+    "scheduler.py": "99a3a211ebae4807",
+    "database.py": "c0e862ba75d023e3"
+   }
+  }
+ },
+ "thu_muc_tam_da_xoa": "2/2"
+}
