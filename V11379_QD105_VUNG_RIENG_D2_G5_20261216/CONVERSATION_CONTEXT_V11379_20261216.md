@@ -50,8 +50,8 @@ nhiều tiến trình ở V11380; (6) trả lời ở báo cáo mục 4. Từ 11
 |---|---|
 | bộ ca học vào vùng riêng (bản chép máy chủ) | `KET_QUA: 72/72 phép ĐẠT` · `PHUC_VU_KHONG_DOI=True` · lớp chặn `CHAN` 0 · bản chép `DA_XOA` |
 | soát chữ trích prompt | `KIEM_RA_SOAT_PROMPT=DAT · sai 0` |
-| ghi tài liệu `ghi_tai_lieu_v11379.py` | điền sau khi chạy |
-| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` · `_v10920` | điền sau khi chạy |
-| bộ lọc công khai · `_v11085` · `_v11088` | điền sau khi chạy |
-| cổng báo cáo ① toàn dải · ② `V11379` | điền sau khi chạy |
-| commit | điền sau khi chạy |
+| ghi tài liệu `ghi_tai_lieu_v11379.py` | chạy khô đạt · `GHI_TAI_LIEU_V11379=XONG` · governance_seq 691 · 6 mục treo, 0 quá hạn · FU-493 vẫn `OWNER_DECISION_NEEDED` hạn 19/12 |
+| `_v11062_nang_version.py --kiem` · `_v11027_so_muc_quan_tri.py` · `_v20261214_kiem_qd101.py` · `kiem_qd104.py` · `_v10920` | `NANG_VERSION_V11062=ĐẠT` · `_v11027` «Không mục nào biến mất» · `KIEM_QD101=DAT` · `KIEM_QD104=DAT` · `_v10920` «KHÔNG CÓ QUYẾT ĐỊNH NÀO BỊ TRÔI», 1 phép chưa kết luận được (DB local cũ) · sổ tương tác thêm đúng hai dòng của phiên (QD-105 + kết quả V11379) |
+| bộ lọc công khai · `_v11085` · `_v11088` | `DAY_CONG_KHAI=SACH` 12 tệp · che 5 dòng, đều là dòng trích nguyên văn chứa chữ thuộc danh sách chỉ-kho-riêng của bộ lọc (báo cáo 1 · hồ sơ vùng riêng 2 · bản chép bài TanPhatAI 2 + các đường dẫn GitHub trong bài) · lệch riêng↔công khai chỉ các dòng đó · `PRJ_RETRACTION=SACH` ×8 · `PRJ_WINDOW=SACH` ×8 · `DIEU_HUONG_KHOP_THU_MUC=DAT` (654 thư mục, mới nhất V11379) · không tên máy, không địa chỉ, 0 chữ `@` |
+| cổng báo cáo ① toàn dải · ② `V11379` | ① 414/453 bản đạt (+ 39 bản nợ di sản miễn trừ) · ② 1/1 |
+| commit | kho riêng `c719747` · kho công khai `5f2d441` |
