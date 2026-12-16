@@ -1,0 +1,145 @@
+DIEN_TAP_VUNG_RIENG (FU-493 · QD-105) — học vào vùng riêng, kiểm xong mới thay cả bộ — bản chép cô lập trên máy chủ, 1500 MB + 1 CPU
+
+[VR0]
+    kiem: CHUA_CO_MOC · mốc None · lệch 0 · nạp lỗi [] · thay bộ dở dang [] · 9.17 giây
+[VR1] mã thoát 0 · 367.5 giây · checkpoint mới ['20261216_115926__pre_retrain', '20261216_120531__post_retrain']
+    nhật ký bộ học lại: RETRAINED · forced: so_model_khong_lam_moi=0/12; checkpoint=20261216_115926__pre_retrain n_tep=28 sha=b24d842f61b0; vung_rieng=20261216_115927 1195MB 6.8s symlink_go=0; retrain_all rc=0; lstm_MN=OK; lstm_MT=OK; lstm_MB=OK; kiem_vung_rieng dat=12/12; thay_bo=XONG 28 tep; training_history_ghi=12; checkpoint_sau=2
+    kiem: KHOP · mốc 20261216_120531__post_retrain · lệch 0 · nạp lỗi [] · thay bộ dở dang [] · 1.21 giây
+    vung_rieng_sau: []
+    tam_sau: []
+    doi_so_voi_goc: 18
+    post_khop_hien_tai: 18
+    ket_qua_v10952: {'so_loi': 0, 'chay_luc': '2026-12-16'}
+    training_history hôm nay (bản chép thật): [('MB', 'lstm', 'OK'), ('MB', 'meta-learning', 'OK'), ('MB', 'random-forest', 'OK'), ('MB', 'xgboost', 'OK'), ('MN', 'lstm', 'OK'), ('MN', 'meta-learning', 'OK'), ('MN', 'random-forest', 'OK'), ('MN', 'xgboost', 'OK'), ('MT', 'lstm', 'OK'), ('MT', 'meta-learning', 'OK'), ('MT', 'random-forest', 'OK'), ('MT', 'xgboost', 'OK')]
+    PHÉP rc_0: ĐẠT
+    PHÉP co_pre_va_post: ĐẠT
+    PHÉP doi_18: ĐẠT
+    PHÉP post_khop_18: ĐẠT
+    PHÉP kiem_KHOP: ĐẠT
+    PHÉP nap_18: ĐẠT
+    PHÉP th_12_OK: ĐẠT
+    PHÉP khong_con_vung_rieng: ĐẠT
+    PHÉP khong_con_vr_tmp: ĐẠT
+    PHÉP nhat_ky_thay_XONG: ĐẠT
+    PHÉP ket_qua_v10952_so_loi_0: ĐẠT
+[VR2] mã thoát 1 · 278.0 giây · checkpoint mới ['20261216_120535__pre_retrain']
+    nhật ký bộ học lại: RETRAIN_NOT_SWAPPED · forced: so_model_khong_lam_moi=12/12; checkpoint=20261216_120535__pre_retrain n_tep=28 sha=04cb64bb7682; vung_rieng=20261216_120536 1195MB 6.5s symlink_go=0; retrain_all rc=137; lstm_MN=OK; lstm_MT=OK; lstm_MB=OK; kiem_vung_rieng dat=7/12; thay_bo=KHONG; hong=MB/meta-learning: không có dòng training
+    cảnh báo mới: RETRAIN_SET_NOT_SWAPPED WARNING · Học lại 2026-12-16: KHÔNG thay bộ model — 5/12 model khong dat kiem: ['MB/meta-learning', 'MB/random-forest', 'MB/xgboost', 'MT/random-forest', 'MT/xgboost']. Model đang phục vụ giữ nguyên (= 20261216_120535__pre_retrain
+    kiem: KHOP · mốc 20261216_120531__post_retrain · lệch 0 · nạp lỗi [] · thay bộ dở dang [] · 1.42 giây
+    vung_rieng_sau: [['20261216_120536', 'KHONG_THAY', None]]
+    tam_sau: []
+    giet_xay_ra: ['115049 GIET_GIA xgboost_MT.joblib co_luc_giet=821430 sau=0.0s']
+    xgboost_MT_trong_vung: {'co_byte': 0, 'nap': 'tệp rỗng'}
+    ly_do_vung: 5/12 model khong dat kiem: ['MB/meta-learning', 'MB/random-forest', 'MB/xgboost', 'MT/random-forest', 'MT/xgboost']
+    training_history hôm nay (bản chép thật): [('MB', 'lstm', 'OK'), ('MB', 'meta-learning', 'OK'), ('MB', 'random-forest', 'OK'), ('MB', 'xgboost', 'OK'), ('MN', 'lstm', 'OK'), ('MN', 'meta-learning', 'OK'), ('MN', 'random-forest', 'OK'), ('MN', 'xgboost', 'OK'), ('MT', 'lstm', 'OK'), ('MT', 'meta-learning', 'OK'), ('MT', 'random-forest', 'OK'), ('MT', 'xgboost', 'OK')]
+    PHÉP giet_xay_ra: ĐẠT
+    PHÉP rc_1: ĐẠT
+    PHÉP phuc_vu_bang_VR1_18: ĐẠT
+    PHÉP kiem_KHOP: ĐẠT
+    PHÉP nap_18: ĐẠT
+    PHÉP khong_post: ĐẠT
+    PHÉP khong_vr_tmp: ĐẠT
+    PHÉP canh_bao_khong_thay: ĐẠT
+    PHÉP nhat_ky_RETRAIN_NOT_SWAPPED: ĐẠT
+    PHÉP dong_OK_VR1_giu_nguyen: ĐẠT
+    PHÉP giu_vung_rieng_de_tra: ĐẠT
+[VR3] mã thoát -9 · 292.8 giây · checkpoint mới ['20261216_121015__pre_retrain']
+    kiem_sau_phuc_hoi: KHOP · mốc 20261216_120531__post_retrain · lệch 0 · nạp lỗi [] · thay bộ dở dang [] · 1.12 giây
+    vung_rieng_sau: [['20261216_120536', 'KHONG_THAY', None], ['20261216_121016', 'DANG_HOC', None]]
+    tam_sau: []
+    giet_xay_ra: ['115459 GIET_GIA_DOI_VR lstm_MB.pt co_luc_giet=3705 sau=22.9s giet_cha=115239']
+    con_chi_lstm_sau: 0
+    --phuc-hoi: mã 0 · 0.3 giây · {'hoan_doi_do_dang': [], 'vung_bo_do': ['20261216_121016'], 'tam_con_sot': [], 'da_xoa': ['20261216_120536']} · vùng sau [['20261216_121016', 'BO_DO', None]] · checkpoint mới []
+    PHÉP giet_xay_ra: ĐẠT
+    PHÉP bo_hoc_lai_bi_giet: ĐẠT
+    PHÉP khong_con_tien_trinh_con: ĐẠT
+    PHÉP phuc_vu_bang_VR1_18: ĐẠT
+    PHÉP khong_vr_tmp: ĐẠT
+    PHÉP khong_dong_nhat_ky_bo_hoc_lai: ĐẠT
+    PHÉP co_vung_bo_do: ĐẠT
+    PHÉP phuc_hoi_rc_0: ĐẠT
+    PHÉP phuc_hoi_danh_dau_BO_DO: ĐẠT
+    PHÉP phuc_hoi_khong_tra_model: ĐẠT
+    PHÉP con_1_vung_hong: ĐẠT
+    PHÉP sau_phuc_hoi_bang_VR1_18: ĐẠT
+    PHÉP kiem_KHOP: ĐẠT
+[VR4] mã thoát tiến trình con 137
+    cảnh báo mới: RETRAIN_SWAP_INTERRUPTED CRITICAL · Thay bộ model sau học lại bị ngắt giữa chừng (vùng 20261216_121511, pha DOI_TEN, 18 tệp) — đã trả về bộ trước học 20261216_121510__pre_retrain, chụp mốc 20261216_121522__post_phuc_hoi.
+    kiem_truoc_phuc_hoi: LECH · mốc 20261216_120531__post_retrain · lệch 6 · nạp lỗi [] · thay bộ dở dang ['20261216_121511:DOI_TEN:18 tệp', '12 tệp .vr_tmp còn sót'] · 1.4 giây
+    kiem_sau_phuc_hoi: KHOP · mốc 20261216_121522__post_phuc_hoi · lệch 0 · nạp lỗi [] · thay bộ dở dang [] · 1.28 giây
+    tep_lan_sau_khi_chet: 6
+    pha_khi_chet: DOI_TEN
+    vr_tmp_khi_chet: 12
+    pha_sau_phuc_hoi: DA_TRA_VE
+    --phuc-hoi: mã 0 · 1.3 giây · {'hoan_doi_do_dang': [{'vung': '20261216_121511', 'pha': 'DOI_TEN', 'so_tep': 18, 'pha_truoc': 'DOI_TEN', 'da_tra': 6, 'go_ra': [], 'moc': '20261216_121522__post_phuc_hoi'}], 'vung_bo_do': [], 'tam_con_sot': [], 'da_xoa': ['20261216_121016']} · vùng sau [['20261216_121511', 'DANG_HOC', 'DA_TRA_VE']] · checkpoint mới ['20261216_121522__post_phuc_hoi']
+    PHÉP chet_giua_doi_ten: ĐẠT
+    PHÉP bo_lan_6_tep: ĐẠT
+    PHÉP nhat_ky_DOI_TEN: ĐẠT
+    PHÉP D4_bao_do_dang: ĐẠT
+    PHÉP phuc_hoi_rc_0: ĐẠT
+    PHÉP sau_phuc_hoi_bang_VR1_18: ĐẠT
+    PHÉP khong_vr_tmp: ĐẠT
+    PHÉP nhat_ky_DA_TRA_VE: ĐẠT
+    PHÉP canh_bao_CRITICAL: ĐẠT
+    PHÉP moc_post_phuc_hoi: ĐẠT
+    PHÉP kiem_KHOP: ĐẠT
+    PHÉP nap_18: ĐẠT
+[VR5] mã thoát tiến trình con 0
+    kiem_sau_don: KHOP · mốc 20261216_121522__post_phuc_hoi · lệch 0 · nạp lỗi [] · thay bộ dở dang [] · 1.06 giây
+    vung_rieng_sau: [['20261216_121511', 'DANG_HOC', 'DA_TRA_VE']]
+    kết quả thay bộ: {'kq': {'thay': False, 'da_doi': 0, 'xung_dot': ['random-forest_MN.joblib'], 'ly_do': "XUNG_DOT: model dang phuc vu da doi trong luc hoc (1 tep: ['random-forest_MN.joblib'])"}, 'co_nhat_ky': False, 'tam': [], 'lech_so_voi_pre_truoc_don': ['random-forest_MN.joblib']}
+    PHÉP khong_thay: ĐẠT
+    PHÉP ly_do_XUNG_DOT: ĐẠT
+    PHÉP xung_dot_dung_tep: ĐẠT
+    PHÉP khong_nhat_ky: ĐẠT
+    PHÉP khong_vr_tmp: ĐẠT
+    PHÉP chi_tep_thay_tay_lech: ĐẠT
+    PHÉP sau_don_bang_VR1_18: ĐẠT
+    PHÉP kiem_KHOP: ĐẠT
+[VR6] mã thoát tiến trình con 0
+    kiem: KHOP · mốc 20261216_121522__post_phuc_hoi · lệch 0 · nạp lỗi [] · thay bộ dở dang [] · 1.33 giây
+    kết quả thay bộ: {'kq': {'thay': False, 'da_doi': 0, 'ly_do': "HUY_TRUOC_KHI_THAY: OSError('TEP_VUNG_RIENG_DOI_SAU_KIEM xgboost_MB.joblib')"}, 'pha': 'HUY_CHEP', 'tam': [], 'lech_so_voi_pre': []}
+    PHÉP khong_thay: ĐẠT
+    PHÉP bat_duoc_bam_lech: ĐẠT
+    PHÉP nhat_ky_HUY_CHEP: ĐẠT
+    PHÉP khong_vr_tmp: ĐẠT
+    PHÉP phuc_vu_khong_doi: ĐẠT
+    PHÉP kiem_KHOP: ĐẠT
+[VRL] mã thoát 1 · 218.7 giây · checkpoint mới ['20261216_121543__pre_retrain']
+    nhật ký bộ học lại: RECOVERY · {"hoan_doi_do_dang": [], "vung_bo_do": ["20261216_121511"], "tam_con_sot": [], "da_xoa": []}
+    nhật ký bộ học lại: RETRAIN_NOT_SWAPPED · forced: so_model_khong_lam_moi=12/12; checkpoint=20261216_121543__pre_retrain n_tep=28 sha=e430c9a5c0c6; vung_rieng=20261216_121544 1195MB 5.6s symlink_go=0; retrain_all rc=0; lstm_MN=FAILED; lstm_MT=FAILED; lstm_MB=FAILED; kiem_vung_rieng dat=9/12; thay_bo=KHONG; hong=MB/lstm: training_history FAIL
+    cảnh báo mới: RETRAIN_SET_NOT_SWAPPED WARNING · Học lại 2026-12-16: KHÔNG thay bộ model — 3/12 model khong dat kiem: ['MB/lstm', 'MN/lstm', 'MT/lstm']. Model đang phục vụ giữ nguyên (= 20261216_121543__pre_retrain). Vùng riêng giữ để tra: 20261216_121544.
+    kiem: KHOP · mốc 20261216_121522__post_phuc_hoi · lệch 0 · nạp lỗi [] · thay bộ dở dang [] · 1.23 giây
+    vung_rieng_sau: [['20261216_121544', 'KHONG_THAY', None]]
+    tam_sau: []
+    lstm_trong_vung: [['MB', 'FAILED', "RuntimeError('train_lstm tra rong (thieu torch hoac thieu tep du lieu) - khong co model moi')"], ['MN', 'FAILED', "RuntimeError('train_lstm tra rong (thieu torch hoac thieu tep du lieu) - khong co model moi')"], ['MT', 'FAILED', "RuntimeError('train_lstm tra rong (thieu torch hoac
+    chan_torch: ['115659 CHAN_TORCH torch mien=MN', '115659 CHAN_TORCH torch mien=MN', '115671 CHAN_TORCH torch mien=MT', '115671 CHAN_TORCH torch mien=MT', '115689 CHAN_TORCH torch mien=MB', '115689 CHAN_TORCH torch mien=MB']
+    PHÉP rc_1: ĐẠT
+    PHÉP co_chan_torch: ĐẠT
+    PHÉP lstm_3_FAILED_trong_vung: ĐẠT
+    PHÉP khong_thay: ĐẠT
+    PHÉP phuc_vu_bang_VR1_18: ĐẠT
+    PHÉP kiem_KHOP: ĐẠT
+    PHÉP khong_vr_tmp: ĐẠT
+[VR7]
+    kiem: KHOP · mốc 20261216_121924__post_manual · lệch 0 · nạp lỗi [] · thay bộ dở dang [] · 1.12 giây
+    go_ve: {'da_go': 28, 'khong_khop': []}
+    moc: 20261216_121924__post_manual
+    PHÉP bang_nguyen_trang_18: ĐẠT
+    PHÉP go_ve_khong_lech_bam: ĐẠT
+    PHÉP kiem_KHOP: ĐẠT
+    PHÉP nap_18: ĐẠT
+
+PHÉP: 72/72 ĐẠT
+
+LỚP CHẶN: 35 dòng · CHAN 0 · GIET_GIA 2 · CHAN_TORCH 6 · nạp lớp chặn 26 tiến trình
+checkpoint cuối trong bản chép: ['20261206_020000__pre_retrain', '20261213_020000__pre_retrain', '20261216_115926__pre_retrain', '20261216_120531__post_retrain', '20261216_120535__pre_retrain', '20261216_121015__pre_retrain', '20261216_121510__pre_retrain', '20261216_121522__post_phuc_hoi', '20261216_121524__pre_retrain', '20261216_121534__pre_retrain', '20261216_121543__pre_retrain', '20261216_121924__post_manual']
+vùng riêng cuối trong bản chép: [['20261216_121544', 'KHONG_THAY', None]]
+
+TRẠNG THÁI ĐANG PHỤC VỤ (chỉ đọc, chụp trước khi dựng và sau khi chạy xong):
+    PV_MODEL: trước aa56fe90d3a22b64 · sau aa56fe90d3a22b64
+    PV_CHECKPOINT: trước 3641050f867d8d88 · sau 3641050f867d8d88
+    PV_SO_CHECKPOINT: trước 6 · sau 6
+    PV_PID: trước 4045961 · sau 4045961
+PHUC_VU_KHONG_DOI=True · bộ học lại trong kho khớp bản đang phục vụ=True · mã thoát scope 0
+KET_QUA: 72/72 phép ĐẠT · đang phục vụ không đổi=True

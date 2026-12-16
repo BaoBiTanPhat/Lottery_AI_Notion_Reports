@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-16 05:05:46 (giờ VN) · **653 thư mục báo cáo**
+**Sinh lúc:** 2026-12-16 12:37:56 (giờ VN) · **654 thư mục báo cáo**
 
-**Mới nhất: `V11378`** — FU539 TU NHIEN SANG · 2026-12-16
+**Mới nhất: `V11379`** — QD105 VUNG RIENG D2 G5 · 2026-12-16
 
-- [REPORT_V11378.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11378_FU539_TU_NHIEN_SANG_20261216/REPORT_V11378.md)
-- [CONVERSATION_CONTEXT_V11378_20261216.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11378_FU539_TU_NHIEN_SANG_20261216/CONVERSATION_CONTEXT_V11378_20261216.md)
+- [REPORT_V11379.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11379_QD105_VUNG_RIENG_D2_G5_20261216/REPORT_V11379.md)
+- [CONVERSATION_CONTEXT_V11379_20261216.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11379_QD105_VUNG_RIENG_D2_G5_20261216/CONVERSATION_CONTEXT_V11379_20261216.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11379` | 2026-12-16 | QD105 VUNG RIENG D2 G5 | [REPORT_V11379.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11379_QD105_VUNG_RIENG_D2_G5_20261216/REPORT_V11379.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11379_QD105_VUNG_RIENG_D2_G5_20261216/CONVERSATION_CONTEXT_V11379_20261216.md) | ✓ |
 | `V11378` | 2026-12-16 | FU539 TU NHIEN SANG | [REPORT_V11378.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11378_FU539_TU_NHIEN_SANG_20261216/REPORT_V11378.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11378_FU539_TU_NHIEN_SANG_20261216/CONVERSATION_CONTEXT_V11378_20261216.md) | ✓ |
 | `V11377` | 2026-12-15 | FU493 XAC MINH MAY CHU | [REPORT_V11377.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11377_FU493_XAC_MINH_MAY_CHU_20261215/REPORT_V11377.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11377_FU493_XAC_MINH_MAY_CHU_20261215/CONVERSATION_CONTEXT_V11377_20261215.md) | ✓ |
 | `V11376` | 2026-12-15 | FU493 HOC LAI THAT | [REPORT_V11376.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11376_FU493_HOC_LAI_THAT_20261215/REPORT_V11376.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11376_FU493_HOC_LAI_THAT_20261215/CONVERSATION_CONTEXT_V11376_20261215.md) | ✓ |

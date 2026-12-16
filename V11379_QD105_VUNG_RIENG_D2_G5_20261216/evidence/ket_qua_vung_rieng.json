@@ -1,0 +1,777 @@
+{
+ "ca": {
+  "VR0": {
+   "kiem": {
+    "giay": 9.17,
+    "trang_thai": "CHUA_CO_MOC",
+    "moc": null,
+    "lech": [],
+    "nap_loi": {},
+    "khop_checkpoint": null,
+    "do_dang": [],
+    "cau_bao": "model ML CHUA_CO_MOC · mốc chưa có mốc sau học · tập model hiện tại không khớp trọn checkpoint nào"
+   },
+   "so_tep": 18,
+   "vung_rieng": []
+  },
+  "VR1": {
+   "rc": 0,
+   "giay": 367.5,
+   "rss_lon_nhat_mb": 403,
+   "checkpoint_moi": [
+    "20261216_115926__pre_retrain",
+    "20261216_120531__post_retrain"
+   ],
+   "training_history_them": 12,
+   "guard_log_moi": [
+    [
+     "RETRAINED",
+     "forced: so_model_khong_lam_moi=0/12; checkpoint=20261216_115926__pre_retrain n_tep=28 sha=b24d842f61b0; vung_rieng=20261216_115927 1195MB 6.8s symlink_go=0; retrain_all rc=0; lstm_MN=OK; lstm_MT=OK; lstm_MB=OK; kiem_vung_rieng dat=12/12; thay_bo=XONG 28 tep; training_history_ghi=12; checkpoint_sau=20261216_120531__post_retrain n_tep=28 sha=d1231e9ccbbd; vung_rieng_da_xoa"
+    ]
+   ],
+   "canh_bao_moi": [],
+   "vung_rieng_sau": [],
+   "tam_sau": [],
+   "phuc_hoi": null,
+   "stdout_cuoi": "[guard] newest model age = 3.41 days (threshold 8)\n[guard] retraining (forced) ...\n[V11184] checkpoint truoc retrain: <SB>/data/model_checkpoints/20261216_115926__pre_retrain (28 tep)\n[guard] retrain done. new age = 0.000 days. so_model_khong_lam_moi=0/12. detail: checkpoint=20261216_115926__pre_retrain n_tep=28 sha=b24d842f61b0; vung_rieng=20261216_115927 1195MB 6.8s symlink_go=0; retrain_all rc=0; lstm_MN=OK; lstm_MT=OK; lstm_MB=OK; kiem_vung_rieng dat=12/12; thay_bo=XONG 28 tep; training_history_ghi=12; checkpoint_sau=20261216_120531__post_retrain n_tep=28 sha=d1231e9ccbbd; vung_rieng_da_xoa\n",
+   "stderr_cuoi": "",
+   "kiem": {
+    "giay": 1.21,
+    "trang_thai": "KHOP",
+    "moc": "20261216_120531__post_retrain",
+    "lech": [],
+    "nap_loi": {},
+    "khop_checkpoint": "20261216_120531__post_retrain",
+    "do_dang": [],
+    "cau_bao": "model ML KHOP · mốc 20261216_120531__post_retrain · tập model hiện tại khớp trọn checkpoint 20261216_120531__post_retrain"
+   },
+   "training_history_hom_nay": [
+    [
+     "MB",
+     "lstm",
+     "OK",
+     "guard",
+     ""
+    ],
+    [
+     "MB",
+     "meta-learning",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MB",
+     "random-forest",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MB",
+     "xgboost",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MN",
+     "lstm",
+     "OK",
+     "guard",
+     ""
+    ],
+    [
+     "MN",
+     "meta-learning",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MN",
+     "random-forest",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MN",
+     "xgboost",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MT",
+     "lstm",
+     "OK",
+     "guard",
+     ""
+    ],
+    [
+     "MT",
+     "meta-learning",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MT",
+     "random-forest",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MT",
+     "xgboost",
+     "OK",
+     "_retrain_all",
+     ""
+    ]
+   ],
+   "ket_qua_v10952": {
+    "so_loi": 0,
+    "chay_luc": "2026-12-16"
+   },
+   "doi_so_voi_goc": 18,
+   "post_khop_hien_tai": 18,
+   "PHEP": {
+    "rc_0": true,
+    "co_pre_va_post": true,
+    "doi_18": true,
+    "post_khop_18": true,
+    "kiem_KHOP": true,
+    "nap_18": true,
+    "th_12_OK": true,
+    "khong_con_vung_rieng": true,
+    "khong_con_vr_tmp": true,
+    "nhat_ky_thay_XONG": true,
+    "ket_qua_v10952_so_loi_0": true
+   }
+  },
+  "VR2": {
+   "rc": 1,
+   "giay": 278.0,
+   "rss_lon_nhat_mb": 404,
+   "checkpoint_moi": [
+    "20261216_120535__pre_retrain"
+   ],
+   "training_history_them": 0,
+   "guard_log_moi": [
+    [
+     "RETRAIN_NOT_SWAPPED",
+     "forced: so_model_khong_lam_moi=12/12; checkpoint=20261216_120535__pre_retrain n_tep=28 sha=04cb64bb7682; vung_rieng=20261216_120536 1195MB 6.5s symlink_go=0; retrain_all rc=137; lstm_MN=OK; lstm_MT=OK; lstm_MB=OK; kiem_vung_rieng dat=7/12; thay_bo=KHONG; hong=MB/meta-learning: không có dòng training_history của lượt này; MB/random-forest: không có dòng training_history của lượt này; MB/xgboost: không có dòng training_history của lượt này; MT/random-forest: không có dòng training_history của lượt"
+    ]
+   ],
+   "canh_bao_moi": [
+    [
+     "RETRAIN_SET_NOT_SWAPPED",
+     "WARNING",
+     "Học lại 2026-12-16: KHÔNG thay bộ model — 5/12 model khong dat kiem: ['MB/meta-learning', 'MB/random-forest', 'MB/xgboost', 'MT/random-forest', 'MT/xgboost']. Model đang phục vụ giữ nguyên (= 20261216_120535__pre_retrain). Vùng riêng giữ để tra: 20261216_12053"
+    ]
+   ],
+   "vung_rieng_sau": [
+    [
+     "20261216_120536",
+     "KHONG_THAY",
+     null
+    ]
+   ],
+   "tam_sau": [],
+   "phuc_hoi": null,
+   "stdout_cuoi": "..\n[V11184] checkpoint truoc retrain: <SB>/data/model_checkpoints/20261216_120535__pre_retrain (28 tep)\n[guard] retrain done. new age = 0.003 days. so_model_khong_lam_moi=12/12. detail: checkpoint=20261216_120535__pre_retrain n_tep=28 sha=04cb64bb7682; vung_rieng=20261216_120536 1195MB 6.5s symlink_go=0; retrain_all rc=137; lstm_MN=OK; lstm_MT=OK; lstm_MB=OK; kiem_vung_rieng dat=7/12; thay_bo=KHONG; hong=MB/meta-learning: không có dòng training_history của lượt này; MB/random-forest: không có dòng training_history của lượt này; MB/xgboost: không có dòng training_history của lượt này; MT/random-forest: không có dòng training_history của lượt này; training_history_ghi=0\n",
+   "stderr_cuoi": "",
+   "giet_xay_ra": [
+    "115049 GIET_GIA xgboost_MT.joblib co_luc_giet=821430 sau=0.0s"
+   ],
+   "kiem": {
+    "giay": 1.42,
+    "trang_thai": "KHOP",
+    "moc": "20261216_120531__post_retrain",
+    "lech": [],
+    "nap_loi": {},
+    "khop_checkpoint": "20261216_120535__pre_retrain",
+    "do_dang": [],
+    "cau_bao": "model ML KHOP · mốc 20261216_120531__post_retrain · tập model hiện tại khớp trọn checkpoint 20261216_120535__pre_retrain"
+   },
+   "xgboost_MT_trong_vung": {
+    "co_byte": 0,
+    "nap": "tệp rỗng"
+   },
+   "ly_do_vung": "5/12 model khong dat kiem: ['MB/meta-learning', 'MB/random-forest', 'MB/xgboost', 'MT/random-forest', 'MT/xgboost']",
+   "training_history_hom_nay": [
+    [
+     "MB",
+     "lstm",
+     "OK",
+     "guard",
+     ""
+    ],
+    [
+     "MB",
+     "meta-learning",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MB",
+     "random-forest",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MB",
+     "xgboost",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MN",
+     "lstm",
+     "OK",
+     "guard",
+     ""
+    ],
+    [
+     "MN",
+     "meta-learning",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MN",
+     "random-forest",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MN",
+     "xgboost",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MT",
+     "lstm",
+     "OK",
+     "guard",
+     ""
+    ],
+    [
+     "MT",
+     "meta-learning",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MT",
+     "random-forest",
+     "OK",
+     "_retrain_all",
+     ""
+    ],
+    [
+     "MT",
+     "xgboost",
+     "OK",
+     "_retrain_all",
+     ""
+    ]
+   ],
+   "PHEP": {
+    "giet_xay_ra": true,
+    "rc_1": true,
+    "phuc_vu_bang_VR1_18": true,
+    "kiem_KHOP": true,
+    "nap_18": true,
+    "khong_post": true,
+    "khong_vr_tmp": true,
+    "canh_bao_khong_thay": true,
+    "nhat_ky_RETRAIN_NOT_SWAPPED": true,
+    "dong_OK_VR1_giu_nguyen": true,
+    "giu_vung_rieng_de_tra": true
+   }
+  },
+  "VR3": {
+   "rc": -9,
+   "giay": 292.8,
+   "rss_lon_nhat_mb": 404,
+   "checkpoint_moi": [
+    "20261216_121015__pre_retrain"
+   ],
+   "training_history_them": 0,
+   "guard_log_moi": [],
+   "canh_bao_moi": [],
+   "vung_rieng_sau": [
+    [
+     "20261216_120536",
+     "KHONG_THAY",
+     null
+    ],
+    [
+     "20261216_121016",
+     "DANG_HOC",
+     null
+    ]
+   ],
+   "tam_sau": [],
+   "phuc_hoi": null,
+   "stdout_cuoi": "",
+   "stderr_cuoi": "",
+   "con_chi_lstm_sau": 0,
+   "giet_xay_ra": [
+    "115459 GIET_GIA_DOI_VR lstm_MB.pt co_luc_giet=3705 sau=22.9s giet_cha=115239"
+   ],
+   "phuc_vu_bang_VR1_truoc_phuc_hoi": 18,
+   "chi_bao_truoc_phuc_hoi": {
+    "hoan_doi_do_dang": [],
+    "vung_bo_do": [
+     "20261216_121016"
+    ],
+    "tam_con_sot": [],
+    "da_xoa": []
+   },
+   "phuc_hoi_lenh": {
+    "rc": 0,
+    "giay": 0.3,
+    "phuc_hoi": {
+     "hoan_doi_do_dang": [],
+     "vung_bo_do": [
+      "20261216_121016"
+     ],
+     "tam_con_sot": [],
+     "da_xoa": [
+      "20261216_120536"
+     ]
+    },
+    "guard_log_moi": [
+     [
+      "RECOVERY",
+      "{\"hoan_doi_do_dang\": [], \"vung_bo_do\": [\"20261216_121016\"], \"tam_con_sot\": [], \"da_xoa\": [\"20261216_120536\"]}"
+     ]
+    ],
+    "vung_rieng_sau": [
+     [
+      "20261216_121016",
+      "BO_DO",
+      null
+     ]
+    ],
+    "tam_sau": [],
+    "checkpoint_moi": []
+   },
+   "kiem_sau_phuc_hoi": {
+    "giay": 1.12,
+    "trang_thai": "KHOP",
+    "moc": "20261216_120531__post_retrain",
+    "lech": [],
+    "nap_loi": {},
+    "khop_checkpoint": "20261216_121015__pre_retrain",
+    "do_dang": [],
+    "cau_bao": "model ML KHOP · mốc 20261216_120531__post_retrain · tập model hiện tại khớp trọn checkpoint 20261216_121015__pre_retrain"
+   },
+   "PHEP": {
+    "giet_xay_ra": true,
+    "bo_hoc_lai_bi_giet": true,
+    "khong_con_tien_trinh_con": true,
+    "phuc_vu_bang_VR1_18": true,
+    "khong_vr_tmp": true,
+    "khong_dong_nhat_ky_bo_hoc_lai": true,
+    "co_vung_bo_do": true,
+    "phuc_hoi_rc_0": true,
+    "phuc_hoi_danh_dau_BO_DO": true,
+    "phuc_hoi_khong_tra_model": true,
+    "con_1_vung_hong": true,
+    "sau_phuc_hoi_bang_VR1_18": true,
+    "kiem_KHOP": true
+   }
+  },
+  "VR4": {
+   "rc_con": 137,
+   "prep": {
+    "pre": "20261216_121510__pre_retrain",
+    "vr": "20261216_121511",
+    "cu": "20261206_020000__pre_retrain",
+    "dung": {
+     "uoc_mb": 1195,
+     "trong_mb": 16126,
+     "dung_giay": 7.8,
+     "co_mb": 1195,
+     "symlink_da_go": []
+    }
+   },
+   "out_cuoi": "PREP={\"pre\": \"20261216_121510__pre_retrain\", \"vr\": \"20261216_121511\", \"cu\": \"20261206_020000__pre_retrain\", \"dung\": {\"uoc_mb\": 1195, \"trong_mb\": 16126, \"dung_giay\": 7.8, \"co_mb\": 1195, \"symlink_da_go\": []}}\nCHET_GIUA_DOI_TEN sau 6 lan doi ten\n",
+   "err_cuoi": "",
+   "tep_lan_sau_khi_chet": 6,
+   "pha_khi_chet": "DOI_TEN",
+   "vr_tmp_khi_chet": 12,
+   "kiem_truoc_phuc_hoi": {
+    "giay": 1.4,
+    "trang_thai": "LECH",
+    "moc": "20261216_120531__post_retrain",
+    "lech": [
+     "meta_learner_MN.pkl",
+     "meta_learner_MT.pkl",
+     "meta_learner_MB.pkl",
+     "lstm_MN.pt",
+     "lstm_MT.pt",
+     "lstm_MB.pt"
+    ],
+    "nap_loi": {},
+    "khop_checkpoint": null,
+    "do_dang": [
+     "20261216_121511:DOI_TEN:18 tệp",
+     "12 tệp .vr_tmp còn sót"
+    ],
+    "cau_bao": "THAY BỘ MODEL SAU HỌC LẠI DỞ DANG ['20261216_121511:DOI_TEN:18 tệp', '12 tệp .vr_tmp còn sót'] — bộ model có thể đang lẫn cũ/mới; trả lại: python _v10646_retrain_guard.py --phuc-hoi (bộ học lại cũng tự trả ở lần chạy 06:30). MODEL ML KHÁC BẢN CHỤP SAU HỌC 6/18 tệp — ['meta_learner_MN.pkl', 'meta_learner_MT.pkl', 'meta_learner_MB.pkl', 'lstm_MN.pt', 'lstm_MT.pt', 'lstm_MB.pt'] · mốc 20261216_120531"
+   },
+   "phuc_hoi_lenh": {
+    "rc": 0,
+    "giay": 1.3,
+    "phuc_hoi": {
+     "hoan_doi_do_dang": [
+      {
+       "vung": "20261216_121511",
+       "pha": "DOI_TEN",
+       "so_tep": 18,
+       "pha_truoc": "DOI_TEN",
+       "da_tra": 6,
+       "go_ra": [],
+       "moc": "20261216_121522__post_phuc_hoi"
+      }
+     ],
+     "vung_bo_do": [],
+     "tam_con_sot": [],
+     "da_xoa": [
+      "20261216_121016"
+     ]
+    },
+    "guard_log_moi": [
+     [
+      "RECOVERY",
+      "{\"hoan_doi_do_dang\": [{\"vung\": \"20261216_121511\", \"pha\": \"DOI_TEN\", \"so_tep\": 18, \"pha_truoc\": \"DOI_TEN\", \"da_tra\": 6, \"go_ra\": [], \"moc\": \"20261216_121522__post_phuc_hoi\"}], \"vung_bo_do\": [], \"tam_con_sot\": [], \"da_xoa\": [\"20261216_121016\"]}"
+     ]
+    ],
+    "vung_rieng_sau": [
+     [
+      "20261216_121511",
+      "DANG_HOC",
+      "DA_TRA_VE"
+     ]
+    ],
+    "tam_sau": [],
+    "checkpoint_moi": [
+     "20261216_121522__post_phuc_hoi"
+    ]
+   },
+   "canh_bao_moi": [
+    [
+     "RETRAIN_SWAP_INTERRUPTED",
+     "CRITICAL",
+     "Thay bộ model sau học lại bị ngắt giữa chừng (vùng 20261216_121511, pha DOI_TEN, 18 tệp) — đã trả về bộ trước học 20261216_121510__pre_retrain, chụp mốc 20261216_121522__post_phuc_hoi."
+    ]
+   ],
+   "pha_sau_phuc_hoi": "DA_TRA_VE",
+   "kiem_sau_phuc_hoi": {
+    "giay": 1.28,
+    "trang_thai": "KHOP",
+    "moc": "20261216_121522__post_phuc_hoi",
+    "lech": [],
+    "nap_loi": {},
+    "khop_checkpoint": "20261216_121522__post_phuc_hoi",
+    "do_dang": [],
+    "cau_bao": "model ML KHOP · mốc 20261216_121522__post_phuc_hoi · tập model hiện tại khớp trọn checkpoint 20261216_121522__post_phuc_hoi"
+   },
+   "PHEP": {
+    "chet_giua_doi_ten": true,
+    "bo_lan_6_tep": true,
+    "nhat_ky_DOI_TEN": true,
+    "D4_bao_do_dang": true,
+    "phuc_hoi_rc_0": true,
+    "sau_phuc_hoi_bang_VR1_18": true,
+    "khong_vr_tmp": true,
+    "nhat_ky_DA_TRA_VE": true,
+    "canh_bao_CRITICAL": true,
+    "moc_post_phuc_hoi": true,
+    "kiem_KHOP": true,
+    "nap_18": true
+   }
+  },
+  "VR5": {
+   "rc_con": 0,
+   "kq": {
+    "kq": {
+     "thay": false,
+     "da_doi": 0,
+     "xung_dot": [
+      "random-forest_MN.joblib"
+     ],
+     "ly_do": "XUNG_DOT: model dang phuc vu da doi trong luc hoc (1 tep: ['random-forest_MN.joblib'])"
+    },
+    "co_nhat_ky": false,
+    "tam": [],
+    "lech_so_voi_pre_truoc_don": [
+     "random-forest_MN.joblib"
+    ]
+   },
+   "err_cuoi": "",
+   "kiem_sau_don": {
+    "giay": 1.06,
+    "trang_thai": "KHOP",
+    "moc": "20261216_121522__post_phuc_hoi",
+    "lech": [],
+    "nap_loi": {},
+    "khop_checkpoint": "20261216_121524__pre_retrain",
+    "do_dang": [],
+    "cau_bao": "model ML KHOP · mốc 20261216_121522__post_phuc_hoi · tập model hiện tại khớp trọn checkpoint 20261216_121524__pre_retrain"
+   },
+   "vung_rieng_sau": [
+    [
+     "20261216_121511",
+     "DANG_HOC",
+     "DA_TRA_VE"
+    ]
+   ],
+   "PHEP": {
+    "khong_thay": true,
+    "ly_do_XUNG_DOT": true,
+    "xung_dot_dung_tep": true,
+    "khong_nhat_ky": true,
+    "khong_vr_tmp": true,
+    "chi_tep_thay_tay_lech": true,
+    "sau_don_bang_VR1_18": true,
+    "kiem_KHOP": true
+   }
+  },
+  "VR6": {
+   "rc_con": 0,
+   "kq": {
+    "kq": {
+     "thay": false,
+     "da_doi": 0,
+     "ly_do": "HUY_TRUOC_KHI_THAY: OSError('TEP_VUNG_RIENG_DOI_SAU_KIEM xgboost_MB.joblib')"
+    },
+    "pha": "HUY_CHEP",
+    "tam": [],
+    "lech_so_voi_pre": []
+   },
+   "err_cuoi": "",
+   "kiem": {
+    "giay": 1.33,
+    "trang_thai": "KHOP",
+    "moc": "20261216_121522__post_phuc_hoi",
+    "lech": [],
+    "nap_loi": {},
+    "khop_checkpoint": "20261216_121534__pre_retrain",
+    "do_dang": [],
+    "cau_bao": "model ML KHOP · mốc 20261216_121522__post_phuc_hoi · tập model hiện tại khớp trọn checkpoint 20261216_121534__pre_retrain"
+   },
+   "PHEP": {
+    "khong_thay": true,
+    "bat_duoc_bam_lech": true,
+    "nhat_ky_HUY_CHEP": true,
+    "khong_vr_tmp": true,
+    "phuc_vu_khong_doi": true,
+    "kiem_KHOP": true
+   }
+  },
+  "VRL": {
+   "rc": 1,
+   "giay": 218.7,
+   "rss_lon_nhat_mb": 404,
+   "checkpoint_moi": [
+    "20261216_121543__pre_retrain"
+   ],
+   "training_history_them": 0,
+   "guard_log_moi": [
+    [
+     "RECOVERY",
+     "{\"hoan_doi_do_dang\": [], \"vung_bo_do\": [\"20261216_121511\"], \"tam_con_sot\": [], \"da_xoa\": []}"
+    ],
+    [
+     "RETRAIN_NOT_SWAPPED",
+     "forced: so_model_khong_lam_moi=12/12; checkpoint=20261216_121543__pre_retrain n_tep=28 sha=e430c9a5c0c6; vung_rieng=20261216_121544 1195MB 5.6s symlink_go=0; retrain_all rc=0; lstm_MN=FAILED; lstm_MT=FAILED; lstm_MB=FAILED; kiem_vung_rieng dat=9/12; thay_bo=KHONG; hong=MB/lstm: training_history FAILED: RuntimeError('train_lstm tra rong (thieu torch hoac thieu tep du lieu) - khong co model moi'); MN/lstm: training_history FAILED: RuntimeError('train_lstm tra rong (thieu torch hoac thieu tep du li"
+    ]
+   ],
+   "canh_bao_moi": [
+    [
+     "RETRAIN_SET_NOT_SWAPPED",
+     "WARNING",
+     "Học lại 2026-12-16: KHÔNG thay bộ model — 3/12 model khong dat kiem: ['MB/lstm', 'MN/lstm', 'MT/lstm']. Model đang phục vụ giữ nguyên (= 20261216_121543__pre_retrain). Vùng riêng giữ để tra: 20261216_121544."
+    ]
+   ],
+   "vung_rieng_sau": [
+    [
+     "20261216_121544",
+     "KHONG_THAY",
+     null
+    ]
+   ],
+   "tam_sau": [],
+   "phuc_hoi": null,
+   "stdout_cuoi": "w age = 0.010 days. so_model_khong_lam_moi=12/12. detail: checkpoint=20261216_121543__pre_retrain n_tep=28 sha=e430c9a5c0c6; vung_rieng=20261216_121544 1195MB 5.6s symlink_go=0; retrain_all rc=0; lstm_MN=FAILED; lstm_MT=FAILED; lstm_MB=FAILED; kiem_vung_rieng dat=9/12; thay_bo=KHONG; hong=MB/lstm: training_history FAILED: RuntimeError('train_lstm tra rong (thieu torch hoac thieu tep du lieu) - khong co model moi'); MN/lstm: training_history FAILED: RuntimeError('train_lstm tra rong (thieu torch hoac thieu tep du lieu) - khong co model moi'); MT/lstm: training_history FAILED: RuntimeError('train_lstm tra rong (thieu torch hoac thieu tep du lieu) - khong co model moi'); training_history_ghi=0\n",
+   "stderr_cuoi": "",
+   "chan_torch": [
+    "115659 CHAN_TORCH torch mien=MN",
+    "115659 CHAN_TORCH torch mien=MN",
+    "115671 CHAN_TORCH torch mien=MT",
+    "115671 CHAN_TORCH torch mien=MT",
+    "115689 CHAN_TORCH torch mien=MB",
+    "115689 CHAN_TORCH torch mien=MB"
+   ],
+   "lstm_trong_vung": [
+    [
+     "MB",
+     "FAILED",
+     "RuntimeError('train_lstm tra rong (thieu torch hoac thieu tep du lieu) - khong co model moi')"
+    ],
+    [
+     "MN",
+     "FAILED",
+     "RuntimeError('train_lstm tra rong (thieu torch hoac thieu tep du lieu) - khong co model moi')"
+    ],
+    [
+     "MT",
+     "FAILED",
+     "RuntimeError('train_lstm tra rong (thieu torch hoac thieu tep du lieu) - khong co model moi')"
+    ]
+   ],
+   "kiem": {
+    "giay": 1.23,
+    "trang_thai": "KHOP",
+    "moc": "20261216_121522__post_phuc_hoi",
+    "lech": [],
+    "nap_loi": {},
+    "khop_checkpoint": "20261216_121543__pre_retrain",
+    "do_dang": [],
+    "cau_bao": "model ML KHOP · mốc 20261216_121522__post_phuc_hoi · tập model hiện tại khớp trọn checkpoint 20261216_121543__pre_retrain"
+   },
+   "PHEP": {
+    "rc_1": true,
+    "co_chan_torch": true,
+    "lstm_3_FAILED_trong_vung": true,
+    "khong_thay": true,
+    "phuc_vu_bang_VR1_18": true,
+    "kiem_KHOP": true,
+    "khong_vr_tmp": true
+   }
+  },
+  "VR7": {
+   "go_ve": {
+    "da_go": 28,
+    "khong_khop": []
+   },
+   "moc": "20261216_121924__post_manual",
+   "kiem": {
+    "giay": 1.12,
+    "trang_thai": "KHOP",
+    "moc": "20261216_121924__post_manual",
+    "lech": [],
+    "nap_loi": {},
+    "khop_checkpoint": "20261216_121924__post_manual",
+    "do_dang": [],
+    "cau_bao": "model ML KHOP · mốc 20261216_121924__post_manual · tập model hiện tại khớp trọn checkpoint 20261216_121924__post_manual"
+   },
+   "PHEP": {
+    "bang_nguyen_trang_18": true,
+    "go_ve_khong_lech_bam": true,
+    "kiem_KHOP": true,
+    "nap_18": true
+   }
+  }
+ },
+ "VR1_PRE": "20261216_115926__pre_retrain",
+ "VR1_POST": "20261216_120531__post_retrain",
+ "checkpoint_cuoi": [
+  "20261206_020000__pre_retrain",
+  "20261213_020000__pre_retrain",
+  "20261216_115926__pre_retrain",
+  "20261216_120531__post_retrain",
+  "20261216_120535__pre_retrain",
+  "20261216_121015__pre_retrain",
+  "20261216_121510__pre_retrain",
+  "20261216_121522__post_phuc_hoi",
+  "20261216_121524__pre_retrain",
+  "20261216_121534__pre_retrain",
+  "20261216_121543__pre_retrain",
+  "20261216_121924__post_manual"
+ ],
+ "vung_rieng_cuoi": [
+  [
+   "20261216_121544",
+   "KHONG_THAY",
+   null
+  ]
+ ],
+ "chan_log": [
+  "111771 NAP_LOP_CHAN argv=['-'] orig=['-B', '-']",
+  "111781 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--force'] orig=['-B', '_v10646_retrain_guard.py', '--force']",
+  "111782 NAP_LOP_CHAN argv=['_retrain_all.py'] orig=['_retrain_all.py']",
+  "112178 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--chi-lstm'] orig=['_v10646_retrain_guard.py', '--chi-lstm', 'MN']",
+  "114605 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--chi-lstm'] orig=['_v10646_retrain_guard.py', '--chi-lstm', 'MT']",
+  "114656 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--chi-lstm'] orig=['_v10646_retrain_guard.py', '--chi-lstm', 'MB']",
+  "115042 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--force'] orig=['-B', '_v10646_retrain_guard.py', '--force']",
+  "115049 NAP_LOP_CHAN argv=['_retrain_all.py'] orig=['_retrain_all.py']",
+  "115049 GIET_GIA xgboost_MT.joblib co_luc_giet=821430 sau=0.0s",
+  "115116 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--chi-lstm'] orig=['_v10646_retrain_guard.py', '--chi-lstm', 'MN']",
+  "115148 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--chi-lstm'] orig=['_v10646_retrain_guard.py', '--chi-lstm', 'MT']",
+  "115188 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--chi-lstm'] orig=['_v10646_retrain_guard.py', '--chi-lstm', 'MB']",
+  "115239 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--force'] orig=['-B', '_v10646_retrain_guard.py', '--force']",
+  "115245 NAP_LOP_CHAN argv=['_retrain_all.py'] orig=['_retrain_all.py']",
+  "115377 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--chi-lstm'] orig=['_v10646_retrain_guard.py', '--chi-lstm', 'MN']",
+  "115420 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--chi-lstm'] orig=['_v10646_retrain_guard.py', '--chi-lstm', 'MT']",
+  "115459 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--chi-lstm'] orig=['_v10646_retrain_guard.py', '--chi-lstm', 'MB']",
+  "115459 THEO_DOI_DOI_VR lstm_MB.pt mien=MB",
+  "115459 GIET_GIA_DOI_VR lstm_MB.pt co_luc_giet=3705 sau=22.9s giet_cha=115239",
+  "115483 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--phuc-hoi'] orig=['-B', '_v10646_retrain_guard.py', '--phuc-hoi']",
+  "115486 NAP_LOP_CHAN argv=['-c'] orig=['-B', '-c', '\\nimport glob, json, os, shutil, sys\\nsys.path.insert(0, os.getcwd())\\nimport _v10646_retrain_guard as G, _v11184_retrain_an_toan as AT, _v20261215_van_tay_model as VT\\nDS = VT.tep_quan_trong()\\npre = AT.chup_checkpoint(\"pre_retrain\")\\nvr, tt = G.dung_vung_rieng(pre)\\nmd_vr = os.path.join(vr, \"data\", \"models\")\\ncu = [d for d in sorted(glob.glob(os.path.join(AT.KHO_CHECKPOINT, \"*\"))) if os.path.isdir(d)][0]\\nfor t in DS:\\n    shutil.copy2(os.path.join(cu, t), os.path.join(md_vr, t))\\nsha = {t: m[\"sha256\"] for t, m in AT.liet_ke_artifact(md_vr).items() if not m[\"la_symlink\"]}\\nprint(\"PREP=\" + json.dumps({\"pre\": os.path.basename(pre), \"vr\": os.path.basename(vr), \"cu\": os.path.basename(cu), \"dung\": tt}), flush=True)\\n\\n_goc = os.replace\\n_n = [0]\\ndef _rep(a, b):\\n    if str(a).endswith(\".vr_tmp\"):\\n        _n[0] += 1\\n        if _n[0] == 7:\\n            print(\"CHET_GIUA_DOI_TEN sau 6 lan doi ten\", flush=True)\\n            os._exit(137)\\n    return _goc(a, b)\\nos.replace = _rep\\nG.hoan_doi(vr, pre, sha)\\nprint(\"KHONG_CHET\", flush=True)\\n']",
+  "115493 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--phuc-hoi'] orig=['-B', '_v10646_retrain_guard.py', '--phuc-hoi']",
+  "115496 NAP_LOP_CHAN argv=['-c'] orig=['-B', '-c', '\\nimport glob, json, os, shutil, sys\\nsys.path.insert(0, os.getcwd())\\nimport _v10646_retrain_guard as G, _v11184_retrain_an_toan as AT, _v20261215_van_tay_model as VT\\nDS = VT.tep_quan_trong()\\npre = AT.chup_checkpoint(\"pre_retrain\")\\nvr, tt = G.dung_vung_rieng(pre)\\nmd_vr = os.path.join(vr, \"data\", \"models\")\\ncu = [d for d in sorted(glob.glob(os.path.join(AT.KHO_CHECKPOINT, \"*\"))) if os.path.isdir(d)][0]\\nfor t in DS:\\n    shutil.copy2(os.path.join(cu, t), os.path.join(md_vr, t))\\nsha = {t: m[\"sha256\"] for t, m in AT.liet_ke_artifact(md_vr).items() if not m[\"la_symlink\"]}\\nprint(\"PREP=\" + json.dumps({\"pre\": os.path.basename(pre), \"vr\": os.path.basename(vr), \"cu\": os.path.basename(cu), \"dung\": tt}), flush=True)\\n\\nshutil.copy2(os.path.join(cu, \"random-forest_MN.joblib\"), os.path.join(AT.MODEL_DIR, \"random-forest_MN.joblib\"))\\nkq = G.hoan_doi(vr, pre, sha)\\nra = {\"kq\": kq, \"co_nhat_ky\": os.path.exists(os.path.join(vr, G.TEN_NHAT_KY)), \"tam\": sorted(glob.glob(os.path.join(AT.MODEL_DIR, \"*.vr_tmp\")))}\\nlech = [t for t in DS if AT.bam(os.path.join(AT.MODEL_DIR, t)) != AT.doc_manifest(pre)[\"tep\"][t][\"sha256\"]]\\nra[\"lech_so_voi_pre_truoc_don\"] = lech\\nAT.go_ve(pre)\\nshutil.rmtree(vr)\\nprint(\"KQ=\" + json.dumps(ra, ensure_ascii=False), flush=True)\\n']",
+  "115499 NAP_LOP_CHAN argv=['-c'] orig=['-B', '-c', '\\nimport glob, json, os, shutil, sys\\nsys.path.insert(0, os.getcwd())\\nimport _v10646_retrain_guard as G, _v11184_retrain_an_toan as AT, _v20261215_van_tay_model as VT\\nDS = VT.tep_quan_trong()\\npre = AT.chup_checkpoint(\"pre_retrain\")\\nvr, tt = G.dung_vung_rieng(pre)\\nmd_vr = os.path.join(vr, \"data\", \"models\")\\ncu = [d for d in sorted(glob.glob(os.path.join(AT.KHO_CHECKPOINT, \"*\"))) if os.path.isdir(d)][0]\\nfor t in DS:\\n    shutil.copy2(os.path.join(cu, t), os.path.join(md_vr, t))\\nsha = {t: m[\"sha256\"] for t, m in AT.liet_ke_artifact(md_vr).items() if not m[\"la_symlink\"]}\\nprint(\"PREP=\" + json.dumps({\"pre\": os.path.basename(pre), \"vr\": os.path.basename(vr), \"cu\": os.path.basename(cu), \"dung\": tt}), flush=True)\\n\\np = os.path.join(md_vr, \"xgboost_MB.joblib\")\\nfd = os.open(p, os.O_WRONLY | os.O_APPEND)\\nos.write(fd, b\"HONG_SAU_KIEM\")\\nos.close(fd)\\nkq = G.hoan_doi(vr, pre, sha)\\nnk = json.load(open(os.path.join(vr, G.TEN_NHAT_KY), encoding=\"utf-8\"))\\nra = {\"kq\": kq, \"pha\": nk.get(\"pha\"), \"tam\": sorted(glob.glob(os.path.join(AT.MODEL_DIR, \"*.vr_tmp\"))),\\n      \"lech_so_voi_pre\": [t for t in DS if AT.bam(os.path.join(AT.MODEL_DIR, t)) != AT.doc_manifest(pre)[\"tep\"][t][\"sha256\"]]}\\nshutil.rmtree(vr)\\nprint(\"KQ=\" + json.dumps(ra, ensure_ascii=False), flush=True)\\n']",
+  "115508 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--force'] orig=['-B', '_v10646_retrain_guard.py', '--force']",
+  "115516 NAP_LOP_CHAN argv=['_retrain_all.py'] orig=['_retrain_all.py']",
+  "115659 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--chi-lstm'] orig=['_v10646_retrain_guard.py', '--chi-lstm', 'MN']",
+  "115659 CHAN_TORCH torch mien=MN",
+  "115659 CHAN_TORCH torch mien=MN",
+  "115671 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--chi-lstm'] orig=['_v10646_retrain_guard.py', '--chi-lstm', 'MT']",
+  "115671 CHAN_TORCH torch mien=MT",
+  "115671 CHAN_TORCH torch mien=MT",
+  "115689 NAP_LOP_CHAN argv=['_v10646_retrain_guard.py', '--chi-lstm'] orig=['_v10646_retrain_guard.py', '--chi-lstm', 'MB']",
+  "115689 CHAN_TORCH torch mien=MB",
+  "115689 CHAN_TORCH torch mien=MB"
+ ],
+ "chan_tong": {
+  "so_dong": 35,
+  "CHAN": 0,
+  "GIET_GIA": 2,
+  "NAP_LOP_CHAN": 26,
+  "CHAN_TORCH": 6,
+  "chan_khac_nhau": []
+ },
+ "rc_scope": 0,
+ "stderr_cuoi": "",
+ "pv_truoc": {
+  "PV_MODEL": "aa56fe90d3a22b64",
+  "PV_CHECKPOINT": "3641050f867d8d88",
+  "PV_SO_CHECKPOINT": "6",
+  "PV_PID": "4045961"
+ },
+ "pv_sau": {
+  "PV_MODEL": "aa56fe90d3a22b64",
+  "PV_CHECKPOINT": "3641050f867d8d88",
+  "PV_SO_CHECKPOINT": "6",
+  "PV_PID": "4045961"
+ },
+ "phuc_vu_khong_doi": true,
+ "guard_kho_khop_phuc_vu": true,
+ "dung_out": "SYMLINK_BACKEND 0 SYMLINK_MODELS 0\nSHA_PHUC_VU_GUARD aaa22a642f70d93b\nDB_CHEP_GIAY 12.3\nDB_DEM training_history 459 459\nDB_DEM ml_retrain_guard_log 225 225\nDB_DEM lottery_results 16087 16087\nDB_DEM predictions 18205 18205\nDE_TEP web/backend/_v10646_retrain_guard.py\nDE_TEP web/backend/_v20261215_van_tay_model.py\nDE_TEP tmp/hook/sitecustomize.py\nMODEL_KHOP_GOC\nSCOPE_OK\nPV_MODEL aa56fe90d3a22b64\nPV_CHECKPOINT 3641050f867d8d88\nPV_SO_CHECKPOINT 6\nPV_PID 4045961\nDIA_TRONG_MB 17575\nRAM_CON_MB 2782\nCO_BAN_CHEP_MB 1474\nSB=<SB>\n"
+}

@@ -1,0 +1,16 @@
+DAT  MN51: - Strength ≥ 8: CHỐT HẠ 1 SỐ — chỉ thêm số 2 nếu có evidence ĐỘC LẬP riêng
+DAT  MN52: - Strength 6-7.9: CHỐT HẠ 1-2 SỐ — số 2 chỉ giữ khi có lý do riêng, KHÔNG bịa thêm
+DAT  MN68: → CHỐT HẠ: 64 (chính), 46 (phụ — evidence độc lập: ảnh đối) — TÍN HIỆU MẠNH
+DAT  MN74: → CHỐT HẠ: 47 (chính) — CHỌN CẨN THẬN (74 bỏ: không có evidence độc lập)
+DAT  MN205: 🏛️ LỊCH SỬ ĐÀI XỔ HÔM NAY (MN, Thứ Hai):
+DAT  MN212:   📋 TP. HCM (3 kỳ gần nhất):
+DAT  MN230: 4. **FOCUS VÀO THỨ**: Thứ Hai — xem lịch sử các đài xổ hôm nay
+DAT  MN240:   • KHÔNG "chắc chắn"/"chốt hạ" — DỰ ĐOÁN chưa verify
+DAT  MN246 bắt đầu bằng: - SỐ PHỤ không được là BIẾN THỂ của số chính — đảo vị trí (34→43) hoặc ±1 một chữ số (34→35/33/44/24).
+DAT  MN213 là kỳ 2026-12-12: 2026-12-12: ĐB 991111 → đuôi 11 · G8 07
+DAT  MN214 là kỳ 2026-12-07: 2026-12-07: ĐB 685104 → đuôi 04 · G8 03
+DAT  MN215 là kỳ 2026-12-05: 2026-12-05: ĐB 067871 → đuôi 71 · G8 14
+G5 MN: 6 dòng «- G5:»
+G5 MT: 9 dòng «- G5:»
+G5 MB: 11 dòng «- G5:»
+KIEM_RA_SOAT_PROMPT=DAT · sai 0
