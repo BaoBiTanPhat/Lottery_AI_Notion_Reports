@@ -6,6 +6,7 @@
 
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
+| H0117 | -HERMES | 2026-12-17 | RÀ SOÁT NHẤT QUÁN: cập nhật canonical từ H0087 → H0116; sửa H0116 7→8 job | Hermes | `HERMES_REPORTS/H0117-HERMES_RA_SOAT_NHAT_QUAN/REPORT_H0117-HERMES.md` | Đã trên main |
 | H0116 | -HERMES | 2026-12-17 | HOÀN NGUYÊN: tắt backup Telegram, trở lại backup local VPS, khôi phục nhắc 25 ngày (10/01/2027) | Hermes | `HERMES_REPORTS/H0116-HERMES_HOAN_NGUYEN_BACKUP/REPORT_H0116-HERMES.md` | Đã trên main |
 | H0115 | -HERMES | 2026-12-17 | BACKUP NGOÀI VPS THỰC TẾ qua Telegram owner (6 tệp, msg 197–202) + tự động CN 04:15 | Hermes | `HERMES_REPORTS/H0115-HERMES_BACKUP_NGOAI_VPS/REPORT_H0115-HERMES.md` | **Đã hoàn nguyên (H0116)** — tin đã xoá, job paused |
 | H0114 | -HERMES | 2026-12-17 | TỔNG HỢP TOÀN BỘ: hiện trạng, đã/đang/chưa làm, backup, kế hoạch & định hướng | Hermes | `HERMES_REPORTS/H0114-HERMES_TONG_HOP_TOAN_BO_20261217/REPORT_H0114-HERMES.md` | Đã trên main |
