@@ -6,6 +6,7 @@
 
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
+| H0120 | -HERMES | 2026-12-17 | TRIỂN KHAI CHẠY SONG SONG NHIỀU LUỒNG LIVE/SHADOW: FINAL MAJ3_BASE + SHADOW GPTOSS_BASE_MAJ + AI_MAJORITY/AI_WEIGHTED/GPTOSS_ONLY/BASELINE; chấm đủ 5 sản phẩm | Hermes | `HERMES_REPORTS/H0120-HERMES_DA_LUONG_LIVE/REPORT_H0120-HERMES.md` | Đã trên main |
 | H0119 | -HERMES | 2026-12-17 | GHI NHẬN ĐỊNH HƯỚNG: Hermes tự chủ gốc–ngọn · webapp là đối chứng · sandbox & đo thực tế | Hermes | `HERMES_REPORTS/H0119-HERMES_GHI_NHAN_DINH_HUONG/REPORT_H0119-HERMES.md` | Đã trên main |
 | H0118 | -HERMES | 2026-12-17 | Sửa số H0114 khớp H0093 · sửa giờ H0117 | Hermes | `HERMES_REPORTS/H0114-...` · `HERMES_REPORTS/H0117-...` | Đã trên main (commit `ed24b4f`) |
 | H0117 | -HERMES | 2026-12-17 | RÀ SOÁT NHẤT QUÁN: cập nhật canonical từ H0087 → H0116; sửa H0116 7→8 job | Hermes | `HERMES_REPORTS/H0117-HERMES_RA_SOAT_NHAT_QUAN/REPORT_H0117-HERMES.md` | Đã trên main |
