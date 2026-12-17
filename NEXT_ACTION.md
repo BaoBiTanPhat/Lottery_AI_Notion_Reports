@@ -2,14 +2,14 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-16 13:16:11 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-17 20:38:43 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-496` | `UI1012` | Bộ ảnh giao diện — ĐÃ CÀI đợt 1 15/12 02:32 + đợt 2 15/12 11:13 (QD-10 | **17/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-493` | `KS1312-2` | Học lại an toàn (F05 F1–F4 | **19/12** | `OWNER_DECISION_NEEDED` |
+| `FU-496` | `UI1012` | Bộ ảnh giao diện — ĐÃ CÀI đợt 1 15/12 02:32 + đợt 2 15/12 11:13 (QD-10 | **24/12** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-501` | `TK0201` | G6 01/01 — ĐÃ CÀI 15/12 01:39 (cổng nguồn rỗng | **02/01** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 
 ## ⚠ QUÁ HẠN — còn treo
@@ -22,7 +22,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11380` — FU539 NHIEU TIEN TRINH (2026-12-16)
+**Báo cáo mới nhất:** `V11381` — QD106 TOTAL ML CHUYEN BO (2026-12-17)
 
 ---
 

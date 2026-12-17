@@ -1,0 +1,486 @@
+FU-539 · 17/12 — ỨNG VIÊN GHÉP trên 70 ca + 15 ca hồi quy (bộ thử thu_bien_the_hep_539.py, BẢN CHÉP máy dev). Ghi chú: «hep_e2» chạy lại trong cùng lượt làm mốc so.
+FU-539 · 17/12 — BIẾN THỂ HẸP vs gốc · K1+K2 · K1-DB · K1+K2+K1-DB, cả ba miền, BẢN CHÉP máy dev (khoá mạng · DB rỗng lược đồ production, WAL · tiến trình thật / giết thật / khoá DB thật · không đụng web/backend, không đụng máy chủ). Ca + phép kiểm + kết luận = NGUYÊN bộ V11380.
+  ngày thử 2026-12-12 (thứ Bảy: MN 4 đài · MT 3 · MB 1)
+  sha mã kho TRƯỚC: scheduler.py 42624287ff805250 · database.py 2279b9a538d4c51f · scraper.py a054707384a43678 · main.py 5e0b7050eb0fbd58
+  sha mã kho SAU:   scheduler.py 42624287ff805250 · database.py 2279b9a538d4c51f · scraper.py a054707384a43678 · main.py 5e0b7050eb0fbd58   (không đổi)
+  sha từng bản mã (trong thư mục tạm): hep_e2: database c0e862ba75d023e3, scheduler_e2 4f464ee60bdab4ed, scheduler.py 4f464ee60bdab4ed, database.py c0e862ba75d023e3 | k1db_sua_e2: database eb6217bd8d751621, scheduler_e2 4f464ee60bdab4ed, scheduler.py 4f464ee60bdab4ed, database.py eb6217bd8d751621, _fu539_sua_ket_qua.py 5d1ed91bdefc73e8 | k1db_tg_sua_e2: database eb6217bd8d751621, scheduler_e2 4f464ee60bdab4ed, scheduler.py 4f464ee60bdab4ed, database.py 8c41f1bacecb5f4d, _fu539_sua_ket_qua.py 5d1ed91bdefc73e8
+  bộ thử dùng lại: thu_nhieu_tien_trinh_539.py sha a05fa7b2068d574f · thu_dong_thoi_539.py sha 90d5175a86d8baab · thu_bo_sung_dai.py sha a795c121a26ed6ef
+  thư mục tạm đã xoá: 6/6
+  bản mã: hep_e2 = MỚI: K1-DB + dòng 1604 + E2 + soát cờ trước dò, KHÔNG khoá bộ nhớ · k1db_sua_e2 = hep_e2 + đường sửa có chủ ý (ghi_de bắt buộc nhật ký · sua_lottery_result · công cụ chấm lại) · k1db_tg_sua_e2 = k1db_sua_e2 + chốt chặn mức DB (3 trigger)
+
+■ C1a_MN · MN có 3/4 (thiếu TP. HCM); lượt bổ sung 17:05 đang cào, nguồn của nó CHẬM; giữa chừng job cào chính cùng miền bắt đầu, nguồn nhanh ⇒ job cào chính ghi TP. HCM TRƯỚC; hai nguồn CÙNG nội dung
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C1b_MN · MN có 3/4; lượt bổ sung 17:05 đang cào; job cào chính bắt đầu giữa chừng (đã đọc DB lúc còn thiếu) nhưng nguồn của nó CHẬM HƠN ⇒ lượt bổ sung ghi TP. HCM + dò + bật cờ dò TRƯỚC, job cào chính ghi TP. HCM SAU; hai nguồn CÙNG nội dung
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ C2a_MN · MN có 3/4 (thiếu TP. HCM); lượt bổ sung 17:05 đang cào, nguồn của nó CHẬM; giữa chừng job cào chính cùng miền bắt đầu, nguồn nhanh ⇒ job cào chính ghi TP. HCM TRƯỚC; hai nguồn KHÁC nhau một ô Giải tư của TP. HCM (cả hai qua validate_prize_card)
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C2b_MN · MN có 3/4; lượt bổ sung 17:05 đang cào; job cào chính bắt đầu giữa chừng (đã đọc DB lúc còn thiếu) nhưng nguồn của nó CHẬM HƠN ⇒ lượt bổ sung ghi TP. HCM + dò + bật cờ dò TRƯỚC, job cào chính ghi TP. HCM SAU; hai nguồn KHÁC nhau một ô Giải tư của TP. HCM (cả h
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ C2c_MN · MN có 3/4; khe «đọc lại DB → ghi» của lượt bổ sung (scheduler.py:2823→2828) — job cào chính ghi TP. HCM + dò ĐÚNG trong khe; lượt bổ sung ghi đè bằng bản của nó rồi dò. Khe tự nhiên vài ms ⇒ nới bằng TRỄ CHÈN ngay sau lần đọc lại; hai nguồn KHÁC nhau một ô Giả
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ C3_MN · MN có 3/4; job cào chính chạy TRƯỚC (nguồn chậm, đang cào) — lượt bổ sung 17:05 bắt đầu giữa chừng ⇒ phải bỏ (chạy thật, không giả cờ)
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C4_MN · MN DB trống; job cào chính 16:30 ghi được 2/4 đài rồi lần ghi thứ 3 ném lỗi (ghi dở); lượt bổ sung 19:40 (cả ba miền, hai miền kia đủ + đã dò) phải điền đủ và dò ĐÚNG MỘT LẦN sau khi đủ
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C5a_MN · MN có 3/4; lượt bổ sung 17:05: cả 3 nguồn ném ConnectionError giữa lúc cào ⇒ không ghi, ghi dấu VAN_THIEU, không dò
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C5b_MN · MN có 3/4; lượt bổ sung 17:05: scrape_region ném OSError RA NGOÀI (mất mạng) ⇒ không ghi, dấu LOI, không dò; lượt 19:40 nguồn lành ⇒ điền + dò đúng một lần (khoá đã nhả)
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C5c_MN · MN có 3/4; lượt bổ sung 17:05: minhngoc trả đủ, xskt + xsdp ném lỗi giữa chừng ⇒ quan sát bộ chọn v3 một nguồn; không ghi dở, chỉ dò khi đủ
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C5d_MN · MN thiếu 2 đài (TP. HCM, Long An); lượt bổ sung 17:05 ghi được 1 đài rồi lần ghi thứ 2 ném lỗi (ghi dở) ⇒ dấu LOI, không dò; lượt 19:40 điền nốt + dò đúng một lần; đài đã ghi không bị ghi lại
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C6_MN · Kết quả về từng phần — DB có Bình Phước; lượt 17:05 nguồn chỉ có 2/4 (Bình Phước KHÁC một ô + Hậu Giang); lượt 19:40 nguồn đủ 4/4 (Bình Phước, Hậu Giang đều KHÁC một ô) ⇒ không dò khi thiếu · dò đúng một lần khi đủ · không ghi đè đài đã có
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C1a_MT · MT có 2/3 (thiếu Đắk Nông); lượt bổ sung 18:05 đang cào, nguồn của nó CHẬM; giữa chừng job cào chính cùng miền bắt đầu, nguồn nhanh ⇒ job cào chính ghi Đắk Nông TRƯỚC; hai nguồn CÙNG nội dung
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C1b_MT · MT có 2/3; lượt bổ sung 18:05 đang cào; job cào chính bắt đầu giữa chừng (đã đọc DB lúc còn thiếu) nhưng nguồn của nó CHẬM HƠN ⇒ lượt bổ sung ghi Đắk Nông + dò + bật cờ dò TRƯỚC, job cào chính ghi Đắk Nông SAU; hai nguồn CÙNG nội dung
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ C2a_MT · MT có 2/3 (thiếu Đắk Nông); lượt bổ sung 18:05 đang cào, nguồn của nó CHẬM; giữa chừng job cào chính cùng miền bắt đầu, nguồn nhanh ⇒ job cào chính ghi Đắk Nông TRƯỚC; hai nguồn KHÁC nhau một ô Giải tư của Đắk Nông (cả hai qua validate_prize_card)
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C2b_MT · MT có 2/3; lượt bổ sung 18:05 đang cào; job cào chính bắt đầu giữa chừng (đã đọc DB lúc còn thiếu) nhưng nguồn của nó CHẬM HƠN ⇒ lượt bổ sung ghi Đắk Nông + dò + bật cờ dò TRƯỚC, job cào chính ghi Đắk Nông SAU; hai nguồn KHÁC nhau một ô Giải tư của Đắk Nông (c
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ C2c_MT · MT có 2/3; khe «đọc lại DB → ghi» của lượt bổ sung (scheduler.py:2823→2828) — job cào chính ghi Đắk Nông + dò ĐÚNG trong khe; lượt bổ sung ghi đè bằng bản của nó rồi dò. Khe tự nhiên vài ms ⇒ nới bằng TRỄ CHÈN ngay sau lần đọc lại; hai nguồn KHÁC nhau một ô Gi
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ C3_MT · MT có 2/3; job cào chính chạy TRƯỚC (nguồn chậm, đang cào) — lượt bổ sung 18:05 bắt đầu giữa chừng ⇒ phải bỏ (chạy thật, không giả cờ)
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C4_MT · MT DB trống; job cào chính 17:30 ghi được 2/3 đài rồi lần ghi thứ 3 ném lỗi (ghi dở); lượt bổ sung 19:40 (cả ba miền, hai miền kia đủ + đã dò) phải điền đủ và dò ĐÚNG MỘT LẦN sau khi đủ
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C5a_MT · MT có 2/3; lượt bổ sung 18:05: cả 3 nguồn ném ConnectionError giữa lúc cào ⇒ không ghi, ghi dấu VAN_THIEU, không dò
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C5b_MT · MT có 2/3; lượt bổ sung 18:05: scrape_region ném OSError RA NGOÀI (mất mạng) ⇒ không ghi, dấu LOI, không dò; lượt 19:40 nguồn lành ⇒ điền + dò đúng một lần (khoá đã nhả)
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C5c_MT · MT có 2/3; lượt bổ sung 18:05: minhngoc trả đủ, xskt + xsdp ném lỗi giữa chừng ⇒ quan sát bộ chọn v3 một nguồn; không ghi dở, chỉ dò khi đủ
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C5d_MT · MT thiếu 2 đài (Đắk Nông, Quảng Ngãi); lượt bổ sung 18:05 ghi được 1 đài rồi lần ghi thứ 2 ném lỗi (ghi dở) ⇒ dấu LOI, không dò; lượt 19:40 điền nốt + dò đúng một lần; đài đã ghi không bị ghi lại
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C6_MT · Kết quả về từng phần — DB có Đà Nẵng; lượt 18:05 nguồn chỉ có 2/3 (Đà Nẵng KHÁC một ô + Quảng Ngãi); lượt 19:40 nguồn đủ 3/3 (Đà Nẵng, Quảng Ngãi đều KHÁC một ô) ⇒ không dò khi thiếu · dò đúng một lần khi đủ · không ghi đè đài đã có
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C1a_MB · MB có 0/1 (thiếu Nam Định); lượt bổ sung 19:05 đang cào, nguồn của nó CHẬM; giữa chừng job cào chính cùng miền bắt đầu, nguồn nhanh ⇒ job cào chính ghi Nam Định TRƯỚC; hai nguồn CÙNG nội dung
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C1b_MB · MB có 0/1; lượt bổ sung 19:05 đang cào; job cào chính bắt đầu giữa chừng (đã đọc DB lúc còn thiếu) nhưng nguồn của nó CHẬM HƠN ⇒ lượt bổ sung ghi Nam Định + dò + bật cờ dò TRƯỚC, job cào chính ghi Nam Định SAU; hai nguồn CÙNG nội dung
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ C2a_MB · MB có 0/1 (thiếu Nam Định); lượt bổ sung 19:05 đang cào, nguồn của nó CHẬM; giữa chừng job cào chính cùng miền bắt đầu, nguồn nhanh ⇒ job cào chính ghi Nam Định TRƯỚC; hai nguồn KHÁC nhau một ô Giải ba của Nam Định (cả hai qua validate_prize_card)
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C2b_MB · MB có 0/1; lượt bổ sung 19:05 đang cào; job cào chính bắt đầu giữa chừng (đã đọc DB lúc còn thiếu) nhưng nguồn của nó CHẬM HƠN ⇒ lượt bổ sung ghi Nam Định + dò + bật cờ dò TRƯỚC, job cào chính ghi Nam Định SAU; hai nguồn KHÁC nhau một ô Giải ba của Nam Định (c
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ C2c_MB · MB có 0/1; khe «đọc lại DB → ghi» của lượt bổ sung (scheduler.py:2823→2828) — job cào chính ghi Nam Định + dò ĐÚNG trong khe; lượt bổ sung ghi đè bằng bản của nó rồi dò. Khe tự nhiên vài ms ⇒ nới bằng TRỄ CHÈN ngay sau lần đọc lại; hai nguồn KHÁC nhau một ô Gi
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ C3_MB · MB có 0/1; job cào chính chạy TRƯỚC (nguồn chậm, đang cào) — lượt bổ sung 19:05 bắt đầu giữa chừng ⇒ phải bỏ (chạy thật, không giả cờ)
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C4_MB · MB DB trống; job cào chính 18:30 ghi được 1/1 đài rồi ghi cờ mb_updated ném lỗi (trước khi dò) (ghi dở); lượt bổ sung 19:40 (cả ba miền, hai miền kia đủ + đã dò) phải điền đủ và dò ĐÚNG MỘT LẦN sau khi đủ
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C5a_MB · MB có 0/1; lượt bổ sung 19:05: cả 3 nguồn ném ConnectionError giữa lúc cào ⇒ không ghi, ghi dấu VAN_THIEU, không dò
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C5b_MB · MB có 0/1; lượt bổ sung 19:05: scrape_region ném OSError RA NGOÀI (mất mạng) ⇒ không ghi, dấu LOI, không dò; lượt 19:40 nguồn lành ⇒ điền + dò đúng một lần (khoá đã nhả)
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C5c_MB · MB có 0/1; lượt bổ sung 19:05: minhngoc trả đủ, xskt + xsdp ném lỗi giữa chừng ⇒ quan sát bộ chọn v3 một nguồn; không ghi dở, chỉ dò khi đủ
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ C6_MB · Kết quả về từng phần — DB trống; lượt 19:05 nguồn chỉ có Nam Định THIẾU một ô Giải bảy; lượt 19:40 nguồn đủ ⇒ không dò khi thiếu · dò đúng một lần khi đủ · không ghi đè đài đã có
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ MP-C2b_MN · NHIỀU TIẾN TRÌNH — như C2b nhưng lượt bổ sung chạy ở TIẾN TRÌNH 2 (worker thứ hai): lượt bổ sung (tiến trình 2) ghi TP. HCM bản XB + dò TRƯỚC; job cào chính (tiến trình 1) đã đọc DB lúc còn thiếu, ghi TP. HCM bản P SAU
+  KẾT hep_e2   : RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+
+■ MP-C2c_MN · NHIỀU TIẾN TRÌNH — như C2c, lượt bổ sung ở TIẾN TRÌNH 2: khe «đọc lại DB → ghi» của lượt bổ sung, job cào chính (tiến trình 1) ghi TP. HCM + dò đúng trong khe (trễ chèn), lượt bổ sung ghi bản của nó sau
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ TAY-a_MN · GHI TAY từ tiến trình khác TRƯỚC khi miền dò — job cào chính đang cào (đã đọc DB thiếu TP. HCM); một tiến trình khác (như _rescrape_mn_now.py) gọi save_lottery_result thật ghi TP. HCM bản khác một ô; job cào chính ghi TP. HCM bản của nó sau
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ TAY-b_MN · GHI TAY từ tiến trình khác SAU khi miền đã dò (THỜI ĐIỂM CHỐT) — lượt bổ sung 17:05 điền TP. HCM + dò; 19:20 một tiến trình khác gọi save_lottery_result thật ghi TP. HCM bản khác một ô
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ KILL-a_MN · DỪNG GIỮA LÚC GHI — MN thiếu ['TP. HCM', 'Long An']; lượt bổ sung 17:05 chạy ở tiến trình 2 và bị os._exit(137) giữa INSERT và COMMIT của lần ghi thứ 2; sau đó soát toàn vẹn DB; lượt 19:40 (tiến trình 1) điền nốt + dò đúng một lần
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ KILL-b_MN · DỪNG GIỮA LÚC GHI — MN thiếu ['TP. HCM', 'Long An']; lượt bổ sung 17:05 chạy ở tiến trình 2 và bị os._exit(137) giữa hai đài (sau COMMIT đài 1, trước INSERT đài 2); sau đó soát toàn vẹn DB; lượt 19:40 (tiến trình 1) điền nốt + dò đúng một lần
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ KILL-A_MN · DỪNG GIỮA LÚC GHI — MN DB trống; job cào chính 16:30 chạy ở tiến trình 2, bị os._exit(137) giữa INSERT và COMMIT của lần ghi thứ 3; lượt 19:40 (tiến trình 1) điền nốt + dò đúng một lần (không còn cờ «job cào chính đang chạy» kẹt)
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ LOCK-B_MN · DB BỊ KHOÁ — MN thiếu ['TP. HCM', 'Long An']; lượt bổ sung 17:05 vừa định ghi lần thứ 2 thì một tiến trình khác giữ BEGIN EXCLUSIVE 8 giây (> 5 giây chờ mặc định); lượt 19:40 điền nốt + dò đúng một lần
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ LOCK-A_MN · DB BỊ KHOÁ — MN DB trống; job cào chính 16:30 vừa định ghi lần thứ 3 thì một tiến trình khác giữ BEGIN EXCLUSIVE 8 giây; lượt 19:40 điền nốt + dò đúng một lần
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ API-u_MN · CHẠY TAY qua POST /api/update/MN SAU khi miền đã dò (đoạn ghi tương đương main.py:6960-6983): nguồn trả TP. HCM dưới BÍ DANH «HCM» bản khác một ô ⇒ so tên thô coi là đài mới
+  KẾT hep_e2   : RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+
+■ API-p_MN · CHẠY TAY qua POST /api/sync/push SAU khi miền đã dò (đoạn ghi tương đương main.py:6917-6928): gói đẩy có TP. HCM dưới BÍ DANH «HCM» bản khác một ô
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ API-u0_MN · CHẠY TAY qua POST /api/update/MN CHỒNG lượt bổ sung: đường API đọc DB lúc còn thiếu TP. HCM; lượt bổ sung điền TP. HCM + dò; đường API ghi theo lần đọc cũ (nguồn trả bản khác một ô)
+  KẾT hep_e2   : RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+
+■ MP-C2b_MT · NHIỀU TIẾN TRÌNH — như C2b nhưng lượt bổ sung chạy ở TIẾN TRÌNH 2 (worker thứ hai): lượt bổ sung (tiến trình 2) ghi Đắk Nông bản XB + dò TRƯỚC; job cào chính (tiến trình 1) đã đọc DB lúc còn thiếu, ghi Đắk Nông bản P SAU
+  KẾT hep_e2   : RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+
+■ MP-C2c_MT · NHIỀU TIẾN TRÌNH — như C2c, lượt bổ sung ở TIẾN TRÌNH 2: khe «đọc lại DB → ghi» của lượt bổ sung, job cào chính (tiến trình 1) ghi Đắk Nông + dò đúng trong khe (trễ chèn), lượt bổ sung ghi bản của nó sau
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ TAY-a_MT · GHI TAY từ tiến trình khác TRƯỚC khi miền dò — job cào chính đang cào (đã đọc DB thiếu Đắk Nông); một tiến trình khác (như _rescrape_mn_now.py) gọi save_lottery_result thật ghi Đắk Nông bản khác một ô; job cào chính ghi Đắk Nông bản của nó sau
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ TAY-b_MT · GHI TAY từ tiến trình khác SAU khi miền đã dò (THỜI ĐIỂM CHỐT) — lượt bổ sung 18:05 điền Đắk Nông + dò; 19:20 một tiến trình khác gọi save_lottery_result thật ghi Đắk Nông bản khác một ô
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ KILL-a_MT · DỪNG GIỮA LÚC GHI — MT thiếu ['Đắk Nông', 'Quảng Ngãi']; lượt bổ sung 18:05 chạy ở tiến trình 2 và bị os._exit(137) giữa INSERT và COMMIT của lần ghi thứ 2; sau đó soát toàn vẹn DB; lượt 19:40 (tiến trình 1) điền nốt + dò đúng một lần
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ KILL-b_MT · DỪNG GIỮA LÚC GHI — MT thiếu ['Đắk Nông', 'Quảng Ngãi']; lượt bổ sung 18:05 chạy ở tiến trình 2 và bị os._exit(137) giữa hai đài (sau COMMIT đài 1, trước INSERT đài 2); sau đó soát toàn vẹn DB; lượt 19:40 (tiến trình 1) điền nốt + dò đúng một lần
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ KILL-A_MT · DỪNG GIỮA LÚC GHI — MT DB trống; job cào chính 17:30 chạy ở tiến trình 2, bị os._exit(137) giữa INSERT và COMMIT của lần ghi thứ 3; lượt 19:40 (tiến trình 1) điền nốt + dò đúng một lần (không còn cờ «job cào chính đang chạy» kẹt)
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ LOCK-B_MT · DB BỊ KHOÁ — MT thiếu ['Đắk Nông', 'Quảng Ngãi']; lượt bổ sung 18:05 vừa định ghi lần thứ 2 thì một tiến trình khác giữ BEGIN EXCLUSIVE 8 giây (> 5 giây chờ mặc định); lượt 19:40 điền nốt + dò đúng một lần
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ LOCK-A_MT · DB BỊ KHOÁ — MT DB trống; job cào chính 17:30 vừa định ghi lần thứ 3 thì một tiến trình khác giữ BEGIN EXCLUSIVE 8 giây; lượt 19:40 điền nốt + dò đúng một lần
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ API-u_MT · CHẠY TAY qua POST /api/update/MT SAU khi miền đã dò (đoạn ghi tương đương main.py:6960-6983): nguồn trả Đắk Nông dưới BÍ DANH «DNO» bản khác một ô ⇒ so tên thô coi là đài mới
+  KẾT hep_e2   : RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+
+■ API-p_MT · CHẠY TAY qua POST /api/sync/push SAU khi miền đã dò (đoạn ghi tương đương main.py:6917-6928): gói đẩy có Đắk Nông dưới BÍ DANH «DNO» bản khác một ô
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ API-u0_MT · CHẠY TAY qua POST /api/update/MT CHỒNG lượt bổ sung: đường API đọc DB lúc còn thiếu Đắk Nông; lượt bổ sung điền Đắk Nông + dò; đường API ghi theo lần đọc cũ (nguồn trả bản khác một ô)
+  KẾT hep_e2   : RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+
+■ MP-C2b_MB · NHIỀU TIẾN TRÌNH — như C2b nhưng lượt bổ sung chạy ở TIẾN TRÌNH 2 (worker thứ hai): lượt bổ sung (tiến trình 2) ghi Nam Định bản XB + dò TRƯỚC; job cào chính (tiến trình 1) đã đọc DB lúc còn thiếu, ghi Nam Định bản P SAU
+  KẾT hep_e2   : RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+
+■ MP-C2c_MB · NHIỀU TIẾN TRÌNH — như C2c, lượt bổ sung ở TIẾN TRÌNH 2: khe «đọc lại DB → ghi» của lượt bổ sung, job cào chính (tiến trình 1) ghi Nam Định + dò đúng trong khe (trễ chèn), lượt bổ sung ghi bản của nó sau
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ TAY-a_MB · GHI TAY từ tiến trình khác TRƯỚC khi miền dò — job cào chính đang cào (đã đọc DB thiếu Nam Định); một tiến trình khác (như _rescrape_mn_now.py) gọi save_lottery_result thật ghi Nam Định bản khác một ô; job cào chính ghi Nam Định bản của nó sau
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ TAY-b_MB · GHI TAY từ tiến trình khác SAU khi miền đã dò (THỜI ĐIỂM CHỐT) — lượt bổ sung 19:05 điền Nam Định + dò; 19:20 một tiến trình khác gọi save_lottery_result thật ghi Nam Định bản khác một ô
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ KILL-a_MB · DỪNG GIỮA LÚC GHI — MB thiếu ['Nam Định']; lượt bổ sung 19:05 chạy ở tiến trình 2 và bị os._exit(137) giữa INSERT và COMMIT của lần ghi thứ 1; sau đó soát toàn vẹn DB; lượt 19:40 (tiến trình 1) điền nốt + dò đúng một lần
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ KILL-A_MB · DỪNG GIỮA LÚC GHI — MB DB trống; job cào chính 18:30 chạy ở tiến trình 2, bị os._exit(137) giữa INSERT và COMMIT của lần ghi thứ 1; lượt 19:40 (tiến trình 1) điền nốt + dò đúng một lần (không còn cờ «job cào chính đang chạy» kẹt)
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ LOCK-B_MB · DB BỊ KHOÁ — MB thiếu ['Nam Định']; lượt bổ sung 19:05 vừa định ghi lần thứ 1 thì một tiến trình khác giữ BEGIN EXCLUSIVE 8 giây (> 5 giây chờ mặc định); lượt 19:40 điền nốt + dò đúng một lần
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ LOCK-A_MB · DB BỊ KHOÁ — MB DB trống; job cào chính 18:30 vừa định ghi lần thứ 1 thì một tiến trình khác giữ BEGIN EXCLUSIVE 8 giây; lượt 19:40 điền nốt + dò đúng một lần
+  KẾT hep_e2   : AN_TOAN
+  KẾT k1db_sua_e2: AN_TOAN
+  KẾT k1db_tg_sua_e2: AN_TOAN
+
+■ API-u_MB · CHẠY TAY qua POST /api/update/MB SAU khi miền đã dò (đoạn ghi tương đương main.py:6960-6983): nguồn trả Nam Định dưới BÍ DANH «NĐ» bản khác một ô ⇒ so tên thô coi là đài mới
+  KẾT hep_e2   : RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: RUI_RO — mức NHẸ: G8 không chấm lại sau khi miền đã dò (cờ _verified đã bật) — thiết kế lượt bổ sung: «đã dò ⇒ không dò lại» · từ chối ghi 1 lần
+
+■ API-p_MB · CHẠY TAY qua POST /api/sync/push SAU khi miền đã dò (đoạn ghi tương đương main.py:6917-6928): gói đẩy có Nam Định dưới BÍ DANH «NĐ» bản khác một ô
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ API-u0_MB · CHẠY TAY qua POST /api/update/MB CHỒNG lượt bổ sung: đường API đọc DB lúc còn thiếu Nam Định; lượt bổ sung điền Nam Định + dò; đường API ghi theo lần đọc cũ (nguồn trả bản khác một ô) — MB: DB trống ⇒ nhánh ghi mọi đài main.py:7077
+  KẾT hep_e2   : AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_sua_e2: AN_TOAN · từ chối ghi 1 lần
+  KẾT k1db_tg_sua_e2: AN_TOAN · từ chối ghi 1 lần
+
+■ HỒI QUY: 15 ca của thu_bo_sung_dai.py (V11364) trên các bản MỚI
+    ✓ hep_e2 N0: 8/8 phép đạt
+    ✓ hep_e2 A2L: 10/10 phép đạt
+    ✓ hep_e2 A2N: 9/9 phép đạt
+    ✓ hep_e2 R1: 7/7 phép đạt
+    ✓ hep_e2 F2L: 8/8 phép đạt
+    ✓ hep_e2 F2X: 7/7 phép đạt
+    ✓ hep_e2 D1F: 8/8 phép đạt
+    ✓ hep_e2 SK: 7/7 phép đạt
+    ✓ hep_e2 E1F: 8/8 phép đạt
+    ✓ hep_e2 KL: 6/6 phép đạt
+    ✓ hep_e2 JC: 6/6 phép đạt
+    ✓ hep_e2 TC: 6/6 phép đạt
+    ✓ hep_e2 SA: 6/6 phép đạt
+    ✓ hep_e2 LO: 5/5 phép đạt
+    ✓ hep_e2 KL2: 5/5 phép đạt
+    ✓ k1db_sua_e2 N0: 8/8 phép đạt
+    ✓ k1db_sua_e2 A2L: 10/10 phép đạt
+    ✓ k1db_sua_e2 A2N: 9/9 phép đạt
+    ✓ k1db_sua_e2 R1: 7/7 phép đạt
+    ✓ k1db_sua_e2 F2L: 8/8 phép đạt
+    ✓ k1db_sua_e2 F2X: 7/7 phép đạt
+    ✓ k1db_sua_e2 D1F: 8/8 phép đạt
+    ✓ k1db_sua_e2 SK: 7/7 phép đạt
+    ✓ k1db_sua_e2 E1F: 8/8 phép đạt
+    ✓ k1db_sua_e2 KL: 6/6 phép đạt
+    ✓ k1db_sua_e2 JC: 6/6 phép đạt
+    ✓ k1db_sua_e2 TC: 6/6 phép đạt
+    ✓ k1db_sua_e2 SA: 6/6 phép đạt
+    ✓ k1db_sua_e2 LO: 5/5 phép đạt
+    ✓ k1db_sua_e2 KL2: 5/5 phép đạt
+    ✓ k1db_tg_sua_e2 N0: 8/8 phép đạt
+    ✓ k1db_tg_sua_e2 A2L: 10/10 phép đạt
+    ✓ k1db_tg_sua_e2 A2N: 9/9 phép đạt
+    ✓ k1db_tg_sua_e2 R1: 7/7 phép đạt
+    ✓ k1db_tg_sua_e2 F2L: 8/8 phép đạt
+    ✓ k1db_tg_sua_e2 F2X: 7/7 phép đạt
+    ✓ k1db_tg_sua_e2 D1F: 8/8 phép đạt
+    ✓ k1db_tg_sua_e2 SK: 7/7 phép đạt
+    ✓ k1db_tg_sua_e2 E1F: 8/8 phép đạt
+    ✓ k1db_tg_sua_e2 KL: 6/6 phép đạt
+    ✓ k1db_tg_sua_e2 JC: 6/6 phép đạt
+    ✓ k1db_tg_sua_e2 TC: 6/6 phép đạt
+    ✓ k1db_tg_sua_e2 SA: 6/6 phép đạt
+    ✓ k1db_tg_sua_e2 LO: 5/5 phép đạt
+    ✓ k1db_tg_sua_e2 KL2: 5/5 phép đạt
+
+BẢNG TÓM TẮT (ca · hep_e2 · k1db_sua_e2 · k1db_tg_sua_e2):
+  C1a_MN      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C1b_MN      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C2a_MN      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C2b_MN      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C2c_MN      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C3_MN       hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C4_MN       hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C5a_MN      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C5b_MN      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C5c_MN      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C5d_MN      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C6_MN       hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C1a_MT      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C1b_MT      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C2a_MT      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C2b_MT      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C2c_MT      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C3_MT       hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C4_MT       hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C5a_MT      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C5b_MT      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C5c_MT      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C5d_MT      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C6_MT       hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C1a_MB      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C1b_MB      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C2a_MB      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C2b_MB      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C2c_MB      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C3_MB       hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C4_MB       hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C5a_MB      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C5b_MB      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C5c_MB      hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  C6_MB       hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  MP-C2b_MN   hep_e2=RUI_RO          k1db_sua_e2=RUI_RO          k1db_tg_sua_e2=RUI_RO         
+  MP-C2c_MN   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  TAY-a_MN    hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  TAY-b_MN    hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  KILL-a_MN   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  KILL-b_MN   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  KILL-A_MN   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  LOCK-B_MN   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  LOCK-A_MN   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  API-u_MN    hep_e2=RUI_RO          k1db_sua_e2=RUI_RO          k1db_tg_sua_e2=RUI_RO         
+  API-p_MN    hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  API-u0_MN   hep_e2=RUI_RO          k1db_sua_e2=RUI_RO          k1db_tg_sua_e2=RUI_RO         
+  MP-C2b_MT   hep_e2=RUI_RO          k1db_sua_e2=RUI_RO          k1db_tg_sua_e2=RUI_RO         
+  MP-C2c_MT   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  TAY-a_MT    hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  TAY-b_MT    hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  KILL-a_MT   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  KILL-b_MT   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  KILL-A_MT   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  LOCK-B_MT   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  LOCK-A_MT   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  API-u_MT    hep_e2=RUI_RO          k1db_sua_e2=RUI_RO          k1db_tg_sua_e2=RUI_RO         
+  API-p_MT    hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  API-u0_MT   hep_e2=RUI_RO          k1db_sua_e2=RUI_RO          k1db_tg_sua_e2=RUI_RO         
+  MP-C2b_MB   hep_e2=RUI_RO          k1db_sua_e2=RUI_RO          k1db_tg_sua_e2=RUI_RO         
+  MP-C2c_MB   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  TAY-a_MB    hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  TAY-b_MB    hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  KILL-a_MB   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  KILL-A_MB   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  LOCK-B_MB   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  LOCK-A_MB   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  API-u_MB    hep_e2=RUI_RO          k1db_sua_e2=RUI_RO          k1db_tg_sua_e2=RUI_RO         
+  API-p_MB    hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  API-u0_MB   hep_e2=AN_TOAN         k1db_sua_e2=AN_TOAN         k1db_tg_sua_e2=AN_TOAN        
+  35 ca cũ (V11371)   hep_e2   : 35 AN_TOAN · 0 RUI_RO (NẶNG 0) · 0 KHONG_DUNG_DUOC / 35
+  35 ca cũ (V11371)   k1db_sua_e2: 35 AN_TOAN · 0 RUI_RO (NẶNG 0) · 0 KHONG_DUNG_DUOC / 35
+  35 ca cũ (V11371)   k1db_tg_sua_e2: 35 AN_TOAN · 0 RUI_RO (NẶNG 0) · 0 KHONG_DUNG_DUOC / 35
+  35 ca mới (V11380)  hep_e2   : 27 AN_TOAN · 8 RUI_RO (NẶNG 0) · 0 KHONG_DUNG_DUOC / 35
+  35 ca mới (V11380)  k1db_sua_e2: 27 AN_TOAN · 8 RUI_RO (NẶNG 0) · 0 KHONG_DUNG_DUOC / 35
+  35 ca mới (V11380)  k1db_tg_sua_e2: 27 AN_TOAN · 8 RUI_RO (NẶNG 0) · 0 KHONG_DUNG_DUOC / 35
+  hồi quy 15 ca thu_bo_sung_dai.py: hep_e2 15/15 · k1db_sua_e2 15/15 · k1db_tg_sua_e2 15/15
+THU_BIEN_THE_HEP_539: xong 255 lượt · kho web/backend KHÔNG ĐỔI · 646 giây

@@ -1,0 +1,997 @@
+# Đọc máy chủ chỉ đọc — 17/12/2026 19:43:22 (giờ máy dev)
+
+PID dịch vụ lottery: 4045961 · chạy từ: Tue 2026-12-15 12:28:44 +07
+
+## Mã đang phục vụ so với kho (băm 16 ký tự, bỏ CR)
+- scheduler.py: máy chủ 42624287ff805250 · kho 42624287ff805250 · KHỚP
+- main.py: máy chủ 5e0b7050eb0fbd58 · kho 5e0b7050eb0fbd58 · KHỚP
+- database.py: máy chủ 2279b9a538d4c51f · kho 2279b9a538d4c51f · KHỚP
+- ml_models.py: máy chủ cf5d46a6c63acf40 · kho cf5d46a6c63acf40 · KHỚP
+- ml_predict.py: máy chủ d982806c3ffb21e3 · kho d982806c3ffb21e3 · KHỚP
+- lstm_predict.py: máy chủ 5851eabf98cd4639 · kho 5851eabf98cd4639 · KHỚP
+- lstm_model.py: máy chủ b41e29d23cf38010 · kho b41e29d23cf38010 · KHỚP
+- meta_learner.py: máy chủ af48f7b446d7b2a4 · kho af48f7b446d7b2a4 · KHỚP
+- meta_predict.py: máy chủ bef7f4df0cf812f0 · kho bef7f4df0cf812f0 · KHỚP
+- ensemble_predict.py: máy chủ aa27fed708bcbfc0 · kho aa27fed708bcbfc0 · KHỚP
+- combo_super.py: máy chủ 6d609660a47ac218 · kho 6d609660a47ac218 · KHỚP
+- _v10646_retrain_guard.py: máy chủ aaa22a642f70d93b · kho aaa22a642f70d93b · KHỚP
+- _retrain_all.py: máy chủ af3fbb69751a3e6c · kho af3fbb69751a3e6c · KHỚP
+- training_lock.py: máy chủ 42b901e3c7b75cd4 · kho 42b901e3c7b75cd4 · KHỚP
+- _v11184_retrain_an_toan.py: máy chủ 1398da7fba124ddb · kho 1398da7fba124ddb · KHỚP
+- _v10952_training_journal.py: máy chủ 021722cb5fe2f58c · kho 021722cb5fe2f58c · KHỚP
+- _v11188_atomic_retrain.py: máy chủ None · kho e3d19a08a909bb2d · LỆCH
+- _v10782_freeze.py: máy chủ 0e96816092d285fe · kho 0e96816092d285fe · KHỚP
+=> MA_KHOP 17/18
+
+## Tệp model đang phục vụ (32 tệp) · băm tổng 1c371116d075317e
+- .last_optimizer_run · 26 byte · sửa 2026-11-29 03:19:50 · 222d89d3edae
+- _v10952_ket_qua_huan_luyen.json · 1,772 byte · sửa 2026-12-13 02:01:49 · 2fb4844d17e1
+- lstm_MB.pt · 920,719 byte · sửa 2026-12-13 02:03:08 · dfc73d7dc595
+- lstm_MB_metrics.json · 269 byte · sửa 2026-12-13 02:03:16 · 7f969b9c255e
+- lstm_MN.pt · 920,719 byte · sửa 2026-12-13 02:02:17 · 6d628972787a
+- lstm_MN_metrics.json · 270 byte · sửa 2026-12-13 02:02:28 · 04ee897e080a
+- lstm_MT.pt · 920,719 byte · sửa 2026-12-13 02:02:46 · a1fe01fe8bff
+- lstm_MT_metrics.json · 270 byte · sửa 2026-12-13 02:02:54 · c0b302b2a859
+- meta_learner_MB.pkl · 1,039,616 byte · sửa 2026-12-13 02:01:44 · 0025f7c22810
+- meta_learner_MB.pkl.bak · 1,039,126 byte · sửa 2026-07-03 06:31:20 · 13329f1310c8
+- meta_learner_MN.pkl · 1,041,373 byte · sửa 2026-12-13 02:00:38 · 4c6af2338311
+- meta_learner_MN.pkl.bak · 1,041,018 byte · sửa 2026-07-03 06:30:29 · 95c623ffeaca
+- meta_learner_MT.pkl · 1,040,276 byte · sửa 2026-12-13 02:01:15 · 37c9a54949ec
+- meta_learner_MT.pkl.bak · 1,039,815 byte · sửa 2026-07-03 06:30:57 · 7c7fdb28151c
+- random-forest_MB.joblib · 14,311,737 byte · sửa 2026-12-13 02:01:49 · 14039f3029e4
+- random-forest_MB_metrics.json · 879 byte · sửa 2026-12-13 02:01:49 · 7034f3f85957
+- random-forest_MB_scaler.joblib · 1,287 byte · sửa 2026-12-13 02:01:49 · 7f0f0dd5a8b6
+- random-forest_MN.joblib · 14,489,337 byte · sửa 2026-12-13 02:00:44 · f53dfc7b9173
+- random-forest_MN_metrics.json · 880 byte · sửa 2026-12-13 02:00:44 · 9b9437b04655
+- random-forest_MN_scaler.joblib · 1,287 byte · sửa 2026-12-13 02:00:44 · 9fc84d17e4f8
+- random-forest_MT.joblib · 15,512,217 byte · sửa 2026-12-13 02:01:20 · 8eb6ecfd4685
+- random-forest_MT_metrics.json · 879 byte · sửa 2026-12-13 02:01:20 · 437b0948a501
+- random-forest_MT_scaler.joblib · 1,287 byte · sửa 2026-12-13 02:01:20 · f877af493304
+- xgboost_MB.joblib · 814,227 byte · sửa 2026-12-13 02:01:45 · 647dafcfa3e3
+- xgboost_MB_metrics.json · 872 byte · sửa 2026-12-13 02:01:45 · b0ad07422030
+- xgboost_MB_scaler.joblib · 1,287 byte · sửa 2026-12-13 02:01:45 · 7f0f0dd5a8b6
+- xgboost_MN.joblib · 807,625 byte · sửa 2026-12-13 02:00:39 · e3823e202548
+- xgboost_MN_metrics.json · 874 byte · sửa 2026-12-13 02:00:39 · 7528846f19ce
+- xgboost_MN_scaler.joblib · 1,287 byte · sửa 2026-12-13 02:00:39 · 9fc84d17e4f8
+- xgboost_MT.joblib · 821,772 byte · sửa 2026-12-13 02:01:16 · 8a7365501879
+- xgboost_MT_metrics.json · 873 byte · sửa 2026-12-13 02:01:16 · 93dcd9d2b038
+- xgboost_MT_scaler.joblib · 1,287 byte · sửa 2026-12-13 02:01:16 · f877af493304
+thư mục cùng họ trong data/: ['model_checkpoints', 'models', 'models_dong_bang_20260806']
+
+## Dòng lịch hệ điều hành chạm thư mục model (chỉ 5 trường giờ + tên tệp)
+- 30 6 * * * · retrain_guard
+
+## Dòng predictions của 7 model không token, 21 ngày (ngày · miền · model · run_source · created_at)
+- 2026-11-26 · MT · smart-ensemble · auto_daily · 2026-11-26T05:00:01
+- 2026-11-26 · MT · smart-ml · auto_daily · 2026-11-26T05:00:02
+- 2026-11-26 · MT · meta-learning · auto_daily · 2026-11-26T05:00:03
+- 2026-11-26 · MT · lstm · auto_daily · 2026-11-26T05:00:03
+- 2026-11-26 · MT · xgboost · auto_daily · 2026-11-26T05:00:03
+- 2026-11-26 · MT · random-forest · auto_daily · 2026-11-26T05:00:04
+- 2026-11-26 · MT · combo-no-token · auto_daily · 2026-11-26T05:00:04
+- 2026-11-26 · MN · smart-ensemble · auto_daily · 2026-11-26T05:00:06
+- 2026-11-26 · MN · smart-ml · auto_daily · 2026-11-26T05:00:07
+- 2026-11-26 · MN · meta-learning · auto_daily · 2026-11-26T05:00:07
+- 2026-11-26 · MN · lstm · auto_daily · 2026-11-26T05:00:07
+- 2026-11-26 · MN · xgboost · auto_daily · 2026-11-26T05:00:08
+- 2026-11-26 · MN · random-forest · auto_daily · 2026-11-26T05:00:08
+- 2026-11-26 · MN · combo-no-token · auto_daily · 2026-11-26T05:00:08
+- 2026-11-26 · MB · smart-ensemble · rerun_post_mt · 2026-11-26T17:30:33
+- 2026-11-26 · MB · smart-ml · rerun_post_mt · 2026-11-26T17:30:35
+- 2026-11-26 · MB · combo-no-token · rerun_post_mt · 2026-11-26T17:30:36
+- 2026-11-26 · MB · meta-learning · rerun_post_mt · 2026-11-26T17:30:36
+- 2026-11-26 · MB · lstm · rerun_post_mt · 2026-11-26T17:30:37
+- 2026-11-26 · MB · xgboost · rerun_post_mt · 2026-11-26T17:30:37
+- 2026-11-26 · MB · random-forest · rerun_post_mt · 2026-11-26T17:30:37
+- 2026-11-27 · MT · smart-ensemble · auto_daily · 2026-11-27T05:00:01
+- 2026-11-27 · MT · smart-ml · auto_daily · 2026-11-27T05:00:02
+- 2026-11-27 · MT · meta-learning · auto_daily · 2026-11-27T05:00:03
+- 2026-11-27 · MT · lstm · auto_daily · 2026-11-27T05:00:03
+- 2026-11-27 · MT · xgboost · auto_daily · 2026-11-27T05:00:03
+- 2026-11-27 · MT · random-forest · auto_daily · 2026-11-27T05:00:04
+- 2026-11-27 · MT · combo-no-token · auto_daily · 2026-11-27T05:00:04
+- 2026-11-27 · MN · smart-ensemble · auto_daily · 2026-11-27T05:00:07
+- 2026-11-27 · MN · smart-ml · auto_daily · 2026-11-27T05:00:08
+- 2026-11-27 · MN · meta-learning · auto_daily · 2026-11-27T05:00:08
+- 2026-11-27 · MN · lstm · auto_daily · 2026-11-27T05:00:08
+- 2026-11-27 · MN · xgboost · auto_daily · 2026-11-27T05:00:08
+- 2026-11-27 · MN · random-forest · auto_daily · 2026-11-27T05:00:09
+- 2026-11-27 · MN · combo-no-token · auto_daily · 2026-11-27T05:00:09
+- 2026-11-27 · MB · smart-ensemble · rerun_post_mt · 2026-11-27T17:31:07
+- 2026-11-27 · MB · smart-ml · rerun_post_mt · 2026-11-27T17:31:08
+- 2026-11-27 · MB · combo-no-token · rerun_post_mt · 2026-11-27T17:31:10
+- 2026-11-27 · MB · meta-learning · rerun_post_mt · 2026-11-27T17:31:10
+- 2026-11-27 · MB · lstm · rerun_post_mt · 2026-11-27T17:31:10
+- 2026-11-27 · MB · xgboost · rerun_post_mt · 2026-11-27T17:31:11
+- 2026-11-27 · MB · random-forest · rerun_post_mt · 2026-11-27T17:31:11
+- 2026-11-28 · MT · smart-ensemble · auto_daily · 2026-11-28T05:00:02
+- 2026-11-28 · MT · smart-ml · auto_daily · 2026-11-28T05:00:03
+- 2026-11-28 · MT · meta-learning · auto_daily · 2026-11-28T05:00:04
+- 2026-11-28 · MT · lstm · auto_daily · 2026-11-28T05:00:05
+- 2026-11-28 · MT · xgboost · auto_daily · 2026-11-28T05:00:05
+- 2026-11-28 · MT · random-forest · auto_daily · 2026-11-28T05:00:06
+- 2026-11-28 · MT · combo-no-token · auto_daily · 2026-11-28T05:00:06
+- 2026-11-28 · MN · smart-ensemble · auto_daily · 2026-11-28T05:00:08
+- 2026-11-28 · MN · smart-ml · auto_daily · 2026-11-28T05:00:09
+- 2026-11-28 · MN · meta-learning · auto_daily · 2026-11-28T05:00:10
+- 2026-11-28 · MN · lstm · auto_daily · 2026-11-28T05:00:10
+- 2026-11-28 · MN · xgboost · auto_daily · 2026-11-28T05:00:10
+- 2026-11-28 · MN · random-forest · auto_daily · 2026-11-28T05:00:11
+- 2026-11-28 · MN · combo-no-token · auto_daily · 2026-11-28T05:00:11
+- 2026-11-28 · MB · smart-ensemble · rerun_post_mt · 2026-11-28T17:32:07
+- 2026-11-28 · MB · smart-ml · rerun_post_mt · 2026-11-28T17:32:08
+- 2026-11-28 · MB · combo-no-token · rerun_post_mt · 2026-11-28T17:32:09
+- 2026-11-28 · MB · meta-learning · rerun_post_mt · 2026-11-28T17:32:10
+- 2026-11-28 · MB · lstm · rerun_post_mt · 2026-11-28T17:32:10
+- 2026-11-28 · MB · xgboost · rerun_post_mt · 2026-11-28T17:32:10
+- 2026-11-28 · MB · random-forest · rerun_post_mt · 2026-11-28T17:32:11
+- 2026-11-29 · MT · smart-ensemble · auto_daily · 2026-11-29T05:00:02
+- 2026-11-29 · MT · smart-ml · auto_daily · 2026-11-29T05:00:03
+- 2026-11-29 · MT · meta-learning · auto_daily · 2026-11-29T05:00:03
+- 2026-11-29 · MT · lstm · auto_daily · 2026-11-29T05:00:04
+- 2026-11-29 · MT · xgboost · auto_daily · 2026-11-29T05:00:04
+- 2026-11-29 · MT · random-forest · auto_daily · 2026-11-29T05:00:04
+- 2026-11-29 · MT · combo-no-token · auto_daily · 2026-11-29T05:00:05
+- 2026-11-29 · MN · smart-ensemble · auto_daily · 2026-11-29T05:00:08
+- 2026-11-29 · MN · smart-ml · auto_daily · 2026-11-29T05:00:09
+- 2026-11-29 · MN · meta-learning · auto_daily · 2026-11-29T05:00:09
+- 2026-11-29 · MN · lstm · auto_daily · 2026-11-29T05:00:09
+- 2026-11-29 · MN · xgboost · auto_daily · 2026-11-29T05:00:10
+- 2026-11-29 · MN · random-forest · auto_daily · 2026-11-29T05:00:10
+- 2026-11-29 · MN · combo-no-token · auto_daily · 2026-11-29T05:00:11
+- 2026-11-29 · MB · smart-ensemble · rerun_post_mt · 2026-11-29T17:30:39
+- 2026-11-29 · MB · smart-ml · rerun_post_mt · 2026-11-29T17:30:40
+- 2026-11-29 · MB · combo-no-token · rerun_post_mt · 2026-11-29T17:30:42
+- 2026-11-29 · MB · meta-learning · rerun_post_mt · 2026-11-29T17:30:42
+- 2026-11-29 · MB · lstm · rerun_post_mt · 2026-11-29T17:30:43
+- 2026-11-29 · MB · xgboost · rerun_post_mt · 2026-11-29T17:30:43
+- 2026-11-29 · MB · random-forest · rerun_post_mt · 2026-11-29T17:30:43
+- 2026-11-30 · MT · smart-ensemble · auto_daily · 2026-11-30T05:00:02
+- 2026-11-30 · MT · smart-ml · auto_daily · 2026-11-30T05:00:03
+- 2026-11-30 · MT · meta-learning · auto_daily · 2026-11-30T05:00:03
+- 2026-11-30 · MT · lstm · auto_daily · 2026-11-30T05:00:04
+- 2026-11-30 · MT · xgboost · auto_daily · 2026-11-30T05:00:04
+- 2026-11-30 · MT · random-forest · auto_daily · 2026-11-30T05:00:05
+- 2026-11-30 · MT · combo-no-token · auto_daily · 2026-11-30T05:00:05
+- 2026-11-30 · MN · smart-ensemble · auto_daily · 2026-11-30T05:00:07
+- 2026-11-30 · MN · smart-ml · auto_daily · 2026-11-30T05:00:08
+- 2026-11-30 · MN · meta-learning · auto_daily · 2026-11-30T05:00:08
+- 2026-11-30 · MN · lstm · auto_daily · 2026-11-30T05:00:09
+- 2026-11-30 · MN · xgboost · auto_daily · 2026-11-30T05:00:09
+- 2026-11-30 · MN · random-forest · auto_daily · 2026-11-30T05:00:09
+- 2026-11-30 · MN · combo-no-token · auto_daily · 2026-11-30T05:00:10
+- 2026-11-30 · MB · smart-ensemble · rerun_post_mt · 2026-11-30T17:30:39
+- 2026-11-30 · MB · smart-ml · rerun_post_mt · 2026-11-30T17:30:40
+- 2026-11-30 · MB · combo-no-token · rerun_post_mt · 2026-11-30T17:30:42
+- 2026-11-30 · MB · meta-learning · rerun_post_mt · 2026-11-30T17:30:42
+- 2026-11-30 · MB · lstm · rerun_post_mt · 2026-11-30T17:30:42
+- 2026-11-30 · MB · xgboost · rerun_post_mt · 2026-11-30T17:30:42
+- 2026-11-30 · MB · random-forest · rerun_post_mt · 2026-11-30T17:30:43
+- 2026-12-01 · MT · smart-ensemble · auto_daily · 2026-12-01T05:00:02
+- 2026-12-01 · MT · smart-ml · auto_daily · 2026-12-01T05:00:03
+- 2026-12-01 · MT · meta-learning · auto_daily · 2026-12-01T05:00:03
+- 2026-12-01 · MT · lstm · auto_daily · 2026-12-01T05:00:03
+- 2026-12-01 · MT · xgboost · auto_daily · 2026-12-01T05:00:04
+- 2026-12-01 · MT · random-forest · auto_daily · 2026-12-01T05:00:04
+- 2026-12-01 · MT · combo-no-token · auto_daily · 2026-12-01T05:00:05
+- 2026-12-01 · MN · smart-ensemble · auto_daily · 2026-12-01T05:00:07
+- 2026-12-01 · MN · smart-ml · auto_daily · 2026-12-01T05:00:08
+- 2026-12-01 · MN · meta-learning · auto_daily · 2026-12-01T05:00:08
+- 2026-12-01 · MN · lstm · auto_daily · 2026-12-01T05:00:08
+- 2026-12-01 · MN · xgboost · auto_daily · 2026-12-01T05:00:08
+- 2026-12-01 · MN · random-forest · auto_daily · 2026-12-01T05:00:09
+- 2026-12-01 · MN · combo-no-token · auto_daily · 2026-12-01T05:00:09
+- 2026-12-01 · MB · smart-ensemble · rerun_post_mt · 2026-12-01T17:30:35
+- 2026-12-01 · MB · smart-ml · rerun_post_mt · 2026-12-01T17:30:36
+- 2026-12-01 · MB · combo-no-token · rerun_post_mt · 2026-12-01T17:30:39
+- 2026-12-01 · MB · meta-learning · rerun_post_mt · 2026-12-01T17:30:39
+- 2026-12-01 · MB · lstm · rerun_post_mt · 2026-12-01T17:30:39
+- 2026-12-01 · MB · xgboost · rerun_post_mt · 2026-12-01T17:30:39
+- 2026-12-01 · MB · random-forest · rerun_post_mt · 2026-12-01T17:30:40
+- 2026-12-02 · MT · smart-ensemble · auto_daily · 2026-12-02T05:00:08
+- 2026-12-02 · MT · smart-ml · auto_daily · 2026-12-02T05:00:09
+- 2026-12-02 · MT · meta-learning · auto_daily · 2026-12-02T05:00:09
+- 2026-12-02 · MT · lstm · auto_daily · 2026-12-02T05:00:09
+- 2026-12-02 · MT · xgboost · auto_daily · 2026-12-02T05:00:09
+- 2026-12-02 · MT · random-forest · auto_daily · 2026-12-02T05:00:10
+- 2026-12-02 · MT · combo-no-token · auto_daily · 2026-12-02T05:00:10
+- 2026-12-02 · MN · smart-ensemble · auto_daily · 2026-12-02T05:00:13
+- 2026-12-02 · MN · smart-ml · auto_daily · 2026-12-02T05:00:14
+- 2026-12-02 · MN · meta-learning · auto_daily · 2026-12-02T05:00:14
+- 2026-12-02 · MN · lstm · auto_daily · 2026-12-02T05:00:15
+- 2026-12-02 · MN · xgboost · auto_daily · 2026-12-02T05:00:15
+- 2026-12-02 · MN · random-forest · auto_daily · 2026-12-02T05:00:15
+- 2026-12-02 · MN · combo-no-token · auto_daily · 2026-12-02T05:00:16
+- 2026-12-02 · MB · smart-ensemble · rerun_post_mt · 2026-12-02T17:31:04
+- 2026-12-02 · MB · smart-ml · rerun_post_mt · 2026-12-02T17:31:05
+- 2026-12-02 · MB · combo-no-token · rerun_post_mt · 2026-12-02T17:31:06
+- 2026-12-02 · MB · meta-learning · rerun_post_mt · 2026-12-02T17:31:06
+- 2026-12-02 · MB · lstm · rerun_post_mt · 2026-12-02T17:31:06
+- 2026-12-02 · MB · xgboost · rerun_post_mt · 2026-12-02T17:31:06
+- 2026-12-02 · MB · random-forest · rerun_post_mt · 2026-12-02T17:31:07
+- 2026-12-03 · MT · smart-ensemble · auto_daily · 2026-12-03T05:00:07
+- 2026-12-03 · MT · smart-ml · auto_daily · 2026-12-03T05:00:08
+- 2026-12-03 · MT · meta-learning · auto_daily · 2026-12-03T05:00:09
+- 2026-12-03 · MT · lstm · auto_daily · 2026-12-03T05:00:09
+- 2026-12-03 · MT · xgboost · auto_daily · 2026-12-03T05:00:09
+- 2026-12-03 · MT · random-forest · auto_daily · 2026-12-03T05:00:10
+- 2026-12-03 · MT · combo-no-token · auto_daily · 2026-12-03T05:00:10
+- 2026-12-03 · MN · smart-ensemble · auto_daily · 2026-12-03T05:00:12
+- 2026-12-03 · MN · smart-ml · auto_daily · 2026-12-03T05:00:13
+- 2026-12-03 · MN · meta-learning · auto_daily · 2026-12-03T05:00:13
+- 2026-12-03 · MN · lstm · auto_daily · 2026-12-03T05:00:14
+- 2026-12-03 · MN · xgboost · auto_daily · 2026-12-03T05:00:14
+- 2026-12-03 · MN · random-forest · auto_daily · 2026-12-03T05:00:14
+- 2026-12-03 · MN · combo-no-token · auto_daily · 2026-12-03T05:00:15
+- 2026-12-03 · MB · smart-ensemble · rerun_post_mt · 2026-12-03T17:30:02
+- 2026-12-03 · MB · smart-ml · rerun_post_mt · 2026-12-03T17:30:04
+- 2026-12-03 · MB · combo-no-token · rerun_post_mt · 2026-12-03T17:30:06
+- 2026-12-03 · MB · meta-learning · rerun_post_mt · 2026-12-03T17:30:06
+- 2026-12-03 · MB · lstm · rerun_post_mt · 2026-12-03T17:30:06
+- 2026-12-03 · MB · xgboost · rerun_post_mt · 2026-12-03T17:30:06
+- 2026-12-03 · MB · random-forest · rerun_post_mt · 2026-12-03T17:30:07
+- 2026-12-04 · MT · smart-ensemble · auto_daily · 2026-12-04T05:00:08
+- 2026-12-04 · MT · smart-ml · auto_daily · 2026-12-04T05:00:09
+- 2026-12-04 · MT · meta-learning · auto_daily · 2026-12-04T05:00:09
+- 2026-12-04 · MT · lstm · auto_daily · 2026-12-04T05:00:09
+- 2026-12-04 · MT · xgboost · auto_daily · 2026-12-04T05:00:10
+- 2026-12-04 · MT · random-forest · auto_daily · 2026-12-04T05:00:10
+- 2026-12-04 · MT · combo-no-token · auto_daily · 2026-12-04T05:00:10
+- 2026-12-04 · MN · smart-ensemble · auto_daily · 2026-12-04T05:00:12
+- 2026-12-04 · MN · smart-ml · auto_daily · 2026-12-04T05:00:13
+- 2026-12-04 · MN · meta-learning · auto_daily · 2026-12-04T05:00:13
+- 2026-12-04 · MN · lstm · auto_daily · 2026-12-04T05:00:14
+- 2026-12-04 · MN · xgboost · auto_daily · 2026-12-04T05:00:14
+- 2026-12-04 · MN · random-forest · auto_daily · 2026-12-04T05:00:15
+- 2026-12-04 · MN · combo-no-token · auto_daily · 2026-12-04T05:00:15
+- 2026-12-04 · MB · smart-ensemble · rerun_post_mt · 2026-12-04T17:30:33
+- 2026-12-04 · MB · smart-ml · rerun_post_mt · 2026-12-04T17:30:34
+- 2026-12-04 · MB · combo-no-token · rerun_post_mt · 2026-12-04T17:30:36
+- 2026-12-04 · MB · meta-learning · rerun_post_mt · 2026-12-04T17:30:37
+- 2026-12-04 · MB · lstm · rerun_post_mt · 2026-12-04T17:30:37
+- 2026-12-04 · MB · xgboost · rerun_post_mt · 2026-12-04T17:30:37
+- 2026-12-04 · MB · random-forest · rerun_post_mt · 2026-12-04T17:30:38
+- 2026-12-05 · MT · smart-ensemble · auto_daily · 2026-12-05T05:00:07
+- 2026-12-05 · MT · smart-ml · auto_daily · 2026-12-05T05:00:08
+- 2026-12-05 · MT · meta-learning · auto_daily · 2026-12-05T05:00:08
+- 2026-12-05 · MT · lstm · auto_daily · 2026-12-05T05:00:08
+- 2026-12-05 · MT · xgboost · auto_daily · 2026-12-05T05:00:08
+- 2026-12-05 · MT · random-forest · auto_daily · 2026-12-05T05:00:09
+- 2026-12-05 · MT · combo-no-token · auto_daily · 2026-12-05T05:00:09
+- 2026-12-05 · MN · smart-ensemble · auto_daily · 2026-12-05T05:00:11
+- 2026-12-05 · MN · smart-ml · auto_daily · 2026-12-05T05:00:12
+- 2026-12-05 · MN · meta-learning · auto_daily · 2026-12-05T05:00:13
+- 2026-12-05 · MN · lstm · auto_daily · 2026-12-05T05:00:13
+- 2026-12-05 · MN · xgboost · auto_daily · 2026-12-05T05:00:13
+- 2026-12-05 · MN · random-forest · auto_daily · 2026-12-05T05:00:14
+- 2026-12-05 · MN · combo-no-token · auto_daily · 2026-12-05T05:00:14
+- 2026-12-05 · MB · smart-ensemble · rerun_post_mt · 2026-12-05T17:31:35
+- 2026-12-05 · MB · smart-ml · rerun_post_mt · 2026-12-05T17:31:35
+- 2026-12-05 · MB · combo-no-token · rerun_post_mt · 2026-12-05T17:31:37
+- 2026-12-05 · MB · meta-learning · rerun_post_mt · 2026-12-05T17:31:37
+- 2026-12-05 · MB · lstm · rerun_post_mt · 2026-12-05T17:31:37
+- 2026-12-05 · MB · xgboost · rerun_post_mt · 2026-12-05T17:31:37
+- 2026-12-05 · MB · random-forest · rerun_post_mt · 2026-12-05T17:31:38
+- 2026-12-06 · MT · smart-ensemble · auto_daily · 2026-12-06T05:00:06
+- 2026-12-06 · MT · smart-ml · auto_daily · 2026-12-06T05:00:07
+- 2026-12-06 · MT · meta-learning · auto_daily · 2026-12-06T05:00:07
+- 2026-12-06 · MT · lstm · auto_daily · 2026-12-06T05:00:08
+- 2026-12-06 · MT · xgboost · auto_daily · 2026-12-06T05:00:08
+- 2026-12-06 · MT · random-forest · auto_daily · 2026-12-06T05:00:08
+- 2026-12-06 · MT · combo-no-token · auto_daily · 2026-12-06T05:00:09
+- 2026-12-06 · MN · smart-ensemble · auto_daily · 2026-12-06T05:00:10
+- 2026-12-06 · MN · smart-ml · auto_daily · 2026-12-06T05:00:11
+- 2026-12-06 · MN · meta-learning · auto_daily · 2026-12-06T05:00:12
+- 2026-12-06 · MN · lstm · auto_daily · 2026-12-06T05:00:12
+- 2026-12-06 · MN · xgboost · auto_daily · 2026-12-06T05:00:12
+- 2026-12-06 · MN · random-forest · auto_daily · 2026-12-06T05:00:13
+- 2026-12-06 · MN · combo-no-token · auto_daily · 2026-12-06T05:00:13
+- 2026-12-06 · MB · smart-ensemble · rerun_post_mt · 2026-12-06T17:30:03
+- 2026-12-06 · MB · smart-ml · rerun_post_mt · 2026-12-06T17:30:04
+- 2026-12-06 · MB · combo-no-token · rerun_post_mt · 2026-12-06T17:30:05
+- 2026-12-06 · MB · meta-learning · rerun_post_mt · 2026-12-06T17:30:06
+- 2026-12-06 · MB · lstm · rerun_post_mt · 2026-12-06T17:30:06
+- 2026-12-06 · MB · xgboost · rerun_post_mt · 2026-12-06T17:30:06
+- 2026-12-06 · MB · random-forest · rerun_post_mt · 2026-12-06T17:30:07
+- 2026-12-07 · MT · smart-ensemble · auto_daily · 2026-12-07T05:00:07
+- 2026-12-07 · MT · smart-ml · auto_daily · 2026-12-07T05:00:08
+- 2026-12-07 · MT · meta-learning · auto_daily · 2026-12-07T05:00:09
+- 2026-12-07 · MT · lstm · auto_daily · 2026-12-07T05:00:09
+- 2026-12-07 · MT · xgboost · auto_daily · 2026-12-07T05:00:09
+- 2026-12-07 · MT · random-forest · auto_daily · 2026-12-07T05:00:10
+- 2026-12-07 · MT · combo-no-token · auto_daily · 2026-12-07T05:00:10
+- 2026-12-07 · MN · smart-ensemble · auto_daily · 2026-12-07T05:00:12
+- 2026-12-07 · MN · smart-ml · auto_daily · 2026-12-07T05:00:13
+- 2026-12-07 · MN · meta-learning · auto_daily · 2026-12-07T05:00:14
+- 2026-12-07 · MN · lstm · auto_daily · 2026-12-07T05:00:14
+- 2026-12-07 · MN · xgboost · auto_daily · 2026-12-07T05:00:14
+- 2026-12-07 · MN · random-forest · auto_daily · 2026-12-07T05:00:15
+- 2026-12-07 · MN · combo-no-token · auto_daily · 2026-12-07T05:00:15
+- 2026-12-07 · MB · smart-ensemble · rerun_post_mt · 2026-12-07T17:30:03
+- 2026-12-07 · MB · smart-ml · rerun_post_mt · 2026-12-07T17:30:04
+- 2026-12-07 · MB · combo-no-token · rerun_post_mt · 2026-12-07T17:30:06
+- 2026-12-07 · MB · meta-learning · rerun_post_mt · 2026-12-07T17:30:06
+- 2026-12-07 · MB · lstm · rerun_post_mt · 2026-12-07T17:30:07
+- 2026-12-07 · MB · xgboost · rerun_post_mt · 2026-12-07T17:30:07
+- 2026-12-07 · MB · random-forest · rerun_post_mt · 2026-12-07T17:30:07
+- 2026-12-08 · MT · smart-ensemble · auto_daily · 2026-12-08T05:00:07
+- 2026-12-08 · MT · smart-ml · auto_daily · 2026-12-08T05:00:08
+- 2026-12-08 · MT · meta-learning · auto_daily · 2026-12-08T05:00:08
+- 2026-12-08 · MT · lstm · auto_daily · 2026-12-08T05:00:08
+- 2026-12-08 · MT · xgboost · auto_daily · 2026-12-08T05:00:09
+- 2026-12-08 · MT · random-forest · auto_daily · 2026-12-08T05:00:09
+- 2026-12-08 · MT · combo-no-token · auto_daily · 2026-12-08T05:00:10
+- 2026-12-08 · MN · smart-ensemble · auto_daily · 2026-12-08T05:00:11
+- 2026-12-08 · MN · smart-ml · auto_daily · 2026-12-08T05:00:13
+- 2026-12-08 · MN · meta-learning · auto_daily · 2026-12-08T05:00:13
+- 2026-12-08 · MN · lstm · auto_daily · 2026-12-08T05:00:13
+- 2026-12-08 · MN · xgboost · auto_daily · 2026-12-08T05:00:14
+- 2026-12-08 · MN · random-forest · auto_daily · 2026-12-08T05:00:14
+- 2026-12-08 · MN · combo-no-token · auto_daily · 2026-12-08T05:00:14
+- 2026-12-08 · MB · smart-ensemble · rerun_post_mt · 2026-12-08T17:30:34
+- 2026-12-08 · MB · smart-ml · rerun_post_mt · 2026-12-08T17:30:35
+- 2026-12-08 · MB · combo-no-token · rerun_post_mt · 2026-12-08T17:30:37
+- 2026-12-08 · MB · meta-learning · rerun_post_mt · 2026-12-08T17:30:37
+- 2026-12-08 · MB · lstm · rerun_post_mt · 2026-12-08T17:30:37
+- 2026-12-08 · MB · xgboost · rerun_post_mt · 2026-12-08T17:30:38
+- 2026-12-08 · MB · random-forest · rerun_post_mt · 2026-12-08T17:30:38
+- 2026-12-09 · MT · smart-ensemble · auto_daily · 2026-12-09T05:00:07
+- 2026-12-09 · MT · smart-ml · auto_daily · 2026-12-09T05:00:09
+- 2026-12-09 · MT · meta-learning · auto_daily · 2026-12-09T05:00:09
+- 2026-12-09 · MT · lstm · auto_daily · 2026-12-09T05:00:09
+- 2026-12-09 · MT · xgboost · auto_daily · 2026-12-09T05:00:10
+- 2026-12-09 · MT · random-forest · auto_daily · 2026-12-09T05:00:10
+- 2026-12-09 · MT · combo-no-token · auto_daily · 2026-12-09T05:00:11
+- 2026-12-09 · MN · smart-ensemble · auto_daily · 2026-12-09T05:00:12
+- 2026-12-09 · MN · smart-ml · auto_daily · 2026-12-09T05:00:13
+- 2026-12-09 · MN · meta-learning · auto_daily · 2026-12-09T05:00:14
+- 2026-12-09 · MN · lstm · auto_daily · 2026-12-09T05:00:14
+- 2026-12-09 · MN · xgboost · auto_daily · 2026-12-09T05:00:14
+- 2026-12-09 · MN · random-forest · auto_daily · 2026-12-09T05:00:15
+- 2026-12-09 · MN · combo-no-token · auto_daily · 2026-12-09T05:00:15
+- 2026-12-09 · MB · smart-ensemble · rerun_post_mt · 2026-12-09T17:30:04
+- 2026-12-09 · MB · smart-ml · rerun_post_mt · 2026-12-09T17:30:05
+- 2026-12-09 · MB · combo-no-token · rerun_post_mt · 2026-12-09T17:30:06
+- 2026-12-09 · MB · meta-learning · rerun_post_mt · 2026-12-09T17:30:07
+- 2026-12-09 · MB · lstm · rerun_post_mt · 2026-12-09T17:30:07
+- 2026-12-09 · MB · xgboost · rerun_post_mt · 2026-12-09T17:30:07
+- 2026-12-09 · MB · random-forest · rerun_post_mt · 2026-12-09T17:30:07
+- 2026-12-10 · MT · smart-ensemble · auto_daily · 2026-12-10T05:00:01
+- 2026-12-10 · MT · smart-ml · auto_daily · 2026-12-10T05:00:02
+- 2026-12-10 · MT · meta-learning · auto_daily · 2026-12-10T05:00:03
+- 2026-12-10 · MT · lstm · auto_daily · 2026-12-10T05:00:04
+- 2026-12-10 · MT · xgboost · auto_daily · 2026-12-10T05:00:04
+- 2026-12-10 · MT · random-forest · auto_daily · 2026-12-10T05:00:04
+- 2026-12-10 · MT · combo-no-token · auto_daily · 2026-12-10T05:00:05
+- 2026-12-10 · MN · smart-ensemble · auto_daily · 2026-12-10T05:00:07
+- 2026-12-10 · MN · smart-ml · auto_daily · 2026-12-10T05:00:08
+- 2026-12-10 · MN · meta-learning · auto_daily · 2026-12-10T05:00:08
+- 2026-12-10 · MN · lstm · auto_daily · 2026-12-10T05:00:09
+- 2026-12-10 · MN · xgboost · auto_daily · 2026-12-10T05:00:09
+- 2026-12-10 · MN · random-forest · auto_daily · 2026-12-10T05:00:10
+- 2026-12-10 · MN · combo-no-token · auto_daily · 2026-12-10T05:00:10
+- 2026-12-10 · MB · smart-ensemble · rerun_post_mt · 2026-12-10T17:30:03
+- 2026-12-10 · MB · smart-ml · rerun_post_mt · 2026-12-10T17:30:04
+- 2026-12-10 · MB · combo-no-token · rerun_post_mt · 2026-12-10T17:30:06
+- 2026-12-10 · MB · meta-learning · rerun_post_mt · 2026-12-10T17:30:07
+- 2026-12-10 · MB · lstm · rerun_post_mt · 2026-12-10T17:30:07
+- 2026-12-10 · MB · xgboost · rerun_post_mt · 2026-12-10T17:30:07
+- 2026-12-10 · MB · random-forest · rerun_post_mt · 2026-12-10T17:30:08
+- 2026-12-11 · MT · smart-ensemble · auto_daily · 2026-12-11T05:00:02
+- 2026-12-11 · MT · smart-ml · auto_daily · 2026-12-11T05:00:03
+- 2026-12-11 · MT · meta-learning · auto_daily · 2026-12-11T05:00:03
+- 2026-12-11 · MT · lstm · auto_daily · 2026-12-11T05:00:04
+- 2026-12-11 · MT · xgboost · auto_daily · 2026-12-11T05:00:04
+- 2026-12-11 · MT · random-forest · auto_daily · 2026-12-11T05:00:05
+- 2026-12-11 · MT · combo-no-token · auto_daily · 2026-12-11T05:00:05
+- 2026-12-11 · MN · smart-ensemble · auto_daily · 2026-12-11T05:00:07
+- 2026-12-11 · MN · smart-ml · auto_daily · 2026-12-11T05:00:08
+- 2026-12-11 · MN · meta-learning · auto_daily · 2026-12-11T05:00:09
+- 2026-12-11 · MN · lstm · auto_daily · 2026-12-11T05:00:10
+- 2026-12-11 · MN · xgboost · auto_daily · 2026-12-11T05:00:10
+- 2026-12-11 · MN · random-forest · auto_daily · 2026-12-11T05:00:11
+- 2026-12-11 · MN · combo-no-token · auto_daily · 2026-12-11T05:00:11
+- 2026-12-11 · MB · smart-ensemble · rerun_post_mt · 2026-12-11T17:31:04
+- 2026-12-11 · MB · smart-ml · rerun_post_mt · 2026-12-11T17:31:05
+- 2026-12-11 · MB · combo-no-token · rerun_post_mt · 2026-12-11T17:31:07
+- 2026-12-11 · MB · meta-learning · rerun_post_mt · 2026-12-11T17:31:07
+- 2026-12-11 · MB · lstm · rerun_post_mt · 2026-12-11T17:31:08
+- 2026-12-11 · MB · xgboost · rerun_post_mt · 2026-12-11T17:31:08
+- 2026-12-11 · MB · random-forest · rerun_post_mt · 2026-12-11T17:31:08
+- 2026-12-12 · MT · smart-ensemble · auto_daily · 2026-12-12T05:00:02
+- 2026-12-12 · MT · smart-ml · auto_daily · 2026-12-12T05:00:03
+- 2026-12-12 · MT · meta-learning · auto_daily · 2026-12-12T05:00:03
+- 2026-12-12 · MT · lstm · auto_daily · 2026-12-12T05:00:03
+- 2026-12-12 · MT · xgboost · auto_daily · 2026-12-12T05:00:03
+- 2026-12-12 · MT · random-forest · auto_daily · 2026-12-12T05:00:04
+- 2026-12-12 · MT · combo-no-token · auto_daily · 2026-12-12T05:00:04
+- 2026-12-12 · MN · smart-ensemble · auto_daily · 2026-12-12T05:00:06
+- 2026-12-12 · MN · smart-ml · auto_daily · 2026-12-12T05:00:08
+- 2026-12-12 · MN · meta-learning · auto_daily · 2026-12-12T05:00:08
+- 2026-12-12 · MN · lstm · auto_daily · 2026-12-12T05:00:09
+- 2026-12-12 · MN · xgboost · auto_daily · 2026-12-12T05:00:09
+- 2026-12-12 · MN · random-forest · auto_daily · 2026-12-12T05:00:10
+- 2026-12-12 · MN · combo-no-token · auto_daily · 2026-12-12T05:00:10
+- 2026-12-12 · MB · smart-ensemble · rerun_post_mt · 2026-12-12T17:32:06
+- 2026-12-12 · MB · smart-ml · rerun_post_mt · 2026-12-12T17:32:07
+- 2026-12-12 · MB · combo-no-token · rerun_post_mt · 2026-12-12T17:32:08
+- 2026-12-12 · MB · meta-learning · rerun_post_mt · 2026-12-12T17:32:09
+- 2026-12-12 · MB · lstm · rerun_post_mt · 2026-12-12T17:32:09
+- 2026-12-12 · MB · xgboost · rerun_post_mt · 2026-12-12T17:32:09
+- 2026-12-12 · MB · random-forest · rerun_post_mt · 2026-12-12T17:32:10
+- 2026-12-13 · MT · smart-ensemble · auto_daily · 2026-12-13T05:00:02
+- 2026-12-13 · MT · smart-ml · auto_daily · 2026-12-13T05:00:03
+- 2026-12-13 · MT · meta-learning · auto_daily · 2026-12-13T05:00:04
+- 2026-12-13 · MT · lstm · auto_daily · 2026-12-13T05:00:04
+- 2026-12-13 · MT · xgboost · auto_daily · 2026-12-13T05:00:04
+- 2026-12-13 · MT · random-forest · auto_daily · 2026-12-13T05:00:05
+- 2026-12-13 · MT · combo-no-token · auto_daily · 2026-12-13T05:00:05
+- 2026-12-13 · MN · smart-ensemble · auto_daily · 2026-12-13T05:00:08
+- 2026-12-13 · MN · smart-ml · auto_daily · 2026-12-13T05:00:09
+- 2026-12-13 · MN · meta-learning · auto_daily · 2026-12-13T05:00:09
+- 2026-12-13 · MN · lstm · auto_daily · 2026-12-13T05:00:10
+- 2026-12-13 · MN · xgboost · auto_daily · 2026-12-13T05:00:10
+- 2026-12-13 · MN · random-forest · auto_daily · 2026-12-13T05:00:11
+- 2026-12-13 · MN · combo-no-token · auto_daily · 2026-12-13T05:00:11
+- 2026-12-13 · MB · smart-ensemble · rerun_post_mt · 2026-12-13T17:30:04
+- 2026-12-13 · MB · smart-ml · rerun_post_mt · 2026-12-13T17:30:05
+- 2026-12-13 · MB · combo-no-token · rerun_post_mt · 2026-12-13T17:30:07
+- 2026-12-13 · MB · meta-learning · rerun_post_mt · 2026-12-13T17:30:07
+- 2026-12-13 · MB · lstm · rerun_post_mt · 2026-12-13T17:30:08
+- 2026-12-13 · MB · xgboost · rerun_post_mt · 2026-12-13T17:30:08
+- 2026-12-13 · MB · random-forest · rerun_post_mt · 2026-12-13T17:30:09
+- 2026-12-14 · MT · smart-ensemble · auto_daily · 2026-12-14T05:00:01
+- 2026-12-14 · MT · smart-ml · auto_daily · 2026-12-14T05:00:03
+- 2026-12-14 · MT · meta-learning · auto_daily · 2026-12-14T05:00:03
+- 2026-12-14 · MT · lstm · auto_daily · 2026-12-14T05:00:03
+- 2026-12-14 · MT · xgboost · auto_daily · 2026-12-14T05:00:04
+- 2026-12-14 · MT · random-forest · auto_daily · 2026-12-14T05:00:05
+- 2026-12-14 · MT · combo-no-token · auto_daily · 2026-12-14T05:00:05
+- 2026-12-14 · MN · smart-ensemble · auto_daily · 2026-12-14T05:00:08
+- 2026-12-14 · MN · smart-ml · auto_daily · 2026-12-14T05:00:09
+- 2026-12-14 · MN · meta-learning · auto_daily · 2026-12-14T05:00:09
+- 2026-12-14 · MN · lstm · auto_daily · 2026-12-14T05:00:10
+- 2026-12-14 · MN · xgboost · auto_daily · 2026-12-14T05:00:10
+- 2026-12-14 · MN · random-forest · auto_daily · 2026-12-14T05:00:11
+- 2026-12-14 · MN · combo-no-token · auto_daily · 2026-12-14T05:00:11
+- 2026-12-14 · MB · smart-ensemble · rerun_post_mt · 2026-12-14T17:30:03
+- 2026-12-14 · MB · smart-ml · rerun_post_mt · 2026-12-14T17:30:04
+- 2026-12-14 · MB · combo-no-token · rerun_post_mt · 2026-12-14T17:30:06
+- 2026-12-14 · MB · meta-learning · rerun_post_mt · 2026-12-14T17:30:06
+- 2026-12-14 · MB · lstm · rerun_post_mt · 2026-12-14T17:30:06
+- 2026-12-14 · MB · xgboost · rerun_post_mt · 2026-12-14T17:30:07
+- 2026-12-14 · MB · random-forest · rerun_post_mt · 2026-12-14T17:30:07
+- 2026-12-15 · MT · smart-ensemble · auto_daily · 2026-12-15T05:00:08
+- 2026-12-15 · MT · smart-ml · auto_daily · 2026-12-15T05:00:09
+- 2026-12-15 · MT · meta-learning · auto_daily · 2026-12-15T05:00:09
+- 2026-12-15 · MT · lstm · auto_daily · 2026-12-15T05:00:10
+- 2026-12-15 · MT · xgboost · auto_daily · 2026-12-15T05:00:10
+- 2026-12-15 · MT · random-forest · auto_daily · 2026-12-15T05:00:11
+- 2026-12-15 · MT · combo-no-token · auto_daily · 2026-12-15T05:00:11
+- 2026-12-15 · MN · smart-ensemble · auto_daily · 2026-12-15T05:00:13
+- 2026-12-15 · MN · smart-ml · auto_daily · 2026-12-15T05:00:14
+- 2026-12-15 · MN · meta-learning · auto_daily · 2026-12-15T05:00:15
+- 2026-12-15 · MN · lstm · auto_daily · 2026-12-15T05:00:15
+- 2026-12-15 · MN · xgboost · auto_daily · 2026-12-15T05:00:15
+- 2026-12-15 · MN · random-forest · auto_daily · 2026-12-15T05:00:16
+- 2026-12-15 · MN · combo-no-token · auto_daily · 2026-12-15T05:00:16
+- 2026-12-15 · MB · smart-ensemble · rerun_post_mt · 2026-12-15T17:30:04
+- 2026-12-15 · MB · smart-ml · rerun_post_mt · 2026-12-15T17:30:05
+- 2026-12-15 · MB · combo-no-token · rerun_post_mt · 2026-12-15T17:30:07
+- 2026-12-15 · MB · meta-learning · rerun_post_mt · 2026-12-15T17:30:07
+- 2026-12-15 · MB · lstm · rerun_post_mt · 2026-12-15T17:30:07
+- 2026-12-15 · MB · xgboost · rerun_post_mt · 2026-12-15T17:30:08
+- 2026-12-15 · MB · random-forest · rerun_post_mt · 2026-12-15T17:30:08
+- 2026-12-16 · MT · smart-ensemble · auto_daily · 2026-12-16T05:00:02
+- 2026-12-16 · MT · smart-ml · auto_daily · 2026-12-16T05:00:03
+- 2026-12-16 · MT · meta-learning · auto_daily · 2026-12-16T05:00:04
+- 2026-12-16 · MT · lstm · auto_daily · 2026-12-16T05:00:05
+- 2026-12-16 · MT · xgboost · auto_daily · 2026-12-16T05:00:05
+- 2026-12-16 · MT · random-forest · auto_daily · 2026-12-16T05:00:06
+- 2026-12-16 · MT · combo-no-token · auto_daily · 2026-12-16T05:00:06
+- 2026-12-16 · MN · smart-ensemble · auto_daily · 2026-12-16T05:00:08
+- 2026-12-16 · MN · smart-ml · auto_daily · 2026-12-16T05:00:10
+- 2026-12-16 · MN · meta-learning · auto_daily · 2026-12-16T05:00:10
+- 2026-12-16 · MN · lstm · auto_daily · 2026-12-16T05:00:10
+- 2026-12-16 · MN · xgboost · auto_daily · 2026-12-16T05:00:11
+- 2026-12-16 · MN · random-forest · auto_daily · 2026-12-16T05:00:12
+- 2026-12-16 · MN · combo-no-token · auto_daily · 2026-12-16T05:00:12
+- 2026-12-16 · MB · smart-ensemble · rerun_post_mt · 2026-12-16T17:30:35
+- 2026-12-16 · MB · smart-ml · rerun_post_mt · 2026-12-16T17:30:36
+- 2026-12-16 · MB · combo-no-token · rerun_post_mt · 2026-12-16T17:30:38
+- 2026-12-16 · MB · meta-learning · rerun_post_mt · 2026-12-16T17:30:38
+- 2026-12-16 · MB · lstm · rerun_post_mt · 2026-12-16T17:30:39
+- 2026-12-16 · MB · xgboost · rerun_post_mt · 2026-12-16T17:30:39
+- 2026-12-16 · MB · random-forest · rerun_post_mt · 2026-12-16T17:30:40
+- 2026-12-17 · MT · smart-ensemble · auto_daily · 2026-12-17T05:00:02
+- 2026-12-17 · MT · smart-ml · auto_daily · 2026-12-17T05:00:03
+- 2026-12-17 · MT · meta-learning · auto_daily · 2026-12-17T05:00:03
+- 2026-12-17 · MT · lstm · auto_daily · 2026-12-17T05:00:04
+- 2026-12-17 · MT · xgboost · auto_daily · 2026-12-17T05:00:04
+- 2026-12-17 · MT · random-forest · auto_daily · 2026-12-17T05:00:05
+- 2026-12-17 · MT · combo-no-token · auto_daily · 2026-12-17T05:00:05
+- 2026-12-17 · MN · smart-ensemble · auto_daily · 2026-12-17T05:00:08
+- 2026-12-17 · MN · smart-ml · auto_daily · 2026-12-17T05:00:09
+- 2026-12-17 · MN · meta-learning · auto_daily · 2026-12-17T05:00:09
+- 2026-12-17 · MN · lstm · auto_daily · 2026-12-17T05:00:11
+- 2026-12-17 · MN · xgboost · auto_daily · 2026-12-17T05:00:11
+- 2026-12-17 · MN · random-forest · auto_daily · 2026-12-17T05:00:12
+- 2026-12-17 · MN · combo-no-token · auto_daily · 2026-12-17T05:00:12
+- 2026-12-17 · MB · smart-ensemble · rerun_post_mt · 2026-12-17T17:30:03
+- 2026-12-17 · MB · smart-ml · rerun_post_mt · 2026-12-17T17:30:04
+- 2026-12-17 · MB · combo-no-token · rerun_post_mt · 2026-12-17T17:30:05
+- 2026-12-17 · MB · meta-learning · rerun_post_mt · 2026-12-17T17:30:06
+- 2026-12-17 · MB · lstm · rerun_post_mt · 2026-12-17T17:30:06
+- 2026-12-17 · MB · xgboost · rerun_post_mt · 2026-12-17T17:30:06
+- 2026-12-17 · MB · random-forest · rerun_post_mt · 2026-12-17T17:30:07
+
+## scheduler_logs liên quan (giờ VN = log_time + 7)
+- 2026-11-26 10:47:09 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-11-26 10:47:09 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-11-26 10:47:39 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-26 10:47:39 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-11-26 10:49:09 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-26 16:36:37 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-26 16:37:19 · [AI_PREFLIGHT] ✅ MT checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-11-26 16:39:16 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-26 17:30:01 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-26 17:30:38 · [AI_PREFLIGHT] ✅ MB checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-11-26 17:34:57 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-26 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-11-26): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-11-26 17:55:00 · 🔒 [T10_CHOT] MB 2026-11-26: bundle chốt BT=48 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-11-26 17:55:00 · 🚑 [MB_WATCHDOG] 2026-11-26: MB prediction incomplete (ai_chain=5, rerun=7, bundle=1, holiday_advisory=0). Running AI chain now. Upstream: MN:3/3,D2=OK | MT:3/3,D2=OK
+- 2026-11-26 17:55:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-11-26): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-11-26 18:00:00 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-26 18:33:35 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-26 19:00:00 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-27 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-11-27) ===
+- 2026-11-27 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-27 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-11-27 05:16:50 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-27 06:45:00 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-27 14:48:41 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-27 16:40:41 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-27 16:41:22 · [AI_PREFLIGHT] ✅ MT checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-11-27 16:43:40 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-27 17:30:32 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-27 17:31:12 · [AI_PREFLIGHT] ✅ MB checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-11-27 17:36:40 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-27 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-11-27): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-11-27 17:55:00 · 🔒 [T10_CHOT] MB 2026-11-27: bundle chốt BT=28 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-11-27 17:55:00 · 🚑 [MB_WATCHDOG] 2026-11-27: MB prediction incomplete (ai_chain=5, rerun=7, bundle=1, holiday_advisory=0). Running AI chain now. Upstream: MN:3/3,D2=OK | MT:2/2,D2=OK
+- 2026-11-27 17:55:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-11-27): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-11-27 18:00:00 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-27 18:33:36 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-27 19:00:00 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-28 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-11-28) ===
+- 2026-11-28 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-28 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-11-28 05:16:51 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-28 06:35:48 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-11-28 06:35:48 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-11-28 06:36:18 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-28 06:36:18 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-11-28 16:39:42 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-28 16:40:46 · [AI_PREFLIGHT] ✅ MT checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-11-28 16:43:56 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-28 17:31:33 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-28 17:32:11 · [AI_PREFLIGHT] ✅ MB checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-11-28 17:34:52 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-28 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-11-28): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-11-28 17:55:00 · ✅ [MB_WATCHDOG] 2026-11-28: prediction already complete (ai_chain=5, bundle=1)
+- 2026-11-28 17:55:00 · 🔒 [T10_CHOT] MB 2026-11-28: bundle chốt BT=43 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-11-28 18:31:03 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-29 02:00:00 · 🧠 === Bắt đầu Auto Retrain (V10800: subprocess retrain_guard --force) ===
+- 2026-11-29 02:03:31 · ✅ Retrain subprocess rc=0: Test days: 100, Precision@10: 0.2650, Lift: 1.11x, AUC: 0.5072 | [LSTM] ✅ Model saved to <an>/data/models/lstm_MB.pt | [guard] retrain done. new age = 0.000 days. so_model_loi=0/12. deta
+- 2026-11-29 02:03:31 · 🏁 Auto Retrain hoàn tất!
+- 2026-11-29 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-11-29) ===
+- 2026-11-29 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-29 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-11-29 05:16:45 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-29 16:39:48 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-29 16:40:38 · [AI_PREFLIGHT] ✅ MT checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-11-29 16:42:29 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-29 17:30:02 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-29 17:30:44 · [AI_PREFLIGHT] ✅ MB checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-11-29 17:35:52 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-29 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-11-29): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-11-29 17:55:00 · ✅ [MB_WATCHDOG] 2026-11-29: prediction already complete (ai_chain=5, bundle=1)
+- 2026-11-29 17:55:00 · 🔒 [T10_CHOT] MB 2026-11-29: bundle chốt BT=48 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-11-29 18:31:33 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-30 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-11-30) ===
+- 2026-11-30 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-30 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-11-30 05:17:01 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-30 16:39:45 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-30 16:40:36 · [AI_PREFLIGHT] ✅ MT checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-11-30 16:42:52 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-30 17:30:01 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-11-30 17:30:44 · [AI_PREFLIGHT] ✅ MB checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-11-30 17:34:04 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-11-30 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-11-30): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-11-30 17:55:00 · ✅ [MB_WATCHDOG] 2026-11-30: prediction already complete (ai_chain=5, bundle=1)
+- 2026-11-30 17:55:00 · 🔒 [T10_CHOT] MB 2026-11-30: bundle chốt BT=93 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-11-30 18:31:33 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-01 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-01) ===
+- 2026-12-01 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-01 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-01 05:17:18 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-12-01 16:37:43 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-01 16:38:25 · [AI_PREFLIGHT] ✅ MT checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-01 16:42:08 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-12-01 17:30:01 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-01 17:30:41 · [AI_PREFLIGHT] ✅ MB checked=5 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-01 17:34:03 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-12-01 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-01): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-01 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-01: prediction already complete (ai_chain=5, bundle=1)
+- 2026-12-01 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-01: bundle chốt BT=93 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-01 18:33:35 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-01 19:30:18 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-01 19:30:18 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-01 19:30:48 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-01 19:30:48 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-02 00:00:45 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 00:01:52 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-02) ===
+- 2026-12-02 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 05:15:02 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-02 05:16:22 · [SHADOW_PREFLIGHT] ✅ checked=11 warnings=['gemini-3.5-flash:db_env_drift:google:selected_db', 'gemini-3.6-flash:db_env_drift:google:selected_db']
+- 2026-12-02 07:22:38 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-02 07:22:38 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-02 07:23:08 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 07:23:08 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-02 09:31:10 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-02 09:31:11 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-02 09:31:41 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 09:31:41 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-02 10:47:03 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-02 10:47:03 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-02 10:47:33 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 10:47:33 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-02 10:50:07 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 11:07:19 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-02 11:07:19 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-02 11:07:49 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 11:07:49 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-02 11:10:21 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 11:15:48 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-02 11:15:49 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-02 11:16:19 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 11:16:19 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-02 11:18:51 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 12:01:24 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-02 12:01:24 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-02 12:01:55 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 12:01:55 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-02 12:04:27 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 12:16:19 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-02 12:16:19 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-02 12:16:49 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 12:16:49 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-02 12:19:22 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 16:34:46 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-02 17:31:07 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-02 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-02): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-02 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-02: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-02 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-02: bundle chốt BT=39 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-02 19:07:46 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 19:30:43 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-02 19:30:43 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-02 19:31:13 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 19:31:14 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-02 19:33:47 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 21:40:59 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-02 21:40:59 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-02 21:41:29 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-02 21:41:29 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-03 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-03) ===
+- 2026-12-03 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-03 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-03 06:31:27 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-03 06:31:28 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-03 06:31:58 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-03 06:31:58 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-03 06:35:32 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-03 06:35:32 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-03 06:36:02 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-03 06:36:02 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-03 16:35:48 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-03 17:30:08 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-03 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-03): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-03 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-03: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-03 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-03: bundle chốt BT=34 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-03 18:46:44 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-03 18:46:44 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-03 18:47:15 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-03 18:47:15 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-03 19:18:09 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-03 19:18:09 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-03 19:18:39 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-03 19:18:39 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-04 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-04) ===
+- 2026-12-04 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-04 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-04 16:38:46 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-04 17:30:38 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-04 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-04): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-04 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-04: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-04 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-04: bundle chốt BT=57 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-04 18:51:41 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-04 18:51:41 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-04 18:52:12 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-04 18:52:12 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-04 21:44:32 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-04 21:44:32 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-04 21:45:02 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-04 21:45:02 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-05 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-05) ===
+- 2026-12-05 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-05 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-05 16:39:48 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-05 17:31:39 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-05 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-05): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-05 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-05: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-05 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-05: bundle chốt BT=34 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-05 21:42:02 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-05 21:42:02 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-05 21:42:32 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-05 21:42:33 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-06 00:13:41 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-06 02:00:00 · 🧠 === Bắt đầu Auto Retrain (V10800: subprocess retrain_guard --force) ===
+- 2026-12-06 02:03:12 · ✅ Retrain subprocess rc=0: Test days: 100, Precision@10: 0.2200, Lift: 0.92x, AUC: 0.5016 | [LSTM] ✅ Model saved to <an>/data/models/lstm_MB.pt | [guard] retrain done. new age = 0.000 days. so_model_loi=0/12. deta
+- 2026-12-06 02:03:12 · 🏁 Auto Retrain hoàn tất!
+- 2026-12-06 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-06) ===
+- 2026-12-06 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-06 05:15:01 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-06 16:38:45 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-06 17:30:07 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-06 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-06): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-06 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-06: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-06 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-06: bundle chốt BT=33 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-07 00:07:40 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-07 00:07:40 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-07 00:08:10 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-07 00:08:10 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-07 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-07) ===
+- 2026-12-07 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-07 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-07 11:29:18 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-07 11:29:18 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-07 11:29:48 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-07 11:29:48 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-07 16:40:56 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-07 17:30:08 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-07 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-07): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-07 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-07: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-07 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-07: bundle chốt BT=68 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-07 19:07:30 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-07 19:07:30 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-07 19:08:01 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-07 19:08:01 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-07 21:18:55 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-07 21:18:56 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-07 21:19:26 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-07 21:19:26 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-07 21:50:29 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-07 21:50:29 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-07 21:51:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-07 21:51:00 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-08 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-08) ===
+- 2026-12-08 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-08 05:15:01 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-08 16:36:48 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-08 17:30:39 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-08 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-08): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-08 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-08: bundle chốt BT=55 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-08 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-08: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-08 18:52:21 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-08 18:52:21 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-08 18:52:52 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-08 18:52:52 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-09 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-09) ===
+- 2026-12-09 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-09 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-09 16:33:43 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-09 17:30:08 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-09 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-09): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-09 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-09: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-09 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-09: bundle chốt BT=05 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-10 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-10) ===
+- 2026-12-10 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-10 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-10 16:37:53 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-10 17:30:09 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-10 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-10): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-10 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-10: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-10 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-10: bundle chốt BT=78 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-11 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-11) ===
+- 2026-12-11 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-11 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-11 16:41:02 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-11 17:31:09 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-11 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-11): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-11 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-11: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-11 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-11: bundle chốt BT=66 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-12 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-12) ===
+- 2026-12-12 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-12 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-12 16:41:56 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-12 17:32:10 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-12 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-12): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-12 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-12: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-12 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-12: bundle chốt BT=71 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-13 02:00:00 · 🧠 === Bắt đầu Auto Retrain (V10800: subprocess retrain_guard --force) ===
+- 2026-12-13 02:03:17 · ✅ Retrain subprocess rc=0: Test days: 100, Precision@10: 0.2250, Lift: 0.95x, AUC: 0.5052 | [LSTM] ✅ Model saved to <an>/data/models/lstm_MB.pt | [guard] retrain done. new age = 0.000 days. so_model_loi=0/12. deta
+- 2026-12-13 02:03:17 · 🏁 Auto Retrain hoàn tất!
+- 2026-12-13 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-13) ===
+- 2026-12-13 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-13 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-13 16:39:59 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-13 17:30:09 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-13 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-13): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-13 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-13: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-13 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-13: bundle chốt BT=98 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-14 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-14) ===
+- 2026-12-14 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-14 05:15:01 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-14 16:41:50 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-14 17:30:08 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-14 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-14): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-14 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-14: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-14 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-14: bundle chốt BT=79 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-14 20:31:43 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-14 20:31:43 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-14 20:32:13 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-14 20:32:13 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-15 02:32:19 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-15 02:32:19 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-15 02:32:49 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-15 02:32:49 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-15 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-15) ===
+- 2026-12-15 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-15 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-15 11:13:49 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-15 11:13:49 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-15 11:14:19 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-15 11:14:19 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-15 12:28:53 · 🤖 AI Auto-Predict: MT=16:42, MB=17:42, MN=05:15; MB watchdog=17:55
+- 2026-12-15 12:28:53 · 🧠 Auto Retrain: sun lúc 02:00
+- 2026-12-15 12:29:23 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-15 12:29:23 · ✅ [STARTUP_PREFLIGHT] All 27 model artifacts verified
+- 2026-12-15 13:48:17 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-15 16:38:01 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-15 17:30:09 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-15 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-15): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-15 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-15: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-15 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-15: bundle chốt BT=80 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-16 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-16) ===
+- 2026-12-16 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-16 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-16 16:35:47 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-16 17:30:40 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-16 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-16): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-16 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-16: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-16 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-16: bundle chốt BT=21 (v2) — mốc FINAL 17:58 sẽ khoá
+- 2026-12-16 21:47:43 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-17 05:00:00 · 🤖 === Bắt đầu Auto Free-Model Predict (2026-12-17) ===
+- 2026-12-17 05:00:00 · [PREFLIGHT] ✅ All 27 model artifacts verified in <an>/data/models
+- 2026-12-17 05:15:00 · [AI_PREFLIGHT] ✅ MN checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-17 16:37:45 · [AI_PREFLIGHT] ✅ MT checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-17 17:30:08 · [AI_PREFLIGHT] ✅ MB checked=4 warnings=['gemini-2.5-flash:db_env_drift:google:selected_db', 'combo-super:hybrid_aggregator:skip_direct_key_check']
+- 2026-12-17 17:42:00 · 🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-17): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun.
+- 2026-12-17 17:55:00 · ✅ [MB_WATCHDOG] 2026-12-17: prediction already complete (ai_chain=4, bundle=1)
+- 2026-12-17 17:55:00 · 🔒 [T10_CHOT] MB 2026-12-17: bundle chốt BT=61 (v2) — mốc FINAL 17:58 sẽ khoá
+
+## draw_availability_daily MB (ngày · ai_chain_rows · rerun_rows · bundle · prediction_completed · notes)
+- ['2026-11-26', 5, 7, 1, 0, 'closeout_materialize']
+- ['2026-11-27', 5, 7, 1, 0, 'closeout_materialize']
+- ['2026-11-28', 5, 7, 1, 1, 'closeout_materialize']
+- ['2026-11-29', 5, 7, 1, 1, 'closeout_materialize']
+- ['2026-11-30', 5, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-01', 5, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-02', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-03', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-04', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-05', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-06', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-07', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-08', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-09', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-10', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-11', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-12', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-13', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-14', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-15', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-16', 4, 7, 1, 1, 'closeout_materialize']
+- ['2026-12-17', 4, 7, 1, 1, 'closeout_materialize']
+
+## predictions MB theo run_source (ngày · nguồn · số dòng · số model)
+- ['2026-11-26', 'ai_chain', 5, 5]
+- ['2026-11-26', 'rerun_post_mt', 7, 7]
+- ['2026-11-27', 'ai_chain', 5, 5]
+- ['2026-11-27', 'rerun_post_mt', 7, 7]
+- ['2026-11-28', 'ai_chain', 5, 5]
+- ['2026-11-28', 'rerun_post_mt', 7, 7]
+- ['2026-11-29', 'ai_chain', 5, 5]
+- ['2026-11-29', 'rerun_post_mt', 7, 7]
+- ['2026-11-30', 'ai_chain', 5, 5]
+- ['2026-11-30', 'rerun_post_mt', 7, 7]
+- ['2026-12-01', 'ai_chain', 5, 5]
+- ['2026-12-01', 'rerun_post_mt', 7, 7]
+- ['2026-12-02', 'ai_chain', 4, 4]
+- ['2026-12-02', 'rerun_post_mt', 7, 7]
+- ['2026-12-03', 'ai_chain', 4, 4]
+- ['2026-12-03', 'rerun_post_mt', 7, 7]
+- ['2026-12-04', 'ai_chain', 4, 4]
+- ['2026-12-04', 'rerun_post_mt', 7, 7]
+- ['2026-12-05', 'ai_chain', 4, 4]
+- ['2026-12-05', 'rerun_post_mt', 7, 7]
+- ['2026-12-06', 'ai_chain', 4, 4]
+- ['2026-12-06', 'rerun_post_mt', 7, 7]
+- ['2026-12-07', 'ai_chain', 4, 4]
+- ['2026-12-07', 'rerun_post_mt', 7, 7]
+- ['2026-12-08', 'ai_chain', 4, 4]
+- ['2026-12-08', 'rerun_post_mt', 7, 7]
+- ['2026-12-09', 'ai_chain', 4, 4]
+- ['2026-12-09', 'rerun_post_mt', 7, 7]
+- ['2026-12-10', 'ai_chain', 4, 4]
+- ['2026-12-10', 'rerun_post_mt', 7, 7]
+- ['2026-12-11', 'ai_chain', 4, 4]
+- ['2026-12-11', 'rerun_post_mt', 7, 7]
+- ['2026-12-12', 'ai_chain', 4, 4]
+- ['2026-12-12', 'rerun_post_mt', 7, 7]
+- ['2026-12-13', 'ai_chain', 4, 4]
+- ['2026-12-13', 'rerun_post_mt', 7, 7]
+- ['2026-12-14', 'ai_chain', 4, 4]
+- ['2026-12-14', 'rerun_post_mt', 7, 7]
+- ['2026-12-15', 'ai_chain', 4, 4]
+- ['2026-12-15', 'rerun_post_mt', 7, 7]
+- ['2026-12-16', 'ai_chain', 4, 4]
+- ['2026-12-16', 'rerun_post_mt', 7, 7]
+- ['2026-12-17', 'ai_chain', 4, 4]
+- ['2026-12-17', 'rerun_post_mt', 7, 7]
+
+## final_bundles MB (ngày · miền · created_at — naive, đã là giờ VN)
+- ['2026-11-26', 'MB', '2026-11-26 17:34:56']
+- ['2026-11-27', 'MB', '2026-11-27 17:36:39']
+- ['2026-11-28', 'MB', '2026-11-28 17:34:52']
+- ['2026-11-29', 'MB', '2026-11-29 17:35:51']
+- ['2026-11-30', 'MB', '2026-11-30 17:34:03']
+- ['2026-12-01', 'MB', '2026-12-01 17:34:02']
+- ['2026-12-02', 'MB', '2026-12-02 17:32:07']
+- ['2026-12-03', 'MB', '2026-12-03 17:30:59']
+- ['2026-12-04', 'MB', '2026-12-04 17:31:43']
+- ['2026-12-05', 'MB', '2026-12-05 17:33:01']
+- ['2026-12-06', 'MB', '2026-12-06 17:31:16']
+- ['2026-12-07', 'MB', '2026-12-07 17:30:50']
+- ['2026-12-08', 'MB', '2026-12-08 17:32:03']
+- ['2026-12-09', 'MB', '2026-12-09 17:31:17']
+- ['2026-12-10', 'MB', '2026-12-10 17:31:06']
+- ['2026-12-11', 'MB', '2026-12-11 17:32:23']
+- ['2026-12-12', 'MB', '2026-12-12 17:33:34']
+- ['2026-12-13', 'MB', '2026-12-13 17:30:56']
+- ['2026-12-14', 'MB', '2026-12-14 17:31:29']
+- ['2026-12-15', 'MB', '2026-12-15 17:31:29']
+- ['2026-12-16', 'MB', '2026-12-16 17:32:20']
+- ['2026-12-17', 'MB', '2026-12-17 17:31:19']
+
+## system_alerts liên quan (loại · mức · số · đầu · cuối — created_at naive UTC)
+- ['OFFICIAL_MODEL_MISSING', 'WARNING', 3, '2026-11-29 11:31:33', '2026-12-13 10:30:01']
+- ['PREFLIGHT_FAIL', 'CRITICAL', 1, '2026-04-16 12:08:12', '2026-04-16 12:08:12']
+
+## training_history 14 dòng cuối
+- ['MB', 'lstm', 'OK', '2026-12-13 02:03:16', 'guard']
+- ['MT', 'lstm', 'OK', '2026-12-13 02:02:54', 'guard']
+- ['MN', 'lstm', 'OK', '2026-12-13 02:02:28', 'guard']
+- ['MB', 'random-forest', 'OK', '2026-12-13 02:01:49', '_retrain_all']
+- ['MB', 'xgboost', 'OK', '2026-12-13 02:01:45', '_retrain_all']
+- ['MB', 'meta-learning', 'OK', '2026-12-13 02:01:44', '_retrain_all']
+- ['MT', 'random-forest', 'OK', '2026-12-13 02:01:20', '_retrain_all']
+- ['MT', 'xgboost', 'OK', '2026-12-13 02:01:16', '_retrain_all']
+- ['MT', 'meta-learning', 'OK', '2026-12-13 02:01:15', '_retrain_all']
+- ['MN', 'random-forest', 'OK', '2026-12-13 02:00:44', '_retrain_all']
+- ['MN', 'xgboost', 'OK', '2026-12-13 02:00:39', '_retrain_all']
+- ['MN', 'meta-learning', 'OK', '2026-12-13 02:00:38', '_retrain_all']
+- ['MB', 'lstm', 'OK', '2026-12-06 02:03:11', 'guard']
+- ['MT', 'lstm', 'OK', '2026-12-06 02:02:50', 'guard']

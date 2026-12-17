@@ -1,0 +1,33 @@
+FU-496 · đo sha tệp đang phục vụ — 17/12/2026 (chỉ đọc)
+tiến trình dịch vụ: PID 4045961 · khởi động Tue 2026-12-15 12:28:44 +07
+
+tệp                                        mong (đợt)               máy chủ           kho               kết luận
+web/frontend/settings.html                 af614917371dc7d3 (dot2)    af614917371dc7d3  af614917371dc7d3  KHỚP
+web/frontend/settings.js                   22389285505888f3 (dot2)    22389285505888f3  22389285505888f3  KHỚP
+web/backend/_v20261205_kiem_qd096.py       7a875ce6eff0ad64 (dot2)    7a875ce6eff0ad64  7a875ce6eff0ad64  KHỚP
+web/frontend/monitoring.html               bcb0dd625f64bb5d (dot2)    bcb0dd625f64bb5d  bcb0dd625f64bb5d  KHỚP
+web/backend/_v87_master_board.py           709863242a1ac593 (dot2)    709863242a1ac593  709863242a1ac593  KHỚP
+web/backend/_v98_command_center.py         5f51b3f56de68b3c (dot2)    5f51b3f56de68b3c  5f51b3f56de68b3c  KHỚP
+web/frontend/search.html                   4668bab57f02194e (dot1)    4668bab57f02194e  4668bab57f02194e  KHỚP
+web/frontend/accuracy.js                   da3b1cfa4c2662da (dot1)    da3b1cfa4c2662da  da3b1cfa4c2662da  KHỚP
+web/frontend/pnl-tracker.html              87fb0442a983dd55 (dot1)    87fb0442a983dd55  87fb0442a983dd55  KHỚP
+web/backend/main.py                        5e0b7050eb0fbd58 (dot1)    5e0b7050eb0fbd58  5e0b7050eb0fbd58  KHỚP
+web/frontend/app.js                        782454265cdca0a1 (dot1)    782454265cdca0a1  782454265cdca0a1  KHỚP
+web/frontend/du-doan-test.html             46e63e8a748bbfe0 (dot1)    46e63e8a748bbfe0  46e63e8a748bbfe0  KHỚP
+web/frontend/index.html                    9f84b2f8ba32b384 (dot1)    9f84b2f8ba32b384  9f84b2f8ba32b384  KHỚP
+web/frontend/accuracy.html                 32583b490e3fc0b3 (dot1)    32583b490e3fc0b3  32583b490e3fc0b3  KHỚP
+
+thân trang phục vụ cho khách (GET vòng lặp nội bộ) so với tệp trong kho:
+đường                                mã   sha thân          sha tệp kho       kết luận
+/                                    200  9f84b2f8ba32b384  9f84b2f8ba32b384  KHỚP
+/settings                            200  af614917371dc7d3  af614917371dc7d3  KHỚP
+/accuracy                            200  32583b490e3fc0b3  32583b490e3fc0b3  KHỚP
+/search                              200  4668bab57f02194e  4668bab57f02194e  KHỚP
+/app.js?v=20261215-fu496d1           200  782454265cdca0a1  782454265cdca0a1  KHỚP
+/settings.js?v=20261215-fu496d2      200  22389285505888f3  22389285505888f3  KHỚP
+/accuracy.js?v=20261215-fu496d1      200  da3b1cfa4c2662da  da3b1cfa4c2662da  KHỚP
+/pnl-tracker                         303  e3b0c44298fc1c14  87fb0442a983dd55  không so thân (mã 303 — đòi đăng nhập admin); so sha tệp trên đĩa ở bảng trên
+/du-doan-test                        401  cfec9feffbcc0dab  46e63e8a748bbfe0  không so thân (mã 401 — đòi đăng nhập admin); so sha tệp trên đĩa ở bảng trên
+/monitoring                          401  cfec9feffbcc0dab  bcb0dd625f64bb5d  không so thân (mã 401 — đòi đăng nhập admin); so sha tệp trên đĩa ở bảng trên
+
+SHA_FU496=KHOP · lệch 0

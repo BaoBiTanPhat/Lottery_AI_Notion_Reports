@@ -1,0 +1,1500 @@
+{
+ "ngay": "2026-12-17",
+ "nguon": "du_lieu_may_chu_20261217.json",
+ "mien": {
+  "MN": {
+   "total_luu": {
+    "bach_thu": "66",
+    "lo2": [
+     "66",
+     "30"
+    ],
+    "tao": "2026-12-17 05:16:34",
+    "sua": "2026-12-17 16:37:38",
+    "model_count": 10,
+    "top_score": 0.3416,
+    "top1_reason": "selected 66 because score=0.3416, voters=5, lane_votes={'auto_daily': 5}"
+   },
+   "so_dong_phieu_tinh": 10,
+   "pp1": [],
+   "dung_lai_khop_ban_luu": true,
+   "ban_luu": [
+    [
+     "66",
+     0.3416
+    ],
+    [
+     "30",
+     0.2236
+    ],
+    [
+     "70",
+     0.1262
+    ],
+    [
+     "54",
+     0.1164
+    ],
+    [
+     "02",
+     0.1155
+    ],
+    [
+     "97",
+     0.0975
+    ],
+    [
+     "38",
+     0.0811
+    ],
+    [
+     "87",
+     0.063
+    ],
+    [
+     "43",
+     0.0425
+    ],
+    [
+     "06",
+     0.0182
+    ]
+   ],
+   "dung_lai": [
+    [
+     "66",
+     0.3416
+    ],
+    [
+     "30",
+     0.2236
+    ],
+    [
+     "70",
+     0.1262
+    ],
+    [
+     "54",
+     0.1164
+    ],
+    [
+     "02",
+     0.1155
+    ],
+    [
+     "97",
+     0.0975
+    ],
+    [
+     "38",
+     0.0811
+    ],
+    [
+     "87",
+     0.063
+    ],
+    [
+     "43",
+     0.0425
+    ],
+    [
+     "06",
+     0.0182
+    ]
+   ],
+   "duoi_db": [
+    "06",
+    "49",
+    "57"
+   ],
+   "so_duoi_lo": 54,
+   "bang": [
+    {
+     "hang": 1,
+     "so": "66",
+     "diem": 0.3416,
+     "so_phieu": 5,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "smart-ensemble",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:08",
+       "eff": 0.101,
+       "strength": 5.2,
+       "verdict": "SKIP",
+       "vw": 0.7,
+       "lw": 1.0,
+       "pw": 0.8,
+       "diem": 0.0294
+      },
+      {
+       "model": "smart-ml",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:09",
+       "eff": 0.101,
+       "strength": 7.0,
+       "verdict": "CHOT",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.1061
+      },
+      {
+       "model": "meta-learning",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:09",
+       "eff": 0.109,
+       "strength": 6.2,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.1014
+      },
+      {
+       "model": "xgboost",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:11",
+       "eff": 0.058,
+       "strength": 6.1,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0531
+      },
+      {
+       "model": "random-forest",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:12",
+       "eff": 0.065,
+       "strength": 5.3,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0517
+      }
+     ]
+    },
+    {
+     "hang": 2,
+     "so": "30",
+     "diem": 0.2236,
+     "so_phieu": 3,
+     "ho": [
+      "AI",
+      "COMBO"
+     ],
+     "nhay_lo": 1,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "gemini-2.5-flash",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:15:34",
+       "eff": 0.094,
+       "strength": 8.7,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.1227
+      },
+      {
+       "model": "gpt-oss-120b",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:16:34",
+       "eff": 0.065,
+       "strength": 10.0,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.8,
+       "diem": 0.078
+      },
+      {
+       "model": "combo-super",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:16:34",
+       "eff": 0.109,
+       "strength": 3.0,
+       "verdict": "SKIP",
+       "vw": 0.7,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0229
+      }
+     ]
+    },
+    {
+     "hang": 3,
+     "so": "70",
+     "diem": 0.1262,
+     "so_phieu": 2,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 1,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "smart-ml",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:09",
+       "eff": 0.101,
+       "strength": 7.0,
+       "verdict": "CHOT",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.8,
+       "diem": 0.0848
+      },
+      {
+       "model": "random-forest",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:12",
+       "eff": 0.065,
+       "strength": 5.3,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.8,
+       "diem": 0.0413
+      }
+     ]
+    },
+    {
+     "hang": 4,
+     "so": "54",
+     "diem": 0.1164,
+     "so_phieu": 2,
+     "ho": [
+      "AI",
+      "COMBO"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "gemini-2.5-flash",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:15:34",
+       "eff": 0.094,
+       "strength": 8.7,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.8,
+       "diem": 0.0981
+      },
+      {
+       "model": "combo-super",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:16:34",
+       "eff": 0.109,
+       "strength": 3.0,
+       "verdict": "SKIP",
+       "vw": 0.7,
+       "lw": 1.0,
+       "pw": 0.8,
+       "diem": 0.0183
+      }
+     ]
+    },
+    {
+     "hang": 5,
+     "so": "02",
+     "diem": 0.1155,
+     "so_phieu": 2,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 2,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "smart-ensemble",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:08",
+       "eff": 0.101,
+       "strength": 5.2,
+       "verdict": "SKIP",
+       "vw": 0.7,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0368
+      },
+      {
+       "model": "lstm",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:11",
+       "eff": 0.101,
+       "strength": 5.2,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0788
+      }
+     ]
+    },
+    {
+     "hang": 6,
+     "so": "97",
+     "diem": 0.0975,
+     "so_phieu": 1,
+     "ho": [
+      "AI"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "gpt-oss-120b",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:16:34",
+       "eff": 0.065,
+       "strength": 10.0,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0975
+      }
+     ]
+    },
+    {
+     "hang": 7,
+     "so": "38",
+     "diem": 0.0811,
+     "so_phieu": 1,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 2,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "meta-learning",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:09",
+       "eff": 0.109,
+       "strength": 6.2,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.8,
+       "diem": 0.0811
+      }
+     ]
+    },
+    {
+     "hang": 8,
+     "so": "87",
+     "diem": 0.063,
+     "so_phieu": 1,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 1,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "lstm",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:11",
+       "eff": 0.101,
+       "strength": 5.2,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.8,
+       "diem": 0.063
+      }
+     ]
+    },
+    {
+     "hang": 9,
+     "so": "43",
+     "diem": 0.0425,
+     "so_phieu": 1,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "xgboost",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:11",
+       "eff": 0.058,
+       "strength": 6.1,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.8,
+       "diem": 0.0425
+      }
+     ]
+    },
+    {
+     "hang": 10,
+     "so": "06",
+     "diem": 0.0182,
+     "so_phieu": 1,
+     "ho": [
+      "AI"
+     ],
+     "nhay_lo": 1,
+     "trung_db": true,
+     "phieu": [
+      {
+       "model": "claude-opus-4-6",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:15:34",
+       "eff": 0.052,
+       "strength": 3.5,
+       "verdict": "CHOT_1_SO",
+       "vw": 1.0,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0182
+      }
+     ]
+    }
+   ],
+   "so_trung_lo": [
+    {
+     "so": "30",
+     "hang": 2,
+     "diem": 0.2236,
+     "nhay": 1,
+     "thieu_so_voi_bt": 0.118,
+     "can_tang_lan": 1.53
+    },
+    {
+     "so": "70",
+     "hang": 3,
+     "diem": 0.1262,
+     "nhay": 1,
+     "thieu_so_voi_bt": 0.2154,
+     "can_tang_lan": 2.71
+    },
+    {
+     "so": "02",
+     "hang": 5,
+     "diem": 0.1155,
+     "nhay": 2,
+     "thieu_so_voi_bt": 0.2261,
+     "can_tang_lan": 2.96
+    },
+    {
+     "so": "38",
+     "hang": 7,
+     "diem": 0.0811,
+     "nhay": 2,
+     "thieu_so_voi_bt": 0.2605,
+     "can_tang_lan": 4.21
+    },
+    {
+     "so": "87",
+     "hang": 8,
+     "diem": 0.063,
+     "nhay": 1,
+     "thieu_so_voi_bt": 0.2786,
+     "can_tang_lan": 5.42
+    },
+    {
+     "so": "06",
+     "hang": 10,
+     "diem": 0.0182,
+     "nhay": 1,
+     "thieu_so_voi_bt": 0.3234,
+     "can_tang_lan": 18.77
+    }
+   ]
+  },
+  "MT": {
+   "total_luu": {
+    "bach_thu": "09",
+    "lo2": [
+     "09",
+     "51"
+    ],
+    "tao": "2026-12-17 16:39:08",
+    "sua": "2026-12-17 17:30:01",
+    "model_count": 10,
+    "top_score": 0.3998,
+    "top1_reason": "selected 09 because score=0.3998, voters=6, lane_votes={'ai_chain': 1, 'auto_daily': 5}"
+   },
+   "so_dong_phieu_tinh": 10,
+   "pp1": [],
+   "dung_lai_khop_ban_luu": true,
+   "ban_luu": [
+    [
+     "09",
+     0.3998
+    ],
+    [
+     "51",
+     0.2967
+    ],
+    [
+     "44",
+     0.173
+    ],
+    [
+     "25",
+     0.0808
+    ],
+    [
+     "12",
+     0.0608
+    ],
+    [
+     "45",
+     0.059
+    ],
+    [
+     "11",
+     0.0546
+    ],
+    [
+     "89",
+     0.0475
+    ],
+    [
+     "84",
+     0.0158
+    ]
+   ],
+   "dung_lai": [
+    [
+     "09",
+     0.3998
+    ],
+    [
+     "51",
+     0.2967
+    ],
+    [
+     "44",
+     0.173
+    ],
+    [
+     "25",
+     0.0808
+    ],
+    [
+     "12",
+     0.0608
+    ],
+    [
+     "45",
+     0.059
+    ],
+    [
+     "11",
+     0.0546
+    ],
+    [
+     "89",
+     0.0475
+    ],
+    [
+     "84",
+     0.0158
+    ]
+   ],
+   "duoi_db": [
+    "27",
+    "66",
+    "37"
+   ],
+   "so_duoi_lo": 54,
+   "bang": [
+    {
+     "hang": 1,
+     "so": "09",
+     "diem": 0.3998,
+     "so_phieu": 6,
+     "ho": [
+      "COMBO",
+      "ML"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "smart-ensemble",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:02",
+       "eff": 0.056,
+       "strength": 5.6,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.047
+      },
+      {
+       "model": "smart-ml",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:03",
+       "eff": 0.105,
+       "strength": 4.6,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0724
+      },
+      {
+       "model": "meta-learning",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:03",
+       "eff": 0.077,
+       "strength": 7.4,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.87,
+       "diem": 0.0744
+      },
+      {
+       "model": "xgboost",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:04",
+       "eff": 0.098,
+       "strength": 7.3,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.87,
+       "diem": 0.0934
+      },
+      {
+       "model": "random-forest",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:05",
+       "eff": 0.105,
+       "strength": 5.9,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0929
+      },
+      {
+       "model": "combo-super",
+       "vi_tri": 1,
+       "run_source": "ai_chain",
+       "tao_luc": "16:39:08",
+       "eff": 0.063,
+       "strength": 4.7,
+       "verdict": "SKIP",
+       "vw": 0.7,
+       "lw": 0.95,
+       "pw": 1.0,
+       "diem": 0.0197
+      }
+     ]
+    },
+    {
+     "hang": 2,
+     "so": "51",
+     "diem": 0.2967,
+     "so_phieu": 4,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "smart-ensemble",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:02",
+       "eff": 0.056,
+       "strength": 5.6,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.87,
+       "diem": 0.0409
+      },
+      {
+       "model": "smart-ml",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:03",
+       "eff": 0.105,
+       "strength": 4.6,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.87,
+       "diem": 0.063
+      },
+      {
+       "model": "meta-learning",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:03",
+       "eff": 0.077,
+       "strength": 7.4,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0855
+      },
+      {
+       "model": "xgboost",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:04",
+       "eff": 0.098,
+       "strength": 7.3,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.1073
+      }
+     ]
+    },
+    {
+     "hang": 3,
+     "so": "44",
+     "diem": 0.173,
+     "so_phieu": 4,
+     "ho": [
+      "AI",
+      "COMBO"
+     ],
+     "nhay_lo": 1,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "claude-opus-4-6",
+       "vi_tri": 1,
+       "run_source": "ai_chain",
+       "tao_luc": "16:39:07",
+       "eff": 0.086,
+       "strength": 5.7,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 0.95,
+       "pw": 1.0,
+       "diem": 0.0699
+      },
+      {
+       "model": "gemini-2.5-flash",
+       "vi_tri": 1,
+       "run_source": "ai_chain",
+       "tao_luc": "16:39:07",
+       "eff": 0.056,
+       "strength": 8.5,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 0.95,
+       "pw": 1.0,
+       "diem": 0.0678
+      },
+      {
+       "model": "gpt-oss-120b",
+       "vi_tri": 1,
+       "run_source": "ai_chain",
+       "tao_luc": "16:39:07",
+       "eff": 0.07,
+       "strength": 3.9,
+       "verdict": "SKIP",
+       "vw": 0.7,
+       "lw": 0.95,
+       "pw": 1.0,
+       "diem": 0.0182
+      },
+      {
+       "model": "combo-super",
+       "vi_tri": 2,
+       "run_source": "ai_chain",
+       "tao_luc": "16:39:08",
+       "eff": 0.063,
+       "strength": 4.7,
+       "verdict": "SKIP",
+       "vw": 0.7,
+       "lw": 0.95,
+       "pw": 0.87,
+       "diem": 0.0171
+      }
+     ]
+    },
+    {
+     "hang": 4,
+     "so": "25",
+     "diem": 0.0808,
+     "so_phieu": 1,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "random-forest",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:05",
+       "eff": 0.105,
+       "strength": 5.9,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.87,
+       "diem": 0.0808
+      }
+     ]
+    },
+    {
+     "hang": 5,
+     "so": "12",
+     "diem": 0.0608,
+     "so_phieu": 1,
+     "ho": [
+      "AI"
+     ],
+     "nhay_lo": 2,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "claude-opus-4-6",
+       "vi_tri": 2,
+       "run_source": "ai_chain",
+       "tao_luc": "16:39:07",
+       "eff": 0.086,
+       "strength": 5.7,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 0.95,
+       "pw": 0.87,
+       "diem": 0.0608
+      }
+     ]
+    },
+    {
+     "hang": 6,
+     "so": "45",
+     "diem": 0.059,
+     "so_phieu": 1,
+     "ho": [
+      "AI"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "gemini-2.5-flash",
+       "vi_tri": 2,
+       "run_source": "ai_chain",
+       "tao_luc": "16:39:07",
+       "eff": 0.056,
+       "strength": 8.5,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 0.95,
+       "pw": 0.87,
+       "diem": 0.059
+      }
+     ]
+    },
+    {
+     "hang": 7,
+     "so": "11",
+     "diem": 0.0546,
+     "so_phieu": 1,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "lstm",
+       "vi_tri": 1,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:04",
+       "eff": 0.07,
+       "strength": 5.2,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0546
+      }
+     ]
+    },
+    {
+     "hang": 8,
+     "so": "89",
+     "diem": 0.0475,
+     "so_phieu": 1,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "lstm",
+       "vi_tri": 2,
+       "run_source": "auto_daily",
+       "tao_luc": "05:00:04",
+       "eff": 0.07,
+       "strength": 5.2,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.87,
+       "diem": 0.0475
+      }
+     ]
+    },
+    {
+     "hang": 9,
+     "so": "84",
+     "diem": 0.0158,
+     "so_phieu": 1,
+     "ho": [
+      "AI"
+     ],
+     "nhay_lo": 1,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "gpt-oss-120b",
+       "vi_tri": 2,
+       "run_source": "ai_chain",
+       "tao_luc": "16:39:07",
+       "eff": 0.07,
+       "strength": 3.9,
+       "verdict": "SKIP",
+       "vw": 0.7,
+       "lw": 0.95,
+       "pw": 0.87,
+       "diem": 0.0158
+      }
+     ]
+    }
+   ],
+   "so_trung_lo": [
+    {
+     "so": "44",
+     "hang": 3,
+     "diem": 0.173,
+     "nhay": 1,
+     "thieu_so_voi_bt": 0.2268,
+     "can_tang_lan": 2.31
+    },
+    {
+     "so": "12",
+     "hang": 5,
+     "diem": 0.0608,
+     "nhay": 2,
+     "thieu_so_voi_bt": 0.339,
+     "can_tang_lan": 6.58
+    },
+    {
+     "so": "84",
+     "hang": 9,
+     "diem": 0.0158,
+     "nhay": 1,
+     "thieu_so_voi_bt": 0.384,
+     "can_tang_lan": 25.31
+    }
+   ]
+  },
+  "MB": {
+   "total_luu": {
+    "bach_thu": "61",
+    "lo2": [
+     "61",
+     "44"
+    ],
+    "tao": "2026-12-17 17:31:19",
+    "sua": "2026-12-17 18:32:04",
+    "model_count": 10,
+    "top_score": 0.2318,
+    "top1_reason": "selected 61 because score=0.2318, voters=5, lane_votes={'rerun_post_mt': 5}"
+   },
+   "so_dong_phieu_tinh": 10,
+   "pp1": [],
+   "dung_lai_khop_ban_luu": true,
+   "ban_luu": [
+    [
+     "61",
+     0.2318
+    ],
+    [
+     "44",
+     0.1636
+    ],
+    [
+     "81",
+     0.148
+    ],
+    [
+     "47",
+     0.125
+    ],
+    [
+     "06",
+     0.0837
+    ],
+    [
+     "27",
+     0.0833
+    ],
+    [
+     "37",
+     0.0643
+    ],
+    [
+     "45",
+     0.0509
+    ]
+   ],
+   "dung_lai": [
+    [
+     "61",
+     0.2318
+    ],
+    [
+     "44",
+     0.1636
+    ],
+    [
+     "81",
+     0.148
+    ],
+    [
+     "47",
+     0.125
+    ],
+    [
+     "06",
+     0.0837
+    ],
+    [
+     "27",
+     0.0833
+    ],
+    [
+     "37",
+     0.0643
+    ],
+    [
+     "45",
+     0.0509
+    ]
+   ],
+   "duoi_db": [
+    "37"
+   ],
+   "so_duoi_lo": 27,
+   "bang": [
+    {
+     "hang": 1,
+     "so": "61",
+     "diem": 0.2318,
+     "so_phieu": 5,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "smart-ensemble",
+       "vi_tri": 2,
+       "run_source": "rerun_post_mt",
+       "tao_luc": "17:30:03",
+       "eff": 0.081,
+       "strength": 2.9,
+       "verdict": "SKIP",
+       "vw": 0.4,
+       "lw": 1.0,
+       "pw": 0.82,
+       "diem": 0.0077
+      },
+      {
+       "model": "smart-ml",
+       "vi_tri": 1,
+       "run_source": "rerun_post_mt",
+       "tao_luc": "17:30:04",
+       "eff": 0.069,
+       "strength": 6.0,
+       "verdict": "CHOT",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0621
+      },
+      {
+       "model": "meta-learning",
+       "vi_tri": 1,
+       "run_source": "rerun_post_mt",
+       "tao_luc": "17:30:06",
+       "eff": 0.069,
+       "strength": 6.0,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0621
+      },
+      {
+       "model": "xgboost",
+       "vi_tri": 1,
+       "run_source": "rerun_post_mt",
+       "tao_luc": "17:30:06",
+       "eff": 0.069,
+       "strength": 6.0,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0621
+      },
+      {
+       "model": "random-forest",
+       "vi_tri": 2,
+       "run_source": "rerun_post_mt",
+       "tao_luc": "17:30:07",
+       "eff": 0.058,
+       "strength": 5.3,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.82,
+       "diem": 0.0378
+      }
+     ]
+    },
+    {
+     "hang": 2,
+     "so": "44",
+     "diem": 0.1636,
+     "so_phieu": 3,
+     "ho": [
+      "AI",
+      "COMBO"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "claude-opus-4-6",
+       "vi_tri": 1,
+       "run_source": "ai_chain",
+       "tao_luc": "17:31:18",
+       "eff": 0.11,
+       "strength": 6.0,
+       "verdict": "CHOT_1_SO",
+       "vw": 1.0,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.066
+      },
+      {
+       "model": "gpt-oss-120b",
+       "vi_tri": 2,
+       "run_source": "ai_chain",
+       "tao_luc": "17:31:18",
+       "eff": 0.093,
+       "strength": 6.0,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.87,
+       "diem": 0.0728
+      },
+      {
+       "model": "combo-super",
+       "vi_tri": 1,
+       "run_source": "ai_chain",
+       "tao_luc": "17:31:19",
+       "eff": 0.104,
+       "strength": 3.4,
+       "verdict": "SKIP",
+       "vw": 0.7,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0248
+      }
+     ]
+    },
+    {
+     "hang": 3,
+     "so": "81",
+     "diem": 0.148,
+     "so_phieu": 3,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "smart-ml",
+       "vi_tri": 2,
+       "run_source": "rerun_post_mt",
+       "tao_luc": "17:30:04",
+       "eff": 0.069,
+       "strength": 6.0,
+       "verdict": "CHOT",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.82,
+       "diem": 0.0509
+      },
+      {
+       "model": "xgboost",
+       "vi_tri": 2,
+       "run_source": "rerun_post_mt",
+       "tao_luc": "17:30:06",
+       "eff": 0.069,
+       "strength": 6.0,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.82,
+       "diem": 0.0509
+      },
+      {
+       "model": "random-forest",
+       "vi_tri": 1,
+       "run_source": "rerun_post_mt",
+       "tao_luc": "17:30:07",
+       "eff": 0.058,
+       "strength": 5.3,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0461
+      }
+     ]
+    },
+    {
+     "hang": 4,
+     "so": "47",
+     "diem": 0.125,
+     "so_phieu": 2,
+     "ho": [
+      "AI",
+      "COMBO"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "gemini-2.5-flash",
+       "vi_tri": 1,
+       "run_source": "ai_chain",
+       "tao_luc": "17:31:18",
+       "eff": 0.115,
+       "strength": 6.0,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.1035
+      },
+      {
+       "model": "combo-super",
+       "vi_tri": 2,
+       "run_source": "ai_chain",
+       "tao_luc": "17:31:19",
+       "eff": 0.104,
+       "strength": 3.4,
+       "verdict": "SKIP",
+       "vw": 0.7,
+       "lw": 1.0,
+       "pw": 0.87,
+       "diem": 0.0215
+      }
+     ]
+    },
+    {
+     "hang": 5,
+     "so": "06",
+     "diem": 0.0837,
+     "so_phieu": 1,
+     "ho": [
+      "AI"
+     ],
+     "nhay_lo": 1,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "gpt-oss-120b",
+       "vi_tri": 1,
+       "run_source": "ai_chain",
+       "tao_luc": "17:31:18",
+       "eff": 0.093,
+       "strength": 6.0,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0837
+      }
+     ]
+    },
+    {
+     "hang": 6,
+     "so": "27",
+     "diem": 0.0833,
+     "so_phieu": 2,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "smart-ensemble",
+       "vi_tri": 1,
+       "run_source": "rerun_post_mt",
+       "tao_luc": "17:30:03",
+       "eff": 0.081,
+       "strength": 2.9,
+       "verdict": "SKIP",
+       "vw": 0.4,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0094
+      },
+      {
+       "model": "lstm",
+       "vi_tri": 1,
+       "run_source": "rerun_post_mt",
+       "tao_luc": "17:30:06",
+       "eff": 0.093,
+       "strength": 5.3,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 1.0,
+       "diem": 0.0739
+      }
+     ]
+    },
+    {
+     "hang": 7,
+     "so": "37",
+     "diem": 0.0643,
+     "so_phieu": 1,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 1,
+     "trung_db": true,
+     "phieu": [
+      {
+       "model": "lstm",
+       "vi_tri": 2,
+       "run_source": "rerun_post_mt",
+       "tao_luc": "17:30:06",
+       "eff": 0.093,
+       "strength": 5.3,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.87,
+       "diem": 0.0643
+      }
+     ]
+    },
+    {
+     "hang": 8,
+     "so": "45",
+     "diem": 0.0509,
+     "so_phieu": 1,
+     "ho": [
+      "ML"
+     ],
+     "nhay_lo": 0,
+     "trung_db": false,
+     "phieu": [
+      {
+       "model": "meta-learning",
+       "vi_tri": 2,
+       "run_source": "rerun_post_mt",
+       "tao_luc": "17:30:06",
+       "eff": 0.069,
+       "strength": 6.0,
+       "verdict": "CHOT_HA",
+       "vw": 1.5,
+       "lw": 1.0,
+       "pw": 0.82,
+       "diem": 0.0509
+      }
+     ]
+    }
+   ],
+   "so_trung_lo": [
+    {
+     "so": "06",
+     "hang": 5,
+     "diem": 0.0837,
+     "nhay": 1,
+     "thieu_so_voi_bt": 0.1481,
+     "can_tang_lan": 2.77
+    },
+    {
+     "so": "37",
+     "hang": 7,
+     "diem": 0.0643,
+     "nhay": 1,
+     "thieu_so_voi_bt": 0.1675,
+     "can_tang_lan": 3.61
+    }
+   ]
+  }
+ },
+ "KET_QUA": "DUNG_LAI_KHOP"
+}

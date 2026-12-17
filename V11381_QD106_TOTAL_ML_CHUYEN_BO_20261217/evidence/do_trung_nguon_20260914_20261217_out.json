@@ -1,0 +1,136 @@
+{
+ "cua_so": [
+  "2026-09-14",
+  "2026-12-17"
+ ],
+ "theo_mien": {
+  "MN": {
+   "mien_ngay_co_smart_ensemble": 95,
+   "cap_smart_ensemble": [
+    [
+     "lstm+random-forest",
+     32
+    ],
+    [
+     "lstm+meta-learning",
+     30
+    ],
+    [
+     "random-forest+xgboost",
+     20
+    ],
+    [
+     "meta-learning+random-forest",
+     13
+    ]
+   ],
+   "se_dung_cap_xgb_rf": 20,
+   "se_va_sm_cung_bo_so": 19,
+   "combo_super_co_nguon": 15,
+   "combo_super_so_model_ML_trong_3_nguon": {
+    "1": 4,
+    "2": 11
+   }
+  },
+  "MT": {
+   "mien_ngay_co_smart_ensemble": 95,
+   "cap_smart_ensemble": [
+    [
+     "lstm+random-forest",
+     38
+    ],
+    [
+     "lstm+xgboost",
+     27
+    ],
+    [
+     "lstm+meta-learning",
+     20
+    ],
+    [
+     "random-forest+xgboost",
+     10
+    ]
+   ],
+   "se_dung_cap_xgb_rf": 10,
+   "se_va_sm_cung_bo_so": 9,
+   "combo_super_co_nguon": 16,
+   "combo_super_so_model_ML_trong_3_nguon": {
+    "1": 5,
+    "2": 11
+   }
+  },
+  "MB": {
+   "mien_ngay_co_smart_ensemble": 95,
+   "cap_smart_ensemble": [
+    [
+     "lstm+meta-learning",
+     29
+    ],
+    [
+     "meta-learning+random-forest",
+     28
+    ],
+    [
+     "lstm+random-forest",
+     18
+    ],
+    [
+     "meta-learning+xgboost",
+     9
+    ],
+    [
+     "random-forest+xgboost",
+     6
+    ],
+    [
+     "lstm+xgboost",
+     5
+    ]
+   ],
+   "se_dung_cap_xgb_rf": 6,
+   "se_va_sm_cung_bo_so": 6,
+   "combo_super_co_nguon": 16,
+   "combo_super_so_model_ML_trong_3_nguon": {
+    "1": 10,
+    "2": 6
+   }
+  },
+  "*": {
+   "mien_ngay_co_smart_ensemble": 285,
+   "cap_smart_ensemble": [
+    [
+     "lstm+random-forest",
+     88
+    ],
+    [
+     "lstm+meta-learning",
+     79
+    ],
+    [
+     "meta-learning+random-forest",
+     41
+    ],
+    [
+     "random-forest+xgboost",
+     36
+    ],
+    [
+     "lstm+xgboost",
+     32
+    ],
+    [
+     "meta-learning+xgboost",
+     9
+    ]
+   ],
+   "se_dung_cap_xgb_rf": 36,
+   "se_va_sm_cung_bo_so": 34,
+   "combo_super_co_nguon": 47,
+   "combo_super_so_model_ML_trong_3_nguon": {
+    "1": 19,
+    "2": 28
+   }
+  }
+ }
+}

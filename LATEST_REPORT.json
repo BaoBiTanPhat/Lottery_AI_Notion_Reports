@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-16 13:16:11",
- "tong_thu_muc": 655,
- "latest_version": "V11380",
+ "_sinh_luc_vn": "2026-12-17 20:38:43",
+ "tong_thu_muc": 656,
+ "latest_version": "V11381",
  "latest": {
-  "version": "V11380",
-  "ngay": "2026-12-16",
-  "chu_de": "FU539 NHIEU TIEN TRINH",
-  "thu_muc": "V11380_FU539_NHIEU_TIEN_TRINH_20261216",
+  "version": "V11381",
+  "ngay": "2026-12-17",
+  "chu_de": "QD106 TOTAL ML CHUYEN BO",
+  "thu_muc": "V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217",
   "bao_cao": [
-   "V11380_FU539_NHIEU_TIEN_TRINH_20261216/REPORT_V11380.md"
+   "V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217/REPORT_V11381.md"
   ],
   "ngu_canh": [
-   "V11380_FU539_NHIEU_TIEN_TRINH_20261216/CONVERSATION_CONTEXT_V11380_20261216.md"
+   "V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217/CONVERSATION_CONTEXT_V11381_20261217.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11381",
+   "ngay": "2026-12-17",
+   "chu_de": "QD106 TOTAL ML CHUYEN BO",
+   "thu_muc": "V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217",
+   "bao_cao": [
+    "V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217/REPORT_V11381.md"
+   ],
+   "ngu_canh": [
+    "V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217/CONVERSATION_CONTEXT_V11381_20261217.md"
+   ]
+  },
   {
    "version": "V11380",
    "ngay": "2026-12-16",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11367_PHAN_BIEN_21_CAU_PROMPT_20261215/CONVERSATION_CONTEXT_V11367_20261215.md"
-   ]
-  },
-  {
-   "version": "V11366",
-   "ngay": "2026-12-15",
-   "chu_de": "FU539 SOAT BON MUC FU493 THU D3D4",
-   "thu_muc": "V11366_FU539_SOAT_BON_MUC_FU493_THU_D3D4_20261215",
-   "bao_cao": [
-    "V11366_FU539_SOAT_BON_MUC_FU493_THU_D3D4_20261215/REPORT_V11366.md"
-   ],
-   "ngu_canh": [
-    "V11366_FU539_SOAT_BON_MUC_FU493_THU_D3D4_20261215/CONVERSATION_CONTEXT_V11366_20261215.md"
    ]
   }
  ]

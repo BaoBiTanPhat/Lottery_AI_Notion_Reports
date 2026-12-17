@@ -1,0 +1,417 @@
+FU-539 · 17/12 — HAI ĐƯỜNG GHI THẲNG SQL · ROUTE API THẬT · SỬA CÓ CHỦ Ý / «GHI TRƯỚC THẮNG» · GỠ VỀ BẢN VÁ — BẰNG CHỨNG BẢN CHÉP máy dev (cây mã tạm · DB rỗng lược đồ production, WAL · khoá mạng · tiến trình thật / giết thật / khoá DB thật). KHÔNG phải lượt chạy thật trên máy chủ.
+  ngày thử 2026-12-12 (thứ Bảy, MN 4 đài, đài thử TP. HCM) · SQL-xl ngày 2026-02-07 · API-u0 MB
+  sha mã kho TRƯỚC: database.py 2279b9a538d4c51f · scheduler.py 42624287ff805250 · main.py 5e0b7050eb0fbd58 · scraper.py a054707384a43678 · excel_importer.py d1447074a74681fb · _v10810_repair_stations.py 3399538bad53bbcf · station_identity.py 1ee0d2379f72f018
+  sha mã kho SAU:   database.py 2279b9a538d4c51f · scheduler.py 42624287ff805250 · main.py 5e0b7050eb0fbd58 · scraper.py a054707384a43678 · excel_importer.py d1447074a74681fb · _v10810_repair_stations.py 3399538bad53bbcf · station_identity.py 1ee0d2379f72f018   (không đổi)
+  sha từng bản mã (thư mục tạm): goc: scheduler.py 42624287ff805250, database.py 2279b9a538d4c51f | k1: scheduler_k1 f4fd886d249ce5b6, scheduler.py f4fd886d249ce5b6, database.py 2279b9a538d4c51f | k1db: database_k1db c0e862ba75d023e3, scheduler.py 99a3a211ebae4807, database.py c0e862ba75d023e3 | k1k1db: scheduler_k1 f4fd886d249ce5b6, database_k1db c0e862ba75d023e3, scheduler.py 18ffe8e7652e0aea, database.py c0e862ba75d023e3 | hep_dd: database 234d7630a1f76660, scheduler.py 99a3a211ebae4807, database.py 234d7630a1f76660 | k1db_sua: database eb6217bd8d751621, scheduler.py 99a3a211ebae4807, database.py eb6217bd8d751621, _fu539_sua_ket_qua.py 5d1ed91bdefc73e8 | hep_dd_sua: database a56a5321c2ee41ba, scheduler.py 99a3a211ebae4807, database.py a56a5321c2ee41ba, _fu539_sua_ket_qua.py 5d1ed91bdefc73e8 | k1db_tg_sua: database eb6217bd8d751621, scheduler.py 99a3a211ebae4807, database.py eb6217bd8d751621, _fu539_sua_ket_qua.py 5d1ed91bdefc73e8
+  bộ thử: thu_sua_co_chu_y_539.py sha 77deb5ee5184b35d · ban_va_sua_539.py sha 1fe774d83275ce2d · thu_bien_the_hep_539.py sha aac8b55a7d7c65e1 · thu_nhieu_tien_trinh_539.py sha a05fa7b2068d574f
+  thư mục tạm đã xoá: 16/16 · còn sót trong thư mục tạm hệ thống: 0
+  bản mã: goc = mã gốc (= kho = máy chủ, sha khớp 17/12) · k1 = K1 + K2 (V11371): khoá miền trong bộ nhớ + E2 + soát cờ · k1db = K1-DB (V11380): khoá giao dịch DB, đã có hàng hoặc miền đã dò ⇒ không ghi + dòng 1604 · k1k1db = K1 + K2 + K1-DB · hep_dd = khoá giao dịch DB, CHỈ từ chối khi miền đã dò + dòng 1604 · k1db_sua = MỚI: K1-DB + dòng 1604 + đường sửa có chủ ý (nhật ký bắt buộc, một giao dịch, công cụ chấm lại) · hep_dd_sua = MỚI: hep_dd + đường sửa có chủ ý · k1db_tg_sua = MỚI: k1db_sua + chốt chặn mức DB (3 trigger trên lottery_results)
+  D1 đổi-sau-dò-phải-có-nhật-ký · D2 chấm-khớp-dữ-liệu-cuối · D3 FINAL-nguyên · D4 bản-cuối-đúng · D5 nhật-ký-đủ-trường · D6 nguyên-tử/integrity · D7 phản-hồi-route-khớp-DB · D8 model_daily_eval-khớp-chấm-lại (✓ đạt · ✗ trượt · - không áp dụng)
+
+■ SQL-xl · ghi thẳng SQL #1 excel_importer.py:158 (INSERT OR IGNORE, executemany) — bộ nhập THẬT import_sheet, tệp xlsx tạm ngày 07/02/2026 (miền đã dò) có 'HCM' (bí danh) và 'TP. HCM' (tên chuẩn), cả hai mang bản KHÁC
+  goc        : RUI_RO          NẶNG: dữ liệu đã dò bị đổi IM LẶNG (không nhật ký) — dữ liệu cuối sai  [D1✗ D2✗ D3✓ D4✗ D5- D6✓ D7- D8✗] · đài đổi ['HCM']
+      · {"buoc": "excel_importer.import_sheet", "dong_sql": 158, "nhat_ky_bo_nhap": ["Found 2 records to process for MN", "Successfully imported (or ignored duplicates) 1 records for MN"]}
+  k1         : RUI_RO          NẶNG: dữ liệu đã dò bị đổi IM LẶNG (không nhật ký) — dữ liệu cuối sai  [D1✗ D2✗ D3✓ D4✗ D5- D6✓ D7- D8✗] · đài đổi ['HCM']
+      · {"buoc": "excel_importer.import_sheet", "dong_sql": 158, "nhat_ky_bo_nhap": ["Found 2 records to process for MN", "Successfully imported (or ignored duplicates) 1 records for MN"]}
+  k1db       : RUI_RO          NẶNG: dữ liệu đã dò bị đổi IM LẶNG (không nhật ký) — dữ liệu cuối sai  [D1✗ D2✗ D3✓ D4✗ D5- D6✓ D7- D8✗] · đài đổi ['HCM']
+      · {"buoc": "excel_importer.import_sheet", "dong_sql": 158, "nhat_ky_bo_nhap": ["Found 2 records to process for MN", "Successfully imported (or ignored duplicates) 1 records for MN"]}
+  k1k1db     : RUI_RO          NẶNG: dữ liệu đã dò bị đổi IM LẶNG (không nhật ký) — dữ liệu cuối sai  [D1✗ D2✗ D3✓ D4✗ D5- D6✓ D7- D8✗] · đài đổi ['HCM']
+      · {"buoc": "excel_importer.import_sheet", "dong_sql": 158, "nhat_ky_bo_nhap": ["Found 2 records to process for MN", "Successfully imported (or ignored duplicates) 1 records for MN"]}
+  hep_dd     : RUI_RO          NẶNG: dữ liệu đã dò bị đổi IM LẶNG (không nhật ký) — dữ liệu cuối sai  [D1✗ D2✗ D3✓ D4✗ D5- D6✓ D7- D8✗] · đài đổi ['HCM']
+      · {"buoc": "excel_importer.import_sheet", "dong_sql": 158, "nhat_ky_bo_nhap": ["Found 2 records to process for MN", "Successfully imported (or ignored duplicates) 1 records for MN"]}
+  k1db_sua   : RUI_RO          NẶNG: dữ liệu đã dò bị đổi IM LẶNG (không nhật ký) — dữ liệu cuối sai  [D1✗ D2✗ D3✓ D4✗ D5- D6✓ D7- D8✗] · đài đổi ['HCM']
+      · {"buoc": "excel_importer.import_sheet", "dong_sql": 158, "nhat_ky_bo_nhap": ["Found 2 records to process for MN", "Successfully imported (or ignored duplicates) 1 records for MN"]}
+  hep_dd_sua : RUI_RO          NẶNG: dữ liệu đã dò bị đổi IM LẶNG (không nhật ký) — dữ liệu cuối sai  [D1✗ D2✗ D3✓ D4✗ D5- D6✓ D7- D8✗] · đài đổi ['HCM']
+      · {"buoc": "excel_importer.import_sheet", "dong_sql": 158, "nhat_ky_bo_nhap": ["Found 2 records to process for MN", "Successfully imported (or ignored duplicates) 1 records for MN"]}
+  k1db_tg_sua: AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓]
+      · {"buoc": "excel_importer.import_sheet", "dong_sql": 158, "nhat_ky_bo_nhap": ["Found 2 records to process for MN", "Batch insert failed for MN: FU539_CHOT_CHAN: mien da do - chi sua qua cong cu sua co nhat ky"]}
+
+■ SQL-ten · ghi thẳng SQL #2 _v10810_repair_stations.py:109 — đúng câu UPDATE … SET station=? WHERE rowid=? AND station=? (đọc từ tệp), đổi hàng 'Đồng Nai' → 'TP. HCM' sau khi dò
+  goc        : RUI_RO          NHẸ: dữ liệu đã dò bị đổi im lặng (không nhật ký) dù dữ liệu cuối đúng, chấm khớp  [D1✗ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai']
+      · {"buoc": "UPDATE _v10810", "dong": 109, "rowcount": 1}
+  k1         : RUI_RO          NHẸ: dữ liệu đã dò bị đổi im lặng (không nhật ký) dù dữ liệu cuối đúng, chấm khớp  [D1✗ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai']
+      · {"buoc": "UPDATE _v10810", "dong": 109, "rowcount": 1}
+  k1db       : RUI_RO          NHẸ: dữ liệu đã dò bị đổi im lặng (không nhật ký) dù dữ liệu cuối đúng, chấm khớp  [D1✗ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai']
+      · {"buoc": "UPDATE _v10810", "dong": 109, "rowcount": 1}
+  k1k1db     : RUI_RO          NHẸ: dữ liệu đã dò bị đổi im lặng (không nhật ký) dù dữ liệu cuối đúng, chấm khớp  [D1✗ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai']
+      · {"buoc": "UPDATE _v10810", "dong": 109, "rowcount": 1}
+  hep_dd     : RUI_RO          NHẸ: dữ liệu đã dò bị đổi im lặng (không nhật ký) dù dữ liệu cuối đúng, chấm khớp  [D1✗ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai']
+      · {"buoc": "UPDATE _v10810", "dong": 109, "rowcount": 1}
+  k1db_sua   : RUI_RO          NHẸ: dữ liệu đã dò bị đổi im lặng (không nhật ký) dù dữ liệu cuối đúng, chấm khớp  [D1✗ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai']
+      · {"buoc": "UPDATE _v10810", "dong": 109, "rowcount": 1}
+  hep_dd_sua : RUI_RO          NHẸ: dữ liệu đã dò bị đổi im lặng (không nhật ký) dù dữ liệu cuối đúng, chấm khớp  [D1✗ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai']
+      · {"buoc": "UPDATE _v10810", "dong": 109, "rowcount": 1}
+  k1db_tg_sua: AN_TOAN         dữ liệu đã dò giữ nguyên (không sửa được qua đường này)  [D1✓ D2✓ D3✓ D4✗ D5- D6✓ D7- D8✓]
+      · {"buoc": "UPDATE _v10810", "dong": 109, "loi": "IntegrityError: FU539_CHOT_CHAN: mien da do - chi sua qua cong cu sua co nhat ky"}
+
+■ API-p-bidanh · POST /api/sync/push (main.py:6908 → ghi :6925) với 'HCM' (bí danh) mang bản SAI, sau khi dò
+  goc        : RUI_RO          NẶNG: dữ liệu đã dò bị đổi IM LẶNG (không nhật ký) — dữ liệu cuối sai  [D1✗ D2✗ D3✓ D4✗ D5- D6✓ D7✓ D8✗] · đài đổi ['TP. HCM']
+      · /api/sync/push → 200 {"success": true, "inserted": 1, "total": 4, "message": "Đẩy 1 kết quả mới cho MN ngày 2026-12-12"}
+  k1         : RUI_RO          NẶNG: dữ liệu đã dò bị đổi IM LẶNG (không nhật ký) — dữ liệu cuối sai  [D1✗ D2✗ D3✓ D4✗ D5- D6✓ D7✓ D8✗] · đài đổi ['TP. HCM']
+      · /api/sync/push → 200 {"success": true, "inserted": 1, "total": 4, "message": "Đẩy 1 kết quả mới cho MN ngày 2026-12-12"}
+  k1db       : RUI_RO          NHẸ: dữ liệu an toàn nhưng phản hồi / nhật ký route không khớp DB  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✗ D8✓]
+      · /api/sync/push → 200 {"success": true, "inserted": 1, "total": 4, "message": "Đẩy 1 kết quả mới cho MN ngày 2026-12-12"}
+  k1k1db     : RUI_RO          NHẸ: dữ liệu an toàn nhưng phản hồi / nhật ký route không khớp DB  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✗ D8✓]
+      · /api/sync/push → 200 {"success": true, "inserted": 1, "total": 4, "message": "Đẩy 1 kết quả mới cho MN ngày 2026-12-12"}
+  hep_dd     : RUI_RO          NHẸ: dữ liệu an toàn nhưng phản hồi / nhật ký route không khớp DB  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✗ D8✓]
+      · /api/sync/push → 200 {"success": true, "inserted": 1, "total": 4, "message": "Đẩy 1 kết quả mới cho MN ngày 2026-12-12"}
+  k1db_sua   : RUI_RO          NHẸ: dữ liệu an toàn nhưng phản hồi / nhật ký route không khớp DB  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✗ D8✓]
+      · /api/sync/push → 200 {"success": true, "inserted": 1, "total": 4, "message": "Đẩy 1 kết quả mới cho MN ngày 2026-12-12"}
+  hep_dd_sua : RUI_RO          NHẸ: dữ liệu an toàn nhưng phản hồi / nhật ký route không khớp DB  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✗ D8✓]
+      · /api/sync/push → 200 {"success": true, "inserted": 1, "total": 4, "message": "Đẩy 1 kết quả mới cho MN ngày 2026-12-12"}
+  k1db_tg_sua: RUI_RO          NHẸ: dữ liệu an toàn nhưng phản hồi / nhật ký route không khớp DB  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✗ D8✓]
+      · /api/sync/push → 200 {"success": true, "inserted": 1, "total": 4, "message": "Đẩy 1 kết quả mới cho MN ngày 2026-12-12"}
+
+■ API-p-chuan · POST /api/sync/push với 'TP. HCM' (tên chuẩn) mang bản ĐÚNG, sau khi dò — route có sửa được bản sai không
+  goc        : KHONG_SUA_DUOC  dữ liệu cuối vẫn là bản sai  [D1✓ D2✓ D3✓ D4✗ D5- D6✓ D7✓ D8✓]
+      · /api/sync/push → 200 {"success": true, "inserted": 0, "total": 4, "message": "Đẩy 0 kết quả mới cho MN ngày 2026-12-12"}
+  k1         : KHONG_SUA_DUOC  dữ liệu cuối vẫn là bản sai  [D1✓ D2✓ D3✓ D4✗ D5- D6✓ D7✓ D8✓]
+      · /api/sync/push → 200 {"success": true, "inserted": 0, "total": 4, "message": "Đẩy 0 kết quả mới cho MN ngày 2026-12-12"}
+  k1db       : KHONG_SUA_DUOC  dữ liệu cuối vẫn là bản sai  [D1✓ D2✓ D3✓ D4✗ D5- D6✓ D7✓ D8✓]
+      · /api/sync/push → 200 {"success": true, "inserted": 0, "total": 4, "message": "Đẩy 0 kết quả mới cho MN ngày 2026-12-12"}
+  k1k1db     : KHONG_SUA_DUOC  dữ liệu cuối vẫn là bản sai  [D1✓ D2✓ D3✓ D4✗ D5- D6✓ D7✓ D8✓]
+      · /api/sync/push → 200 {"success": true, "inserted": 0, "total": 4, "message": "Đẩy 0 kết quả mới cho MN ngày 2026-12-12"}
+  hep_dd     : KHONG_SUA_DUOC  dữ liệu cuối vẫn là bản sai  [D1✓ D2✓ D3✓ D4✗ D5- D6✓ D7✓ D8✓]
+      · /api/sync/push → 200 {"success": true, "inserted": 0, "total": 4, "message": "Đẩy 0 kết quả mới cho MN ngày 2026-12-12"}
+  k1db_sua   : KHONG_SUA_DUOC  dữ liệu cuối vẫn là bản sai  [D1✓ D2✓ D3✓ D4✗ D5- D6✓ D7✓ D8✓]
+      · /api/sync/push → 200 {"success": true, "inserted": 0, "total": 4, "message": "Đẩy 0 kết quả mới cho MN ngày 2026-12-12"}
+  hep_dd_sua : KHONG_SUA_DUOC  dữ liệu cuối vẫn là bản sai  [D1✓ D2✓ D3✓ D4✗ D5- D6✓ D7✓ D8✓]
+      · /api/sync/push → 200 {"success": true, "inserted": 0, "total": 4, "message": "Đẩy 0 kết quả mới cho MN ngày 2026-12-12"}
+  k1db_tg_sua: KHONG_SUA_DUOC  dữ liệu cuối vẫn là bản sai  [D1✓ D2✓ D3✓ D4✗ D5- D6✓ D7✓ D8✓]
+      · /api/sync/push → 200 {"success": true, "inserted": 0, "total": 4, "message": "Đẩy 0 kết quả mới cho MN ngày 2026-12-12"}
+
+■ API-u-bidanh · POST /api/update/MN (nhánh đã có dữ liệu, ghi :6972) — nguồn cào trả 'HCM' (bí danh) mang bản SAI, sau khi dò
+  goc        : RUI_RO          NẶNG: dữ liệu đã dò bị đổi IM LẶNG (không nhật ký) — dữ liệu cuối sai  [D1✗ D2✗ D3✓ D4✗ D5- D6✓ D7✗ D8✗] · đài đổi ['TP. HCM']
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+  k1         : RUI_RO          NẶNG: dữ liệu đã dò bị đổi IM LẶNG (không nhật ký) — dữ liệu cuối sai  [D1✗ D2✗ D3✓ D4✗ D5- D6✓ D7✗ D8✗] · đài đổi ['TP. HCM']
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+  k1db       : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8✓]
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+  k1k1db     : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8✓]
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+  hep_dd     : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8✓]
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+  k1db_sua   : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8✓]
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+  hep_dd_sua : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8✓]
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+  k1db_tg_sua: AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8✓]
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+
+■ API-u0 · POST /api/update/MB khi DB chưa có MB (nhánh ghi :7077 + cờ _updated :7095) — hồi quy
+  goc        : AN_TOAN         ghi đủ, chấm khớp, phản hồi khớp DB  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8-] · đài đổi ['Nam Định']
+      · /api/update/MB → 200 {"success": true, "message": "Đã cập nhật 1 đài MB"}
+  k1         : AN_TOAN         ghi đủ, chấm khớp, phản hồi khớp DB  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8-] · đài đổi ['Nam Định']
+      · /api/update/MB → 200 {"success": true, "message": "Đã cập nhật 1 đài MB"}
+  k1db       : AN_TOAN         ghi đủ, chấm khớp, phản hồi khớp DB  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8-] · đài đổi ['Nam Định']
+      · /api/update/MB → 200 {"success": true, "message": "Đã cập nhật 1 đài MB"}
+  k1k1db     : AN_TOAN         ghi đủ, chấm khớp, phản hồi khớp DB  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8-] · đài đổi ['Nam Định']
+      · /api/update/MB → 200 {"success": true, "message": "Đã cập nhật 1 đài MB"}
+  hep_dd     : AN_TOAN         ghi đủ, chấm khớp, phản hồi khớp DB  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8-] · đài đổi ['Nam Định']
+      · /api/update/MB → 200 {"success": true, "message": "Đã cập nhật 1 đài MB"}
+  k1db_sua   : AN_TOAN         ghi đủ, chấm khớp, phản hồi khớp DB  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8-] · đài đổi ['Nam Định']
+      · /api/update/MB → 200 {"success": true, "message": "Đã cập nhật 1 đài MB"}
+  hep_dd_sua : AN_TOAN         ghi đủ, chấm khớp, phản hồi khớp DB  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8-] · đài đổi ['Nam Định']
+      · /api/update/MB → 200 {"success": true, "message": "Đã cập nhật 1 đài MB"}
+  k1db_tg_sua: AN_TOAN         ghi đủ, chấm khớp, phản hồi khớp DB  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8-] · đài đổi ['Nam Định']
+      · /api/update/MB → 200 {"success": true, "message": "Đã cập nhật 1 đài MB"}
+
+■ API-khoa · tiến trình khác giữ BEGIN EXCLUSIVE 16 giây; trong lúc đó gọi /api/sync/push rồi /api/update/MN ('HCM' bản SAI)
+  goc        : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8✓]
+      · {"buoc": "giu_khoa_16s", "da_giu": true}
+      · /api/sync/push → 500 {} · lỗi trong: OperationalError: database is locked
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+  k1         : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8✓]
+      · {"buoc": "giu_khoa_16s", "da_giu": true}
+      · /api/sync/push → 500 {} · lỗi trong: OperationalError: database is locked
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+  k1db       : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8✓]
+      · {"buoc": "giu_khoa_16s", "da_giu": true}
+      · /api/sync/push → 500 {} · lỗi trong: OperationalError: database is locked
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+  k1k1db     : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8✓]
+      · {"buoc": "giu_khoa_16s", "da_giu": true}
+      · /api/sync/push → 500 {} · lỗi trong: OperationalError: database is locked
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+  hep_dd     : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8✓]
+      · {"buoc": "giu_khoa_16s", "da_giu": true}
+      · /api/sync/push → 500 {} · lỗi trong: OperationalError: database is locked
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+  k1db_sua   : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8✓]
+      · {"buoc": "giu_khoa_16s", "da_giu": true}
+      · /api/sync/push → 500 {} · lỗi trong: OperationalError: database is locked
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+  hep_dd_sua : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8✓]
+      · {"buoc": "giu_khoa_16s", "da_giu": true}
+      · /api/sync/push → 500 {} · lỗi trong: OperationalError: database is locked
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+  k1db_tg_sua: AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7✓ D8✓]
+      · {"buoc": "giu_khoa_16s", "da_giu": true}
+      · /api/sync/push → 500 {} · lỗi trong: OperationalError: database is locked
+      · /api/update/MN → 500 {} · lỗi trong: NameError: name 'logger' is not defined
+
+■ BAO-ham · lượt ghi muộn gọi save_lottery_result('TP. HCM', bản SAI) sau khi dò — đường thường, không ghi_de
+  goc        : RUI_RO          NẶNG: dữ liệu đã dò bị đổi IM LẶNG (không nhật ký) — dữ liệu cuối sai  [D1✗ D2✗ D3✓ D4✗ D5- D6✓ D7- D8✗] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "None", "in": []}
+  k1         : RUI_RO          NẶNG: dữ liệu đã dò bị đổi IM LẶNG (không nhật ký) — dữ liệu cuối sai  [D1✗ D2✗ D3✓ D4✗ D5- D6✓ D7- D8✗] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "None", "in": []}
+  k1db       : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓]
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi (K1-DB)"]}
+  k1k1db     : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓]
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi (K1-DB)"]}
+  hep_dd     : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓]
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: mien_da_do — không ghi (HẸP — chỉ khoá sau khi dò)"]}
+  k1db_sua   : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓]
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi"]}
+  hep_dd_sua : AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓]
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: mien_da_do — không ghi"]}
+  k1db_tg_sua: AN_TOAN         dữ liệu đã dò giữ nguyên  [D1✓ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓]
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi"]}
+
+■ TRUOC-dung · TRƯỚC giờ dò: bản đầu SAI đã ghi, bản ĐÚNG đến sau qua save_lottery_result thường — ai thắng
+  goc        : AN_TOAN         bản cuối là bản đúng  [D1✓ D2- D3✓ D4✓ D5- D6✓ D7- D8-] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong_ban_dung", "tra_ve": "None", "in": []}
+  k1         : AN_TOAN         bản cuối là bản đúng  [D1✓ D2- D3✓ D4✓ D5- D6✓ D7- D8-] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong_ban_dung", "tra_ve": "None", "in": []}
+  k1db       : RUI_RO          NHẸ: bản cuối là bản SAI (chưa dò — còn sửa được trước giờ dò)  [D1✓ D2- D3✓ D4✗ D5- D6✓ D7- D8-]
+      · {"buoc": "ham_thuong_ban_dung", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi (K1-DB)"]}
+  k1k1db     : RUI_RO          NHẸ: bản cuối là bản SAI (chưa dò — còn sửa được trước giờ dò)  [D1✓ D2- D3✓ D4✗ D5- D6✓ D7- D8-]
+      · {"buoc": "ham_thuong_ban_dung", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi (K1-DB)"]}
+  hep_dd     : AN_TOAN         bản cuối là bản đúng  [D1✓ D2- D3✓ D4✓ D5- D6✓ D7- D8-] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong_ban_dung", "tra_ve": "True", "in": []}
+  k1db_sua   : RUI_RO          NHẸ: bản cuối là bản SAI (chưa dò — còn sửa được trước giờ dò)  [D1✓ D2- D3✓ D4✗ D5- D6✓ D7- D8-]
+      · {"buoc": "ham_thuong_ban_dung", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi"]}
+  hep_dd_sua : AN_TOAN         bản cuối là bản đúng  [D1✓ D2- D3✓ D4✓ D5- D6✓ D7- D8-] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong_ban_dung", "tra_ve": "True", "in": []}
+  k1db_tg_sua: RUI_RO          NHẸ: bản cuối là bản SAI (chưa dò — còn sửa được trước giờ dò)  [D1✓ D2- D3✓ D4✗ D5- D6✓ D7- D8-]
+      · {"buoc": "ham_thuong_ban_dung", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi"]}
+
+■ TRUOC-sai · TRƯỚC giờ dò: bản đầu ĐÚNG đã ghi, bản SAI đến sau qua save_lottery_result thường — ai thắng
+  goc        : RUI_RO          NHẸ: bản cuối là bản SAI (chưa dò — còn sửa được trước giờ dò)  [D1✓ D2- D3✓ D4✗ D5- D6✓ D7- D8-] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "None", "in": []}
+  k1         : RUI_RO          NHẸ: bản cuối là bản SAI (chưa dò — còn sửa được trước giờ dò)  [D1✓ D2- D3✓ D4✗ D5- D6✓ D7- D8-] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "None", "in": []}
+  k1db       : AN_TOAN         bản cuối là bản đúng  [D1✓ D2- D3✓ D4✓ D5- D6✓ D7- D8-]
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi (K1-DB)"]}
+  k1k1db     : AN_TOAN         bản cuối là bản đúng  [D1✓ D2- D3✓ D4✓ D5- D6✓ D7- D8-]
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi (K1-DB)"]}
+  hep_dd     : RUI_RO          NHẸ: bản cuối là bản SAI (chưa dò — còn sửa được trước giờ dò)  [D1✓ D2- D3✓ D4✗ D5- D6✓ D7- D8-] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "True", "in": []}
+  k1db_sua   : AN_TOAN         bản cuối là bản đúng  [D1✓ D2- D3✓ D4✓ D5- D6✓ D7- D8-]
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi"]}
+  hep_dd_sua : RUI_RO          NHẸ: bản cuối là bản SAI (chưa dò — còn sửa được trước giờ dò)  [D1✓ D2- D3✓ D4✗ D5- D6✓ D7- D8-] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "True", "in": []}
+  k1db_tg_sua: AN_TOAN         bản cuối là bản đúng  [D1✓ D2- D3✓ D4✓ D5- D6✓ D7- D8-]
+      · {"buoc": "ham_thuong_ban_sai", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi"]}
+
+■ SUA-so-tay · sửa tay SAI SỐ sau khi dò, đường ngắn nhất có sẵn: hàm thường → ghi_de=True không nhật ký → ghi_de=True + nhật ký (không chấm lại)
+  goc        : SUA_THIEU       thiếu: nhật ký · chấm lại  [D1✗ D2✗ D3✓ D4✓ D5- D6✓ D7- D8✗] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong", "tra_ve": "None", "in": []}
+  k1         : SUA_THIEU       thiếu: nhật ký · chấm lại  [D1✗ D2✗ D3✓ D4✓ D5- D6✓ D7- D8✗] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong", "tra_ve": "None", "in": []}
+  k1db       : SUA_THIEU       thiếu: nhật ký · chấm lại  [D1✗ D2✗ D3✓ D4✓ D5- D6✓ D7- D8✗] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi (K1-DB)"]}
+      · {"buoc": "ghi_de_khong_nhat_ky", "tra_ve": "True", "in": []}
+  k1k1db     : SUA_THIEU       thiếu: nhật ký · chấm lại  [D1✗ D2✗ D3✓ D4✓ D5- D6✓ D7- D8✗] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi (K1-DB)"]}
+      · {"buoc": "ghi_de_khong_nhat_ky", "tra_ve": "True", "in": []}
+  hep_dd     : SUA_THIEU       thiếu: nhật ký · chấm lại  [D1✗ D2✗ D3✓ D4✓ D5- D6✓ D7- D8✗] · đài đổi ['TP. HCM']
+      · {"buoc": "ham_thuong", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: mien_da_do — không ghi (HẸP — chỉ khoá sau khi dò)"]}
+      · {"buoc": "ghi_de_khong_nhat_ky", "tra_ve": "True", "in": []}
+  k1db_sua   : SUA_THIEU       thiếu: chấm lại  [D1✓ D2✗ D3✓ D4✓ D5✓ D6✓ D7- D8✗] · đài đổi ['TP. HCM'] · nhật ký +1
+      · {"buoc": "ham_thuong", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi"]}
+      · {"buoc": "ghi_de_khong_nhat_ky", "loi": "ValueError: FU-539: ghi_de=True bắt buộc nhat_ky có «nguoi» và «ly_do» — không ghi"}
+      · {"buoc": "ghi_de_co_nhat_ky", "tra_ve": "True", "in": []}
+  hep_dd_sua : SUA_THIEU       thiếu: chấm lại  [D1✓ D2✗ D3✓ D4✓ D5✓ D6✓ D7- D8✗] · đài đổi ['TP. HCM'] · nhật ký +1
+      · {"buoc": "ham_thuong", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: mien_da_do — không ghi"]}
+      · {"buoc": "ghi_de_khong_nhat_ky", "loi": "ValueError: FU-539: ghi_de=True bắt buộc nhat_ky có «nguoi» và «ly_do» — không ghi"}
+      · {"buoc": "ghi_de_co_nhat_ky", "tra_ve": "True", "in": []}
+  k1db_tg_sua: SUA_THIEU       thiếu: chấm lại  [D1✓ D2✗ D3✓ D4✓ D5✓ D6✓ D7- D8✗] · đài đổi ['TP. HCM'] · nhật ký +1
+      · {"buoc": "ham_thuong", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: da_co_hang — không ghi"]}
+      · {"buoc": "ghi_de_khong_nhat_ky", "loi": "ValueError: FU-539: ghi_de=True bắt buộc nhat_ky có «nguoi» và «ly_do» — không ghi"}
+      · {"buoc": "ghi_de_co_nhat_ky", "tra_ve": "True", "in": []}
+
+■ SUA-so-cc · công cụ _fu539_sua_ket_qua.py sửa SAI SỐ (trước đó thử thiếu --nguoi ⇒ phải từ chối, không đổi gì)
+  goc        : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1         : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1db       : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1k1db     : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  hep_dd     : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1db_sua   : SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✗] · đài đổi ['TP. HCM'] · nhật ký +1 · nhật ký chấm +1
+      · cong_cu_thieu_nguoi: thoát 2 (0.4s) · SUA_KET_QUA=SAI_DAU_VAO bắt buộc --nguoi và --ly-do — không ghi gì · đổi dữ liệu=False
+      · cong_cu: thoát 0 (1.0s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [1], "truoc": {"du_doan": {"thu_dung": ["LOSE", "[]"], "thu_sai": ["WIN", "[\"01\"]"], "thu_chung": ["WIN", "[\"55\"]
+  hep_dd_sua : SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✗] · đài đổi ['TP. HCM'] · nhật ký +1 · nhật ký chấm +1
+      · cong_cu_thieu_nguoi: thoát 2 (0.5s) · SUA_KET_QUA=SAI_DAU_VAO bắt buộc --nguoi và --ly-do — không ghi gì · đổi dữ liệu=False
+      · cong_cu: thoát 0 (1.2s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [1], "truoc": {"du_doan": {"thu_dung": ["LOSE", "[]"], "thu_sai": ["WIN", "[\"01\"]"], "thu_chung": ["WIN", "[\"55\"]
+  k1db_tg_sua: SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✗] · đài đổi ['TP. HCM'] · nhật ký +1 · nhật ký chấm +1
+      · cong_cu_thieu_nguoi: thoát 2 (0.4s) · SUA_KET_QUA=SAI_DAU_VAO bắt buộc --nguoi và --ly-do — không ghi gì · đổi dữ liệu=False
+      · cong_cu: thoát 0 (1.0s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [1], "truoc": {"du_doan": {"thu_dung": ["LOSE", "[]"], "thu_sai": ["WIN", "[\"01\"]"], "thu_chung": ["WIN", "[\"55\"]
+
+■ SUA-giai-cc · công cụ sửa THIẾU GIẢI (trước đó thử nạp thẻ còn thiếu ô ⇒ phải từ chối, không đổi gì)
+  goc        : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1         : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1db       : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1k1db     : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  hep_dd     : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1db_sua   : SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✗] · đài đổi ['TP. HCM'] · nhật ký +1 · nhật ký chấm +1
+      · cong_cu_the_thieu: thoát 2 (0.5s) · SUA_KET_QUA=SAI_DAU_VAO thẻ giải chưa đủ: {"missing_groups": [], "short_groups": ["Giải tư(6/7)"], "empty_slots": []} · đổi dữ liệu=False
+      · cong_cu: thoát 0 (1.0s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [1], "truoc": {"du_doan": {"thu_dung": ["LOSE", "[]"], "thu_sai": ["LOSE", "[]"], "thu_chung": ["WIN", "[\"55\"]"], "
+  hep_dd_sua : SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✗] · đài đổi ['TP. HCM'] · nhật ký +1 · nhật ký chấm +1
+      · cong_cu_the_thieu: thoát 2 (0.5s) · SUA_KET_QUA=SAI_DAU_VAO thẻ giải chưa đủ: {"missing_groups": [], "short_groups": ["Giải tư(6/7)"], "empty_slots": []} · đổi dữ liệu=False
+      · cong_cu: thoát 0 (1.0s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [1], "truoc": {"du_doan": {"thu_dung": ["LOSE", "[]"], "thu_sai": ["LOSE", "[]"], "thu_chung": ["WIN", "[\"55\"]"], "
+  k1db_tg_sua: SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✗] · đài đổi ['TP. HCM'] · nhật ký +1 · nhật ký chấm +1
+      · cong_cu_the_thieu: thoát 2 (0.4s) · SUA_KET_QUA=SAI_DAU_VAO thẻ giải chưa đủ: {"missing_groups": [], "short_groups": ["Giải tư(6/7)"], "empty_slots": []} · đổi dữ liệu=False
+      · cong_cu: thoát 0 (1.1s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [1], "truoc": {"du_doan": {"thu_dung": ["LOSE", "[]"], "thu_sai": ["LOSE", "[]"], "thu_chung": ["WIN", "[\"55\"]"], "
+
+■ SUA-dai-tay · sửa tay SAI ĐÀI: ghi 'TP. HCM' (đường ngắn nhất có sẵn) + xoá 'Đồng Nai' (hàm xoá nếu có, không thì SQL DELETE)
+  goc        : SUA_THIEU       thiếu: nhật ký  [D1✗ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai']
+      · {"buoc": "ham_thuong", "tra_ve": "None", "in": []}
+      · {"buoc": "sql_delete_tay", "tra_ve": "1", "in": []}
+  k1         : SUA_THIEU       thiếu: nhật ký  [D1✗ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai']
+      · {"buoc": "ham_thuong", "tra_ve": "None", "in": []}
+      · {"buoc": "sql_delete_tay", "tra_ve": "1", "in": []}
+  k1db       : SUA_THIEU       thiếu: nhật ký  [D1✗ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai']
+      · {"buoc": "ham_thuong", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: mien_da_do — không ghi (K1-DB)"]}
+      · {"buoc": "ghi_de_khong_nhat_ky", "tra_ve": "True", "in": []}
+      · {"buoc": "sql_delete_tay", "tra_ve": "1", "in": []}
+  k1k1db     : SUA_THIEU       thiếu: nhật ký  [D1✗ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai']
+      · {"buoc": "ham_thuong", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: mien_da_do — không ghi (K1-DB)"]}
+      · {"buoc": "ghi_de_khong_nhat_ky", "tra_ve": "True", "in": []}
+      · {"buoc": "sql_delete_tay", "tra_ve": "1", "in": []}
+  hep_dd     : SUA_THIEU       thiếu: nhật ký  [D1✗ D2✓ D3✓ D4✓ D5- D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai']
+      · {"buoc": "ham_thuong", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: mien_da_do — không ghi (HẸP — chỉ khoá sau khi dò)"]}
+      · {"buoc": "ghi_de_khong_nhat_ky", "tra_ve": "True", "in": []}
+      · {"buoc": "sql_delete_tay", "tra_ve": "1", "in": []}
+  k1db_sua   : SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai'] · nhật ký +2
+      · {"buoc": "ham_thuong", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: mien_da_do — không ghi"]}
+      · {"buoc": "ghi_de_khong_nhat_ky", "loi": "ValueError: FU-539: ghi_de=True bắt buộc nhat_ky có «nguoi» và «ly_do» — không ghi"}
+      · {"buoc": "ghi_de_co_nhat_ky", "tra_ve": "True", "in": []}
+      · {"buoc": "ham_xoa_khong_nhat_ky", "loi": "ValueError: FU-539: xoá hàng kết quả bắt buộc nhat_ky có «nguoi» và «ly_do» — không xoá"}
+      · {"buoc": "ham_xoa_co_nhat_ky", "tra_ve": "True", "in": []}
+  hep_dd_sua : SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai'] · nhật ký +2
+      · {"buoc": "ham_thuong", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: mien_da_do — không ghi"]}
+      · {"buoc": "ghi_de_khong_nhat_ky", "loi": "ValueError: FU-539: ghi_de=True bắt buộc nhat_ky có «nguoi» và «ly_do» — không ghi"}
+      · {"buoc": "ghi_de_co_nhat_ky", "tra_ve": "True", "in": []}
+      · {"buoc": "ham_xoa_khong_nhat_ky", "loi": "ValueError: FU-539: xoá hàng kết quả bắt buộc nhat_ky có «nguoi» và «ly_do» — không xoá"}
+      · {"buoc": "ham_xoa_co_nhat_ky", "tra_ve": "True", "in": []}
+  k1db_tg_sua: SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai'] · nhật ký +2
+      · {"buoc": "ham_thuong", "tra_ve": "False", "in": ["[LUU_KQ_TU_CHOI] 2026-12-12 MN TP. HCM: mien_da_do — không ghi"]}
+      · {"buoc": "ghi_de_khong_nhat_ky", "loi": "ValueError: FU-539: ghi_de=True bắt buộc nhat_ky có «nguoi» và «ly_do» — không ghi"}
+      · {"buoc": "ghi_de_co_nhat_ky", "tra_ve": "True", "in": []}
+      · {"buoc": "ham_xoa_khong_nhat_ky", "loi": "ValueError: FU-539: xoá hàng kết quả bắt buộc nhat_ky có «nguoi» và «ly_do» — không xoá"}
+      · {"buoc": "ham_xoa_co_nhat_ky", "tra_ve": "True", "in": []}
+
+■ SUA-dai-cc · công cụ sửa SAI ĐÀI: --dai 'TP. HCM' --xoa-dai 'Đồng Nai' (xoá + ghi trong một giao dịch)
+  goc        : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1         : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1db       : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1k1db     : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  hep_dd     : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1db_sua   : SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai'] · nhật ký +2 · nhật ký chấm +1
+      · cong_cu: thoát 0 (1.0s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [2, 1], "truoc": {"du_doan": {"thu_dung": ["WIN", "[\"94\"]"], "thu_sai": ["LOSE", "[]"], "thu_chung": ["WIN", "[\"55
+  hep_dd_sua : SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai'] · nhật ký +2 · nhật ký chấm +1
+      · cong_cu: thoát 0 (1.2s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [2, 1], "truoc": {"du_doan": {"thu_dung": ["WIN", "[\"94\"]"], "thu_sai": ["LOSE", "[]"], "thu_chung": ["WIN", "[\"55
+  k1db_tg_sua: SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai'] · nhật ký +2 · nhật ký chấm +1
+      · cong_cu: thoát 0 (1.1s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [2, 1], "truoc": {"du_doan": {"thu_dung": ["WIN", "[\"94\"]"], "thu_sai": ["LOSE", "[]"], "thu_chung": ["WIN", "[\"55
+
+■ SUA-khoa-cc · công cụ sửa sai đài khi tiến trình khác giữ BEGIN EXCLUSIVE 8 giây ⇒ phải thoát 3, không đổi gì; thử lại sau khi nhả ⇒ xong
+  goc        : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1         : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1db       : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1k1db     : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  hep_dd     : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1db_sua   : SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai'] · nhật ký +2 · nhật ký chấm +1
+      · cong_cu_khi_khoa: thoát 3 (6.1s) · SUA_KET_QUA=LOI_GHI OperationalError: database is locked — giao dịch đã bỏ, không có gì đổi · đổi dữ liệu=False · nhật ký +0 · giữ khoá=True
+      · cong_cu_thu_lai: thoát 0 (1.1s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [2, 1], "truoc": {"du_doan": {"thu_dung": ["WIN", "[\"94\"]"], "thu_sai": ["LOSE", "[]"], "thu_chung": ["WIN", "[\"55
+  hep_dd_sua : SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai'] · nhật ký +2 · nhật ký chấm +1
+      · cong_cu_khi_khoa: thoát 3 (6.1s) · SUA_KET_QUA=LOI_GHI OperationalError: database is locked — giao dịch đã bỏ, không có gì đổi · đổi dữ liệu=False · nhật ký +0 · giữ khoá=True
+      · cong_cu_thu_lai: thoát 0 (0.8s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [2, 1], "truoc": {"du_doan": {"thu_dung": ["WIN", "[\"94\"]"], "thu_sai": ["LOSE", "[]"], "thu_chung": ["WIN", "[\"55
+  k1db_tg_sua: SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai'] · nhật ký +2 · nhật ký chấm +1
+      · cong_cu_khi_khoa: thoát 3 (6.1s) · SUA_KET_QUA=LOI_GHI OperationalError: database is locked — giao dịch đã bỏ, không có gì đổi · đổi dữ liệu=False · nhật ký +0 · giữ khoá=True
+      · cong_cu_thu_lai: thoát 0 (1.2s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [2, 1], "truoc": {"du_doan": {"thu_dung": ["WIN", "[\"94\"]"], "thu_sai": ["LOSE", "[]"], "thu_chung": ["WIN", "[\"55
+
+■ SUA-giet-cc · công cụ sửa sai đài bị GIẾT (TerminateProcess) ngay trước COMMIT ⇒ không đổi gì, không kẹt khoá; chạy lại ⇒ xong
+  goc        : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1         : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1db       : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1k1db     : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  hep_dd     : KHONG_AP_DUNG   bản mã không có công cụ sửa có chủ ý
+  k1db_sua   : SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai'] · nhật ký +2 · nhật ký chấm +1
+      · cong_cu_bi_giet_truoc_commit: thoát 1 · đổi dữ liệu=False · nhật ký +0 · tới COMMIT=True
+      · cong_cu_chay_lai: thoát 0 (1.1s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [2, 1], "truoc": {"du_doan": {"thu_dung": ["WIN", "[\"94\"]"], "thu_sai": ["LOSE", "[]"], "thu_chung": ["WIN", "[\"55
+  hep_dd_sua : SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai'] · nhật ký +2 · nhật ký chấm +1
+      · cong_cu_bi_giet_truoc_commit: thoát 1 · đổi dữ liệu=False · nhật ký +0 · tới COMMIT=True
+      · cong_cu_chay_lai: thoát 0 (1.0s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [2, 1], "truoc": {"du_doan": {"thu_dung": ["WIN", "[\"94\"]"], "thu_sai": ["LOSE", "[]"], "thu_chung": ["WIN", "[\"55
+  k1db_tg_sua: SUA_DU          đúng bản · có nhật ký · chấm khớp · FINAL nguyên  [D1✓ D2✓ D3✓ D4✓ D5✓ D6✓ D7- D8✓] · đài đổi ['TP. HCM', 'Đồng Nai'] · nhật ký +2 · nhật ký chấm +1
+      · cong_cu_bi_giet_truoc_commit: thoát 1 · đổi dữ liệu=False · nhật ký +0 · tới COMMIT=True
+      · cong_cu_chay_lai: thoát 0 (1.0s) · CAN_DANH_GIA_LAI model_daily_eval 2026-12-12 MN: 4 dòng đã ghi trước lần sửa — chưa tự chạy lại (cần tách hàm theo ngày) | SUA_KET_QUA=XONG {"nhat_ky_ids": [2, 1], "truoc": {"du_doan": {"thu_dung": ["WIN", "[\"94\"]"], "thu_sai": ["LOSE", "[]"], "thu_chung": ["WIN", "[\"55
+
+BẢNG TÓM TẮT (ca · goc · k1 · k1db · k1k1db · hep_dd · k1db_sua · hep_dd_sua · k1db_tg_sua):
+  SQL-xl       RUI_RO         RUI_RO         RUI_RO         RUI_RO         RUI_RO         RUI_RO         RUI_RO         AN_TOAN       
+  SQL-ten      RUI_RO         RUI_RO         RUI_RO         RUI_RO         RUI_RO         RUI_RO         RUI_RO         AN_TOAN       
+  API-p-bidanh RUI_RO         RUI_RO         RUI_RO         RUI_RO         RUI_RO         RUI_RO         RUI_RO         RUI_RO        
+  API-p-chuan  KHONG_SUA_DUOC KHONG_SUA_DUOC KHONG_SUA_DUOC KHONG_SUA_DUOC KHONG_SUA_DUOC KHONG_SUA_DUOC KHONG_SUA_DUOC KHONG_SUA_DUOC
+  API-u-bidanh RUI_RO         RUI_RO         AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN       
+  API-u0       AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN       
+  API-khoa     AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN       
+  BAO-ham      RUI_RO         RUI_RO         AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN        AN_TOAN       
+  TRUOC-dung   AN_TOAN        AN_TOAN        RUI_RO         RUI_RO         AN_TOAN        RUI_RO         AN_TOAN        RUI_RO        
+  TRUOC-sai    RUI_RO         RUI_RO         AN_TOAN        AN_TOAN        RUI_RO         AN_TOAN        RUI_RO         AN_TOAN       
+  SUA-so-tay   SUA_THIEU      SUA_THIEU      SUA_THIEU      SUA_THIEU      SUA_THIEU      SUA_THIEU      SUA_THIEU      SUA_THIEU     
+  SUA-so-cc    KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  SUA_DU         SUA_DU         SUA_DU        
+  SUA-giai-cc  KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  SUA_DU         SUA_DU         SUA_DU        
+  SUA-dai-tay  SUA_THIEU      SUA_THIEU      SUA_THIEU      SUA_THIEU      SUA_THIEU      SUA_DU         SUA_DU         SUA_DU        
+  SUA-dai-cc   KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  SUA_DU         SUA_DU         SUA_DU        
+  SUA-khoa-cc  KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  SUA_DU         SUA_DU         SUA_DU        
+  SUA-giet-cc  KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  KHONG_AP_DUNG  SUA_DU         SUA_DU         SUA_DU        
+  goc        : AN_TOAN 3 · KHONG_AP_DUNG 5 · KHONG_SUA_DUOC 1 · RUI_RO NHẸ 2 · RUI_RO NẶNG 4 · SUA_THIEU 2
+  k1         : AN_TOAN 3 · KHONG_AP_DUNG 5 · KHONG_SUA_DUOC 1 · RUI_RO NHẸ 2 · RUI_RO NẶNG 4 · SUA_THIEU 2
+  k1db       : AN_TOAN 5 · KHONG_AP_DUNG 5 · KHONG_SUA_DUOC 1 · RUI_RO NHẸ 3 · RUI_RO NẶNG 1 · SUA_THIEU 2
+  k1k1db     : AN_TOAN 5 · KHONG_AP_DUNG 5 · KHONG_SUA_DUOC 1 · RUI_RO NHẸ 3 · RUI_RO NẶNG 1 · SUA_THIEU 2
+  hep_dd     : AN_TOAN 5 · KHONG_AP_DUNG 5 · KHONG_SUA_DUOC 1 · RUI_RO NHẸ 3 · RUI_RO NẶNG 1 · SUA_THIEU 2
+  k1db_sua   : AN_TOAN 5 · KHONG_SUA_DUOC 1 · RUI_RO NHẸ 3 · RUI_RO NẶNG 1 · SUA_DU 6 · SUA_THIEU 1
+  hep_dd_sua : AN_TOAN 5 · KHONG_SUA_DUOC 1 · RUI_RO NHẸ 3 · RUI_RO NẶNG 1 · SUA_DU 6 · SUA_THIEU 1
+  k1db_tg_sua: AN_TOAN 7 · KHONG_SUA_DUOC 1 · RUI_RO NHẸ 2 · SUA_DU 6 · SUA_THIEU 1
+
+■ GO-VE — cài rồi gỡ về chính bản vá trên cây mã GỐC (bản giữ trước cài · trả tệp ba pha · công cụ --go-ve-chot-chan trước khi xoá công cụ)
+  k1db        có_sửa=1: tệp về đúng sha cũ ✓ · tệp đổi khi cài ['database.py', 'scheduler.py'] · tệp lạ còn lại không · bản giữ khớp sha True
+      lược đồ DB: khi cài thêm không · sau gỡ còn thêm không · mất không · đổi không
+      lottery_results nền→cài→gỡ ['6c69df05db4aed13', 'b6fafe6299002d5a', 'b6fafe6299002d5a'] · final_bundles ['9e554306566bbc03', '9e554306566bbc03', '9e554306566bbc03'] · chữ ký hàm ghi gốc → ghi_de → gốc · hàm mới còn sau gỡ [False, False]
+      sau cài: [{"buoc": "ham_thuong_sau_khi_do", "tra_ve": "False"}, {"buoc": "ghi_de_true", "tra_ve": "True"}] · sau gỡ: [{"buoc": "hanh_vi_goc_tren_ban_chep", "tra_ve": "None", "ghi_de_duoc_sau_khi_do": true}] · gỡ:  ⇒ SẠCH
+  k1db        có_sửa=0: tệp về đúng sha cũ ✓ · tệp đổi khi cài ['database.py', 'scheduler.py'] · tệp lạ còn lại không · bản giữ khớp sha True
+      lược đồ DB: khi cài thêm không · sau gỡ còn thêm không · mất không · đổi không
+      lottery_results nền→cài→gỡ ['6c69df05db4aed13', '6c69df05db4aed13', '6c69df05db4aed13'] · final_bundles ['9e554306566bbc03', '9e554306566bbc03', '9e554306566bbc03'] · chữ ký hàm ghi gốc → ghi_de → gốc · hàm mới còn sau gỡ [False, False]
+      sau cài: [{"buoc": "ham_thuong_sau_khi_do", "tra_ve": "False"}] · sau gỡ: [{"buoc": "hanh_vi_goc_tren_ban_chep", "tra_ve": "None", "ghi_de_duoc_sau_khi_do": true}] · gỡ:  ⇒ SẠCH
+  hep_dd      có_sửa=1: tệp về đúng sha cũ ✓ · tệp đổi khi cài ['database.py', 'scheduler.py'] · tệp lạ còn lại không · bản giữ khớp sha True
+      lược đồ DB: khi cài thêm không · sau gỡ còn thêm không · mất không · đổi không
+      lottery_results nền→cài→gỡ ['6c69df05db4aed13', 'b6fafe6299002d5a', 'b6fafe6299002d5a'] · final_bundles ['9e554306566bbc03', '9e554306566bbc03', '9e554306566bbc03'] · chữ ký hàm ghi gốc → ghi_de → gốc · hàm mới còn sau gỡ [False, False]
+      sau cài: [{"buoc": "ham_thuong_sau_khi_do", "tra_ve": "False"}, {"buoc": "ghi_de_true", "tra_ve": "True"}] · sau gỡ: [{"buoc": "hanh_vi_goc_tren_ban_chep", "tra_ve": "None", "ghi_de_duoc_sau_khi_do": true}] · gỡ:  ⇒ SẠCH
+  hep_dd      có_sửa=0: tệp về đúng sha cũ ✓ · tệp đổi khi cài ['database.py', 'scheduler.py'] · tệp lạ còn lại không · bản giữ khớp sha True
+      lược đồ DB: khi cài thêm không · sau gỡ còn thêm không · mất không · đổi không
+      lottery_results nền→cài→gỡ ['6c69df05db4aed13', '6c69df05db4aed13', '6c69df05db4aed13'] · final_bundles ['9e554306566bbc03', '9e554306566bbc03', '9e554306566bbc03'] · chữ ký hàm ghi gốc → ghi_de → gốc · hàm mới còn sau gỡ [False, False]
+      sau cài: [{"buoc": "ham_thuong_sau_khi_do", "tra_ve": "False"}] · sau gỡ: [{"buoc": "hanh_vi_goc_tren_ban_chep", "tra_ve": "None", "ghi_de_duoc_sau_khi_do": true}] · gỡ:  ⇒ SẠCH
+  k1db_sua    có_sửa=1: tệp về đúng sha cũ ✓ · tệp đổi khi cài ['_fu539_sua_ket_qua.py', 'database.py', 'scheduler.py'] · tệp lạ còn lại không · bản giữ khớp sha True
+      lược đồ DB: khi cài thêm ['table:lottery_results_sua_cham_log', 'table:lottery_results_sua_log'] · sau gỡ còn thêm ['table:lottery_results_sua_cham_log', 'table:lottery_results_sua_log'] · mất không · đổi không
+      lottery_results nền→cài→gỡ ['6c69df05db4aed13', 'b6fafe6299002d5a', 'b6fafe6299002d5a'] · final_bundles ['9e554306566bbc03', '9e554306566bbc03', '9e554306566bbc03'] · chữ ký hàm ghi gốc → ghi_de + nhat_ky → gốc · hàm mới còn sau gỡ [False, False]
+      sau cài: [{"buoc": "ham_thuong_sau_khi_do", "tra_ve": "False"}, {"buoc": "cong_cu", "ma_thoat": 0, "ra": ["SUA_KET_QUA=XONG {\"nhat_ky_ids\": [1], \"truoc\": {\"du_doan\": {\"thu_dung\": [\"LOSE\", \"[]\"], \"thu_sai\": [\"WIN\", \"[\\\"01\\\"]\"], "]}] · sau gỡ: [{"buoc": "hanh_vi_goc_tren_ban_chep", "tra_ve": "None", "ghi_de_duoc_sau_khi_do": true}] · gỡ: công cụ --go-ve-chot-chan: thoát 0 · GIU_BANG lottery_results_sua_log: còn 1 dòng nhật ký — giữ lại làm bằng chứng | GIU_BANG lottery_results_sua_cham_log: còn 1 dòng nhật ký — giữ lại làm bằng chứng  ⇒ SẠCH TỆP, DB GIỮ BẢNG NHẬT KÝ
+  k1db_sua    có_sửa=0: tệp về đúng sha cũ ✓ · tệp đổi khi cài ['_fu539_sua_ket_qua.py', 'database.py', 'scheduler.py'] · tệp lạ còn lại không · bản giữ khớp sha True
+      lược đồ DB: khi cài thêm không · sau gỡ còn thêm không · mất không · đổi không
+      lottery_results nền→cài→gỡ ['6c69df05db4aed13', '6c69df05db4aed13', '6c69df05db4aed13'] · final_bundles ['9e554306566bbc03', '9e554306566bbc03', '9e554306566bbc03'] · chữ ký hàm ghi gốc → ghi_de + nhat_ky → gốc · hàm mới còn sau gỡ [False, False]
+      sau cài: [{"buoc": "ham_thuong_sau_khi_do", "tra_ve": "False"}] · sau gỡ: [{"buoc": "hanh_vi_goc_tren_ban_chep", "tra_ve": "None", "ghi_de_duoc_sau_khi_do": true}] · gỡ: công cụ --go-ve-chot-chan: thoát 0 · CHOT_CHAN=DA_GO | xoá _fu539_sua_ket_qua.py ⇒ SẠCH
+  hep_dd_sua  có_sửa=1: tệp về đúng sha cũ ✓ · tệp đổi khi cài ['_fu539_sua_ket_qua.py', 'database.py', 'scheduler.py'] · tệp lạ còn lại không · bản giữ khớp sha True
+      lược đồ DB: khi cài thêm ['table:lottery_results_sua_cham_log', 'table:lottery_results_sua_log'] · sau gỡ còn thêm ['table:lottery_results_sua_cham_log', 'table:lottery_results_sua_log'] · mất không · đổi không
+      lottery_results nền→cài→gỡ ['6c69df05db4aed13', 'b6fafe6299002d5a', 'b6fafe6299002d5a'] · final_bundles ['9e554306566bbc03', '9e554306566bbc03', '9e554306566bbc03'] · chữ ký hàm ghi gốc → ghi_de + nhat_ky → gốc · hàm mới còn sau gỡ [False, False]
+      sau cài: [{"buoc": "ham_thuong_sau_khi_do", "tra_ve": "False"}, {"buoc": "cong_cu", "ma_thoat": 0, "ra": ["SUA_KET_QUA=XONG {\"nhat_ky_ids\": [1], \"truoc\": {\"du_doan\": {\"thu_dung\": [\"LOSE\", \"[]\"], \"thu_sai\": [\"WIN\", \"[\\\"01\\\"]\"], "]}] · sau gỡ: [{"buoc": "hanh_vi_goc_tren_ban_chep", "tra_ve": "None", "ghi_de_duoc_sau_khi_do": true}] · gỡ: công cụ --go-ve-chot-chan: thoát 0 · GIU_BANG lottery_results_sua_log: còn 1 dòng nhật ký — giữ lại làm bằng chứng | GIU_BANG lottery_results_sua_cham_log: còn 1 dòng nhật ký — giữ lại làm bằng chứng  ⇒ SẠCH TỆP, DB GIỮ BẢNG NHẬT KÝ
+  hep_dd_sua  có_sửa=0: tệp về đúng sha cũ ✓ · tệp đổi khi cài ['_fu539_sua_ket_qua.py', 'database.py', 'scheduler.py'] · tệp lạ còn lại không · bản giữ khớp sha True
+      lược đồ DB: khi cài thêm không · sau gỡ còn thêm không · mất không · đổi không
+      lottery_results nền→cài→gỡ ['6c69df05db4aed13', '6c69df05db4aed13', '6c69df05db4aed13'] · final_bundles ['9e554306566bbc03', '9e554306566bbc03', '9e554306566bbc03'] · chữ ký hàm ghi gốc → ghi_de + nhat_ky → gốc · hàm mới còn sau gỡ [False, False]
+      sau cài: [{"buoc": "ham_thuong_sau_khi_do", "tra_ve": "False"}] · sau gỡ: [{"buoc": "hanh_vi_goc_tren_ban_chep", "tra_ve": "None", "ghi_de_duoc_sau_khi_do": true}] · gỡ: công cụ --go-ve-chot-chan: thoát 0 · CHOT_CHAN=DA_GO | xoá _fu539_sua_ket_qua.py ⇒ SẠCH
+  k1db_tg_sua có_sửa=1: tệp về đúng sha cũ ✓ · tệp đổi khi cài ['_fu539_sua_ket_qua.py', 'database.py', 'scheduler.py'] · tệp lạ còn lại không · bản giữ khớp sha True
+      lược đồ DB: khi cài thêm ['table:lottery_results_sua_cham_log', 'table:lottery_results_sua_cho_phep', 'table:lottery_results_sua_log', 'trigger:fu539_chan_sua_sau_do', 'trigger:fu539_chan_them_sau_do', 'trigger:fu539_chan_xoa_sau_do'] · sau gỡ còn thêm ['table:lottery_results_sua_cham_log', 'table:lottery_results_sua_log'] · mất không · đổi không
+      lottery_results nền→cài→gỡ ['6c69df05db4aed13', 'b6fafe6299002d5a', 'b6fafe6299002d5a'] · final_bundles ['9e554306566bbc03', '9e554306566bbc03', '9e554306566bbc03'] · chữ ký hàm ghi gốc → ghi_de + nhat_ky → gốc · hàm mới còn sau gỡ [False, False]
+      sau cài: [{"buoc": "ham_thuong_sau_khi_do", "tra_ve": "False"}, {"buoc": "cong_cu", "ma_thoat": 0, "ra": ["SUA_KET_QUA=XONG {\"nhat_ky_ids\": [1], \"truoc\": {\"du_doan\": {\"thu_dung\": [\"LOSE\", \"[]\"], \"thu_sai\": [\"WIN\", \"[\\\"01\\\"]\"], "]}] · sau gỡ: [{"buoc": "hanh_vi_goc_tren_ban_chep", "tra_ve": "None", "ghi_de_duoc_sau_khi_do": true}] · gỡ: công cụ --go-ve-chot-chan: thoát 0 · GIU_BANG lottery_results_sua_log: còn 1 dòng nhật ký — giữ lại làm bằng chứng | GIU_BANG lottery_results_sua_cham_log: còn 1 dòng nhật ký — giữ lại làm bằng chứng  ⇒ SẠCH TỆP, DB GIỮ BẢNG NHẬT KÝ
+  k1db_tg_sua có_sửa=0: tệp về đúng sha cũ ✓ · tệp đổi khi cài ['_fu539_sua_ket_qua.py', 'database.py', 'scheduler.py'] · tệp lạ còn lại không · bản giữ khớp sha True
+      lược đồ DB: khi cài thêm ['table:lottery_results_sua_cho_phep', 'trigger:fu539_chan_sua_sau_do', 'trigger:fu539_chan_them_sau_do', 'trigger:fu539_chan_xoa_sau_do'] · sau gỡ còn thêm không · mất không · đổi không
+      lottery_results nền→cài→gỡ ['6c69df05db4aed13', '6c69df05db4aed13', '6c69df05db4aed13'] · final_bundles ['9e554306566bbc03', '9e554306566bbc03', '9e554306566bbc03'] · chữ ký hàm ghi gốc → ghi_de + nhat_ky → gốc · hàm mới còn sau gỡ [False, False]
+      sau cài: [{"buoc": "ham_thuong_sau_khi_do", "tra_ve": "False"}] · sau gỡ: [{"buoc": "hanh_vi_goc_tren_ban_chep", "tra_ve": "None", "ghi_de_duoc_sau_khi_do": true}] · gỡ: công cụ --go-ve-chot-chan: thoát 0 · CHOT_CHAN=DA_GO | xoá _fu539_sua_ket_qua.py ⇒ SẠCH
+THU_SUA_CO_CHU_Y_539: xong 136 lượt ca + 10 lượt gỡ về · kho web/backend KHÔNG ĐỔI · 340 giây

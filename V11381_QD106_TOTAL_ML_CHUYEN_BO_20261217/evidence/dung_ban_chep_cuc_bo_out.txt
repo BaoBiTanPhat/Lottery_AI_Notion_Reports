@@ -1,0 +1,8 @@
+FU-496 · dựng bản chạy cục bộ — thư mục làm việc: <scratch phiên>/fu496_1712
+[mã] 14 tệp FU-496 trong bản chép khớp sha đang phục vụ: 14/14 
+[dữ liệu] bản chép DB cục bộ — kết quả xổ tới 2026-12-12 · dòng dự đoán mới nhất 2026-12-12T17:33:33.811472+07:00 (KHÔNG phải dữ liệu 17/12)
+[L1] auto_scheduler bản chép = '0' (sửa 1 dòng) — scheduler.py:8550/8560/9831
+[L2] khoá AI đã trắng 6 dòng · còn giá trị 0 · telegram trắng 2 dòng · còn 0
+[L3] biến môi trường tiến trình có KEY/TOKEN/SECRET/PASS: 0 · .env bản chép chỉ 1 dòng SESSION_SECRET giả
+[L4] thử chặn mạng (2 IP ngoài · 3 tên miền hãng AI · 1 vòng lặp nội bộ): CHAN CHAN CHAN CHAN CHAN NOI_BO_MO
+DUNG_BAN_CHEP=DAT

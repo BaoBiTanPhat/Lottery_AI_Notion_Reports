@@ -1,0 +1,427 @@
+{
+ "ngay_D": "2026-12-12",
+ "gio_gia": "17:55:30 (T10: 17:55:40) giờ VN",
+ "cat_ve_trang_thai_1755": {
+  "ket_qua_MB_ngay_D_va_sau_D": 1,
+  "predictions_sau_D": 0,
+  "final_bundles_sau_D": 0,
+  "model_daily_eval_tu_D": 33,
+  "scheduler_logs_sau_1755_VN": 44,
+  "draw_availability_sau_D": 0
+ },
+ "giay_chep": 15.8,
+ "kich_ban": {
+  "W0": {
+   "kich_ban": "W0",
+   "ngay": "2026-12-12",
+   "gio_gia_vn": "17:55:30",
+   "nap_main": "THAT",
+   "so_mo_dun_doi_gio": 54,
+   "kiem_gio_gia": "17:55:30",
+   "loi_chay": null,
+   "goi_ai_gia": [],
+   "goi_bundle": [],
+   "bundle_MB_sau": {
+    "so_dong": 1,
+    "bt": "71",
+    "version": 2
+   },
+   "draw_availability_MB": {
+    "prediction_completed": 1,
+    "ai_chain_rows": 4,
+    "final_bundle_exists": 1,
+    "notes": "mb_watchdog_precheck"
+   },
+   "log_moi": [
+    {
+     "job": "mb_watchdog",
+     "muc": "INFO",
+     "tin": "✅ [MB_WATCHDOG] 2026-12-12: prediction already complete (ai_chain=4, bundle=1)"
+    }
+   ],
+   "so_log_moi": 1,
+   "trang_thai_dung": {
+    "mb_theo_nguon": [
+     [
+      "ai_chain",
+      4
+     ],
+     [
+      "rerun_post_mt",
+      7
+     ]
+    ],
+    "ket_qua_ngay_D": [
+     [
+      "MN",
+      4
+     ],
+     [
+      "MT",
+      3
+     ]
+    ]
+   },
+   "rc": 0
+  },
+  "W1": {
+   "kich_ban": "W1",
+   "ngay": "2026-12-12",
+   "gio_gia_vn": "17:55:30",
+   "nap_main": "THAT",
+   "so_mo_dun_doi_gio": 54,
+   "kiem_gio_gia": "17:55:30",
+   "loi_chay": null,
+   "goi_ai_gia": [],
+   "goi_bundle": [],
+   "bundle_MB_sau": {
+    "so_dong": 0,
+    "bt": null,
+    "version": null
+   },
+   "draw_availability_MB": {
+    "prediction_completed": 0,
+    "ai_chain_rows": 4,
+    "final_bundle_exists": 0,
+    "notes": "mb_watchdog_ai_chain_done"
+   },
+   "log_moi": [
+    {
+     "job": "mb_watchdog",
+     "muc": "WARNING",
+     "tin": "🚑 [MB_WATCHDOG] 2026-12-12: MB prediction incomplete (ai_chain=4, rerun=7, bundle=0, holiday_advisory=0). Running AI chain now. Upstream: MN:4/4,D2=OK | MT:3/3,D2=OK"
+    },
+    {
+     "job": "ai_predict",
+     "muc": "WARNING",
+     "tin": "🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-12): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun."
+    }
+   ],
+   "so_log_moi": 2,
+   "trang_thai_dung": {
+    "xoa_bundle_MB": 1,
+    "mb_theo_nguon": [
+     [
+      "ai_chain",
+      4
+     ],
+     [
+      "rerun_post_mt",
+      7
+     ]
+    ],
+    "ket_qua_ngay_D": [
+     [
+      "MN",
+      4
+     ],
+     [
+      "MT",
+      3
+     ]
+    ]
+   },
+   "rc": 0
+  },
+  "W2": {
+   "kich_ban": "W2",
+   "ngay": "2026-12-12",
+   "gio_gia_vn": "17:55:30",
+   "nap_main": "THAT",
+   "so_mo_dun_doi_gio": 54,
+   "kiem_gio_gia": "17:55:30",
+   "loi_chay": null,
+   "goi_ai_gia": [],
+   "goi_bundle": [
+    {
+     "mien": "MB",
+     "notes": "mb_watchdog_bundle_repair",
+     "bt": "71",
+     "version": 1,
+     "frozen": null
+    }
+   ],
+   "bundle_MB_sau": {
+    "so_dong": 1,
+    "bt": "71",
+    "version": 1
+   },
+   "draw_availability_MB": {
+    "prediction_completed": 1,
+    "ai_chain_rows": 8,
+    "final_bundle_exists": 1,
+    "notes": "mb_watchdog_bundle_repair_done"
+   },
+   "log_moi": [
+    {
+     "job": "mb_watchdog",
+     "muc": "WARNING",
+     "tin": "📦 [MB_WATCHDOG] 2026-12-12: repaired missing MB bundle BT=71"
+    }
+   ],
+   "so_log_moi": 1,
+   "trang_thai_dung": {
+    "xoa_bundle_MB": 1,
+    "chen_doi_ten_ai_chain": 4,
+    "ly_do_doi_ten": "UNIQUE constraint failed: predictions.date, predictions.target_region, predictions.ai_model",
+    "mb_theo_nguon": [
+     [
+      "ai_chain",
+      8
+     ],
+     [
+      "rerun_post_mt",
+      7
+     ]
+    ],
+    "ket_qua_ngay_D": [
+     [
+      "MN",
+      4
+     ],
+     [
+      "MT",
+      3
+     ]
+    ]
+   },
+   "rc": 0
+  },
+  "W3": {
+   "kich_ban": "W3",
+   "ngay": "2026-12-12",
+   "gio_gia_vn": "17:55:30",
+   "nap_main": "THAT",
+   "so_mo_dun_doi_gio": 54,
+   "kiem_gio_gia": "17:55:30",
+   "loi_chay": null,
+   "goi_ai_gia": [
+    {
+     "mien": "MB",
+     "ngay": "2026-12-12",
+     "run_source": "ai_chain"
+    }
+   ],
+   "goi_bundle": [
+    {
+     "mien": "MB",
+     "notes": "auto_ai_chain",
+     "bt": "73",
+     "version": 1,
+     "frozen": null
+    }
+   ],
+   "bundle_MB_sau": {
+    "so_dong": 1,
+    "bt": "73",
+    "version": 1
+   },
+   "draw_availability_MB": {
+    "prediction_completed": 0,
+    "ai_chain_rows": 0,
+    "final_bundle_exists": 1,
+    "notes": "mb_watchdog_ai_chain_done"
+   },
+   "log_moi": [
+    {
+     "job": "mb_watchdog",
+     "muc": "WARNING",
+     "tin": "🚑 [MB_WATCHDOG] 2026-12-12: MB prediction incomplete (ai_chain=0, rerun=7, bundle=0, holiday_advisory=0). Running AI chain now. Upstream: MN:4/4,D2=OK | MT:3/3,D2=OK"
+    },
+    {
+     "job": null,
+     "muc": "INFO",
+     "tin": "⏰ AI Predict Job triggered: MB (2026-12-12) [source=ai_chain]"
+    },
+    {
+     "job": "ai_predict",
+     "muc": "INFO",
+     "tin": "🔑 [RUN_ID_SET] region=MB run_id=MB_2026-12-12_70275f53 (ai-predict batch)"
+    },
+    {
+     "job": "ai_predict",
+     "muc": "INFO",
+     "tin": "[AI_ONCE_DAILY_ATTEMPT] MB 2026-12-12: source=ai_chain state=RUNNING run_id=MB_2026-12-12_70275f53"
+    },
+    {
+     "job": "ai_predict",
+     "muc": "INFO",
+     "tin": "✅ [RULE_QUALITY] MB (2026-12-12 wd=5): 2/5 READY_STRONG. Tiers: LIMITED_WEIGHT=2, READY_STRONG=2, READY_WITH_CAUTION=1"
+    },
+    {
+     "job": null,
+     "muc": "INFO",
+     "tin": "📦 Auto final bundle generated: MB BT=73 (v1)"
+    },
+    {
+     "job": "ai_predict",
+     "muc": "INFO",
+     "tin": "[AI_ONCE_DAILY_ATTEMPT] MB 2026-12-12: source=ai_chain state=SUCCESS run_id=MB_2026-12-12_70275f53"
+    },
+    {
+     "job": "ai_predict",
+     "muc": "INFO",
+     "tin": "🔒 [RUN_ID_END] region=MB run_id=MB_2026-12-12_70275f53 (ai-predict batch)"
+    },
+    {
+     "job": null,
+     "muc": "INFO",
+     "tin": "🔍 [SHADOW_COMPLETION_TRIGGER] MB: Token batch done (source=ai_chain) → starting shadow auto-eval (FULL, 0/11 existing). X1=partial-fail-safe, X3=ai_chain-path."
+    },
+    {
+     "job": "shadow_eval",
+     "muc": "INFO",
+     "tin": "⏸ [SHADOW_EVAL_G4_DUNG] MB: máy bóng đã dừng theo G4 (V11221) — trigger=ai_chain"
+    }
+   ],
+   "so_log_moi": 10,
+   "trang_thai_dung": {
+    "xoa_bundle_MB": 1,
+    "xoa_ai_chain_MB": 4,
+    "xoa_log_ai_predict_MB": 17,
+    "mb_theo_nguon": [
+     [
+      "rerun_post_mt",
+      7
+     ]
+    ],
+    "ket_qua_ngay_D": [
+     [
+      "MN",
+      4
+     ],
+     [
+      "MT",
+      3
+     ]
+    ]
+   },
+   "rc": 0
+  },
+  "W4": {
+   "kich_ban": "W4",
+   "ngay": "2026-12-12",
+   "gio_gia_vn": "17:55:30",
+   "nap_main": "THAT",
+   "so_mo_dun_doi_gio": 54,
+   "kiem_gio_gia": "17:55:30",
+   "loi_chay": null,
+   "goi_ai_gia": [],
+   "goi_bundle": [],
+   "bundle_MB_sau": {
+    "so_dong": 0,
+    "bt": null,
+    "version": null
+   },
+   "draw_availability_MB": {
+    "prediction_completed": 0,
+    "ai_chain_rows": 4,
+    "final_bundle_exists": 0,
+    "notes": "mb_watchdog_precheck"
+   },
+   "log_moi": [
+    {
+     "job": "mb_watchdog",
+     "muc": "WARNING",
+     "tin": "🚫 [MB_WATCHDOG] 2026-12-12: upstream not complete — MN:4/4,D2=OK | MT:0/3,D2=OK"
+    }
+   ],
+   "so_log_moi": 1,
+   "trang_thai_dung": {
+    "xoa_bundle_MB": 1,
+    "xoa_ket_qua_MT": 3,
+    "mb_theo_nguon": [
+     [
+      "ai_chain",
+      4
+     ],
+     [
+      "rerun_post_mt",
+      7
+     ]
+    ],
+    "ket_qua_ngay_D": [
+     [
+      "MN",
+      4
+     ]
+    ]
+   },
+   "rc": 0
+  },
+  "T10": {
+   "kich_ban": "T10",
+   "ngay": "2026-12-12",
+   "gio_gia_vn": "17:55:40",
+   "nap_main": "THAT",
+   "so_mo_dun_doi_gio": 54,
+   "kiem_gio_gia": "17:55:40",
+   "loi_chay": null,
+   "goi_ai_gia": [],
+   "goi_bundle": [
+    {
+     "mien": "MB",
+     "notes": "v10782_t10_chot",
+     "bt": "71",
+     "version": 1,
+     "frozen": null
+    }
+   ],
+   "bundle_MB_sau": {
+    "so_dong": 1,
+    "bt": "71",
+    "version": 1
+   },
+   "draw_availability_MB": {
+    "prediction_completed": 0,
+    "ai_chain_rows": 4,
+    "final_bundle_exists": 0,
+    "notes": "mb_watchdog_ai_chain_done"
+   },
+   "log_moi": [
+    {
+     "job": "mb_watchdog",
+     "muc": "WARNING",
+     "tin": "🚑 [MB_WATCHDOG] 2026-12-12: MB prediction incomplete (ai_chain=4, rerun=7, bundle=0, holiday_advisory=0). Running AI chain now. Upstream: MN:4/4,D2=OK | MT:3/3,D2=OK"
+    },
+    {
+     "job": "ai_predict",
+     "muc": "WARNING",
+     "tin": "🚫 [AI_ONCE_DAILY_BLOCK] MB (2026-12-12): token/provider AI already attempted today (state=SUCCESS). Owner contract: no manual refill, no DD Trước/DD Sau token rerun."
+    },
+    {
+     "job": "t10_chot",
+     "muc": "INFO",
+     "tin": "🔒 [T10_CHOT] MB 2026-12-12: bundle chốt BT=71 (v1) — mốc FINAL 17:58 sẽ khoá"
+    }
+   ],
+   "so_log_moi": 3,
+   "trang_thai_dung": {
+    "xoa_bundle_MB": 1,
+    "mb_theo_nguon": [
+     [
+      "ai_chain",
+      4
+     ],
+     [
+      "rerun_post_mt",
+      7
+     ]
+    ],
+    "ket_qua_ngay_D": [
+     [
+      "MN",
+      4
+     ],
+     [
+      "MT",
+      3
+     ]
+    ]
+   },
+   "rc": 0
+  }
+ },
+ "db_kho_khong_doi": true,
+ "da_xoa_thu_muc_nhap": true
+}
