@@ -1,3 +1,5 @@
+> **ĐÍNH CHÍNH H0116-HERMES (17/12/2026 14:45):** theo owner, đã tắt job Telegram, xoá 6 tin backup khỏi chat, khôi phục nhắc 25 ngày (10/01/2027) và trở lại backup LOCAL VPS. Báo cáo này chỉ là lịch sử.
+
 # H0115-HERMES — BACKUP NGOÀI VPS THỰC TẾ (TELEGRAM OWNER) + TỰ ĐỘNG HOÁ HẰNG TUẦN
 
 **Ngày:** 17/12/2026 14:32–14:45 · **Người viết:** Hermes · **Hạ tầng:** Hermes · **Mã:** H0115-HERMES

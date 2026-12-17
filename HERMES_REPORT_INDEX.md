@@ -6,7 +6,8 @@
 
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
-| H0115 | -HERMES | 2026-12-17 | BACKUP NGOÀI VPS THỰC TẾ qua Telegram owner (6 tệp, msg 197–202) + tự động CN 04:15 | Hermes | `HERMES_REPORTS/H0115-HERMES_BACKUP_NGOAI_VPS/REPORT_H0115-HERMES.md` | Đã trên main |
+| H0116 | -HERMES | 2026-12-17 | HOÀN NGUYÊN: tắt backup Telegram, trở lại backup local VPS, khôi phục nhắc 25 ngày (10/01/2027) | Hermes | `HERMES_REPORTS/H0116-HERMES_HOAN_NGUYEN_BACKUP/REPORT_H0116-HERMES.md` | Đã trên main |
+| H0115 | -HERMES | 2026-12-17 | BACKUP NGOÀI VPS THỰC TẾ qua Telegram owner (6 tệp, msg 197–202) + tự động CN 04:15 | Hermes | `HERMES_REPORTS/H0115-HERMES_BACKUP_NGOAI_VPS/REPORT_H0115-HERMES.md` | **Đã hoàn nguyên (H0116)** — tin đã xoá, job paused |
 | H0114 | -HERMES | 2026-12-17 | TỔNG HỢP TOÀN BỘ: hiện trạng, đã/đang/chưa làm, backup, kế hoạch & định hướng | Hermes | `HERMES_REPORTS/H0114-HERMES_TONG_HOP_TOAN_BO_20261217/REPORT_H0114-HERMES.md` | Đã trên main |
 | H0113 | -HERMES | 2026-12-17 | Đính chính: dừng service bản sao `lottery` · đăng ký live bổ sung · sửa trạng thái H0110 | Hermes | `HERMES_REPORTS/H0113-HERMES_DINH_CHINH/REPORT_H0113-HERMES.md` | Đã trên main (commit `5e23eef`) |
 | H0112 | -CC | 2026-12-17 | Claude Code đánh giá hạ tầng Hermes (đo 12:40–13:15; công bố trước quy ước hậu tố) | Claude Code | `DANH_GIA_HERMES_20261217/REPORT_DANH_GIA_HERMES_20261217.md` | Đã trên main; gán mã H-CC bổ sung |
