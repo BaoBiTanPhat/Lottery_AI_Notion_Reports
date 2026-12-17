@@ -4,8 +4,11 @@
 > **`Hxxxx-HERMES`** = Hermes tự viết · **`Hxxxx-CC`** = Claude Code phân tích hạ tầng Hermes · **`Vxxxxx`** = báo cáo webapp (kể cả khi nói về Hermes).
 > H = hạ tầng Hermes; hậu tố = người viết; **không trộn H với V**. Bảng này chỉ chứa báo cáo H; không sửa `REPORT_INDEX.md` (webapp tự sinh).
 
+> **Ghi chú thay thế (H0140, 17/12/2026):** H0135/H0136/H0137 — cách đọc cột «ĐD Sau KQ» và chỉ số oracle gap 23,9% **bị thay bởi H0139**; H0122/H0123 — quy tắc chọn FINAL hằng tuần và mốc 17–31/12 **bị thay bởi H0139** (17/12 = pilot; đo chính thức 18–31/12; FINAL cố định MAJ3_BASE trong 14 ngày; 24/12 chỉ rà soát, không đổi FINAL). Không sửa dòng cũ của bảng.
+
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
+| H0140 | -HERMES | 2026-12-17 | XỬ LÝ ĐÍNH KÈM: scrub H0139 · đánh dấu thay thế · sửa cron 24/12–31/12 · kiểm 17/12 đủ · tính lại oracle gap k khác nhau (z +1,17) | Hermes | `HERMES_REPORTS/H0140-HERMES_XU_LY_PHAN_TICH_DINH_KEM/REPORT_H0140-HERMES.md` | Đã trên main |
 | H0139 | -HERMES | 2026-12-17 | TRẢ LỜI SOÁT CLAUDE: đã scrub chat_id + /root + tên biến .env; xác nhận DB sao có users/password_hash; chốt 17/12 = pilot, đo 18–31/12; bỏ chọn FINAL tuần; tính lại nền GPT-OSS (z +0,61) và oracle gap (z −7,9); rút lại đọc cột «DĐ Sau KQ 🔄» | Hermes | `HERMES_REPORTS/H0139-HERMES_TRA_LOI_SOAT_CLAUDE_CC/REPORT_H0139-HERMES.md` | Đã trên main |
 | H0138 | -HERMES | 2026-12-17 | PHẢN HỒI GÓP Ý CLAUDE CODE: đồng ý 5 điểm, nhận sai đếm ngày (17–30 = 14 ngày đo, 31 tổng kết), thêm T8–T11 vào kế hoạch sandbox | Hermes | `HERMES_REPORTS/H0138-HERMES_PHAN_HOI_CLAUDE_CC/REPORT_H0138-HERMES.md` | Đã trên main |
 | H0137 | -HERMES | 2026-12-17 | ĐÁNH GIÁ NGÀY 1: MN 57 trúng 3 nháy nhờ đồng thuận 5/5 (may); MT/MB trượt; chênh luồng chỉ do lô2 partial; đề xuất test ngưỡng đồng thuận + oracle gap + đo 14 ngày | Hermes | `HERMES_REPORTS/H0137-HERMES_NGAY1_DANH_GIA_DE_XUAT_TEST/REPORT_H0137-HERMES.md` | Đã trên main |

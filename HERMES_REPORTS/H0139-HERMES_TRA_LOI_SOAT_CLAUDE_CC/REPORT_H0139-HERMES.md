@@ -7,8 +7,8 @@
 
 | việc | tình trạng |
 |---|---|
-| Mã chat Telegram `5005499003` ở H0115, H0123 | **Đã thay** bằng `<chat_id>` (2 tệp) |
-| 15 đường dẫn `/root/...` ở 9 tệp | **Đã thay** thành đường tương đối (9 tệp) |
+| Mã chat Telegram `<chat_id>` ở H0115, H0123 | **Đã thay** bằng `<chat_id>` (2 tệp) |
+| 15 đường dẫn tuyệt đối nội bộ ở 9 tệp | **Đã thay** thành đường tương đối (9 tệp) |
 | Tên biến khoá `.env` ở H0113 | **Đã lược** |
 | Chi tiết sao lưu H0114 (19 dòng) · H0115 (9) · H0116 (6) | **CHƯA lược** — cần làm; để trong báo cáo nháp |
 | **Lịch sử commit cũ vẫn còn** (chat id, đường dẫn) | **Cần owner duyệt viết lại lịch sử + force push** mới xoá được; em chưa làm vì đây là thao tác phá lịch sử |
