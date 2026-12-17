@@ -8,6 +8,7 @@
 
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
+| H0147 | -HERMES | 2026-12-17 | BỔ SUNG: câu hỏi prompt TỪNG NGÀY (30 ngày xấu nhất) · bảng tháng thật — tháng 5 KHÔNG phải đỉnh (MN z −0,42 · MT +0,39); V10947 đã rút (RL-083); retrain ML chết 17/05→12/07 · T12 xây ML cho Hermes (sandbox) | Hermes | `HERMES_REPORTS/H0147-HERMES_BO_SUNG_PROMPT_TUNG_NGAY_THANG5_ML/REPORT_H0147-HERMES.md` | Đã trên main |
 | H0146 | -HERMES | 2026-12-17 | KẾ HOẠCH TOÀN LỰC 14 NGÀY LIVE (lịch ngày, 7 nhóm đo E0) · ML (Hermes không có, webapp 6 model — T12) · TEST LẠI PROMPT (BT150 + 30 ngày xấu nhất PB-22.2 không vượt nền) · 9 CÂU HỎI GỬI CLAUDE CODE | Hermes | `HERMES_REPORTS/H0146-HERMES_KE_HOACH_TOAN_LUC_14_NGAY_CAU_HOI_CLAUDE/REPORT_H0146-HERMES.md` | Đã trên main |
 | H0145 | -HERMES | 2026-12-17 | SO SÁNH TỪNG MODEL Hermes vs webapp 17/12: gpt-oss & claude cùng tên khác số 0/3 miền (webapp 2/3 · Hermes 1/3); 5 lý do khả dĩ; BẢN ĐỒ ĐO 8 tầng gốc–ngọn (dữ liệu, prompt, model strength, tổng hợp, quy luật soi cầu, retrain, TOTAL, chi phí) | Hermes | `HERMES_REPORTS/H0145-HERMES_SO_SANH_TUNG_MODEL_VA_GOC-NGON/REPORT_H0145-HERMES.md` | Đã trên main |
 | H0144 | -HERMES | 2026-12-17 | KẾ HOẠCH ĐO 14 NGÀY (18–31/12): 12 luồng shadow chấm ngầm 36 dòng/ngày · 5 sản phẩm cờ riêng · strength per model · oracle nền đúng · T8–T11 gốc–ngọn · học webapp & live đầu · FINAL là đường chính thức nhưng chưa chứng minh tốt nhất | Hermes | `HERMES_REPORTS/H0144-HERMES_KE_HOACH_DO_LUONG_14_NGAY/REPORT_H0144-HERMES.md` | Đã trên main |
