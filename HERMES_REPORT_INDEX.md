@@ -6,6 +6,7 @@
 
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
+| H0122 | -HERMES | 2026-12-17 | SỬA QUY TẮC CHỌN FINAL: sàng lọc tuần (không khóa 60 ngày) · tách kỳ thiếu khỏi điểm số · mẫu số theo sản phẩm | Hermes | `HERMES_REPORTS/H0122-HERMES_SUA_QUY_TAC_CHON/REPORT_H0122-HERMES.md` | Đã trên main |
 | H0121 | -HERMES | 2026-12-17 | BỔ SUNG LUỒNG GỐC (single-model, tần suất 7/14) · NHÃN GIỜ MN · QUY TẮC XẾP HẠNG 60 NGÀY · TELEGRAM GỌN | Hermes | `HERMES_REPORTS/H0121-HERMES_BO_SUNG_GOC_QUY_TAC/REPORT_H0121-HERMES.md` | Đã trên main |
 | H0120 | -HERMES | 2026-12-17 | TRIỂN KHAI CHẠY SONG SONG NHIỀU LUỒNG LIVE/SHADOW: FINAL MAJ3_BASE + SHADOW GPTOSS_BASE_MAJ + AI_MAJORITY/AI_WEIGHTED/GPTOSS_ONLY/BASELINE; chấm đủ 5 sản phẩm | Hermes | `HERMES_REPORTS/H0120-HERMES_DA_LUONG_LIVE/REPORT_H0120-HERMES.md` | Đã trên main |
 | H0119 | -HERMES | 2026-12-17 | GHI NHẬN ĐỊNH HƯỚNG: Hermes tự chủ gốc–ngọn · webapp là đối chứng · sandbox & đo thực tế | Hermes | `HERMES_REPORTS/H0119-HERMES_GHI_NHAN_DINH_HUONG/REPORT_H0119-HERMES.md` | Đã trên main |
