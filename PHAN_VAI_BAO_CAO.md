@@ -1,5 +1,7 @@
 # PHÂN VAI BÁO CÁO — WEBAPP · CLAUDE CODE · HERMES (H0110-HERMES · 17/12/2026)
 
+> 🔔 **Nhắc vai trò (17/12/2026):** xem [`REPORT_H0134-HERMES`](HERMES_REPORTS/H0134-HERMES_CAN_DAN_AGENT_DUNG_VAI_TRO/REPORT_H0134-HERMES.md) — đúng vai, không lấn sân, không sửa tệp của người khác.
+
 > Tài liệu chuẩn cho mọi agent đọc trước khi viết/đẩy báo cáo lên kho `BaoBiTanPhat/Lottery_AI_Notion_Reports`.
 > Mục tiêu: **không nhầm** giữa báo cáo webapp (V), báo cáo Claude Code về Hermes (H-CC), và báo cáo Hermes tự làm (H-HERMES).
 
