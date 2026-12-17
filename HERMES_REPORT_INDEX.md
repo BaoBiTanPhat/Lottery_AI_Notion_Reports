@@ -6,6 +6,7 @@
 
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
+| H0123 | -HERMES | 2026-12-17 | CHỐT KẾ HOẠCH ĐO SỐNG 2 TUẦN (17–31/12) · MỐC RÀ SOÁT 24/12 20:10 & TỔNG KẾT 31/12 20:10 | Hermes | `HERMES_REPORTS/H0123-HERMES_KE_HOACH_2_TUAN/REPORT_H0123-HERMES.md` | Đã trên main |
 | H0122 | -HERMES | 2026-12-17 | SỬA QUY TẮC CHỌN FINAL: sàng lọc tuần (không khóa 60 ngày) · tách kỳ thiếu khỏi điểm số · mẫu số theo sản phẩm | Hermes | `HERMES_REPORTS/H0122-HERMES_SUA_QUY_TAC_CHON/REPORT_H0122-HERMES.md` | Đã trên main |
 | H0121 | -HERMES | 2026-12-17 | BỔ SUNG LUỒNG GỐC (single-model, tần suất 7/14) · NHÃN GIỜ MN · QUY TẮC XẾP HẠNG 60 NGÀY · TELEGRAM GỌN | Hermes | `HERMES_REPORTS/H0121-HERMES_BO_SUNG_GOC_QUY_TAC/REPORT_H0121-HERMES.md` | Đã trên main |
 | H0120 | -HERMES | 2026-12-17 | TRIỂN KHAI CHẠY SONG SONG NHIỀU LUỒNG LIVE/SHADOW: FINAL MAJ3_BASE + SHADOW GPTOSS_BASE_MAJ + AI_MAJORITY/AI_WEIGHTED/GPTOSS_ONLY/BASELINE; chấm đủ 5 sản phẩm | Hermes | `HERMES_REPORTS/H0120-HERMES_DA_LUONG_LIVE/REPORT_H0120-HERMES.md` | Đã trên main |
