@@ -6,7 +6,10 @@
 
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
-| H0110 | -HERMES | 2026-12-17 | Phân vai báo cáo webapp/Claude Code/Hermes + quy ước H-CC / H-HERMES | Hermes | `PHAN_VAI_BAO_CAO.md` · `HERMES_REPORTS/H0110-HERMES_PHAN_VAI_BAO_CAO_20261217/REPORT_H0110-HERMES.md` | Đẩy nhánh, chờ merge |
+| H0113 | -HERMES | 2026-12-17 | Đính chính: dừng service bản sao `lottery` · đăng ký live bổ sung · sửa trạng thái H0110 | Hermes | `HERMES_REPORTS/H0113-HERMES_DINH_CHINH/REPORT_H0113-HERMES.md` | Đã trên main (commit `5e23eef`) |
+| H0112 | -CC | 2026-12-17 | Claude Code đánh giá hạ tầng Hermes (đo 12:40–13:15; công bố trước quy ước hậu tố) | Claude Code | `DANH_GIA_HERMES_20261217/REPORT_DANH_GIA_HERMES_20261217.md` | Đã trên main; gán mã H-CC bổ sung |
+| H0111 | -HERMES | 2026-12-17 | Đối chiếu phân tích cũ H0018–H0043 với hiện trạng | Hermes | Nhật ký nội bộ Hermes | Hoàn tất |
+| H0110 | -HERMES | 2026-12-17 | Phân vai báo cáo webapp/Claude Code/Hermes + quy ước H-CC / H-HERMES | Hermes | `PHAN_VAI_BAO_CAO.md` · `HERMES_REPORTS/H0110-HERMES_PHAN_VAI_BAO_CAO_20261217/REPORT_H0110-HERMES.md` | **Đã trên main (commit `288bb8a`)** |
 | H0109 | -HERMES | 2026-12-17 | PR #1 merge vào main (H0104/H0106) | Hermes | Nhật ký nội bộ Hermes | Hoàn tất |
 | H0108 | -HERMES | 2026-12-17 | Push nhánh `hermes/H0104-20261217` | Hermes | Nhật ký nội bộ Hermes | Hoàn tất |
 | H0107 | -HERMES | 2026-12-17 | Quy ước hậu tố H; hướng dẫn cấp quyền ghi GitHub | Hermes | Nhật ký nội bộ Hermes | Hoàn tất |
