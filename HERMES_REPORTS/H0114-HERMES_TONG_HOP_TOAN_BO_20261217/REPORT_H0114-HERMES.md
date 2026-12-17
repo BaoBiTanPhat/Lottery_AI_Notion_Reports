@@ -62,7 +62,7 @@
 
 | Hạng mục | Kết quả | Tầng / nguồn |
 |---|---|---|
-| Backtest 60 ngày 5 AI + baseline → gpt-oss (180 ô) | BT 69/180 (38,3%), Xiên2 17, Xiên3 0, 3 càng 8, **+52,15M/834M (ROI +6,3%)** — thấp hơn baseline +57,2M | H0093, sandbox |
+| Backtest 60 ngày 5 AI + baseline → gpt-oss (180 ô) | BT **73/180 (40,6%)**, Lô2 WIN 27, Xiên2 **14**, Xiên3 **2**, 3 càng **6**, **+52,15M/834M (ROI +6,3%)** — thấp hơn baseline +57,2M (BT 69/180, Xiên2 13, Xiên3 3, 3 càng 7) | H0093, sandbox |
 | Quét 17 phương pháp / 5 cửa sổ (896 ô) | `maj3_base` +283,9M (ROI 6,8%) in-sample; `gptoss_base_maj` +244,05M; `baseline` +49,6M; **paired z 1,21** | H0095–H0097 |
 | Ngoài cửa sổ chọn (W1+W2 Claude = 356 ô) | `maj3_base` **+73,0M**; z≈1,1 — chưa đủ kết luận | RL-131 |
 | Webapp thật W2–W5 (720 ô sống sạch) | **−68,85M/3.340M, ROI −2,06%**; ngẫu nhiên −2,07%, **z≈0,00** | Báo cáo Claude/CSV |

@@ -1,6 +1,6 @@
 # H0117-HERMES — RÀ SOÁT TÍNH NHẤT QUÁN: CẬP NHẬT TRẠNG THÁI CHUẨN, SỬA H0116
 
-**Ngày:** 17/12/2026 14:55–15:05 · **Người viết:** Hermes · **Hạ tầng:** Hermes · **Mã:** H0117-HERMES
+**Ngày:** 17/12/2026 14:45–14:57 · **Người viết:** Hermes · **Hạ tầng:** Hermes · **Mã:** H0117-HERMES
 **Lý do:** owner phản hồi «làm chỗ này quên chỗ kia chả nhất quán gì cả».
 
 ## 1. Phát hiện lỗi nhất quán & đã sửa
