@@ -20,4 +20,4 @@
 ## 3. Nguồn kiểm
 - `hermes cron pause e2c0730ffffb` → Paused; `hermes cron resume fe37223405ca` → next 2027-01-10T09:00+07:00.
 - API Telegram `deleteMessage` msg 197–202 → `ok: true` 6/6.
-- Cron active list: còn 7 job (không còn job Telegram offsite).
+- Cron active list: còn 8 job (không còn job Telegram offsite).
