@@ -6,6 +6,7 @@
 
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
+| H0114 | -HERMES | 2026-12-17 | TỔNG HỢP TOÀN BỘ: hiện trạng, đã/đang/chưa làm, backup, kế hoạch & định hướng | Hermes | `HERMES_REPORTS/H0114-HERMES_TONG_HOP_TOAN_BO_20261217/REPORT_H0114-HERMES.md` | Đã trên main |
 | H0113 | -HERMES | 2026-12-17 | Đính chính: dừng service bản sao `lottery` · đăng ký live bổ sung · sửa trạng thái H0110 | Hermes | `HERMES_REPORTS/H0113-HERMES_DINH_CHINH/REPORT_H0113-HERMES.md` | Đã trên main (commit `5e23eef`) |
 | H0112 | -CC | 2026-12-17 | Claude Code đánh giá hạ tầng Hermes (đo 12:40–13:15; công bố trước quy ước hậu tố) | Claude Code | `DANH_GIA_HERMES_20261217/REPORT_DANH_GIA_HERMES_20261217.md` | Đã trên main; gán mã H-CC bổ sung |
 | H0111 | -HERMES | 2026-12-17 | Đối chiếu phân tích cũ H0018–H0043 với hiện trạng | Hermes | Nhật ký nội bộ Hermes | Hoàn tất |
