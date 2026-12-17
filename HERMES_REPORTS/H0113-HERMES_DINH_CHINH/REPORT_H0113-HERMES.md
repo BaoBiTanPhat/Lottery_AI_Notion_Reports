@@ -10,7 +10,7 @@
 4. **Bản sao webapp vẫn có thể gọi 5 AI và phát sinh phí:** **đúng** — `systemctl` cho thấy `lottery` **active/enabled**; `.env` bản sao có các khoá OpenRouter; journal 17/12 05:15 ghi 12 model predictions/1 FINAL. **Đã `systemctl disable --now lottery`** → hiện **inactive/disabled**, chặn phát sinh phí từ bản sao; không đụng webapp thật.
 
 ## 2. Các điểm trong đánh giá đã cũ (snapshot 12:40–13:15)
-- **Chưa commit git:** đúng ở snapshot 13:15; từ 14:10 đã có commit GitHub `3dc9b30`, `288bb8a` cho báo cáo H; mã nguồn Hermes Platform vẫn cục bộ, chưa commit riêng trong repo `/root/Lottery_AI_Test` (chưa có yêu cầu/không đẩy kho webapp).
+- **Chưa commit git:** đúng ở snapshot 13:15; từ 14:10 đã có commit GitHub `3dc9b30`, `288bb8a` cho báo cáo H; mã nguồn Hermes Platform vẫn cục bộ, chưa commit riêng trong repo `Lottery_AI_Test` (chưa có yêu cầu/không đẩy kho webapp).
 - **Gửi MT/MB trước KQ MN:** đúng với lần 10:09; đã sửa từ H0101 (MT 16:36 sau KQ MN, MB 17:36 sau KQ MN+MT; preflight chặn); 17/12 MT/MB cũ đổi `TAM_SOM_1009_*`, chạy lại 16:36/17:36.
 - **Chưa chấm 0 dòng:** đúng tại 13:15; 17/12 chấm lúc 19:42 là lượt chấm sống đầu tiên (sau khi có đủ KQ xổ).
 - **Thiếu sản phẩm:** platform hiện đã xuất/chấm đủ 5 sản phẩm (BT, Lô2/Song thủ, Xiên2, Xiên3, 3 càng) — kiểm code `hermes_platform_models.py:431-444`, `hermes_platform_cham.py:112`; P/L chính vẫn chỉ Song thủ 2 số, 3 càng tham khảo.
@@ -30,5 +30,5 @@
 
 ## 5. Nguồn kiểm
 - `systemctl is-active/is-enabled lottery` trước: active/enabled; sau lệnh `systemctl disable --now lottery`: inactive/disabled.
-- `journalctl -u lottery --since '2026-12-17 00:00'`: 05:15 model predictions; `.env` bản sao có `OPENROUTER_API_KEY`, `OPENROUTER_KEY_GPT_OSS_120B`, `OPENROUTER_KEY_CLAUDE_OPUS_46`, `OPENROUTER_KEY_GEMINI_2_5_FLASH`, `OPENROUTER_KEY_GEMINI_3_FLASH` (chỉ đọc tên biến, không in giá trị).
+- `journalctl -u lottery --since '2026-12-17 00:00'`: 05:15 model predictions; `.env` bản sao có các biến khoá AI (đã lược tên biến).
 - `docs/DANG_KY_THU_NGHIEM.json` 10 → 11 mục; backup `.bak_H0113_*`.

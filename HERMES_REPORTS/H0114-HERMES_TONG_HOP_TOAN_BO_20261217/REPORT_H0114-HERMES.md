@@ -80,9 +80,9 @@
 ### 4.1 Hiện có (đều TRÊN CÙNG VPS)
 | Backup | Lịch | Vị trí / kích thước | Nội dung | Kiểm chứng |
 |---|---|---|---|---|
-| Bản sao webapp (DB + trace) | 03:20 hằng ngày (`_v11223_sao_luu_dem.py`, crontab) | `/root/Lottery_AI_Test/backups_db/` — DB gz ~104 MB/bản, trace ~5,3 MB/bản; giữ `GIU=3` bản | `lottery_ai.db` (1.087 MB gốc) + `prediction_trace.jsonl`; integrity ok; sha256; log `sao_luu_dem.jsonl` | Log 17/12 03:21 `ok=true`, integrity ok |
-| Trạng thái Hermes | Mới: Chủ nhật 03:35 (`62f3a1ac976f`); vừa chạy tay 17/12 14:26 | `/root/backup_hermes_state/hermes_state_20261217_142620.tar.gz` — **7,0 MB**, 1.965 tệp; sha256 | SOUL, config.yaml, memories, skills, sessions, locales, cron jobs, docs/hermes, DANG_KY_THU_NGHIEM.json — **không gồm .env/credentials** | Restore checks 8/8 True |
-| HERMES_PLATFORM DB | Mới: 03:25 hằng ngày (`fc69901b010e`); vừa chạy tay 17/12 14:26 | `/root/Lottery_AI_Test/backups_db/hermes_platform_20261217_142620.sqlite.gz` — **1,65 MB**, giữ 7 bản; sha256 `73b754…` | `hermes_platform.sqlite` (7,3 MB; 16.093 KQ xổ + phiếu Hermes) | `PRAGMA integrity_check=ok` |
+| Bản sao webapp (DB + trace) | 03:20 hằng ngày (`_v11223_sao_luu_dem.py`, crontab) | `Lottery_AI_Test/backups_db/` — DB gz ~104 MB/bản, trace ~5,3 MB/bản; giữ `GIU=3` bản | `lottery_ai.db` (1.087 MB gốc) + `prediction_trace.jsonl`; integrity ok; sha256; log `sao_luu_dem.jsonl` | Log 17/12 03:21 `ok=true`, integrity ok |
+| Trạng thái Hermes | Mới: Chủ nhật 03:35 (`62f3a1ac976f`); vừa chạy tay 17/12 14:26 | `backup_hermes_state/hermes_state_20261217_142620.tar.gz` — **7,0 MB**, 1.965 tệp; sha256 | SOUL, config.yaml, memories, skills, sessions, locales, cron jobs, docs/hermes, DANG_KY_THU_NGHIEM.json — **không gồm .env/credentials** | Restore checks 8/8 True |
+| HERMES_PLATFORM DB | Mới: 03:25 hằng ngày (`fc69901b010e`); vừa chạy tay 17/12 14:26 | `Lottery_AI_Test/backups_db/hermes_platform_20261217_142620.sqlite.gz` — **1,65 MB**, giữ 7 bản; sha256 `73b754…` | `hermes_platform.sqlite` (7,3 MB; 16.093 KQ xổ + phiếu Hermes) | `PRAGMA integrity_check=ok` |
 
 ### 4.2 Chưa có — RỦI RO CÒN MỞ
 - **Chưa có bản backup nào ở NGOÀI VPS.** Tất cả bản trên nằm cùng ổ đĩa `/dev/sda1`; VPS/ổ đĩa hỏng hoặc mất máy → **mất cả dữ liệu sống và toàn bộ backup**.
@@ -119,7 +119,7 @@
 ### 5.3 Chưa làm / còn mở
 - **Backup ngoài VPS** (mục 4.2–4.3) — cần owner chọn phương án.
 - **Usage/chi phí OpenRouter** chưa đối soát đủ; cần xem dashboard sau khi dừng service bản sao; cảnh báo >$5/ngày vẫn áp dụng.
-- **Mã nguồn Hermes Platform chưa commit git nội bộ** (repo `/root/Lottery_AI_Test` chưa có commit H cho code/docs Hermes); cần commit để truy vết (không đẩy lên GitHub code webapp).
+- **Mã nguồn Hermes Platform chưa commit git nội bộ** (repo `Lottery_AI_Test` chưa có commit H cho code/docs Hermes); cần commit để truy vết (không đẩy lên GitHub code webapp).
 - **Crontab bản sao còn 24 dòng** gồm backup 03:20 (cần giữ) + job phụ trợ; service `lottery` đã tắt nhưng chưa dọn toàn bộ crontab (cần rà từng job trước khi bỏ).
 - Chưa có bằng chứng `VERIFIED_LEARNING`/vượt ngẫu nhiên; cần dữ liệu sống dài hạn.
 - H0110/H0113 đã sửa trạng thái; các tài liệu cũ H0018–H0043 thuộc legacy (R5/combo/LSTM) không còn dùng — không mở lại.
@@ -146,4 +146,4 @@
 - H0113-HERMES: `HERMES_REPORTS/H0113-HERMES_DINH_CHINH/REPORT_H0113-HERMES.md`
 - Nhật ký nội bộ: `docs/hermes/NHAT_KY_HERMES.md` (H0100–H0114), `docs/hermes/CHANGELOG_HERMES.md`
 - Đăng ký thí nghiệm: `docs/DANG_KY_THU_NGHIEM.json` (11 mục; live bổ sung `TN-HERMES-2026-12-LIVE-DOSONG-17-12`)
-- Backup: `docs/hermes/HERMES_PLATFORM/hermes_platform_backup.py`; `docs/hermes/DU_DOAN_HERMES/backup_trang_thai_hermes.py`; `/root/Lottery_AI_Test/backups_db/`; `/root/backup_hermes_state/`
+- Backup: `docs/hermes/HERMES_PLATFORM/hermes_platform_backup.py`; `docs/hermes/DU_DOAN_HERMES/backup_trang_thai_hermes.py`; `Lottery_AI_Test/backups_db/`; `backup_hermes_state/`

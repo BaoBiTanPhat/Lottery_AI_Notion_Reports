@@ -10,7 +10,7 @@
 > số trúng ah em… vấn đề này em cũng cần theo dõi cho bản thân và đặt vấn đề để claude tự soi webapp theo
 > đúng vai trò của nó nhé em. tiếp tục ghi nhận những thông tin này để tổng hợp lại toàn bộ nhé em».
 > Nguồn: 2 ảnh chụp màn hình `xs.io.vn/app` — «Lịch Sử Dự Đoán» MN & MT, 17/12/2026 (lưu trong
-> `/root/.hermes/cache/documents/native-inputs/.../dashboard_20261217_1811*.png`). OWNER_SAID + ảnh.
+> `.hermes/cache/documents/native-inputs/.../dashboard_20261217_1811*.png`). OWNER_SAID + ảnh.
 
 ## 1. MN 17/12 — 10 model (webapp, từ ảnh)
 

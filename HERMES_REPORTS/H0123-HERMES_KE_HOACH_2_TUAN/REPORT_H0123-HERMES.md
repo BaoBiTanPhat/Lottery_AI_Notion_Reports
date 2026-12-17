@@ -10,7 +10,7 @@
 | **Rà soát tuần 1** | **24/12/2026 20:10** | Coverage 7 ngày 17–24/12, thiếu/trễ/lỗi, đúng giờ khóa, đủ 5 sản phẩm, xếp hạng 12 luồng trên cùng kỳ hợp lệ, FINAL tạm vs SHADOW, chi phí; sàng lọc; nếu đổi FINAL cho tuần kế tiếp theo quy tắc H0122 | `ca5f6203ff52` (one-shot, Telegram owner) |
 | **Tổng kết 2 tuần** | **31/12/2026 20:10** | Tổng hợp theo miền/sản phẩm/luồng 17–31/12; so sánh, lựa chọn tiếp tục/điều chỉnh/kiểm thêm; ghi rõ 2 tuần chỉ định hướng, chưa kết luận lợi thế lâu dài | `ce5ab03850bc` (one-shot, Telegram owner) |
 
-- Các job đã tạo trong Hermes cron, timezone Asia/Ho_Chi_Minh, repeat 1, deliver `telegram:5005499003`; đã kiểm next run đúng **24/12 20:10** và **31/12 20:10**.
+- Các job đã tạo trong Hermes cron, timezone Asia/Ho_Chi_Minh, repeat 1, deliver `telegram:<chat_id>`; đã kiểm next run đúng **24/12 20:10** và **31/12 20:10**.
 - Không đổi lịch live hằng ngày: MN 07:05 (`91367e80688d`) · MT 16:36 (`793683fc6237`) · MB 17:36 (`57a1020945fc`) · chấm 19:42 (`bd21bc4c28bf`).
 
 ## 2. Nguyên tắc trong 2 tuần

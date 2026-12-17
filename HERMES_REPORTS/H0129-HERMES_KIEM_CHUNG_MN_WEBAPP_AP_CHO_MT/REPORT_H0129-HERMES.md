@@ -100,5 +100,5 @@ Phép so: **BT của bundle MT cùng ngày** vs **BT của bundle MN cùng ngày
 ## 3. Đăng ký trước & đầu ra
 
 - Test có gọi API (T2, T4): ghi `DANG_KY_THU_NGHIEM.json` (mã TN · câu hỏi · n · ngưỡng · ngày đọc) trước khi chạy.
-- Đầu ra: `docs/hermes/DU_DOAN_HERMES/bao_cao/<ten>_20261217.md` + JSON trong `/root/sandbox_hermes/runs/<exp>/`.
+- Đầu ra: `docs/hermes/DU_DOAN_HERMES/bao_cao/<ten>_20261217.md` + JSON trong `sandbox_hermes/runs/<exp>/`.
 - Không test nào được sửa live; mọi đề xuất sửa live → trình owner → QD.

@@ -6,7 +6,7 @@
 **Vấn đề:** trước đó chỉ có backup local 03:20 + job nhắc 10/01/2027, chưa có bản ngoài VPS.
 
 ## 1. Đã làm ngay — đẩy bản sao ngoài VPS lên chat Telegram của owner
-Bot Telegram riêng của Hermes gửi trực tiếp vào chat owner `5005499003` (kênh đã dùng cho chat/cảnh báo), kiểm API trả `ok: true`:
+Bot Telegram riêng của Hermes gửi trực tiếp vào chat owner `<chat_id>` (kênh đã dùng cho chat/cảnh báo), kiểm API trả `ok: true`:
 
 | Thông điệp | Tệp | Dung lượng | SHA256 |
 |---|---|---|---|
@@ -17,7 +17,7 @@ Bot Telegram riêng của Hermes gửi trực tiếp vào chat owner `5005499003
 | 201 | `...part_01` | 36.700.160 B | phần 2/3 |
 | 202 | `...part_02` | 34.881.924 B | phần 3/3; ghép theo thứ tự part_00+part_01+part_02 rồi giải nén |
 
-- Manifest lưu local: `/root/Lottery_AI_Test/backups_db/sao_luu_ngoai_VPS_telegram.jsonl`
+- Manifest lưu local: `Lottery_AI_Test/backups_db/sao_luu_ngoai_VPS_telegram.jsonl`
 - Bản `hermes_state` **không gồm `.env`/credentials** (đã kiểm tra danh sách tệp/không có khoá thật; chỉ có chuỗi mẫu trong tài liệu).
 - Đây là bản sao **ngoài VPS thực tế** (Telegram cloud, chat riêng owner); owner có thể tải về máy và xoá tin nếu muốn.
 
@@ -33,5 +33,5 @@ Bot Telegram riêng của Hermes gửi trực tiếp vào chat owner `5005499003
 
 ## 4. Nguồn kiểm
 - API Telegram `sendDocument` trả `ok: true`, message_id 197–202.
-- `/root/Lottery_AI_Test/backups_db/sao_luu_ngoai_VPS_telegram.jsonl` (6 dòng).
+- `Lottery_AI_Test/backups_db/sao_luu_ngoai_VPS_telegram.jsonl` (6 dòng).
 - Cron jobs: `e2c0730ffffb` enabled, next `2026-12-20T04:15:00+07:00`; `fe37223405ca` paused.

@@ -114,5 +114,5 @@
 
 - Nhật ký: `NHAT_KY_HERMES.md` H0074→H0127 (54 mục); `SO_TUONG_TAC_OWNER_HERMES.md`; `TRANG_THAI_CHUAN_HERMES.md/.json`; `CHANGELOG_HERMES.md`.
 - Báo cáo: `HERMES_PLATFORM/bao_cao/BACKTEST_60NGAY_5AI_SANDBOX_20261217.md`, `KET_QUA_5CUA_SO_VA_WEBAPP_20261217.md`, `KIEM_CHUNG_CUA_SO_3_VA_TONG_3CUA_SO_20261217.md`, `KIEM_CHUNG_16-12_VA_60NGAY_BASELINE_20261217.md`; `DU_DOAN_HERMES/bao_cao/SANDBOX_3CANG_*`, `SANDBOX_3CANG_DIEU_KIEN_VA_CONG_DU_DAI_20261217.md`, `SANDBOX_KIEM_TONG_HOP_20261217.md`.
-- Sandbox: `/root/sandbox_hermes/runs/kiem_tong_hop_20261217/`, `HERMES_PLATFORM/sandbox/*.py`.
+- Sandbox: `sandbox_hermes/runs/kiem_tong_hop_20261217/`, `HERMES_PLATFORM/sandbox/*.py`.
 - DB: `HERMES_PLATFORM/data/hermes_platform.sqlite` (hermes_results, hermes_predictions, hermes_bundles, hermes_eval); ledger `data/pl_song_thu_theo_phuong_phap.jsonl`.

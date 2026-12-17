@@ -12,7 +12,7 @@
 > rồi vấn đề mt dự đoán sau khi có kết quả miền nam và trước khi có miền nam ko thay đổi như thế là gì? Khác
 > nhau như nào xem kỹ lại hết đưa vào thực nghiệm trong sandbox hết em».
 > **CHỈ ĐỌC · sandbox · KHÔNG áp dụng gì.** Script: `HERMES_PLATFORM/sandbox/sandbox_kiem_tong_hop_20261217.py`,
-> `sandbox_same_day_ab_20261217.py`; kết quả: `/root/sandbox_hermes/runs/kiem_tong_hop_20261217/`.
+> `sandbox_same_day_ab_20261217.py`; kết quả: `sandbox_hermes/runs/kiem_tong_hop_20261217/`.
 
 ## 1. Hôm nay đã xảy ra chuyện gì (dòng thời gian tra DB)
 

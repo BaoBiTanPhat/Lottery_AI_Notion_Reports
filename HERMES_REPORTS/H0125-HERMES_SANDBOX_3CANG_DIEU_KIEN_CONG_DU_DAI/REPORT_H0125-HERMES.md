@@ -41,7 +41,7 @@ Script: `sandbox_3cang_dieu_kien_bt.py` → `sandbox_3cang_dieu_kien_bt_20261217
 - Cổng: `hermes_platform_models._du_ket_qua_mien_truoc` (dòng ~290): MT cần MN cùng ngày
   ≥ EXPECTED (3 hôm nay), MB cần MN + MT; thiếu → in `LOI_CHUA_DU_KET_QUA_...` và return False
   (tao_output trả None → không gửi).
-- Sandbox (bản sao DB: `/root/sandbox_hermes/runs/guard_ketqua_20261217/`,
+- Sandbox (bản sao DB: `sandbox_hermes/runs/guard_ketqua_20261217/`,
   script `HERMES_PLATFORM/sandbox/sandbox_guard_ket_qua.py`):
 
 | tình huống | kết quả cổng |
