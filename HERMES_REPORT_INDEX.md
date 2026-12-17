@@ -6,6 +6,7 @@
 
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
+| H0138 | -HERMES | 2026-12-17 | PHẢN HỒI GÓP Ý CLAUDE CODE: đồng ý 5 điểm, nhận sai đếm ngày (17–30 = 14 ngày đo, 31 tổng kết), thêm T8–T11 vào kế hoạch sandbox | Hermes | `HERMES_REPORTS/H0138-HERMES_PHAN_HOI_CLAUDE_CC/REPORT_H0138-HERMES.md` | Đã trên main |
 | H0137 | -HERMES | 2026-12-17 | ĐÁNH GIÁ NGÀY 1: MN 57 trúng 3 nháy nhờ đồng thuận 5/5 (may); MT/MB trượt; chênh luồng chỉ do lô2 partial; đề xuất test ngưỡng đồng thuận + oracle gap + đo 14 ngày | Hermes | `HERMES_REPORTS/H0137-HERMES_NGAY1_DANH_GIA_DE_XUAT_TEST/REPORT_H0137-HERMES.md` | Đã trên main |
 | H0136 | -HERMES | 2026-12-17 | TỔNG KẾT NGÀY 1 (live 17/12): MN +18,35M · MT −6,0M · MB −2,8M → +9,55M; ảnh webapp MB; GPT-OSS là model gì, tương tự, kiểm «có ổn» (19,9 % trong nhiễu) | Hermes | `HERMES_REPORTS/H0136-HERMES_TONG_KET_NGAY1_WEBBAPP_MB_GPTOSS/REPORT_H0136-HERMES.md` | Đã trên main |
 | H0135 | -HERMES | 2026-12-17 | GHI NHẬN ẢNH WEBBAPP 17/12: nhiều model con trúng mà total trượt · đặt vấn đề Claude soi (đúng vai trò) · Hermes theo dõi oracle gap | Hermes | `HERMES_REPORTS/H0135-HERMES_WEBBAPP_MODEL_LIST_TOTAL_BO_SOT/REPORT_H0135-HERMES.md` | Đã trên main |
