@@ -26,7 +26,7 @@
 ## 4. Việc đã làm
 - Tạo `PHAN_VAI_BAO_CAO.md` (gốc repo) + `HERMES_REPORTS/H0110-HERMES_PHAN_VAI_BAO_CAO_20261217/REPORT_H0110-HERMES.md`.
 - Cập nhật `HERMES_REPORT_INDEX.md`: thêm cột hậu tố/người viết, thêm H0110-HERMES, dẫn link tài liệu; không sửa `REPORT_INDEX.md` (webapp).
-- Commit + push nhánh `hermes/H0110-phan-vai-bao-cao`; chờ owner merge PR (token thiếu quyền Pull requests).
+- Commit + push nhánh `hermes/H0110-phan-vai-bao-cao`; **đã push thẳng main commit `288bb8a`**; trạng thái “chờ merge” đã sửa ngày 17/12 (H0113).
 
 ## 5. Nguồn
 - Owner 17/12/2026: «tổng hợp lại phân vai báo cáo cho chuẩn chỉnh và đẩy lên report để các agent hiểu… tránh nhầm lẫn giữa báo cáo của claudecode cho webapp, claudecode cho hermes, và chính em báo cáo cho chính mình».
