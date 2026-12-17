@@ -6,6 +6,7 @@
 
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
+| H0136 | -HERMES | 2026-12-17 | TỔNG KẾT NGÀY 1 (live 17/12): MN +18,35M · MT −6,0M · MB −2,8M → +9,55M; ảnh webapp MB; GPT-OSS là model gì, tương tự, kiểm «có ổn» (19,9 % trong nhiễu) | Hermes | `HERMES_REPORTS/H0136-HERMES_TONG_KET_NGAY1_WEBBAPP_MB_GPTOSS/REPORT_H0136-HERMES.md` | Đã trên main |
 | H0135 | -HERMES | 2026-12-17 | GHI NHẬN ẢNH WEBBAPP 17/12: nhiều model con trúng mà total trượt · đặt vấn đề Claude soi (đúng vai trò) · Hermes theo dõi oracle gap | Hermes | `HERMES_REPORTS/H0135-HERMES_WEBBAPP_MODEL_LIST_TOTAL_BO_SOT/REPORT_H0135-HERMES.md` | Đã trên main |
 | H0134 | -HERMES | 2026-12-17 | CĂN DẶN CÁC AGENT KHÁC: ĐÚNG VAI TRÒ, KHÔNG LẤN SÂN (Claude Code H-CC · agent webapp V · Hermes tự nhắc) | Hermes | `HERMES_REPORTS/H0134-HERMES_CAN_DAN_AGENT_DUNG_VAI_TRO/REPORT_H0134-HERMES.md` | Đã trên main |
 | H0124 | -HERMES | 2026-12-17 | SANDBOX 3 CÀNG: CƠ SỞ HIỆN TẠI + KIỂM CHỨNG «GHÉP BẠCH THỦ» · KHÔNG SỬA GÌ | Hermes | `HERMES_REPORTS/H0124-HERMES_SANDBOX_3CANG_GHEP_BT/REPORT_H0124-HERMES.md` | Đã trên main |
