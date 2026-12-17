@@ -1,6 +1,6 @@
 # HERMES_REPORT_INDEX — MỤC LỤC BÁO CÁO HERMES (H)
 
-> Quy ước: **Hxxxx = Hermes** (hạ tầng Hermes / HERMES_PLATFORM) · **Vxxxxx = webapp** (báo cáo webapp, kể cả khi nói về Hermes). Không trộn H với V.
+> Quy ước: **Hxxxx-HERMES** = báo cáo do Hermes viết · **Hxxxx-CC** = báo cáo Claude Code phân tích/đánh giá hạ tầng Hermes · **Vxxxxx** = báo cáo webapp (kể cả khi nói về Hermes). Cùng dải H cho hạ tầng Hermes; hậu tố cho biết người viết; không trộn H với V.
 > Bảng này chỉ ghi báo cáo **H**; thêm dòng mới lên đầu, không sửa số cũ.
 
 | Mã H | Ngày | Chủ đề | Tệp | Trạng thái |
