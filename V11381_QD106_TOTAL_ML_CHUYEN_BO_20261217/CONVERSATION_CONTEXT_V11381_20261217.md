@@ -37,12 +37,12 @@ là thông báo máy, không phải lời anh.
 
 | phép | kết quả |
 |---|---|
-| `so_qd106.py --ghi` | (điền sau khi chạy) |
-| `ghi_tai_lieu_v11381.py --ghi` | (điền sau khi chạy) |
-| `_v11062_nang_version.py --kiem` | (điền sau khi chạy) |
-| `_v11027_so_muc_quan_tri.py` | (điền sau khi chạy) |
-| `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | (điền sau khi chạy) |
-| `_v10920_decision_ledger.py` | (điền sau khi chạy) |
-| bộ lọc công khai + `_v11085` + `_v11088` | (điền sau khi chạy) |
-| cổng báo cáo ① (toàn dải) · ② (V11381) | (điền sau khi chạy) |
-| commit riêng · commit công khai | (điền sau khi chạy) |
+| `so_qd106.py --ghi` | `SO_QD106=DA_GHI` · 125 quyết định · sổ tương tác nối đúng 1 dòng |
+| `ghi_tai_lieu_v11381.py --ghi` | `GHI_TAI_LIEU_V11381=XONG` · `governance_seq` 693 · mục treo 6 · quá hạn 0 |
+| `_v11062_nang_version.py --kiem` | `NANG_VERSION_V11062=ĐẠT` — bốn mặt đi cùng nhau |
+| `_v11027_so_muc_quan_tri.py` | «Không mục nào biến mất · không điều mới nào thiếu mặt» (chạy cả trong hook commit) |
+| `_v20261214_kiem_qd101.py` · `kiem_qd104.py` | `KIEM_QD101=DAT` · `KIEM_QD104=DAT` (K1 74 tệp, 0 vi phạm · K2 `_v11208` SẠCH) |
+| `_v10920_decision_ledger.py` | «KHÔNG CÓ QUYẾT ĐỊNH NÀO BỊ TRÔI» · 23 mục đã thay thế · 1 phép chưa kết luận được (DB local cũ, RM-01) |
+| bộ lọc công khai + `_v11085` + `_v11088` | `DAY_CONG_KHAI=SACH` 45 tệp (43 evidence) · REPORT/CONTEXT công khai khớp bản riêng 0 dòng lệch · 11 tệp evidence khác bản riêng chỉ ở chỗ bộ che thay đường dẫn/địa chỉ/thư mục tạm (script công khai vì thế không chạy nguyên văn; bản chạy được ở kho riêng) · `PRJ_RETRACTION=SACH` · `_v11088` lượt đầu bắt **1 chỗ** (REPORT dòng 18: TOTAL 37,2% vs 34,1% chỉ một cửa sổ) ⇒ đã thêm cửa sổ đội 10 từ 02/12 (n 48: 35,4% vs 34,1%, z +0,20) và ghi rõ không phải tuyên bố lợi thế ⇒ lượt hai `PRJ_WINDOW=SACH` · dò lệnh kết nối máy chủ / địa chỉ IP / tên máy: 0 |
+| cổng báo cáo ① (toàn dải) · ② (V11381) | ① **416/455 đạt** (39 bản nợ di sản miễn trừ, không bản thiếu mới) · ② **1/1 đạt**, evidence 43 tệp |
+| commit riêng · commit công khai | riêng `fdf7207` (nhánh `fu438/admin-only-p0a`) · công khai `311cd04` (`main`) · bổ sung bảng này + sửa REPORT dòng 18 ở commit kế |

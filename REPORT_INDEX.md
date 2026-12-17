@@ -2,7 +2,7 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-17 20:38:43 (giờ VN) · **656 thư mục báo cáo**
+**Sinh lúc:** 2026-12-17 20:41:21 (giờ VN) · **656 thư mục báo cáo**
 
 **Mới nhất: `V11381`** — QD106 TOTAL ML CHUYEN BO · 2026-12-17
 
