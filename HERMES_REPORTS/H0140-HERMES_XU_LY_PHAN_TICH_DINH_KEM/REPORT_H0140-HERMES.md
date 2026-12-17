@@ -6,7 +6,7 @@
 ## 1. LÀM NGAY — kết quả thật
 | Việc | Kết quả |
 |---|---|
-| **Sửa H0139 lộ chat_id** | Đã thay chuỗi thật bằng `<chat_id>` trong `REPORT_H0139-HERMES.md`; thay cụm `/root/...` còn lại bằng «đường dẫn tuyệt đối nội bộ». Grep lại working tree: **0** chat_id thật, **0** `/root/`, **0** chuỗi khoá thật (`github_pat_`/`ghp_`/`sk-...`). Chỉ còn chuỗi quy ước `sk-` trong `PHAN_VAI_BAO_CAO.md` (văn bản cấm ghi khoá — không phải khoá). |
+| **Sửa H0139 lộ chat_id** | Đã thay chuỗi thật bằng `<chat_id>` trong `REPORT_H0139-HERMES.md`; thay cụm đường dẫn tuyệt đối nội bộ còn lại bằng «đường dẫn tuyệt đối nội bộ». Grep lại working tree: **0** chat_id thật, **0** đường dẫn tuyệt đối nội bộ, **0** chuỗi khoá thật (`github_pat_`/`ghp_`/`sk-...`). Chỉ còn chuỗi quy ước `sk-` trong `PHAN_VAI_BAO_CAO.md` (văn bản cấm ghi khoá — không phải khoá). |
 | **Lịch sử git còn chat_id** | Chưa viết lại/force push — **chờ owner duyệt**. Các commit cũ vẫn còn; cần owner quyết định trước. |
 | **Đánh dấu báo cáo bị thay thế** | Đã thêm ghi chú đầu `HERMES_REPORT_INDEX.md`: H0135/H0136/H0137 (cách đọc cột «ĐD Sau KQ»/oracle gap 23,9%) và H0122/H0123 (chọn FINAL tuần, mốc 17–31/12) **bị thay bởi H0139**; không sửa dòng cũ. |
 | **Cron 24/12 & 31/12** | Đã sửa prompt 2 job khớp H0139: `ca5f6203ff52` 24/12 20:10 **rà soát giữa kỳ 18–24/12, KHÔNG đổi FINAL**; `ce5ab03850bc` 31/12 20:10 **tổng kết đợt chính thức 18–31/12**; 17/12 là pilot tách riêng. Next run giữ đúng 24/12 & 31/12. |

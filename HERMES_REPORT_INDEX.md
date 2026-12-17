@@ -8,6 +8,7 @@
 
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
+| H0141 | -HERMES | 2026-12-17 | ĐO CHÍNH THỨC 18–31/12: đăng ký trước (TN 13) · kiểm MAJ3_BASE (đồng thuận 78,9%, fallback 21,1%) · lọc công khai trước push | Hermes | `HERMES_REPORTS/H0141-HERMES_DO_CHINH_THUC_MAJ3/REPORT_H0141-HERMES.md` | Đã trên main |
 | H0140 | -HERMES | 2026-12-17 | XỬ LÝ ĐÍNH KÈM: scrub H0139 · đánh dấu thay thế · sửa cron 24/12–31/12 · kiểm 17/12 đủ · tính lại oracle gap k khác nhau (z +1,17) | Hermes | `HERMES_REPORTS/H0140-HERMES_XU_LY_PHAN_TICH_DINH_KEM/REPORT_H0140-HERMES.md` | Đã trên main |
 | H0139 | -HERMES | 2026-12-17 | TRẢ LỜI SOÁT CLAUDE: đã scrub chat_id + /root + tên biến .env; xác nhận DB sao có users/password_hash; chốt 17/12 = pilot, đo 18–31/12; bỏ chọn FINAL tuần; tính lại nền GPT-OSS (z +0,61) và oracle gap (z −7,9); rút lại đọc cột «DĐ Sau KQ 🔄» | Hermes | `HERMES_REPORTS/H0139-HERMES_TRA_LOI_SOAT_CLAUDE_CC/REPORT_H0139-HERMES.md` | Đã trên main |
 | H0138 | -HERMES | 2026-12-17 | PHẢN HỒI GÓP Ý CLAUDE CODE: đồng ý 5 điểm, nhận sai đếm ngày (17–30 = 14 ngày đo, 31 tổng kết), thêm T8–T11 vào kế hoạch sandbox | Hermes | `HERMES_REPORTS/H0138-HERMES_PHAN_HOI_CLAUDE_CC/REPORT_H0138-HERMES.md` | Đã trên main |
