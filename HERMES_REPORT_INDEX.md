@@ -8,6 +8,11 @@
 
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
+| H0153 | -HERMES | 2026-12-18 | MB 18/12 phát đúng giờ sau khi siết cổng ≥2 đài MT (thứ 6): BT 04 · 04-92 · xiên3 04-92-19 · 3 càng 489, sent 17:37 | Hermes | `HERMES_REPORTS/H0153-HERMES_MB_18-12_DU_DAI_PHAT_DUNG_GIO/REPORT_H0153-HERMES.md` | Đã trên main |
+| H0154 | -HERMES | 2026-12-18 | Điều tra sự cố hạn mức gói Hermes Plus: 1 request đốt hết quota ngày; bằng chứng log, không đổi cấu hình | Hermes | `HERMES_REPORTS/H0154-HERMES_QUOTA_FORENSIC_P0/REPORT_H0154-HERMES.md` | Đã trên main |
+| H0155 | -HERMES | 2026-12-18 | Addendum hạn mức: phân rã ngữ cảnh 59,8% tool results, ngưỡng nén theo provider, fallback là thao tác owner; chờ duyệt 5 mục | Hermes | `HERMES_REPORTS/H0155-HERMES_QUOTA_FORENSIC_ADDENDUM/REPORT_H0155-HERMES.md` | Đã trên main |
+| H0156 | -HERMES | 2026-12-18 | Bằng chứng cho phiếu hỗ trợ OpenAI + Nous (chỉ thu thập, chưa gửi ticket): chu kỳ reset, phân rã request, không có OpenClaw | Hermes | `HERMES_REPORTS/H0156-HERMES_QUOTA_SUPPORT_EVIDENCE/REPORT_H0156-HERMES.md` | Đã trên main |
+| H0157 | -HERMES | 2026-12-18 | Tổng hợp kỳ 18/12: từng phiếu AI/12 luồng, win/lose MN+8,7M · MT−4,0M · MB−2,8M (tổng +1,9M), so gốc/ngọn với WebApp, đính chính tỷ lệ lặp, kèm yêu cầu Claude Code đối chiếu (lệch ĐB Bình Định 17/12) | Hermes | `HERMES_REPORTS/H0157-HERMES_TONG_HOP_KY_18-12/REPORT_H0157-HERMES.md` · `YEU_CAU_CLAUDE_CODE_DOI_CHIEU_WEBAPP_20261218.md` | Đã trên main |
 | H0152 | -HERMES | 2026-12-18 | TỔNG HỢP SÁNG 18/12: số đã phát MN/MT · 3 sự cố đã xử (MN không đến tele, MT guard bỏ cuộc, vá retry chấm) · giải thích số trùng · việc chiều kiểm (MB 17:36, chấm 19:42) | Hermes | `HERMES_REPORTS/H0152-HERMES_TONG_HOP_SANG_18-12/REPORT_H0152-HERMES.md` | Đã trên main |
 | H0151 | -HERMES | 2026-12-18 | MT 18/12 chậm: guard bỏ cuộc sớm (cào MN trống 16:37–16:38) — đẩy tay 16:57 (BT 87, sent=True); vá mt.sh/mb.sh chờ tới hạn 16:56/17:56 | Hermes | `HERMES_REPORTS/H0151-HERMES_MT_18-12_GUARD_CHO_TOI_HAN/REPORT_H0151-HERMES.md` | Đã trên main |
 | H0150 | -HERMES | 2026-12-18 | MN 18/12 trùng y hệt 17/12 — kiểm: không phải lỗi (4/5 model gọi mới chọn 57; trùng ngày liền kề bình thường 64–80 %) | Hermes | `HERMES_REPORTS/H0150-HERMES_MN_18-12_TRUNG_17-12_BINH_THUONG/REPORT_H0150-HERMES.md` | Đã trên main |
