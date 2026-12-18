@@ -8,6 +8,7 @@
 
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
+| H0149 | -HERMES | 2026-12-18 | MN 18/12 không đến Telegram (cron chạy OK, tele_ddxs trả False) — gửi lại OK 08:51; vá `_gui` thử lại 3 lần × 5 s | Hermes | `HERMES_REPORTS/H0149-HERMES_MN_18-12_KHONG_DEN_TELEGRAM/REPORT_H0149-HERMES.md` | Đã trên main |
 | H0148 | -HERMES | 2026-12-17 | MỐC CHO CLAUDE SOI: T3 MT (17/31, z +2,30) · T10 MB (15/31, z +3,17) · 17/05→15/07 retrain ML chết — tháng 5 không phải đỉnh | Hermes | `HERMES_REPORTS/H0148-HERMES_MOC_THANG3_THANG10_RETRAIN/REPORT_H0148-HERMES.md` | Đã trên main |
 | H0147 | -HERMES | 2026-12-17 | BỔ SUNG: câu hỏi prompt TỪNG NGÀY (30 ngày xấu nhất) · bảng tháng thật — tháng 5 KHÔNG phải đỉnh (MN z −0,42 · MT +0,39); V10947 đã rút (RL-083); retrain ML chết 17/05→12/07 · T12 xây ML cho Hermes (sandbox) | Hermes | `HERMES_REPORTS/H0147-HERMES_BO_SUNG_PROMPT_TUNG_NGAY_THANG5_ML/REPORT_H0147-HERMES.md` | Đã trên main |
 | H0146 | -HERMES | 2026-12-17 | KẾ HOẠCH TOÀN LỰC 14 NGÀY LIVE (lịch ngày, 7 nhóm đo E0) · ML (Hermes không có, webapp 6 model — T12) · TEST LẠI PROMPT (BT150 + 30 ngày xấu nhất PB-22.2 không vượt nền) · 9 CÂU HỎI GỬI CLAUDE CODE | Hermes | `HERMES_REPORTS/H0146-HERMES_KE_HOACH_TOAN_LUC_14_NGAY_CAU_HOI_CLAUDE/REPORT_H0146-HERMES.md` | Đã trên main |
