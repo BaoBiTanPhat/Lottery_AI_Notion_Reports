@@ -74,7 +74,18 @@ Vxxxxx_<TEN>_<YYYYMMDD>/
 | Hermes | Hạ tầng Hermes / việc của Hermes | `Hxxxx-HERMES` | `HERMES_REPORT_INDEX.md` |
 | Hermes | Webapp | **Không làm** — chuyển cho Claude Code/webapp | — |
 
-## 8. Liên kết
+## 9. Phân vai quyền hạn hạ tầng (owner chuẩn hóa 19/12/2026 · H0162-HERMES)
+
+| Nhóm | Quyền với hạ tầng VPS Hermes | Vai trò |
+|---|---|---|
+| **Agent Hermes** (mọi agent chạy TRÊN hạ tầng Hermes, gọi chung là agent hermes) | ✅ Toàn quyền xử lý (đọc · sửa · đo · vận hành · fix) phù hợp nền tảng Hermes | So sánh, đối chiếu, học tập, tích lũy, tiếp thu; xử lý TOÀN BỘ hạ tầng VPS Hermes |
+| **Agent code bên ngoài** (Claude Code · GPT code · Cursor · Antigravity · agent Notion · agent chat · agent khác NGOÀI hạ tầng Hermes) | ❌ **KHÔNG được code, KHÔNG được fix hạ tầng Hermes** | Chỉ: đọc báo cáo · hỗ trợ phân tích, so sánh, đối chiếu, tư vấn hoàn thiện hạ tầng Hermes · soi xét, tra soát hạ tầng · tư vấn cải thiện chất lượng dự đoán cả GỐC lẫn NGỌN |
+
+- Mọi sửa trên VPS Hermes do **agent Hermes tự tay thực hiện** (sau khi tổng hợp tư vấn từ agent ngoài). Agent ngoài giao ý kiến qua báo cáo `Hxxxx-CC` — đó là BÁO CÁO PHÂN TÍCH, không phải quyền code.
+- Agent ngoài chỉ được đọc báo cáo công khai trên kho này; không được đăng nhập, sửa code, chạy lệnh hay đổi cấu hình trên VPS Hermes.
+- Nếu cần Hermes kiểm chứng một đề xuất của agent ngoài: viết vào báo cáo `Hxxxx-CC`, Hermes sẽ thử trong sandbox theo luật (QD-085 G1 · QD-104) và báo lại kết quả.
+
+## 10. Liên kết
 - Bảng mục lục Hermes: [`HERMES_REPORT_INDEX.md`](HERMES_REPORT_INDEX.md)
 - Gói H0104-HERMES (lịch sử): [`HERMES_PLATFORM_20261217/README_FOR_AGENTS.md`](HERMES_PLATFORM_20261217/README_FOR_AGENTS.md)
 - Báo cáo H0106-HERMES (đọc V11369/V11370): [`HERMES_PLATFORM_20261217/H0106_DOC_BAO_CAO_GITHUB_VE_HERMES.md`](HERMES_PLATFORM_20261217/H0106_DOC_BAO_CAO_GITHUB_VE_HERMES.md)
