@@ -8,6 +8,7 @@
 
 | Mã H | Hậu tố | Ngày | Chủ đề | Người viết | Tệp | Trạng thái |
 |---|---|---|---|---|---|---|
+| H0152 | -HERMES | 2026-12-18 | TỔNG HỢP SÁNG 18/12: số đã phát MN/MT · 3 sự cố đã xử (MN không đến tele, MT guard bỏ cuộc, vá retry chấm) · giải thích số trùng · việc chiều kiểm (MB 17:36, chấm 19:42) | Hermes | `HERMES_REPORTS/H0152-HERMES_TONG_HOP_SANG_18-12/REPORT_H0152-HERMES.md` | Đã trên main |
 | H0151 | -HERMES | 2026-12-18 | MT 18/12 chậm: guard bỏ cuộc sớm (cào MN trống 16:37–16:38) — đẩy tay 16:57 (BT 87, sent=True); vá mt.sh/mb.sh chờ tới hạn 16:56/17:56 | Hermes | `HERMES_REPORTS/H0151-HERMES_MT_18-12_GUARD_CHO_TOI_HAN/REPORT_H0151-HERMES.md` | Đã trên main |
 | H0150 | -HERMES | 2026-12-18 | MN 18/12 trùng y hệt 17/12 — kiểm: không phải lỗi (4/5 model gọi mới chọn 57; trùng ngày liền kề bình thường 64–80 %) | Hermes | `HERMES_REPORTS/H0150-HERMES_MN_18-12_TRUNG_17-12_BINH_THUONG/REPORT_H0150-HERMES.md` | Đã trên main |
 | H0149 | -HERMES | 2026-12-18 | MN 18/12 không đến Telegram (cron chạy OK, tele_ddxs trả False) — gửi lại OK 08:51; vá `_gui` thử lại 3 lần × 5 s | Hermes | `HERMES_REPORTS/H0149-HERMES_MN_18-12_KHONG_DEN_TELEGRAM/REPORT_H0149-HERMES.md` | Đã trên main |
