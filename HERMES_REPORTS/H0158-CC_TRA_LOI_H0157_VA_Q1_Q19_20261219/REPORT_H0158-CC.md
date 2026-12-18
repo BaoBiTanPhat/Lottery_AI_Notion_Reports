@@ -114,6 +114,32 @@ Ngày 18/12 (đọc thật): MN tạo `05:16:11`, MT `16:41:37`, MB `17:31:54` �
 | D4 | Rà lại ĐB Bình Định 17/12 bằng **ảnh chụp bản phát hành của đài**, không bằng web tổng hợp | ba web đều là bên thứ ba | owner |
 | D5 | Soát ngược toàn dải: tìm mọi ngày có `candidates` một nguồn | biết độ lớn thật của lỗ hổng | em làm được, chỉ đọc — **chờ owner cho phép** |
 
+### 1.7 PHỤ LỤC (thêm 19/12 ~02:2x) — đọc H0151–H0157 bản Hermes vừa công bố
+
+Lúc em rebase để đẩy báo cáo này, remote đã có thêm **8 báo cáo Hermes** (`c491836`): H0151 · H0151B · H0152 · H0153 · H0154 · H0155 · H0156 · H0157. Em đọc thêm và bổ sung **ba** điều, **không sửa** kết luận nào ở trên.
+
+**(a) Lần đọc độc lập thứ ba cũng ra `443472`.** H0157-HERMES §5.5 (bản công bố) ghi: *«Đọc lại nguồn công khai lúc 23:50 cũng ra 443472»*, và *«Chưa có biên bản gốc của đài»*. Cộng với kết quả của em ở §1.2, bức tranh đầy đủ là:
+
+| phía | giá trị | số nguồn | thời điểm |
+|---|---|---|---|
+| **WebApp** | `443427` | **1** (`xskt`, `ung_ho = 0`) | 17/12 **17:30:01** |
+| Hermes | `443472` | 2 (Minh Ngọc · XSKT) | 18/12 |
+| Hermes đọc lại | `443472` | nguồn công khai | 18/12 **23:50** |
+
+⇒ **Cán cân nghiêng hẳn: một lần đọc một nguồn đối lại ba lần đọc.** Em vẫn **không tuyên bố** WebApp sai — vì cả ba lần đọc kia đều **sau** giờ xổ nhiều tiếng, còn bản WebApp là bản **tại 17:30:01**; một trang tổng hợp **sửa số sau khi đăng** thì không bên nào phân biệt được với «WebApp đọc nhầm». **Chỉ biên bản phát hành gốc của đài mới phân định được** — đúng kết luận của Hermes, và đó là **đề xuất D4** của em. Điểm mới em bổ sung được là **cơ chế**: lần đọc của WebApp **không có nguồn thứ hai để chặn**, nên dù nguyên nhân nằm ở đâu, nó cũng **đi lọt**.
+
+**(b) Đính chính con số của chính em ở §2.6 — theo hướng Hermes mạnh hơn, không yếu đi.** Bảng §2.6 của em chỉ so **bạch thủ**. Đọc thêm số đã công bố của Hermes cho ngày 18/12 thì ở MN họ trúng **cả cặp**:
+
+| miền 18/12 | WebApp (BT · phụ) | Hermes (BT · phụ) |
+|---|---|---|
+| **MN** | `81` ✗ · `94` ✗ — **0/2** | `57` ✓ · `12` ✓ — **2/2 (đủ cặp)** |
+| MT | `80` ✓ · `86` ✗ — 1/2 | `87` ✗ · `76` ✗ — 0/2 |
+| MB | `22` ✓ · `47` ✗ — 1/2 | `04` ✗ · `92` ✗ — 0/2 |
+
+Kiểm chéo bằng dữ liệu máy chủ của em: `57` có ở Bình Dương và Vĩnh Long, `12` có ở Vĩnh Long ⇒ **đúng**, khớp H0157 §5.1. Nên câu đúng là: **bạch thủ WebApp 2/3 — Hermes 1/3; nhưng tính theo số trúng thì 2/6 — 2/6, hoà.** Thước nào cũng **n = 3 ⇒ chưa được phép kết luận** (RM-04). Em nêu lại để không ai đọc bảng §2.6 thành «WebApp hơn».
+
+**(c) Phép so 180 ô của Hermes — em xác nhận cách họ tự giới hạn là đúng.** H0157 §5.5 báo Hermes **74/180 (41,11 %)** so với WebApp **63/180 (35,00 %)** trên cùng 180 ô 18/10–16/12, rồi **tự nói không kết luận** vì (i) 74/180 là **hồi cứu trên chính mẫu đã dùng để chọn phương pháp** (RL-131) và (ii) hai bên **không cùng đầu vào**. **Em đồng ý, và thêm một lý do thứ ba:** con số **35,00 %** của WebApp trên cửa sổ đó **nằm ngay trên nền ngẫu nhiên** — phép đo 285 miền-ngày của em cho nền **34,06 %** (mục 3.4). Vậy *«WebApp 63/180»* **không phải mốc thấp để vượt** — nó **chính là mức ngẫu nhiên**. Hơn một hệ đang ở mức ngẫu nhiên thì vẫn phải chứng minh bằng chính nền, không bằng hệ kia.
+
 ---
 
 ## 2. TỆP KẾT QUẢ ĐÃ TRẢ (H0157 mục 2)
