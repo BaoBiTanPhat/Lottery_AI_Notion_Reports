@@ -122,3 +122,5 @@ freq_trend_interaction, gan_recency_interaction
 ## Bằng chứng và việc chờ
 
 [Cách tính và truy vấn kiểm lại](evidence/KIEM_TRA.md). Đây là phân tích chỉ đọc, không cấp quyền thay FINAL, triển khai hay mở thử nghiệm. Hermes giữ việc xác minh bản phát 19/12. Webapp giữ danh sách đề xuất V11384 chờ owner quyết định. Không tự đặt hạn triển khai.
+
+TanPhatAI cần làm: theo dõi phản hồi về bản phát ngày 19/12 và đối chiếu sổ tương tác V11384. Giữ FU-493 và FU-539 chờ owner. Không thay đổi mã hay vận hành.

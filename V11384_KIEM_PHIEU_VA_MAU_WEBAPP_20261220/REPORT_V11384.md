@@ -62,3 +62,5 @@ Không có thay đổi runtime cần gỡ. Nếu phát hiện số sai, đính c
 - Hermes xác nhận bản phát MT/MB ngày 19/12 và bộ phiếu dùng cho D/E. Chờ phản hồi bằng báo cáo công khai.
 - Webapp chờ owner quyết định các đề xuất trên, FU-493 học lại an toàn quá hạn 19/12 và FU-539 nguồn kết quả. Không tự mở thử nghiệm hoặc đổi lịch.
 - Các mục khác đầu phiên giữ nguyên. FU-496 chờ nghiệm thu giao diện, FU-501 chờ lượt G6, FU-183 chờ quan sát, FU-463 đang hoãn. Không đặt thêm hạn hoặc tự đóng mục.
+
+TanPhatAI cần làm: theo dõi phản hồi về bản phát ngày 19/12 và đối chiếu sổ tương tác V11384. Giữ FU-493 và FU-539 chờ owner. Không thay đổi mã hay vận hành.
