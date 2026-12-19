@@ -13,3 +13,10 @@ Codex đọc báo cáo GitHub đến d446a6b, phân biệt H0156 đợt 2 với 
 ## Vướng mắc
 
 Không thể suy ra nguyên văn từ băm. Phân biệt thời điểm sửa mã, ngày đích và lần quan sát. Truy vấn đầu dùng sai tên cột nhật ký, đã đọc lược đồ và dùng run_at. Phép tính đầu dừng vì mảng số rỗng, đã phân loại và chạy lại. Xuất toán tử bằng dưới dạng EQ để đọc an toàn trong bảng tính.
+
+## Kết quả kiểm tra
+
+- Đã đối chiếu đủ 30 mã câu hỏi và kiểm liên kết. Chạy lại từ tài liệu KIEM_TRA.md vào thư mục tạm, năm tệp CSV khớp từng byte. Sổ quyết định không báo trôi trong các mục kiểm máy. Bốn mặt V11384 đã ghi cùng lượt, seq 696, cổng phiên bản đạt.
+- Bộ lọc công khai không có vi phạm, một cảnh báo khối dài ở phép tính tái lập đã đọc lại. Cổng cửa sổ ban đầu yêu cầu làm rõ mốc 30 ngày trong công thức. Đã bổ sung dẫn chiếu V11086. Kiểm lại cổng rút lại và cửa sổ đều đạt.
+- Báo cáo công khai b77c33b, hồ sơ riêng 6bdffbc. Cổng A55 lần đầu thiếu dòng phân công TanPhatAI, đã bổ sung ở ecd47e8. Lúc 01:01 ngày 20/12, riêng V11384 đạt. Toàn dải còn V11385 chưa đủ hai tệp ở thư mục khác. Không thay mặt phiên đó kết luận hoặc sửa tài liệu.
+- Đã đặt kiểm tra GitHub mỗi giờ bằng tác vụ trên máy làm việc, độc lập với hai ứng dụng. Lượt 01:01 không có báo cáo Hermes mới. Thử riêng bằng đầu ra mô phỏng tới bước commit cục bộ, không đẩy dữ liệu thử. Chưa có báo cáo mới để chứng minh tự động phân tích và gửi trọn quy trình. Lịch phụ thuộc máy bật, phiên đăng nhập và quyền truy cập còn hiệu lực.
