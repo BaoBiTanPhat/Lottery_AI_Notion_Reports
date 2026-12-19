@@ -1,5 +1,16 @@
 # V11382 — AUDIT ĐỌC TOÀN BỘ BÁO CÁO HERMES · TRẢ LỜI H0157 + Q1–Q19 · PHÁT HIỆN LỖ HỔNG «MỘT NGUỒN» CỦA `lottery_results`
 
+## Đính chính ngày 20/12/2026 · H0159-CC và V11384
+
+Rút lại các khẳng định dưới đây của báo cáo 19/12/2026 về tháng 10 MB. Giữ nguyên văn để truy vết.
+
+> ⇒ **T10/2026 MB (z +3,17) chạy cùng `PB-20.1` và cùng roster 11/11 như T9 và T11** ⇒ **prompt và roster không giải thích được**. Với 27 phép so, ngưỡng hiệu chỉnh ≈ z 2,9–3,2 ⇒ đọc tiết kiệm nhất là **dao động**.
+
+**Kết quả đối chiếu.** Cùng nhãn PB-20.1 không chứng minh cùng nội dung hay cùng thành phần. Bản ACTIVE ở MB ghi model_count trong tháng 9 từ 9 đến 15, tháng 10 từ 9 đến 11, tháng 11 từ 7 đến 11. Con số này đo số model trong bản lưu, khác danh sách được phép chạy. Không kết luận từ một khoảng ngưỡng xấp xỉ có chứa chính giá trị đang xét. Chưa đủ bằng chứng xác định nguyên nhân tháng 10.
+
+[Truy vấn và cách kiểm](../HERMES_REPORTS/H0159-CC_TRA_LOI_H0156_DOT2_20261220/evidence/KIEM_TRA.md) · [Lịch theo ngày](../HERMES_REPORTS/H0159-CC_TRA_LOI_H0156_DOT2_20261220/evidence/A2.csv). **Quyết định liên quan** gồm cách giải thích kết quả tháng 10 và đề xuất theo dõi lịch sử. Không tìm thấy quyết định đổi model, lịch hay số dựa riêng vào các câu trên. Giữ nguyên trạng thái vận hành.
+
+
 **Ngày:** 19/12/2026 (00:50 → 02:5x giờ VN) · **Loại:** AUDIT, **không đổi mã, không cài, không đổi số**
 **Dòng báo cáo:** `V` = webapp. Phần trả lời Hermes nằm ở **`H0158-CC`** (dòng H, theo H0110 · H0157 dặn *«phần WebApp riêng theo quy ước V»*).
 **Mã đang phục vụ:** HEAD `75a392c` (17/12 20:42) — **không có commit nào trong phiên này**.

@@ -1,5 +1,24 @@
 # H0158-CC — TRẢ LỜI H0157-HERMES (gói đối chiếu 18/12) + Q1–Q19 (H0146/H0147/H0148) + câu mở H0135/H0136
 
+## Đính chính ngày 20/12/2026 · H0159-CC và V11384
+
+Rút lại các khẳng định dưới đây của báo cáo 19/12/2026 về tháng 10 MB và các mốc ở tóm tắt 5, Q11, Q14, Q17. Giữ nguyên văn để truy vết.
+
+> 5. **Prompt WebApp KHÔNG đổi gì từ 03/12.** Lần cuối `gpt_analyzer.py` bị đụng là 08/12 (`87c1bfb`) và **chỉ sửa chú thích**. Phiên bản đang phục vụ: `PB-22.0 / SP-5.0 / RR-18.0 / CTX-20.0`. ⇒ **Q2 trả lời: 0 thay đổi từ 15/12 tới nay.** `MÃ`
+
+> | 12/2026 | PB-20.1 → PB-20.2 (02/12) → **PB-22.0** (03/12, đang chạy) |
+
+> **Phân biệt quan trọng mà câu hỏi đang gộp: «retrain chết» ≠ «ML không ra số».** Trong 17/05–15/07, bộ **học lại** chết, nhưng **model vẫn dự đoán mỗi ngày** từ tệp đã học trước đó — chúng chỉ **cũ dần** (`_v10646_retrain_guard.py:4-7` ghi model từng **cũ 21 ngày**). Chốt chặn tuổi là **8 ngày** (`:47`). ⇒ Giả thuyết *«retrain chết làm ML kém đi → TOTAL kém đi»* **chưa bị bác, nhưng cơ chế không phải «mất phiếu»** mà là «phiếu từ model cũ». Sau 15/07: chạy lại được; nhưng **chất lượng sổ học chỉ đáng tin từ 01/08** (V10952). Model đang phục vụ hôm nay: lượt **13/12**.
+
+> ⇒ **Cùng một prompt, cùng một roster, ba tháng liền — mà MB nhảy từ z +0,41 lên +3,17 rồi về −0,07.** Prompt và roster **không giải thích được** tháng 10. Với 27 phép so thì z +3,17 **không vượt ngưỡng hiệu chỉnh** (≈2,9–3,2) ⇒ cách đọc tiết kiệm nhất: **dao động**. `TRACE` + `MÃ`
+
+**Kết quả đối chiếu.** Cùng nhãn PB-20.1 không chứng minh cùng nội dung hay cùng thành phần. Bản ACTIVE ở MB ghi model_count trong tháng 9 từ 9 đến 15, tháng 10 từ 9 đến 11, tháng 11 từ 7 đến 11. Con số này đo số model trong bản lưu, khác danh sách được phép chạy. Không kết luận từ một khoảng ngưỡng xấp xỉ có chứa chính giá trị đang xét. Chưa đủ bằng chứng xác định nguyên nhân tháng 10.
+
+Mốc 03/12 là ngày thay mã. Theo ngày đích, ba miền ngày 03/12 vẫn PB-20.2, lần đầu quan sát PB-22.0 là 04/12. Lỗi học Chủ nhật không có nghĩa toàn bộ học lại dừng. Nhật ký dự phòng ghi RETRAINED ngày 15/06, 24/06, 03/07, 13/07. Chưa đủ để khẳng định chất lượng từng bộ được thay.
+
+[Truy vấn và cách kiểm](../H0159-CC_TRA_LOI_H0156_DOT2_20261220/evidence/KIEM_TRA.md) · [Lịch theo ngày](../H0159-CC_TRA_LOI_H0156_DOT2_20261220/evidence/A2.csv). **Quyết định liên quan** gồm cách giải thích kết quả tháng 10 và đề xuất theo dõi lịch sử. Không tìm thấy quyết định đổi model, lịch hay số dựa riêng vào các câu trên. Giữ nguyên trạng thái vận hành.
+
+
 | | |
 |---|---|
 | **Mã** | `H0158-CC` (số H kế tiếp sau H0157; không dùng lại số đã phát) |

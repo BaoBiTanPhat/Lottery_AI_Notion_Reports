@@ -1,0 +1,161 @@
+﻿id,name,region,day_of_week,station,priority,condition_type,condition_source,condition_operator,condition_value,suggested_numbers,is_active,source_region,source_day_of_week,source_station,live_bonus
+1,Lo Gan > 20 ngay MN,MN,ALL,ALL,1,gap,,EQ,gap > 20 ngay lien tiep,,0,AUTO,ALL,ALL,0
+4,T2 MN ←MN ĐB+G7+G8 #3MN0,MN,0,ALL,1,"prize_db,prize_g2,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Tiền Giang,0
+5,T2 MN ←MN G2 #754H,MN,0,ALL,2,prize_g2,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Kiên Giang,0
+6,T2 MN ←MN G1 #7XMJ,MN,0,ALL,2,prize_g1,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Đà Lạt,0
+8,T2 MT ←MN ĐB+G2 #GC97,MT,0,ALL,2,"prize_db,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,0,Đồng Tháp,0
+9,T3 MN ←MN G2 #6IZF,MN,1,ALL,2,prize_g2,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,0,Cà Mau,0
+10,T3 MN ←MN G1+G2 #7T7T,MN,1,ALL,2,"prize_g1,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,0,Đồng Tháp,0
+11,T3 MT ←MN G7+G8 #DL8C,MT,1,ALL,1,"prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,1,Bạc Liêu,0
+12,T3 MT ←MN ĐB+G1+G2+G7 #GBBN,MT,1,ALL,1,"prize_db,prize_g1,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,1,Vũng Tàu,0
+13,T3 MT ←MN G1 #JKM2,MT,1,ALL,2,prize_g1,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,1,Bến Tre,0
+14,T4 MN ←MN G2+prize_g5+G8 #M35F,MN,2,ALL,2,"prize_g1,prize_g2,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,1,Bạc Liêu,0
+15,T4 MN ←MN G2 #NWMJ,MN,2,ALL,2,"prize_db,prize_g1,prize_g2,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,1,Bến Tre,0
+16,T4 MN ←MN ĐB+prize_g5 #ZPDW,MN,2,ALL,2,"prize_db,prize_g5",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,1,Vũng Tàu,0
+17,T4 MT ←MN ĐB+G1 #33EI,MT,2,ALL,2,"prize_db,prize_g1",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,2,Sóc Trăng,0
+18,T2 MT ←MN G8 #J95P,MT,0,ALL,2,prize_g8,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,0,Cà Mau,0
+19,T5 MT ←MN ĐB+G8 #XMBL,MT,3,ALL,2,"prize_db,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,3,An Giang,0
+20,T5 MT ←MN ĐB #YUT9,MT,3,ALL,2,prize_db,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,3,Bình Thuận,0
+21,T5 MN ←MN ĐB+G2 #1C33,MN,3,ALL,2,"prize_db,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,2,Cần Thơ,0
+22,T5 MN ←MN ĐB+G2+prize_g5+G7+G8 #3NKL,MN,3,ALL,2,"prize_g1,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,2,Cần Thơ,0
+23,T5 MN ←MN ĐB+G2 #6JJ6,MN,3,ALL,2,"prize_db,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,2,Đồng Nai,0
+24,T6 MN ←MN ĐB+G8 #9ZPV,MN,4,ALL,2,"prize_db,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,3,An Giang,0
+25,T6 MN ←MN G1+G2 #C7SN,MN,4,ALL,2,"prize_g1,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,3,Tây Ninh,0
+26,T6 MT ←MN ĐB+G7 #E9XG,MT,4,ALL,2,"prize_db,prize_g1,prize_g2,prize_g5,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,4,Bình Dương,0
+27,T6 MT ←MN ĐB+G1+G7+G8 #G1WH,MT,4,ALL,2,"prize_db,prize_g1,prize_g2,prize_g5,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,4,Trà Vinh,0
+28,T6 MT ←MN G1+G2+prize_g5+G7 #HKQ8,MT,4,ALL,2,"prize_db,prize_g1,prize_g2,prize_g5,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,4,Vĩnh Long,0
+29,T7 MN ←MN ĐB+G1+G2 #UBYY,MN,5,ALL,2,"prize_db,prize_g1,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,4,Bình Dương,0
+30,T7 MN ←MN prize_g5 #WV0H,MN,5,ALL,3,prize_g5,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,4,Vĩnh Long,0
+31,T7 MT ←MN ĐB+G1+G2+G8 #ZKCA,MT,5,ALL,1,"prize_db,prize_g1,prize_g2,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,Bình Phước,0
+35,CN MT ←MN G1+G2+prize_g5+G8 #9H76,MT,6,ALL,1,"prize_g1,prize_g2,prize_g5,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Kiên Giang,0
+36,CN MT ←MN ĐB+G2+prize_g5+G8 #BNED,MT,6,ALL,1,"prize_db,prize_g2,prize_g5,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Tiền Giang,0
+38,CN MT ←MN G2+G7+G8 #KL0W,MT,6,ALL,2,"prize_g2,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Đà Lạt,0
+39,CN MN ←MN G8 #GO3Y,MN,6,ALL,3,prize_g2,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,5,Quảng Ngãi,0
+40,CN MN ←MN ĐB+G1+prize_g5+G7+G8 #IOO1,MN,6,ALL,1,"prize_db,prize_g1,prize_g5,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,Hậu Giang,0
+41,CN MN ←MN G1+G2+prize_g5+G7+G8 #KX5Z,MN,6,ALL,1,"prize_g1,prize_g2,prize_g5,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,Long An,0
+42,CN MN ←MN G1+prize_g5+G7+G8 #M9DM,MN,6,ALL,2,"prize_g1,prize_g5,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,TP. HCM,0
+43,T6 MB ←MT G8 #C15F,MB,4,ALL,1,"prize_g5,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,4,Ninh Thuận,0
+44,T6 MB ←MN G8 #EI5W,MB,4,ALL,2,"prize_db,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,4,Bình Dương,0
+45,T6 MB ←MN G2 #FR76,MB,4,ALL,2,"prize_g2,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,4,Trà Vinh,0
+46,T7 MB ←MT G2+G8 #Q9OY,MB,5,ALL,2,"prize_g2,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,5,Đắk Nông,0
+47,T7 MB ←MN prize_g5 #WSMZ,MB,5,ALL,2,prize_g5,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,Bình Phước,0
+48,T7 MB ←MN G8 #Y502,MB,5,ALL,2,prize_g8,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,Hậu Giang,0
+49,T7 MB ←MN G2+prize_g5 #093G,MB,5,ALL,2,"prize_g2,prize_g5",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,TP. HCM,0
+50,CN MB ←MN G8 #3J3E,MB,6,ALL,2,prize_g8,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Kiên Giang,0
+51,CN MB ←MN G1+G2+G7+G8 #5OIB,MB,6,ALL,2,"prize_g1,prize_g2,prize_g5,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Đà Lạt,0
+52,CN MB ←MT ĐB+G1+G7 #P5V8,MB,6,ALL,1,"prize_db,prize_g1,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,6,Khánh Hòa,0
+53,CN MB ←MT G1+G7 #QWSO,MB,6,ALL,2,"prize_g1,prize_g2,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,6,Kon Tum,0
+54,T6 MN ←MB ĐB+G1+G2+prize_g6+G8 #Y1O2,MN,4,ALL,2,"prize_db,prize_g1,prize_g2,prize_g6,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,3,Hà Nội,0
+55,T7 MN ←MB ĐB+G1+G2+prize_g6+G7 #1AWX,MN,5,ALL,2,"prize_db,prize_g1,prize_g2,prize_g6,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,4,ALL,0
+56,CN MN ←MB ĐB+G7 #B5YY,MN,6,ALL,2,"prize_db,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,5,ALL,0
+57,T2 MN ←MB G2+prize_g6+G7 #DFHD,MN,0,ALL,2,"prize_g2,prize_g6,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,6,ALL,0
+59,T7 MT ←MN ĐB+G1+G2+G8 #YFZW,MT,5,ALL,1,"prize_db,prize_g1,prize_g2,prize_g5,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,Hậu Giang,0
+60,T7 MT ←MN ĐB+G1+G2+G7+G8 #1H5F,MT,5,ALL,2,"prize_db,prize_g1,prize_g2,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,Long An,0
+62,T7 MT ←MN ĐB+G2 #4GRE,MT,5,ALL,1,"prize_db,prize_g2,prize_g5,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,TP. HCM,0
+63,T7 MB ←MT ĐB+G8 #9COG,MB,5,ALL,2,"prize_db,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,5,Quảng Ngãi,0
+64,T7 MN ←MB ĐB+G1+G2+G7 #HAQU,MN,5,ALL,2,"prize_db,prize_g1,prize_g2,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,4,ALL,0
+65,T6 MB ←MT G2 #TYNB,MB,4,ALL,2,prize_g2,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,4,Gia Lai,0
+69,T6 MB ←MN ĐB+prize_g5 #17W4,MB,4,ALL,2,"prize_db,prize_g5",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,4,Vĩnh Long,0
+72,T6 MN ←MT ĐB+G1+G2+G8 #J7HI,MN,4,ALL,2,"prize_db,prize_g1,prize_g2,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,3,Quảng Bình,0
+73,T6 MN ←MT G1+G2+prize_g5+G7 #MJ5R,MN,4,ALL,2,"prize_g1,prize_g5,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,3,Quảng Trị,0
+74,T6 MN ←MT prize_g5 #NVEP,MN,4,ALL,2,"prize_g1,prize_g2,prize_g5,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,3,Bình Định,0
+75,CN MB ←MT G7 #RJ3X,MB,6,ALL,2,prize_g7,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,5,Quảng Ngãi,0
+76,CN MB ←MT G1+G2 #U9L0,MB,6,ALL,2,"prize_g1,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,5,Đà Nẵng,0
+77,CN ALL ←MT G1+G2 #VZKI,MB,6,ALL,2,"prize_g1,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,5,Đắk Nông,0
+81,CN MT ←MB ĐB+prize_g6+G7 #EB1V,MT,6,ALL,2,"prize_db,prize_g6,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,5,ALL,0
+82,ALL MT TầnSuất #68UL,MT,ALL,ALL,1,gap,,EQ,gap > 20 ngay lien tiep,,0,AUTO,ALL,ALL,0
+83,ALL MB TầnSuất #75E8,MB,ALL,ALL,1,gap,,EQ,gap > 20 ngay lien tiep,,0,AUTO,ALL,ALL,0
+84,CN MT ←MN G2 #ZRZ9,MT,6,ALL,2,"prize_g1,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Kiên Giang,0
+85,CN MT ←MN prize_g5+G7 #K6HG,MT,6,ALL,2,"prize_g5,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Tiền Giang,0
+86,CN MT ←MN ĐB #U522,MT,6,ALL,2,"prize_db,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Đà Lạt,0
+90,CN MN ←MN ĐB+prize_g5 #H7UJ,MN,6,ALL,2,"prize_db,prize_g5",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,Bình Phước,0
+91,CN MN ←MN prize_g5+G7+G8 #J3PB,MN,6,ALL,2,"prize_g5,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,Hậu Giang,0
+92,CN MN ←MN G1 #KL8F,MN,6,ALL,2,prize_g1,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,Long An,0
+93,CN MN ←MN G1+prize_g5+G7 #M40B,MN,6,ALL,2,"prize_g1,prize_g5,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,TP. HCM,0
+94,CN MN ←MT ĐB #MBBA,MN,6,ALL,2,prize_db,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,5,Đà Nẵng,0
+95,CN MN ←MT G1+G7+G8 #NX8E,MN,6,ALL,2,"prize_g1,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,5,Đắk Nông,0
+96,CN MN ←MB G1+G2+G7 #PRSA,MN,6,ALL,2,"prize_g1,prize_g2,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,4,Hải Phòng,0
+97,CN MT ←MN G1 #U326,MT,6,ALL,2,prize_g1,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,Bình Phước,0
+99,CN MT ←MN ĐB+G1+G8 #WVPQ,MT,6,ALL,2,"prize_db,prize_g1,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,Long An,0
+100,CN MT ←MN ĐB+G1+G2+G8 #Y702,MT,6,ALL,2,"prize_db,prize_g1,prize_g2,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,5,TP. HCM,0
+101,CN MT ←MT G1+G2+G7+G8 #09KQ,MT,6,ALL,2,"prize_g1,prize_g2,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,5,Đà Nẵng,0
+102,CN MT ←MT ĐB+G2+prize_g5+G7 #1UM5,MT,6,ALL,2,"prize_db,prize_g2,prize_g5,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,5,Đắk Nông,0
+103,CN MT ←MB G2+prize_g6+G7 #3RPO,MT,6,ALL,2,"prize_g2,prize_g6,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,5,Nam Định,0
+104,T2 MN ←MT G7+G8 #D5WQ,MN,0,ALL,2,"prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,6,Khánh Hòa,0
+105,T2 MN ←MT G2+G7+G8 #FAQ6,MN,0,ALL,2,"prize_g2,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,6,Kon Tum,0
+106,T2 MN ←MT G7 #GIRA,MN,0,ALL,2,prize_g7,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,6,Huế,0
+107,T2 MT ←MB ĐB+G2+prize_g6+G7 #KHFR,MT,0,ALL,2,"prize_db,prize_g2,prize_g6,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,6,Thái Bình,0
+108,T2 MT ←MT ĐB+G2 #LQS4,MT,0,ALL,2,"prize_db,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,6,Khánh Hòa,0
+109,T2 MT ←MT G2 #MNUD,MT,0,ALL,2,prize_g2,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,6,Kon Tum,0
+110,T2 MT ←MN G7+G8 #OJE8,MT,0,ALL,2,"prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Kiên Giang,0
+111,T2 MT ←MN G1+G2+G7 #PI7U,MT,0,ALL,2,"prize_g1,prize_g2,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Tiền Giang,0
+112,T2 MT ←MN ĐB+G2+prize_g5+G7+G8 #QSGN,MT,0,ALL,2,"prize_db,prize_g2,prize_g5,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Đà Lạt,0
+113,T2 MB ←MT G1 #WF75,MB,0,ALL,2,prize_g1,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,0,Huế,0
+114,T2 MB ←MT G7 #XHCZ,MB,0,ALL,2,prize_g7,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,0,Phú Yên,0
+115,T2 MB ←MN G1+G2+prize_g5 #ZJ0B,MB,0,ALL,2,"prize_g1,prize_g2,prize_g5",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,0,Cà Mau,0
+116,T2 MB ←MN ĐB #0ZBM,MB,0,ALL,2,prize_db,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,0,Đồng Tháp,0
+117,T2 MB ←MN ĐB+prize_g5 #2OUY,MB,0,ALL,2,"prize_db,prize_g5",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Kiên Giang,0
+118,T2 MB ←MN G2 #3XE7,MB,0,ALL,2,prize_g2,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Tiền Giang,0
+119,T2 MB ←MN ĐB+G2 #564I,MB,0,ALL,2,"prize_db,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,6,Đà Lạt,0
+120,T2 MB ←MT G2+prize_g5 #6UU1,MB,0,ALL,2,"prize_g2,prize_g5",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,6,Khánh Hòa,0
+123,T2 MB ←MT G1+G7 #99H3,MB,0,ALL,2,"prize_g1,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,6,Kon Tum,0
+124,T3 MN ←MN G1+prize_g5+G8 #CGQ5,MN,1,ALL,2,"prize_g1,prize_g5,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,0,Đồng Tháp,0
+125,T3 MN ←MN G1+G2+G7+G8 #G0PJ,MN,1,ALL,1,"prize_g1,prize_g2,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,0,Cà Mau,0
+126,T3 MN ←MN ĐB+G1 #PT1Z,MN,1,ALL,2,"prize_db,prize_g1",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,0,TP. HCM,0
+127,T3 MN ←MT G7+G8 #T9O3,MN,1,ALL,2,"prize_db,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,0,Phú Yên,0
+128,T3 MN ←MT G1+G2+prize_g5+G8 #UGDN,MN,1,ALL,2,"prize_g1,prize_g2,prize_g5,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,0,Huế,0
+129,T3 MN ←MB G2+G7 #XEQO,MN,1,ALL,2,"prize_g2,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,0,Hà Nội,0
+130,T3 MB ←MN G2 #7AI8,MB,1,ALL,2,prize_g2,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,1,Bạc Liêu,0
+131,T3 MB ←MN G2+G7 #8H6J,MB,1,ALL,2,"prize_g2,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,1,Bến Tre,0
+132,T3 MB ←MT G1+G8 #ASOF,MB,1,ALL,2,"prize_g1,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,1,Quảng Nam,0
+133,T3 MB ←MN ĐB+G1+G8 #DSY0,MB,1,ALL,1,"prize_db,prize_g1,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,0,Cà Mau,0
+134,T3 MN ←MT G8 #G8RQ,MB,1,ALL,2,prize_g8,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,0,Huế,0
+135,T3 MB ←MT G8 #QM2E,MB,1,ALL,2,prize_g8,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,0,Phú Yên,0
+136,T3 MB ←MB G1+G2+G7 #UP53,MB,1,ALL,2,"prize_g1,prize_g2,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,0,Hà Nội,0
+137,T3 MT ←MN prize_g5 #47RX,MT,1,ALL,1,prize_g5,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,0,Cà Mau,0
+138,T3 MT ←MN G1+G2 #DM84,MT,1,ALL,2,"prize_db,prize_g5,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,0,Đồng Tháp,0
+139,T3 MT ←MT prize_g5+G8 #HILS,MT,1,ALL,2,"prize_g5,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,0,Huế,0
+140,T3 MT ←MT ĐB #IH9P,MT,1,ALL,2,prize_db,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,0,Phú Yên,0
+141,T3 MT ←MB prize_g6+G7 #LI68,MT,1,ALL,2,"prize_g6,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,0,Hà Nội,0
+142,T4 MB Bắc Ninh ←MB ĐB+prize_g6 #XC01,MB,2,Bắc Ninh,2,"prize_db,prize_g6",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,1,Quảng Ninh,0
+143,T4 MB Bắc Ninh ←MT ĐB+G1+G8 #3Z3Y,MB,2,Bắc Ninh,1,"prize_db,prize_g1,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,2,Khánh Hòa,0
+144,T4 MB ←MT G1+G8 #5FE2,MB,2,ALL,2,"prize_g1,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,2,Đà Nẵng,0
+145,T4 MB Bắc Ninh ←MN G1+G7 #LQF1,MB,2,Bắc Ninh,2,"prize_g1,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,2,Cần Thơ,0
+146,T4 MB Bắc Ninh ←MN G8 #TEW4,MB,2,Bắc Ninh,2,prize_g8,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,2,Sóc Trăng,0
+147,T4 MB ←MN G2+G7 #WHOR,MB,2,ALL,2,"prize_db,prize_g2,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,2,Đồng Nai,0
+148,T4 MB Bắc Ninh ←MN G8 #I8M5,MB,2,Bắc Ninh,2,prize_g8,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,1,Bạc Liêu,0
+149,T4 MB Bắc Ninh ←MN ĐB+G8 #NX23,MB,2,Bắc Ninh,2,"prize_db,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,1,Bến Tre,0
+150,T4 MB Bắc Ninh ←MN prize_g5 #P0RP,MB,2,Bắc Ninh,2,prize_g5,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,1,Vũng Tàu,0
+151,T4 MB Bắc Ninh ←MT G1+G2 #T88Y,MB,2,Bắc Ninh,2,"prize_g1,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,1,Quảng Nam,0
+152,T4 MB Bắc Ninh ←MT ĐB+G1+prize_g5 #UUTY,MB,2,Bắc Ninh,2,"prize_db,prize_g1,prize_g5",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,1,Đắk Lắk,0
+154,T4 MT ←MN ĐB+G7 #5VMN,MT,2,ALL,2,"prize_db,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,1,Bạc Liêu,0
+155,T4 MT ←MT ĐB+G1 #998O,MT,2,ALL,2,"prize_db,prize_g1",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,1,Đắk Lắk,0
+156,T4 MT ←MB G2+G7 #B8C3,MT,2,ALL,2,"prize_g2,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,1,Quảng Ninh,0
+157,T4 MN ←MT ĐB+G2+G7 #LWL4,MN,2,ALL,2,"prize_db,prize_g2,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,1,Quảng Nam,0
+158,T4 MN ←MT ĐB+prize_g5+G7 #OTLL,MN,2,ALL,2,"prize_db,prize_g5,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,1,Đắk Lắk,0
+159,T4 MN ←MB ĐB+G2+prize_g6+G7 #QAQD,MN,2,ALL,2,"prize_db,prize_g2,prize_g6,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,1,Quảng Ninh,0
+160,T5 MN ←MN ĐB+G2+G8 #LBH1,MN,3,ALL,2,"prize_db,prize_g2,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,2,Sóc Trăng,0
+162,T5 MN ←MT ĐB+G1+G2+prize_g5 #5RG3,MN,3,ALL,2,"prize_db,prize_g1,prize_g2,prize_g5",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,2,Khánh Hòa,0
+163,T5 MN ←MT ĐB+G2+prize_g5 #71YP,MN,3,ALL,2,"prize_db,prize_g2,prize_g5",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,2,Đà Nẵng,0
+164,T5 MN ←MB prize_g6 #9289,MN,3,ALL,2,prize_g6,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,2,Bắc Ninh,0
+165,T5 MB Hà Nội ←MN G1+G7 #D059,MB,3,Hà Nội,2,"prize_g1,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,2,Cần Thơ,0
+166,T5 MB ←MN ĐB+G7+G8 #E9S7,MB,3,ALL,2,"prize_db,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,2,Sóc Trăng,0
+167,T5 MB Hà Nội ←MN ĐB+G2 #FJMO,MB,3,Hà Nội,2,"prize_db,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,2,Đồng Nai,0
+168,T5 MB ←MT G8 #GSWX,MB,3,ALL,2,prize_g8,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,2,Khánh Hòa,0
+169,T5 MB Hà Nội ←MB prize_g6 #ICPS,MB,3,Hà Nội,2,"prize_g6,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,2,Bắc Ninh,0
+170,T5 MB ←MN prize_g5+G8 #L2EH,MB,3,ALL,2,"prize_g5,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,3,An Giang,0
+171,T5 MB ←MN G1+G2 #M8SC,MB,3,ALL,2,"prize_g1,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,3,Bình Thuận,0
+172,T5 MB ←MN ĐB+G1+prize_g5+G8 #NSKG,MB,3,ALL,2,"prize_db,prize_g1,prize_g5,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,3,Tây Ninh,0
+173,T5 MB ←MT G2 #OYB5,MB,3,ALL,2,prize_g2,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,3,Bình Định,0
+174,T5 MB ←MT ĐB+G2 #QE9N,MB,3,ALL,2,"prize_db,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,3,Quảng Bình,0
+175,T5 MT ←MB ĐB+G1+G2+prize_g6+G7 #ZE9I,MT,3,ALL,2,"prize_db,prize_g1,prize_g2,prize_g6,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,2,Bắc Ninh,0
+176,T5 MT ←MT ĐB+G1+G2+prize_g5+G7+G8 #2K21,MT,3,ALL,2,"prize_db,prize_g1,prize_g2,prize_g5,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,2,Đà Nẵng,0
+177,T5 MT ←MN ĐB+G2 #3LOR,MT,3,ALL,2,"prize_db,prize_g2",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,2,Cần Thơ,0
+178,T5 MT ←MN G2 #4VXN,MT,3,ALL,2,prize_g2,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,2,Sóc Trăng,0
+179,T6 MT ←MN ĐB+G1+G2+prize_g5+G7+G8 #TZ0S,MT,4,ALL,2,"prize_db,prize_g1,prize_g2,prize_g5,prize_g7,prize_g8",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,3,ALL,0
+180,T6 MT ←MB ĐB+G1+G2+prize_g6+G7 #UU9V,MT,4,ALL,2,"prize_db,prize_g1,prize_g2,prize_g6,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,3,ALL,0
+181,T6 MB ←MN G8 #CI2K,MB,4,ALL,2,prize_g8,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,3,Bình Thuận,0
+182,T6 MB ←MN G1+G7 #DWKP,MB,4,ALL,2,"prize_g1,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MN,3,Tây Ninh,0
+183,T6 MB ←MT G1+prize_g5 #F2VG,MB,4,ALL,2,"prize_g2,prize_g5",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,3,Bình Định,0
+184,T6 MB ←MT G7 #H79J,MB,4,ALL,2,prize_g7,,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MT,3,Quảng Trị,0
+185,T6 MB ←MB ĐB+G2+prize_g6+G7 #J77C,MB,4,ALL,2,"prize_db,prize_g2,prize_g6,prize_g7",,EQ,Kiểm tra thấy có sự dấu hiệu sử dụng các số của Miền-Thứ-Đài (Nguồn) làm kết quả của Miền-Thứ (Đích),,0,MB,3,Hà Nội,0
