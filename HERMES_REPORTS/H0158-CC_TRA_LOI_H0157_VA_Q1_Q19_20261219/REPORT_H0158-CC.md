@@ -1,5 +1,31 @@
 # H0158-CC — TRẢ LỜI H0157-HERMES (gói đối chiếu 18/12) + Q1–Q19 (H0146/H0147/H0148) + câu mở H0135/H0136
 
+## Bổ sung đính chính 20/12/2026 · H0160-CC và V11389
+
+Rút lại phần khẳng định về nội dung yêu cầu gửi AI và đầu ra giả định trong phần đối chiếu Bình Định 17/12, cùng điểm LSTM, thành phần phiếu MT và MB ngày 18/12 và cách diễn đạt mẫu số trùng bộ của bản ngày 19/12/2026. Giữ nguyên các dòng gốc bên dưới.
+
+> 3. **Tác động đã khoanh được, nhỏ hơn lo ngại:** `44` mà các model MT của WebApp trúng đến từ **giải bảy `444`**, không phải ĐB ⇒ chấm MT 17/12 **không đổi** dù ĐB là `…27` hay `…72`. Nhưng **đuôi `27` đã chảy sang MB**: số LSTM MB 17/12 (`27 · 37`) **chính là** hai đuôi ĐB MT cùng ngày. Và mọi cửa sổ tần suất 30/180 ngày chứa 17/12 đang mang đuôi đang tranh chấp. `CHẠY THẬT`
+
+> | **Dữ liệu vào MB trước lúc dự đoán** | **CÓ, và chỉ ở dạng đuôi 2 số.** `scheduler.py:4458-4473` nạp đủ dòng kết quả, nhưng `gpt_analyzer.py:2576-2598` chỉ in **2 số cuối** từng giải vào prompt. Nhánh ML còn hẹp hơn: `fresh_cross_tails` chỉ lấy `tail_db` (`scheduler.py:6407-6430`). ⇒ **đuôi `27` đã vào prompt AI của MB và vào lớp cộng của LSTM MB 17/12**; một hoán vị *ngoài* hai chữ số cuối thì **không** lan | `MÃ` |
+
+> | **LSTM MB 17/12** | số được chấm `27 · 37` = **đúng hai đuôi ĐB MT** | sẽ là `72 · 37` ⇒ **số khác** |
+
+> | FINAL MB 17/12 (`61`) | phần điểm LSTM 0,1454; bỏ đi **không đổi** lô2/BT | **không đổi** |
+
+> **Kết luận chấm:** trên ngày 17/12 **không một ô chấm nào đổi** giữa hai kịch bản. Thứ đổi là **(a)** hai số đầu ra của LSTM MB và **(b)** nội dung cửa sổ lịch sử. Đúng như H0157 cảnh báo: *«thử thay đúng ô khác nhau không đổi điểm … điều đó không chứng minh thay đầu vào không đổi kết quả dự đoán»* — em xác nhận cảnh báo đó **đúng với chính ca này**: điểm không đổi, nhưng **đầu ra LSTM MB thì đổi**.
+
+> | MT | `80` | smart-ensemble · smart-ml · meta-learning · xgboost · random-forest · combo-no-token | sáu «phiếu» từ **bốn** model gốc |
+
+> | MB | `22` | smart-ensemble · smart-ml · combo-no-token · meta-learning · xgboost · random-forest | như trên |
+
+> **Cơ chế:** `smart-ensemble` (**nhãn trang hiển thị là «Smart Meta+LSTM»**) chọn **động** 2 ML có bạch thủ 30 ngày cao nhất (`scheduler.py:3104-3132`) ⇒ **có ngày nó chính là XGB+RF, trùng hệt `smart-ml`**. Lịch sử 14/09–17/12: **36/285** miền-ngày trùng đúng cặp, **34** ngày hai phiếu ra **cùng bộ số**.
+
+**Bằng chứng mới.** Bản lưu ghi 443427. [Bản công bố Bình Định ngày 17/12](https://xosobinhdinh.com.vn/xo_so/ket-qua-xo-so-truyen-thong-ngay-17-12-2026/) ghi 443472. Sổ chạy lúc 17:30:01 có ba đuôi 27, 66, 37. LSTM miền Bắc từ 57–06 sang 27–37 lúc 17:30:06. Không có bằng chứng gốc xác nhận toàn nội dung yêu cầu AI, cũng chưa có kết quả phát lại để khẳng định sẽ ra 72–37. Khi giữ cố định phiếu MT, thay riêng giải đó trong bộ nhớ không đổi trạng thái năm sản phẩm FINAL của MT ngày ấy. Không suy kết quả này cho hệ thống nếu thay đầu vào từ đầu.
+
+**Đọc lại score_breakdown và ranked_numbers.** LSTM của bản ACTIVE MB 17/12 đóng góp 0,0739 cho 27 và 0,0643 cho 37, tổng hai thành phần làm tròn là 0,1382. Không phải điểm của số 61. Cặp 61–44 không nhận phiếu LSTM. Ngày 18/12 có sáu phiếu tính điểm cho 80 ở MT gồm Combo Super, RF, XGBoost, meta-learning, smart-ml và smart-ensemble. Có năm cho 22 ở MB gồm RF, XGBoost, meta-learning, smart-ml và smart-ensemble. Combo không token có cùng số nhưng ngoài đội ở cả hai miền. Không quy số phiếu thành số nguồn độc lập. Ngày 14/09–17/12 có 49/285 ô trùng bộ trên toàn mẫu, trong đó 34 thuộc 36 ô Smart dùng XGBoost và RF. Xem bảng D2.
+
+**Ảnh hưởng đến quyết định.** Không tìm thấy quyết định triển khai dựa trên các câu đã rút. Không dùng chúng để dự báo ảnh hưởng của việc sửa nguồn hoặc đếm nguồn độc lập. Đối chiếu [H0160-CC](https://github.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/blob/main/HERMES_REPORTS/H0160-CC_TRA_LOI_H0186_20261220/REPORT_H0160-CC.md) và [phép kiểm tái lập](https://github.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/blob/main/V11389_KIEM_NGUON_VA_BANG_HOC_WEBAPP_20261220/TAI_LAP.md).
+
 ## Đính chính ngày 20/12/2026 · H0159-CC và V11384
 
 Rút lại các khẳng định dưới đây của báo cáo 19/12/2026 về tháng 10 MB và các mốc ở tóm tắt 5, Q11, Q14, Q17. Giữ nguyên văn để truy vết.

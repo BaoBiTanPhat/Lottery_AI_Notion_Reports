@@ -1,5 +1,15 @@
 # V11382 — AUDIT ĐỌC TOÀN BỘ BÁO CÁO HERMES · TRẢ LỜI H0157 + Q1–Q19 · PHÁT HIỆN LỖ HỔNG «MỘT NGUỒN» CỦA `lottery_results`
 
+## Bổ sung đính chính 20/12/2026 · H0160-CC và V11389
+
+Rút lại phần khẳng định về nội dung yêu cầu gửi AI và đầu ra giả định trong phần đối chiếu Bình Định 17/12 của bản ngày 19/12/2026. Giữ nguyên các dòng gốc bên dưới.
+
+> **Tác động, tách hai kịch bản:** trên ngày 17/12 **không một ô chấm nào đổi** (số `44` mà các model MT trúng đến từ **giải bảy `444`**, độc lập với ĐB; không model nào của hai bên chọn `27` hay `72`). Thứ **có** đổi: (a) số LSTM MB 17/12 được chấm (`27 · 37`) **chính là** hai đuôi ĐB MT cùng ngày ⇒ kịch bản B sẽ cho `72 · 37`; (b) mọi cửa sổ tần suất 30/180 ngày chứa 17/12. FINAL MB 17/12 (`61`) **không đổi** dù bỏ hẳn phần điểm LSTM.
+
+**Bằng chứng mới.** Bản lưu ghi 443427. [Bản công bố Bình Định ngày 17/12](https://xosobinhdinh.com.vn/xo_so/ket-qua-xo-so-truyen-thong-ngay-17-12-2026/) ghi 443472. Sổ chạy lúc 17:30:01 có ba đuôi 27, 66, 37. LSTM miền Bắc từ 57–06 sang 27–37 lúc 17:30:06. Không có bằng chứng gốc xác nhận toàn nội dung yêu cầu AI, cũng chưa có kết quả phát lại để khẳng định sẽ ra 72–37. Khi giữ cố định phiếu MT, thay riêng giải đó trong bộ nhớ không đổi trạng thái năm sản phẩm FINAL của MT ngày ấy. Không suy kết quả này cho hệ thống nếu thay đầu vào từ đầu.
+
+**Ảnh hưởng đến quyết định.** Không tìm thấy quyết định triển khai dựa trên các câu đã rút. Không dùng chúng để dự báo ảnh hưởng của việc sửa nguồn hoặc đếm nguồn độc lập. Đối chiếu [H0160-CC](https://github.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/blob/main/HERMES_REPORTS/H0160-CC_TRA_LOI_H0186_20261220/REPORT_H0160-CC.md) và [phép kiểm tái lập](https://github.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/blob/main/V11389_KIEM_NGUON_VA_BANG_HOC_WEBAPP_20261220/TAI_LAP.md).
+
 ## Đính chính ngày 20/12/2026 · H0159-CC và V11384
 
 Rút lại các khẳng định dưới đây của báo cáo 19/12/2026 về tháng 10 MB. Giữ nguyên văn để truy vết.
