@@ -6,7 +6,7 @@
 > - **Nội dung đúng:** cụm chính xác là **`"bản công bố kết quả chính thức của đơn vị xổ số phát hành"`** (trang công bố chính thức, bản PDF hoặc ảnh bảng kết quả do đơn vị xổ số phát hành công bố) — **không** phải hóa đơn, hồ sơ kế toán hay giấy tờ nội bộ của doanh nghiệp Owner. Agent Code tự tra nguồn công khai trước và ghi đủ **`ngày, đài, giải, giá trị WebApp đã lưu, giá trị công bố, link nguồn`**; chưa tìm được nguồn thì ghi **`CHƯA_XÁC_MINH`**. Owner chỉ duyệt phương án hiệu chỉnh từng ô khi đã có bằng chứng; **không yêu cầu Owner gửi giấy tờ doanh nghiệp** và **không sửa DB khi chưa có quyết định riêng**.
 > - **Quyết định đã dựa trên câu mơ hồ cũ:** `không có` (chưa có ô DB nào bị sửa hay quyết định nào căn cứ vào cụm từ cũ).
 
-> **Phạm vi bản này:** Bản báo cáo **đã lọc sạch thông tin bảo mật và hạ tầng** cho mốc phiên **`2026-12-27 21:15 VN`**. Chỉ công bố tài liệu và cập nhật chỉ mục trên kho Reports; **không** đẩy kho mã nguồn, **không** đăng bù `12` bản cũ (`V11386–V11388`, `V11390`, `V11392–V11399`), **không** sửa bản `V10925` (`FU-550`), **không** nêu số dự đoán chưa xổ.
+> **Phạm vi bản này:** Bản báo cáo **đã lọc sạch thông tin bảo mật và hạ tầng** cho mốc phiên **`2026-12-27 22:12 VN`** (gồm bản gốc `21:15`, đính chính `PRJ-RETRACTION-001` tại `af90fc5`, và phụ lục `S-DASH v1.2 / S-HIST / S-EVAL1` tại mục `10`). Chỉ công bố tài liệu trên kho Reports; **không** đẩy kho mã nguồn, **không** đăng bù `12` bản cũ (`V11386–V11388`, `V11390`, `V11392–V11399`), **không** sửa bản `V10925` (`FU-550`), **không** nêu số dự đoán chưa xổ.
 
 ## 1. Tóm tắt
 
@@ -100,7 +100,7 @@ Các chỉ thị quản trị và kỹ thuật đã được Owner chốt trong 
 
 ## 9. Theo dõi tiếp
 
-### 9.1. Bảng lũy kế `23/23` mã (đã lọc hạ tầng — `0` rơi dòng, `0` đóng hẳn)
+### 9.1. Bảng lũy kế `25/25` mã (đã lọc hạ tầng — `0` rơi dòng, `0` đóng hẳn)
 
 | Mã | Trạng thái | Mốc 7 ngày / Cổng đóng | Người làm · Nguồn cần lấy · Mốc kiểm |
 |---|---|---|---|
@@ -117,7 +117,7 @@ Các chỉ thị quản trị và kỹ thuật đã được Owner chốt trong 
 | `F-546/547` | `FU-546`: `ĐÃ_SỬA_BẢN_SAO` · `FU-547`: `ĐÃ_PHÁT_HIỆN` | Duyệt cài đêm riêng `FU-546` | Owner · phiếu riêng `FU-546` · sau `28/12` |
 | `F-496` | `ĐÃ_TRIỂN_KHAI` (`DEPLOYED_PENDING_LIVE_VERIFY`) | Mở `7` trang thật đối chiếu `5` điểm + `804 px` | Owner + Agent Code · phiếu kỳ vọng `27/12` · `28/12` |
 | `F-GON` | `ĐÃ_PHÁT_HIỆN` (`RM-20`, `0` xóa) | Lô nhỏ có backup + replay `3` miền | Agent Code + Owner · danh sách `RM-20` · sau `08/01/2027` |
-| `F-QT` | `V11400` đã công khai; ngoại lệ còn mở | `12` bản cũ + `FU-550` + push kho mã + `QD-104` + `QD-056` | Owner/Agent Code · chi tiết mục `9.2` · `27–29/12` |
+| `F-QT` | `V11400` đã đăng (`dc718bb` → `af90fc5` → phụ lục `S-DASH v1.2`) | `12` bản cũ + `FU-550` + push kho mã (`dcf4e50` local) + `QD-104` + `QD-056` + `H0018/H0020/H0021` + `modelVersion` | Owner/Agent Code · chi tiết mục `9.2` · `27–29/12` |
 | `S-HT` | `ĐÃ_TRIỂN_KHAI` (`7/7` lõi, hạn máy `15/01`) | Xuất gói bằng chứng ngoài máy `<= 12/01/2027` | Agent Code · manifest bằng chứng · `<= 12/01/2027` |
 | `S-KEY` | `NGHIỆM_THU_BAN_ĐẦU / THEO_DÕI_7_NGÀY` | `D0=26/12 ĐẠT · D+1=27/12 ĐẠT · D+3=29/12 CHỜ · D+7=02/01/2027 CHỜ` | Agent Code · lượt gọi thật `core 4/4` · `29/12`, `02/01` |
 | `S-PROMPT` | Đang đo live (`2/15`, `P0=P1` BT `6/6`) | Đọc cuối đợt `09/01/2027` | Agent Code · dữ liệu `15` ngày · `09/01/2027` |
@@ -125,7 +125,9 @@ Các chỉ thị quản trị và kỹ thuật đã được Owner chốt trong 
 | `S-LIVE` | Đang chạy live (`2/15` ngày, `6/6` `SCORED_OK`) | Đủ `15` ngày (`<= 09/01/2027`), kèm `scope15` tách riêng | Agent Code · log & biên nhận hằng ngày · `28/12+` |
 | `S-DEV` | `ĐÃ_PHÁT_HIỆN` (đã khôi phục `7` mốc) | Nguyên nhân mất timer cũ `CHƯA_XÁC_MINH`; nghiệm thu bằng lượt thật | Owner + Agent Code · log kiểm `14:30` & `7` mốc · `28/12` |
 | `S-TOTALVAR` | Ngoài lõi `v2.2` (bộ đo cô lập sẵn) | Đo tách riêng cuối đợt `15` ngày | Agent Code · bảng kết quả `15` ngày · `09/01/2027` |
-| `S-DASH` | `ĐÃ_SỬA_BẢN_SAO` · duyệt có điều kiện `>= 29/12` | Đêm trống `>= 29/12` → `D0` thật + `D+1/3/7` qua MN Thứ Ba | Agent Code · kiểm quyền/gói thật/từ xa · `>= 29/12` |
+| `S-DASH` | `ĐÃ_SỬA_BẢN_SAO` (`v1.2`, `25/25`) · duyệt có điều kiện `>= 29/12` | Đêm trống `>= 29/12` → `D0` thật (điện thoại, kỳ cũ, gói thật) + `D+1/3/7` qua MN Thứ Ba | Agent Code · kiểm quyền/gói thật/từ xa · `>= 29/12` |
+| `S-HIST` | `ĐÃ_SỬA_BẢN_SAO / DIỄN_TẬP_2_NGÀY_ĐẠT` (`30/30` tệp, `42/42` nhánh) | Xuất & diễn tập khôi phục/tính lại offline trọn **`15/15` ngày trước `12/01/2027`** + `7` ngày | Agent Code · manifest & bản lưu ngoài máy · `<= 12/01/2027` |
+| `S-EVAL1` | `ĐANG_THU_THẬP_ĐỢT_1` (`2/15`, sẵn công cụ tái lập `4` câu hỏi) | Tổng kết sau `09/01/2027` + đề xuất Đợt 2 theo `PRJ-SELECTION-WINDOW-001` | Agent Code · dữ liệu `15` ngày · `> 09/01/2027` |
 | `S1-REF` | `BLOCKED` (tách khỏi `SHADOW_V2`) | Giữ nguyên `BLOCKED`, không nới quyền gốc | — |
 
 ### 9.2. Ngoại lệ `CHƯA_ĐỐI_SOÁT` / chờ nguồn (`người làm · nguồn cần lấy · mốc kiểm`)
@@ -137,4 +139,38 @@ Các chỉ thị quản trị và kỹ thuật đã được Owner chốt trong 
 - **`modelVersion` lịch sử Google `FINAL`:** Agent Code · giữ `CHƯA_ĐỐI_SOÁT` cho lịch sử từ `01/12` (DB/trace không lưu trường này) · đề xuất thêm log ở phiếu riêng sau `29/12`.
 - **`12` bản báo cáo cũ thiếu (`V11386–V11388`, `V11390`, `V11392–V11399`) & `FU-550` (`V10925`):** chờ Owner duyệt quyền riêng từng nhóm.
 
-**TanPhatAI cần làm:** đối chiếu trực tiếp bản báo cáo `V11400` này trên kho Reports công khai; sau khung `27/12 22:48–23:27` và ngày `28/12`, kiểm chứng tiếp ba bằng chứng vận hành thật: kết quả `F-539a` (`đã cài / quay lui / hoãn`), log `7` mốc Shadow Ngày `3/15` (đặc biệt `15:50`), và trạng thái triển khai thật của `S-DASH` ở đêm trống kế tiếp.
+**TanPhatAI cần làm:** đối chiếu trực tiếp bản báo cáo `V11400` này (gồm phụ lục mục `10` cho `S-DASH v1.2 / S-HIST / S-EVAL1`) trên kho Reports công khai; sau khung `27/12 22:48–23:27` và ngày `28/12`, kiểm chứng tiếp ba bằng chứng vận hành thật: kết quả `F-539a` (`đã cài / quay lui / hoãn / chưa có log`), `scope15 22:35`, log `7` mốc Shadow Ngày `3/15` (đặc biệt `15:50`), và trạng thái triển khai thật của `S-DASH v1.2` ở đêm trống kế tiếp từ `29/12`.
+
+## 10. Phụ lục cập nhật 27/12 22:12 VN — S-DASH v1.2 (25/25), S-HIST (diễn tập offline 2/15 ngày) và S-EVAL1
+
+*Mốc nội bộ trên kho mã riêng (chưa push): **`dcf4e50`** (`15/15` cổng pre-commit ĐẠT, `0` sửa nhánh phục vụ trực tiếp, `0` cài thêm lên `FINAL` tối `27/12`, giữ nguyên `7` tệp lõi `SHADOW_V2 v2.2` và lịch Shadow).*
+
+### 10.1. `S-DASH v1.2` — lịch sử append-only, `5` bộ lọc, tách phiên bản & giữ bản chấm lại (CHƯA CÀI)
+
+- **Gói dữ liệu `webapp_admin_shadow_feed/1.1`:** chính sách `APPEND_ONLY_NO_OVERWRITE_KEEP_REVISIONS` (gộp khóa `(wave_id, date, region)`, cổng fail-closed `HISTORY_SHRINK_BLOCKED` bảo toàn toàn bộ kỳ cũ khi thư mục nguồn xoay sang ngày/đợt mới). Đọc toàn bộ bản `*__score_v*.json` để giữ đủ **`revision_history`** (`v1` gốc + bản điều chỉnh `v2...` + lý do `correction_ref`).
+- **Giao diện `1` menu `Shadow`, `2` tab mở thẳng (dùng chung `1` phiên admin):**
+  - **Thanh lọc lịch sử `5` chiều:** `Đợt / Ngày / Miền / Nhánh / Model AI`.
+  - **Tab 1 — Trực quan (`/admin/shadow`):** lọc động `7` nhánh Shadow và `9` model AI (+ Opus P1 riêng), tính lại số lượt có phiếu, BT/ST trúng–trượt, phiếu trễ (`LATE_AFTER_DEADLINE`) và không chạy/lỗi (không tính thua); bảng vận hành hiển thị giờ niêm phong, chứng thực, chấm, **`Phiên bản Shadow`**, **`Phiên bản FINAL`**, **`Lần chấm`** và khung riêng liệt kê lượt thiếu theo lịch.
+  - **Tab 2 — So sánh FINAL (`/admin/shadow/compare`):** bộ chọn **nhánh so sánh cố định** (không ghép nhánh thắng từng ngày), mẫu số riêng BT/ST, đủ **`4` nhóm `cứu / mất / cùng trúng / cùng trượt`** + `p` McNemar; bảng con tách **`Phiên bản FINAL × Phiên bản Shadow`**; chi tiết từng lượt kèm phiên bản & lần chấm; bảng phụ thiếu lock lọc đồng bộ.
+  - **Sửa chuyển hướng `401`:** giữ nguyên `window.location.pathname` để đăng nhập lại quay đúng tab `/admin/shadow/compare`.
+- **Kiểm thử bản sao (KHÔNG thay nghiệm thu live):**
+  - `RM-15`: **`25/25 ALL_TESTS_PASS`** (thêm `4` ca: đủ `5` bộ lọc/phiên bản/`4` nhãn/`401` pathname · gộp append-only `26–27/12` + chỉ `28/12` → `7` ô · chấm lại giả `v1+v2` kèm `AUDIT_FIX_TEST` · mọi lượt thật có đủ phiên bản & lịch sử chấm); `git apply --check rc=0` cả trên bản sạch lẫn xếp chồng sau `F-539a + F-BT + FU-546`; `node --check 2/2`; `0` IP/khóa lộ.
+  - Diễn tập đẩy gói (`--dry-run`): **`DRY_RUN_PASS`** (kịch bản thêm `28/12` không mất `26–27/12` + kịch bản chấm lại `v1+v2` + `TEST_CORRECTION_REASON`, chưa ghi sản xuất).
+- **Lịch cài giữ nguyên:** đêm trống riêng từ **`29/12/2026`** (không trùng `F-539a`/`F-BT`). Chỉ bàn giao link thật sau khi Owner mở từ điện thoại bằng `1` phiên admin, vào đủ `2` tab, xem lại ngày cũ và xác nhận gói ngày mới **thật** tự cập nhật sau xổ mà không mất lịch sử.
+
+### 10.2. Tách riêng `S-HIST` — lưu trữ & diễn tập khôi phục/chấm lại offline (`2/15` ngày)
+
+- Đã lập manifest kiểm chứng **`30/30` tệp** (`6` lượt `26–27/12`) kèm kích thước byte, `SHA-256` và kiểm checksum nội bộ (`receipt`, `attestation`, `benchmark`, `results`).
+- Đã diễn tập **tính lại hoàn toàn offline** bằng `score_single_cell()` trong thư mục tạm sạch (không cần máy Shadow): **`DRILL_2OF15_DAYS_OFFLINE_PASS`** — khớp **`6/6` ô, `42/42` nhánh (`100%`), `0` sai lệch** (BT `2/5 vs 0/5`, ST `3/4 vs 3/4`).
+- **Giới hạn trung thực:** đây là bằng chứng có thể khôi phục **`2/15` ngày hiện có**, **chưa phải** nghiệm thu lưu trữ trọn đợt. Cổng đóng yêu cầu xuất gói & thử khôi phục/tính lại trọn **`15/15` ngày trước `12/01/2027`** (trước hạn máy Shadow `15/01/2027`) + đủ `7` ngày theo dõi.
+
+### 10.3. Tách riêng `S-EVAL1` — đánh giá cuối Đợt 1 (`PRJ-SELECTION-WINDOW-001`)
+
+- Đã dựng công cụ tái lập `4` câu hỏi bắt buộc (nhánh cứu/mất trên mẫu ghép cặp tách BT/ST & phiên bản `FINAL`, model hay trễ kèm latency, `P0` vs `P1` trên cùng Opus, `TOTAL_SHADOW_WITH_CS` vs `SHADOW_BASE`) kèm khung ràng buộc **`PRJ-SELECTION-WINDOW-001`**.
+- Bản nháp chạy trên `2/15` ngày gắn nhãn cứng **`INTERIM_2OF15_NOT_FOR_DECISION_RM04`** (`P0=P1` BT `6/6` / pair `4/6`; `TOTAL_WITH_CS==SHADOW_BASE` `6/6`; model trễ nhiều nhất `deepseek-v4-pro` `5/6`). **Không** sửa lõi giữa Đợt 1, **không** dùng dữ liệu Đợt 1 để chứng minh Đợt 2 tốt hơn; chỉ tổng kết chính thức sau **`09/01/2027`**.
+
+### 10.4. Ngoại lệ `CHƯA_ĐỐI_SOÁT` giữ nguyên đầy đủ (không mất dòng, không gộp đóng)
+
+- **`H0018/H0020/H0021`:** `CHƯA_ĐỐI_SOÁT` · Owner (nếu còn bản gốc) / Agent Code · bản gốc `3` báo cáo · mốc **`29/12`**.
+- **`modelVersion` lịch sử Google `FINAL`:** `CHƯA_ĐỐI_SOÁT` · Agent Code · DB/trace từ `01/12` không lưu trường này · đề xuất thêm log ở phiếu riêng sau **`29/12`**.
+- **`scope15 22:35` (`27/12`) · `QD-056` (`RM-01`) · `QD-104` (`RM-19`) · `12` bản báo cáo cũ thiếu · `FU-550` (`V10925`):** giữ nguyên mở theo mục `9.2`.
