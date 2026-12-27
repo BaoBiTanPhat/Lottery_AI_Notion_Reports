@@ -1,21 +1,105 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-17 20:41:21",
- "tong_thu_muc": 656,
- "latest_version": "V11381",
+ "_sinh_luc_vn": "2026-12-27 21:18:10",
+ "tong_thu_muc": 663,
+ "latest_version": "V11400",
  "latest": {
-  "version": "V11381",
-  "ngay": "2026-12-17",
-  "chu_de": "QD106 TOTAL ML CHUYEN BO",
-  "thu_muc": "V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217",
+  "version": "V11400",
+  "ngay": "2026-12-27",
+  "chu_de": "KIEM TOAN SHADOW LUAT7NGAY SDASH",
+  "thu_muc": "V11400_KIEM_TOAN_SHADOW_LUAT7NGAY_SDASH_20261227",
   "bao_cao": [
-   "V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217/REPORT_V11381.md"
+   "V11400_KIEM_TOAN_SHADOW_LUAT7NGAY_SDASH_20261227/REPORT_V11400.md"
   ],
   "ngu_canh": [
-   "V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217/CONVERSATION_CONTEXT_V11381_20261217.md"
+   "V11400_KIEM_TOAN_SHADOW_LUAT7NGAY_SDASH_20261227/CONVERSATION_CONTEXT_V11400_20261227.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11400",
+   "ngay": "2026-12-27",
+   "chu_de": "KIEM TOAN SHADOW LUAT7NGAY SDASH",
+   "thu_muc": "V11400_KIEM_TOAN_SHADOW_LUAT7NGAY_SDASH_20261227",
+   "bao_cao": [
+    "V11400_KIEM_TOAN_SHADOW_LUAT7NGAY_SDASH_20261227/REPORT_V11400.md"
+   ],
+   "ngu_canh": [
+    "V11400_KIEM_TOAN_SHADOW_LUAT7NGAY_SDASH_20261227/CONVERSATION_CONTEXT_V11400_20261227.md"
+   ]
+  },
+  {
+   "version": "V11391",
+   "ngay": "2026-12-20",
+   "chu_de": "KIEM SOAT DOI CHIEU KET QUA XO SO",
+   "thu_muc": "V11391_KIEM_SOAT_DOI_CHIEU_KET_QUA_XO_SO_20261220",
+   "bao_cao": [
+    "V11391_KIEM_SOAT_DOI_CHIEU_KET_QUA_XO_SO_20261220/REPORT_V11391.md"
+   ],
+   "ngu_canh": [
+    "V11391_KIEM_SOAT_DOI_CHIEU_KET_QUA_XO_SO_20261220/CONVERSATION_CONTEXT_V11391_20261220.md"
+   ]
+  },
+  {
+   "version": "V11389",
+   "ngay": "2026-12-20",
+   "chu_de": "KIEM NGUON VA BANG HOC WEBAPP",
+   "thu_muc": "V11389_KIEM_NGUON_VA_BANG_HOC_WEBAPP_20261220",
+   "bao_cao": [
+    "V11389_KIEM_NGUON_VA_BANG_HOC_WEBAPP_20261220/REPORT_V11389.md"
+   ],
+   "ngu_canh": [
+    "V11389_KIEM_NGUON_VA_BANG_HOC_WEBAPP_20261220/CONVERSATION_CONTEXT_V11389_20261220.md"
+   ]
+  },
+  {
+   "version": "V11385",
+   "ngay": "2026-12-20",
+   "chu_de": "PROMPT VA NHAP SO",
+   "thu_muc": "V11385_PROMPT_VA_NHAP_SO_20261220",
+   "bao_cao": [
+    "V11385_PROMPT_VA_NHAP_SO_20261220/REPORT_V11385.md"
+   ],
+   "ngu_canh": [
+    "V11385_PROMPT_VA_NHAP_SO_20261220/CONVERSATION_CONTEXT_V11385_20261220.md"
+   ]
+  },
+  {
+   "version": "V11384",
+   "ngay": "2026-12-20",
+   "chu_de": "KIEM PHIEU VA MAU WEBAPP",
+   "thu_muc": "V11384_KIEM_PHIEU_VA_MAU_WEBAPP_20261220",
+   "bao_cao": [
+    "V11384_KIEM_PHIEU_VA_MAU_WEBAPP_20261220/REPORT_V11384.md"
+   ],
+   "ngu_canh": [
+    "V11384_KIEM_PHIEU_VA_MAU_WEBAPP_20261220/CONVERSATION_CONTEXT_V11384_20261220.md"
+   ]
+  },
+  {
+   "version": "V11383",
+   "ngay": "2026-12-20",
+   "chu_de": "DOI CHIEU HE THONG THAM KHAO",
+   "thu_muc": "V11383_DOI_CHIEU_HE_THONG_THAM_KHAO_20261220",
+   "bao_cao": [
+    "V11383_DOI_CHIEU_HE_THONG_THAM_KHAO_20261220/REPORT_V11383.md"
+   ],
+   "ngu_canh": [
+    "V11383_DOI_CHIEU_HE_THONG_THAM_KHAO_20261220/CONVERSATION_CONTEXT_V11383_20261220.md"
+   ]
+  },
+  {
+   "version": "V11382",
+   "ngay": "2026-12-19",
+   "chu_de": "AUDIT HERMES NGUON MOT NGUON PROMPT",
+   "thu_muc": "V11382_AUDIT_HERMES_NGUON_MOT_NGUON_PROMPT_20261219",
+   "bao_cao": [
+    "V11382_AUDIT_HERMES_NGUON_MOT_NGUON_PROMPT_20261219/REPORT_V11382.md"
+   ],
+   "ngu_canh": [
+    "V11382_AUDIT_HERMES_NGUON_MOT_NGUON_PROMPT_20261219/CONVERSATION_CONTEXT_V11382_20261219.md"
+   ]
+  },
   {
    "version": "V11381",
    "ngay": "2026-12-17",
@@ -110,90 +194,6 @@
    ],
    "ngu_canh": [
     "V11374_FU539_GO_VE_BA_PHA_20261215/CONVERSATION_CONTEXT_V11374_20261215.md"
-   ]
-  },
-  {
-   "version": "V11373",
-   "ngay": "2026-12-15",
-   "chu_de": "FU539 SOAT MOT TIEN TRINH",
-   "thu_muc": "V11373_FU539_SOAT_MOT_TIEN_TRINH_20261215",
-   "bao_cao": [
-    "V11373_FU539_SOAT_MOT_TIEN_TRINH_20261215/REPORT_V11373.md"
-   ],
-   "ngu_canh": [
-    "V11373_FU539_SOAT_MOT_TIEN_TRINH_20261215/CONVERSATION_CONTEXT_V11373_20261215.md"
-   ]
-  },
-  {
-   "version": "V11372",
-   "ngay": "2026-12-15",
-   "chu_de": "FU496 GO VE LOI GIUA CHUNG",
-   "thu_muc": "V11372_FU496_GO_VE_LOI_GIUA_CHUNG_20261215",
-   "bao_cao": [
-    "V11372_FU496_GO_VE_LOI_GIUA_CHUNG_20261215/REPORT_V11372.md"
-   ],
-   "ngu_canh": [
-    "V11372_FU496_GO_VE_LOI_GIUA_CHUNG_20261215/CONVERSATION_CONTEXT_V11372_20261215.md"
-   ]
-  },
-  {
-   "version": "V11371",
-   "ngay": "2026-12-15",
-   "chu_de": "PROMPT TUNG CAU FU539 DONG THOI",
-   "thu_muc": "V11371_PROMPT_TUNG_CAU_FU539_DONG_THOI_20261215",
-   "bao_cao": [
-    "V11371_PROMPT_TUNG_CAU_FU539_DONG_THOI_20261215/REPORT_V11371.md"
-   ],
-   "ngu_canh": [
-    "V11371_PROMPT_TUNG_CAU_FU539_DONG_THOI_20261215/CONVERSATION_CONTEXT_V11371_20261215.md"
-   ]
-  },
-  {
-   "version": "V11370",
-   "ngay": "2026-12-15",
-   "chu_de": "QD104 HERMES FU493 PHU THUOC D7",
-   "thu_muc": "V11370_QD104_HERMES_FU493_PHU_THUOC_D7_20261215",
-   "bao_cao": [
-    "V11370_QD104_HERMES_FU493_PHU_THUOC_D7_20261215/REPORT_V11370.md"
-   ],
-   "ngu_canh": [
-    "V11370_QD104_HERMES_FU493_PHU_THUOC_D7_20261215/CONVERSATION_CONTEXT_V11370_20261215.md"
-   ]
-  },
-  {
-   "version": "V11369",
-   "ngay": "2026-12-15",
-   "chu_de": "HERMES BAT BAN CHEP DA CO CHUA CO",
-   "thu_muc": "V11369_HERMES_BAT_BAN_CHEP_DA_CO_CHUA_CO_20261215",
-   "bao_cao": [
-    "V11369_HERMES_BAT_BAN_CHEP_DA_CO_CHUA_CO_20261215/REPORT_V11369.md"
-   ],
-   "ngu_canh": [
-    "V11369_HERMES_BAT_BAN_CHEP_DA_CO_CHUA_CO_20261215/CONVERSATION_CONTEXT_V11369_20261215.md"
-   ]
-  },
-  {
-   "version": "V11368",
-   "ngay": "2026-12-15",
-   "chu_de": "FU496 THU GO VE BAN CHEP",
-   "thu_muc": "V11368_FU496_THU_GO_VE_BAN_CHEP_20261215",
-   "bao_cao": [
-    "V11368_FU496_THU_GO_VE_BAN_CHEP_20261215/REPORT_V11368.md"
-   ],
-   "ngu_canh": [
-    "V11368_FU496_THU_GO_VE_BAN_CHEP_20261215/CONVERSATION_CONTEXT_V11368_20261215.md"
-   ]
-  },
-  {
-   "version": "V11367",
-   "ngay": "2026-12-15",
-   "chu_de": "PHAN BIEN 21 CAU PROMPT",
-   "thu_muc": "V11367_PHAN_BIEN_21_CAU_PROMPT_20261215",
-   "bao_cao": [
-    "V11367_PHAN_BIEN_21_CAU_PROMPT_20261215/REPORT_V11367.md"
-   ],
-   "ngu_canh": [
-    "V11367_PHAN_BIEN_21_CAU_PROMPT_20261215/CONVERSATION_CONTEXT_V11367_20261215.md"
    ]
   }
  ]

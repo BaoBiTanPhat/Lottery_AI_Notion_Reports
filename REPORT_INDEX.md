@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-17 20:41:21 (giờ VN) · **656 thư mục báo cáo**
+**Sinh lúc:** 2026-12-27 21:18:10 (giờ VN) · **663 thư mục báo cáo**
 
-**Mới nhất: `V11381`** — QD106 TOTAL ML CHUYEN BO · 2026-12-17
+**Mới nhất: `V11400`** — KIEM TOAN SHADOW LUAT7NGAY SDASH · 2026-12-27
 
-- [REPORT_V11381.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217/REPORT_V11381.md)
-- [CONVERSATION_CONTEXT_V11381_20261217.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217/CONVERSATION_CONTEXT_V11381_20261217.md)
+- [REPORT_V11400.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11400_KIEM_TOAN_SHADOW_LUAT7NGAY_SDASH_20261227/REPORT_V11400.md)
+- [CONVERSATION_CONTEXT_V11400_20261227.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11400_KIEM_TOAN_SHADOW_LUAT7NGAY_SDASH_20261227/CONVERSATION_CONTEXT_V11400_20261227.md)
 
 ---
 
@@ -15,6 +15,13 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11400` | 2026-12-27 | KIEM TOAN SHADOW LUAT7NGAY SDASH | [REPORT_V11400.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11400_KIEM_TOAN_SHADOW_LUAT7NGAY_SDASH_20261227/REPORT_V11400.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11400_KIEM_TOAN_SHADOW_LUAT7NGAY_SDASH_20261227/CONVERSATION_CONTEXT_V11400_20261227.md) | — |
+| `V11391` | 2026-12-20 | KIEM SOAT DOI CHIEU KET QUA XO SO | [REPORT_V11391.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11391_KIEM_SOAT_DOI_CHIEU_KET_QUA_XO_SO_20261220/REPORT_V11391.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11391_KIEM_SOAT_DOI_CHIEU_KET_QUA_XO_SO_20261220/CONVERSATION_CONTEXT_V11391_20261220.md) | — |
+| `V11389` | 2026-12-20 | KIEM NGUON VA BANG HOC WEBAPP | [REPORT_V11389.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11389_KIEM_NGUON_VA_BANG_HOC_WEBAPP_20261220/REPORT_V11389.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11389_KIEM_NGUON_VA_BANG_HOC_WEBAPP_20261220/CONVERSATION_CONTEXT_V11389_20261220.md) | — |
+| `V11385` | 2026-12-20 | PROMPT VA NHAP SO | [REPORT_V11385.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11385_PROMPT_VA_NHAP_SO_20261220/REPORT_V11385.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11385_PROMPT_VA_NHAP_SO_20261220/CONVERSATION_CONTEXT_V11385_20261220.md) | — |
+| `V11384` | 2026-12-20 | KIEM PHIEU VA MAU WEBAPP | [REPORT_V11384.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11384_KIEM_PHIEU_VA_MAU_WEBAPP_20261220/REPORT_V11384.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11384_KIEM_PHIEU_VA_MAU_WEBAPP_20261220/CONVERSATION_CONTEXT_V11384_20261220.md) | — |
+| `V11383` | 2026-12-20 | DOI CHIEU HE THONG THAM KHAO | [REPORT_V11383.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11383_DOI_CHIEU_HE_THONG_THAM_KHAO_20261220/REPORT_V11383.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11383_DOI_CHIEU_HE_THONG_THAM_KHAO_20261220/CONVERSATION_CONTEXT_V11383_20261220.md) | — |
+| `V11382` | 2026-12-19 | AUDIT HERMES NGUON MOT NGUON PROMPT | [REPORT_V11382.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11382_AUDIT_HERMES_NGUON_MOT_NGUON_PROMPT_20261219/REPORT_V11382.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11382_AUDIT_HERMES_NGUON_MOT_NGUON_PROMPT_20261219/CONVERSATION_CONTEXT_V11382_20261219.md) | — |
 | `V11381` | 2026-12-17 | QD106 TOTAL ML CHUYEN BO | [REPORT_V11381.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217/REPORT_V11381.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217/CONVERSATION_CONTEXT_V11381_20261217.md) | ✓ |
 | `V11380` | 2026-12-16 | FU539 NHIEU TIEN TRINH | [REPORT_V11380.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11380_FU539_NHIEU_TIEN_TRINH_20261216/REPORT_V11380.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11380_FU539_NHIEU_TIEN_TRINH_20261216/CONVERSATION_CONTEXT_V11380_20261216.md) | ✓ |
 | `V11379` | 2026-12-16 | QD105 VUNG RIENG D2 G5 | [REPORT_V11379.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11379_QD105_VUNG_RIENG_D2_G5_20261216/REPORT_V11379.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11379_QD105_VUNG_RIENG_D2_G5_20261216/CONVERSATION_CONTEXT_V11379_20261216.md) | ✓ |

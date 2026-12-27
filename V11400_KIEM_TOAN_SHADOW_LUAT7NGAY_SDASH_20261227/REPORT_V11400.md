@@ -1,0 +1,134 @@
+# V11400 — Kiểm toán 6 điểm Shadow/FINAL, Luật theo dõi 7 ngày, Khôi phục lịch Shadow 7 mốc và Hồ sơ màn hình chỉ xem S-DASH (bản công khai đã lọc)
+
+> **Phạm vi bản này:** Bản báo cáo **đã lọc sạch thông tin bảo mật và hạ tầng** cho mốc phiên **`2026-12-27 21:15 VN`**. Chỉ công bố tài liệu và cập nhật chỉ mục trên kho Reports; **không** đẩy kho mã nguồn, **không** đăng bù `12` bản cũ (`V11386–V11388`, `V11390`, `V11392–V11399`), **không** sửa bản `V10925` (`FU-550`), **không** nêu số dự đoán chưa xổ.
+
+## 1. Tóm tắt
+
+- **Mục đích phiên:** tổng hợp kiểm toán 6 điểm đối chiếu `SHADOW_V2 v2.2` và `FINAL` sau 2 ngày chạy thật (`26–27/12`), luật hóa **quy định theo dõi đủ 7 ngày trước khi đóng hẳn** vào `PRJ-NO-DROP-001` và cổng máy, xác minh/khôi phục lịch Shadow `7` mốc, hoàn tất bản xem trước + diff + kiểm thử bản sao cho màn hình chỉ xem `S-DASH`, và công bố bản báo cáo đã lọc này để TanPhatAI đối chiếu trực tiếp.
+- **Kết luận chính tại mốc `27/12/2026 21:15 VN`:**
+  - **Shadow `SHADOW_V2 v2.2` (Đợt 1, 15 ngày):** đã hoàn tất **`2/15` ngày (`6/6` ô `SCORED_OK`)**, đối chiếu `30/30` tệp bằng chứng khớp `100%` SHA-256 giữa máy chạy Shadow và bản lưu ngoài. Mẫu ghép cặp đủ chứng cứ cutoff: **Bạch thủ `SHADOW_BASE 2/5 (40,0%)` vs `FINAL 0/5 (0,0%)`** (cứu `2`, mất `0`, `p=0.5`), **Song thủ `3/4 (75,0%)` vs `3/4 (75,0%)`** (`p=1.0`) → **`CHUA_DU_BANG_CHUNG` (`RM-04`)**. Không đủ cơ sở nói Shadow dự đoán tốt hơn; giữ nguyên `7` tệp lõi suốt Đợt 1.
+  - **Kỳ học lại `FINAL` Chủ Nhật `27/12`:** chạy xong `02:00–02:03 VN`, **`rc=0`**, `12/12` model học xong, điểm quay lui trước học `28/28` SHA-256 khớp, lượt sáng nạp chạy thật `21/21` dòng ML + `3/3` AI MN, mốc `06:30` xác nhận `FRESH_SKIP`. Lưu ý: `6/6` `[LSTM-PREDICT]` rơi fallback độ tin cậy (`VERY_LOW`), tách rõ không phải lỗi nạp model/scaler. **`FU-493-CORE` gốc vẫn mở** (`NO-GO` cài khi chưa qua kiểm Linux lab).
+  - **`F-539a` (chặn ghi sai kết quả xổ mới):** đạt `13/13` khẳng định trên bản sao (`0` DDL trên bảng kết quả gốc, chỉ thêm bảng cách ly độc lập), dry-run `5/5` tệp đạt `py_compile`; **đã đặt lịch triển khai đêm `27/12 22:48–23:27 VN` theo `QD-109`, chưa có bằng chứng đã cài** (`D0=28/12` chỉ là **dự kiến**).
+  - **Lịch Shadow (`S-DEV`):** xác minh `0` lịch trùng trên các bộ lập lịch đã kiểm; đã khôi phục **`4` nhóm timer, đủ `7` mốc (`15:34/15:50 · 16:47 · 17:03/17:47 · 18:03/18:50`)** + **`1` mốc kiểm lại `28/12 14:30 VN`**. **Nguyên nhân `4` timer cũ biến mất: `CHƯA_XÁC_MINH`.**
+  - **Màn hình chỉ xem `S-DASH` (bản sao):** xong thiết kế **1 menu `Shadow`**, **2 tab mở thẳng** (`/admin/shadow` — Shadow trực quan, `/admin/shadow/compare` — So sánh Shadow ↔ FINAL) dùng chung phiên admin trên ứng dụng chính; qua **`21/21` ca kiểm thử bản sao**, cảnh báo thiếu lượt theo lịch hôm nay (`< 26` giờ) và diễn tập cập nhật gói **`6 → 7` ô bằng dữ liệu giả lập**. Đã duyệt có điều kiện cho một **đêm riêng từ `29/12` trở đi** (không trùng `F-539a` hay đêm Bến Tre `28/12`); **hiện chưa cài**.
+  - **Luật theo dõi 7 ngày (`PRJ-NO-DROP-001` Khoản 6):** đã đưa vào đủ `6` mặt quy tắc và cổng máy `kiem_chong_roi_viec.py` (`8/8` ca chặn rơi mục & chặn đóng non). Đã áp hồi tố **`F-KEY`** và **`S-KEY`** sang **`NGHIỆM_THU_BAN_ĐẦU / THEO_DÕI_7_NGÀY`** (`D0=26/12 ĐẠT · D+1=27/12 ĐẠT · D+3=29/12 CHỜ · D+7=02/01/2027 CHỜ`). Hiện **`23/23` mã, `0` rơi dòng, `0` đóng hẳn**.
+  - **Đối soát vận hành phụ trợ `lottery-scope15` ngày `27/12`:** đạt cả hai mốc **`19:35:07`** và **`21:15:07`** (`{'FINAL_ONLY': 21, 'PAIRED': 21} missing 0`); còn chờ mốc **`22:35`**.
+  - **Sổ quyết định `_v10920_decision_ledger.py`:** đã chạy trọn (`4m37s`, `exit 0`, `2026-12-27 20:15:05 VN`): **`0` quyết định trôi trong phạm vi kiểm được**, `23` đã bị thay, **`1` phép `KHÔNG KẾT LUẬN ĐƯỢC`** (`QD-056`, do DB cục bộ cũ `97.2` giờ theo `RM-01`).
+
+## 2. Owner yêu cầu gì (nguyên văn)
+
+Các chỉ thị quản trị và kỹ thuật đã được Owner chốt trong phiên `27/12/2026` (trích phần an toàn công khai):
+
+- `19:37:18`: *«Chốt F-539a đêm 27/12, 22:48–23:27 theo QD-109, chỉ cài khi cổng production và đường lui đạt; trượt cổng thì dời 29/12, giữ riêng Bến Tre đêm 28/12.»*
+- `19:59:14`: Yêu cầu dựng bản xem trước màn hình Shadow chỉ xem trên ứng dụng chính (`3` bảng riêng tách bạch), bổ sung luật bắt buộc **theo dõi đủ 7 ngày trước khi đóng hẳn** vào `PRJ-NO-DROP-001` và cổng máy (áp hồi tố `F-KEY`/`S-KEY`, báo cáo 2 phần, thêm mã `S-DASH`), chạy có log `_v10920_decision_ledger.py`.
+- `20:41:35`: *«Duyệt xác minh và khôi phục đúng phần lịch Shadow bị thiếu, sau khi loại lịch trùng. Kiểm lại trước 14:30 ngày 28/12; đủ bảy mốc, không bỏ 15:50.»* · *«Duyệt có điều kiện S-DASH ở một đêm riêng từ 29/12, không trùng F-539a hoặc Bến Tre. Chỉ bàn giao link thật khi đã kiểm quyền, xác nhận gói ngày mới tự cập nhật sau xổ và có đường lui.»* · Chốt kiến trúc `1` menu `Shadow`, `2` tab: «Trực quan» (`/admin/shadow`) và «So sánh FINAL» (`/admin/shadow/compare`), dùng chung phiên admin.
+- `21:15:17`: Yêu cầu xuất bản báo cáo đã lọc cho phiên hiện tại lên kho Reports công khai để đối chiếu trực tiếp, không push kho mã, không đăng bù `12` bản cũ hay sửa `FU-550`; lấy bằng chứng thật của `F-539a`, `scope15` `21:15/22:35` và lịch Shadow, giữ nguyên mọi ngoại lệ trong `7.A`.
+
+## 3. Đào bới / phát hiện
+
+### 3.1. Đối chiếu nguồn 3 lớp (§62 / A60)
+
+| Lớp | Nội dung đã xác minh tại mốc `27/12/2026 21:15 VN` |
+|---|---|
+| **`OWNER_SAID`** | Chốt cài có điều kiện `F-539a` đêm `27/12` (`QD-109`), giữ riêng Bến Tre đêm `28/12` (`QD-108`), duyệt luật theo dõi 7 ngày trước khi đóng hẳn, duyệt khôi phục lịch Shadow `7` mốc + kiểm `28/12 14:30`, duyệt có điều kiện `S-DASH` đêm riêng `>= 29/12`, duyệt công bố riêng báo cáo phiên hiện tại đã lọc lên kho Reports. |
+| **`CODE_DID`** | Commit nội bộ trên kho mã riêng tới `e9acf3a` (`0` push kho mã, `0` sửa nhánh phục vụ trực tiếp trên máy chủ): nâng cấp quy tắc `6` mặt + cổng máy `kiem_chong_roi_viec.py` (`8/8`), chạy `_v10920` (`4m37s`, `0 TRÔI`), dựng bộ `S-DASH` bản sao (`21/21` ca kiểm thử + dry-run `6 → 7` ô bằng dữ liệu giả lập), khôi phục `4` nhóm timer Shadow (`7` mốc) + lịch kiểm `28/12 14:30`. |
+| **`DOC_SAID`** | Sổ gốc duy nhất Mục `7.A` giữ đủ **`23/23` mã**, `0` rơi dòng, `0` đóng hẳn. `FOLLOW_UP_TRACKER.md` chỉ tham chiếu về `7.A`. Bản công khai này chỉ ghi nhận các sự kiện đã có bằng chứng tại `21:15 VN` và giữ nguyên mọi mục chưa xác minh. |
+
+### 3.2. Kết quả kiểm toán 6 điểm và phát hiện quan trọng
+
+1. **Bằng chứng live Shadow (`30/30` tệp):** toàn bộ `6` lượt `26–27/12` × `5` loại tệp khớp `100%` SHA-256 giữa máy Shadow và bản lưu ngoài. Tính lại độc lập Ngày `2` (`MN 45`, `MT 48`, `MB 25` đuôi, `3/3` `FINAL`, `21/21` ô nhánh) khớp `100%`. Con số `18` trong báo cáo trước chỉ đếm `3` loại tệp (`receipt/attest/score`).
+2. **Đóng băng trước xổ (`L6`) & chứng cứ đối chứng:** cả `3` snapshot trước xổ `27/12` đều thỏa `verified_at=None`, `updated_at <= cutoff`, `7/7` `cutoff_checks=True`. Tuy nhiên lock MN `27/12` chỉ phủ Bạch thủ nên Song thủ MN `27/12` vẫn bị loại khỏi mẫu ghép cặp (`ST n=4/6`). Lỗi gốc `L1–L6` / `F-TOTAL` vẫn giữ riêng, không đóng theo audit snapshot.
+3. **Khớp mã nguồn sản xuất:** `10/10` tệp đối chiếu `F-539a` (và `13/13` tệp liên quan `S-DASH`) khớp `100%` băm LF giữa kho nội bộ và bản đang phục vụ; chênh băm thô trước đó chỉ do LF/CRLF. Tuy nhiên **phải kiểm lại băm ngay trước đêm cài `S-DASH`**, vì `F-539a` và Bến Tre có thể đã thay đổi tệp.
+4. **Hạn chế của Shadow Đợt 1 (bắt buộc ghi kèm bảng kết quả):**
+   - Tách nhãn tuần model `FINAL` giữa `26/12` (`FINAL_MODEL_WEEK_20261220`) và `27/12` (`FINAL_MODEL_WEEK_20261227`).
+   - Tỷ lệ thiếu số phụ `0/49` trên Shadow vs `4/18` (`22,2%`) trên `FINAL` thuộc hai luồng khác cấu hình, chưa cô lập riêng tác động prompt.
+   - `9` model AI hội tụ **`46/49` (`93,9%`)** số chính, **`TOTAL_SHADOW_WITH_CS` trùng `SHADOW_BASE` `6/6`**, **`Opus P0` và `P1` trùng số chính `6/6`** (`BT 2/6, ST 6/6`), `deepseek-v4-pro` trễ hạn **`5/6` (`83,3%`)**.
+5. **Bằng chứng `lottery-scope15` ngày `27/12`:** đã đạt **`19:35:07`** và **`21:15:07`** (`scores 2026-12-27 {'FINAL_ONLY': 21, 'PAIRED': 21} missing 0`); còn chờ mốc **`22:35`**.
+6. **Chẩn đoán `_v10920_decision_ledger.py`:** kết nối và probe chỉ đọc mất ~`10.5s`; thời gian chạy lâu do `2` lệnh cục bộ vượt `30s` (`_v11050_kiem_drift.py` và `_v11050_kiem_cong.py → _v11020_cong_doan_ten.py`). Khi chạy trọn (`4m37s`, `exit 0`), **`0` quyết định trôi trong phạm vi kiểm được**; duy nhất `QD-056` ở trạng thái **`KHÔNG KẾT LUẬN ĐƯỢC`** vì DB cục bộ cũ `97.2` giờ (`RM-01`).
+
+## 4. Hướng xử lý và vì sao chọn
+
+- **Tách từng bản cài theo đêm riêng, không gộp:**
+  - Đêm `27/12` (`22:48–23:27`): riêng **`F-539a`** theo `QD-109`; trượt cổng thì quay lui/dời `29/12`.
+  - Đêm `28/12`: giữ riêng **`F-BT`** (loại Bến Tre MN Thứ Ba xuyên `7` tầng, giữ nguyên dữ liệu xổ thô), kiểm tác động lượt MN Thứ Ba `29/12`.
+  - Đêm trống kế tiếp **`>= 29/12`**: riêng **`S-DASH`** (`29/12` nếu `F-539a` xong đêm `27/12`, `30/12` nếu `F-539a` dời `29/12`).
+- **Tách `3` bản `F-PROMPT` (`A` hợp đồng prompt · `B` parser · `C` khử cộng đúp đầu vào `TOTAL`):** do lỗi thiếu số phụ tái diễn `4/18` (`3/9` ngày `27/12`), tách riêng giúp xác định đúng nguyên nhân và quay lui từng bản.
+- **Giữ thứ tự `ML-T3` trước `ML-T1`; `ML-T2`/`ML-T4` và `FU-493-CORE` tiếp tục kiểm tương thích/Linux lab.**
+- **Giữ luật 7 ngày (`D0 · D+1 · D+3 · D+7` + lượt vận hành thật):** tránh đóng non sau một lần kiểm đơn lẻ.
+
+## 5. Đã làm gì
+
+- **Quản trị & quy tắc:** nâng `V11400` đồng bộ 4 mặt (`§63`), cập nhật `PRJ-NO-DROP-001` Khoản 6 trên `6` mặt quy tắc + `.agents/rules/00_bat_dau_antigravity.md`, nâng cấp cổng máy `kiem_chong_roi_viec.py` (thêm chặn đóng non `PRJ_PREMATURE_CLOSE_VIOLATION` & `LEGACY_CLOSE_WITHOUT_7D_WATCH`).
+- **Khôi phục lịch Shadow (`S-DEV`):** kiểm `0` trùng lặp trên các bộ lập lịch đã kiểm; khôi phục `4` nhóm timer hằng ngày đủ **`7` mốc (gồm `15:50`)** + **`1` lịch kiểm `28/12 14:30`**.
+- **Hoàn thiện gói `S-DASH` bản sao (`0` sửa trực tiếp ứng dụng):** bản xem trước 2 tab (`#visual` / `#compare`), diff bản sao sạch có đủ `2` route (`/admin/shadow`, `/admin/shadow/compare`) + cảnh báo thiếu lượt theo lịch hôm nay (`MN 16:55`, `MT 17:55`, `MB 18:58`, không chờ `26` giờ) + lọc phòng thủ bậc 2 cả Bảng 1/2/3, công cụ đẩy gói một chiều kèm `--dry-run`, phiếu cài `6` mục `v1.1`.
+- **Đối chiếu & công bố:** xuất phiếu kỳ vọng đối chiếu `FU-496` (dựa trên dữ liệu đã xổ ngày `27/12`) + hướng dẫn kiểm `FU-545`, đăng riêng báo cáo đã lọc **`V11400`** này lên kho Reports công khai và sinh lại chỉ mục.
+
+## 6. Cổng kiểm
+
+| Cổng / Kiểm thử | Kết quả |
+|---|---|
+| `_v11062_nang_version.py --kiem` | `ĐẠT` (`V11400`, `governance_seq=712`) |
+| `_v11044_cong_so_hieu.py` | `KHOP` |
+| `_v10925_rule_sync_check.py --check` | `ĐẠT` (`6` mặt đồng bộ) |
+| `_v11027_so_muc_quan_tri.py` | `ĐẠT` (không mất mục) |
+| `kiem_nap_quy_tac.py` | `ĐẠT` |
+| `kiem_chong_roi_viec.py --kiem` / `--thu-chan` | `23/23` `rc=0` / `THU_CHAN_PRJ_NO_DROP=DAT` (`8/8` ca) |
+| `_v11208_cong_thu_nghiem.py` | `SACH` |
+| `_v10920_decision_ledger.py` | `exit 0` (`4m37s`), `0` TRÔI (phạm vi kiểm được), `23` bị thay, `1` `QD-056` `KHÔNG KẾT LUẬN ĐƯỢC` (`RM-01`) |
+| `S-DASH` `RM-15` (trên bản sao cách ly) | **`21/21 ALL_TESTS_PASS`**, `git apply --check rc=0` (bản sạch & xếp chồng), `node --check 2/2`, `4/4` đường tĩnh `404` |
+| `S-DASH` diễn tập cập nhật gói ngày mới | `DRY_RUN_PASS` (**`6 → 7` ô bằng dữ liệu giả lập**, `is_stale: true → false`, chưa ghi sản xuất) |
+| Commit nội bộ kho mã | `ad508b6`, `e9acf3a` qua `15/15` cổng pre-commit (`0` push kho mã) |
+
+## 7. Vướng vấp
+
+- **Nguyên nhân `4` timer Shadow cũ biến mất:** chưa xác minh được (`CHƯA_XÁC_MINH`); không kết luận do khởi động lại ngữ cảnh. Máy dev vẫn là điểm phụ thuộc của `S-DEV`.
+- **Dữ liệu cục bộ cũ `97.2` giờ:** khiến `QD-056` trong `_v10920` trả `KHÔNG KẾT LUẬN ĐƯỢC` (`RM-01`); chưa tự đồng bộ giữa phiên.
+- **Bản xem trước `S-DASH` vs nghiệm thu thật:** ô thứ `7` trong dry-run là dữ liệu giả lập và `404` đường tĩnh là kiểm trước cài — **chưa thay thế** nghiệm thu quyền & gói thật sau cài từ thiết bị khác.
+- **Lệch lịch sử ngoài phạm vi `F-539a`:** `F-539a` chỉ chặn ghi sai mới và không tự sửa các giá trị lịch sử đã nêu trong `V11389`/`V11391` (`F-539b/c` vẫn mở riêng).
+- **Kho báo cáo công khai:** trước khi đăng `V11400`, toàn dải có `13/474` bản thiếu báo cáo công khai; sau khi đăng riêng `V11400`, còn **`12` bản cũ** (`V11386–V11388`, `V11390`, `V11392–V11399`) và `FU-550` (`V10925`) chờ quyền riêng.
+
+## 8. Gỡ về
+
+- **`F-539a` / `F-BT` / `S-DASH`:** mỗi bản đều có bản sao lưu trước cài + mã băm kiểm chứng + quy trình quay lui `< 60` giây (tránh phút `:04–:06`); không phục hồi đè dữ liệu mới hợp lệ chưa bảo toàn.
+- **Báo cáo công khai `V11400`:** chỉ là tài liệu trên kho Reports; nếu cần rút lại hoặc đính chính thì thực hiện theo `PRJ-RETRACTION-001` hoặc `git revert` riêng trên kho Reports, không ảnh hưởng mã nguồn hay dữ liệu sản xuất.
+
+## 9. Theo dõi tiếp
+
+### 9.1. Bảng lũy kế `23/23` mã (đã lọc hạ tầng — `0` rơi dòng, `0` đóng hẳn)
+
+| Mã | Trạng thái | Mốc 7 ngày / Cổng đóng | Người làm · Nguồn cần lấy · Mốc kiểm |
+|---|---|---|---|
+| `F-KEY` | `NGHIỆM_THU_BAN_ĐẦU / THEO_DÕI_7_NGÀY` | `D0=26/12 ĐẠT · D+1=27/12 ĐẠT · D+3=29/12 CHỜ · D+7=02/01/2027 CHỜ` | Agent Code · log lượt gọi AI thật · `29/12`, `02/01` |
+| `F-493` | Kỳ `27/12` `ĐẠT` · gốc `ĐÃ_SỬA_BẢN_SAO` | `FU-493-CORE` qua Linux lab & cài riêng | Agent Code · môi trường Linux lab · sau `28/12` |
+| `F-539a` | `ĐÃ_SỬA_BẢN_SAO` (`13/13`), **chưa cài** | Đã đặt lịch đêm `27/12` (`QD-109`); `D0=28/12` chỉ là **dự kiến** | Agent Code · log cài & `RM-16` · `27/12 22:48–23:27` |
+| `F-539b` | `ĐÃ_PHÁT_HIỆN` | QD riêng từng ô + nhật ký trước/sau | Owner + Agent Code · chứng từ công ty · sau `04/01/2027` |
+| `F-539c` | `ĐÃ_PHÁT_HIỆN` | Chứng từ gốc `id=31`, `KG 18/10`, `ĐN 02/09` + `E2` Tết MB | Agent Code + Owner · chứng từ gốc · sau `04/01/2027` |
+| `F-BT` | `ĐÃ_SỬA_BẢN_SAO` (`6/6` tầng), **chưa cài** | Đêm riêng `28/12` → `D0` thật + qua MN Thứ Ba `29/12` + `7` ngày | Agent Code · log sau cài & lượt `29/12` · `28/12` |
+| `F-PROMPT` | `ĐÃ_SỬA_BẢN_SAO` (tách A/B/C), **chưa cài** | Tái diễn `4/18`; duyệt riêng từng bản + lượt AI thật | Owner + Agent Code · phiếu A/B/C · sau `28/12` |
+| `F-ML` | `ĐÃ_SỬA_BẢN_SAO` (`T3`/`T1` có phiếu) | Duyệt riêng `T3` trước `T1` sau; `T2`/`T4` kiểm tương thích | Owner + Agent Code · phiếu `T3/T1` · sau `28/12` |
+| `F-TOTAL` | `ĐÃ_PHÁT_HIỆN` + bộ đo cô lập | Đối chứng tiến cứu đủ mẫu | Agent Code · mẫu `15` ngày · cuối đợt |
+| `F-545` | `ĐÃ_TRIỂN_KHAI` (chờ nghiệm thu phiên thật) | Chuỗi hết phiên → đăng nhập lại → về đúng trang | Owner + Agent Code · hướng dẫn `60s` · `28/12` |
+| `F-546/547` | `FU-546`: `ĐÃ_SỬA_BẢN_SAO` · `FU-547`: `ĐÃ_PHÁT_HIỆN` | Duyệt cài đêm riêng `FU-546` | Owner · phiếu riêng `FU-546` · sau `28/12` |
+| `F-496` | `ĐÃ_TRIỂN_KHAI` (`DEPLOYED_PENDING_LIVE_VERIFY`) | Mở `7` trang thật đối chiếu `5` điểm + `804 px` | Owner + Agent Code · phiếu kỳ vọng `27/12` · `28/12` |
+| `F-GON` | `ĐÃ_PHÁT_HIỆN` (`RM-20`, `0` xóa) | Lô nhỏ có backup + replay `3` miền | Agent Code + Owner · danh sách `RM-20` · sau `08/01/2027` |
+| `F-QT` | `V11400` đã công khai; ngoại lệ còn mở | `12` bản cũ + `FU-550` + push kho mã + `QD-104` + `QD-056` | Owner/Agent Code · chi tiết mục `9.2` · `27–29/12` |
+| `S-HT` | `ĐÃ_TRIỂN_KHAI` (`7/7` lõi, hạn máy `15/01`) | Xuất gói bằng chứng ngoài máy `<= 12/01/2027` | Agent Code · manifest bằng chứng · `<= 12/01/2027` |
+| `S-KEY` | `NGHIỆM_THU_BAN_ĐẦU / THEO_DÕI_7_NGÀY` | `D0=26/12 ĐẠT · D+1=27/12 ĐẠT · D+3=29/12 CHỜ · D+7=02/01/2027 CHỜ` | Agent Code · lượt gọi thật `core 4/4` · `29/12`, `02/01` |
+| `S-PROMPT` | Đang đo live (`2/15`, `P0=P1` BT `6/6`) | Đọc cuối đợt `09/01/2027` | Agent Code · dữ liệu `15` ngày · `09/01/2027` |
+| `S-ML` | `ĐÃ_TRIỂN_KHAI` (Ridge + CS, cố định lõi) | Giữ nguyên suốt `15` ngày | Agent Code · `7` tệp lõi · `09/01/2027` |
+| `S-LIVE` | Đang chạy live (`2/15` ngày, `6/6` `SCORED_OK`) | Đủ `15` ngày (`<= 09/01/2027`), kèm `scope15` tách riêng | Agent Code · log & biên nhận hằng ngày · `28/12+` |
+| `S-DEV` | `ĐÃ_PHÁT_HIỆN` (đã khôi phục `7` mốc) | Nguyên nhân mất timer cũ `CHƯA_XÁC_MINH`; nghiệm thu bằng lượt thật | Owner + Agent Code · log kiểm `14:30` & `7` mốc · `28/12` |
+| `S-TOTALVAR` | Ngoài lõi `v2.2` (bộ đo cô lập sẵn) | Đo tách riêng cuối đợt `15` ngày | Agent Code · bảng kết quả `15` ngày · `09/01/2027` |
+| `S-DASH` | `ĐÃ_SỬA_BẢN_SAO` · duyệt có điều kiện `>= 29/12` | Đêm trống `>= 29/12` → `D0` thật + `D+1/3/7` qua MN Thứ Ba | Agent Code · kiểm quyền/gói thật/từ xa · `>= 29/12` |
+| `S1-REF` | `BLOCKED` (tách khỏi `SHADOW_V2`) | Giữ nguyên `BLOCKED`, không nới quyền gốc | — |
+
+### 9.2. Ngoại lệ `CHƯA_ĐỐI_SOÁT` / chờ nguồn (`người làm · nguồn cần lấy · mốc kiểm`)
+
+- **`scope15` mốc `22:35` (`27/12`):** Agent Code · nhật ký `lottery-scope15` sau `22:35` · mốc **`27/12 22:48`**.
+- **`QD-056` (`RM-01` DB cục bộ `97.2` giờ):** Agent Code · chạy đồng bộ chỉ đọc an toàn rồi chạy lại `_v10920` · mốc **`28–29/12`**.
+- **`QD-104` (còn `ACTIVE` sau khi dừng Hermes):** Owner duyệt đóng riêng `RM-19` · sổ quyết định · mốc **`29/12`**.
+- **`H0018/H0020/H0021`:** Owner (nếu còn bản gốc) / Agent Code (giữ nhãn `CHƯA_ĐỐI_SOÁT`) · bản gốc `3` báo cáo · mốc **`29/12`**.
+- **`modelVersion` lịch sử Google `FINAL`:** Agent Code · giữ `CHƯA_ĐỐI_SOÁT` cho lịch sử từ `01/12` (DB/trace không lưu trường này) · đề xuất thêm log ở phiếu riêng sau `29/12`.
+- **`12` bản báo cáo cũ thiếu (`V11386–V11388`, `V11390`, `V11392–V11399`) & `FU-550` (`V10925`):** chờ Owner duyệt quyền riêng từng nhóm.
+
+**TanPhatAI cần làm:** đối chiếu trực tiếp bản báo cáo `V11400` này trên kho Reports công khai; sau khung `27/12 22:48–23:27` và ngày `28/12`, kiểm chứng tiếp ba bằng chứng vận hành thật: kết quả `F-539a` (`đã cài / quay lui / hoãn`), log `7` mốc Shadow Ngày `3/15` (đặc biệt `15:50`), và trạng thái triển khai thật của `S-DASH` ở đêm trống kế tiếp.
