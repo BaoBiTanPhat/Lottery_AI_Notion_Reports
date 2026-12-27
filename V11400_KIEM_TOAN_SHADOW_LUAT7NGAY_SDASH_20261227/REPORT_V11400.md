@@ -1,5 +1,11 @@
 # V11400 — Kiểm toán 6 điểm Shadow/FINAL, Luật theo dõi 7 ngày, Khôi phục lịch Shadow 7 mốc và Hồ sơ màn hình chỉ xem S-DASH (bản công khai đã lọc)
 
+> **Đính chính thuật ngữ (`PRJ-RETRACTION-001` · `27/12/2026`):**
+> - **Chỗ gốc:** `REPORT_V11400.md`, commit `dc718bb`, ngày `27/12/2026`, mục `9.1` (dòng `F-539b` và `F-539c`).
+> - **Nguyên văn câu mơ hồ cũ:** `F-539b` ghi `"chứng từ công ty"`; `F-539c` ghi `"Chứng từ gốc"` / `"chứng từ gốc"`.
+> - **Nội dung đúng:** cụm chính xác là **`"bản công bố kết quả chính thức của đơn vị xổ số phát hành"`** (trang công bố chính thức, bản PDF hoặc ảnh bảng kết quả do đơn vị xổ số phát hành công bố) — **không** phải hóa đơn, hồ sơ kế toán hay giấy tờ nội bộ của doanh nghiệp Owner. Agent Code tự tra nguồn công khai trước và ghi đủ **`ngày, đài, giải, giá trị WebApp đã lưu, giá trị công bố, link nguồn`**; chưa tìm được nguồn thì ghi **`CHƯA_XÁC_MINH`**. Owner chỉ duyệt phương án hiệu chỉnh từng ô khi đã có bằng chứng; **không yêu cầu Owner gửi giấy tờ doanh nghiệp** và **không sửa DB khi chưa có quyết định riêng**.
+> - **Quyết định đã dựa trên câu mơ hồ cũ:** `không có` (chưa có ô DB nào bị sửa hay quyết định nào căn cứ vào cụm từ cũ).
+
 > **Phạm vi bản này:** Bản báo cáo **đã lọc sạch thông tin bảo mật và hạ tầng** cho mốc phiên **`2026-12-27 21:15 VN`**. Chỉ công bố tài liệu và cập nhật chỉ mục trên kho Reports; **không** đẩy kho mã nguồn, **không** đăng bù `12` bản cũ (`V11386–V11388`, `V11390`, `V11392–V11399`), **không** sửa bản `V10925` (`FU-550`), **không** nêu số dự đoán chưa xổ.
 
 ## 1. Tóm tắt
@@ -101,8 +107,8 @@ Các chỉ thị quản trị và kỹ thuật đã được Owner chốt trong 
 | `F-KEY` | `NGHIỆM_THU_BAN_ĐẦU / THEO_DÕI_7_NGÀY` | `D0=26/12 ĐẠT · D+1=27/12 ĐẠT · D+3=29/12 CHỜ · D+7=02/01/2027 CHỜ` | Agent Code · log lượt gọi AI thật · `29/12`, `02/01` |
 | `F-493` | Kỳ `27/12` `ĐẠT` · gốc `ĐÃ_SỬA_BẢN_SAO` | `FU-493-CORE` qua Linux lab & cài riêng | Agent Code · môi trường Linux lab · sau `28/12` |
 | `F-539a` | `ĐÃ_SỬA_BẢN_SAO` (`13/13`), **chưa cài** | Đã đặt lịch đêm `27/12` (`QD-109`); `D0=28/12` chỉ là **dự kiến** | Agent Code · log cài & `RM-16` · `27/12 22:48–23:27` |
-| `F-539b` | `ĐÃ_PHÁT_HIỆN` | QD riêng từng ô + nhật ký trước/sau | Owner + Agent Code · chứng từ công ty · sau `04/01/2027` |
-| `F-539c` | `ĐÃ_PHÁT_HIỆN` | Chứng từ gốc `id=31`, `KG 18/10`, `ĐN 02/09` + `E2` Tết MB | Agent Code + Owner · chứng từ gốc · sau `04/01/2027` |
+| `F-539b` | `ĐÃ_PHÁT_HIỆN` | QD riêng từng ô + nhật ký trước/sau (chỉ duyệt khi đã có bằng chứng; không sửa DB nếu chưa có QD riêng) | Agent Code (tự tra) + Owner (duyệt từng ô) · bản công bố kết quả chính thức của đơn vị xổ số phát hành (ngày, đài, giải, WebApp vs công bố, link nguồn; thiếu ghi `CHƯA_XÁC_MINH`; không yêu cầu Owner gửi giấy tờ doanh nghiệp) · sau `04/01/2027` |
+| `F-539c` | `ĐÃ_PHÁT_HIỆN` | Bản công bố kết quả chính thức của đơn vị xổ số phát hành cho `id=31`, `KG 18/10`, `ĐN 02/09` (thiếu ghi `CHƯA_XÁC_MINH`) + `E2` Tết MB | Agent Code (tự tra) + Owner (duyệt từng ô) · bản công bố kết quả chính thức của đơn vị xổ số phát hành (ngày, đài, giải, WebApp vs công bố, link nguồn; thiếu ghi `CHƯA_XÁC_MINH`; không yêu cầu Owner gửi giấy tờ doanh nghiệp) · sau `04/01/2027` |
 | `F-BT` | `ĐÃ_SỬA_BẢN_SAO` (`6/6` tầng), **chưa cài** | Đêm riêng `28/12` → `D0` thật + qua MN Thứ Ba `29/12` + `7` ngày | Agent Code · log sau cài & lượt `29/12` · `28/12` |
 | `F-PROMPT` | `ĐÃ_SỬA_BẢN_SAO` (tách A/B/C), **chưa cài** | Tái diễn `4/18`; duyệt riêng từng bản + lượt AI thật | Owner + Agent Code · phiếu A/B/C · sau `28/12` |
 | `F-ML` | `ĐÃ_SỬA_BẢN_SAO` (`T3`/`T1` có phiếu) | Duyệt riêng `T3` trước `T1` sau; `T2`/`T4` kiểm tương thích | Owner + Agent Code · phiếu `T3/T1` · sau `28/12` |
