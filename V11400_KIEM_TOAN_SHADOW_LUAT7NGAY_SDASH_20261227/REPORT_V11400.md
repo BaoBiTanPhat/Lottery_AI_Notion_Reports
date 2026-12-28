@@ -536,7 +536,7 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
 | 2 | `xgboost` | `ĐANG CHẠY` → vào `FINAL` | Học thật (`XGBClassifier`, `ml_models.py`) | **Cùng `28` `FEATURE_COLS`**, `samples=2400`, `xgboost_{R}.joblib` (`27/12`, `MB AUC=0.4780`) |
 | 3 | `random-forest` | `ĐANG CHẠY` → vào `FINAL` | Học thật (`RandomForestClassifier`, `ml_models.py`) | **Cùng `28` `FEATURE_COLS`**, `samples=2400`, `random-forest_{R}.joblib` (`27/12`, `MB AUC=0.4823`) |
 | 4 | `lstm` | `ĐANG CHẠY` → vào `FINAL` | Học thật (`PyTorch TailLSTM+SelfAttention`) | `samples=100`, `lstm_{R}.pt` (`27/12`, `MB val_loss=0.2661, epoch=1`), boost cross-region `+0.05`, fallback `LOW → top-10` |
-| 5 | `smart-ensemble` | `ĐANG CHẠY` → vào `FINAL` | Tổng hợp (`scheduler.py:3072–3081`, *không phải `ensemble_predict.py`*) | Giao nhau `Meta-Learning (top 10) + LSTM (top 10)`, ưu tiên overlap |
+| 5 | `smart-ensemble` | `ĐANG CHẠY` → vào `FINAL` | Tổng hợp ĐỘNG (`scheduler.py:3104–3196`, *không phải `ensemble_predict.py`*) | Chọn **động Top-2 theo `bt_rate` `30` ngày** (`V16.5`, không cố định `Meta+LSTM`; `28/12`: `MN meta+lstm`, `MT lstm+rf`, `MB lstm+xgb`); khóa phá hòa `(rank_a+rank_b, min, num)` + WR interleave |
 | 6 | `smart-ml` | `ĐANG CHẠY` → vào `FINAL` | Tổng hợp (`scheduler.py:3435–3444`) | Giao nhau `XGBoost (top 10) + Random Forest (top 10)`, ưu tiên overlap |
 | 7 | **`combo-no-token`** | `ĐANG CHẠY` nhưng **`EVAL-ONLY` (bị lọc khỏi `FINAL`)** | Tổng hợp (`scheduler.py:3768–3775`) | Cả `4` ML + cross-region boost; bị loại theo `V17.18 / V11093` (`11 raw → 10 output-eligible`) |
 | 8 | `combo-super` | `ĐANG CHẠY` → vào `FINAL` | Tổng hợp AI+ML (`combo_super.py` V6.0 Unified Top-3) | BT `2×7d + 30d`; `MN 28/12`: `meta+lstm+gpt-oss`; `MB 28/12`: `rf+gpt-oss+gemini` |
@@ -544,6 +544,21 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
 
 - **Đội hình AI:** `ĐANG CHẠY (3)` = `claude-opus-4-6`, `gemini-2.5-flash`, `gpt-oss-120b`; `ĐÃ TẮT / QUARANTINED` = `gpt-5-mini`, `gpt-5.4`, `deepseek-reasoner`, `gemini-2.5-pro`.
 - **Tách `3` việc:** train artifact (`27/12 02:00–02:03`) ≠ đổi artifact (`0` lần ngày `28/12`) ≠ chạy lại dự đoán (`MB 28/12` rerun `16:39` `fresh_tails=3` & `17:30` `fresh_tails=2` trên cùng artifact `27/12`).
+
+### 16.1b. Bổ sung chi tiết `2A`: nhãn học, chia train/test, không có cổng từ chối retrain, tie-break/cờ thật & module `KHÔNG CHẠY`
+
+- **Nhãn học & cửa sổ train (`4` model học thật):**
+  - Nhãn nhị phân `hit ∈ {0, 1}` (đuôi `00–99` có về ở bất kỳ giải nào của miền đích ngày đích hay không).
+  - `meta-learning` (`LightGBM`, fallback `LogisticRegression`), `xgboost`, `random-forest`: `DAYS_BACK=300` ngày lịch (`28` `FEATURE_COLS`, `samples=2400`), chia theo thời gian **`80/20`** (không xáo trộn), `StandardScaler` fit chỉ trên `X_train`, trọng số thời gian, dùng tham số Optuna nếu có.
+  - `lstm` (`PyTorch BiLSTM + SelfAttention`, `FocalBCELoss γ=2`, `Mixup α=0.3`, `LabelSmoothing 0.05`, `Temperature 1.5`): tối đa `2200` bản ghi gần nhất (`SEQ_LEN=30` + `28` đặc trưng `tinh_meta_lstm` từ `V11222`), chia theo thời gian **`80/20`** (*lưu ý `test` kiêm tập `val` cho early stopping `patience=15`, chính là lý do `ML-T4` đề xuất tách `70/15/15`*).
+- **Cổng từ chối chất lượng retrain (phát hiện quan trọng):** **KHÔNG có** — cả `meta_learner.py:196`, `ml_models.py`, và `lstm_model.py:216` đều **ghi đè vô điều kiện** khi không có lỗi ngoại lệ (kể cả khi `MB 27/12` `3/3` cây/meta `AUC < 0.50`: `0.4780 / 0.4823 / 0.4915`). Chỉ có checkpoint dự phòng fail-closed trước train (`28` tệp) và cảnh báo log tụt AUC.
+- **Đính chính `smart-ensemble` (`RM-10` / `RM-14`):** thực tế chọn **động Top-2 theo `bt_rate` `30d`** (`V16.5`, fallback WR `14d` nếu `<5` mẫu, fallback `meta+lstm` nếu lỗi) — ngày `28/12`: `MN meta+lstm` (`56.7%/50.0%`), `MT lstm+rf` (`43.3%/43.3%`), `MB lstm+xgb` (`23.3%/23.3%`); khóa phá hòa overlap `(rank_a+rank_b, min, num)`, còn lại xen kẽ WR (`|wr_a−wr_b| > 15%` dominant).
+- **Công thức, bộ lọc & cờ thật các lớp tổng hợp (`28/12`):**
+  - `smart-ml`: cố định `XGB + RF`, cùng khóa phá hòa & WR interleave (`15%`).
+  - `combo-no-token` (`EVAL-ONLY`, bị lọc `11→10`): `4` ML, trọng số WR thích nghi `[0.5, 1.5]` × `1/(1+0.15*rank)`, Cross-Region boost TẮT (`V6.4`), `MINED_RULES_MODE='off'`, cắt `score/top < 0.20`, ép đa dạng nếu cùng `1` model.
+  - `combo-super` (`V6.0 Unified Top-3`): `4` ML + `3` AI, top-3 theo BT `2×7d+30d` (`≥5` mẫu xếp trước), `P1 rules` đã gỡ (`V11222`), `MINED_RULES_MODE='off'`, sắp `(-score, -n_voters, -ml_prob)`, Hot/Cold post-filter, cắt `SCORE_GAP_THRESHOLD=0.40`.
+  - `final_bundles` (`v1_aggregated_top1`): `10` model eligible; **BT Gate** (`MN 15%/30%`, `MT 14%/28%`, **`MB 0/0` TẮT** theo `QD-087`); **PP-1** (`0.85` ở `MN/MB`, **TẮT `1.0` ở `MT`**); **PP-5 `ENABLE_FAMILY_BONUS=False`**; **3 cờ override cũ LIVE = `False`** (`_V10767`, `_V10789`, `_V10790`); sắp cuối `key=lambda x: -x[1]` (chưa có tie-breaker thứ hai tường minh).
+- **Module/cơ chế `KHÔNG CHẠY` ở đường dự đoán production:** `ensemble_predict.py` (`0` ref), `advanced_modes.py` (`0` ref), `stat_weight_optimizer.py` (`0` ref), `optuna_tune.py` (chỉ tra tham số khi train), `rule_engine.py` & `mined_rule_eval.py` (`MINED_RULES_MODE='off'`), và `3` cờ `_v10767/_v10789/_v10790` (`False`).
 
 ### 16.2. Đếm tầng Prompt tái dựng production (`RM-14`) & `3` ca ưu tiên
 
@@ -555,6 +570,15 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
   1. **`Opus` trả `1` số `3/3` miền `28/12`:** thủ phạm thật ĐANG BẬT là **`CTX-20.0`** (*"Không có evidence độc lập → chỉ chốt 1 số chính"*) + **`RR-18.0` Điều `10` & `13`** (`:816–817, 853–869, 885`) — không phải `DH-1.0 :5111`, không phải parser rơi số.
   2. **`MB 28/12` rerun `17:30`:** cùng artifact `27/12` (`0` retrain); thêm `MT 28/12` (`fresh_tails=2`: `97, 26`) tạo cross-region boost `+0.05` trong LSTM → `bundle id=1518` chốt `99–26`.
   3. **`G8 → DH-1.0` MB (đính chính `RM-14` cho `## 15.4`):** ở production `LANE=all`, **`DH-1.0` đã tắt** (`has_DH10=False`). Đo SQL giả định nếu bật nhánh legacy: `14` ngày gần nhất (`165` dòng MB) `win_g8 = 0` (`dh_with_g8=5` vs `dh_without_g8=5`, **`0%` đổi**); toàn lịch sử (`6.157` dòng MB) `win_g8=3 / partial_g8=84` (`324` vs `321`). Vẫn giữ việc vá backend riêng vì `hit_level='G8'` MB (`87` dòng lịch sử) vẫn đi vào UI & API.
+
+### 16.2b. Bổ sung chi tiết `2B`: đủ `5` nhóm câu hỏi Prompt & `3` lượt ví dụ thật ngày `28/12`
+
+- Cả `3` AI đang bật nhận **cùng `1` cấu trúc prompt** (`SP-5.0 → USER BODY → CTX-20.0 → RR-18.0`); chỉ khác đường gọi provider & retry/fallback kỹ thuật (OpenRouter có multi-stage `json_mode`/`temp` fallback + backoff `429`).
+- **5 nhóm kiểm (`2B`):** (1) *Chỉ dẫn & ưu tiên:* `RR-18.0` nằm cuối nên chi phối mạnh nhất; cả `CTX-20.0` và `RR-18.0 §10 & §13` đều ưu tiên `1 số mạnh >>> 2 số trung bình`; (2) *Dữ liệu & ngữ cảnh:* có dùng kết quả cùng ngày miền trước cho miền sau (`MN→MT`, `MN+MT→MB`), `Phase 17` (`3` kỳ MN/MT, `1` kỳ MB), `V2.4 Phase 3` (đã bỏ `top=`); (3) *Quy tắc soi cầu & ứng viên:* **KHÔNG** đưa `rule_engine`, `ML`, `9` khối cũ hay `DH-1.0`; (4) *Lọc, rút gọn & fallback:* cảnh báo `MB = 1 đài` (`+107ch`), `PHASE_FIRST` tắt (`28/12`), scheduler `attempt 1/2` (**`0` lần AI retry/fallback ngày `28/12`**); (5) *Đầu ra & hậu xử lý:* parser (`gpt_analyzer.py:6544–6570`) list → nested `prediction.*` → flat (`[-2:].zfill(2)`, giữ `1` số khi `secondary_number` là `null`/`""`, không bịa số phụ) → `final_bundles` (`10` eligible & qua `BT Gate`).
+- **`3` lượt ví dụ thật ngày `28/12` (đọc sau xổ):**
+  1. *Bình thường (`2` số):* `MN` `gemini-2.5-flash` (`auto_daily`, `attempt 1`, `6.102ch`) → `["79", "40"]`, `CHOT_HA`, `strength=7.1` → `bundle 1514` (`79` `#4`, `40` `#5`; `PARTIAL`, trúng `79`).
+  2. *Chốt `1` số:* `MB` `claude-opus-4-6` (`ai_chain`, `attempt 1`, `7.178ch`) → JSON gốc `secondary_number: null` → parser giữ `["89"]`, `CHOT_1_SO`, `strength=6.0` → `bundle 1518` (`89` `#7`; `LOSE`).
+  3. *`rerun` & `fallback`:* `MB 17:30` `rerun_post_mt` (`0` AI fallback; có **`LSTM` fallback thật**): `lstm` (`pre=["83","51"] → ["97","26"]`, `adaptive_mode="fallback"`, `LOW -4.7% → top-10`, cùng artifact `27/12` + boost `+0.05` từ `MT 97,26`) & `smart-ensemble` (`cap_ml=["lstm","xgboost"]`, `pre=["70","83"] → ["07","97"]`, `overlap=["07"]`) → `bundle 1518` (`model_count=10`, `is_fallback=0`, chốt `99–26`, `BT WIN`, `ST 1/2`).
 
 ### 16.3. Ma trận kế thừa `FINAL → Shadow v2.2 → Nguồn Phúc / Hermes` (`6` cột)
 
