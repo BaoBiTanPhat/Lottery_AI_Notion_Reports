@@ -965,3 +965,47 @@ Quét toàn bộ `predictions >= 2026-08-01` (không trễ, không `shadow_auto_
 | **`F-PROMPT`** | Thêm khóa phạm vi `v2.1b` + tự tạm dừng riêng model bị cắt (`G9`) + thống kê cắt/trễ riêng từng nhánh (`9/9` preflight `\$0`) | `chay_pilot_c_prompt_v2_1.py` (`SCOPE_GUARD_RC=1`, `0` gọi API mới) | Chờ Owner chốt phạm vi `2` model |
 | **`F-QT`** | Đăng `V11400 §25`; khôi phục hiển thị backend `G8` MB & diễn tập khôi phục `S-HT` + `6` ngoại lệ | Commit mới trên kho công khai | Rà `6` ngoại lệ `29/12` |
 | **`21` mã còn lại** | Không đổi trạng thái (`0/25` đóng hẳn); giữ nguyên đủ mốc `D0/D+1/D+3/D+7` | `00_CHI_MUC_CHINH_S1_REF_CNT.md` Mục `7.A` | Theo lịch từng mã |
+
+
+---
+
+## 26. Phụ lục cập nhật 29/12 01:48 VN — Ghi nhận `2` quyết định Owner (`Pilot v2.1b` & `Retrain 03/01 A2/B`) · Khai mở chính thức `Pilot C-PROMPT v2.1b` (`2/84 COMPLETE`, `\$0,1931`, dự toán `\$10,33`) · Tự cải tiến Sandbox + Phản biện độc lập & Cổng `A2/B` (`4/4 RM-15`)
+
+> **An toàn trước giờ xổ `29/12`:** **Không** nêu số dự đoán 2 chữ số nào của ngày `2026-12-29`; **không** in khóa API/IP/SSH; **không** sửa `web/`; **không** ghi DB live `vietnix`; **không** tạo lịch trùng `B-WAVE1`; **không** push kho mã riêng.
+
+### 26.1. Hai quyết định Owner vừa chốt (`29/12/2026 01:34:48 VN`)
+
+1. **`Pilot C-PROMPT v2.1b` (`2` model):** **ĐÃ DUYỆT** — `14` ngày (`2026-12-29 → 2027-01-11`), `84` cặp / `168` lượt dự kiến (`>= 72/84` tổng & `>= 36/42`/model), `claude-opus-4-6` `4096 + JSON-only L3443` & `gpt-oss-120b` `8192`, trần cứng `\$25,00` / ngắt `\$22,50` tính cả `\$0,639604` đã chi, không tự gia hạn, không đổi Gemini.
+2. **Retrain `03/01/2027 02:00 VN` (`F-ML`):** **ĐÃ DUYỆT `A2` có điều kiện** (checkpoint khớp **100% `28` tệp đang phục vụ sát giờ job** + người trực hậu kiểm `02:20` + người có quyền quyết phục hồi trước `05:00`); **thiếu bất kỳ điều kiện nào ⇒ hoãn riêng kỳ `03/01` theo `B`**, **cấm tự động phục hồi (`auto_restore_allowed=False`)**.
+
+### 26.2. Biên nhận chính thức đầu tiên của `Pilot C-PROMPT v2.1b` (`2026-12-29:MN`, **`2/84 COMPLETE`**, `0` số `29/12`)
+
+- **Đặt `3` lịch tự động tách hẳn giờ `B-WAVE1` (`0` tạo lịch trùng `B-WAVE1`):** `15:18` MN (`task-4690`), `16:38` MT / `17:38` MB (`task-4691`), `18:57` `CHAM_SAU_XO` (`task-4692`).
+
+| Cặp chính thức (`seal_receipt_sha256_16`) | Trạng thái cặp | `P_FINAL_GOC` (`finish` · tok · s · `has_sec` · USD) | `P_C1` (`finish` · tok · s · `has_sec` · USD) | Tổng cặp (gồm `5,5%` phí) |
+|---|---|---|---|---:|
+| **`v21b:2026-12-29:MN:claude-opus-4-6`** (`8155a143e3af2c7e`) | **`COMPLETE`** (`paused=False`) | `stop` · `1918t` · `40,8s` · `false` · `\$0,0959` | **`stop`** · **`1805t`** · `37,2s` · **`true`** · `\$0,0938` | **`\$0,189646`** |
+| **`v21b:2026-12-29:MN:gpt-oss-120b`** (`e7283b7d66bc424a`) | **`COMPLETE`** (`paused=False`) | `stop` · `4444t (4236r)` · `18,5s` · `true` · `\$0,0017` | `stop` · `5289t (5085r)` · `44,0s` · `true` · `\$0,0017` | **`\$0,003428`** |
+
+- **Sổ ngân sách lũy kế thật:** đã chi **`\$0,832677`** (`\$0,639604` cũ + `\$0,193074` Ngày 1 MN), **`0` nửa cặp**, `paused_models={}`, `cost_unknown_halted=False`, `asymmetric_truncation_warning=False` (`0%` cắt ở cả 2 nhánh).
+- **Dự toán mới cả đợt `14` ngày từ đơn giá thật Ngày 1:** `41` cặp còn lại `+ 20%` dự phòng retry `+ \$0,8327` đã chi = **`\$10,33`** (thấp hơn một nửa ngưỡng ngắt **`\$22,50`**).
+
+### 26.3. Báo cáo `5` mục tự cải tiến Sandbox có Subagent phản biện độc lập (`research` `524494c0`)
+
+| Vòng | Vấn đề gì | Đã thử những gì | Số trước → sau | Agent phản biện kiểm được gì | Đã áp dụng vào nhánh nào |
+|---|---|---|---|---|---|
+| **1. `Pilot v2.1b` prompt** | `user_body` từ `CTX-20.0` đã chứa `_KY_LUAT_HINH_THUC`, nhưng `build_pair_prompts()` nối thêm lần `2` ⇒ câu ép `1` số lọt **`2` lần vào `P_C1`** (gây mâu thuẫn nội tại & cắt `length` ở `3072t`) | Khử lặp `_KY_LUAT_HINH_THUC`, tách câu ép `1` số khỏi stem chung, khớp thứ tự `gpt_analyzer.py:L6125–6130`, đối chiếu byte-for-byte `3` hằng AST với `vietnix` (`EXACT_MATCH_3_OF_3=True`) | `KL`: `[2,2] → [1,1]`; câu `1` số: **`[3,2] → [1,0]`**; Opus `calib_v3 → v21b Day-1`: **`OK/ERROR` (`3072t` cắt, `\$0,2235`) → `COMPLETE` (`1805t` stop, `\$0,1896`)** | **`PASS_CLEAN_TO_OPEN_DAY1`** (không rò sau cutoff, khớp `L3443`); phát hiện lỗi nhỏ `if/elif` che `length` khi `LATE` → đã vá ngay (`9/9` preflight `\$0`) | Áp dụng thẳng vào **`Pilot C-PROMPT v2.1b`** trước khi mở Cặp `1/84` |
+| **2. Sandbox `B-Addon` (`444` ô)** | Kiểm xem có nên thêm `S_A_NO_V10640`, `S_B2_MB_CNT_ST`, hoặc bản ghép `S_B2_D6_HYBRID` cạnh `B2_EQ_ELIG` đơn giản | Chạy đối chứng 1-yếu-tố trên `DEV 276` · `RETRO 159` · `CLEAN 156` · `VIEWED 9` | `S_B2_D6_HYBRID`: `DEV 112/163 → RETRO 55/89` (`zBT=+0,33`, đảo dấu!); `S_B2_MB_CNT_ST`: không hơn có ý nghĩa so `B2` (`ST +3/-2` `p=0,65`); `S_A_NO_V10640`: đổi dấu `DEV -4` vs `RETRO +1` | **Phát hiện lỗi fallback `[:2]` làm `B2` lệch ảo `61→62` (`z=+1,93→+2,13`)** → đã sửa về full `a_rank` (`61/96` khớp `chuan_hoa`). Phán quyết: **`BỎ` `D6_HYBRID` & `MB_CNT_ST`**; `B2`/`NO_V10640` `CHƯA_ĐỦ_BẰNG_CHỨNG` | **Không mở `B_SANDBOX_SIDE_v1`**; giữ gọn `7` nhánh `B-WAVE1` đã khóa |
+
+### 26.4. Cổng `A2 / B` cho Retrain `03/01/2027 02:00 VN` (`kiem_cong_a2_hoac_b_retrain_20270103.py`)
+
+- **Kiểm thử `RM-15`:** **`4/4 PASS`** (`T1` đủ 3 điều kiện ⇒ `READY_FOR_A2`; `T2` lệch SHA ⇒ `HOLD_B`; `T3` thiếu người duyệt phục hồi trước `05:00` ⇒ `HOLD_B`; `T4` cố bật `auto_restore_allowed=True` ⇒ **`AUTO_RESTORE_FORBIDDEN`**).
+- **Kiểm sống `vietnix` (`29/12 01:41`):** `live_manifest_sha16=2da443c2887ca9aa` (`28/28`) vs `model_checkpoints/20261227_020000__pre_retrain` **`87b9de72d1e4a38b`** (`checkpoint_matches_live_28=False`, do là ảnh TRƯỚC lượt học `27/12`); `patch_fu493_pause_caller.diff` `apply --check` **`True`**. Hiện trạng: **`HOLD_SWITCH_TO_B_PAUSE_ONLY_0301`** (thiếu checkpoint khớp bộ đang phục vụ sát giờ & xác nhận người quyết phục hồi trước `05:00` — hạn **`31/12 20:00 VN`**).
+
+### 26.5. Bảng chênh so với §25 (`0d30096`) & Nhắc giữ nguyên `25/25` (`0/25` đóng) + `6` ngoại lệ
+
+- **`F-PROMPT`:** đã duyệt phạm vi `2` model `v2.1b`, sửa lỗi lặp `_KY_LUAT_HINH_THUC` (critic `PASS`), **`2/84 COMPLETE`** (`\$0,832677` lũy kế, dự toán `\$10,33`), đặt `3` lịch `15:18 / 16:38 & 17:38 / 18:57` (`task-4690..4692`).
+- **`F-ML`:** dựng xong cổng `A2/B` (`4/4 RM-15`, `HOLD_SWITCH_TO_B_PAUSE_ONLY_0301` tới khi đủ checkpoint sát giờ + người quyết phục hồi trước `05:00`, hạn `31/12 20:00`, `auto_restore_allowed=False`).
+- **`S-KEY`:** ghi nhận trung thực **`v2.2` đã dừng ở `3/15` — KHÔNG lấy `"0 lỗi trên 0 lượt gọi"` làm bằng chứng đạt mốc `D+3`/`D+7`**.
+- **`F-TOTAL` / `S-DEV`:** `B-WAVE1 v1.2` giữ nguyên `4` cron (`task-4496..4499`, `0` lịch trùng), chờ biên nhận khóa thật đầu tiên **`15:44 VN`** hôm nay; `task-4610` (`19:05`) & `task-4136` (`22:48` `S-DASH`) giữ nguyên.
+- **Giữ rõ không rơi:** **backend `hit_level='G8'` MB** (`87` dòng lịch sử / `11` dòng `30d`), **`F-493 CORE` chờ Linux lab**, **`S-HT` chưa diễn tập khôi phục**, `S-DASH` tách `2` mốc (mở link ≠ đối soát dữ liệu `D0`), `F-539b/c`, `F-545`, `FU-546/547`, `F-496`, `F-GON`, và đủ **`6` ngoại lệ** (`QD-056`, `QD-104`, `H0018/H0020/H0021`, `modelVersion`, `12` báo cáo công khai cũ, `FU-550`).
