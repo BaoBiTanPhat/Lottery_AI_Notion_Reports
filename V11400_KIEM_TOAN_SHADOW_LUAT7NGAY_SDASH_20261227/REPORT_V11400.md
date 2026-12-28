@@ -237,4 +237,139 @@ Các chỉ thị quản trị và kỹ thuật đã được Owner chốt trong 
 ### 12.3. Việc Owner cần quyết ngay (không cần quyết thêm cho đêm `28/12`)
 
 - **Không cần duyệt thêm tối `28/12`:** giữ lịch `F-BT` đêm `28/12 22:48–23:27 VN` và chu kỳ live Ngày `4–15/15`.
-- **Các việc chờ quyết riêng sau `28/12`:** đóng `QD-104` · quyền `12` báo cáo cũ / `FU-550` / push kho mã · chọn thời điểm kiểm `FU-545` & `FU-496` (`7` trang thật) · quyết định từng gói `F-PROMPT` / `F-ML` / `FU-546` / Linux lab `FU-493-CORE`.
+- **Các việc chờ quyết riêng sau `28/12`:** đóng `QD-104` *(đính chính mục `13.5`: giữ mở, chưa trình đóng)* · quyền `12` báo cáo cũ / `FU-550` / push kho mã · chọn thời điểm kiểm `FU-545` & `FU-496` (`7` trang thật) · quyết định từng gói `F-PROMPT` / `F-ML` / `FU-546` / Linux lab `FU-493-CORE`.
+
+## 13. Phụ lục 28/12 19:25 VN — Kết quả sau xổ riêng ngày 28/12 (3 bảng), đối soát lịch Shadow Ngày 3 & đính chính QD-104 / FU-545
+
+> **Đối soát nguồn gốc:** Đối chiếu chéo trực tiếp DB sản xuất (chỉ đọc) với `5` tệp bằng chứng từng miền ngày `28/12` (`final_bundles`, `lottery_results`, `play_tails`, `predictions`): **`0` sai lệch (khớp `100%`)**.
+> **Nguyên tắc:** Lượt `LATE_AFTER_DEADLINE` **KHÔNG tính là thua**. Hai link `S-DASH` hiện vẫn trả `404` (chưa cài); bảng dưới đây gửi trực tiếp kết quả ngày `28/12`, không chờ `S-DASH`.
+
+### 13.1. Bảng 1 — `FINAL` ngày `28/12/2026` (`MN / MT / MB` — kèm kết quả thực tế & nguồn)
+
+| Miền | Bundle ID · Phiên bản | Dự đoán `FINAL` (BT / Cặp ST) | Đài & Đuôi thật (ĐB / G8 · tổng đuôi) | BT thực tế | ST thực tế | Chốt lúc / Chấm lúc | Nguồn đối chiếu |
+|---|---|---|---|---|---|---|---|
+| **`MN`** | `id=1514` · `v2` (`ACTIVE`, `model_count=10`) | BT **`50`** / ST `50–18` | TP. HCM (ĐB `83`, G8 `59`) · Đồng Tháp (ĐB `70`, G8 `05`) · Cà Mau (ĐB `51`, G8 `16`) (`43` đuôi) | **`LOSE`** | **`LOSE`** | `05:15:44` / `16:38:41` | `final_bundles.id=1514`; `lottery_results.id=16272,16273,16274`; `results_164744 (a98ef1abddbc8195)` |
+| **`MT`** | `id=1516` · `v2` (`ACTIVE`, `model_count=10`) | BT **`93`** / ST `93–70` | Thừa Thiên Huế (ĐB `26`, G8 `18`) · Phú Yên (ĐB `97`, G8 `29`) (`31` đuôi) | **`LOSE`** | **`PARTIAL`** (trúng `70`) | `16:39:33` / `17:30:01` | `final_bundles.id=1516`; `lottery_results.id=16275,16276`; `results_174736 (7b9e685722e165f4)` |
+| **`MB`** | `id=1518` · `v2` (`ACTIVE`, `model_count=10`) | BT **`99`** / ST `99–26` | Hà Nội (ĐB `76`, G8 `79`) (`25` đuôi) | **`WIN`** (trúng `99`) | **`PARTIAL`** (trúng `99`) | `17:30:46` / `18:32:07` | `final_bundles.id=1518`; `lottery_results.id=16277`; `results_185011 (b02f3d0526519e7f)` |
+
+**Tóm tắt `33` phiếu thành phần `FINAL` ngày `28/12` (`3` AI + `7` ML + `combo-super` mỗi miền, `0` trễ):**
+
+| Miền | `3` phiếu AI (`pred.id` · số · trạng thái) | Điểm đáng chú ý nhóm ML / `combo-super` |
+|---|---|---|
+| **`MN`** | `claude-opus-4-6` (`39810`, **`59` — 1 số `CHOT_1_SO`, `WIN`**) · `gemini-2.5-flash` (`39811`, `79–40`, `PARTIAL` `79`) · `gpt-oss-120b` (`39812`, `79–67`, `PARTIAL` `79`) | `lstm` `22–69` **`WIN`**; `smart-ensemble` `22–50` / `combo-no-token` `50–22` `PARTIAL` (`22`); `smart-ml` / `meta-learning` / `random-forest` `50–18`, `xgboost` `50–77`, `combo-super` `57–44` đều `LOSE` |
+| **`MT`** | `claude-opus-4-6` (`39831`, **`59` — 1 số `CHOT_1_SO`, `LOSE`**) · `gemini-2.5-flash` (`39832`, `70–05`, **`WIN`**) · `gpt-oss-120b` (`39833`, `59–34`, `LOSE`) | `combo-super` `13–70` `PARTIAL` (`70`); cả `7/7` phiếu ML (`smart-ensemble`, `smart-ml`, `meta-learning`, `lstm`, `xgboost`, `random-forest`, `combo-no-token`) đều `LOSE` |
+| **`MB`** | `claude-opus-4-6` (`39852`, **`89` — 1 số `CHOT_1_SO`, `LOSE`**) · `gemini-2.5-flash` (`39853`, `83–26`, `LOSE`) · `gpt-oss-120b` (`39854`, `90–16`, `LOSE`) | `smart-ml` `99–02` & `meta-learning` `99–78` **`WIN`**; `combo-no-token` `99–97`, `xgboost` `99–07`, `random-forest` `58–79`, `combo-super` `58–79` `PARTIAL`; `smart-ensemble` `07–97`, `lstm` `97–26` `LOSE` |
+
+> **Cảnh báo `F-PROMPT` tái diễn `28/12`:** `claude-opus-4-6` trên `FINAL` tiếp tục trả **`1` số (`CHOT_1_SO`) ở cả `3/3` miền** ⇒ lũy kế `3` ngày `26–28/12`: **`7/27` (`25,9%`)** lượt AI trên `FINAL` trả `1` số (riêng `claude-opus-4-6`: **`6/9` = `66,7%`**), so với **`0/76` (`0%`)** lượt AI hợp lệ trên `SHADOW_V2`.
+
+### 13.2. Bảng 2 — `Shadow` ngày `28/12/2026` (`MN / MT / MB` — đủ `7` nhánh & `9` model AI + `Opus P1`)
+
+**Miền `MN` (`43` đuôi · `sealed 15:34:41` · `attest 15:50:11` · `scored 16:47:45` · `SCORED_OK` · `v1=098a2bbe3c6d3445`, `score=5a3f66ee3fe43cc8`):**
+
+| Nhánh | Cặp số | BT / ST | Số trúng (BT / ST) | Đối chiếu `FINAL` (BT / ST) |
+|---|---|---|---|---|
+| `SHADOW_BASE` | `56–03` | `LOSE` / `LOSE` | `—` / `—` | `CUNG_TRUOT` / `KHONG_DU_CHUNG_CU_DOI_CHUNG` |
+| `SH_COMBO_SUPER` | `56–03` | `LOSE` / `LOSE` | `—` / `—` | `CUNG_TRUOT` / `KHONG_DU_CHUNG_CU_DOI_CHUNG` |
+| `TOTAL_SHADOW_WITH_CS` | `56–03` | `LOSE` / `LOSE` | `—` / `—` | `CUNG_TRUOT` / `KHONG_DU_CHUNG_CU_DOI_CHUNG` |
+| `SH_ML_ONLY` | `02–03` | `LOSE` / `LOSE` | `—` / `—` | `CUNG_TRUOT` / `KHONG_DU_CHUNG_CU_DOI_CHUNG` |
+| `SH_AI_P0_ANCHOR` | `56–03` | `LOSE` / `LOSE` | `—` / `—` | `CUNG_TRUOT` / `KHONG_DU_CHUNG_CU_DOI_CHUNG` |
+| `SH_AI_P1_ANCHOR` | `56–03` | `LOSE` / `LOSE` | `—` / `—` | `CUNG_TRUOT` / `KHONG_DU_CHUNG_CU_DOI_CHUNG` |
+| `SH_T_DIVERSE_SECOND` | `56–02` | `LOSE` / `LOSE` | `—` / `—` | `CUNG_TRUOT` / `KHONG_DU_CHUNG_CU_DOI_CHUNG` |
+
+| Model AI / Slot (`MN`) | Nhóm | Trạng thái | Cặp số | BT / ST | Trúng (ST) | Latency (ms) |
+|---|---|---|---|---|---|---|
+| `claude-opus-4.6` | `priority_day1` | `OK_LIVE_AI` | `56–03` | `LOSE` / `LOSE` | `—` | `7344` |
+| `gemini-3.5-flash` | `priority_day1` | `OK_LIVE_AI` | `56–03` | `LOSE` / `LOSE` | `—` | `5350` |
+| `gpt-5-mini` | `priority_day1` | `OK_LIVE_AI` | `56–03` | `LOSE` / `LOSE` | `—` | `6958` |
+| `kimi-k2.5` | `priority_day1` | `OK_LIVE_AI` | `56–28` | `LOSE` / `LOSE` | `—` | `3826` |
+| `gpt-oss-120b` | `benchmark_5` | `OK_LIVE_AI` | `56–52` | `LOSE` / **`WIN`** | `52` | `4793` |
+| `deepseek-v4-pro` | `benchmark_5` | `LATE_AFTER_DEADLINE` | — | không tính thua | `—` | — |
+| `claude-sonnet-5` | `benchmark_5` | `OK_LIVE_AI` | `03–56` | `LOSE` / `LOSE` | `—` | `3505` |
+| `deepseek-v4.1-flash` | `benchmark_5` | `LATE_AFTER_DEADLINE` | — | không tính thua | `—` | — |
+| `gemini-3-flash-preview` | `benchmark_5` | `OK_LIVE_AI` | `03–56` | `LOSE` / `LOSE` | `—` | `4919` |
+| `claude-opus-4.6__P1` | `P1_ANCHOR` | `OK_LIVE_AI` | `56–03` | `LOSE` / `LOSE` | `—` | `6510` |
+
+**Miền `MT` (`31` đuôi · `sealed 16:47:44` · `attest 17:03:08` · `scored 17:47:37` · `SCORED_OK` · `v1=12548adbd334f4dd`, `score=a379482c128a5757`):**
+
+| Nhánh | Cặp số | BT / ST | Số trúng (BT / ST) | Đối chiếu `FINAL` (BT / ST) |
+|---|---|---|---|---|
+| `SHADOW_BASE` | `52–03` | `LOSE` / **`WIN`** | `—` / `03` | `CUNG_TRUOT` / `CUNG_TRUNG` |
+| `SH_COMBO_SUPER` | `52–03` | `LOSE` / **`WIN`** | `—` / `03` | `CUNG_TRUOT` / `CUNG_TRUNG` |
+| `TOTAL_SHADOW_WITH_CS` | `52–03` | `LOSE` / **`WIN`** | `—` / `03` | `CUNG_TRUOT` / `CUNG_TRUNG` |
+| `SH_ML_ONLY` | `03–95` | **`WIN`** / **`WIN`** | `03` / `03,95` | **`SHADOW_CUU_KY`** / `CUNG_TRUNG` |
+| `SH_AI_P0_ANCHOR` | `52–03` | `LOSE` / **`WIN`** | `—` / `03` | `CUNG_TRUOT` / `CUNG_TRUNG` |
+| `SH_AI_P1_ANCHOR` | `52–03` | `LOSE` / **`WIN`** | `—` / `03` | `CUNG_TRUOT` / `CUNG_TRUNG` |
+| `SH_T_DIVERSE_SECOND` | `52–95` | `LOSE` / **`WIN`** | `—` / `95` | `CUNG_TRUOT` / `CUNG_TRUNG` |
+
+| Model AI / Slot (`MT`) | Nhóm | Trạng thái | Cặp số | BT / ST | Trúng (ST) | Latency (ms) |
+|---|---|---|---|---|---|---|
+| `claude-opus-4.6` | `priority_day1` | `OK_LIVE_AI` | `52–03` | `LOSE` / **`WIN`** | `03` | `7345` |
+| `gemini-3.5-flash` | `priority_day1` | `OK_LIVE_AI` | `52–03` | `LOSE` / **`WIN`** | `03` | `4736` |
+| `gpt-5-mini` | `priority_day1` | `OK_LIVE_AI` | `52–03` | `LOSE` / **`WIN`** | `03` | `9153` |
+| `kimi-k2.5` | `priority_day1` | `OK_LIVE_AI` | `52–03` | `LOSE` / **`WIN`** | `03` | `13193` |
+| `gpt-oss-120b` | `benchmark_5` | `OK_LIVE_AI` | `26–56` | **`WIN`** / **`WIN`** | `26,56` | `7038` |
+| `deepseek-v4-pro` | `benchmark_5` | `LATE_AFTER_DEADLINE` | — | không tính thua | `—` | — |
+| `claude-sonnet-5` | `benchmark_5` | `OK_LIVE_AI` | `52–03` | `LOSE` / **`WIN`** | `03` | `5466` |
+| `deepseek-v4.1-flash` | `benchmark_5` | `OK_LIVE_AI` | `52–03` | `LOSE` / **`WIN`** | `03` | `4563` |
+| `gemini-3-flash-preview` | `benchmark_5` | `OK_LIVE_AI` | `52–93` | `LOSE` / `LOSE` | `—` | `3220` |
+| `claude-opus-4.6__P1` | `P1_ANCHOR` | `OK_LIVE_AI` | `52–03` | `LOSE` / **`WIN`** | `03` | `15579` |
+
+**Miền `MB` (`25` đuôi · `sealed 17:47:35` · `attest 18:03:07` · `scored 18:50:12` · `SCORED_OK` · `v1=9ff89aa775abd2b8`, `score=d851bd16b7cb8794`):**
+
+| Nhánh | Cặp số | BT / ST | Số trúng (BT / ST) | Đối chiếu `FINAL` (BT / ST) |
+|---|---|---|---|---|
+| `SHADOW_BASE` | `81–52` | `LOSE` / `LOSE` | `—` / `—` | **`SHADOW_MAT_KY`** / **`SHADOW_MAT_KY`** |
+| `SH_COMBO_SUPER` | `81–52` | `LOSE` / `LOSE` | `—` / `—` | `SHADOW_MAT_KY` / `SHADOW_MAT_KY` |
+| `TOTAL_SHADOW_WITH_CS` | `81–52` | `LOSE` / `LOSE` | `—` / `—` | `SHADOW_MAT_KY` / `SHADOW_MAT_KY` |
+| `SH_ML_ONLY` | `81–97` | `LOSE` / `LOSE` | `—` / `—` | `SHADOW_MAT_KY` / `SHADOW_MAT_KY` |
+| `SH_AI_P0_ANCHOR` | `81–52` | `LOSE` / `LOSE` | `—` / `—` | `SHADOW_MAT_KY` / `SHADOW_MAT_KY` |
+| `SH_AI_P1_ANCHOR` | `81–52` | `LOSE` / `LOSE` | `—` / `—` | `SHADOW_MAT_KY` / `SHADOW_MAT_KY` |
+| `SH_T_DIVERSE_SECOND` | `81–97` | `LOSE` / `LOSE` | `—` / `—` | `SHADOW_MAT_KY` / `SHADOW_MAT_KY` |
+
+| Model AI / Slot (`MB`) | Nhóm | Trạng thái | Cặp số | BT / ST | Trúng (ST) | Latency (ms) |
+|---|---|---|---|---|---|---|
+| `claude-opus-4.6` | `priority_day1` | `OK_LIVE_AI` | `81–52` | `LOSE` / `LOSE` | `—` | `6355` |
+| `gemini-3.5-flash` | `priority_day1` | `OK_LIVE_AI` | `81–52` | `LOSE` / `LOSE` | `—` | `5794` |
+| `gpt-5-mini` | `priority_day1` | `OK_LIVE_AI` | `81–52` | `LOSE` / `LOSE` | `—` | `7619` |
+| `kimi-k2.5` | `priority_day1` | `OK_LIVE_AI` | `81–52` | `LOSE` / `LOSE` | `—` | `3318` |
+| `gpt-oss-120b` | `benchmark_5` | `OK_LIVE_AI` | `81–52` | `LOSE` / `LOSE` | `—` | `2930` |
+| `deepseek-v4-pro` | `benchmark_5` | `LATE_AFTER_DEADLINE` | — | không tính thua | `—` | — |
+| `claude-sonnet-5` | `benchmark_5` | `OK_LIVE_AI` | `81–52` | `LOSE` / `LOSE` | `—` | `3234` |
+| `deepseek-v4.1-flash` | `benchmark_5` | `OK_LIVE_AI` | `81–52` | `LOSE` / `LOSE` | `—` | `17572` |
+| `gemini-3-flash-preview` | `benchmark_5` | `OK_LIVE_AI` | `81–52` | `LOSE` / `LOSE` | `—` | `2850` |
+| `claude-opus-4.6__P1` | `P1_ANCHOR` | `OK_LIVE_AI` | `81–52` | `LOSE` / `LOSE` | `—` | `7454` |
+
+### 13.3. Bảng 3 — So sánh `Shadow ↔ FINAL` CHỈ RIÊNG ngày `28/12/2026` (`SHADOW_BASE`) & Lũy kế `3` ngày
+
+| Miền (`28/12`) | `FINAL` (cặp · BT / ST) | `SHADOW_BASE` (cặp · BT / ST) | BT hợp lệ? | Kết luận BT | ST hợp lệ? (Lý do) | Kết luận ST |
+|---|---|---|---|---|---|---|
+| **`MN`** | `50–18` · `LOSE` / `LOSE` | `56–03` · `LOSE` / `LOSE` | Hợp lệ | `CUNG_TRUOT` | **Loại** (`LOCK_ONLY_COVERS_BT_NOT_ST`) | `KHONG_DU_CHUNG_CU_DOI_CHUNG` |
+| **`MT`** | `93–70` · `LOSE` / `WIN` | `52–03` · `LOSE` / `WIN` | Hợp lệ | `CUNG_TRUOT` | Hợp lệ | `CUNG_TRUNG` |
+| **`MB`** | `99–26` · `WIN` / `WIN` | `81–52` · `LOSE` / `LOSE` | Hợp lệ | **`SHADOW_MAT_KY`** | Hợp lệ | **`SHADOW_MAT_KY`** |
+
+*(Quy ước chấm Song thủ ghép cặp: trúng `≥ 1/2` số là `WIN`, nên `PARTIAL` của `FINAL` ở MT trúng `70` và MB trúng `99` đều tính `ST WIN`.)*
+
+- **Riêng ngày `28/12` (`SHADOW_BASE`):** **BT (`n=3/3`) `0/3` vs `FINAL 1/3`** (`+0 / -1 / 0 / 2`) · **ST (`n=2/3`) `1/2` vs `FINAL 2/2`** (`+0 / -1 / 1 / 0`, loại `MN`). *(Nhánh phụ `SH_ML_ONLY` MT `03–95` đạt `BT WIN` / `SHADOW_CUU_KY`; AI đơn `gpt-oss-120b` đạt `ST WIN` MN & `BT+ST WIN` MT.)*
+
+**Lũy kế `3` ngày (`26–28/12/2026`, `9/45` ô) & Lý do loại từng ô (`1` BT / `3` ST — `CHUA_DU_BANG_CHUNG, RM-04`):**
+
+| Hạng mục | Mẫu hợp lệ | `SHADOW_BASE` | `FINAL` | Cứu / Mất / Cùng trúng / Cùng trượt | Ô bị loại & mã lý do gốc |
+|---|---|---|---|---|---|
+| **Bạch thủ (BT)** | `8/9` | `2/8 (25,0%)` | `1/8 (12,5%)` | `2 / 1 / 0 / 5` | `2026-12-26:MN` (`THAM_DO_TRUOC_XO` · **`LOCK_ROW_MISSING`**, `score=075df40ecfef039a`) |
+| **Song thủ (ST)** | `6/9` | `4/6 (66,7%)` | `5/6 (83,3%)` | `0 / 1 / 4 / 1` | `2026-12-26:MN` (**`LOCK_ROW_MISSING`**) · `2026-12-27:MN` (**`LOCK_ONLY_COVERS_BT_NOT_ST`**, `score=d93dfb77b0f2a044`) · `2026-12-28:MN` (**`LOCK_ONLY_COVERS_BT_NOT_ST`**, `score=5a3f66ee3fe43cc8`) |
+
+### 13.4. Đối soát lịch `Shadow` trước Ngày `4/15` (`ID giữ / ID hủy / 7 mốc / lần chạy kế`) & Nhật ký kích hoạt Ngày `3`
+
+| Nhóm mốc | Lịch (giờ VN) | ID **GIỮ** (đang chạy) | ID **ĐÃ HỦY** (bản trùng) | Lần chạy kế tiếp | Nhật ký Ngày `3` (`28/12`) |
+|---|---|---|---|---|---|
+| MN (`2` mốc) | `15:34` & **`15:50`** | **`task-2012`** *(ẩn sau nén ngữ cảnh, nổ thật `2/2` mốc)* | ~~`task-3274`~~ *(hủy `15:34:42`)* | **`29/12 15:34 VN`** | `15:34` **kép** → chạy relay **`1` lần**, hủy `task-3274`; `15:50` **đơn** → chạy relay `1` lần |
+| MT (`1` mốc) | `16:47` | **`task-2013`** *(ẩn sau nén ngữ cảnh, nổ thật `1/1` mốc)* | ~~`task-3275`~~ *(hủy `16:47:00`)* | **`29/12 16:47 VN`** | `16:47` **kép** → chạy relay **`1` lần**, hủy `task-3275` |
+| MT/MB (`2` mốc) | `17:03` & `17:47` | **`task-2014`** *(ẩn sau nén ngữ cảnh, nổ thật `2/2` mốc)* | ~~`task-3276`~~ *(hủy `17:03:00`)* | **`29/12 17:03 VN`** | `17:03` **kép** → chạy relay **`1` lần**, hủy `task-3276`; `17:47` **đơn** → chạy relay `1` lần |
+| MB (`2` mốc) | `18:03` & `18:50` | **`task-2015`** *(ẩn sau nén ngữ cảnh, nổ thật `2/2` mốc)* | ~~`task-3277`~~ *(hủy `18:03:00`)* | **`29/12 18:03 VN`** | `18:03` **kép** → chạy relay **`1` lần**, hủy `task-3277`; `18:50` **đơn** → chạy relay `1` lần |
+
+*(Cả `4` mốc kép `15:34 / 16:47 / 17:03 / 18:03` đều chỉ gọi relay **`1` lần**, `0` chạy đè, `overlap_detected=false`, `0` tệp trùng lặp. Không tạo/hủy thêm lịch nào theo suy đoán. Lịch đêm riêng `28/12 22:48–23:27 VN` cho `F-BT` giữ nguyên và sẽ mở đầu báo cáo bằng đúng `3` dòng: `D0 F-539a`, kết quả `F-BT`, và chốt đêm `29/12` hay chuyển `30/12` cho hai link `S-DASH`.)*
+
+### 13.5. Đính chính hai câu chữ (`QD-104` và `FU-545`)
+
+- **`QD-104` (GIỮ MỞ, CHƯA trình đóng):** Trên máy chủ nghiên cứu cô lập lúc **`25/12/2026 14:13 VN`**, chỉ dừng/vô hiệu **`hermes-gateway.service`**, **`caddy.service`** và gỡ **`24` dòng cron Hermes** (đã sao lưu trước, `0` xóa dữ liệu cũ), trong khi `SHADOW_V2 v2.2` chạy tách biệt trên cùng máy đó. Mặt khác `QD-104` trong sổ quyết định vẫn bao phủ cả phạm vi `(b)–(f)` (`FU-539`, `FU-493`, `prompt`, `FU-496`, kỷ luật báo cáo) còn mở ⇒ **giữ `QD-104` ở `ACTIVE`, chưa trình đóng**.
+- **`FU-545`:** ghi chính xác là **`"không quan sát thấy POST /api/login trong cửa sổ kiểm; chưa nghiệm thu đăng nhập lại"`** (không diễn giải thành đã thử đăng nhập và thất bại). `FU-496` vẫn chờ kiểm đủ `7` trang thật.
