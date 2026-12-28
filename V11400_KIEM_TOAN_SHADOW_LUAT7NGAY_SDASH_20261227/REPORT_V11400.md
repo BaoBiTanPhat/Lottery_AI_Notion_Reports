@@ -771,3 +771,39 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
 | **4. `4` model ML thật (`28/12`)** | **`MT 4/4` khớp · `MB` chiều `4/4` khớp · `MN 4/4` lệch có chủ đích** | `MN` lệch vì diễn tập chạy SAU khi cài `F-BT` (`28/12 22:50`), nên cửa sổ lịch sử `MN` Thứ Ba đã lọc `Bến Tre` (chứng minh `F-BT` tác động đúng `MN`, `0` ảnh hưởng phụ `MT/MB`) |
 | **5. Lọc `11 → 10` `output-eligible`** | **Khớp `9/9` ô** | `combo-no-token` bị loại đủ `9/9`; ở `3` ô (`26/12:MT`, `27/12:MN`, `27/12:MT`), `gpt-oss-120b` trả `SKIP` nên còn `9` model góp điểm vào bảng phân rã |
 | **6. Tổng hợp `v1_aggregated_top1`** | **Khớp `9/9` BT & `9/9` lô-2** | Mẫu ghép cặp hợp lệ với Shadow vẫn giữ tách riêng (`8/9` BT, `6/9` ST) do thiếu lock `MN` và chênh cutoff |
+
+---
+
+## 22. Phụ lục 29/12 00:23 VN — Thực nghiệm song song `6` tuyến (`444` ô `DEV 276` · `UNTOUCHED_HOLDOUT 168`), cô lập nhân quả `MN F-BT` (`4/4`) + `MB 30d`, sổ truy nguồn `9` ô, cấu hình `Ứng viên B` & xanh `I2/I4` (`RC=0`)
+
+### 22.1. Chốt cổng `I2/I4` & cô lập nhân quả `MN F-BT` + `MB 30d`
+
+- **Bảng đo `I2` & cổng `I4`:** đã chạy `_v11027_kiem_cheo_6_mat.py` (**`RC_I2=0`**, **`DAT`** lúc `2026-12-29 00:02:59`) → `_v10921_report_gate.py V11400` trả **`RC_GATE_V11400=0`** (`1/1` đạt; toàn kho giữ trung thực `12/474` bản cũ thiếu báo cáo, `39` miễn trừ).
+- **Cô lập nhân quả `MN 2026-12-28` (`F-BT OFF` vs `ON`, cùng snapshot & artifact `27/12`):** **`CHINH_XAC_100_PHAN_TRAM_DO_FBT`** — `F-BT OFF` khớp live sáng `28/12` **`4/4`** (`meta`, `xgb`, `rf`, `lstm`), `F-BT ON` đổi đúng **`4/4`**, `0` ảnh hưởng phụ `MT/MB`.
+- **`MB 30d` (`2026-11-29..2026-12-28`, nhãn `RETROSPECTIVE_FIXED_ARTIFACT_20261227` — *mô tả trên artifact cố định, không phải bằng chứng tiến cứu*):** `meta` `cross` `BT 6→9 (+4/-1), ST 15→17 (+5/-3)` · `xgb` `cross` `BT 7→11 (+5/-1), ST 14→17 (+7/-4)` · `rf` `cross` `BT 8→6 (+1/-3), ST 10→13 (+3/-0)` · `lstm` `CROSS_BOOST +0.05` `BT 6→7 (+4/-3), ST 10→14 (+7/-3)`.
+
+### 22.2. Bảng thực nghiệm trước–sau `444` ô (`DEV 276`: `08–10/2026` · `UNTOUCHED_HOLDOUT 168`: `11–12/2026` + `26–28/12`, `0` rò tương lai, loại `Bến Tre` T3)
+
+*(Mốc ngẫu nhiên: `DEV` `BT 92,65 / ST 152,61` · `HO` `BT 56,28 / ST 92,80`. Lưu ý `A_FINAL` rơi dưới ngẫu nhiên trên `HO`!)*
+
+| Nhánh | Thay đúng gì / Nguồn | `DEV (276)` `BT / ST` (`Δ`) | `HO (168)` `BT / ST` (`Δ`, `0/1/2`) | `z` ghép (`HO`) | Phân bổ `HO` (`MN · MT · MB`) | Quyết định |
+|---|---|---:|---:|---:|---|---|
+| **`A_FINAL`** | Mốc gốc `FINAL` | `100 / 162` | `54 / 91` (`77/74/17`) | — | `20/37 · 22/33 · 12/21` | **Mốc đối chứng** |
+| **`D6_V2_SOFT_FAM_CAP`** | Trần mềm `ML_TREE_META <= 40%` *(khóa từ `DEV`)* | **`108(+8) / 168(+6)`** | **`59(+5) / 94(+3)`** (`74/75/19`) | `+1,04 / +0,60` | `+5/+2 · -2/-1 · +2/+2` | **GIỮ ĐO TIẾN (`B1`)** |
+| **`SIMPLE_EQ_ELIG`** | Trọng số đều `1.0/0.75` trên `10` phiếu | `103(+3) / 157(-5)` | **`63(+9) / 99(+8)`** (`69/79/20`) | **`+2,18 / +1,63`** | `+2/+2 · +4/+4 · +3/+2` | **GIỮ ĐO TIẾN (`B2`)** |
+| **`SIMPLE_CNT_S1`** | `combo-no-token` (`0` AI, sẵn có) | **`104(+4) / 170(+8)`** | **`63(+9) / 98(+7)`** (`70/77/21`) | `+1,52 / +1,09` | `+4/+3 · +4/+3 · +1/+1` | **GIỮ ĐO TIẾN (`B3`)** |
+| **`D3_DROP_BOTH_SMART`** | Bỏ `smart-ml` + `smart-ensemble` | `98(-2) / 167(+5)` | `55(+1) / 92(+1)` (`76/71/21`) | `+0,18 / +0,22` | `+3/+1 · -3/0 · +1/0` | Theo dõi phụ |
+| **`D2_DROP_SMART_ENSEMBLE`** | Bỏ riêng `smart-ensemble` | `100(0) / 166(+4)` | `52(-2) / 87(-4)` (`81/71/16`) | âm cả hai | — | **LOẠI** |
+| **`H3_E3_BAYES60D_WEIGHT`** | **Hermes** (`E3` Bayes 60d ASOF) | `105(+5) / 161(-1)` | `50(-4) / 97(+6)` (`71/81/16`) | `-1,41 / +1,73` | `0/+1 · 0/+4 · -4/+1` | **LOẠI** *(làm tụt `HO BT` trong `LOO`)* |
+| **`H1 / H4`** | **Hermes** (đa số AI / Luật H) | `99(-1)/166` · `94(-6)/155` | `53(-1)/91` · `52(-2)/96` | yếu/âm `BT` | — | **Giữ `A`** |
+| **`P1 / P2 / P3`** | **Phúc** (`P120` / chống lặp / cấm biến thể) | `97(-3)/161` · `99(-1)/162` · `100/159(-3)` | `53(-1)/91` · `54/91` · `54/92(+1)` | ≈ `0` / âm | — | **Giữ `A`** |
+| **`ML_RIDGE_8FEAT_ASOF`** | Ridge 8 đặc trưng ASOF | **`85(-15) / 162(0)`** | `59(+5) / 98(+7)` (`70/77/21`) | `+0,59 / +0,84` | dao động mạnh | **Không thay `4` ML `A`** |
+| **`SIMPLE_F14_HERMES`** | Tần suất `14` ngày (`F14`) | **`89(-11) / 141(-21)`** | `61(+7) / 101(+10)` (`67/69/32`) | `+0,81 / +1,13` | dao động mạnh | **Chỉ làm mốc phụ** |
+| **`F_CANDIDATE_B_HP_D`** | Ghép `H3 + P2 + D6` | `111(+11) / 166(+4)` | `54(0) / 94(+3)` (`74/76/18`) | — | bỏ `H3` ⇒ `59/94` | **Bỏ `H3`, giữ riêng `D6`** |
+
+### 22.3. Cấu hình `Ứng viên B` & trạng thái `Tuyến E`
+
+- **Bê nguyên từ `FINAL A` sang `B`:** `PB-22.0`, `3` AI + `4` ML, các cờ an toàn (`MINED_RULES_MODE='off'`, `MB BT Gate=0/0`, `PP-1=1.0`, `PP-5=False`), `F-539a`, `F-BT`.
+- **Lớp kỹ thuật thêm vào `B` (không đổi số):** ghi bất biến `O_CREAT|O_EXCL`, biên nhận trước cutoff, replay offline, sổ truy nguồn `7` chặng (đã xuất đủ `9` ô `26–28/12`; ghi trung thực thiếu payload HTTP AI lịch sử).
+- **Lớp chọn số đo song song (`0` chi phí AI mới):** **`B1` (`D6 40%`)**, **`B2` (`SIMPLE_EQ_ELIG`)**, **`B3` (`SIMPLE_CNT_S1`)** — đều gắn nhãn `UNG_VIEN_GIU_DO_TIEN_CUU` (chưa nâng `FINAL` live).
+- **Tuyến E (`Pilot C-PROMPT v2.1`):** đã duyệt chi phí & qua tiền kiểm `8/8` (`\$0`). Biến môi trường khóa riêng hiện **chưa được nạp** trên máy chạy sandbox ⇒ chờ nạp khóa riêng ngoài chat để bắn cặp đầu tiên (`01–02/01/2027`). Không xin duyệt lại ngân sách.
