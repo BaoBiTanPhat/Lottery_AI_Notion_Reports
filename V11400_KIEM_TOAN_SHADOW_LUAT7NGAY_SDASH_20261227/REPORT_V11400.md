@@ -442,3 +442,80 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
   - **`deepseek-v4-pro`:** trễ **`8/9`** (cửa sổ `22,35s–33,66s`); về kịp duy nhất **`26/12 MB`** (`10.472 ms`, `Alibaba`, `1.106` reasoning tokens).
   - **`deepseek-v4.1-flash`:** trễ **`1/9`** ở **`28/12 MN`** đúng lúc cửa sổ chờ co xuống ngắn nhất **`22,35s`** (trong khi `27/12 MB` mất `22.675 ms` vẫn kịp nhờ cửa sổ `30,22s`).
 - **Quyết định Đợt 1:** giữ nguyên `7` tệp lõi suốt `15` ngày; đề xuất đo độ trễ nền tách khỏi hạn chặn cutoff cho Đợt 2 (`SHADOW_V2.3`).
+
+## 15. Phụ lục 28/12 21:45 VN — Kiểm toán giá trị thành phần (MT/MB 28/12 & ablation 9 ô), rút lại `0/76`, sổ Retrain, truy vết `hit_level='G8'` MB & đề cương đối chứng khóa trước
+
+> **Phạm vi:** Kiểm toán **chỉ đọc** trên `9/45` ô (`26–28/12/2026`, Ngày `1–3/15`) — **`CHỈ MÔ TẢ / CHUA_DU_BANG_CHUNG (RM-04)`**. Giữ nguyên `7` tệp lõi `SHADOW_V2 v2.2`, chưa đổi prompt, lịch retrain hay cơ chế tổng hợp giữa Đợt 1.
+
+### 15.1. Bảng ứng viên & trọng số trước/sau tổng hợp (`MT` và `MB` ngày `28/12/2026`)
+
+- **Công thức thật (`shadow_v2_generator.py:585–745, 1015`):**
+  - `SHADOW_BASE` (`TOTAL_SHADOW_NO_CS`): `6` vé đều trọng số `1.0` (`ridge` + `recency_base` + **`4` AI cốt lõi `priority_day1`**; `#1=1.00, #2=0.75`). **Nhóm `benchmark_5` (gồm `gpt-oss-120b`) có trọng số `0` trong tổng hợp.**
+  - `SH_COMBO_SUPER`: cân bằng họ `50/50` (`1.0` AI cốt lõi + `0.65` `ridge` + `0.35` `recency_base`). `TOTAL_SHADOW_WITH_CS`: `SHADOW_BASE + 0.5 × SH_COMBO_SUPER`.
+
+**`MT 28/12` (`31` đuôi phân biệt — `SHADOW_BASE=['52','03']`, `SH_ML_ONLY=['03','95']`, `SH_COMBO_SUPER=['52','03']`):**
+
+| Hạng | Ứng viên | Trúng? | Điểm `SHADOW_BASE` | Chi tiết cộng phiếu | Điểm `SH_COMBO_SUPER` (`50/50`) | Điểm `SH_ML_ONLY` |
+|---|---|---|---|---|---|---|
+| `1` | **`52`** | không | **`4.75`** | `recency:#2(0.75)` + `4/4` AI core `#1(4.00)` | `1.2625` | `0.75` |
+| `2` | **`03`** | **CÓ** | **`4.00`** | `recency:#1(1.00)` + `4/4` AI core `#2(3.00)` | `1.1000` | `1.00` |
+| `3` | **`95`** | **CÓ** | **`1.00`** | `ridge:#1(1.00)` | `0.6500` | `1.00` |
+| `4` | **`90`** | không | **`0.75`** | `ridge:#2(0.75)` | `0.4875` | `0.75` |
+
+*`4/4` AI cốt lõi chọn giống hệt `['52','03']` đè `ridge ['95','90']` tỷ lệ **`4.75 : 1`**; `gpt-oss-120b` (`['26','56']`, trúng `2/2`) nằm ở `benchmark_5` nên trọng số `0`.*
+
+**`MB 28/12` (`25` đuôi phân biệt — `SHADOW_BASE=['81','52']`, `SH_ML_ONLY=['81','97']`, `SH_COMBO_SUPER=['81','52']`):**
+
+| Hạng | Ứng viên | Trúng? | Điểm `SHADOW_BASE` | Chi tiết cộng phiếu | Điểm `SH_COMBO_SUPER` (`50/50`) | Điểm `SH_ML_ONLY` |
+|---|---|---|---|---|---|---|
+| `1` | **`81`** | không | **`5.00`** | `recency:#1(1.00)` + `4/4` AI core `#1(4.00)` | `1.3500` | `1.00` |
+| `2` | **`52`** | không | **`3.00`** | `4/4` AI core `#2(3.00)` | `0.7500` | `0.00` |
+| `3` | **`97`** | không | **`1.00`** | `ridge:#1(1.00)` | `0.6500` | `1.00` |
+| `4` | **`04`** | không | **`0.75`** | `ridge:#2(0.75)` | `0.4875` | `0.75` |
+| `5` | **`08`** | không | **`0.75`** | `recency:#2(0.75)` | `0.2625` | `0.75` |
+
+*Cả `SHADOW_BASE` lẫn `SH_ML_ONLY` lẫn `ridge` đều trượt `0/2` ở MB `28/12` — không thể nói chọn Ridge thì đã cứu được MB.*
+
+### 15.2. Mức trùng lặp đồng thuận & Bảng tách thành phần (`ablation`) `9` ô vs ngẫu nhiên lý thuyết (`CHỈ MÔ TẢ`)
+
+- **Trùng lặp (`9` ô `26–28/12`):** `4/4` AI core chọn cùng BT: **`8/9`** · AI `P0` đúng hạn chọn BT trùng `recency_base`: **`49/72` (`68,1%`)** · `SH_COMBO_SUPER == SHADOW_BASE`: **`4/9`** · `TOTAL_SHADOW_WITH_CS == SHADOW_BASE`: **`9/9`** · `Opus P0 == P1`: BT **`9/9`**, cặp **`7/9`**.
+
+| Cấu hình (`26–28/12`, `CHUA_DU_BANG_CHUNG — RM-04`) | Đúng hạn / Dự kiến | **BT** | **`0/2`** | **`1/2`** | **`2/2`** | **ST `≥ 1/2`** |
+|---|---|---|---|---|---|---|
+| **Ngẫu nhiên lý thuyết (không hoàn lại, `RM-18`)** | *(kỳ vọng)* | **`3.29/9`** | `3.69` | `4.04` | `1.27` | **`5.31/9`** |
+| `recency_base` (quy tắc đơn giản gần đây) | `9/9` | `4/9` | `3` | `6` | `0` | `6/9` |
+| `ridge_only` | `9/9` | `3/9` | `4` | `5` | `0` | `5/9` |
+| `SH_ML_ONLY` (`ridge + recency_base`) | `9/9` | `5/9` | `4` | `3` | `2` | `5/9` |
+| `AI_only_4core` (bỏ ML) | `9/9` | `2/9` | `3` | `6` | `0` | `6/9` |
+| `SH_AI_P0_ANCHOR` / `SH_AI_P1_ANCHOR` | `9/9` | `2/9` / `2/9` | `2` / `2` | `7` / `6` | `0` / `1` | `7/9` / `7/9` |
+| `SH_COMBO_SUPER_50_50` | `9/9` | `2/9` | `4` | `5` | `0` | `5/9` |
+| **`SHADOW_BASE` (hiện tại)** | `9/9` | **`2/9`** | `3` | `6` | `0` | **`6/9`** |
+| `TOTAL_SHADOW_WITH_CS` | `9/9` | `2/9` | `3` | `6` | `0` | `6/9` |
+| `SH_T_DIVERSE_SECOND` | `9/9` | `2/9` | `4` | `5` | `0` | `5/9` |
+| `FINAL_paired_only` (ô đủ lock) | BT `8/9`, ST `6/9` | `1/8` | `1` | `5` | `0` | `5/6` |
+
+*Mẫu `n=9` ô — chênh lệch `1–2` lượt nằm trong biến động ngẫu nhiên; **KHÔNG chọn cấu hình thắng từ bảng này**.*
+
+### 15.3. Rút lại mẫu số AI Shadow `0/76` (`PRJ-RETRACTION-001` đủ `4` phần)
+
+1. **Chỗ gốc:** mục `## 13.1` & `## 14.4` báo cáo này (`28/12/2026`).
+2. **Nguyên văn câu sai:** `"0/76 (0%) lượt AI hợp lệ trên SHADOW_V2"`.
+3. **Điều đúng (tái lập `9/9` tệp `v1.json`):** Tổng **`90` lượt dự kiến** (`81` `P0` + `9` `Opus P1`) → **`81` lượt `OK_LIVE_AI` đúng hạn** (`72` `P0` + `9` `P1`), **`9` lượt `LATE_AFTER_DEADLINE`** (`8` `deepseek-v4-pro` + `1` `deepseek-v4.1-flash`), **`0` lượt trả 1 số** ⇒ đúng là **`0/72` (`0%`) trên `P0` (`81` dự kiến)** hoặc **`0/81` (`0%`) trên `P0+P1` (`90` dự kiến)**. Con số `76` sai do trộn mẫu `P0` Ngày `1–2` (`49`) với `P0+P1` Ngày `3` (`27`).
+4. **Quyết định dựa trên số sai:** **KHÔNG có quyết định Owner nào dựa trên `0/76`.**
+
+### 15.4. Sổ Retrain có mốc dữ liệu & Kiểm toán luồng `hit_level='G8'` ở MB
+
+- **Sổ Retrain `FINAL` (`4` Chủ Nhật gần nhất: `06/12`, `13/12`, `20/12`, `27/12 02:00:38–02:03:06`):**
+  - Ở lượt học `27/12` (`12` model, `samples=2400` cây/meta & `100` LSTM): cả **`3/3` model cây/meta của `MB` đều có `auc < 0.50`** (`xgboost=0.4780`, `random-forest=0.4823`, `meta-learning=0.4915`); `MN` `0.5018–0.5103`; `MT` `0.5374–0.5588`; `LSTM` `0.5008–0.5100`.
+  - **Khuyết thiếu schema:** bảng `training_history` **chưa lưu cột `data_cutoff_date` và `feature_set_version`**.
+- **Sổ Retrain `SHADOW_V2` (`9` lượt `26–28/12`):** đủ `model_version`, `snapshot_exported_at`, `sealed_at`, `split_days=62/14/14`, `test_mse` (`MN ~0.242`, `MT ~0.227`, `MB ~0.183`), `reload_exact_match=True`.
+- **Kiểm toán `hit_level='G8'` ở MB (bằng chứng DB thật + mã nguồn):**
+  - DB `predictions` (`MB`): **`87` dòng lịch sử**, **`11` dòng `30` ngày gần nhất**, **`2` dòng riêng ngày `28/12`** (`random-forest id=39851`, `combo-super id=39855`) mang **`hit_level='G8'`**.
+  - Có đi vào: **(1) UI / báo cáo** (`app.js:1871`, `user-view.js:493`, `main.py:7026..7197`); **(2) Prompt AI `FINAL`** (`gpt_analyzer.py:2680, 2701, 5088` khối `DH-1.0`, **kèm phát hiện dòng `:5111` chỉ thị *"nếu evidence yếu → chọn 1 số mạnh > 2 số trung bình"***). Không đi vào `rule_engine.py` (`mined_rule_eval.py` đọc tên giải gốc từ `prizes_json`) hay retrain ML.
+  - **Kết luận:** sửa nhãn hiển thị trên dashboard **CHƯA ĐỦ để đóng**; cần phiếu vá backend riêng sau Đợt 1.
+
+### 15.5. Đề cương đối chứng khóa TRƯỚC cho Ngày `4–15/15` (`29/12 → 09/01/2027`)
+
+- **AI/Prompt (`F-PROMPT` · `S-PROMPT`):** so `P0` vs `P1` trên cùng `Opus`, cùng snapshot/ngân sách; tách đúng hạn, `1/2` số, định dạng, lặp lại và số trúng; kiểm tách `gpt_analyzer.py:5088, 5111`. Hạn: `10–12/01/2027`.
+- **ML/Retrain (`F-ML` · `S-ML`):** kiểm định cuốn chiếu (`≤ D-1 → D`): không retrain / tuần / tháng, tách trước/sau xổ từng miền; bổ sung `data_cutoff_date` & `feature_set_version` ở phiếu riêng sau `09/01/2027`.
+- **Tổng hợp (`F-TOTAL` · `S-TOTALVAR`) & Độ tin cậy (`S-EVAL1`):** so đủ `ngẫu nhiên · recency_base · ridge · SH_ML_ONLY · AI-only · 50/50 · SHADOW_BASE · WITH_CS · DIVERSE_2` trên trọn `45` ô; báo cả mẫu dự kiến lẫn mẫu hợp lệ + CI; kết thúc chốt `1/3` nhãn (`CÓ CẢI THIỆN` / `KHÔNG THẤY CẢI THIỆN` / `CHƯA ĐỦ BẰNG CHỨNG`). **Nếu phức tạp không vượt nhất quán phương án đơn giản ⇒ khuyến nghị giữ phương án đơn giản.** Giữ nguyên lịch vận hành đêm `28/12` (`F-BT` + chốt `29/12` hay `30/12` cho `S-DASH`) và mọi mốc `D0/D+1/D+3/D+7`.
