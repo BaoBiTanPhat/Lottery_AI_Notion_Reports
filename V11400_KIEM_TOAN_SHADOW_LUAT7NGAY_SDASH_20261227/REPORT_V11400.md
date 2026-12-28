@@ -373,3 +373,72 @@ Các chỉ thị quản trị và kỹ thuật đã được Owner chốt trong 
 
 - **`QD-104` (GIỮ MỞ, CHƯA trình đóng):** Trên máy chủ nghiên cứu cô lập lúc **`25/12/2026 14:13 VN`**, chỉ dừng/vô hiệu **`hermes-gateway.service`**, **`caddy.service`** và gỡ **`24` dòng cron Hermes** (đã sao lưu trước, `0` xóa dữ liệu cũ), trong khi `SHADOW_V2 v2.2` chạy tách biệt trên cùng máy đó. Mặt khác `QD-104` trong sổ quyết định vẫn bao phủ cả phạm vi `(b)–(f)` (`FU-539`, `FU-493`, `prompt`, `FU-496`, kỷ luật báo cáo) còn mở ⇒ **giữ `QD-104` ở `ACTIVE`, chưa trình đóng**.
 - **`FU-545`:** ghi chính xác là **`"không quan sát thấy POST /api/login trong cửa sổ kiểm; chưa nghiệm thu đăng nhập lại"`** (không diễn giải thành đã thử đăng nhập và thất bại). `FU-496` vẫn chờ kiểm đủ `7` trang thật.
+
+## 14. Phụ lục 28/12 19:45 VN — Mổ xẻ 4 tuyến ngày 28/12: đính chính nhãn MB & mẫu số đuôi, truy vết đài/giải, giải trình 25 ↔ 33, nguyên nhân gốc Opus 1-số & DeepSeek trễ
+
+> **Kiểm chéo nguồn gốc:** `prizes_json` DB sản xuất (chỉ đọc) ↔ `play_tails_sorted` (`live_15d` ngày `28/12`): **`0` sai lệch**. Chưa gọi là kiểm toán toàn chu kỳ `15` ngày; chưa đóng mã nào; chưa đổi lõi `SHADOW_V2 v2.2` hay `FINAL`.
+
+### 14.1. Đính chính nhãn `G8` ở MB & xác nhận mẫu số `43 / 31 / 25` đuôi phân biệt
+
+- **Nhãn `G8` ở MB (`Hà Nội`, `lottery_results.id=16277`):** DB gốc **KHÔNG có Giải tám (`G8`)**, chỉ có `8` nhóm giải từ `Giải Đặc Biệt` → `Giải bảy` (**`27`** lượt giải, **`25`** đuôi phân biệt), **`Giải bảy = ['79', '70', '78', '96']`**. `scraper.py` cố tình lưu số đầu `Giải bảy` (`79`) vào cột SQLite cố định `tail_g8` cho MB.
+  - **Tập chấm BT / ST của `FINAL` và `Shadow`: KHÔNG bị sai, KHÔNG phải chấm lại ngày `28/12`** (cả hai quét đủ `27` lượt giải từ `prizes_json`, không đọc cột `tail_g8`).
+  - **Lỗi chỉ ở nhãn hiển thị** (đúng phải in `G7: 79, 70, 78, 96`) và `hit_level` của số `79` trong bảng `predictions` (`scraper.py:1386`). Chuẩn hóa ở `S-DASH` và các báo cáo ngày kế tiếp.
+- **Mẫu số đuôi (`số đuôi phân biệt / tổng lượt giải`):**
+  - **`MN`:** **`43` đuôi phân biệt / `54` lượt giải** (`TP. HCM` `18/15`, ĐB `83`, G8 `59`; `Đồng Tháp` `18/16`, ĐB `70`, G8 `05`; `Cà Mau` `18/17`, ĐB `51`, G8 `16`).
+  - **`MT`:** **`31` đuôi phân biệt / `36` lượt giải** (`Thừa Thiên Huế` `18/17`, ĐB `26`, G8 `18`; `Phú Yên` `18/16`, ĐB `97`, G8 `29`).
+  - **`MB`:** **`25` đuôi phân biệt / `27` lượt giải** (`Hà Nội` `27/25`, ĐB `76`, **G7: `79,70,78,96`** — không có G8).
+
+### 14.2. Truy vết `ngày/thứ (28/12, Thứ Hai) → miền → đài → giải → số đầy đủ → đuôi` & tách riêng `0/2 · 1/2 · 2/2`
+
+| Miền | Đối tượng | Cặp | BT | **Mức trúng cặp** | Ngưỡng `≥ 1/2` | Truy vết từng số trúng (`đài · giải · số đầy đủ → đuôi`) |
+|---|---|---|---|---|---|---|
+| `MN` | `FINAL (id=1514)` | `50–18` | `LOSE` | **`0/2`** | Không đạt | không có số nào về |
+| `MN` | `SHADOW_BASE` | `56–03` | `LOSE` | **`0/2`** | Không đạt | không có số nào về |
+| `MN` | `FINAL · claude-opus-4-6 (39810, 1 số)` | `59` | **`WIN`** | **`1/1`** | — | `59`: TP. HCM · Giải tám (`59`) |
+| `MN` | `FINAL · lstm (39793)` | `22–69` | **`WIN`** | **`2/2`** | Đạt | `22`: Cà Mau · G4 (`86522`) ; `69`: Đồng Tháp · G4 (`88269`), Cà Mau · G4 (`07969`) |
+| `MN` | `FINAL · gemini / gpt-oss (39811/39812)` | `79–40 / 79–67` | **`WIN`** | **`1/2`** | Đạt | `79`: Đồng Tháp · G4 (`67879`) |
+| `MN` | `Shadow · gpt-oss-120b (P0)` | `56–52` | `LOSE` | **`1/2`** | Đạt | `52`: Đồng Tháp · G4 (`68552`) |
+| `MT` | `FINAL (id=1516)` | `93–70` | `LOSE` | **`1/2`** | Đạt | `70`: **Phú Yên** · G6 (`7570`) |
+| `MT` | `SHADOW_BASE` | `52–03` | `LOSE` | **`1/2`** | Đạt | `03`: **Phú Yên** · G4 (`65403`) |
+| `MT` | `SH_ML_ONLY` | `03–95` | **`WIN`** | **`2/2`** | Đạt | `03`: **Phú Yên** · G4 (`65403`) ; `95`: **Phú Yên** · G3 (`04895`) |
+| `MT` | `FINAL · gemini-2.5-flash (39832)` | `70–05` | **`WIN`** | **`2/2`** | Đạt | `70`: **Phú Yên** · G6 (`7570`) ; `05`: **Phú Yên** · G4 (`76805`) |
+| `MT` | `Shadow · gpt-oss-120b (P0)` | `26–56` | **`WIN`** | **`2/2`** | Đạt | `26`: **Thừa Thiên Huế** · ĐB (`246126`) ; `56`: **Phú Yên** · G4 (`17756`) |
+| `MB` | `FINAL (id=1518)` | `99–26` | **`WIN`** | **`1/2`** | Đạt | `99`: Hà Nội · G3 (`14899`), G5 (`0099`) — **`2` nháy** |
+| `MB` | `SHADOW_BASE` | `81–52` | `LOSE` | **`0/2`** | Không đạt | không có số nào về |
+| `MB` | `FINAL · smart-ml (39842)` | `99–02` | **`WIN`** | **`2/2`** | Đạt | `99`: G3 (`14899`), G5 (`0099`) ; `02`: G5 (`6102`) |
+| `MB` | `FINAL · meta-learning (39848)` | `99–78` | **`WIN`** | **`2/2`** | Đạt | `99`: G3 (`14899`), G5 (`0099`) ; `78`: G7 (`78`) |
+| `MB` | `FINAL · random-forest / combo-super` | `58–79` | `LOSE` | **`1/2`** | Đạt | `79`: G7 (`79`) |
+
+- **Xếp hạng `FINAL` vs hội tụ `Shadow` (chỉ mô tả, chưa kết luận khâu chọn sai):**
+  - `MN`: `FINAL` chọn `50` (`0.3589`, `5` ML) & `18` (`0.1775`, `3` ML) trên `22` (`0.1637`) & `79` (`0.0996`, `2` AI); `Shadow` hội tụ `56` (`5/7` AI `P0` hợp lệ + `recency_base=['03','56']`).
+  - `MT`: `FINAL` chọn `93` (`0.2404`, `4` ML) & `70` (`0.1195`, `combo-super`+`Gemini`); `Shadow` hội tụ `52` (`7/8` AI `P0` + `recency_base=['03','52']`). Đáng lưu ý riêng ở MT: `FINAL`, `SHADOW_BASE`, `SH_ML_ONLY` và `Gemini FINAL` đều chỉ trúng ở **`Phú Yên`**; riêng `Shadow gpt-oss-120b` (`26–56`) trúng trên cả **`Thừa Thiên Huế` (`ĐB 26`) lẫn `Phú Yên` (`G4 56`)**. Không biến dự đoán cấp miền thành mẫu độc lập cấp đài.
+  - `MB`: sau `rerun_post_mt`, `FINAL` chọn `99` (`0.1417`, `3` ML: `xgboost`/`meta-learning`/`smart-ml`) & `26` (`0.1000`, `gemini`+`lstm`); `Shadow` hội tụ `81` (`8/8` AI `P0` + `recency_base=['81','08']`, trong khi `ridge=['97','04']`).
+
+### 14.3. Giải trình mẫu số `25` dự đoán sáng (`10:43`) ↔ `33` phiếu thành phần sau xổ (`16:39 / 17:30`)
+
+| Mốc giờ (`28/12`) | `MN` | `MT` | `MB` | Tổng trong DB | Giải thích |
+|---|---|---|---|---|---|
+| **`10:43` (báo sáng)** | `11` (`7` ML `05:00` + `3` AI + `1` `combo-super` `05:15`) | `7` (`7` ML `05:00`) | `7` (`7` ML `05:00`) | **`25`** (`0` trễ) | Báo sáng chụp lúc MT và MB chưa chạy chuỗi AI chiều |
+| **`16:39` (sau xổ MN)** | `11` | `11` (`+4`: `3` AI + `1` `combo-super`) | `7` | **`29`** (`0` trễ) | Bổ sung chuỗi AI/`combo-super` cho MT |
+| **`17:30` (sau xổ MT)** | `11` | `11` | `11` (`7` ML `rerun_post_mt` ghi đè dòng sáng, lưu cặp sáng ở `pre_result_numbers` + `+4` AI/`combo-super`) | **`33`** (`0` trễ) | Đủ `11` phiếu cuối ngày × `3` miền |
+
+Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay nhau**.
+
+### 14.4. Hồ sơ nguyên nhân gốc `F-PROMPT` (`claude-opus-4-6` trả `1` số `3/3` miền ngày `28/12`)
+
+| `pred.id` | Miền | Đầu ra gốc `analysis_text.prediction` | Sau parser (`predictions`) | Parser làm rơi số phụ? | Kết quả |
+|---|---|---|---|---|---|
+| `39810` | `MN` | `main="59", secondary=None, reason=None` | `['59']` (`pick_count=1`, `CHOT_1_SO`) | **KHÔNG** | `WIN` (`59`) |
+| `39831` | `MT` | `main="59", secondary=None, reason=None` | `['59']` (`pick_count=1`, `CHOT_1_SO`) | **KHÔNG** | `LOSE` |
+| `39852` | `MB` | `main="89", secondary=None, reason=None` | `['89']` (`pick_count=1`, `CHOT_1_SO`) | **KHÔNG** | `LOSE` |
+
+- Cả `3/3` lượt ngày `28/12`, model tự trả `secondary_number: null, secondary_reason: null` kèm giải thích *"không có số phụ đủ evidence độc lập → chỉ chốt 1 số"*. Parser (`gpt_analyzer.py:1257, 1264, 1727, 4793`) **KHÔNG làm rơi số phụ**; hợp đồng hiện tại chủ động cho phép `CHOT_1_SO`.
+- Chênh lệch **`7/27` (`25,9%`) `FINAL` vs `0/76` (`0%`) `SHADOW_V2`** **không tự chứng minh** nguyên nhân chỉ do prompt (khác hạ tầng, schema và cách tính mẫu). **Chưa vội cài `F-PROMPT`** — giữ tách `3` bản vá `F-PROMPT-A/B/C` chờ duyệt riêng.
+
+### 14.5. Hồ sơ nguyên nhân gốc `deepseek-v4-pro` trễ `8/9` (và `deepseek-v4.1-flash` trễ `1/9`)
+
+- Nhóm `benchmark_5` chạy song song **không chặn** nhóm cốt lõi với ngân sách chờ thêm **`benchmark_grace_sec = 15.0s`** (`cửa sổ thực = core_ai_done_sec + 15.0s`, `shadow_v2_generator.py:820, 949, 959–1005`). Quá hạn ghi `BENCHMARK_EXCEEDED_CUTOFF_DEADLINE:15.0s_NON_BLOCKING` (**không phải lỗi sập API, không tính thua**; trong smoke test trước `deepseek-v4-pro` từng mất `70,61s`).
+- Trên `9` ô `26–28/12`:
+  - **`deepseek-v4-pro`:** trễ **`8/9`** (cửa sổ `22,35s–33,66s`); về kịp duy nhất **`26/12 MB`** (`10.472 ms`, `Alibaba`, `1.106` reasoning tokens).
+  - **`deepseek-v4.1-flash`:** trễ **`1/9`** ở **`28/12 MN`** đúng lúc cửa sổ chờ co xuống ngắn nhất **`22,35s`** (trong khi `27/12 MB` mất `22.675 ms` vẫn kịp nhờ cửa sổ `30,22s`).
+- **Quyết định Đợt 1:** giữ nguyên `7` tệp lõi suốt `15` ngày; đề xuất đo độ trễ nền tách khỏi hạn chặn cutoff cho Đợt 2 (`SHADOW_V2.3`).
