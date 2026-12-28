@@ -705,3 +705,38 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
 ### 19.3. Chống rơi việc ngày `29/12`
 
 - Hai lịch đã đặt (`29/12 19:05` kiểm tổng hợp và `29/12 22:48` cài có điều kiện `S-DASH v1.2`) **chỉ là lịch đã đặt, chưa phải kết quả**. Trước phiên Shadow `29/12`, chỉ đọc đối chiếu nhóm lịch gốc đủ `7` mốc, không tạo lịch trùng nếu giao diện ẩn. Giữ đủ **`D+1=29/12 · D+3=31/12 · D+7=04/01/2027`** cho `F-539a` & `S-DEV`, đủ `25` mã, `6` ngoại lệ và kiểm tra con `FU-545`/`FU-496`.
+
+
+## 20. Phụ lục 28/12 23:44 VN — `3` chốt tiền kiểm `Pilot C-PROMPT v2.1` (`6/6` giả lập ĐẠT), Bản đồ hạ tầng code `FINAL` sau `F-BT` (`7` cột) & đối chiếu `18/28/29/32` tệp checkpoint
+
+> **Trạng thái:** **`ĐÃ QUA TIỀN KIỂM GIẢ LẬP C-PROMPT v2.1 (6/6, $0) · CHƯA DUYỆT CHI PHÍ PILOT · CHƯA CHẠY AI THẬT · CHƯA BÀN GIAO 2 LINK S-DASH`**. Nhấn mạnh: **`25/25` là đủ mã trong sổ, `0/25` đã đóng hẳn.**
+
+### 20.1. `3` chốt tiền kiểm `Pilot C-PROMPT v2.1` (`14` ngày · trần `\$25` · không gia hạn)
+
+1. **Neo đúng gốc `FINAL` sau `F-BT`:** git nền `68f0ea6` + `F-539a` + `F-BT` (`28/12 22:50:14`, `29/12 kiểm D0`), `LANE=all` (`PB-22.0`). Lưu nguyên văn prompt gửi trong sandbox; **`P_C1` CHỈ khác `P_FINAL_GOC` ở đúng `1` điều khoản chốt số phụ**. Phần gốc tái dựng từ code ghi đúng là **tái dựng**.
+2. **Khóa cách chấm `2` mẫu số số phụ:** tách `BT`, `ST 0/2 · 1/2 · 2/2`, số phụ trúng khi số chính trượt, số phụ bỏ trống; báo **cả tỷ lệ trên toàn bộ cặp hợp lệ VÀ tỷ lệ khi có số phụ** để ép 2 số không tự hóa thành "cải thiện". Đài chỉ truy vết trúng ở đâu, **không** nhân thành mẫu độc lập.
+3. **Chạy thử cổng ngân sách/cặp bằng dữ liệu giả (`6/6` ĐẠT, `0` API call, `\$0`) & tách khỏi máy Hermes (`15/01`):**
+   - `ca1_normal_126_pairs`: đủ `126` cặp (`252` lượt), `0` nửa cặp, `< \$22,50`.
+   - `ca2_hard_stop_22_50_with_inflight_and_fee`: ngắt cứng tại `spent + in_flight + pair_reserve > \$22,50` (tính cả `5,5%` phí), `0` nửa cặp.
+   - `ca3_retry_cap_max_1`: chặn cứng `1` retry kỹ thuật/lượt (tối đa `2` HTTP call), tính đủ phí cả lần lỗi.
+   - `ca4_incomplete_pair_kept_in_denominator`: giữ nguyên cặp trễ/lỗi (`INCOMPLETE_PAIR_LATE_OR_ERROR`) trong mẫu số vận hành `126` cặp.
+   - `ca5_sample_gate_108_and_36_per_model`: `107/126 → FAIL`; `108/126` nhưng `Opus=35/42 → FAIL`; `108/126` & cả `3` model `>= 36/42 → PASS` (*đủ để đọc, không suy là thắng*).
+   - `ca6_secondary_dual_denominator`: chứng minh thêm số phụ sai khiến tỷ lệ có điều kiện giảm `0,50 → 0,25` trong khi tỷ lệ tổng giữ nguyên `0,25`.
+   - **Hạ tầng độc lập trước hạn VPS `15/01/2027`:** toàn bộ pilot `C-PROMPT v2.1` chạy & lưu trên máy dev + bản sao ngoài riêng, **`0` phụ thuộc máy Hermes `15/01`** (kể cả khi bắt đầu `02/01`).
+
+### 20.2. Bản đồ hạ tầng code `FINAL` `7` cột tách `TRƯỚC F-BT` vs `SAU F-BT`
+
+- Đã lập đầy đủ `12` hàng × `7` cột (`code/cờ → dữ liệu & cutoff → phương pháp/tầng prompt → vào chốt hay chỉ chấm thử → Shadow giữ/sửa/thay/bỏ → nguồn gốc FINAL/Phúc/Hermes → bằng chứng & đối chứng`).
+- Tách rõ **`TRƯỚC F-BT`** (gộp Bến Tre T3 MN) vs **`SAU F-BT 28/12 22:50:14`** (loại Bến Tre khỏi dự đoán/ML/chấm, giữ thô KQ gốc; **`29/12 kiểm D0`**).
+- Xác nhận lại ranh giới: `Pilot C-PROMPT v2.1` **chỉ** kiểm `1` điều khoản prompt — chưa kiểm việc thay `4` model ML bằng `Ridge`/`recency`, thay cách tổng hợp phiếu, hay giá trị riêng của từng quy tắc Phúc/Hermes.
+
+### 20.3. Đối chiếu `18 / 28 / 29 / 32` tệp checkpoint vs live trước retrain `03/01/2027 02:00`
+
+| Mức đếm | Số lượng | Thành phần chính xác |
+|---|---:|---|
+| **Tệp artifact nạp RAM** | **`18` tệp** | `3` meta `.pkl` + `3` xgb `.joblib` + `3` xgb scaler + `3` rf `.joblib` + `3` rf scaler + `3` lstm `.pt` (`18/18` nạp sạch `2,796s`, `0` lỗi) |
+| **Bản sao từ thư mục model** | **`28` tệp** | `18` artifact + `9` `*_metrics.json` + `1` nhật ký huấn luyện JSON |
+| **Tổng tệp trong checkpoint `27/12`** | **`29` tệp** | `28` tệp sao chép + `1` `_MANIFEST.json` |
+| **Tổng tệp thư mục model live (`27/12`)** | **`32` tệp** | `28` tệp trên + `3` `meta_learner_*.pkl.bak` + `1` `.last_optimizer_run` |
+
+- **Lưu ý:** `pre_retrain` `27/12` chỉ chứng minh **khả năng đọc artifact**, không mặc nhiên là bộ quay về `03/01`. Trước `03/01 02:00` phải chụp checkpoint mới từ đúng bộ đang phục vụ + diễn tập khôi phục kèm kiểm dự đoán; ưu tiên trình Owner **A2** (hậu kiểm + phục hồi theo lệnh tay có người trực & manifest/diễn tập) hoặc **B** (hoãn riêng đêm `30–31/12`) trước **`31/12 20:00 VN`**. Không tự tắt lịch hay tự phục hồi.
