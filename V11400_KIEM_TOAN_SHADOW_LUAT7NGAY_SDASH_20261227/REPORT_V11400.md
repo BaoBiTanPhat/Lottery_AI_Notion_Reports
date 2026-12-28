@@ -684,3 +684,24 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
   - **Tổng `252` lượt:** TB `\$10,04` · mức cao `\$15,63` · +`20%` retry `\$18,76` · +`5,5%` phí = **`\$19,80`**.
 - **Trần cứng & giữ chỗ theo cặp:** trần **`\$25,00`**, ngưỡng ngắt `90%` = **`\$22,50` > `\$19,80`** (khắc phục lỗi `\$30,24 > \$27` bản `v1`). Trước khi gọi bất kỳ cặp nào, giữ chỗ chi phí tối đa cả đôi (`\$0,36` Opus · `\$0,03` Gemini · `\$0,015` GPT-OSS); vượt `\$22,50` thì **không mở cặp mới**.
 - **Xử lý mất cặp & kết luận:** `1` nhánh trễ/lỗi ⇒ loại cả đôi (`INCOMPLETE_PAIR_LATE_OR_ERROR`), luôn báo đủ mẫu dự kiến (`126` cặp / `252` lượt). Đo `3` thước chất lượng số phụ (`secondary_only_hit_rate`, `secondary_rescue_rate`, `net_bt/st_delta`). Cần **`>= 85%` cặp hoàn chỉnh (`>= 107/126`)**; không đủ ⇒ kết luận **`CHƯA ĐỦ BẰNG CHỨNG`**.
+
+
+## 19. Phụ lục 28/12 23:28 VN — Khóa `Pilot C-PROMPT v2.1` (`14` ngày / `>=108/126` & `>=36/42` mỗi model), xác minh nạp checkpoint `18/18` trước `03/01` & chống rơi việc `29/12`
+
+> **Trạng thái:** **`CHƯA DUYỆT CHI PHÍ PILOT · CHƯA CHẠY AI THẬT · CHƯA BÀN GIAO 2 LINK S-DASH`**. Khóa cứng **`14` ngày duy nhất** (không gia hạn vì thấy 1 phương án sắp thắng; kết quả *chưa thấy cải thiện / chưa đủ bằng chứng* vẫn là kết quả đáng tin).
+
+### 19.1. Khóa tiêu chí `Pilot C-PROMPT v2.1` (`14` ngày · `252` lượt / `126` cặp · trần `\$25`)
+
+- **Đính chính ngưỡng `>= 85%`:** **`ceil(0,85 × 126) = >= 108/126` cặp hoàn chỉnh** (sửa `107` ở `## 18.4` vì `107/126 = 84,92% < 85%`) **VÀ** **`>= 36/42` cặp hoàn chỉnh cho MỖI model** (`Opus`, `Gemini`, `GPT-OSS`). Luôn báo đủ `126` cặp dự kiến, số hoàn chỉnh, trễ/lỗi và lý do mất cặp. Tách **`ĐỦ DỮ LIỆU ĐỂ ĐỌC`** ≠ **`CÓ CẢI THIỆN`**.
+- **Độc lập & chỉ số khóa trước:** **`42` kỳ miền-ngày độc lập (`14 × 3`)**, không coi `126` cặp là `126` kỳ độc lập; cùng snapshot trước cutoff, lưu `SHA-256` trước xổ. Đo **(1) giá trị số phụ** (`secondary_rescue_rate` + `secondary_only_hit_rate` vs nền đơn `b_region`); **(2) `BT guard`** (`net_bt_delta >= -2` cặp/model, không giảm `>2pp` tổng); **(3) `timeliness guard`** (`P_C1 >= 90%` đúng hạn, không kém `P_FINAL_GOC` quá `3pp`). Chỉ trả lời câu hỏi Prompt — không suy sang ML/trọng số/Shadow.
+- **Trần chi phí thực tế (dự toán `\$19,80` không phải cam kết hoàn tất `252` lượt):** kiểm `spent_actual_usd + in_flight_reserved_usd + new_pair_max_reserve_usd <= \$22,50` (`90%` trần `\$25,00`) trước mỗi cặp; giữ chỗ cả đôi (`\$0,36` Opus · `\$0,03` Gemini · `\$0,015` GPT-OSS); giới hạn cứng **tối đa `1` retry kỹ thuật/lượt**. Chờ Owner duyệt đúng `1` dòng chi phí: `14 ngày, trần \$25, bắt đầu 01/01/2027 (hoặc 02/01/2027 nếu chưa xong tiền kiểm)`.
+
+### 19.2. Xác minh checkpoint trước retrain Chủ Nhật `03/01/2027 02:00 VN`
+
+- **Nhắc lại trung thực:** kiểm lúc `02:20` là kiểm **sau** khi job có thể đã ghi đè model, **không** phải cổng ngăn ghi đè.
+- **Bằng chứng nạp thật (chỉ đọc, `28/12 23:27 VN`):** checkpoint `20261227_020000__pre_retrain` (`29` tệp) nạp sạch **`18/18` tệp model/scaler/LSTM trong `2,796s`** (`errors=0`, `0` cảnh báo lệch phiên bản) trên đúng môi trường production (`python 3.10.12 · sklearn 1.7.2 · lgbm 4.6.0 · xgb 3.2.0 · torch 2.11.0+cpu`). Phép so cũ/mới chạy `< 15s` trước `05:00`.
+- **Ma trận thẩm quyền:** Agent **không tự tắt lịch retrain và không tự phục hồi**. Trình Owner quyết trước `31/12 20:00 VN` giữa: **(A — Khuyến nghị)** giữ lịch `03/01 02:00` + hậu kiểm `02:20` (chọn rõ: ủy quyền trước phục hồi tự động khi gặp lỗi cứng hay chờ lệnh tay trước `05:00`); hoặc **(B)** cài cờ hoãn sạch đêm `30–31/12`.
+
+### 19.3. Chống rơi việc ngày `29/12`
+
+- Hai lịch đã đặt (`29/12 19:05` kiểm tổng hợp và `29/12 22:48` cài có điều kiện `S-DASH v1.2`) **chỉ là lịch đã đặt, chưa phải kết quả**. Trước phiên Shadow `29/12`, chỉ đọc đối chiếu nhóm lịch gốc đủ `7` mốc, không tạo lịch trùng nếu giao diện ẩn. Giữ đủ **`D+1=29/12 · D+3=31/12 · D+7=04/01/2027`** cho `F-539a` & `S-DEV`, đủ `25` mã, `6` ngoại lệ và kiểm tra con `FU-545`/`FU-496`.
