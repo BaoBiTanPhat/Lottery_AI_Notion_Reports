@@ -843,3 +843,73 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
    - **`9` ô đã xem:** `A 1/5` · **`B1` `2/8` (`+1/-0 BT`, `+3/-0 ST`, `se_day=0` nên `z` không xác định)** · `B2` `2/3` (`ST z=-2,00`) · `B3` `3/6`.
 2. **Đối chiếu phép `LOO`:** `+5 BT` là **bỏ `H3` khỏi bản ghép `H3+P2+D6`** (`54/94 → 59/94`); `-4 BT` là **thử `H3` riêng so với `A`** (`50/97` vs `54/91`). Hai phép so khác nhau; chốt không đưa `H3` vào `B`.
 3. **`A` vs kỳ vọng ngẫu nhiên (`168` ô) & bỏ ngưỡng cố định `z > 2,9`:** `BT z=-0,372 (p=0,710, VIF=1,022)` · `ST z=-0,303 (p=0,762, VIF=0,875)` ⇒ **không chứng minh `A` kém ngẫu nhiên có ý nghĩa**.
+
+
+---
+
+## 24. Phụ lục cập nhật 29/12 01:15 VN — Audit `21/444` ô lệch replay · Khóa cứng `B-WAVE1` (`7` nhánh, `5/5 RM-15`, tách lịch `SEAL`/`CHAM_SAU_XO`) · Hiệu chỉnh tích hợp `Pilot C-PROMPT v2.1b` (`2` model) & Bảng chênh so với §23
+
+> **Nguyên tắc an toàn trước giờ xổ `29/12`:** **KHÔNG** công bố bất kỳ số dự đoán 2 chữ số nào của ngày `2026-12-29`; **KHÔNG** in IP, mật khẩu, khóa API hay cấu hình SSH; **KHÔNG** sửa `web/` hay ghi DB live trên `vietnix`. Mọi bằng chứng bên dưới đều tái lập bằng script cục bộ (`0` gọi thêm API ngoài phạm vi hiệu chỉnh có giới hạn đã báo cáo).
+
+### 24.1. Audit toàn bộ `21/444` ô lệch `sum(components)` vs `A_LIVE` (`kiem_21_o_lech_replay_20261229.py`)
+
+Đối chiếu lại toàn bộ `444` ô (`01/08–28/12/2026`, `423/444` khớp tổng `components`):
+
+| Phân nhóm nguyên nhân | Số ô | Phân bố tập & miền | Bằng chứng mã nguồn / dữ liệu |
+|---|---:|---|---|
+| **Nhóm 1 — `PP-1` dampener (`×0,85`)** | **`5`** | `DEV_276`: `5` (`MB 4`: `08-02/29/30/31`; `MN 1`: `08-05`) | Đọc trực tiếp `item["score"]` đã qua `pp1_convergence_dampener` (`factor=0,85`, `voters_threshold=3`) khớp **`5/5` (`100%`)** với `A_LIVE`. |
+| **Nhóm 2 — `MN V10640` hậu xếp hạng** | **`16`** | **`100% MN`** (`DEV_276`: `13`; `RETRO_EVAL_159`: **`3`** là `11-07/11/14`; `VIEWED_9`: **`0`**) | Ghi đè Bạch thủ riêng MN sau bước xếp hạng tại `main.py:L10431–10445` (`_v10640_official_perslice_override.get_override_bt`, rồi đẩy `bach_thu` lên đầu `lo2`). |
+
+**Kiểm độ bền xếp hạng `A_LIVE` vs `B1 / B2 / B3` (giữ nguyên vs loại `21` ô lệch):**
+
+| Tập đo | `A_LIVE` (BT/ST) | `B1_D6_40` (BT/ST) | `B2_EQ_ELIG` (BT/ST) | `B3_CNT_S1` (BT/ST) | Xếp hạng BT / ST |
+|---|---:|---:|---:|---:|---|
+| **`159` ô lịch sử (giữ nguyên)** | `53 / 86` | `57 / 86` | **`61 / 96`** | `60 / 92` | `B2 > B3 > B1 > A` / `B2 > B3 > B1 = A` |
+| **`156` ô lịch sử (loại `3` ô MN `V10640`)** | `51 / 83` | `55 / 83` | **`59 / 93`** | `57 / 89` | **Giữ nguyên 100%** cả BT lẫn ST (`159_bt_same=True`, `159_st_same=True`) |
+| **`444` tổng (giữ nguyên)** | `154 / 253` | `167 / 262` | `166 / 256` | `167 / 268` | BT: `B3, B1, B2, A` · ST: `B3 > B1 > B2 > A` |
+| **`423` tổng (loại `21` ô lệch)** | `145 / 239` | **`159 / 247`** | `155 / 240` | `156 / 252` | BT: `B1 > B3 > B2 > A` (`B1` nhích trên `B3` `+3`, cả hai vượt xa `A`); ST: **giữ nguyên** |
+
+### 24.2. Khóa cứng `B-WAVE1` đêm `29/12` (`spec_b_wave1_locked_20261229.json` · `v1.1`)
+
+- **Phiên bản nền `FINAL A` ghi tự động vào MỌI `seal.json` (`final_runtime_anchor`):** mã `68f0ea6 + FU-545 + F-539a + F-BT` (`main.py=8a9a9040d0f1bce4`, `gpt_analyzer.py=2563a60cad355d7a`, `serving_28_manifest_sha16=2da443c2887ca9aa`, `28/28` tệp phục vụ) — phát hiện tức thì nếu giữa đợt có retrain (`03/01`) hoặc bản vá live (`S-DASH`).
+- **Đủ `7` nhánh chạy đồng thời (`0` gọi AI mới, `0` ghi live, `O_CREAT | O_EXCL` write-once):**
+  - `A_LIVE` (đối chứng chính thức `final_bundles.lo2`) · `B0_A_TRACE` (dựng từ `item["score"]`, bắt buộc `== A_LIVE`) · **`A_FIX`** (`A` + **`F-PROMPT-C`** `ae80790558da1fb8`) · `B1_D6_CAP40` · `B2_EQ_ELIG` · **`B2_FIX`** (`B2` + **`F-PROMPT-C`**) · `B3_CNT_S1`.
+- **Ánh xạ ticket `PRJ-NO-DROP-001` tường minh:**
+  - *Đưa vào `A_FIX` / `B2_FIX`:* duy nhất **`F-PROMPT-C`** (`patch_f_prompt_c_khong_cong_dup_total.diff`, `ae80790558da1fb8` — đã kiểm `19/19`, phát hiện `3` cặp trùng thật trong `5.610` dòng lịch sử `>= 2026-08-01`, `0` lệch trên kỳ hợp lệ).
+  - *Đã cài trên nền `FINAL A`:* `F-545`, `F-539a`, `F-BT`.
+  - *Theo dõi tách riêng NGOÀI `B-WAVE1`:* `F-493`, `F-539b/c`, `F-PROMPT-A/B`, `F-ML` (`ML-T1..T4`), `F-546/547`, `F-496`, `F-GON`, `F-QT`, `S-DASH`.
+  - *Nghi ngờ chưa chứng minh (KHÔNG đưa vào `A_FIX`):* `MB rf same-day cross`, luật chọn số `H3`/`P2`, thay `4` ML bằng `Ridge 8-feat`.
+- **Sửa lịch chuẩn tách rạch ròi `SEAL_TRUOC_CUTOFF` vs `CHAM_SAU_XO` (hủy `3` lịch cũ `15:46/16:59/17:59` vốn trễ sau cutoff `1` phút!):**
+  - **Khóa trước cutoff & trước xổ (`ExactTiming=True`, yêu cầu `sealed_before_cutoff=True` và `results_table_empty=True`):** `MN 15:44` (sau lock `15:43:01`, trước cutoff `15:45:00`) · `MT 16:57` (sau lock `16:56:01`, trước cutoff `16:58:00`) · `MB 17:57` (sau lock `17:56:01`, trước cutoff `17:58:00`).
+  - **Chấm sau xổ (`CHAM_SAU_XO`):** `MN 16:46` · `MT 17:46` · `MB 18:52` (cấm backfill nếu thiếu `seal.json`).
+- **Kiểm chứng `RM-15` & diễn tập (`0` gọi AI):**
+  - `--cmd selftest`: **`5/5 PASS`** (`T1` thiếu bundle/phiếu ⇒ `INVALID_MISSING_TICKETS`; `T2` sau cutoff hoặc DB đã có kết quả ⇒ `INVALID_LATE_OR_POST_DRAW`; `T3` giả mạo `B0 != A_LIVE` ⇒ `B0_MISMATCH_FIX_BEFORE_COMPARE`; `T4` ghi đè `seal.json` ⇒ `FileExistsError`; `T5` bơm phiếu trùng `["68","68"]` + hỏng `["105","45"]` xác nhận `A_FIX`/`B2_FIX` khử đúng, `0` lệch trên kỳ sạch).
+  - `--cmd rehearsal --date 2026-12-28`: **`3/3` `SEALED` & `SCORED_OK` (`b0_eq_a_live=3/3`)**, `final_runtime_anchor` khớp `2da443c2887ca9aa`, `a_fix_triggered=False` cả `3/3` miền (tức `A_FIX == A_LIVE` và `B2_FIX == B2_EQ_ELIG` ngày `28/12`).
+
+### 24.3. Xác minh định tuyến `gemini-2.5-flash` của `FINAL` & Hiệu chỉnh tích hợp `Pilot C-PROMPT v2.1b` (`2` model)
+
+- **Nguyên nhân gốc `google/gemini-2.5-flash` trả `HTTP 404` trên OpenRouter:** xác minh trực tiếp trong `web/backend/gpt_analyzer.py` (`L90, L217–218, L260–262, L274, L3518 _call_gemini, L5938, L5995–6006`) — `FINAL` gọi `gemini-2.5-flash` **trực tiếp qua Google `GEMINI_API_KEY`**, **KHÔNG** đi qua OpenRouter (`OPENROUTER_MODELS_SET` và `GOOGLE_OPENROUTER_FALLBACK` đều không chứa `gemini-2.5-flash`), còn OpenRouter đã gỡ slug `google/gemini-2.5-flash`. **Không tự thay thế lén** sang `-lite` hay `3.5-flash` → đề xuất **`Pilot C-PROMPT v2.1b` (`2` model: `claude-opus-4-6` + `gpt-oss-120b`, `84` cặp / `168` lượt, `>= 72/84` tổng & `>= 36/42` mỗi model, trần cứng `\$25`, ngắt `\$22,50`)**.
+- **Tổng hợp `3` vòng hiệu chỉnh có giới hạn trên snapshot `2026-12-29:MN` (`0` số dự đoán `29/12`, `0` khóa API, `0` reset sổ ngân sách):**
+
+| Vòng hiệu chỉnh | Model · `max_tokens` · Câu đuôi JSON (`L3443`) | Trạng thái cặp (`GOC / C1`) | `finish_reason` · `completion_tokens` (`reasoning`) | Chi phí cặp (gồm `5,5%` phí) |
+|---|---|---|---|---:|
+| **Lần 1 (`00:39`)** | `3` model · `1200` · Không | `0/3 COMPLETE` (`opus`/`gpt-oss` lỗi, `gemini 404`) | cắt cụt / rỗng / `HTTP 404` | `\$0,158111` |
+| **Lần 2 (`calib_v2`)** | `gpt-oss-120b` · `8192` · Không | **`COMPLETE` (`OK / OK`)**, `has_secondary=True` cả 2 nhánh | **`stop / stop`** · `5800 (5547) / 4836 (4607)` · `38,4s / 28,2s` | **`\$0,003437`** |
+| **Lần 2 (`calib_v2`)** | `claude-opus-4-6` · `3072` · Không | `INCOMPLETE` (`ERROR / ERROR`) | `length / length` · `3072 (0) / 3072 (0)` · `60,0s / 57,1s` | `\$0,254585` |
+| **Lần 3 (`calib_v3`)** | `claude-opus-4-6` · `3072` · **Có (`gpt_analyzer.py:L3443`)** | `INCOMPLETE` (**`OK / ERROR`**) | **`stop (1864t, 36,0s, \$0,0955)`** / `length (3072t, 60,0s, \$0,1279)` | `\$0,223471` |
+
+- **Sổ ngân sách lũy kế thật (`runs/wave_20261229/budget/budget_state.json`):** đã chi **`\$0,639604`** (`6` cặp mở, **`0` nửa cặp**, `cost_unknown_halted=False`, ngưỡng ngắt `\$22,50`, trần cứng `\$25,00`).
+- **Dự toán `14` ngày × `2` model (`84` cặp = `42` Opus + `42` GPT-OSS, + `20%` dự phòng retry + `\$0,6396` đã tiêu):**
+  - Theo đơn giá thực đo `calib_v3` (`\$0,2235` Opus + `\$0,0034` GPT-OSS): **`\$12,08`** (an toàn dưới ngưỡng ngắt `\$22,50`).
+  - *Cảnh báo kịch bản xấu:* Nếu nâng `claude-opus-4-6` lên `6144–8192` token và rơi vào mức giả định `\$0,45/cặp`, tổng dự toán `+20%` retry `+ \$0,64` = **`\$23,49`** (vượt ngưỡng ngắt `\$22,50` — cổng fail-closed sẽ tự dừng mở cặp mới trước ngày `14`).
+  - *Khuyến nghị gọn cho Owner chốt `1` dòng:* **Chạy `Pilot C-PROMPT v2.1b` (`2` model) với `gpt-oss-120b` (`8192`) đã `COMPLETE` và `claude-opus-4-6` (`max_tokens=4096` + câu đuôi `L3443`)** — không gọi thêm lượt thử tốn tiền ngoài đợt chính; giữ nguyên trần cứng `\$25` / ngắt `\$22,50` và `0` tự gia hạn.
+
+### 24.4. Bảng chênh lệch so với §23 (`PRJ-NO-DROP-001` — `25/25` mã cố định, `0/25` đóng, `6` ngoại lệ)
+
+| Mã | Thay đổi so với §23 (`4e70b39`) | Bằng chứng mới | Mốc `7` ngày còn thiếu · Ghi chú `A-Fix` |
+|---|---|---|---|
+| **`F-TOTAL`** | Nâng cấp `B-WAVE1` từ `4` → **`7` nhánh** (`+ A-Fix`, `+ B2-Fix`, `final_runtime_anchor`), khóa cứng đặc tả `v1.1`, kiểm toán xong `21/444` ô lệch (`5 PP-1`, `16 MN V10640`). | `ket_qua_audit_21_o_lech_20261229.json` · `ket_qua_selftest_b_wave1_20261229.json` (`5/5`) · `spec_b_wave1_locked_20261229.json` · rehearsal `3/3` (`2da443c2887ca9aa`) | Chờ kỳ thật đầu tiên **`29/12`** (`D0` → `D+1/3/7`). **`F-PROMPT-C`** là bản vá duy nhất nằm trong `A-Fix`/`B2-Fix`. |
+| **`S-DEV`** | Hủy `3` cron cũ bị trễ sau cutoff (`15:46/16:59/17:59`), thay bằng **`4` cron tách rạch ròi** `SEAL_TRUOC_CUTOFF` (`15:44`, `16:57/17:57` ExactTiming) vs `CHAM_SAU_XO` (`16:46/17:46`, `18:52`). Giữ nguyên `task-4135` (`29/12 19:05`) & `task-4136` (`29/12 22:48`). | `manage_task` hủy `task-4396..4398` + tạo `task-4496..4499` | Kiểm chạy thật `SEAL`/`CHAM_SAU_XO` ngày **`29/12`** (`D0`). |
+| **`F-PROMPT`** | Xác minh `FINAL` gọi `gemini-2.5-flash` qua Google direct `GEMINI_API_KEY` (`_call_gemini:L3518`). Hiệu chỉnh `calib_v2` & `calib_v3`: **`gpt-oss-120b` `8192` `COMPLETE` (`\$0,003437/cặp`)**; **`opus-4.6` `3072 + L3443` đạt `OK/ERROR` (`1864t` stop / `3072t` length)**; chi lũy kế **`\$0,639604`**. | `ket_qua_hieu_chinh_pilot_v2_1b_20261229.json` · `budget_state.json` (`0` nửa cặp) | Chờ Owner chốt `1` dòng mở **`Pilot v2.1b`** (`2` model, `84` cặp, `opus max_tokens=4096 + L3443`). |
+| **`F-QT`** | Đăng phụ lục **`## 24`** lên `V11400` (`SECURITY_SCAN_HITS=0`, `0` số `29/12`), giữ nguyên `0` push kho mã riêng. | Commit mới trên `BaoBiTanPhat/Lottery_AI_Notion_Reports` | Giữ nguyên `6` ngoại lệ (`QD-056`, `QD-104`, `H0018/H0020/H0021`, `modelVersion`, `12` báo cáo cũ, `FU-550`). |
+| **`21` mã còn lại** | **Không đổi trạng thái** so với §23 (`0/25` đóng hẳn): `F-KEY` (`D+3=29/12, D+7=02/01`), `F-493`, `F-539a` (`D+1=29/12, D+3=31/12, D+7=04/01`), `F-539b`, `F-539c`, `F-BT` (`29/12 kiểm D0`), `F-ML`, `F-545`, `F-546/547`, `F-496`, `F-GON`, `S-HT`, `S-KEY` (`D+3=29/12, D+7=02/01`), `S-PROMPT`, `S-ML`, `S-LIVE` (`DỪNG SỚM 3/15`), `S-TOTALVAR`, `S-DASH` (`29/12 22:48–23:27`), `S-HIST` (`<= 12/01`), `S-EVAL1` (`10–12/01`), `S1-REF` (`BLOCKED`). | Giữ nguyên trong sổ gốc `00_CHI_MUC_CHINH_S1_REF_CNT.md` Mục `7.A` | Kiểm theo từng mốc `D0/D+1/D+3/D+7`. |
