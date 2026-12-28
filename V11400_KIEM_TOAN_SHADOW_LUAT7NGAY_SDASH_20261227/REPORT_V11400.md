@@ -913,3 +913,55 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
 | **`F-PROMPT`** | Xác minh `FINAL` gọi `gemini-2.5-flash` qua Google direct `GEMINI_API_KEY` (`_call_gemini:L3518`). Hiệu chỉnh `calib_v2` & `calib_v3`: **`gpt-oss-120b` `8192` `COMPLETE` (`\$0,003437/cặp`)**; **`opus-4.6` `3072 + L3443` đạt `OK/ERROR` (`1864t` stop / `3072t` length)**; chi lũy kế **`\$0,639604`**. | `ket_qua_hieu_chinh_pilot_v2_1b_20261229.json` · `budget_state.json` (`0` nửa cặp) | Chờ Owner chốt `1` dòng mở **`Pilot v2.1b`** (`2` model, `84` cặp, `opus max_tokens=4096 + L3443`). |
 | **`F-QT`** | Đăng phụ lục **`## 24`** lên `V11400` (`SECURITY_SCAN_HITS=0`, `0` số `29/12`), giữ nguyên `0` push kho mã riêng. | Commit mới trên `BaoBiTanPhat/Lottery_AI_Notion_Reports` | Giữ nguyên `6` ngoại lệ (`QD-056`, `QD-104`, `H0018/H0020/H0021`, `modelVersion`, `12` báo cáo cũ, `FU-550`). |
 | **`21` mã còn lại** | **Không đổi trạng thái** so với §23 (`0/25` đóng hẳn): `F-KEY` (`D+3=29/12, D+7=02/01`), `F-493`, `F-539a` (`D+1=29/12, D+3=31/12, D+7=04/01`), `F-539b`, `F-539c`, `F-BT` (`29/12 kiểm D0`), `F-ML`, `F-545`, `F-546/547`, `F-496`, `F-GON`, `S-HT`, `S-KEY` (`D+3=29/12, D+7=02/01`), `S-PROMPT`, `S-ML`, `S-LIVE` (`DỪNG SỚM 3/15`), `S-TOTALVAR`, `S-DASH` (`29/12 22:48–23:27`), `S-HIST` (`<= 12/01`), `S-EVAL1` (`10–12/01`), `S1-REF` (`BLOCKED`). | Giữ nguyên trong sổ gốc `00_CHI_MUC_CHINH_S1_REF_CNT.md` Mục `7.A` | Kiểm theo từng mốc `D0/D+1/D+3/D+7`. |
+
+
+---
+
+## 25. Phụ lục cập nhật 29/12 01:28 VN — Xác nhận sẵn sàng sáng `29/12` cho `B-WAVE1` (`v1.2`, `6/6 RM-15`, tái hiện `V10640` MN) · Kiểm `3` ca trùng lịch sử `F-PROMPT-C` · Cổng tự dừng `Pilot v2.1b` (`9/9`, `\$0`) & Khôi phục đầy đủ chi tiết bảng `25/25`
+
+> **Nguyên tắc an toàn:** `0` gọi API trả phí trong lượt này (`\$0,00` phát sinh, giữ sổ lũy kế `\$0,639604`); `0` sửa `web/`; `0` ghi `vietnix`; `0` số dự đoán `29/12`; `0` khóa API/IP/SSH; `0` push kho mã riêng.
+
+### 25.1. Kiểm sẵn sàng đầu ngày `29/12` & gia cố `B-WAVE1` (`chay_ung_vien_b_song_song.py` `v1.2`)
+
+- **Xác nhận sáng `29/12` (`--cmd morning-check` → `READY_FOR_FIRST_CUTOFF`):** `vietnix` `lottery=active` (`PID 1016842`), `NTPSynchronized=yes`, đọc trực tiếp `serving_28_manifest_sha16=2da443c2887ca9aa` (`28/28` tệp phục vụ), `main.py=8a9a9040d0f1bce4`, `gpt_analyzer.py=2563a60cad355d7a`, `station_identity.py=245822c600701287`, `today_counts={predictions:0, final_bundles:0, locks:0, lottery_results:0}`, `existing_live_receipts_count=0`. Lịch tự động **`6` tác vụ sạch, `0` trùng**: `4` cron `B-WAVE1` (`task-4496` `15:44`, `task-4497` `16:57/17:57`, `task-4498` `16:46/17:46`, `task-4499` `18:52`), `task-4136` (`22:48` `S-DASH`), và **`task-4135` (`19:05`) đã đồng bộ sang `D0 B-WAVE1 Ngày 1/15`** (bỏ chữ cũ `v2.2 Ngày 4/15`).
+- **Gia cố `v1.2` trước kỳ thật đầu tiên:**
+  1. **`B0_A_TRACE` tái hiện đủ `3` chặng:** `stage1_raw_sum → stage2_post_pp1 (×0,85) → stage3_post_v10640` (gọi chỉ đọc `_v10640_official_perslice_override.get_override_bt` trên `MN`). Nếu vẫn lệch `A_LIVE`, **vẫn giữ biên nhận trước cutoff** kèm `comparison_quarantined_until_b0_explained=True` để khoanh chặng lệch.
+  2. **Biên nhận bền vững cho ô không hợp lệ (`__invalid.json`, write-once):** thiếu bundle/phiếu, thiếu lock `MT/MB`, lock mâu thuẫn `bach_thu`/`locked_at > cutoff`, trễ sau cutoff hoặc đã có kết quả ⇒ ghi `__invalid.json`, **không tạo `__seal.json`**, cấm backfill.
+  3. **Thêm `--cmd daily-report`** xuất thẳng bảng `ngày/miền | giờ khóa thực | A/B0 khớp hay lệch | A-Fix kích hoạt? | nhánh đổi số & lý do | BT/ST 0/2·1/2·2/2 | lỗi/trễ/không hợp lệ`.
+- **Kiểm chứng:** `--cmd selftest` **`6/6 PASS`** (`T1..T6`, gồm cả `T3` kiểm thêm xung đột lock & `T6` tái hiện `V10640` MN) · `--cmd rehearsal --date 2026-12-28` **`3/3 SEALED/SCORED_OK`**, `b0_eq_a_live=3/3`, `final_runtime_anchor` đọc thật từ VPS mỗi kỳ.
+
+### 25.2. Kiểm chứng độc lập `3` ca trùng lịch sử của `F-PROMPT-C` (`kiem_3_ca_trung_lich_su_f_prompt_c_20261229.py`)
+
+Quét toàn bộ `predictions >= 2026-08-01` (không trễ, không `shadow_auto_eval`) và `score_breakdown` của mọi `final_bundles ACTIVE`: **`39` dòng `main_numbers='[]'` đều `0/39` vào `score_breakdown`**; có đúng **`3` ca cặp trùng `["XX","XX"]` và cả `3/3` đều từng cộng đúp `top1 + top2`**:
+
+| Kỳ | Model · cặp trùng | Điểm `top2` bị khử | `A_LIVE → A_FIX` | `B2 → B2_FIX` | Kết quả xổ thật (trung thực) |
+|---|---|---:|---|---|---|
+| **`2026-09-06 MB`** | `deepseek-reasoner` `["45","45"]` (`id=29721`) | `-0,0128` | `['13','98'] → ['13','98']` *(không đổi)* | **`['13','45'] → ['13','98']` *(đổi `#2`!)*** | `45` có về, `98` không về *(khử lỗi kỹ thuật, không cherry-pick)* |
+| **`2026-09-06 MT`** | `claude-opus-4-6` `["20","20"]` (`id=29679`) | `-0,0120` | **`['39','20'] → ['39','66']` *(đổi `#2`!)*** | `['39','20'] → ['39','20']` *(không đổi)* | `39, 20, 66` đều trượt (`0/2`) |
+| **`2026-09-30 MB`** | `gpt-oss-120b` `["64","64"]` (`id=32157`) | `-0,0230` | `['91','89'] → ['91','89']` *(khử `#3`: `64` từ `0,0494` suýt soán `89` `0,0495` xuống `0,0264`)* | `['91','50'] → ['91','50']` *(không đổi)* | `64` không về; `91` trúng BT |
+
+Đối chứng kỳ sạch `2026-12-28` (`3/3` miền): `a_fix_triggered=False`, `equal_scores_exact=True` cả `3/3`.
+
+### 25.3. Cổng bảo vệ `Pilot C-PROMPT v2.1b` (`9/9` preflight `\$0,00` — **chờ Owner chốt phạm vi `2` model**)
+
+- **Khóa phạm vi:** `--pilot-profile v2.1b` (`claude-opus-4-6` `4096 + L3443` & `gpt-oss-120b` `8192`, `84` cặp dự kiến, `>=72/84` & `>=36/42`/model) **bắt buộc cờ `--confirm-v2-1b-scope-approved`** (đã kiểm `SCOPE_GUARD_RC=1`).
+- **Tự tạm dừng riêng model bị cắt (`G9`):** nếu nhánh nào trả `finish_reason="length"`, runner vẫn ghi biên nhận cặp thiếu & tính đủ tiền rồi **khóa `paused_models[model]` bền vững trong `budget_state.json`** — tuyệt đối không âm thầm nâng token hay đổi model giữa đợt (`gpt-oss-120b` vẫn chạy bình thường).
+- **Thống kê cắt/trễ tách riêng từng nhánh prompt:** trên `calib_v3` (`opus 3072+L3443`), **`P_FINAL_GOC` cắt `0/1` (`0%`) vs `P_C1` cắt `1/1` (`100%`) → `asymmetric_truncation_warning=True`**. Khi chạy chính thức phải báo riêng từng nhánh để tránh lệch chọn mẫu.
+- **Không gọi thêm API trả phí** (`\$0,00` phát sinh; lũy kế giữ nguyên **`\$0,639604`**; `v2.1b` chỉ mở khi Owner chốt dòng duyệt phạm vi `2` model — không hỏi lại key).
+
+### 25.4. Bảng chênh so với §24 & Khôi phục đầy đủ chi tiết `PRJ-NO-DROP-001` (`25/25`, `0/25` đóng)
+
+- **Các mục khôi phục hiển thị rõ trong bàn giao:**
+  1. **Phiếu backend `hit_level='G8'` MB** (`S-DASH` tách riêng): `87` dòng lịch sử / `11` dòng `30d` / `2` dòng `28/12` đi vào UI & `gpt_analyzer.py:5088` — sửa dashboard không tự đóng lỗi nhãn backend.
+  2. **`S-HT` chưa diễn tập khôi phục**: backup `268,90 MB` đã kiểm đọc & `3/3` DB `quick_check=ok`, **chưa diễn tập khôi phục vào thư mục tạm** (hạn VPS `15/01/2027`, xuất gói `<= 12/01/2027`).
+  3. **`S-DASH` tách `2` mốc**: Mốc 1 (điện thoại mở được `2` link) ≠ Mốc 2 (đối soát đúng dữ liệu & lịch sử → mới chốt `D0`).
+  4. **`F-ML` còn chờ Owner chốt `A2` hay `B` trước `31/12 20:00 VN`**: nếu giữ lịch `A2`, bắt buộc kiểm SHA live khớp bộ artifact đang phục vụ **sát giờ job `03/01 02:00`**, không dùng biên nhận diễn tập cũ thay thế.
+  5. **Giữ rõ các mục đang mở khác:** `F-493 CORE` (chờ Linux lab, chưa cài), `F-539b/c` (giữ DB tới sau `04/01/2027`), `F-545` (chờ phiên hết hạn → đăng nhập lại), `FU-546` (`12/12` bản sao, chưa cài) / `FU-547` (`ĐÃ_PHÁT_HIỆN`), `F-496` (chờ nghiệm thu `7` trang thật), `F-GON` (`RM-20`, `0` xóa, sau `08/01/2027`), và **đủ `6` ngoại lệ**: `QD-056`, `QD-104`, `H0018/H0020/H0021`, `modelVersion`, `12` báo cáo công khai cũ, `FU-550`.
+
+| Mã | Thay đổi so với §24 (`7f07828`) | Bằng chứng mới | Mốc kế tiếp |
+|---|---|---|---|
+| **`F-TOTAL`** | Gia cố `B-WAVE1` `v1.2` (`V10640` 3 chặng, `__invalid.json`, `--cmd morning-check`, `--cmd daily-report`); kiểm xong **`3` ca trùng lịch sử `F-PROMPT-C`** | `ket_qua_3_ca_trung_lich_su_f_prompt_c_20261229.json` · `ket_qua_selftest_b_wave1_20261229.json` (`6/6`) · `ket_qua_kiem_san_sang_b_wave1_20261229.json` (`READY`) | Kỳ thật **`29/12 15:44 VN`** (`D0`) |
+| **`S-DEV`** | Đồng bộ `task-4135` (`19:05`) sang `D0 B-WAVE1 Ngày 1/15`; xác nhận `6` lịch sạch `0` trùng | `manage_task` thay `task-4135` (giữ `task-4496..4499`, `task-4136`) | **`29/12 15:44 / 19:05 VN`** |
+| **`F-PROMPT`** | Thêm khóa phạm vi `v2.1b` + tự tạm dừng riêng model bị cắt (`G9`) + thống kê cắt/trễ riêng từng nhánh (`9/9` preflight `\$0`) | `chay_pilot_c_prompt_v2_1.py` (`SCOPE_GUARD_RC=1`, `0` gọi API mới) | Chờ Owner chốt phạm vi `2` model |
+| **`F-QT`** | Đăng `V11400 §25`; khôi phục hiển thị backend `G8` MB & diễn tập khôi phục `S-HT` + `6` ngoại lệ | Commit mới trên kho công khai | Rà `6` ngoại lệ `29/12` |
+| **`21` mã còn lại** | Không đổi trạng thái (`0/25` đóng hẳn); giữ nguyên đủ mốc `D0/D+1/D+3/D+7` | `00_CHI_MUC_CHINH_S1_REF_CNT.md` Mục `7.A` | Theo lịch từng mã |
