@@ -807,3 +807,39 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
 - **Lớp kỹ thuật thêm vào `B` (không đổi số):** ghi bất biến `O_CREAT|O_EXCL`, biên nhận trước cutoff, replay offline, sổ truy nguồn `7` chặng (đã xuất đủ `9` ô `26–28/12`; ghi trung thực thiếu payload HTTP AI lịch sử).
 - **Lớp chọn số đo song song (`0` chi phí AI mới):** **`B1` (`D6 40%`)**, **`B2` (`SIMPLE_EQ_ELIG`)**, **`B3` (`SIMPLE_CNT_S1`)** — đều gắn nhãn `UNG_VIEN_GIU_DO_TIEN_CUU` (chưa nâng `FINAL` live).
 - **Tuyến E (`Pilot C-PROMPT v2.1`):** đã duyệt chi phí & qua tiền kiểm `8/8` (`\$0`). Biến môi trường khóa riêng hiện **chưa được nạp** trên máy chạy sandbox ⇒ chờ nạp khóa riêng ngoài chat để bắn cặp đầu tiên (`01–02/01/2027`). Không xin duyệt lại ngân sách.
+
+---
+
+## 23. Phụ lục 29/12 00:41 VN — Dừng sớm `SHADOW_V2 v2.2` (`3/15`), mở `B0/B1/B2/B3` trên nền `FINAL A`, kết quả lượt AI thật đầu tiên `Pilot C-PROMPT v2.1` (`2026-12-29 MN`, `\$0,1581`) & đính chính `3` điểm đọc `444` ô
+
+### 23.1. Chốt dừng sớm `SHADOW_V2 v2.2` (`SV2-WAVE1`)
+
+- **Trạng thái:** **`DỪNG SỚM — KHÔNG CHỌN LÀM ỨNG VIÊN`** ở mốc **`3/15` ngày (`9/45` ô)** theo chỉ thị Owner `29/12 00:33:31 VN` (không ghi là hoàn tất `15` ngày; giữ nguyên `100%` `45/45` tệp lịch sử, `0` xóa).
+- **Đã tắt lịch riêng của `v2.2` hai lớp:** hủy `4/4` timer lặp cũ của `v2.2` **và** đặt chốt chặn fail-closed trong relay ngoài `7` tệp lõi — thử thực tế `relay auto` trả **`STOPPED_EARLY_NO_ACTION`, `ai_calls_made=0`, `ssh_calls_made=0`**. Không ảnh hưởng `FINAL` hay lịch kiểm `29/12`.
+
+### 23.2. Mở Shadow mới trên nền `FINAL A` (`B0 / B1 / B2 / B3` — `0` chi phí AI mới)
+
+- **Kiểm chứng `B0 == A_LIVE` trên `2026-12-28` (`rehearsal`, chưa tính live):** đạt **`3/3` miền (`MN`, `MT`, `MB`)** khớp `100%` `A_LIVE`, ghi rõ nguồn chênh từng số (`chay_ung_vien_b_song_song.py`, `write-once O_CREAT|O_EXCL`).
+- **Đã mở lịch khóa & chấm tự động bắt đầu ngay `29/12/2026`:** **`15:46 VN`** (khóa `MN` trước xổ `16:15`), **`16:59 & 17:59 VN`** (khóa `MT`/chấm `MN`, khóa `MB`/chấm `MT`), **`18:52 VN`** (chấm `MB` + bảng ngày). Giữ nguyên `PB-22.0`, `3` AI, `4` ML và luồng `MB` chiều của `A`; **`B1` (`D6 40%`)**, **`B2` (`EQ_ELIG 1.0/0.75`)**, **`B3` (`CNT_S1`)** chạy song song không ghi đè `FINAL`.
+
+### 23.3. Lượt AI thật đầu tiên `Pilot C-PROMPT v2.1` (`2026-12-29 MN`, **chưa công bố số trước xổ `16:15`**)
+
+- **Đã tự kiểm tra khóa riêng ngoài chat (không in khóa, không dùng khóa `WebApp`):** khóa riêng đọc được và xác thực **`HTTP 200`** (`usage` trước lượt: `\$0,6167`, `is_free_tier=false`). **Không còn lỗi thiếu khóa.**
+- **Snapshot `PB-22.0` thật sau `F-BT` (`2026-12-29 MN`):** xác nhận có `Bạc Liêu, Vũng Tàu` và **đã loại `Bến Tre`** (`4.032` ký tự).
+- **Kết quả `3` cặp (`6` lượt, trước cutoff `15:45 VN`, chi phí thực tế `\$0,158111` / ngưỡng ngắt `\$22,50`, `opened_half_pairs=0`, `cost_unknown_halted=false`):**
+
+| Cặp (`2026-12-29:MN`) | Trạng thái | Model / Provider trả về | Chi phí USD (gồm `5,5%`) | Chẩn đoán thực tế quan sát được |
+|---|---|---|---:|---|
+| **`claude-opus-4-6`** | `INCOMPLETE` (`ERROR/ERROR`) | `anthropic/claude-opus-4.6` · `Claude Platform on AWS` | **`\$0,156824`** (`1/1` attempt) | **`HTTP 200`**, bị cắt cụt giữa phân tích (`1.652` / `1.699` ch, chưa tới `{...}`) do **`max_tokens=1200` quá nhỏ** |
+| **`gemini-2.5-flash`** | `INCOMPLETE` (`ERROR/ERROR`) | `null` | `\$0,000000` (`2/2` attempts) | **`HTTP 404`**: slug `google/gemini-2.5-flash` **không còn trên OpenRouter** (chỉ còn `-lite` / `-image` hoặc `google/gemini-3.5-flash`) — **cấm tự thay thế lén** |
+| **`gpt-oss-120b`** | `INCOMPLETE` (`ERROR/ERROR`) | `openai/gpt-oss-120b` · `Crusoe` | **`\$0,001287`** (`1/1` attempt) | **`HTTP 200`**, `content` rỗng (`0` ch) do model suy luận tiêu hết `max_tokens=1200` cho phần `reasoning` |
+
+- **Giữ trung thực mẫu số:** cả `3` cặp lỗi giữ nguyên biên nhận bất biến trong sổ `wave_20261229` (`\$0,158111` đã chi). **Hành động gỡ vướng:** tăng `max_tokens` lên **`16384`** (khớp mức cấu hình reasoning đã xác minh) và xin Owner chốt `1` dòng cho model Gemini (`google/gemini-3.5-flash` hay bỏ `gemini-2.5-flash` chạy `2` model còn sống trên OpenRouter) — **không tự thay thế model**.
+
+### 23.4. Đính chính `3` điểm đọc báo cáo `444` ô
+
+1. **Đổi nhãn `UNTOUCHED_HOLDOUT (168)` → `TAP_DANH_GIA_HOI_CUU`:** tách riêng **`159` ô lịch sử (`01/11–23/12`, từng nằm trong cửa sổ báo cáo cũ)** và **`9` ô đã xem (`26–28/12`)**; ghi rõ **`A = ACTIVE_LOCKED_LIVE`** (`A_live == replay` khớp `423/444` ô):
+   - **`159` ô lịch sử:** `A 53/86 (73/69/17)` · **`B1` `57/86` (`+13/-9 BT`, `z=+0,85, p=0,395`; `ST z=0,00`)** · **`B2` `61/96` (`+12/-4 BT`, `z=+1,93, p=0,053, VIF=1,09`; `ST z=+2,21, p=0,027`)** · **`B3` `60/92` (`+20/-13 BT`, `z=+1,19, p=0,235`)**.
+   - **`9` ô đã xem:** `A 1/5` · **`B1` `2/8` (`+1/-0 BT`, `+3/-0 ST`, `se_day=0` nên `z` không xác định)** · `B2` `2/3` (`ST z=-2,00`) · `B3` `3/6`.
+2. **Đối chiếu phép `LOO`:** `+5 BT` là **bỏ `H3` khỏi bản ghép `H3+P2+D6`** (`54/94 → 59/94`); `-4 BT` là **thử `H3` riêng so với `A`** (`50/97` vs `54/91`). Hai phép so khác nhau; chốt không đưa `H3` vào `B`.
+3. **`A` vs kỳ vọng ngẫu nhiên (`168` ô) & bỏ ngưỡng cố định `z > 2,9`:** `BT z=-0,372 (p=0,710, VIF=1,022)` · `ST z=-0,303 (p=0,762, VIF=0,875)` ⇒ **không chứng minh `A` kém ngẫu nhiên có ý nghĩa**.
