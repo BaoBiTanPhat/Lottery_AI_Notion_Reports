@@ -6,7 +6,7 @@
 > - **Nội dung đúng:** cụm chính xác là **`"bản công bố kết quả chính thức của đơn vị xổ số phát hành"`** (trang công bố chính thức, bản PDF hoặc ảnh bảng kết quả do đơn vị xổ số phát hành công bố) — **không** phải hóa đơn, hồ sơ kế toán hay giấy tờ nội bộ của doanh nghiệp Owner. Agent Code tự tra nguồn công khai trước và ghi đủ **`ngày, đài, giải, giá trị WebApp đã lưu, giá trị công bố, link nguồn`**; chưa tìm được nguồn thì ghi **`CHƯA_XÁC_MINH`**. Owner chỉ duyệt phương án hiệu chỉnh từng ô khi đã có bằng chứng; **không yêu cầu Owner gửi giấy tờ doanh nghiệp** và **không sửa DB khi chưa có quyết định riêng**.
 > - **Quyết định đã dựa trên câu mơ hồ cũ:** `không có` (chưa có ô DB nào bị sửa hay quyết định nào căn cứ vào cụm từ cũ).
 
-> **Phạm vi bản này:** Bản báo cáo **đã lọc sạch thông tin bảo mật và hạ tầng** cho mốc phiên **`2026-12-28 10:45 VN`** (gồm bản gốc `21:15`, đính chính `PRJ-RETRACTION-001` tại `af90fc5`, phụ lục `S-DASH v1.2 / S-HIST / S-EVAL1` tại mục `10` từ `9bac1ba`, và phụ lục kết quả `F-539a` / `scope15 22:35` / tiền kiểm `F-BT` / khung dự kiến `S-DASH` tại mục `11`). Chỉ công bố tài liệu trên kho Reports; **không** đẩy kho mã nguồn, **không** đăng bù `12` bản cũ (`V11386–V11388`, `V11390`, `V11392–V11399`), **không** sửa bản `V10925` (`FU-550`), **không** nêu số dự đoán chưa xổ.
+> **Phạm vi bản này:** Bản báo cáo **đã lọc sạch thông tin bảo mật và hạ tầng** cho mốc phiên **`2026-12-28 19:05 VN`** (gồm bản gốc `21:15`, đính chính `PRJ-RETRACTION-001` tại `af90fc5`, phụ lục `S-DASH v1.2 / S-HIST / S-EVAL1` tại mục `10`, phụ lục sáng `28/12` tại mục `11`, và **phụ lục kiểm toán giữa kỳ `45` ô tại mục `12`**). Chỉ công bố tài liệu trên kho Reports; **không** đẩy kho mã nguồn, **không** đăng bù `12` bản cũ (`V11386–V11388`, `V11390`, `V11392–V11399`), **không** sửa bản `V10925` (`FU-550`), **không** nêu số dự đoán chưa xổ.
 
 ## 1. Tóm tắt
 
@@ -205,3 +205,36 @@ Các chỉ thị quản trị và kỹ thuật đã được Owner chốt trong 
 - **`19:10 VN`:** kiểm chỉ đọc kỳ xổ thật `28/12` để xác nhận **`D0`** cho `F-539a`.
 - **`22:48–23:27 VN`:** triển khai có điều kiện riêng **`F-BT`**, rồi chạy kiểm lại nền cho **`S-DASH v1.2`**.
 - **Ngoại lệ giữ nguyên `CHƯA_ĐỐI_SOÁT`:** `H0018/H0020/H0021` (`29/12`) · `modelVersion` lịch sử Google `FINAL` (sau `29/12`) · `QD-056` · `QD-104` · `12` báo cáo cũ thiếu · `FU-550`.
+
+## 12. Phụ lục kiểm toán giữa kỳ 28/12 19:05 VN — Đính chính mốc chu kỳ (Ngày 3/15), ma trận 45 ô, khôi phục offline 9/9 ô & kiểm tra thực tế FINAL/WebApp
+
+> **Đính chính mốc thời gian thật:** Xác minh trực tiếp trên đồng hồ hệ thống lúc **`28/12/2026 ~19:00 VN`**: **chu kỳ live `SV2-WAVE1` (`26/12/2026 → 09/01/2027`) CHƯA kết thúc — hiện mới là Ngày `3/15` (`9/45` ô đã chấm, `36/45` ô `29/12 → 09/01` là `CHUA_DEN_NGAY`).** Giữ nguyên toàn bộ lịch live `12` ngày còn lại.
+> **Rà soát độc lập:** **`CHƯA RÀ SOÁT ĐỘC LẬP`** bởi người không trực tiếp triển khai.
+
+### 12.1. Tổng hợp một trang kiểm toán giữa kỳ (`28/12 19:05 VN`)
+
+| Hạng mục | Số liệu thực tế đã xác minh |
+|---|---|
+| **Ma trận `45` ô dự kiến (`15` ngày × `3` miền)** | **Dự kiến `45` · đến hạn `9` · có đủ bằng chứng `9` · ô thiếu/lỗi `0` · chưa đến ngày `36`** (giữ nguyên mẫu số `45`, không bổ sung hồi tố) |
+| **Đối chiếu máy Shadow ↔ bản lưu ngoài máy** | **`45/45` tệp khớp `100%` SHA-256 (`0` lệch)**; đã đóng băng checkpoint ngoài máy kèm bản sao bộ chấm `v2.2` |
+| **Khôi phục & chấm lại offline (`S-HIST`)** | **`9/9` ô · `63/63` nhánh khớp `100%` (`0` lệch)** — nhãn **`CHECKPOINT_3OF15_DAYS_OFFLINE_PASS_NOT_FULL_WAVE`** *(không thay thế đợt cuối `15/15` trước `12/01/2027`)* |
+| **Hiệu quả ghép cặp `SHADOW_BASE` ↔ `FINAL` (`S-EVAL1`)** | **BT (`n=8/9`):** `2/8 (25,0%)` vs `1/8 (12,5%)` (cứu `2` / mất `1` / cùng trúng `0` / cùng trượt `5`, `p=1.0`) · **ST (`n=6/9`):** `4/6 (66,7%)` vs `5/6 (83,3%)` (cứu `0` / mất `1` / cùng trúng `4` / cùng trượt `1`, `p=1.0`) → **`CHUA_DU_BANG_CHUNG (RM-04)`** |
+| **Phụ trợ `S-EVAL1` (`Q2 / Q3 / Q4`)** | `deepseek-v4-pro` trễ **`8/9`**, `deepseek-v4.1-flash` trễ **`1/9`**, `claude-opus-4.6` trễ **`0/9`** (trễ không tính thua); **`Opus P0 = P1` BT `9/9`, cặp `7/9`**; **`TOTAL_SHADOW_WITH_CS == SHADOW_BASE` `9/9`** |
+| **Hai link `S-DASH`** | **CHƯA CÀI (`404`)** — kiểm trực tiếp cả `2` route trang & API đều `404` (`đã cài=CHƯA · bàn giao=CHƯA · D0=CHƯA · đủ 7 ngày=CHƯA`). Dự kiến đêm **`29/12 22:48–23:27 VN`** (dời `30/12` nếu `F-BT` dời/trượt) |
+| **`F-539a` (`D0` thật `28/12`)** | **`NGHIỆM_THU_BAN_ĐẦU / THEO_DÕI_7_NGÀY`** (`D0=28/12 ĐẠT` luồng ghi hợp lệ: **`6/6` đài** `MN 3 / MT 2 / MB 1`, `3.168` dòng log `0` Traceback/`0` Error/`0` quarantine; *chưa có ca dữ liệu sai tự nhiên kích hoạt trên production*) → `D+1=29/12 · D+3=31/12 · D+7=04/01/2027` |
+| **`F-BT` · `FU-545` · `FU-496`** | `F-BT`: **chưa cài** (lịch đêm riêng `28/12 22:48–23:27`) · `FU-545`: đã cài, ngày `28/12` có `4` lượt `303`, **`0` đăng nhập lại thành công** · `FU-496`: đã cài, chưa nghiệm thu đủ `7` trang thật |
+| **Sự cố `S-DEV` (đã chốt nguyên nhân gốc)** | Cả `4/4` nhóm lịch gốc vẫn sống ngầm và nổ đúng giờ (trước chỉ ẩn trên giao diện danh sách sau nén ngữ cảnh); đã hủy đủ `4/4` bản trùng, `0` chồng giờ |
+| **Sổ lũy kế & `6` ngoại lệ** | **`25/25` mã còn mở (`0` đóng hẳn, `0` rơi dòng)** + giữ đủ `QD-056`, `QD-104`, `H0018/H0020/H0021`, `modelVersion` lịch sử, `12` bản báo cáo cũ thiếu, `FU-550` |
+
+### 12.2. Ngoại lệ `6` mục ngoài bảng chính (giữ nguyên mở, đủ `7` trường tóm tắt)
+
+- **`QD-056` (`RM-01`):** `KHÔNG_KẾT_LUẬN_ĐƯỢC` (DB cục bộ cũ `> 6h`) → Agent Code đồng bộ chỉ đọc & chạy lại sổ quyết định, hạn `29/12`.
+- **`QD-104` (`RM-19`):** `ACTIVE` lệch thực tế sau khi dừng Hermes → Owner duyệt đóng riêng, hạn `29/12`.
+- **`H0018/H0020/H0021`:** `CHƯA_ĐỐI_SOÁT` (thiếu bản gốc `3` báo cáo) → Owner/Agent Code giữ nhãn nếu chưa tìm thấy bản gốc, hạn `29/12`.
+- **`modelVersion` lịch sử Google `FINAL`:** `CHƯA_ĐỐI_SOÁT` (không suy diễn từ tên model vì DB/trace từ `01/12` không lưu) → phiếu riêng thêm log lượt mới sau `29/12`.
+- **`12` báo cáo cũ thiếu (`V11386–V11388`, `V11390`, `V11392–V11399`) & `FU-550` (`V10925`):** giữ mở chờ Owner cấp quyền đăng riêng từng nhóm.
+
+### 12.3. Việc Owner cần quyết ngay (không cần quyết thêm cho đêm `28/12`)
+
+- **Không cần duyệt thêm tối `28/12`:** giữ lịch `F-BT` đêm `28/12 22:48–23:27 VN` và chu kỳ live Ngày `4–15/15`.
+- **Các việc chờ quyết riêng sau `28/12`:** đóng `QD-104` · quyền `12` báo cáo cũ / `FU-550` / push kho mã · chọn thời điểm kiểm `FU-545` & `FU-496` (`7` trang thật) · quyết định từng gói `F-PROMPT` / `F-ML` / `FU-546` / Linux lab `FU-493-CORE`.
