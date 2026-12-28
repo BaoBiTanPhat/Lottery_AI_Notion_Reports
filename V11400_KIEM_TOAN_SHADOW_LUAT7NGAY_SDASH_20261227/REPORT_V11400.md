@@ -647,3 +647,40 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
 4. **Dữ liệu gửi ra ngoài:** chỉ kết quả xổ số công khai `3` miền tại cutoff + prompt khóa; `0` bí mật/dữ liệu nội bộ; `0` ghi DB chính / web chính / lịch live.
 5. **Ngày bắt đầu & đóng băng:** dự kiến `01–02/01/2027` (sau `F-BT` / `S-DASH` và tiền kiểm sandbox); đóng băng cấu hình suốt đợt.
 6. **Chấm & dừng:** đo riêng `BT`, `ST (0/2 · 1/2 · 2/2)`, chất lượng số phụ, đúng hạn, ghép cặp; dừng ngay nếu chạm `90%` trần, lỗi/trễ `>15%` liên tiếp `2` ngày hoặc rò dữ liệu sau xổ; hết đợt bằng chứng yếu ⇒ báo **`CHƯA ĐỦ BẰNG CHỨNG`**.
+
+
+## 18. Phụ lục 28/12 23:17 VN — Kết quả `F-BT` sau cài đã lọc, đối chiếu `S-DASH` `3` nhóm tệp, tách bảng `8 BT / 6 ST`, phương án trước retrain `03/01` & Phiếu sandbox `C-PROMPT v2`
+
+> **Ba trạng thái tách riêng (không gộp):** **(1) `F-BT`:** `ĐÃ_TRIỂN_KHAI` (`28/12 22:50:14`, đạt `RM-16`) — **`29/12 kiểm D0`**, chưa ghi `D0 đạt`. **(2) `S-DASH`:** chốt lịch đêm `29/12 22:48–23:27 VN` — **chưa cài, chưa mở**. **(3) `A–B–C` & cổng retrain:** mới thử trên bản sao dev, chưa đổi `FINAL` / `7` tệp lõi `SHADOW_V2 v2.2`.
+
+### 18.1. `F-BT` — Kết quả triển khai đã lọc (`28/12 22:50:14 VN`)
+
+- Đạt toàn bộ tiền kiểm & `RM-16`: bản sao lưu đầy đủ trước cài, `py_compile` `7/7`, test hàm quy tắc (`MN T3`: `play=['Vũng Tàu','Bạc Liêu']`, `excl=['Bến Tre']`; kiểm soát âm tính `MN T4` & `MT T3`: `excl=[]`), dịch vụ ổn định (`/api/health 200` sau `7,04s`, **`0` Traceback**, **`24` việc lịch**, **`4/4` bảng khóa khớp `100%` số dòng/băm/schema**).
+- **Trạng thái sổ:** **`29/12 kiểm D0`** (chưa ghi `D0 đạt`; chỉ tính `D+1/D+3/D+7` từ `D0` thực tế của kỳ MN Thứ Ba `29/12`).
+
+### 18.2. `S-DASH v1.2` — Chốt ca `29/12 22:48–23:27 VN`, `3` nhóm tệp & `2` mốc nghiệm thu
+
+- **Kiểm áp bản vá trên nền thật sau `F-BT`:** `git apply --check --ignore-space-change rc=0`, `stderr=""`.
+- **`3` nhóm tệp đối chiếu:** **(1) Tệp kiểm nền:** `15` tệp (`main.py` + `14` HTML; `login.html` & `user-view.html` không sửa); **(2) Tệp bị sửa:** `13` tệp (`main.py` + `12` HTML thanh bên); **(3) Tệp tạo mới:** `1` tệp giao diện (`shadow-dashboard.html`) + `1` gói JSON riêng ngoài DB.
+- **Tách `2` mốc nghiệm thu:** **Mốc 1 — Bàn giao truy cập** (Owner mở được `/admin/shadow` & `/admin/shadow/compare` trên điện thoại bằng `1` phiên admin) ≠ **Mốc 2 — Nghiệm thu dữ liệu** (xem kỳ cũ `26–28/12`, có gói thật cập nhật `29/12`, không mất lịch sử → mới chốt `D0` và đếm `D+1/D+3/D+7`).
+
+### 18.3. Tách bảng `A–B–C` (`9` ô vs `8 BT / 6 ST`), chống rò `F-ML` & phương án trước retrain `03/01/2027`
+
+- **Bảng ghép cặp hợp lệ (`8` BT / `6` ST đủ `lock`, *chỉ mô tả `RM-04`*, lưu ý chênh cutoff `FINAL` vs `Shadow`):**
+  - `A — FINAL`: `BT 1/8`, `ST 0/2=1 · 1/2=5 · 2/2=0` (**`≥1/2 = 5/6`**)
+  - `B — Shadow v2.2`: `BT 2/8`, `ST 0/2=2 · 1/2=4 · 2/2=0` (**`≥1/2 = 4/6`**)
+  - `C — FINAL + cân bằng 3 họ 1/3`: `BT 3/8`, `ST 0/2=3 · 1/2=2 · 2/2=1` (**`≥1/2 = 3/6` — ST giảm so cả `A` và `B`**)
+  - *(Tách riêng khỏi bảng mô tả đủ `9` ô ở `## 17.4`: khớp `9/9` là tái lập đầu ra của `A`, không phải xác nhận cả `9` ô đủ lock; **không** nâng `C`.)*
+- **`F-ML` chống rò & khóa phiên bản:** `holdout_eval` (`30d` cuối) không dùng cho train, scaler, siêu tham số hay chỉnh ngưỡng của cả bản đối chứng lẫn ứng viên; **`3/9 CANDIDATE_ACCEPT` không phải quyền đưa model lên `FINAL`**. Khóa bộ phiên bản production thật: `python 3.10.12 · numpy 2.2.6 · pandas 2.3.3 · sklearn 1.7.2 · lightgbm 4.6.0 · xgboost 3.2.0 · joblib 1.5.3 · torch 2.11.0+cpu`.
+- **Phương án trước kỳ retrain `03/01/2027 02:00 VN` *(không tự tắt lịch production)*:** **(1) Khuyến nghị:** giữ lịch + kiểm chỉ đọc `03/01 02:20` so checkpoint `28/28` tệp cũ vs bản mới `03/01` trên tập kiểm độc lập (phát hiện thoái hóa nặng ⇒ trình Owner phục hồi `< 60s` trước `05:00`); **(2) Dự phòng:** chỉ hoãn sạch bằng `patch_fu493_pause_caller.diff` vào đêm trống `30–31/12` nếu Owner duyệt riêng.
+
+### 18.4. Phiếu sandbox `C-PROMPT v2` — Đã sửa toán học ngân sách (`14` ngày / trần `\$25`, *CHƯA DUYỆT*)
+
+- **Phạm vi khóa chặt:** CHỈ đo `2` biến thể prompt (`P_FINAL_GOC` vs `P_C1_2SO_CO_DIEU_KIEN`) trên `3` AI thật (`14` ngày = **`252` lượt = `126` cặp = `84` lượt/model**).
+- **Dự toán theo token thật `20–28/12` & giá OpenRouter:**
+  - `claude-opus-4-6` (`\$5/\$25` per `1M`): TB `\$9,07` · mức cao `\$14,11` · +`20%` retry = **`\$16,93`**
+  - `gemini-2.5-flash` (`\$0,30/\$2,50` per `1M`): TB `\$0,65` · mức cao `\$1,06` · +`20%` retry = **`\$1,27`**
+  - `gpt-oss-120b` (`\$0,09/\$0,36` per `1M`, gồm reasoning): TB `\$0,32` · mức cao `\$0,46` · +`20%` retry = **`\$0,56`**
+  - **Tổng `252` lượt:** TB `\$10,04` · mức cao `\$15,63` · +`20%` retry `\$18,76` · +`5,5%` phí = **`\$19,80`**.
+- **Trần cứng & giữ chỗ theo cặp:** trần **`\$25,00`**, ngưỡng ngắt `90%` = **`\$22,50` > `\$19,80`** (khắc phục lỗi `\$30,24 > \$27` bản `v1`). Trước khi gọi bất kỳ cặp nào, giữ chỗ chi phí tối đa cả đôi (`\$0,36` Opus · `\$0,03` Gemini · `\$0,015` GPT-OSS); vượt `\$22,50` thì **không mở cặp mới**.
+- **Xử lý mất cặp & kết luận:** `1` nhánh trễ/lỗi ⇒ loại cả đôi (`INCOMPLETE_PAIR_LATE_OR_ERROR`), luôn báo đủ mẫu dự kiến (`126` cặp / `252` lượt). Đo `3` thước chất lượng số phụ (`secondary_only_hit_rate`, `secondary_rescue_rate`, `net_bt/st_delta`). Cần **`>= 85%` cặp hoàn chỉnh (`>= 107/126`)**; không đủ ⇒ kết luận **`CHƯA ĐỦ BẰNG CHỨNG`**.
