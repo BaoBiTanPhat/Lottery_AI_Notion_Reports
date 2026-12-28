@@ -740,3 +740,34 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
 | **Tổng tệp thư mục model live (`27/12`)** | **`32` tệp** | `28` tệp trên + `3` `meta_learner_*.pkl.bak` + `1` `.last_optimizer_run` |
 
 - **Lưu ý:** `pre_retrain` `27/12` chỉ chứng minh **khả năng đọc artifact**, không mặc nhiên là bộ quay về `03/01`. Trước `03/01 02:00` phải chụp checkpoint mới từ đúng bộ đang phục vụ + diễn tập khôi phục kèm kiểm dự đoán; ưu tiên trình Owner **A2** (hậu kiểm + phục hồi theo lệnh tay có người trực & manifest/diễn tập) hoặc **B** (hoãn riêng đêm `30–31/12`) trước **`31/12 20:00 VN`**. Không tự tắt lịch hay tự phục hồi.
+
+---
+
+## 21. Phụ lục 29/12 00:01 VN — Duyệt chi phí & tiền kiểm chương trình gọi API thật `C-PROMPT v2.1` (`8/8`, `\$0`), diễn tập khôi phục + dự đoán `12/12` `F-ML`, kiểm toán tái hiện `Tuyến A` `6` chặng & tách hạn `S-EVAL1`
+
+### 21.1. `Pilot C-PROMPT v2.1` — Trạng thái mới & tách hạn
+
+- **Trạng thái ghi sổ:** **`ĐÃ DUYỆT CHI PHÍ — ĐÃ QUA TIỀN KIỂM CHƯƠNG TRÌNH GỌI API THẬT (8/8, \$0) — CHỜ MỐC MỞ 01/01 HOẶC 02/01/2027 (CHƯA CHẠY AI THẬT)`**. *Đã duyệt chi phí không đồng nghĩa đã chạy.*
+- **Ràng buộc đã khóa:** `14` ngày duy nhất, `3` model (`claude-opus-4-6`, `gemini-2.5-flash`, `gpt-oss-120b`), tối đa `126` cặp / `252` lượt, trần cứng `\$25`, ngắt thực tế `\$22,50` (`spent + in_flight + pair_reserve + 5,5%` phí + retry), **`0` tự gia hạn**, **nạp tiền tự động không nâng trần**, **`0` mở nửa cặp**, **`COST_UNKNOWN_FAIL_CLOSED`** (thiếu thông tin chi phí ⇒ dừng mở cặp mới).
+- **Kết quả tiền kiểm trên CHÍNH chương trình sẽ gọi API (`chay_pilot_c_prompt_v2_1.py --mode preflight-dry-run`, `sha16=d49b853981b6388f`, `0` gọi API thật, `\$0`, `0` nửa cặp):** **`8/8` ĐẠT**:
+  - `G1` Khóa diff đúng `1` điều khoản số phụ (trích AST `PB-22.0`, chặn sửa lén system prompt) · `G2` Trần `\$22,50` tính `in_flight`, bỏ qua `auto_topup_enabled=True`, chặn mở nửa cặp, lưu trạng thái bền vững trên đĩa · `G3` `COST_UNKNOWN_FAIL_CLOSED` · `G4` Tối đa `1` retry/lượt + cộng chi phí mọi attempt · `G5` `1` nhánh trễ/lỗi ⇒ gắn `INCOMPLETE_PAIR_LATE_OR_ERROR`, giữ mẫu số · `G6` Ghi bất biến `O_CREAT|O_EXCL` đủ nguyên văn prompt, model ID nhận về, provider, mã băm snapshot & biên nhận (`0` phụ thuộc máy ngoài sắp hết hạn `15/01`) · `G7` Cổng mẫu `>= 108/126` tổng & `>= 36/42` mỗi model · `G8` Chấm `2` mẫu số số phụ & `3` nhãn kết luận (`CO_CAI_THIEN` / `KHONG_THAY_CAI_THIEN` / `CHUA_DU_BANG_CHUNG`).
+- **Tách rạch ròi `2` mốc hạn (không gộp):**
+  - **Tổng kết Đợt 1 Shadow `15` ngày (`S-EVAL1`):** **`10–12/01/2027`**.
+  - **Chốt kết quả `Pilot C-PROMPT v2.1` (`F-PROMPT`):** sau kỳ cuối **`14/01/2027`** *(nếu mở `01/01`)* hoặc **`15/01/2027`** *(nếu mở `02/01`)*.
+
+### 21.2. `F-ML` — Diễn tập khôi phục + dự đoán thật `12/12` chỉ đọc vào thư mục tạm
+
+- **Kết quả (`29/12 00:00:48 VN`):** **`PASS_12_OF_12_TMP_RESTORE_AND_PREDICT_READONLY`** (`9,933s` tổng, `0` ghi live, `0` `NaN`/hằng số).
+  - Sao chép **`28/28` tệp phục vụ** (`serving_28_manifest_sha16 = 2da443c2887ca9aa`, tách `4` tệp phụ `.pkl.bak`/optimizer) sang thư mục tạm, đối chiếu SHA-256 **`28/28`**, ép `MODEL_DIR` trong RAM trỏ duy nhất vào thư mục tạm, chạy **`12/12`** cặp `(4 model × 3 miền)` trên ngày `2026-12-28` chỉ đọc + `4` lượt đối chiếu chiều `MB` sau `MT`, xóa sạch thư mục tạm (`cleanup=True`), xác nhận **`32/32` tệp live `pre == post`** và **`4/4` bảng DB `pre == post`**.
+- **Quy tắc trước kỳ retrain Chủ Nhật `03/01/2027 02:00`:** trình Owner chọn **A2** (giữ lịch + hậu kiểm `02:20` + phục hồi theo lệnh tay) hoặc **B** (hoãn riêng `30–31/12`) trước **`31/12 20:00 VN`**. Nếu giữ lịch `03/01 02:00`, ngay trước job phải xác minh manifest live vẫn khớp **`2da443c2887ca9aa`**; nếu khác dù `1` tệp phải chụp mới và diễn tập lại. **Hậu kiểm `02:20` không ngăn lần ghi đè đầu tiên.**
+
+### 21.3. Kiểm toán tái hiện `Tuyến A` đầu-cuối (`6` chặng, snapshot `26–28/12`)
+
+| Chặng | Kết quả | Ghi chú trung thực |
+|---|---|---|
+| **1. Dữ liệu đầu vào (`26–28/12`)** | **Khớp `9/9` ô (`21/21` dòng)** | Dùng bản trích chỉ đọc production; DB máy dev cũ không thay thế được |
+| **2. Luật miền–thứ–đài (`F-BT`)** | **Chờ kỳ Thứ Ba thật (`29/12`)** | `26–28/12` không rơi vào Thứ Ba; kiểm `D0` trên kỳ `MN` thật `29/12` |
+| **3. Prompt `PB-22.0`** | **Không thể tái lập HTTP lịch sử** | DB không lưu payload HTTP AI lịch sử + LLM không tất định; bản tái dựng dùng làm đối chứng gốc cho pilot, không gọi là payload lịch sử |
+| **4. `4` model ML thật (`28/12`)** | **`MT 4/4` khớp · `MB` chiều `4/4` khớp · `MN 4/4` lệch có chủ đích** | `MN` lệch vì diễn tập chạy SAU khi cài `F-BT` (`28/12 22:50`), nên cửa sổ lịch sử `MN` Thứ Ba đã lọc `Bến Tre` (chứng minh `F-BT` tác động đúng `MN`, `0` ảnh hưởng phụ `MT/MB`) |
+| **5. Lọc `11 → 10` `output-eligible`** | **Khớp `9/9` ô** | `combo-no-token` bị loại đủ `9/9`; ở `3` ô (`26/12:MT`, `27/12:MN`, `27/12:MT`), `gpt-oss-120b` trả `SKIP` nên còn `9` model góp điểm vào bảng phân rã |
+| **6. Tổng hợp `v1_aggregated_top1`** | **Khớp `9/9` BT & `9/9` lô-2** | Mẫu ghép cặp hợp lệ với Shadow vẫn giữ tách riêng (`8/9` BT, `6/9` ST) do thiếu lock `MN` và chênh cutoff |
