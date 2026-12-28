@@ -598,3 +598,52 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
 | `hit_level='G8'` MB | `87` dòng lịch sử | **`FINAL`** | Chấm thẳng từ `prizes_json` | **`BỎ`** | Giữ phiếu vá backend riêng cho `FINAL` |
 
 *(Hai ca truy vết trọn dòng `MN 28/12` và `MB 28/12` chi tiết nằm ở mục `3.1` hồ sơ nội bộ.)*
+
+
+## 17. Phụ lục 28/12 22:32 VN — Kế hoạch làm lại Tuyến `A–B–C`, `3` đầu việc ưu tiên (`F-ML` cổng retrain, mổ xẻ `MB 99–26`, đối chứng `9` ô) & Phiếu duyệt sandbox AI `2–3` tuần
+
+> **Trạng thái:** **`ĐÃ HOÀN TẤT BẢN SAO & ĐỀ CƯƠNG — CHƯA GỌI AI TRẢ PHÍ, CHƯA ĐỔI FINAL, GIỮ NGUYÊN 7 TỆP LÕI SHADOW V2.2`**. Giữ `SHADOW_V2 v2.2` ở vai trò **đo và đối chứng (Tuyến B)**, không nâng lên `FINAL`.
+
+### 17.1. Kiến trúc `3` tuyến (`A — B — C`)
+
+- **Tuyến A (`FINAL` đối chứng):** tái hiện đúng `10` phiếu `output-eligible` (`v1_aggregated_top1`) — khớp **`9/9` BT & `9/9` lô-2** của `26–28/12` *(ghi rõ phần chưa tái dựng: payload HTTP lịch sử AI và chênh cutoff `FINAL` vs `Shadow`)*.
+- **Tuyến B (`Shadow v2.2`):** giữ nguyên `7` tệp lõi + lịch Đợt 1 (`9/45` ô `SCORED_OK`) để đo chi phí, độ trễ và độ lệch so với `FINAL`.
+- **Tuyến C (`FINAL + đúng 1 yếu tố`):** đổi đúng `1` biến mỗi nhánh (`C-PROMPT`, `C-ML`, `C-TOTAL`, `C-PHUC`).
+
+### 17.2. `F-ML` — Prototype cổng nhận/từ chối model sau retrain (`70/15/15`, bản sao dev)
+
+- **Phạm vi:** chạy `100%` cục bộ trên bản sao dev (`200` ngày/miền, `2025-07-30..2026-02-14`, `0` ghi đè model thật, **`0` chạy huấn luyện trên máy chủ đang phục vụ**). Tách cứng `3` tập không chồng lấn: `train 70%` (`baseline_old 60%`) · `val_earlystop 15%` · `holdout_eval 15%` (`30` ngày cuối, `0` chồng lấn).
+- **Chứng minh chặn `RM-15` (`4/4` ca giả lập đều chặn `KEEP_CURRENT`):** `constant_pred` · `nan_pred` · `inverted_auc_degraded` (`LL 1.161 > 0.542+0.005`) · `missing_feature_cols`.
+- **Kết quả `9` cặp trên cùng `holdout_eval 30d`:** `3/9` **`CANDIDATE_ACCEPT`** (`MN rf`, `MT meta`, `MT rf`) · `2/9` **`CANDIDATE_REJECT_KEEP_CURRENT`** (`MN meta`: `AUC 0.5053→0.4933`; `MT xgb`: `BT@1 7/30→5/30`) · `4/9` **`INVESTIGATE_DRIFT_HOLD_PROMOTION`** (`MN xgb` và **cả `3/3` cây/meta `MB` đều `<0.50` ở cả cũ lẫn mới: `0.452–0.492`**).
+- **`LSTM 70/15/15` (dẫn bằng chứng PyTorch thật đã kiểm trước đó):** `Train 56 / Val 12 / Test 12`, `scaler_leak_diff=0.0`, `auc=0.5226`, `val_loss=0.2648`.
+- **Lưu ý phiên bản:** khi nạp kiểm chỉ đọc model cũ có cảnh báo lệch `scikit-learn 1.8.0 → 1.9.1`; cổng thật trên máy chủ bắt buộc khóa đúng phiên bản thư viện & đủ `10` trường sổ mốc dữ liệu (`data_cutoff_date`, `feature_set_version`, `split_boundaries`, `old/candidate sha256`, metrics cũ/mới, `decision`, `reasons`, `rollback_path`).
+
+### 17.3. `F-PROMPT / F-TOTAL` — Mổ xẻ định lượng quyết định `MB 28/12`: `99–26`
+
+- **Mắt xích dữ liệu → model:** `05:00` (chưa có KQ ngày) → `16:39` (`+MN 3 đuôi`) → `17:30` (`+MT 2 đuôi: 97, 26`, **không retrain**). **`XGBoost / Meta-Learning / Random Forest / Smart-ML` tự đổi sang `99` qua `cross_region_momentum`** (**KHÔNG** do boost `LSTM`); **boost `+0.05` của `LSTM`** chỉ đổi trực tiếp `lstm` (`97: 0.5035→0.5535`, `26: 0.4983→0.5483`, vẫn rơi `LOW -4.7% → top-10`) và lan sang `smart-ensemble` (`overlap=['07']`, `#2='97'`). `3` AI + `combo-super` chạy `1` lần lúc `17:30:45`; `combo-no-token` bị lọc (`11→10`).
+- **Mắt xích điểm & kết luận phản thực (`bundle 1518`):**
+  - **`99` (`#1`, `0.1417`, `BT WIN`):** `xgboost (0.0797) + meta-learning (0.0436) + smart-ml (0.0185)` — **`100%` họ cây/meta lặp cùng tín hiệu (`0%` AI, `0%` LSTM boost)**; dù cả `3` model đó đều `AUC < 0.50` ngày `27/12`.
+  - **`26` (`#2`, `0.1000`, `LOSE`):** `lstm (0.0587) + gemini-2.5-flash (0.0413)` — nếu không có boost `LSTM`, `26` chỉ còn `0.0413` (**tụt xuống hạng `#10`**).
+  - Các hạng tiếp: `97 (0.0854)`, `07 (0.0823)`, `58 (0.0801)`, `79 (0.0656)`, `89 (0.0618)`, `90 (0.0538)`, `83 (0.0475)`, `16 (0.0468)`.
+
+### 17.4. `S-EVAL1 + F-TOTAL` — Đối chứng `9` ô `26–28/12`: Tuyến A vs B vs C-TOTAL *(chỉ mô tả, `RM-04`)*
+
+- **Độ lệch trọng số phát hiện ở Tuyến A (`FINAL`):** **`ML_TREE_META` (`5` phiếu dẫn xuất cùng họ) đang chiếm `47.8%–68.3%` tổng điểm**, lấn át `AI_TOKEN` (`15.7%–37.2%`) và `ML_SEQ_COMBO` (`13.2%–19.4%`).
+- **Biến thể cô lập `1` yếu tố (`C-TOTAL`):** giữ nguyên `100%` `10` phiếu `FINAL`, chỉ cân bằng tổng trọng số mỗi họ = **`1/3`**:
+
+| Tuyến (`n=9`, **CHỈ MÔ TẢ — CHƯA CHỐT THẮNG**) | `BT` | `ST 0/2 · 1/2 · 2/2` | `ST ≥ 1/2` |
+|---|---:|---:|---:|
+| **A — `FINAL` đối chứng** (`9/9` khớp bundle) | `1/9` | `4 · 5 · 0` | `5/9` |
+| **B — `Shadow v2.2` (`SHADOW_BASE`)** | `2/9` | `3 · 6 · 0` | `6/9` |
+| **C — `FINAL + cân bằng 3 họ 1/3`** | `4/9` | `4 · 4 · 1` | `5/9` |
+
+*(Ghi chú: so ghép cặp chính thức `A ↔ B` giữ nguyên mẫu số `8` BT / `6` ST đủ `lock`.)*
+
+### 17.5. Phiếu trình duyệt `1` lần — Đợt gọi AI thật sandbox `2–3` tuần *(CHƯA CHẠY)*
+
+1. **Model AI:** `3` model đang bật trên `FINAL` (`claude-opus-4-6`, `gemini-2.5-flash`, `gpt-oss-120b`), khóa phiên bản & timeout.
+2. **Số lượt:** `14` ngày (`252` lượt = `14 × 3 × 3 × 2` nhánh prompt) hoặc `21` ngày (`378` lượt); lưu đủ prompt, raw JSON, độ trễ, lỗi, fallback và chi phí.
+3. **Trần chi phí cứng:** ước tính `\$0,06–\$0,12/lượt`; **trần `\$30` (`2` tuần) / `\$45` (`3` tuần)**, tự ngắt ở `90%`.
+4. **Dữ liệu gửi ra ngoài:** chỉ kết quả xổ số công khai `3` miền tại cutoff + prompt khóa; `0` bí mật/dữ liệu nội bộ; `0` ghi DB chính / web chính / lịch live.
+5. **Ngày bắt đầu & đóng băng:** dự kiến `01–02/01/2027` (sau `F-BT` / `S-DASH` và tiền kiểm sandbox); đóng băng cấu hình suốt đợt.
+6. **Chấm & dừng:** đo riêng `BT`, `ST (0/2 · 1/2 · 2/2)`, chất lượng số phụ, đúng hạn, ghép cặp; dừng ngay nếu chạm `90%` trần, lỗi/trễ `>15%` liên tiếp `2` ngày hoặc rò dữ liệu sau xổ; hết đợt bằng chứng yếu ⇒ báo **`CHƯA ĐỦ BẰNG CHỨNG`**.
