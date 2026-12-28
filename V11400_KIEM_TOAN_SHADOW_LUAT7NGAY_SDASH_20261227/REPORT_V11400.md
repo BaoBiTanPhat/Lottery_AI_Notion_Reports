@@ -260,7 +260,7 @@ Các chỉ thị quản trị và kỹ thuật đã được Owner chốt trong 
 | **`MT`** | `claude-opus-4-6` (`39831`, **`59` — 1 số `CHOT_1_SO`, `LOSE`**) · `gemini-2.5-flash` (`39832`, `70–05`, **`WIN`**) · `gpt-oss-120b` (`39833`, `59–34`, `LOSE`) | `combo-super` `13–70` `PARTIAL` (`70`); cả `7/7` phiếu ML (`smart-ensemble`, `smart-ml`, `meta-learning`, `lstm`, `xgboost`, `random-forest`, `combo-no-token`) đều `LOSE` |
 | **`MB`** | `claude-opus-4-6` (`39852`, **`89` — 1 số `CHOT_1_SO`, `LOSE`**) · `gemini-2.5-flash` (`39853`, `83–26`, `LOSE`) · `gpt-oss-120b` (`39854`, `90–16`, `LOSE`) | `smart-ml` `99–02` & `meta-learning` `99–78` **`WIN`**; `combo-no-token` `99–97`, `xgboost` `99–07`, `random-forest` `58–79`, `combo-super` `58–79` `PARTIAL`; `smart-ensemble` `07–97`, `lstm` `97–26` `LOSE` |
 
-> **Cảnh báo `F-PROMPT` tái diễn `28/12`:** `claude-opus-4-6` trên `FINAL` tiếp tục trả **`1` số (`CHOT_1_SO`) ở cả `3/3` miền** ⇒ lũy kế `3` ngày `26–28/12`: **`7/27` (`25,9%`)** lượt AI trên `FINAL` trả `1` số (riêng `claude-opus-4-6`: **`6/9` = `66,7%`**), so với **`0/76` (`0%`)** lượt AI hợp lệ trên `SHADOW_V2`.
+> **Cảnh báo `F-PROMPT` tái diễn `28/12`:** `claude-opus-4-6` trên `FINAL` tiếp tục trả **`1` số (`CHOT_1_SO`) ở cả `3/3` miền** ⇒ lũy kế `3` ngày `26–28/12`: **`7/27` (`25,9%`)** lượt AI trên `FINAL` trả `1` số (riêng `claude-opus-4-6`: **`6/9` = `66,7%`**), so với ~~`0/76` (`0%`)~~ **⚠️ [ĐÃ RÚT LẠI — xem mục `15.3`: đúng là `0/72` `P0` (`81` dự kiến) hoặc `0/81` `P0+P1` (`90` dự kiến), `9` lượt trễ]**.
 
 ### 13.2. Bảng 2 — `Shadow` ngày `28/12/2026` (`MN / MT / MB` — đủ `7` nhánh & `9` model AI + `Opus P1`)
 
@@ -433,7 +433,7 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
 | `39852` | `MB` | `main="89", secondary=None, reason=None` | `['89']` (`pick_count=1`, `CHOT_1_SO`) | **KHÔNG** | `LOSE` |
 
 - Cả `3/3` lượt ngày `28/12`, model tự trả `secondary_number: null, secondary_reason: null` kèm giải thích *"không có số phụ đủ evidence độc lập → chỉ chốt 1 số"*. Parser (`gpt_analyzer.py:1257, 1264, 1727, 4793`) **KHÔNG làm rơi số phụ**; hợp đồng hiện tại chủ động cho phép `CHOT_1_SO`.
-- Chênh lệch **`7/27` (`25,9%`) `FINAL` vs `0/76` (`0%`) `SHADOW_V2`** **không tự chứng minh** nguyên nhân chỉ do prompt (khác hạ tầng, schema và cách tính mẫu). **Chưa vội cài `F-PROMPT`** — giữ tách `3` bản vá `F-PROMPT-A/B/C` chờ duyệt riêng.
+- Chênh lệch **`7/27` (`25,9%`) `FINAL` vs ~~`0/76` (`0%`)~~ ⚠️ [ĐÃ RÚT LẠI — xem mục `15.3`: đúng là `0/72` `P0` hoặc `0/81` `P0+P1`, `9` lượt trễ] `SHADOW_V2`** **không tự chứng minh** nguyên nhân chỉ do prompt (khác hạ tầng, schema và cách tính mẫu). **Chưa vội cài `F-PROMPT`** — giữ tách `3` bản vá `F-PROMPT-A/B/C` chờ duyệt riêng.
 
 ### 14.5. Hồ sơ nguyên nhân gốc `deepseek-v4-pro` trễ `8/9` (và `deepseek-v4.1-flash` trễ `1/9`)
 
@@ -511,7 +511,7 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
 - **Sổ Retrain `SHADOW_V2` (`9` lượt `26–28/12`):** đủ `model_version`, `snapshot_exported_at`, `sealed_at`, `split_days=62/14/14`, `test_mse` (`MN ~0.242`, `MT ~0.227`, `MB ~0.183`), `reload_exact_match=True`.
 - **Kiểm toán `hit_level='G8'` ở MB (bằng chứng DB thật + mã nguồn):**
   - DB `predictions` (`MB`): **`87` dòng lịch sử**, **`11` dòng `30` ngày gần nhất**, **`2` dòng riêng ngày `28/12`** (`random-forest id=39851`, `combo-super id=39855`) mang **`hit_level='G8'`**.
-  - Có đi vào: **(1) UI / báo cáo** (`app.js:1871`, `user-view.js:493`, `main.py:7026..7197`); **(2) Prompt AI `FINAL`** (`gpt_analyzer.py:2680, 2701, 5088` khối `DH-1.0`, **kèm phát hiện dòng `:5111` chỉ thị *"nếu evidence yếu → chọn 1 số mạnh > 2 số trung bình"***). Không đi vào `rule_engine.py` (`mined_rule_eval.py` đọc tên giải gốc từ `prizes_json`) hay retrain ML.
+  - Có đi vào: **(1) UI / báo cáo** (`app.js:1871`, `user-view.js:493`, `main.py:7026..7197`); **(2) ~~Prompt AI `FINAL` khối `DH-1.0`~~ ⚠️ [ĐÍNH CHÍNH `RM-14` — xem mục `16.2`: đo trên hàm serve thật xác nhận `DH-1.0` ĐÃ TẮT ở production (`has_DH10=False` trên `MN/MT/MB` khi `LANE=all`); `hit_level='G8'` MB chỉ đi vào UI/API và nhánh legacy nếu tắt chế độ thuần ngữ cảnh]** (`gpt_analyzer.py:2680, 2701, 5088, 5111`). Không đi vào `rule_engine.py` (`mined_rule_eval.py` đọc tên giải gốc từ `prizes_json`) hay retrain ML.
   - **Kết luận:** sửa nhãn hiển thị trên dashboard **CHƯA ĐỦ để đóng**; cần phiếu vá backend riêng sau Đợt 1.
 
 ### 15.5. Đề cương đối chứng khóa TRƯỚC cho Ngày `4–15/15` (`29/12 → 09/01/2027`)
@@ -519,3 +519,58 @@ Hai số cùng đúng tại hai thời điểm khác nhau; **không dùng thay n
 - **AI/Prompt (`F-PROMPT` · `S-PROMPT`):** so `P0` vs `P1` trên cùng `Opus`, cùng snapshot/ngân sách; tách đúng hạn, `1/2` số, định dạng, lặp lại và số trúng; kiểm tách `gpt_analyzer.py:5088, 5111`. Hạn: `10–12/01/2027`.
 - **ML/Retrain (`F-ML` · `S-ML`):** kiểm định cuốn chiếu (`≤ D-1 → D`): không retrain / tuần / tháng, tách trước/sau xổ từng miền; bổ sung `data_cutoff_date` & `feature_set_version` ở phiếu riêng sau `09/01/2027`.
 - **Tổng hợp (`F-TOTAL` · `S-TOTALVAR`) & Độ tin cậy (`S-EVAL1`):** so đủ `ngẫu nhiên · recency_base · ridge · SH_ML_ONLY · AI-only · 50/50 · SHADOW_BASE · WITH_CS · DIVERSE_2` trên trọn `45` ô; báo cả mẫu dự kiến lẫn mẫu hợp lệ + CI; kết thúc chốt `1/3` nhãn (`CÓ CẢI THIỆN` / `KHÔNG THẤY CẢI THIỆN` / `CHƯA ĐỦ BẰNG CHỨNG`). **Nếu phức tạp không vượt nhất quán phương án đơn giản ⇒ khuyến nghị giữ phương án đơn giản.** Giữ nguyên lịch vận hành đêm `28/12` (`F-BT` + chốt `29/12` hay `30/12` cho `S-DASH`) và mọi mốc `D0/D+1/D+3/D+7`.
+
+## 16. Phụ lục 28/12 22:10 VN — Bản đồ `FINAL` đang chạy thật, đếm tầng Prompt tái dựng production, `3` ca ưu tiên & Ma trận kế thừa `FINAL → Shadow → Phúc / Hermes`
+
+> **Trạng thái:** **`ĐÃ DỰNG ĐỦ 3 SẢN PHẨM ĐỐI SOÁT — CHƯA CHỐT "ĐÃ KIỂM TOÁN ĐẦY ĐỦ"`** (còn thiếu rà chéo độc lập, payload HTTP lịch sử nguyên văn của `FINAL` và trọn `45` ô cuối đợt). Xác minh từ cấu hình production, `24` job lịch thật, journal `28/12`, DB chỉ đọc và gọi thẳng hàm đang serve (`RM-10` / `RM-14`).
+
+### 16.1. Bản đồ "`FINAL` đang chạy thật" (`24` job, `4` ML học thật, `4` lớp tổng hợp, `3` AI core)
+
+- **Biến môi trường đang bật:** `LLM_CONTEXT_ONLY_V2_LANE=all` (`SP-5.0`, `RR-18.0`, `CTX-20.0`, `PB-22.0`).
+- **`24` job APScheduler đang bật:** `04:40` bù đài · `05:00` ML (`7` phiếu × `3` miền) · `05:15` AI MN · `15:40/16:55/17:55` T-chốt bundle · `16:30/17:30/18:30` cào + xác minh + rerun MB (`16:39`, `17:30`) · `16:42/17:42` AI MT/MB · `17:05/18:05/19:05/19:40` bù đài · `17:55` MB Watchdog · `Sun 02:00` Auto Retrain · `16:50/17:45/18:45` + `20:00/20:20` Eval · `15m` heartbeat / `+120s` startup recovery.
+- **Đội hình ML & tổng hợp (`8` tên + `final_bundles`):**
+
+| # | Tên phát phiếu | Trạng thái | Loại / Mã nguồn thật | Feature / Artifact / Quy tắc |
+|---|---|---|---|---|
+| 1 | `meta-learning` | `ĐANG CHẠY` → vào `FINAL` | Học thật (`LightGBM`, `meta_learner.py`) | **`28` `FEATURE_COLS`**, `samples=2400`, `meta_learner_{R}.pkl` (`27/12`, `MB AUC=0.4915`) |
+| 2 | `xgboost` | `ĐANG CHẠY` → vào `FINAL` | Học thật (`XGBClassifier`, `ml_models.py`) | **Cùng `28` `FEATURE_COLS`**, `samples=2400`, `xgboost_{R}.joblib` (`27/12`, `MB AUC=0.4780`) |
+| 3 | `random-forest` | `ĐANG CHẠY` → vào `FINAL` | Học thật (`RandomForestClassifier`, `ml_models.py`) | **Cùng `28` `FEATURE_COLS`**, `samples=2400`, `random-forest_{R}.joblib` (`27/12`, `MB AUC=0.4823`) |
+| 4 | `lstm` | `ĐANG CHẠY` → vào `FINAL` | Học thật (`PyTorch TailLSTM+SelfAttention`) | `samples=100`, `lstm_{R}.pt` (`27/12`, `MB val_loss=0.2661, epoch=1`), boost cross-region `+0.05`, fallback `LOW → top-10` |
+| 5 | `smart-ensemble` | `ĐANG CHẠY` → vào `FINAL` | Tổng hợp (`scheduler.py:3072–3081`, *không phải `ensemble_predict.py`*) | Giao nhau `Meta-Learning (top 10) + LSTM (top 10)`, ưu tiên overlap |
+| 6 | `smart-ml` | `ĐANG CHẠY` → vào `FINAL` | Tổng hợp (`scheduler.py:3435–3444`) | Giao nhau `XGBoost (top 10) + Random Forest (top 10)`, ưu tiên overlap |
+| 7 | **`combo-no-token`** | `ĐANG CHẠY` nhưng **`EVAL-ONLY` (bị lọc khỏi `FINAL`)** | Tổng hợp (`scheduler.py:3768–3775`) | Cả `4` ML + cross-region boost; bị loại theo `V17.18 / V11093` (`11 raw → 10 output-eligible`) |
+| 8 | `combo-super` | `ĐANG CHẠY` → vào `FINAL` | Tổng hợp AI+ML (`combo_super.py` V6.0 Unified Top-3) | BT `2×7d + 30d`; `MN 28/12`: `meta+lstm+gpt-oss`; `MB 28/12`: `rf+gpt-oss+gemini` |
+| 9 | `final_bundles` | `ĐANG CHẠY` (đầu ra chính) | `main.py:9828` (`v1_aggregated_top1`) | `10` phiếu eligible; `WR × strength × verdict × position` (`30d` BT rate) |
+
+- **Đội hình AI:** `ĐANG CHẠY (3)` = `claude-opus-4-6`, `gemini-2.5-flash`, `gpt-oss-120b`; `ĐÃ TẮT / QUARANTINED` = `gpt-5-mini`, `gpt-5.4`, `deepseek-reasoner`, `gemini-2.5-pro`.
+- **Tách `3` việc:** train artifact (`27/12 02:00–02:03`) ≠ đổi artifact (`0` lần ngày `28/12`) ≠ chạy lại dự đoán (`MB 28/12` rerun `16:39` `fresh_tails=3` & `17:30` `fresh_tails=2` trên cùng artifact `27/12`).
+
+### 16.2. Đếm tầng Prompt tái dựng production (`RM-14`) & `3` ca ưu tiên
+
+> *Nhãn: **`TÁI DỰNG TỪ CODE/CẤU HÌNH PRODUCTION — CHƯA XÁC MINH PAYLOAD LỊCH SỬ NGUYÊN VĂN`** (`ctx_pack` khớp từng ký tự log thật: `MN 585ch`, `MB 692ch`).*
+
+- **Độ dài `SYS + USER` (`PB-22.0`, `LANE=all`):** `MN = 16.800 ch` (`SYS 5.866 + body 5.814 + ctx 585 + RR 4.533`) · `MT = 17.038 ch` (`body 6.052 + ctx 585`) · `MB = 17.101 ch` (`body 6.008 + ctx 692`).
+- **Tách `3` nhóm tầng:** **(a) `4` khối LUÔN GỬI** (`SP-5.0` `5.866ch` · `USER BODY` `9` đề mục · `CTX-20.0` `585/692ch` · `RR-18.0` `4.533ch`, `14` điều); **(b) `9` khối CŨ ĐÃ TẮT** (`[THỐNG KÊ]`, `Phase 11`, `12`, `14A`, `15a`, `15b`, `16`, `20`, và **`DH-1.0` `has_DH10=False` trên `MN/MT/MB`**); **(c) Có điều kiện / fallback** (cảnh báo MB `1` đài `+107ch`; `PHASE_FIRST` `28/12` tắt; retry `28/12` = `0`).
+- **3 ca ưu tiên:**
+  1. **`Opus` trả `1` số `3/3` miền `28/12`:** thủ phạm thật ĐANG BẬT là **`CTX-20.0`** (*"Không có evidence độc lập → chỉ chốt 1 số chính"*) + **`RR-18.0` Điều `10` & `13`** (`:816–817, 853–869, 885`) — không phải `DH-1.0 :5111`, không phải parser rơi số.
+  2. **`MB 28/12` rerun `17:30`:** cùng artifact `27/12` (`0` retrain); thêm `MT 28/12` (`fresh_tails=2`: `97, 26`) tạo cross-region boost `+0.05` trong LSTM → `bundle id=1518` chốt `99–26`.
+  3. **`G8 → DH-1.0` MB (đính chính `RM-14` cho `## 15.4`):** ở production `LANE=all`, **`DH-1.0` đã tắt** (`has_DH10=False`). Đo SQL giả định nếu bật nhánh legacy: `14` ngày gần nhất (`165` dòng MB) `win_g8 = 0` (`dh_with_g8=5` vs `dh_without_g8=5`, **`0%` đổi**); toàn lịch sử (`6.157` dòng MB) `win_g8=3 / partial_g8=84` (`324` vs `321`). Vẫn giữ việc vá backend riêng vì `hit_level='G8'` MB (`87` dòng lịch sử) vẫn đi vào UI & API.
+
+### 16.3. Ma trận kế thừa `FINAL → Shadow v2.2 → Nguồn Phúc / Hermes` (`6` cột)
+
+| Thành phần | `FINAL` chạy gì | Nguồn gốc | `Shadow v2.2` dùng gì | Trạng thái | Lý do / Bằng chứng |
+|---|---|---|---|---|---|
+| Luật đài MN Thứ Ba loại `Bến Tre` | Chưa cài (`F-BT`) | **Nguồn Phúc** | `ma_tran_mien_thu_dai_v1.json` | **`KẾ THỪA`** | Khóa cứng đầu vào; chờ kỳ Thứ Ba live `29/12` |
+| Kỷ luật `2` số khác nhau, cấm đảo/±1 | Cho phép `1` số (`7/27`) | **Nguồn Phúc** | `SH_P1_PHUC_DISCIPLINE` (`Opus`) | **`SỬA / THỬ RIÊNG`** | `0/72 P0` & `0/81 P0+P1` trả 1 số |
+| Top-8 & đường hầm cược Phúc | Không | **Nguồn Phúc** | Không | **`BỎ`** | Hồi cứu `108/300 < 110/300`; cấm tự cược `20/12` |
+| `write-once` tách trước/sau `TOTAL` | Ghi đè `updated_at` (`L6`) | **Hermes** | `O_CREAT\|O_EXCL`, attest ngoài máy | **`KẾ THỪA`** | `9/9` ô, `45/45` tệp khớp SHA-256 |
+| Cổng cấu trúc chữ số giải | `539c v3` (+`F-539a`) | **Hermes** | `CHO_KET_QUA (30)` | **`KẾ THỪA`** | Chặn chấm non khi thiếu/lỗi nguồn |
+| `TOTAL` D/E, 14d, JEV | Không | **Hermes** | Không | **`BỎ`** | `100–105/300 < 110/300`; **chạy máy Hermes ≠ kế thừa thuật toán Hermes** |
+| Dữ liệu cùng ngày (`MN→MT`, `MN+MT→MB`) | `rerun` + boost `+0.05` + prompt | **`FINAL`** | `cross7` (`0.20` trong `rank_base`) | **`SỬA`** | Cùng quyền nguồn, khác cách sử dụng |
+| Prompt `PB-22.0` (`16.8–17.1k ch`) | Đang chạy | **`FINAL`** | `SH_P0` (`1.2k ch` + `top12` sẵn) | **`THAY`** | `4/4` AI đồng thuận BT `8/9` |
+| `4` ML học thật (`28` features) | Đang chạy (`MB AUC<0.50`) | **`FINAL`** | `Ridge` (`8` feat) + `recency_base` | **`THAY` (`CHƯA TÍCH HỢP`)** | AUC và MSE không so trực tiếp |
+| `smart-ensemble`, `smart-ml`, `combo-super` V6.0 | `10` phiếu `v1_aggregated_top1` | **`FINAL`** | `SHADOW_BASE` (`6` vé đều) + `50/50` | **`THAY`** | `CS==SB` `4/9`; `WITH_CS==SB` `9/9` |
+| `VAR_FAM_CAP` & `VAR_MB_KEEP_BT_ALT_ST` | Chưa áp | Nguồn khác | Ngoài `7` tệp lõi | **`CHƯA TÍCH HỢP`** | Đánh giá cuối đợt `S-TOTALVAR` |
+| `hit_level='G8'` MB | `87` dòng lịch sử | **`FINAL`** | Chấm thẳng từ `prizes_json` | **`BỎ`** | Giữ phiếu vá backend riêng cho `FINAL` |
+
+*(Hai ca truy vết trọn dòng `MN 28/12` và `MB 28/12` chi tiết nằm ở mục `3.1` hồ sơ nội bộ.)*
