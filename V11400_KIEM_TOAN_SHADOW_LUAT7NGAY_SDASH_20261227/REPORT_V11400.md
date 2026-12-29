@@ -1045,3 +1045,26 @@ Quét toàn bộ `predictions >= 2026-08-01` (không trễ, không `shadow_auto_
 | **`S-DASH`** | Chưa cài | Đêm `29/12 22:48–23:27` (tách Mốc 1 mở link vs Mốc 2 dữ liệu/lịch sử) |
 | **`F-ML` (`Retrain 03/01`)** | **`live_job_currently_paused_on_vps = false`** (`HOLD` chưa hoãn job trên VPS; `20261227_020000__pre_retrain` khác `2da443c2887ca9aa` vì chụp trước `27/12`, không phải lỗi model; `pause_patch_apply_check_ok=true`, `auto_restore_allowed=false`) | Đã lập phiếu `6` mục Phương án B (lưu ý bẫy `8` ngày `04/01 06:30`) + đặt lịch **`31/12 19:20 VN`** trước hạn `20:00` |
 | **Mục mở khác** | `25/25` mã cố định, `0/25` đóng; giữ mở backend `G8` MB, `F-493 CORE` Linux lab, diễn tập khôi phục `S-HT` (`<= 12/01`), `F-496`, `F-539b/c`, `F-GON`, `6` nhóm ngoại lệ `F-QT` | Theo dõi đủ `D+7` |
+
+---
+
+## 28. Phụ lục cập nhật `29/12 10:12 VN` — Tiền kiểm nhãn nguồn `MT/MB` + cổng `G11`, tách `REGIME_0` (giữ nguyên `72/36`), nhánh `04/01 06:30`, chuỗi `4` cặp `303 → 200` `F-545` & đủ `D+3 = 31/12` `F-539a` (`$0,00` API mới, `0` rò số `29/12`)
+
+### 28.1. Trạng thái kỳ thật tại `10:12 VN` (trước `15:44 / 16:38 / 19:05`)
+- **`B-WAVE1` (`v1.2.2`, `7/7` selftest):** **`0/45` phiếu khóa, `0/45` ô chấm** (chưa tới kỳ đầu `MN 15:44`). Đã nâng `run_daily_report` xuất đủ `a_bundle_id`, `a_locked_at`, `b_sealed_at_vn`, `b0_equals_a_live`, `a_fix_triggered`, `b2_fix_triggered`, `changed_branches_vs_a`, `bt_st_vs_a_summary` (chỉ sau khi có `__score_v1.json`) và ghi rõ lý do mất ô nếu bị khóa tiến trình / trễ cutoff (`0` chạy bù sau xổ). Ngày 1 = `29/12` ⇒ Ngày 15 = `12/01/2027` (vẫn báo từng kỳ ngay sau chấm hằng ngày).
+- **`Pilot C-PROMPT v2.1b`:** **`2/84` toàn đợt** ở **`REGIME_0`** (`2026-12-29:MN`, tính đủ chi phí `\$0,832677` lũy kế, giữ ngắt `\$22,50`, **KHÔNG gộp vào kết luận chính bám `FINAL` live**); **`0/82` ở `REGIME_1`** (chờ `MT 16:38 / MB 17:38`).
+
+### 28.2. Bằng chứng 4 điểm đã khóa chặt vào code & sổ (`$0,00` gọi thử)
+1. **Nhãn nguồn `MT/MB` & cổng `G11` trên `prompt_sent_verbatim` (`ket_qua_xac_minh_nhan_nguon_mt_mb_va_chuoi_303_20261229.json`):**
+   - Tiền kiểm hàm trích trên dữ liệu lịch sử `2026-12-28` (`0` gọi AI): **`MT`** (`15.203` ch, SHA `49106267d4e538d9...`, `NGUỒN 1..4`, `0` `NGUỒN ?`) và **`MB`** (`15.352` ch, SHA `00daa6ed7ae02dc4...`, `NGUỒN 1..5`, `0` `NGUỒN ?`) **khớp `100%` byte-for-byte với `prediction_trace.jsonl` của `FINAL` live `28/12`**.
+   - Đã thêm cổng fail-closed **`G11_REGIME1_VERBATIM_STRENGTH8_AND_NUMBERED_SOURCES`** trong `chay_pilot_c_prompt_v2_1.py` (**`11/11` dry-run ĐẠT**): từ `MT 16:38` & `MB 17:38` chiều nay, kiểm trực tiếp trên `prompt_sent_verbatim` cả `2` nhánh phải có **`Strength ≥ 8`**, **`0` `NGUỒN ?`** và **đủ nhãn nguồn đánh số theo miền**.
+   - Tách riêng trong `van_hanh_pilot_v2_1b_tu_dong.py`: **`primary_regime1_final_aligned`** (**giữ nguyên ngưỡng đủ mẫu đã duyệt `>= 72` tổng & `>= 36`/model, `0` hạ ngưỡng**), tách khỏi `regime0_internal_ab_only_not_final_aligned`; lỡ cutoff / thiếu nguồn ghi `__missing.json` (`0` gọi bù).
+2. **`F-ML` `Retrain 03/01` & nhánh `THRESHOLD_DAYS=8` sáng `04/01`:**
+   - Xác minh `root` crontab thật trên `vietnix`: `30 6 * * * ... _v10646_retrain_guard.py`. Từ `mtime` bộ `28` tệp (`27/12 02:03:06`): `03/01 02:00` = `7,00d`, `03/01 06:30` = `7,19d` (`FRESH_SKIP`), **`04/01 06:30` = `8,19d > 8,0d`** ⇒ **sẽ tự chạy bù ngoài dự kiến** nếu không chặn backstop của chính kỳ `03/01`.
+   - `live_job_currently_paused_on_vps = false`. Tại `task-4825` (`31/12 19:20 VN`), thiếu `A2` ⇒ **thực thi thật Phương án B đêm `31/12 22:48–23:27`** (không chỉ kiểm patch!), hậu kiểm **`03/01 02:20` + `04/01 06:40`**. **Ranh giới quyền:** chỉ bao phủ chu kỳ `03/01` — **CẤM tự mở rộng quyền hoãn sang kỳ `10/01` (`age=14,00d`) và CẤM tự phục hồi** (trước `08/01 20:00` trình Owner quyết riêng `10/01`).
+3. **`F-545` & `FU-546` (`access.log` `29/12`, `0` IP):**
+   - Thống nhất `4` lượt `303` và `4` lượt `GET /login?next=... 200` là **cùng `4` cặp `Bước 1 → Bước 2`** (`01:09:32–38` `/choi`; `01:17:17–20` `/monitoring`; `01:17:25` `/monitoring`; `01:17:26` `/choi`); **`Bước 3 (POST /api/login 200) = 0`**, **`Bước 4 (về trang đích 200) = 0`**.
+   - `3` lượt `POST /api/login 401` (`01:44:17–19`) đến từ cùng `1` phiên ẩn danh không có `?next=` (`< 5` ngưỡng khóa) — **chưa chứng minh nguyên nhân là `FU-546`**.
+4. **`F-539a` — khôi phục đủ `4` mốc (không rút gọn mất `D+3`):**
+   - **`D0 = 28/12 ĐẠT` · `D+1 = 29/12 CHỜ (19:05)` · `D+3 = 31/12 CHỜ` · `D+7 = 04/01/2027 CHỜ`**.
+   - Các mốc còn mở giữ nguyên: `F-BT` (đợi đủ 2 nửa sau `19:05` mới chốt `D0`), `F-KEY` (`D+3 ĐẠT`, chờ `D+7 = 02/01`), `S-KEY` (`KHÔNG_ĐỦ_D3_D7_DO_V2_2_DỪNG_SỚM_3_15`), `F-496` (7 trang thật), `S-DASH` (`22:48` tách mở 2 link vs đối soát dữ liệu), phiếu backend `G8` MB, `F-493 CORE`, diễn tập khôi phục `S-HT` (`<= 12/01`), `6` nhóm ngoại lệ `F-QT`.
