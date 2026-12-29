@@ -1,0 +1,15 @@
+{
+  "schema": "selftest_niem_phong_dau_vao_v2/1.0",
+  "tested_at_vn": "2026-12-29T22:30:18+07:00",
+  "mode": "DRY_RUN_ON_HISTORICAL_SNAPSHOT_ONLY",
+  "sample_bundle": "2026-12-29 MB",
+  "base_spj_sha256": "dd4acff0b2be1227d5afe882ec4d039ee5b8ae3a7c3efe68933e37eab88416b3",
+  "base_predictions_sha256": "b8d56d0faa0562ac5ad8744f87d7b621ceab4756fbd17c493e95acecab54aaf9",
+  "tests": {
+    "T1_flip_1_char_verdict_reason_changes_hash": true,
+    "T2_reorder_predictions_rows_keeps_same_hash": true,
+    "T3_second_write_raises_FileExistsError": true,
+    "T4_after_cutoff_timestamp_rejected": true
+  },
+  "verdict": "ALL_4_RM15_PASS"
+}

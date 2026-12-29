@@ -1,0 +1,63 @@
+{
+  "schema": "phan_bien_khoa_hoi_quy/1.0",
+  "critic_conversation_id": "60011085-3782-43eb-90c5-ed4eef1d2be4",
+  "critic_role": "independent_critic_V11400_sec34_readonly",
+  "overall_verdict": "PASS_WITH_FINDINGS",
+  "high_count": 0,
+  "medium_count": 3,
+  "low_count": 4,
+  "total_findings": 7,
+  "resolved_count": 7,
+  "findings": [
+    {
+      "id": "C34-1",
+      "severity": "MEDIUM",
+      "file": "ket_qua_truy_goc_khoa_mn_thu_bay_20261229.json",
+      "summary": "Lệch trích dẫn dòng L531 -> L529, thiếu L792, diễn đạt journalctl cho cron _v10834, và tách bạch money_board_verdict_lock (L1143-1149).",
+      "status": "FIXED_AND_RERUN"
+    },
+    {
+      "id": "C34-2",
+      "severity": "MEDIUM",
+      "file": "truy_goc_khoa_mn_thu_bay_20261229.py",
+      "summary": "Script truy gốc nội bộ chứa đường dẫn tuyệt đối và alias SSH; chỉ xuất các tệp JSON/MD đã quét sạch lên kho báo cáo công khai.",
+      "status": "FIXED_PUBLIC_EXPORT_JSON_MD_ONLY"
+    },
+    {
+      "id": "C34-3",
+      "severity": "LOW",
+      "file": "kiem_hoi_quy_dao_12_do_trung_hang3_20261229.py",
+      "summary": "Đổi OR lỏng thành AND chặt trong assert_d (chống pass rỗng RM-15).",
+      "status": "FIXED_AND_RERUN"
+    },
+    {
+      "id": "C34-4",
+      "severity": "LOW",
+      "file": "kiem_hoi_quy_dao_12_do_trung_hang3_20261229.py",
+      "summary": "Truyền a_live vào rank_scores trong sandbox PP-1 và ghi chú giới hạn không bật V10640 MN / cap40 / làm tròn stored-vs-raw.",
+      "status": "FIXED_AND_RERUN"
+    },
+    {
+      "id": "C34-5",
+      "severity": "MEDIUM",
+      "file": "THIET_KE_BANG_CHUNG_TRUOC_CUTOFF_DOT_KE_20261229.md",
+      "summary": "Đồng bộ khóa sắp xếp với code và ghi rõ danh sách khoảng cách prototype vs bản live đợt kế (serving manifest, results_table_empty, date/region, main_numbers, SPJ flip, now==cutoff, naive dt).",
+      "status": "FIXED_DOC_AND_DEFERRED_CHECKLIST_FOR_WAVE2"
+    },
+    {
+      "id": "C34-6",
+      "severity": "LOW",
+      "file": "ket_qua_truy_goc_khoa_mn_thu_bay_20261229.json",
+      "summary": "Làm rõ dòng 2026-07-04 post-cutoff lệch bach_thu='68' (MN_ADAPTIVE_EXPLOIT_V1) và tác động 0 lên sàn ST chính thức (>=20, MT/MB = 28 ô).",
+      "status": "FIXED_AND_RERUN"
+    },
+    {
+      "id": "C34-7",
+      "severity": "LOW",
+      "file": "REPORT_V11400.md (§33.2 / §34)",
+      "summary": "Đính chính 4 phần PRJ-RETRACTION-001 tại §33.2 và đồng bộ toàn bộ dẫn chứng theo C34-1/C34-6.",
+      "status": "FIXED_IN_V11400_SEC33_2_AND_SEC34"
+    }
+  ],
+  "verified_facts_count": 10
+}

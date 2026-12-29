@@ -1,0 +1,301 @@
+{
+  "schema": "truy_goc_khoa_mn_thu_bay/1.0",
+  "generated_at_vn": "2026-12-29T22:35:27+07:00",
+  "source_mode": "READ_ONLY_VIETNIX_AND_LOCAL_SNAPSHOT",
+  "paid_ai_calls": 0,
+  "live_db_writes": 0,
+  "verdict": "CO_CHU_DICH_V10781_E5",
+  "verdict_classification_matrix": {
+    "LOI_BUOC_TAO": false,
+    "LOI_BUOC_LUU": false,
+    "LOI_BUOC_TRICH": false,
+    "CO_CHU_DICH_V10781_E5": true,
+    "explanation": "Owner đã ký V10781 E5 ngày 2026-07-05 (commit f86d611): thứ Bảy miền Nam (xổ 4 đài, vốn cao nhất tuần) được cấu hình NGHỈ THỨ 7 (MN_BT1_SKIP_WEEKDAY = 5). Cả nhánh hiện hành _board_official() (L529 is_t7, L595-600) và nhánh cũ BT1 (L792 is_t7, L802-820) đều cố ý KHÔNG chèn dòng vào money_board_daily_lock vào thứ Bảy MN; riêng money_board_verdict_lock (L1143-1149) KHÔNG chặn is_t7 (vẫn chốt verdict='NGHỈ' trước cutoff cho MN T7). Dòng daily lock duy nhất tồn tại là 2026-07-04 (id=1, MN_ADAPTIVE_EXPLOIT_V1, songthu=['59','39'], locked_at=2026-07-04T22:14:01+07:00 — sau cutoff và lệch bundle bach_thu='68', trước ngày ký V10781 E5 đúng 1 ngày). Từ 2026-07-11 đến 2026-12-26: 25/25 thứ Bảy MN cố ý không có dòng daily lock. Do đó KHÔNG thuộc về lỗi, KHÔNG viết bản vá giả và KHÔNG lập phiếu sửa mã sản xuất."
+  },
+  "vietnix_ro_evidence": {
+    "tables": [
+      "money_board_daily_lock",
+      "money_board_lock",
+      "money_board_log",
+      "money_board_verdict_lock",
+      "v10524_manual_predict_block_log",
+      "v10979_early_block"
+    ],
+    "distinct_region": [
+      "MB",
+      "MN",
+      "MT"
+    ],
+    "total_daily_locks": 494,
+    "min_date": "2026-07-04",
+    "max_date": "2026-12-29",
+    "by_region_weekday": {
+      "MB_wd0": 25,
+      "MB_wd1": 26,
+      "MB_wd2": 24,
+      "MB_wd3": 22,
+      "MB_wd4": 24,
+      "MB_wd5": 24,
+      "MB_wd6": 25,
+      "MN_wd0": 26,
+      "MN_wd1": 26,
+      "MN_wd2": 25,
+      "MN_wd3": 25,
+      "MN_wd4": 25,
+      "MN_wd5": 1,
+      "MN_wd6": 26,
+      "MT_wd0": 25,
+      "MT_wd1": 23,
+      "MT_wd2": 25,
+      "MT_wd3": 25,
+      "MT_wd4": 23,
+      "MT_wd5": 25,
+      "MT_wd6": 24
+    },
+    "mn_sat_rows_found": [
+      {
+        "id": 1,
+        "date": "2026-07-04",
+        "region": "MN",
+        "songthu": "[\"59\", \"39\"]",
+        "method_label": "MN_ADAPTIVE_EXPLOIT_V1",
+        "locked_at": "2026-07-04T22:14:01+07:00"
+      }
+    ],
+    "mn_sat_bundles_since_2026_07_04": 26,
+    "mn_sat_missing_count": 25,
+    "mn_sat_missing_first": "2026-07-11",
+    "mn_sat_missing_last": "2026-12-26",
+    "mn_sat_missing_dates": [
+      "2026-07-11",
+      "2026-07-18",
+      "2026-07-25",
+      "2026-08-01",
+      "2026-08-08",
+      "2026-08-15",
+      "2026-08-22",
+      "2026-08-29",
+      "2026-09-05",
+      "2026-09-12",
+      "2026-09-19",
+      "2026-09-26",
+      "2026-10-03",
+      "2026-10-10",
+      "2026-10-17",
+      "2026-10-24",
+      "2026-10-31",
+      "2026-11-07",
+      "2026-11-14",
+      "2026-11-21",
+      "2026-11-28",
+      "2026-12-05",
+      "2026-12-12",
+      "2026-12-19",
+      "2026-12-26"
+    ],
+    "recent_mn_weekly_locks": [
+      {
+        "region": "MN",
+        "week_start": "2026-12-28",
+        "method_label": "MN_BT1_OFFICIAL_V1",
+        "mode": "bt1-official",
+        "locked_date": "2026-12-28",
+        "locked_at": "2026-12-28T00:00:06+07:00",
+        "owner_decision_ref": "QD-086 C1 · QD-089 (owner duyệt 01/12/2026 23:46:12)"
+      },
+      {
+        "region": "MN",
+        "week_start": "2026-12-21",
+        "method_label": "MN_BT1_OFFICIAL_V1",
+        "mode": "bt1-official",
+        "locked_date": "2026-12-21",
+        "locked_at": "2026-12-21T00:00:53+07:00",
+        "owner_decision_ref": "QD-086 C1 · QD-089 (owner duyệt 01/12/2026 23:46:12)"
+      },
+      {
+        "region": "MN",
+        "week_start": "2026-12-14",
+        "method_label": "MN_BT1_OFFICIAL_V1",
+        "mode": "bt1-official",
+        "locked_date": "2026-12-14",
+        "locked_at": "2026-12-14T15:37:01+07:00",
+        "owner_decision_ref": "QD-086 C1 · QD-089 (owner duyệt 01/12/2026 23:46:12)"
+      }
+    ],
+    "contrast_mn_dec_locks": [
+      {
+        "date": "2026-12-23",
+        "region": "MN",
+        "songthu": "[\"83\"]",
+        "method_label": "MN_BT1_OFFICIAL_V1",
+        "locked_at": "2026-12-23T15:43:01+07:00"
+      },
+      {
+        "date": "2026-12-29",
+        "region": "MN",
+        "songthu": "[\"81\"]",
+        "method_label": "MN_BT1_OFFICIAL_V1",
+        "locked_at": "2026-12-29T15:43:01+07:00"
+      }
+    ],
+    "journalctl_2026_12_25_1525_1555": {
+      "total_lines": 30,
+      "keyword_hits_count": 0,
+      "sample_hits": []
+    },
+    "journalctl_2026_12_26_1525_1555": {
+      "total_lines": 30,
+      "keyword_hits_count": 0,
+      "sample_hits": []
+    },
+    "cron_active_lock_hits": [
+      "43 15 * * * cd <GOC> && <GOC> _v10834_lock_freeze.py >> <GOC> 2>&1  # V10834 freeze-at-cutoff",
+      "56 16 * * * cd <GOC> && <GOC> _v10834_lock_freeze.py >> <GOC> 2>&1  # V10834 freeze-at-cutoff",
+      "56 17 * * * cd <GOC> && <GOC> _v10834_lock_freeze.py >> <GOC> 2>&1  # V10834 freeze-at-cutoff",
+      "10-59 5 * * * cd <GOC> && <GOC> _v10979_early_block.py --region MN --no-lane >> <GOC> 2>&1  # V10979 bao 'da xong' ngay khi xong, khong doi het gio",
+      "0-30 6 * * * cd <GOC> && <GOC> _v10979_early_block.py --region MN --no-lane >> <GOC> 2>&1  # V10979 bao 'da xong' ngay khi xong, khong doi het gio",
+      "30-59 16 * * * cd <GOC> && <GOC> _v10979_early_block.py --region MT --no-lane >> <GOC> 2>&1  # V10979 bao 'da xong' ngay khi xong, khong doi het gio",
+      "25-59 17 * * * cd <GOC> && <GOC> _v10979_early_block.py --region MB --no-lane >> <GOC> 2>&1  # V10979 bao 'da xong' ngay khi xong, khong doi het gio"
+    ]
+  },
+  "code_evidence": {
+    "file": "web/backend/_v10759_money_board.py",
+    "lf_sha256": "6b7d94ec5429ad074fbe8935f90f1fe9aef8da3b9f6091b8e8ab7a118abbc2d3",
+    "rule_definition_L61_65": [
+      "61: # MT/MB giữ nguyên cơ chế cũ. Fallback: nếu owner cần rollback → hạ tuần start.",
+      "62: MN_BT1_METHOD = \"MN_BT1_OFFICIAL_V1\"",
+      "63: MN_BT1_START_WEEK = \"2026-07-06\"",
+      "64: MN_BT1_SKIP_WEEKDAY = 5   # Python weekday: 5 = Thứ 7",
+      "65: MN_BT1_SKIP_REASON = \"NGHỈ THỨ 7 theo lock tuần (owner V10781 E5): T7 MN xổ 4 đài — vốn cao nhất tuần, BT official kém ổn định ngày này\""
+    ],
+    "official_path_is_t7_L529": [
+      "529:             is_t7 = (region == \"MN\" and twd == MN_BT1_SKIP_WEEKDAY)   # luật nhãn MN nghỉ T7 (V10781 E5) GIỮ"
+    ],
+    "official_path_skip_insert_L595_602": [
+      "595:             if is_t7:",
+      "596:                 display_songthu = off_now   # T7 MN: không khoá vốn (như cũ), số official vẫn hiển thị",
+      "597:                 if off_now:",
+      "598:                     display_reason = (\"🛌 NGHỈ THỨ 7 theo lock tuần (owner V10781 E5) — số official BT vẫn hiển thị \"",
+      "599:                                       \"theo lệnh owner 25/07; vốn khuyến nghị = 0, chơi hay không anh tự quyết\")",
+      "600:             else:",
+      "601:                 if (off_now and nowh >= lock_from_h and (nowh < final_h or not locked_nums)",
+      "602:                         and locked_nums != off_now):"
+    ],
+    "legacy_bt1_is_t7_L792": [
+      "792:                 is_t7 = (twd == MN_BT1_SKIP_WEEKDAY)"
+    ],
+    "legacy_bt1_skip_insert_L800_821": [
+      "800:                 if trow and _truoc_moc(trow[\"created_at\"], today, CUTOFF[\"MN\"]):",
+      "801:                     bt_today = [str(trow[\"bach_thu\"]).zfill(2)]",
+      "802:                 if not is_t7:",
+      "803:                     songthu = bt_today",
+      "804:                     # khóa số trong ngày — nhưng CHỈ nhận lock do chính BT1 tạo; lock cũ của",
+      "805:                     # method tuần trước (transition) không được kéo số song-thủ cũ vào lane BT1",
+      "806:                     _fr = None",
+      "807:                     try:",
+      "808:                         _fr = cur.execute(\"SELECT songthu, method_label FROM money_board_daily_lock WHERE date=? AND region=?\", (today, region)).fetchone()",
+      "809:                     except Exception:",
+      "810:                         _fr = None",
+      "811:                     if _fr and _fr[\"method_label\"] == MN_BT1_METHOD and _fr[\"songthu\"]:",
+      "812:                         try:",
+      "813:                             songthu = [str(x).zfill(2) for x in json.loads(_fr[\"songthu\"])][:1]",
+      "814:                         except Exception:",
+      "815:                             pass",
+      "816:                     elif songthu:",
+      "817:                         pending_writes.append((",
+      "818:                             \"INSERT INTO money_board_daily_lock (date,region,songthu,method_label,locked_at) VALUES (?,?,?,?,?) \"",
+      "819:                             \"ON CONFLICT(date,region) DO UPDATE SET songthu=excluded.songthu, method_label=excluded.method_label, locked_at=excluded.locked_at\",",
+      "820:                             (today, region, json.dumps(songthu), MN_BT1_METHOD, _now())))",
+      "821:                 nc = len(chosen_series); hitc = sum(chosen_hits.values())"
+    ],
+    "verdict_lock_does_not_skip_t7_L1143_1149": [
+      "1143:         for _v11210_mien, _v11210_r in (out.get(\"regions\") or {}).items():",
+      "1144:             if (_v11210_mien in CUTOFF and _v11210_gio < CUTOFF[_v11210_mien]",
+      "1145:                     and _v11210_r.get(\"method\") and _v11210_r.get(\"verdict\")):",
+      "1146:                 pending_writes.append((",
+      "1147:                     \"INSERT INTO money_board_verdict_lock (date,region,verdict,stake,method,verdict_at) \"",
+      "1148:                     \"VALUES (?,?,?,?,?,?) ON CONFLICT(date,region) DO UPDATE SET verdict=excluded.verdict, \"",
+      "1149:                     \"stake=excluded.stake, method=excluded.method, verdict_at=excluded.verdict_at\","
+    ]
+  },
+  "historical_2x2_mn_sat_impact": {
+    "snapshot_file": "snapshot_lich_su_final_a_20260406_20261229.json.gz",
+    "counts_in_2x2_matrix": {
+      "W0_PRE_V10917_EXCLUDED": 2,
+      "W0_AUX_KEPT": 14,
+      "W1_DEV": 14,
+      "W2_SEL_B2": 8,
+      "W3_LIVE": 0
+    },
+    "w1_plus_w2_total_mn_sat": 22,
+    "w1_plus_w2_share_of_450_pct": 4.89,
+    "by_primary_entry_status": {
+      "CREATED_BEFORE_CUTOFF_ONLY": 37,
+      "HAS_LOCK_ROW_AFTER_CUTOFF_CREATED_OK": 1
+    },
+    "mn_sat_with_any_lock_row_in_snapshot": [
+      "2026-07-04(lock_match_before_cutoff=False)"
+    ],
+    "w0_kept_dates": [
+      "2026-04-11",
+      "2026-04-18",
+      "2026-04-25",
+      "2026-05-02",
+      "2026-05-09",
+      "2026-05-16",
+      "2026-05-23",
+      "2026-05-30",
+      "2026-06-06",
+      "2026-06-13",
+      "2026-06-20",
+      "2026-07-11",
+      "2026-07-18",
+      "2026-07-25"
+    ],
+    "w0_excl_pre_v10917_dates": [
+      "2026-06-27",
+      "2026-07-04"
+    ],
+    "w1_w2_dates": [
+      "2026-08-01",
+      "2026-08-08",
+      "2026-08-15",
+      "2026-08-22",
+      "2026-08-29",
+      "2026-09-05",
+      "2026-09-12",
+      "2026-09-19",
+      "2026-09-26",
+      "2026-10-03",
+      "2026-10-10",
+      "2026-10-17",
+      "2026-10-24",
+      "2026-10-31",
+      "2026-11-07",
+      "2026-11-14",
+      "2026-11-21",
+      "2026-11-28",
+      "2026-12-05",
+      "2026-12-12",
+      "2026-12-19",
+      "2026-12-26"
+    ],
+    "excluded_non_primary_mn_sat": []
+  },
+  "prereg_v1_1_impact": {
+    "prereg_file": "dang_ky_truoc_ma_tran_2x2_20261229.json",
+    "prereg_lf_sha256": "ae9b638c1b272613b640eb1ed1410a574fb6d9b022cc2b570dbb0916c943a453",
+    "prereg_modified": false,
+    "expected_excluded_mn_saturdays": [
+      "2027-01-02",
+      "2027-01-09"
+    ],
+    "expected_excluded_cells_out_of_42": 2,
+    "max_eligible_cells_remaining": 40,
+    "min_eligible_cells_gate": 30,
+    "official_st_floor_impact": "0 (sàn ST chính thức >= 20 chỉ tính MT/MB = 28 ô)",
+    "b_wave1_runner_behavior": "Runner v1.2.4 vẫn niêm phong MN thứ Bảy (nhưng lock_covers_bt=False vì không có dòng khóa trong money_board_daily_lock). Theo đúng cổng mandatory_lock_check_bt của prereg v1.1 đã khóa, 2 ô 2027-01-02 MN và 2027-01-09 MN sẽ bị loại khỏi mẫu prereg BT (42→40, vẫn >= 30; 0 ảnh hưởng sàn ST chính thức >= 20 vì chỉ tính MT/MB = 28 ô). Giữ nguyên rule đã khóa."
+  },
+  "journal_limitation_note": "journalctl -u lottery khung 15:25-15:55 ngày 25/12 (T6) và 26/12 (T7) có 30 dòng mỗi ngày, 0 dòng chứa từ khóa money|lock|board|songthu|Traceback|v10759|v10834 — vì cron _v10834_lock_freeze.py chuyển hướng stdout/stderr ra tệp log riêng (>> <GOC> 2>&1), hoàn toàn không đi vào journald của lottery.service. Không dùng 0 hit journal để suy diễn lỗi. Ngoài ra bảng money_board_verdict_lock chưa được truy vấn riêng trong lượt RO này (đã đối chiếu mã: _v10759_money_board.py:1143-1149 không chặn is_t7).",
+  "optional_owner_policy_question": "Không phải lỗi. Nếu Owner muốn lưu thêm dòng khóa thuần đo lường (vốn=0) cho thứ Bảy MN ở các đợt sau thì đó là quyết định chính sách mới riêng biệt; mặc định khuyên giữ nguyên V10781 E5."
+}

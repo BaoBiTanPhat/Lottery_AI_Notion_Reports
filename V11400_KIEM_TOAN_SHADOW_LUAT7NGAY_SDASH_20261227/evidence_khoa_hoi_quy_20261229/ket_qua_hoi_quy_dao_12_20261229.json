@@ -1,0 +1,440 @@
+{
+  "schema": "hoi_quy_dao_12_do_trung_hang3/1.0",
+  "generated_at_vn": "2026-12-29T22:35:28+07:00",
+  "target_case": "2026-09-30 MB (gpt-oss-120b trùng cặp ở #3 '64')",
+  "fpc_events_found": [
+    {
+      "model": "gpt-oss-120b",
+      "action": "DEDUP_SECONDARY",
+      "detail": "duplicate_pair_64_64_dropped_top2"
+    }
+  ],
+  "a_live": [
+    "91",
+    "89"
+  ],
+  "variants_lo2": {
+    "A": [
+      "91",
+      "89"
+    ],
+    "A_CAP40": [
+      "91",
+      "89"
+    ],
+    "A_FPC": [
+      "91",
+      "89"
+    ],
+    "A_CAP40_FPC": [
+      "89",
+      "91"
+    ]
+  },
+  "layer_trace_no_fpc": {
+    "dropped_fpc": [],
+    "fam_sums_post_pp1": {
+      "AI_TOKEN": 0.1684,
+      "ML_TREE_META": 0.167,
+      "ML_SEQ_COMBO": 0.0318
+    },
+    "tot_s": 0.3672,
+    "ml_tree_meta_share": 0.454793,
+    "cap_triggered": true,
+    "sc_tree": 0.879521,
+    "sc_rem": 1.1005,
+    "top5_pre_cap": [
+      {
+        "number": "91",
+        "score": 0.0628,
+        "fam": {
+          "AI_TOKEN": 0.0,
+          "ML_TREE_META": 0.0628,
+          "ML_SEQ_COMBO": 0.0
+        }
+      },
+      {
+        "number": "89",
+        "score": 0.0495,
+        "fam": {
+          "AI_TOKEN": 0.0495,
+          "ML_TREE_META": 0.0,
+          "ML_SEQ_COMBO": 0.0
+        }
+      },
+      {
+        "number": "64",
+        "score": 0.0494,
+        "fam": {
+          "AI_TOKEN": 0.0494,
+          "ML_TREE_META": 0.0,
+          "ML_SEQ_COMBO": 0.0
+        }
+      },
+      {
+        "number": "70",
+        "score": 0.0478,
+        "fam": {
+          "AI_TOKEN": 0.0,
+          "ML_TREE_META": 0.0478,
+          "ML_SEQ_COMBO": 0.0
+        }
+      },
+      {
+        "number": "98",
+        "score": 0.0431,
+        "fam": {
+          "AI_TOKEN": 0.0431,
+          "ML_TREE_META": 0.0,
+          "ML_SEQ_COMBO": 0.0
+        }
+      }
+    ],
+    "top5_post_cap": [
+      {
+        "number": "91",
+        "score": 0.055234
+      },
+      {
+        "number": "89",
+        "score": 0.054475
+      },
+      {
+        "number": "64",
+        "score": 0.054365
+      },
+      {
+        "number": "98",
+        "score": 0.047432
+      },
+      {
+        "number": "70",
+        "score": 0.042041
+      }
+    ],
+    "top2_post_cap": [
+      "91",
+      "89"
+    ]
+  },
+  "layer_trace_with_fpc": {
+    "dropped_fpc": [
+      {
+        "number": "64",
+        "model": "gpt-oss-120b",
+        "pos": "top2",
+        "family": "AI_TOKEN",
+        "score_raw": 0.023
+      }
+    ],
+    "fam_sums_post_pp1": {
+      "AI_TOKEN": 0.1454,
+      "ML_TREE_META": 0.167,
+      "ML_SEQ_COMBO": 0.0318
+    },
+    "tot_s": 0.3442,
+    "ml_tree_meta_share": 0.485183,
+    "cap_triggered": true,
+    "sc_tree": 0.824431,
+    "sc_rem": 1.165463,
+    "top5_pre_cap": [
+      {
+        "number": "91",
+        "score": 0.0628,
+        "fam": {
+          "AI_TOKEN": 0.0,
+          "ML_TREE_META": 0.0628,
+          "ML_SEQ_COMBO": 0.0
+        }
+      },
+      {
+        "number": "89",
+        "score": 0.0495,
+        "fam": {
+          "AI_TOKEN": 0.0495,
+          "ML_TREE_META": 0.0,
+          "ML_SEQ_COMBO": 0.0
+        }
+      },
+      {
+        "number": "70",
+        "score": 0.0478,
+        "fam": {
+          "AI_TOKEN": 0.0,
+          "ML_TREE_META": 0.0478,
+          "ML_SEQ_COMBO": 0.0
+        }
+      },
+      {
+        "number": "98",
+        "score": 0.0431,
+        "fam": {
+          "AI_TOKEN": 0.0431,
+          "ML_TREE_META": 0.0,
+          "ML_SEQ_COMBO": 0.0
+        }
+      },
+      {
+        "number": "50",
+        "score": 0.0307,
+        "fam": {
+          "AI_TOKEN": 0.0,
+          "ML_TREE_META": 0.0307,
+          "ML_SEQ_COMBO": 0.0
+        }
+      }
+    ],
+    "top5_post_cap": [
+      {
+        "number": "89",
+        "score": 0.05769
+      },
+      {
+        "number": "91",
+        "score": 0.051774
+      },
+      {
+        "number": "98",
+        "score": 0.050231
+      },
+      {
+        "number": "70",
+        "score": 0.039408
+      },
+      {
+        "number": "64",
+        "score": 0.030768
+      }
+    ],
+    "top2_post_cap": [
+      "89",
+      "91"
+    ]
+  },
+  "regression_asserts_rm15": {
+    "A_cap40_91_89_and_cap40_fpc_89_91": true,
+    "B_cap_off_a_fpc_equals_a": true,
+    "C_synthetic_minimal_dup3_ai_flips_only_with_cap": {
+      "pass": true,
+      "no_fpc_no_cap": [
+        "10",
+        "20"
+      ],
+      "fpc_no_cap": [
+        "10",
+        "20"
+      ],
+      "no_fpc_cap": [
+        "10",
+        "20"
+      ],
+      "fpc_cap": [
+        "20",
+        "10"
+      ]
+    },
+    "D_negative_per_number_cap_detected": {
+      "pass": true,
+      "per_num_no_fpc": [
+        "89",
+        "64"
+      ],
+      "per_num_fpc": [
+        "89",
+        "98"
+      ],
+      "global_fpc": [
+        "89",
+        "91"
+      ]
+    },
+    "all_4_pass": true
+  },
+  "sandbox_pp1_recompute_after_fpc": {
+    "label": "SANDBOX_RIENG_KHONG_THUOC_PREREG",
+    "limitation_note": "Thử nghiệm tách biệt không bật V10640 MN và cap40, và thay tỷ lệ stored/raw bằng factor/1.0 nên có thể phát sinh lệch làm tròn nhỏ; đã truyền a_live vào rank_scores để giữ tie-break thật. Phản biện độc lập kiểm thêm với cap40 bật vẫn cho 0/8 đổi top-2.",
+    "phantom_cases_count": 8,
+    "known_6_all_found": true,
+    "changed_top2_count": 0,
+    "delta_bt": 0,
+    "delta_st_exploratory": 0,
+    "cases": [
+      {
+        "date": "2026-04-28",
+        "region": "MN",
+        "in_known_6": true,
+        "phantom_numbers": [
+          {
+            "number": "64",
+            "raw_slot_count": 3,
+            "unique_voters_after_fpc": 2,
+            "factor": 0.85
+          }
+        ],
+        "top2_old_pp1": [
+          "19",
+          "79"
+        ],
+        "top2_recomputed_pp1": [
+          "19",
+          "79"
+        ],
+        "changed_top2": false
+      },
+      {
+        "date": "2026-06-16",
+        "region": "MT",
+        "in_known_6": false,
+        "phantom_numbers": [
+          {
+            "number": "92",
+            "raw_slot_count": 3,
+            "unique_voters_after_fpc": 2,
+            "factor": 0.85
+          }
+        ],
+        "top2_old_pp1": [
+          "42",
+          "37"
+        ],
+        "top2_recomputed_pp1": [
+          "42",
+          "37"
+        ],
+        "changed_top2": false
+      },
+      {
+        "date": "2026-07-07",
+        "region": "MB",
+        "in_known_6": false,
+        "phantom_numbers": [
+          {
+            "number": "42",
+            "raw_slot_count": 3,
+            "unique_voters_after_fpc": 2,
+            "factor": 0.85
+          }
+        ],
+        "top2_old_pp1": [
+          "62",
+          "87"
+        ],
+        "top2_recomputed_pp1": [
+          "62",
+          "87"
+        ],
+        "changed_top2": false
+      },
+      {
+        "date": "2026-07-22",
+        "region": "MB",
+        "in_known_6": true,
+        "phantom_numbers": [
+          {
+            "number": "82",
+            "raw_slot_count": 3,
+            "unique_voters_after_fpc": 2,
+            "factor": 0.85
+          }
+        ],
+        "top2_old_pp1": [
+          "97",
+          "06"
+        ],
+        "top2_recomputed_pp1": [
+          "97",
+          "06"
+        ],
+        "changed_top2": false
+      },
+      {
+        "date": "2026-07-28",
+        "region": "MN",
+        "in_known_6": true,
+        "phantom_numbers": [
+          {
+            "number": "96",
+            "raw_slot_count": 3,
+            "unique_voters_after_fpc": 2,
+            "factor": 0.85
+          }
+        ],
+        "top2_old_pp1": [
+          "95",
+          "54"
+        ],
+        "top2_recomputed_pp1": [
+          "95",
+          "54"
+        ],
+        "changed_top2": false
+      },
+      {
+        "date": "2026-07-30",
+        "region": "MN",
+        "in_known_6": true,
+        "phantom_numbers": [
+          {
+            "number": "98",
+            "raw_slot_count": 3,
+            "unique_voters_after_fpc": 2,
+            "factor": 0.85
+          }
+        ],
+        "top2_old_pp1": [
+          "86",
+          "31"
+        ],
+        "top2_recomputed_pp1": [
+          "86",
+          "31"
+        ],
+        "changed_top2": false
+      },
+      {
+        "date": "2026-09-06",
+        "region": "MB",
+        "in_known_6": true,
+        "phantom_numbers": [
+          {
+            "number": "45",
+            "raw_slot_count": 3,
+            "unique_voters_after_fpc": 2,
+            "factor": 0.85
+          }
+        ],
+        "top2_old_pp1": [
+          "13",
+          "98"
+        ],
+        "top2_recomputed_pp1": [
+          "13",
+          "98"
+        ],
+        "changed_top2": false
+      },
+      {
+        "date": "2026-09-06",
+        "region": "MT",
+        "in_known_6": true,
+        "phantom_numbers": [
+          {
+            "number": "20",
+            "raw_slot_count": 3,
+            "unique_voters_after_fpc": 2,
+            "factor": 1.0
+          }
+        ],
+        "top2_old_pp1": [
+          "39",
+          "66"
+        ],
+        "top2_recomputed_pp1": [
+          "39",
+          "66"
+        ],
+        "changed_top2": false
+      }
+    ]
+  }
+}
