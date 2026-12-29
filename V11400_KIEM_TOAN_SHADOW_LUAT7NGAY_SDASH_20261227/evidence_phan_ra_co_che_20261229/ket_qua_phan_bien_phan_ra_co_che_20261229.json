@@ -1,0 +1,29 @@
+{
+  "schema": "ket_qua_phan_bien_phan_ra_co_che/1.0",
+  "critic_subagent_id": "7a3da527-79bf-4415-a93c-daa962b82600",
+  "critic_mode": "READ_ONLY_CRITIC",
+  "reviewed_at_vn": "2026-12-29T21:51:29+07:00",
+  "resolved_at_vn": "2026-12-29T21:55:00+07:00",
+  "initial_verdict": "REVISE_REQUIRED",
+  "final_verdict": "ALL_12_FINDINGS_FIXED_AND_REVERIFIED",
+  "summary_counts": {
+    "HIGH": 3,
+    "MEDIUM": 5,
+    "LOW": 4,
+    "fixed": 12
+  },
+  "findings_resolution": [
+    {"id": "H-01", "severity": "HIGH", "status": "FIXED", "note": "Cô lập F-PROMPT-C trên A_LIVE không làm mất ghi đè tiền V10917: số đúng là 2 ca đổi (2026-07-22 MB, 2026-09-06 MT), BT 0/0/16, ST 0/0/16; ghi đính chính PRJ-RETRACTION-001 cho bản nháp trước phản biện."},
+    {"id": "H-02", "severity": "HIGH", "status": "FIXED", "note": "Thay strptime space-only bằng _parse_lock_dt_vn (ISO-8601 có 'T', kèm tz VN) + fail-closed lock_timestamp_unparseable; kiểm thật bằng T10 (10/10 RM-15)."},
+    {"id": "H-03", "severity": "HIGH", "status": "FIXED", "note": "Mở rộng phát hiện post-ranking override khi a_live != stage2_top2: tách rõ 68 BT/cả cặp (-9 BT, -3 STexp) + 19 chỉ đổi lo2[1] (0 BT, -1 STexp) = 87 tổng."},
+    {"id": "M-01", "severity": "MEDIUM", "status": "FIXED", "note": "Bỏ tautology 'or True' khỏi same_bentre_rule (kiểm trực tiếp hit_trace MN Thứ Ba) và thay substring check bằng _parse_lock_songthu so khớp đúng thứ tự mảng 2 số; kiểm thật bằng T10 (10/10 RM-15)."},
+    {"id": "M-02", "severity": "MEDIUM", "status": "FIXED", "note": "Ghi caveat updated_at=NULL 804/804, xuất danh sách lock_mismatch_in_primary_table (giải thích mô hình lock trước 02/12; xác nhận 18–29/12 100% khớp BT/ST), xác nhận 4 bundle có phiếu score_breakdown trễ (28 phiếu, 15 sau xổ) đều đã bị loại khỏi bảng chính 800 dòng (0 phiếu trễ trong bảng chính)."},
+    {"id": "M-03", "severity": "MEDIUM", "status": "FIXED", "note": "Đổi nhãn W0 thành part1b_drop_pp1_and_pre_pp1_adj + pre_pp1_adj_cells_before_20260426; đổi pp1_score_diff thành score_diff_gt_1e4_incl_rounding."},
+    {"id": "M-04", "severity": "MEDIUM", "status": "FIXED", "note": "Bổ sung ngưỡng Bonferroni (14 biến thể: p < 0,00357), VIF thực nghiệm riêng cho A_LIVE BT (RM-21: ALL=0,9704, POST_V10917=1,0711), n-cần sức mạnh 80% và gắn nguyên văn 'chưa được phép kết luận' (RM-04) cho V10640 MN (n=19), W3 (n=3), official_st (n=97)."},
+    {"id": "M-05", "severity": "MEDIUM", "status": "FIXED", "note": "Loại short-circuit ở kiểm soát sạch 788/788 (kiểm trực tiếp score_breakdown + B2_FIX) và mở rộng assert 29/12 cho đủ 7/7 nhánh × 3 miền = 21/21 cặp khớp."},
+    {"id": "L-01", "severity": "LOW", "status": "FIXED", "note": "Ghi số tách rõ official_st_by_region_primary: MN=0, MT=30, MB=67 (tổng 97)."},
+    {"id": "L-02", "severity": "LOW", "status": "FIXED", "note": "Bổ sung non_additive_interaction_gap (=9 BT ở W0: pure +8 vs part2 -1)."},
+    {"id": "L-03", "severity": "LOW", "status": "FIXED", "note": "Bổ sung failure_class_note tường minh trong báo cáo v1.2.4."},
+    {"id": "L-04", "severity": "LOW", "status": "FIXED", "note": "Thêm điều kiện 'and a_fix_trig' cho live_b2_fix_changed_count."}
+  ]
+}

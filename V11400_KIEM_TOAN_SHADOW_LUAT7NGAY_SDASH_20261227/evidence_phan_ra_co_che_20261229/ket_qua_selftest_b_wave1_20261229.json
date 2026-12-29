@@ -1,0 +1,110 @@
+{
+  "schema": "b_wave1_selftest/1.2.4",
+  "spec_version": "B-WAVE1-LOCKED-v1.1",
+  "runner_version": "1.2.4",
+  "tested_at_vn": "2026-12-29T21:52:47+07:00",
+  "passed": 10,
+  "total": 10,
+  "verdict": "ALL_10_RM15_EDGE_TESTS_PASS",
+  "tests": {
+    "T1_MISSING_TICKETS_AND_INVALID_RECEIPT": {
+      "pass": true,
+      "missing_bundle_status": "INVALID_MISSING_TICKETS",
+      "missing_preds_status": "INVALID_MISSING_TICKETS",
+      "invalid_receipt_written": true
+    },
+    "T2_LATE_OR_RESULTS_EXIST": {
+      "pass": true,
+      "after_cutoff_status": "INVALID_LATE_OR_POST_DRAW",
+      "results_exist_status": "INVALID_LATE_OR_POST_DRAW"
+    },
+    "T3_B0_MISMATCH_QUARANTINED": {
+      "pass": true,
+      "status": "B0_MISMATCH_KHOANH_CHANG_LECH",
+      "mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+      "lock_conflict_status": "INVALID_A_NOT_LOCKED_OR_LOCK_CONFLICT"
+    },
+    "T4_WRITE_ONCE_OVERWRITE": {
+      "pass": true,
+      "first_seal_status": "SEALED",
+      "overwrite_raised_file_exists": true
+    },
+    "T5_F_PROMPT_C_AFIX_B2FIX": {
+      "pass": true,
+      "clean_a_fix_triggered": false,
+      "dirty_a_live": [
+        "68",
+        "45"
+      ],
+      "dirty_a_fix": [
+        "77",
+        "68"
+      ],
+      "dirty_b2_raw": [
+        "68",
+        "77"
+      ],
+      "dirty_b2_fix": [
+        "77",
+        "88"
+      ]
+    },
+    "T6_MN_V10640_STAGE_REPRO": {
+      "pass": true,
+      "status": "SEALED",
+      "stage_trace": {
+        "stage1_raw_sum_top2": [
+          "12",
+          "34"
+        ],
+        "stage2_post_pp1_top2": [
+          "12",
+          "34"
+        ],
+        "stage3_post_v10640_top2": [
+          "56",
+          "12"
+        ],
+        "v10640_applied": true,
+        "v10640_override_bt": "56",
+        "v10640_override_basis": "specialist_test",
+        "mismatch_stage": null
+      }
+    },
+    "T7_NON_BLOCKING_PROCESS_LOCK": {
+      "pass": true,
+      "first_acquired": true,
+      "second_rejected_overlap": true,
+      "reacquired_after_release": true
+    },
+    "T8_TOP_COMPARISON_TABLE_MECHANISMS_AND_MISSING_CELL": {
+      "pass": true,
+      "b1_mech": "CHI_DAO_THU_TU_1_2",
+      "b3_mech": "DOI_SO_2_GIU_BT",
+      "past_missing_mn_status": "CHUA_XAC_MINH_THIEU_BIEN_NHAN",
+      "future_mn_status": "CHUA_DEN_LICH"
+    },
+    "T9_FAILURE_CLASS_SEPARATION": {
+      "pass": true,
+      "counts_45": {
+        "LOI_VAN_HANH": 1,
+        "LOI_DU_LIEU": 1,
+        "DU_DOAN_TRUOT": 1,
+        "DU_DOAN_TRUNG": 1,
+        "CHUA_CHAM": 41
+      },
+      "mn_29": "LOI_DU_LIEU",
+      "mt_29": "DU_DOAN_TRUOT",
+      "mb_29": "DU_DOAN_TRUNG",
+      "mn_30_missing": "LOI_VAN_HANH"
+    },
+    "T10_LOCK_ISO_T_ORDER_AND_BENTRE_GATE": {
+      "pass": true,
+      "iso_late_err": "lock_created_after_cutoff",
+      "bad_ts_err": "lock_timestamp_unparseable",
+      "reversed_err": "lock_songthu_mismatch_with_final_bach_thu",
+      "ok_status": "SEALED",
+      "bentre_in_hit_trace_flagged_false": true
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "schema": "manifest_trich_xuat_ro_final_a/1.0",
+  "extracted_at_vn": "2026-12-29T21:45:20+07:00",
+  "source_label": "vietnix (mode=ro, PRAGMA query_only=ON)",
+  "date_span": [
+    "2026-04-06",
+    "2026-12-29"
+  ],
+  "backup_file_path": "EXTERNAL_BACKUP_SNAPSHOT_EXCLUDED_FROM_PUBLIC_REPO/snapshot_lich_su_final_a_20260406_20261229.json.gz",
+  "raw_bytes": 23185920,
+  "gzip_bytes": 2780799,
+  "gzip_sha256": "e1ec2b9de1ec8fd2d14655ba14cbb61661395137aeae815f1a3756c978af9fb0",
+  "row_counts": {
+    "final_bundles": 804,
+    "predictions": 16291,
+    "lottery_results": 1760,
+    "money_board_daily_lock": 494
+  },
+  "aux_logs": {
+    "v10767_mb_prevday_shadow": {
+      "exists": true,
+      "total_rows": 190,
+      "applied_rows": 32,
+      "min_date": "2026-06-03",
+      "max_date": "2026-12-29",
+      "applied_min_date": "2026-06-25",
+      "applied_max_date": "2026-07-31"
+    },
+    "v10789_mb_lane_promote_log": {
+      "exists": true,
+      "total_rows": 189,
+      "applied_rows": 23,
+      "min_date": "2026-06-03",
+      "max_date": "2026-12-29",
+      "applied_min_date": "2026-07-09",
+      "applied_max_date": "2026-07-31"
+    },
+    "v10790_mt_lane_promote_log": {
+      "exists": true,
+      "total_rows": 187,
+      "applied_rows": 22,
+      "min_date": "2026-06-01",
+      "max_date": "2026-12-29",
+      "applied_min_date": "2026-07-10",
+      "applied_max_date": "2026-07-31"
+    },
+    "v10883_connector_apply_log": {
+      "exists": true,
+      "total_rows": 0,
+      "applied_rows": null,
+      "min_date": null,
+      "max_date": null,
+      "applied_min_date": null,
+      "applied_max_date": null
+    },
+    "v10883_connector_switch_log": {
+      "exists": true,
+      "total_rows": 0,
+      "applied_rows": null,
+      "min_date": null,
+      "max_date": null,
+      "applied_min_date": null,
+      "applied_max_date": null
+    },
+    "v10883_last_switches": [],
+    "active_policies": [
+      {
+        "policy_key": "single_pick",
+        "policy_version": "v1_aggregated_top1",
+        "strategy": "aggregated_top1",
+        "is_active": 1
+      },
+      {
+        "policy_key": "two_pick",
+        "policy_version": "v1_aggregated_top2",
+        "strategy": "aggregated_top2",
+        "is_active": 1
+      },
+      {
+        "policy_key": "lo3_prefix",
+        "policy_version": "v1_frequency",
+        "strategy": "frequency_cooccurrence",
+        "is_active": 1
+      },
+      {
+        "policy_key": "xien2",
+        "policy_version": "v1_same_prediction",
+        "strategy": "same_prediction_pair",
+        "is_active": 1
+      },
+      {
+        "policy_key": "xien3",
+        "policy_version": "v1_gated_top3",
+        "strategy": "gated_top3",
+        "is_active": 1
+      },
+      {
+        "policy_key": "shell_arch",
+        "policy_version": "v13_responsive",
+        "strategy": "role_based_split",
+        "is_active": 1
+      }
+    ]
+  },
+  "live_flags": {
+    "main_py_lf16": "8a9a9040d0f1bce4",
+    "v10640_lf16": "390de693c3e7fd77",
+    "v10767_lf16": "cb32d741e428bb1a",
+    "v10789_lf16": "4fd7deefe1e6ce93",
+    "v10790_lf16": "6975dd058c1e82fc",
+    "v10883_lf16": "511e88e1b5d2afbc",
+    "pp1_factor": "0.85",
+    "pp1_disabled_regions": "{\"MT\"}",
+    "enable_family_bonus": "False",
+    "v10767_enabled": "False",
+    "v10789_enabled": "False",
+    "v10790_enabled": "False",
+    "v10640_mn": "{\"enabled\": True, \"chooser\": \"specialist\"}",
+    "v10640_mt": "{\"enabled\": False, \"chooser\": \"nt_consensus\"}",
+    "v10640_mb": "{\"enabled\": False, \"chooser\": \"prior_region\"}"
+  },
+  "serving_anchor": {
+    "serving_files_count": 28,
+    "serving_28_manifest_sha16": "2da443c2887ca9aa"
+  },
+  "db_writes": 0,
+  "ai_calls": 0
+}

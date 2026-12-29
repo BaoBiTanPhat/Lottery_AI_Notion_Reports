@@ -1,0 +1,299 @@
+{
+  "schema": "ban_do_tang_final_a_va_so_de_xuat/1.0",
+  "generated_at_vn": "2026-12-29T21:50:00+07:00",
+  "data_anchor": {
+    "snapshot_manifest": "manifest_trich_xuat_ro_20261229.json",
+    "snapshot_sha256": "e1ec2b9de1ec8fd2d14655ba14cbb61661395137aeae815f1a3756c978af9fb0",
+    "date_span": ["2026-04-06", "2026-12-29"],
+    "duration_note": "Khoảng ~9 tháng dữ liệu RO thật từ vietnix (KHÔNG phải 'gần một năm').",
+    "serving_28_manifest_sha16": "2da443c2887ca9aa",
+    "serving_files_count": 28
+  },
+  "terminology_note": "Bản sao lưu của VPS Hermes và tài liệu nghiên cứu lưu trên VPS Hermes tách biệt hoàn toàn khỏi luồng live hiện tại; kế hoạch 15 ngày (2026-12-29..2027-01-12, hiện đã chấm 3/45 ô).",
+  "governance_note": "V10640 MN đang giữ theo QD-081 6c (mốc rà soát 2027-02-26) — chỉ đo đọc, KHÔNG đề xuất gỡ trước hạn. F-BT, F-539a và F-PROMPT-C là bản sửa tính đúng, KHÔNG tính là nâng năng lực dự đoán.",
+  "final_a_layers": [
+    {
+      "layer_id": "L1_DATA_AND_DRAW_RULES",
+      "name": "Dữ liệu xổ số gốc, danh tính đài & quy tắc chơi",
+      "code_paths": [
+        "web/backend/station_identity.py",
+        "web/backend/scheduler.py (F-539a write-guard)",
+        "web/backend/main.py (F-BT MN Thứ Ba loại Bến Tre)"
+      ],
+      "start_date": "2026-12-27 (F-539a) · 2026-12-28 (F-BT)",
+      "enabled_live": true,
+      "intervention_counts_804_bundles": {
+        "station_count_exact_match": "804/804 (sau khi áp đúng lịch MT T5/T7/CN = 3 đài; MN T3 loại Bến Tre còn 2 đài)",
+        "pre_cutoff_evidence": "296 LOCK_MATCH + 504 CREATED_BEFORE_CUTOFF_ONLY = 800/804 trong bảng chính; 3 giữa cutoff–xổ; 1 sau xổ (2026-04-12 MT)"
+      },
+      "classification": "SUA_TINH_DUNG",
+      "status": "DA_TRIEN_KHAI_DANG_THEO_DOI_7_NGAY (F-539a D0=28/12, F-BT D0=29/12)"
+    },
+    {
+      "layer_id": "L2_BASE_MODELS_AND_PROMPT",
+      "name": "4 model ML nền + 3 model AI đang gọi + derived (smart-ml, smart-ensemble, combo-no-token, combo-super)",
+      "code_paths": [
+        "data/models/ (28 tệp serving, sha16=2da443c2887ca9aa)",
+        "web/backend/gpt_analyzer.py",
+        "web/backend/scheduler.py"
+      ],
+      "start_date": "inferred từ lịch sử predictions 2026-04-06..2026-12-29 (16.291 dòng; đội hình AI đổi dần theo thời gian)",
+      "enabled_live": true,
+      "intervention_counts_804_bundles": {
+        "combo_no_token_rows": 804,
+        "smart_ml_rows": 804,
+        "smart_ensemble_rows": 804,
+        "combo_super_rows": 803,
+        "gemini_2_5_flash_rows": 802,
+        "gpt_oss_120b_rows": 758
+      },
+      "classification": "NEN_DUNG_CO_SO",
+      "status": "DANG_CHAY_LIVE (Retrain kế tiếp 03/01/2027 đang giữ cổng A2/B mốc 31/12 19:20 VN)"
+    },
+    {
+      "layer_id": "L3_PRE_TOTAL_GATE_AND_SANITIZATION",
+      "name": "Lọc đủ điều kiện output-eligible & chống cộng đúp cặp trùng (F-PROMPT-C)",
+      "code_paths": [
+        "web/backend/main.py (generate_final_bundle)",
+        "docs/phien_20261223/ke_hoach_lam_lai_abc_20261228/patch_f_prompt_c_khong_cong_dup_total.diff (ae80790558da1fb8 — CHƯA cài live)"
+      ],
+      "start_date": "chưa cài live (mới đo trên sandbox và nhánh A_FIX/B2_FIX của B-WAVE1)",
+      "enabled_live": false,
+      "intervention_counts_804_bundles": {
+        "f_prompt_c_triggered": 16,
+        "f_prompt_c_by_window": "W0=13, W1=3 (06/09 MB, 06/09 MT, 30/09 MB), W2=0",
+        "clean_control_zero_diff": "788/788 (100%, non-short-circuit trực tiếp trên score_breakdown)",
+        "a_fix_rank_changed": 2,
+        "a_fix_changed_cases": "2026-07-22 MB (82->06), 2026-09-06 MT (20->66)",
+        "a_fix_bt_help_harm_neutral": "0/0/16",
+        "a_fix_st_help_harm_neutral": "0/0/16",
+        "b2_fix_st_help_harm_neutral": "0/2/14 (ngẫu nhiên trên mẫu nhỏ, KHÔNG phải lỗi logic)",
+        "retraction_h01": "Đính chính H-01 (PRJ-RETRACTION-001): bản nháp trước phản biện từng báo sai '8 đổi, BT 1/0/15, ST 2/0/14' do A_FIX trên W0 vô tình làm mất ghi đè tiền V10917."
+      },
+      "classification": "SUA_TINH_DUNG",
+      "status": "CHUA_CAI_LIVE_DANG_DO_QUA_A_FIX"
+    },
+    {
+      "layer_id": "L4_SCORING_AND_PP1_DAMPENER",
+      "name": "Cộng điểm có trọng số vị trí/verdict/lane + PP-1 convergence dampener (×0,85, tắt MT từ V10749)",
+      "code_paths": [
+        "web/backend/main.py:10245-10335 (_PP1_DAMPENER_FACTOR=0.85, _PP1_DAMPENER_DISABLED_REGIONS={\"MT\"}, ENABLE_FAMILY_BONUS=False)"
+      ],
+      "start_date": "2026-04-26 (PP-1 key đầu tiên trên 744 bundle; events thật đầu tiên 2026-04-26, cuối cùng 2026-09-19)",
+      "enabled_live": true,
+      "intervention_counts_804_bundles": {
+        "pp1_events_nonzero_primary": 155,
+        "pp1_events_date_range": "2026-04-26..2026-09-19 (0 lần kích hoạt trong toàn bộ W2_HOLDOUT 01/11..28/12)",
+        "pp1_changed_top2_primary": 37,
+        "pp1_bt_help_harm_neutral_all": "5/5/27 (net 0); W0=4/1/22 (+3); W1=1/4/5 (-3); W2=0/0/0",
+        "pp1_st_help_harm_neutral_all": "3/2/32 (net +1); W1=0/1/9 (-1); W2=0/0/0",
+        "note_rounding": "Chênh |stored - sum(comp)| ≤ 0,0002 ở W2 là làm tròn 4 chữ số, KHÔNG phải PP-1; trước 2026-04-26 có 47 mục điều chỉnh/thưởng tiền PP-1 (tối đa ratio=1,2186)."
+      },
+      "classification": "CO_CHE_DANG_CHAY_CHINH",
+      "status": "PP1_NGUNG_KICH_HOAT_TU_20260919_CHI_DOC"
+    },
+    {
+      "layer_id": "L5_POST_RANKING_OVERRIDES",
+      "name": "Các lớp ghi đè sau xếp hạng (V10883 connector, V10640, V10767, V10789, V10790)",
+      "code_paths": [
+        "web/backend/_v10883_official_connector.py (lf16=511e88e1b5d2afbc — 0 bản ghi switch/apply)",
+        "web/backend/_v10640_official_perslice_override.py (lf16=390de693c3e7fd77 — MN ON specialist, MT/MB OFF)",
+        "web/backend/_v10767_mb_prevday_override.py (lf16=cb32d741e428bb1a — OFF từ V10917 01/08)",
+        "web/backend/_v10789_mb_lane_promote.py (lf16=4fd7deefe1e6ce93 — OFF từ V10917 01/08)",
+        "web/backend/_v10790_mt_lane_promote.py (lf16=6975dd058c1e82fc — OFF từ V10917 01/08)"
+      ],
+      "start_date": "2026-05-30 (V10640) · 2026-08-01 (V10917 tắt MT/MB/V10767/V10789/V10790, giữ riêng V10640 MN)",
+      "enabled_live": "CHỈ V10640 MN=True; toàn bộ các lớp khác=False",
+      "intervention_counts_804_bundles": {
+        "v10640_mn_post_v10917_w1_w2": "19 lần đổi số (W1=16, W2=3) — BT 7/4/8 (+3), STexp 1/2/16 (-1) — chưa được phép kết luận (RM-04, n nhỏ & đảo dấu W1 +4 vs W2 -1)",
+        "pre_v10917_overrides_w0": "87 lần đổi số (68 đổi BT/cả cặp: BT 10/19/39 = -9, STexp 5/8/55 = -3; 19 chỉ đổi lo2[1]: BT 0, STexp 1/2/16 = -1; tổng BT -9, STexp -4) — xác nhận tắt ở V10917 là đúng",
+        "v10767_aux_applied": "32 dòng (2026-06-25..2026-07-31)",
+        "v10789_aux_applied": "23 dòng (2026-07-09..2026-07-31)",
+        "v10790_aux_applied": "22 dòng (2026-07-10..2026-07-31)",
+        "v10883_apply_rows": 0
+      },
+      "classification": "LOP_GHI_DE_SAU_XEP_HANG",
+      "status": "GIU_V10640_MN_THEO_QD081_6C_DEN_20270226"
+    },
+    {
+      "layer_id": "L6_LOCK_AND_EVALUATION",
+      "name": "Khóa hàng ngày money_board_daily_lock & đối chiếu chấm sau xổ",
+      "code_paths": [
+        "web/backend/main.py (money_board_daily_lock)",
+        "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/chay_ung_vien_b_song_song.py (v1.2.4, chỉ đọc)"
+      ],
+      "start_date": "2026-07-04 (lock đầu tiên trên vietnix, tổng 494 dòng)",
+      "enabled_live": true,
+      "intervention_counts_804_bundles": {
+        "lock_match_primary": 296,
+        "official_st_lock_covered_primary": 97,
+        "official_st_by_region_primary": {"MN": 0, "MT": 30, "MB": 67},
+        "note": "MN có 0 ô ST chính thức trong primary (chỉ bảo phủ BT; 2/154 lock MN lịch sử >=2 số không tạo ô official ST); toàn bộ 97 ô ST chính thức đến từ MT (30) và MB (67)."
+      },
+      "classification": "HA_TANG_DO_LUONG_CHUNG_TU",
+      "status": "DANG_CHAY_LIVE_KHO_BANG_CHUNG_CHUAN"
+    }
+  ],
+  "proposal_register": [
+    {
+      "proposal_id": "PROP-F-BT",
+      "nguon_goc": "FINAL A (lỗi quy tắc chơi MN Thứ Ba đài Bến Tre)",
+      "tang_tac_dong": "L1_DATA_AND_DRAW_RULES",
+      "gia_thuyet": "Loại Bến Tre khỏi chấm/đối chiếu MN Thứ Ba khớp đúng phạm vi chơi thật (2 đài thay vì 3).",
+      "ca_phan_vi_du": "2026-12-29 MN: số 81 của A chỉ về ở Bến Tre — sau khi áp luật, FINAL A thua đúng thực tế; KHÔNG phải cải thiện dự đoán.",
+      "dieu_kien_loai": "Sai phạm vi đài/ngày khác hoặc đụng kết quả công bố chính thức.",
+      "cua_so_da_do": "D0=2026-12-29 (kỳ thật đầu tiên, 2/2 nửa đạt) | is_selection_window=false",
+      "trang_thai": "SUA_TINH_DUNG (DA_TRIEN_KHAI_DANG_THEO_DOI_7_NGAY — KHÔNG tính nâng năng lực dự đoán)"
+    },
+    {
+      "proposal_id": "PROP-F-539a",
+      "nguon_goc": "FINAL A (lỗi ghi sai kết quả xổ mới)",
+      "tang_tac_dong": "L1_DATA_AND_DRAW_RULES",
+      "gia_thuyet": "Chặn ghi đè/ghi sai cấu trúc kết quả xổ mới vào lottery_results.",
+      "ca_phan_vi_du": "2026-12-27 lần cài 1 bị quay lui vì phép kiểm sai kiểu dữ liệu; lần 2 qua RM-16 (22:50:52).",
+      "dieu_kien_loai": "Chặn nhầm kết quả hợp lệ hoặc làm rơi lượt lưu DB thật.",
+      "cua_so_da_do": "D0=2026-12-28 (6/6 đạt, quarantine=0) | is_selection_window=false",
+      "trang_thai": "SUA_TINH_DUNG (DA_TRIEN_KHAI_DANG_THEO_DOI_7_NGAY — KHÔNG tính nâng năng lực dự đoán)"
+    },
+    {
+      "proposal_id": "PROP-F-PROMPT-C",
+      "nguon_goc": "Audit PROMPT/TOTAL FINAL A (patch ae80790558da1fb8)",
+      "tang_tac_dong": "L3_PRE_TOTAL_GATE_AND_SANITIZATION",
+      "gia_thuyet": "Khử cộng đúp cặp trùng [\"XX\",\"XX\"] và loại phiếu hỏng trước TOTAL; kỳ sạch 0 đổi.",
+      "ca_phan_vi_du": "Trên B2_FIX lịch sử: 2026-07-22 MB và 2026-09-06 MB mất 1 hit ST ngẫu nhiên khi bỏ phiếu trùng/hỏng (0/2/14).",
+      "dieu_kien_loai": "Làm lệch bất kỳ kỳ sạch nào (vi phạm 0 diff).",
+      "cua_so_da_do": "2026-04-06..2026-12-29 (804 bundle: 16 kích hoạt, 2 ca đổi A_FIX thật BT 0/0/16 ST 0/0/16, 788/788 sạch non-short-circuit 0 đổi; W2=0 kích hoạt) | is_selection_window=false",
+      "trang_thai": "SUA_TINH_DUNG (UNG_VIEN_DANG_DO_QUA_A_FIX_VA_B2_FIX)"
+    },
+    {
+      "proposal_id": "PROP-B1-CAP40",
+      "nguon_goc": "Phân tích TOTAL ML (D6 soft family cap ML_TREE_META <= 40%)",
+      "tang_tac_dong": "L4_SCORING_AND_PP1_DAMPENER",
+      "gia_thuyet": "Hạ trần tỷ trọng họ cây/meta ML xuống <= 40% giảm lệ thuộc cụm ML đồng thuận sai. Lưu ý phân rã: B1 live = BỎ PP-1/V10640 + cap40; phần cap40 thuần trên A là V_CAP_ON_A_0.40.",
+      "ca_phan_vi_du": "W0 (n=347): phần cap40 trên raw = -1 BT (trong khi pure_cap40_on_a = +8 BT, lệch 9 BT do tương tác không cộng tính); MB W1+W2: STexp = -2 (raw +8/-8); ST chính thức (n=97: MN=0, MT=30, MB=67) chỉ +1 (p=1,0, chưa được phép kết luận).",
+      "dieu_kien_loai": "Hết kế hoạch 15 ngày mà bằng chứng yếu, đổi BT lấy mất ST, hoặc không lặp lại ngoài W1.",
+      "cua_so_da_do": "W0=06/04–31/07 (+5 raw / +8 pure); W1=01/08–31/10 [SELECTION_WINDOW cap40] (+8 raw / +9 pure); W2=01/11–28/12 (+5/+5, p=0,38–0,40); W3=29/12 (3 ô, BT 1-2-0, ST 0-2-0) | is_selection_window=true (W1)",
+      "trang_thai": "UNG_VIEN_DANG_DO_LIVE_B_WAVE1_KHONG_SUA_FINAL_A"
+    },
+    {
+      "proposal_id": "PROP-B2-EQ-ELIG",
+      "nguon_goc": "Đối chứng đơn giản hóa trọng số đều (top1=1,0 / top2=0,75)",
+      "tang_tac_dong": "L4_SCORING_AND_PP1_DAMPENER",
+      "gia_thuyet": "Loại bỏ trọng số lịch sử phức tạp giúp giảm nhiễu xếp hạng.",
+      "ca_phan_vi_du": "W1 (n=276): STexp giảm -5 (raw +20/-31, mất 11 nháy); MB W1+W2: BT +0 (raw +11/-18); đổi số 2 ở 232/800 ô.",
+      "dieu_kien_loai": "Tụt ST hoặc biến động thay số 2 quá lớn trên live 15 ngày.",
+      "cua_so_da_do": "W0=06/04–31/07 (+16 BT, p=0,0226); W1=01/08–31/10 (+2 BT, p=0,87, STexp -5); W2=01/11–28/12 [SELECTION_WINDOW B2] (+10 BT, p=0,0309); W3=29/12 (BT 0-3-0, ST 0-2-0) | is_selection_window=true (W2)",
+      "trang_thai": "UNG_VIEN_DANG_DO_LIVE_B_WAVE1_BIEN_DONG_CAO"
+    },
+    {
+      "proposal_id": "PROP-B3-CNT-S1",
+      "nguon_goc": "Nhánh combo-no-token có sẵn trong FINAL A (4 ML, 0 AI)",
+      "tang_tac_dong": "L2_BASE_MODELS_AND_PROMPT (thay thế hoàn toàn bước TOTAL)",
+      "gia_thuyet": "Tín hiệu thuần 4 model ML bỏ qua AI để đối chứng giá trị AI.",
+      "ca_phan_vi_du": "DOI_CHIEU mạnh theo miền: W1+W2 MT +15 BT (p thô=0,0201 — KHÔNG qua ngưỡng Bonferroni 14 biến thể p<0,00357) nhưng MB -4 BT; 29/12 MT mất 1 hit ST (0-1-1); chỉ giữ nguyên cặp A ở 106/800 ô (13,3%).",
+      "dieu_kien_loai": "Phân cực ngược chiều giữa các miền (MB thua) hoặc làm mất hit ST.",
+      "cua_so_da_do": "W0=+12 BT; W1=+4 BT; W2=+10 BT; W3=29/12 (BT 0-3-0, ST 0-1-1) | is_selection_window=false (tuy nhiên đã từng gắn nhãn ứng viên trên HO 168)",
+      "trang_thai": "UNG_VIEN_DOI_CHUNG_B_WAVE1_DOI_CHIEU_MIEN"
+    },
+    {
+      "proposal_id": "PROP-HERMES-H1",
+      "nguon_goc": "tài liệu nghiên cứu lưu trên VPS Hermes (H1_MAJ_AI_OVERRIDE)",
+      "tang_tac_dong": "L5_POST_RANKING_OVERRIDES",
+      "gia_thuyet": "Ghi đè theo đa số AI khi đồng thuận cao.",
+      "ca_phan_vi_du": "Ma trận 444 ô: DEV(276) BT=-1 (+29/-30), ST=+4; HO(168) BT=-1 (+12/-13), ST=0.",
+      "dieu_kien_loai": "Âm BT ở cả DEV lẫn Holdout.",
+      "cua_so_da_do": "DEV 01/08–31/10 & HO 168 (01/11–28/12 trừ 24–25/12) | is_selection_window=false",
+      "trang_thai": "CHUA_DU_BANG_CHUNG_KHONG_GHEP_VAO_B_WAVE1"
+    },
+    {
+      "proposal_id": "PROP-HERMES-H2",
+      "nguon_goc": "tài liệu nghiên cứu lưu trên VPS Hermes (H2_F14_MARGIN_TIEBREAK)",
+      "tang_tac_dong": "L4_SCORING_AND_PP1_DAMPENER",
+      "gia_thuyet": "Phá hòa bằng tần suất F14 ASOF khi chênh điểm sát.",
+      "ca_phan_vi_du": "Ma trận 444 ô: DEV(276) BT=+2 (+7/-5), ST=0; HO(168) BT=0 (+1/-1), ST=0.",
+      "dieu_kien_loai": "Không tạo lợi ích ngoài mẫu (HO BT=0, ST=0).",
+      "cua_so_da_do": "DEV 01/08–31/10 & HO 168 | is_selection_window=false",
+      "trang_thai": "CHUA_DU_BANG_CHUNG_KHONG_GHEP_VAO_B_WAVE1"
+    },
+    {
+      "proposal_id": "PROP-HERMES-H3",
+      "nguon_goc": "tài liệu nghiên cứu lưu trên VPS Hermes (H3_E3_BAYES60D_WEIGHT)",
+      "tang_tac_dong": "L4_SCORING_AND_PP1_DAMPENER",
+      "gia_thuyet": "Điều trọng số model bằng Bayes trượt 60 ngày ASOF.",
+      "ca_phan_vi_du": "Ma trận 444 ô: DEV(276) BT=+5, ST=-1; HO(168) đảo dấu BT=-4 (+2/-6), ST=+6 (đổi BT lấy ST).",
+      "dieu_kien_loai": "Đảo dấu BT giữa DEV và HO.",
+      "cua_so_da_do": "DEV 01/08–31/10 & HO 168 | is_selection_window=false",
+      "trang_thai": "CHUA_DU_BANG_CHUNG_DOI_BT_LAY_ST"
+    },
+    {
+      "proposal_id": "PROP-HERMES-H4",
+      "nguon_goc": "tài liệu nghiên cứu lưu trên VPS Hermes (H4_RULE_H_V11387)",
+      "tang_tac_dong": "L4_SCORING_AND_PP1_DAMPENER",
+      "gia_thuyet": "Quy tắc kết hợp Hermes V11387.",
+      "ca_phan_vi_du": "Ma trận 444 ô: DEV(276) BT=-6, ST=-7; HO(168) BT=-2 (+32/-34), ST=+5.",
+      "dieu_kien_loai": "Âm BT ở cả DEV lẫn HO và âm ST ở DEV.",
+      "cua_so_da_do": "DEV 01/08–31/10 & HO 168 | is_selection_window=false",
+      "trang_thai": "CHUA_DU_BANG_CHUNG_KHONG_GHEP_VAO_B_WAVE1"
+    },
+    {
+      "proposal_id": "PROP-HERMES-AUDIT-LOCK",
+      "nguon_goc": "bản sao lưu của VPS Hermes (mẫu khóa bất biến & truy nguồn)",
+      "tang_tac_dong": "L6_LOCK_AND_EVALUATION",
+      "gia_thuyet": "Áp dụng kỷ luật khóa write-once (O_CREAT|O_EXCL), SHA-256 và bảng truy vết trước cutoff.",
+      "ca_phan_vi_du": "Không có ca phản ví dụ làm hại chất lượng dự đoán; chỉ tăng tính kiểm toán (chưa nâng độ chính xác).",
+      "dieu_kien_loai": "Ghi đè hiện vật đã khóa hoặc làm lệch giờ chốt.",
+      "cua_so_da_do": "Áp dụng trực tiếp từ 2026-12-29 (3/3 ô Ngày 1 đạt write-once) | is_selection_window=false",
+      "trang_thai": "DA_KE_THUA_VAO_B_WAVE1_HA_TANG_DO_LUONG"
+    },
+    {
+      "proposal_id": "PROP-PHUC-P1",
+      "nguon_goc": "Dự Đoán Của Phúc Tham Khảo (P1_P120_WEEKDAY_TOP8_BOOST)",
+      "tang_tac_dong": "L4_SCORING_AND_PP1_DAMPENER",
+      "gia_thuyet": "Tăng điểm số thuộc top-8 thứ trong tuần theo cửa sổ 120 ngày ASOF.",
+      "ca_phan_vi_du": "Ma trận 444 ô: DEV(276) BT=-3 (+4/-7), ST=-1; HO(168) BT=-1 (+1/-2), ST=0.",
+      "dieu_kien_loai": "Âm BT ở cả DEV lẫn HO.",
+      "cua_so_da_do": "DEV 01/08–31/10 & HO 168 | is_selection_window=false",
+      "trang_thai": "CHUA_DU_BANG_CHUNG_KHONG_GHEP_VAO_B_WAVE1"
+    },
+    {
+      "proposal_id": "PROP-PHUC-P2",
+      "nguon_goc": "Dự Đoán Của Phúc Tham Khảo (P2_ANTI_REPEAT_2_LOSS)",
+      "tang_tac_dong": "L4_SCORING_AND_PP1_DAMPENER",
+      "gia_thuyet": "Tránh lặp lại số vừa thua 2 kỳ liên tiếp.",
+      "ca_phan_vi_du": "Ma trận 444 ô: DEV(276) BT=-1 (+0/-1), ST=0; HO(168) BT=0 (+0/-0), ST=0 (gần như không kích hoạt).",
+      "dieu_kien_loai": "Tác động bằng 0 trên HO và âm nhẹ trên DEV.",
+      "cua_so_da_do": "DEV 01/08–31/10 & HO 168 | is_selection_window=false",
+      "trang_thai": "CHUA_DU_BANG_CHUNG_KHONG_GHEP_VAO_B_WAVE1"
+    },
+    {
+      "proposal_id": "PROP-PHUC-P3",
+      "nguon_goc": "Dự Đoán Của Phúc Tham Khảo (P3_NO_VARIANT_PAIR_GUARD)",
+      "tang_tac_dong": "L4_SCORING_AND_PP1_DAMPENER",
+      "gia_thuyet": "Tránh cặp số là biến thể đảo hoặc ±1 một chữ số.",
+      "ca_phan_vi_du": "Ma trận 444 ô: DEV(276) BT=0, ST=-3; HO(168) BT=0, ST=+1 (đổi dấu ST).",
+      "dieu_kien_loai": "Mất ST ở DEV và đảo dấu giữa DEV/HO.",
+      "cua_so_da_do": "DEV 01/08–31/10 & HO 168 | is_selection_window=false",
+      "trang_thai": "CHUA_DU_BANG_CHUNG_KHONG_GHEP_VAO_B_WAVE1"
+    },
+    {
+      "proposal_id": "PROP-ML-RIDGE-ASOF",
+      "nguon_goc": "Thực nghiệm ML tuyến tính thay thế (ML_RIDGE_8FEAT_ASOF)",
+      "tang_tac_dong": "L2_BASE_MODELS_AND_PROMPT / L4_SCORING_AND_PP1_DAMPENER",
+      "gia_thuyet": "Dùng hồi quy Ridge 8 đặc trưng ASOF thay/bổ sung bộ 4 model hiện tại.",
+      "ca_phan_vi_du": "Ma trận 444 ô: DEV(276) BT=-15 (+53/-68), ST=0; HO(168) BT=+5 (+38/-33), ST=+7 (đảo dấu mạnh).",
+      "dieu_kien_loai": "Sụt -15 BT ở DEV và đảo dấu mạnh sang HO.",
+      "cua_so_da_do": "DEV 01/08–31/10 & HO 168 | is_selection_window=false",
+      "trang_thai": "CHUA_DU_BANG_CHUNG_KHONG_THAY_4_ML"
+    },
+    {
+      "proposal_id": "PROP-D2-DROP-SMART-ENS",
+      "nguon_goc": "Thử nghiệm loại bớt model phái sinh ML (D2_DROP_SMART_ENSEMBLE)",
+      "tang_tac_dong": "L2_BASE_MODELS_AND_PROMPT",
+      "gia_thuyet": "Bỏ smart-ensemble để giảm trùng lặp trong họ ML cây/meta.",
+      "ca_phan_vi_du": "Ma trận 444 ô: HO(168) thua cả BT (-2) lẫn ST (-4).",
+      "dieu_kien_loai": "Thua đồng thời cả BT và ST trên Holdout.",
+      "cua_so_da_do": "DEV 01/08–31/10 & HO 168 | is_selection_window=false",
+      "trang_thai": "DA_LOAI_THUA_CA_BT_VA_ST_TREN_HOLDOUT"
+    }
+  ]
+}
