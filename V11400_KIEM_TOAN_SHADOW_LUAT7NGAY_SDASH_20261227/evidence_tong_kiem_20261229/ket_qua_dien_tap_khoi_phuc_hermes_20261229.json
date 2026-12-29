@@ -1,0 +1,259 @@
+{
+  "schema": "hermes_restore_drill_receipt/1.0",
+  "started_at_vn": "2026-12-29T19:26:29+07:00",
+  "finished_at_vn": "2026-12-29T19:26:46+07:00",
+  "cost_usd": 0.0,
+  "backup_file_name": "hermes_srv2277540_backup_20261225.tar.gz",
+  "backup_size_bytes": 281959524,
+  "backup_size_matches_manifest": true,
+  "backup_sha256": "91a4a7436509b344117e1a2270d6023f20705bd283364eb8626dcbda68a0a4c7",
+  "backup_sha256_matches_manifest": true,
+  "tar_members_expected": 3155,
+  "tar_members_seen": 3155,
+  "extracted_files": 2563,
+  "extracted_dirs": 588,
+  "skipped_special_members": 4,
+  "renamed_for_windows_paths": 0,
+  "failed_members_count": 0,
+  "failed_members_sample": [],
+  "core_presence": {
+    "has_root_crontab": true,
+    "has_soul_md": true,
+    "has_caddyfile": true,
+    "has_config_yaml": true,
+    "has_hermes_gateway_unit": true
+  },
+  "all_core_artifacts_ok": true,
+  "core_artifacts_meta_count": 6,
+  "core_artifacts_meta": {
+    "root/.hermes/SOUL.md": {
+      "size_bytes": 2705,
+      "sha256_16": "71219b436a475119"
+    },
+    "root/.hermes/config.yaml": {
+      "size_bytes": 137816,
+      "sha256_16": "b2edca2bd03a92e6"
+    },
+    "root/.hermes/state-snapshots/20261222-180602-pre-update/config.yaml": {
+      "size_bytes": 137816,
+      "sha256_16": "d1c8bf7f602e88bb"
+    },
+    "tmp/hermes_online_meta_20261225/system_cfg/Caddyfile": {
+      "size_bytes": 231,
+      "sha256_16": "b5678a8d771f2e2b"
+    },
+    "tmp/hermes_online_meta_20261225/system_cfg/hermes-gateway.service": {
+      "size_bytes": 1212,
+      "sha256_16": "3bcc79821fe546e1"
+    },
+    "tmp/hermes_online_meta_20261225/system_cfg/root_crontab.txt": {
+      "size_bytes": 37090,
+      "sha256_16": "0bd0fe78b799073d"
+    }
+  },
+  "all_3_dbs_integrity_check_ok": true,
+  "db_checks": {
+    "state.db": {
+      "found": true,
+      "size_bytes": 229466112,
+      "integrity_check_ok": true,
+      "integrity_check_result": [
+        "ok"
+      ],
+      "table_count": 39,
+      "total_rows": 89170,
+      "table_row_counts": {
+        "async_delegations": 12,
+        "compression_locks": 0,
+        "conversation_generations": 0,
+        "delivery_obligations": 102,
+        "gateway_heartbeats": 7,
+        "gateway_hygiene_state": 0,
+        "gateway_routing": 6,
+        "hosted_room_events": 0,
+        "hosted_room_links": 0,
+        "hosted_room_owed_revokes": 0,
+        "hosted_room_peer_reservations": 0,
+        "hosted_room_remote_runs": 0,
+        "hosted_room_retired_ids": 0,
+        "hosted_room_revoked_grants": 0,
+        "hosted_rooms": 0,
+        "messages": 19155,
+        "messages_fts": 19155,
+        "messages_fts_config": 2,
+        "messages_fts_data": 4707,
+        "messages_fts_docsize": 19155,
+        "messages_fts_idx": 3601,
+        "messages_fts_trigram": 6669,
+        "messages_fts_trigram_config": 2,
+        "messages_fts_trigram_data": 2500,
+        "messages_fts_trigram_docsize": 6669,
+        "messages_fts_trigram_idx": 2261,
+        "resumable_subagents": 44,
+        "runtime_epoch": 1,
+        "schema_version": 1,
+        "session_admissions": 333,
+        "session_model_usage": 108,
+        "session_turn_leases": 0,
+        "sessions": 48,
+        "sessions_change_journal": 4096,
+        "state_meta": 430,
+        "system_prompts": 19,
+        "tool_attempts": 87,
+        "worker_executions": 0,
+        "worker_receipts": 0
+      }
+    },
+    "kanban.db": {
+      "found": true,
+      "size_bytes": 122880,
+      "integrity_check_ok": true,
+      "integrity_check_result": [
+        "ok"
+      ],
+      "table_count": 7,
+      "total_rows": 0,
+      "table_row_counts": {
+        "kanban_notify_subs": 0,
+        "task_attachments": 0,
+        "task_comments": 0,
+        "task_events": 0,
+        "task_links": 0,
+        "task_runs": 0,
+        "tasks": 0
+      }
+    },
+    "projects.db": {
+      "found": true,
+      "size_bytes": 73728,
+      "integrity_check_ok": true,
+      "integrity_check_result": [
+        "ok"
+      ],
+      "table_count": 7,
+      "total_rows": 2,
+      "table_row_counts": {
+        "discovered_repos": 0,
+        "profile_repos": 0,
+        "project_active_by_profile": 0,
+        "project_agents": 0,
+        "project_folders": 0,
+        "project_meta": 2,
+        "projects": 0
+      }
+    }
+  },
+  "h0018_h0020_h0021_search": {
+    "filename_hits_count": 0,
+    "filename_hits": [],
+    "db_row_hit_counts": {
+      "H0018": 154,
+      "H0020": 98,
+      "H0021": 66
+    },
+    "db_base_table_col_hit_counts_excl_fts": {
+      "H0018": 86,
+      "H0020": 56,
+      "H0021": 38,
+      "note": "Loại trừ 2 bảng chỉ mục ảo messages_fts & messages_fts_trigram; chưa khử trùng giữa content và reasoning_content trong cùng một message."
+    },
+    "db_hit_locations": [
+      {
+        "db": "state.db",
+        "table": "delivery_obligations",
+        "column": "content",
+        "code": "H0018",
+        "row_hits": 1
+      },
+      {
+        "db": "state.db",
+        "table": "messages",
+        "column": "content",
+        "code": "H0018",
+        "row_hits": 60
+      },
+      {
+        "db": "state.db",
+        "table": "messages",
+        "column": "content",
+        "code": "H0020",
+        "row_hits": 45
+      },
+      {
+        "db": "state.db",
+        "table": "messages",
+        "column": "content",
+        "code": "H0021",
+        "row_hits": 29
+      },
+      {
+        "db": "state.db",
+        "table": "messages",
+        "column": "reasoning_content",
+        "code": "H0018",
+        "row_hits": 25
+      },
+      {
+        "db": "state.db",
+        "table": "messages",
+        "column": "reasoning_content",
+        "code": "H0020",
+        "row_hits": 11
+      },
+      {
+        "db": "state.db",
+        "table": "messages",
+        "column": "reasoning_content",
+        "code": "H0021",
+        "row_hits": 9
+      },
+      {
+        "db": "state.db",
+        "table": "messages_fts",
+        "column": "content",
+        "code": "H0018",
+        "row_hits": 52
+      },
+      {
+        "db": "state.db",
+        "table": "messages_fts",
+        "column": "content",
+        "code": "H0020",
+        "row_hits": 37
+      },
+      {
+        "db": "state.db",
+        "table": "messages_fts",
+        "column": "content",
+        "code": "H0021",
+        "row_hits": 22
+      },
+      {
+        "db": "state.db",
+        "table": "messages_fts_trigram",
+        "column": "content",
+        "code": "H0018",
+        "row_hits": 16
+      },
+      {
+        "db": "state.db",
+        "table": "messages_fts_trigram",
+        "column": "content",
+        "code": "H0020",
+        "row_hits": 5
+      },
+      {
+        "db": "state.db",
+        "table": "messages_fts_trigram",
+        "column": "content",
+        "code": "H0021",
+        "row_hits": 6
+      }
+    ],
+    "note": "Chỉ đếm số lần xuất hiện mã H0018/H0020/H0021; KHÔNG trích nội dung bí mật/IP."
+  },
+  "temp_dir_cleaned_up": true,
+  "source_archive_unchanged": true,
+  "drill_verdict": "RESTORE_DRILL_PASS_TEMP_DIR_CLEANED",
+  "security_note": "Không trích nội dung config.yaml/crontab/SOUL.md; 0 IPv4, 0 khóa API, 0 fingerprint."
+}

@@ -1,0 +1,1096 @@
+{
+  "schema": "tong_kiem_25_ma_va_viec_con/1.0",
+  "generated_at_vn": "2026-12-29T19:31:50+07:00",
+  "cost_usd_new_api_calls": 0.0,
+  "total_codes_checked": 25,
+  "closed_codes_count": 0,
+  "b_wave1_summary": {
+    "wave_window": "2026-12-29..2027-01-12",
+    "planned_cells": 45,
+    "scored_ok_cells": 3,
+    "invalid_cells": 0,
+    "missing_cells": 0,
+    "quarantined_b0_mismatch_cells": 0,
+    "future_not_yet_due_cells": 42,
+    "independent_rescore_all_exact_match": true,
+    "mn_fbt_any_shadow_rescued": false
+  },
+  "replay_21_vs_f_prompt_c_3_distinction": {
+    "replay_21_of_444": {
+      "classification": "LỆCH_MÔ_PHỎNG_ĐÃ_GIẢI_THÍCH_KHÔNG_PHẢI_LỖI_PROD",
+      "total_cells": 444,
+      "diff_count": 21,
+      "causes": {
+        "NHOM1_PP1_DAMPENER_085": 5,
+        "NHOM2_MN_V10640_POST_RANKING_OVERRIDE": 16
+      },
+      "fixed_in_b0_v1_2": true
+    },
+    "f_prompt_c_3_of_5610": {
+      "classification": "LỖI_KỸ_THUẬT_THẬT_TRÊN_FINAL_ĐANG_ĐO_QUA_A_FIX_B2_FIX",
+      "scanned_predictions": 5610,
+      "duplicate_pair_cases": 3,
+      "cases_brief": [
+        {
+          "date": "2026-09-06",
+          "region": "MB",
+          "model": "deepseek-reasoner",
+          "raw": "[\"45\", \"45\"]",
+          "a_changed": false,
+          "b2_changed": true
+        },
+        {
+          "date": "2026-09-06",
+          "region": "MT",
+          "model": "claude-opus-4-6",
+          "raw": "[\"20\", \"20\"]",
+          "a_changed": true,
+          "b2_changed": false
+        },
+        {
+          "date": "2026-09-30",
+          "region": "MB",
+          "model": "gpt-oss-120b",
+          "raw": "[\"64\", \"64\"]",
+          "a_changed": false,
+          "b2_changed": false
+        }
+      ],
+      "day1_20261229_triggered": false
+    }
+  },
+  "phuc_hermes_research_matrix": [
+    {
+      "source": "Hermes",
+      "item": "Biên nhận bất biến write-once, tách trước/sau TOTAL, truy nguồn B0",
+      "decision": "ĐÃ_THỬ_VÀ_GIỮ",
+      "reason_evidence": "Áp dụng đầy đủ vào B-WAVE1 v1.2.2 (b0_equals_a_live=3/3 ngày 29/12)."
+    },
+    {
+      "source": "Hermes",
+      "item": "Đối chiếu đa nguồn & cách ly kết quả xổ sai",
+      "decision": "ĐÃ_THỬ_VÀ_GIỮ",
+      "reason_evidence": "Áp dụng vào F-539a (cài 27/12, D0=28/12 & D+1=29/12 ĐẠT, 6/6 đài)."
+    },
+    {
+      "source": "Phúc",
+      "item": "Loại đài Bến Tre MN Thứ Ba khỏi dự đoán/chấm (giữ DB thô)",
+      "decision": "ĐÃ_THỬ_VÀ_GIỮ",
+      "reason_evidence": "Áp dụng vào F-BT (cài 28/12, D0=29/12 ĐẠT 2/2 nửa) & B-WAVE1."
+    },
+    {
+      "source": "Hermes",
+      "item": "Công thức TOTAL D/E, TOTAL 14 ngày, JEV AI chốt TOTAL",
+      "decision": "ĐÃ_THỬ_VÀ_LOẠI",
+      "reason_evidence": "Hồi cứu 100–105/300 BT < FINAL 110/300; rữa ngoài mẫu; JEV chưa qua kiểm mù."
+    },
+    {
+      "source": "Hermes",
+      "item": "Luật H3 đổi BT lấy ST trên holdout & thay 4 ML bằng Ridge 8-feat",
+      "decision": "ĐÃ_THỬ_VÀ_LOẠI",
+      "reason_evidence": "H3 đánh đổi BT lấy ST; Ridge dao động DEV -15 / HO +5."
+    },
+    {
+      "source": "Phúc",
+      "item": "Công thức chọn top-8 & P2 ghép vào B & auto-bet nhà cái",
+      "decision": "ĐÃ_THỬ_VÀ_LOẠI",
+      "reason_evidence": "108/300 BT < FINAL 110/300; P2 không tăng điểm bản ghép; auto-bet cấm từ 20/12."
+    },
+    {
+      "source": "Phúc / WebApp",
+      "item": "Hợp đồng 2 số có điều kiện (C1) & cấu trúc dữ kiện",
+      "decision": "ĐANG_CHỜ_ĐO_TIẾN_CỨU",
+      "reason_evidence": "Đang đo trong Pilot C-PROMPT (REGIME_1 Opus 2/41 + chờ duyệt REGIME_2 GPT-OSS khóa provider)."
+    }
+  ],
+  "final_live_3ai_20261229_reference": [
+    {
+      "region": "MN",
+      "model": "claude-opus-4-6",
+      "main_numbers": [
+        "80"
+      ],
+      "pick_count": 1,
+      "status": "LOSE",
+      "hits": []
+    },
+    {
+      "region": "MN",
+      "model": "gemini-2.5-flash",
+      "main_numbers": [
+        "59",
+        "05"
+      ],
+      "pick_count": 2,
+      "status": "PARTIAL",
+      "hits": [
+        "59"
+      ]
+    },
+    {
+      "region": "MN",
+      "model": "gpt-oss-120b",
+      "main_numbers": [
+        "89"
+      ],
+      "pick_count": 1,
+      "status": "WIN",
+      "hits": [
+        "89"
+      ],
+      "reasoning_tokens": 5417
+    },
+    {
+      "region": "MT",
+      "model": "claude-opus-4-6",
+      "main_numbers": [
+        "18",
+        "68"
+      ],
+      "pick_count": 2,
+      "status": "PARTIAL",
+      "hits": [
+        "18"
+      ]
+    },
+    {
+      "region": "MT",
+      "model": "gemini-2.5-flash",
+      "main_numbers": [
+        "18",
+        "29"
+      ],
+      "pick_count": 2,
+      "status": "WIN",
+      "hits": [
+        "18",
+        "29"
+      ]
+    },
+    {
+      "region": "MT",
+      "model": "gpt-oss-120b",
+      "main_numbers": [
+        "18",
+        "68"
+      ],
+      "pick_count": 2,
+      "status": "PARTIAL",
+      "hits": [
+        "18"
+      ],
+      "reasoning_tokens": 4153
+    },
+    {
+      "region": "MB",
+      "model": "claude-opus-4-6",
+      "main_numbers": [
+        "58"
+      ],
+      "pick_count": 1,
+      "status": "LOSE",
+      "hits": []
+    },
+    {
+      "region": "MB",
+      "model": "gemini-2.5-flash",
+      "main_numbers": [
+        "76",
+        "52"
+      ],
+      "pick_count": 2,
+      "status": "PARTIAL",
+      "hits": [
+        "76"
+      ]
+    },
+    {
+      "region": "MB",
+      "model": "gpt-oss-120b",
+      "main_numbers": [
+        "18"
+      ],
+      "pick_count": 1,
+      "status": "LOSE",
+      "hits": [],
+      "reasoning_tokens": 3424
+    }
+  ],
+  "pilot_2axis_summary": {
+    "source_note": "Tham chiếu score_summary_2026-12-29.json schema 1.3 (thay cho bản v1.2 nhúng trong goi_doi_chieu_ngay1_20261229.json). planned_total=84 là toàn đợt (82 ô khả dụng REGIME_1). Chỉ dùng axis2.clean_same_provider_pairs cho tầng prompt.",
+    "preflight_verdict": "ALL_13_REAL_RUNNER_PREFLIGHT_PASS_ZERO_COST",
+    "preflight_gates": "13/13",
+    "two_model_gate_72_36_unreachable_in_regime1": true,
+    "quarantined_provider_drift_count": 2,
+    "quarantined_provider_drift_pairs": [
+      {
+        "pair_id": "v21b:2026-12-29:MN:gpt-oss-120b",
+        "model": "gpt-oss-120b",
+        "payload_regime": "REGIME_0_MN_DAY1_STATIC_SP7_NO_PRIORITY_META",
+        "pair_status": "COMPLETE",
+        "provider_goc": "PrimeIntellect",
+        "provider_c1": "Crusoe",
+        "quarantine_reason": "CONFOUNDED_PROVIDER_AND_PROMPT"
+      },
+      {
+        "pair_id": "v21b:2026-12-29:MT:gpt-oss-120b",
+        "model": "gpt-oss-120b",
+        "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+        "pair_status": "INCOMPLETE_PAIR_LATE_OR_ERROR",
+        "provider_goc": "Crusoe",
+        "provider_c1": "Google",
+        "quarantine_reason": "CONFOUNDED_PROVIDER_AND_PROMPT"
+      }
+    ],
+    "two_axis_evaluation": {
+      "axis1_model_strength_same_prompt": {
+        "REGIME_0_MN_DAY1_STATIC_SP7_NO_PRIORITY_META": {
+          "P_FINAL_GOC": {
+            "all_assigned_cells_operational": {
+              "claude-opus-4-6": {
+                "assigned_cells": 1,
+                "completed_ok_cells": 1,
+                "completion_rate": 1.0,
+                "truncation_rate": 0.0,
+                "parse_error_rate": 0.0,
+                "late_rate": 0.0,
+                "mean_latency_sec": 40.833,
+                "total_cost_usd": 0.095875
+              },
+              "gpt-oss-120b": {
+                "assigned_cells": 1,
+                "completed_ok_cells": 1,
+                "completion_rate": 1.0,
+                "truncation_rate": 0.0,
+                "parse_error_rate": 0.0,
+                "late_rate": 0.0,
+                "mean_latency_sec": 18.464,
+                "total_cost_usd": 0.00172
+              }
+            },
+            "joint_completed_cells": {
+              "cells": [
+                "2026-12-29:MN"
+              ],
+              "n_joint": 1,
+              "scores_by_model": {
+                "claude-opus-4-6": {
+                  "n_joint": 1,
+                  "bt_hits": 0,
+                  "st_ge1_hits": 0
+                },
+                "gpt-oss-120b": {
+                  "n_joint": 1,
+                  "bt_hits": 0,
+                  "st_ge1_hits": 1
+                }
+              }
+            }
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "all_assigned_cells_operational": {
+              "claude-opus-4-6": {
+                "assigned_cells": 1,
+                "completed_ok_cells": 1,
+                "completion_rate": 1.0,
+                "truncation_rate": 0.0,
+                "parse_error_rate": 0.0,
+                "late_rate": 0.0,
+                "mean_latency_sec": 37.225,
+                "total_cost_usd": 0.093771
+              },
+              "gpt-oss-120b": {
+                "assigned_cells": 1,
+                "completed_ok_cells": 1,
+                "completion_rate": 1.0,
+                "truncation_rate": 0.0,
+                "parse_error_rate": 0.0,
+                "late_rate": 0.0,
+                "mean_latency_sec": 44.04,
+                "total_cost_usd": 0.001708
+              }
+            },
+            "joint_completed_cells": {
+              "cells": [
+                "2026-12-29:MN"
+              ],
+              "n_joint": 1,
+              "scores_by_model": {
+                "claude-opus-4-6": {
+                  "n_joint": 1,
+                  "bt_hits": 0,
+                  "st_ge1_hits": 0
+                },
+                "gpt-oss-120b": {
+                  "n_joint": 1,
+                  "bt_hits": 0,
+                  "st_ge1_hits": 1
+                }
+              }
+            }
+          }
+        },
+        "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META": {
+          "P_FINAL_GOC": {
+            "all_assigned_cells_operational": {
+              "claude-opus-4-6": {
+                "assigned_cells": 2,
+                "completed_ok_cells": 2,
+                "completion_rate": 1.0,
+                "truncation_rate": 0.0,
+                "parse_error_rate": 0.0,
+                "late_rate": 0.0,
+                "mean_latency_sec": 36.517,
+                "total_cost_usd": 0.192644
+              },
+              "gpt-oss-120b": {
+                "assigned_cells": 1,
+                "completed_ok_cells": 0,
+                "completion_rate": 0.0,
+                "truncation_rate": 1.0,
+                "parse_error_rate": 0.0,
+                "late_rate": 0.0,
+                "mean_latency_sec": 29.627,
+                "total_cost_usd": 0.00248
+              }
+            },
+            "joint_completed_cells": {
+              "cells": [],
+              "n_joint": 0,
+              "scores_by_model": {
+                "claude-opus-4-6": {
+                  "n_joint": 0,
+                  "bt_hits": 0,
+                  "st_ge1_hits": 0
+                },
+                "gpt-oss-120b": {
+                  "n_joint": 0,
+                  "bt_hits": 0,
+                  "st_ge1_hits": 0
+                }
+              }
+            }
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "all_assigned_cells_operational": {
+              "claude-opus-4-6": {
+                "assigned_cells": 2,
+                "completed_ok_cells": 2,
+                "completion_rate": 1.0,
+                "truncation_rate": 0.0,
+                "parse_error_rate": 0.0,
+                "late_rate": 0.0,
+                "mean_latency_sec": 48.978,
+                "total_cost_usd": 0.234965
+              },
+              "gpt-oss-120b": {
+                "assigned_cells": 1,
+                "completed_ok_cells": 1,
+                "completion_rate": 1.0,
+                "truncation_rate": 0.0,
+                "parse_error_rate": 0.0,
+                "late_rate": 0.0,
+                "mean_latency_sec": 10.501,
+                "total_cost_usd": 0.001988
+              }
+            },
+            "joint_completed_cells": {
+              "cells": [
+                "2026-12-29:MT"
+              ],
+              "n_joint": 1,
+              "scores_by_model": {
+                "claude-opus-4-6": {
+                  "n_joint": 1,
+                  "bt_hits": 0,
+                  "st_ge1_hits": 0
+                },
+                "gpt-oss-120b": {
+                  "n_joint": 1,
+                  "bt_hits": 1,
+                  "st_ge1_hits": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "axis2_prompt_layer_within_model": {
+        "note": "CHỈ đưa cặp COMPLETE có provider_goc == provider_c1 vào mẫu so sánh tầng prompt; cặp lệch provider bị cách ly vào quarantined_provider_drift_pairs.",
+        "by_regime_and_model": {
+          "REGIME_0_MN_DAY1_STATIC_SP7_NO_PRIORITY_META": {
+            "claude-opus-4-6": {
+              "clean_same_provider_pairs": 1,
+              "quarantined_provider_drift_count": 0,
+              "incomplete_or_unscored_count": 0,
+              "bt_goc": 0,
+              "bt_c1": 0,
+              "bt_gained_count": 0,
+              "bt_lost_count": 0,
+              "secondary_added_count": 1,
+              "secondary_rescue_goc_count": 0,
+              "secondary_rescue_c1_count": 0,
+              "st_ge1_goc": 0,
+              "st_ge1_c1": 0,
+              "pair_ids_clean": [
+                "v21b:2026-12-29:MN:claude-opus-4-6"
+              ],
+              "providers_clean": [
+                "Claude Platform on AWS"
+              ]
+            },
+            "gpt-oss-120b": {
+              "clean_same_provider_pairs": 0,
+              "quarantined_provider_drift_count": 1,
+              "incomplete_or_unscored_count": 0,
+              "bt_goc": 0,
+              "bt_c1": 0,
+              "bt_gained_count": 0,
+              "bt_lost_count": 0,
+              "secondary_added_count": 0,
+              "secondary_rescue_goc_count": 0,
+              "secondary_rescue_c1_count": 0,
+              "st_ge1_goc": 0,
+              "st_ge1_c1": 0,
+              "pair_ids_clean": [],
+              "providers_clean": []
+            }
+          },
+          "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META": {
+            "claude-opus-4-6": {
+              "clean_same_provider_pairs": 2,
+              "quarantined_provider_drift_count": 0,
+              "incomplete_or_unscored_count": 0,
+              "bt_goc": 1,
+              "bt_c1": 0,
+              "bt_gained_count": 0,
+              "bt_lost_count": 1,
+              "secondary_added_count": 2,
+              "secondary_rescue_goc_count": 0,
+              "secondary_rescue_c1_count": 0,
+              "st_ge1_goc": 1,
+              "st_ge1_c1": 0,
+              "pair_ids_clean": [
+                "v21b:2026-12-29:MB:claude-opus-4-6",
+                "v21b:2026-12-29:MT:claude-opus-4-6"
+              ],
+              "providers_clean": [
+                "Claude Platform on AWS"
+              ]
+            },
+            "gpt-oss-120b": {
+              "clean_same_provider_pairs": 0,
+              "quarantined_provider_drift_count": 1,
+              "incomplete_or_unscored_count": 0,
+              "bt_goc": 0,
+              "bt_c1": 0,
+              "bt_gained_count": 0,
+              "bt_lost_count": 0,
+              "secondary_added_count": 0,
+              "secondary_rescue_goc_count": 0,
+              "secondary_rescue_c1_count": 0,
+              "st_ge1_goc": 0,
+              "st_ge1_c1": 0,
+              "pair_ids_clean": [],
+              "providers_clean": []
+            }
+          }
+        },
+        "quarantined_provider_drift_pairs": [
+          {
+            "pair_id": "v21b:2026-12-29:MN:gpt-oss-120b",
+            "model": "gpt-oss-120b",
+            "payload_regime": "REGIME_0_MN_DAY1_STATIC_SP7_NO_PRIORITY_META",
+            "pair_status": "COMPLETE",
+            "provider_goc": "PrimeIntellect",
+            "provider_c1": "Crusoe",
+            "quarantine_reason": "CONFOUNDED_PROVIDER_AND_PROMPT"
+          },
+          {
+            "pair_id": "v21b:2026-12-29:MT:gpt-oss-120b",
+            "model": "gpt-oss-120b",
+            "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+            "pair_status": "INCOMPLETE_PAIR_LATE_OR_ERROR",
+            "provider_goc": "Crusoe",
+            "provider_c1": "Google",
+            "quarantine_reason": "CONFOUNDED_PROVIDER_AND_PROMPT"
+          }
+        ],
+        "quarantined_provider_drift_count": 2
+      },
+      "final_live_ai_rows_reference": []
+    }
+  },
+  "hermes_restore_drill_summary": {
+    "drill_verdict": "RESTORE_DRILL_PASS_TEMP_DIR_CLEANED",
+    "sha256_match": true,
+    "all_core_artifacts_ok": true,
+    "all_3_dbs_integrity_check_ok": true,
+    "temp_dir_cleaned_up": true,
+    "h0018_h0020_h0021_search": {
+      "filename_hits_count": 0,
+      "filename_hits": [],
+      "db_row_hit_counts": {
+        "H0018": 154,
+        "H0020": 98,
+        "H0021": 66
+      },
+      "db_base_table_col_hit_counts_excl_fts": {
+        "H0018": 86,
+        "H0020": 56,
+        "H0021": 38,
+        "note": "Loại trừ 2 bảng chỉ mục ảo messages_fts & messages_fts_trigram; chưa khử trùng giữa content và reasoning_content trong cùng một message."
+      },
+      "db_hit_locations": [
+        {
+          "db": "state.db",
+          "table": "delivery_obligations",
+          "column": "content",
+          "code": "H0018",
+          "row_hits": 1
+        },
+        {
+          "db": "state.db",
+          "table": "messages",
+          "column": "content",
+          "code": "H0018",
+          "row_hits": 60
+        },
+        {
+          "db": "state.db",
+          "table": "messages",
+          "column": "content",
+          "code": "H0020",
+          "row_hits": 45
+        },
+        {
+          "db": "state.db",
+          "table": "messages",
+          "column": "content",
+          "code": "H0021",
+          "row_hits": 29
+        },
+        {
+          "db": "state.db",
+          "table": "messages",
+          "column": "reasoning_content",
+          "code": "H0018",
+          "row_hits": 25
+        },
+        {
+          "db": "state.db",
+          "table": "messages",
+          "column": "reasoning_content",
+          "code": "H0020",
+          "row_hits": 11
+        },
+        {
+          "db": "state.db",
+          "table": "messages",
+          "column": "reasoning_content",
+          "code": "H0021",
+          "row_hits": 9
+        },
+        {
+          "db": "state.db",
+          "table": "messages_fts",
+          "column": "content",
+          "code": "H0018",
+          "row_hits": 52
+        },
+        {
+          "db": "state.db",
+          "table": "messages_fts",
+          "column": "content",
+          "code": "H0020",
+          "row_hits": 37
+        },
+        {
+          "db": "state.db",
+          "table": "messages_fts",
+          "column": "content",
+          "code": "H0021",
+          "row_hits": 22
+        },
+        {
+          "db": "state.db",
+          "table": "messages_fts_trigram",
+          "column": "content",
+          "code": "H0018",
+          "row_hits": 16
+        },
+        {
+          "db": "state.db",
+          "table": "messages_fts_trigram",
+          "column": "content",
+          "code": "H0020",
+          "row_hits": 5
+        },
+        {
+          "db": "state.db",
+          "table": "messages_fts_trigram",
+          "column": "content",
+          "code": "H0021",
+          "row_hits": 6
+        }
+      ],
+      "note": "Chỉ đếm số lần xuất hiện mã H0018/H0020/H0021; KHÔNG trích nội dung bí mật/IP."
+    }
+  },
+  "retraction_dad9202_file_count": {
+    "rule": "PRJ-RETRACTION-001",
+    "part1_origin": "docs/SO_TUONG_TAC_OWNER.md mục 2026-12-29 19:03:20 & tin trả lời lượt ngay trước",
+    "part2_original_phrase": "thư mục evidence_ngay1_20261229/ (10 tệp) / 10 tệp bằng chứng gốc trong evidence_ngay1_20261229/",
+    "part3_reproducible_truth": {
+      "evidence_ngay1_20261229_file_count": 9,
+      "evidence_ngay1_20261229_files": [
+        "B-WAVE1__2026-12-29__MB__score_v1.json",
+        "B-WAVE1__2026-12-29__MB__seal.json",
+        "B-WAVE1__2026-12-29__MN__score_v1.json",
+        "B-WAVE1__2026-12-29__MN__seal.json",
+        "B-WAVE1__2026-12-29__MT__score_v1.json",
+        "B-WAVE1__2026-12-29__MT__seal.json",
+        "kiem_toan_1905_fbt_d0_f539a_d1_20261229.json",
+        "ma_tran_45_o_b_wave1_den_20261229.json",
+        "pilot_v2_1b_tong_hop_ngay1_20261229.json"
+      ],
+      "report_file_changed": "REPORT_V11400.md (1 tệp)",
+      "total_files_in_commit_dad9202": 10,
+      "reproduce_cmd": "git -C E:\\Lottery_AI_Notion_Reports show --stat dad9202"
+    },
+    "part4_decisions_affected": "0 quyết định vận hành hay kết luận số liệu nào bị ảnh hưởng."
+  },
+  "git_show_stat_dad9202": "dad9202 docs(V11400): phu luc 29 - goi doi chieu Ngay 1/15 B-WAVE1 3/45, Pilot v2.1b REGIME_1 2/82, F-BT D0, F-539a D+1, F-KEY D+3\n\n .../REPORT_V11400.md                               |  71 ++\n .../B-WAVE1__2026-12-29__MB__score_v1.json         | 105 +++\n .../B-WAVE1__2026-12-29__MB__seal.json             | 190 +++++\n .../B-WAVE1__2026-12-29__MN__score_v1.json         | 105 +++\n .../B-WAVE1__2026-12-29__MN__seal.json             | 188 +++++\n .../B-WAVE1__2026-12-29__MT__score_v1.json         | 106 +++\n .../B-WAVE1__2026-12-29__MT__seal.json             | 188 +++++\n .../kiem_toan_1905_fbt_d0_f539a_d1_20261229.json   | 869 ++++++++++++++++++++\n .../ma_tran_45_o_b_wave1_den_20261229.json         | 884 +++++++++++++++++++++\n .../pilot_v2_1b_tong_hop_ngay1_20261229.json       | 840 ++++++++++++++++++++\n 10 files changed, 3546 insertions(+)",
+  "overdue_unverified_items": [
+    {
+      "code": "F-493 (sub: FU-493-CORE Linux lab)",
+      "due": "2026-12-19",
+      "status": "QUÁ_HẠN / CHƯA_XÁC_MINH"
+    },
+    {
+      "code": "F-496 (7 trang thật)",
+      "due": "2026-12-24 / 2026-12-28",
+      "status": "QUÁ_HẠN / CHƯA_XÁC_MINH"
+    },
+    {
+      "code": "F-QT (sub: QD-056 chạy lại D-2 RM-01)",
+      "due": "2026-12-29",
+      "status": "QUÁ_HẠN / CHƯA_XÁC_MINH"
+    },
+    {
+      "code": "F-QT (sub: H0018/H0020/H0021 bản gốc rời)",
+      "due": "2026-12-29",
+      "status": "QUÁ_HẠN / CHƯA_ĐỐI_SOÁT_THIẾU_BẢN_GỐC"
+    }
+  ],
+  "codes_25": [
+    {
+      "code": "F-TOTAL",
+      "group": "1_FINAL_A_TO_B",
+      "owner_assignee": "Agent Code",
+      "due_milestone": "2027-01-12 18:52 (Ngày 15/15); đọc 2027-01-13..14",
+      "status": "ĐANG_ĐO_LIVE (3/45 SCORED_OK, 42/45 CHUA_DEN_NGAY, 0 invalid, 0 cách ly B0!=A)",
+      "evidence_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/goi_doi_chieu_ngay1_20261229.json",
+      "next_action": "Chạy tiếp Ngày 2/15 (2026-12-30 15:44/16:57/17:57); chỉ xét kết luận sau đủ 15 ngày",
+      "sub_items": [
+        {
+          "sub": "MN 29/12 dưới F-BT",
+          "owner_assignee": "Agent Code",
+          "due_milestone": "2026-12-29",
+          "status": "ĐÃ_XÁC_MINH_THUA_0_7",
+          "evidence_path": "goi_doi_chieu_ngay1_20261229.json",
+          "next_action": "Giữ đúng kết quả thua trên cả A & 7/7 nhánh (81/13/24 chỉ về Bến Tre)."
+        },
+        {
+          "sub": "21/444 ô lệch replay lịch sử",
+          "owner_assignee": "Agent Code",
+          "due_milestone": "2026-12-29",
+          "status": "LỆCH_MÔ_PHỎNG_ĐÃ_GIẢI_THÍCH_KHÔNG_PHẢI_LỖI_PROD",
+          "evidence_path": "ket_qua_audit_21_o_lech_20261229.json",
+          "next_action": "B0 v1.2 đã tái hiện đủ 3 chặng (5 PP-1 ×0,85 + 16 MN V10640) khớp 100% A_LIVE."
+        },
+        {
+          "sub": "3/5.610 ca cộng đúp cặp trùng F-PROMPT-C",
+          "owner_assignee": "Agent Code",
+          "due_milestone": "2027-01-12",
+          "status": "LỖI_KỸ_THUẬT_THẬT_ĐANG_ĐO_QUA_A_FIX_B2_FIX",
+          "evidence_path": "ket_qua_3_ca_trung_lich_su_f_prompt_c_20261229.json",
+          "next_action": "Ngày 29/12 a_fix_triggered=false; tiếp tục theo dõi tới khi phát sinh hoặc hết đợt."
+        }
+      ],
+      "notes": "Không đánh đồng 21 ô lệch replay đã giải thích với 3 lỗi cộng trùng thật F-PROMPT-C."
+    },
+    {
+      "code": "S-EVAL1",
+      "group": "1_FINAL_A_TO_B",
+      "owner_assignee": "Agent Code",
+      "due_milestone": "Pilot 2027-01-12..13; B-WAVE1 2027-01-13..14",
+      "status": "ĐANG_THU_THẬP (tách gói v2.2 dừng 3/15 khỏi B-WAVE1 15/15)",
+      "evidence_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/spec_b_wave1_locked_20261229.json",
+      "next_action": "Chỉ tổng kết gói B-WAVE1 sau chấm xong 2027-01-12 18:52",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "S-DEV",
+      "group": "1_FINAL_A_TO_B",
+      "owner_assignee": "Owner + Agent Code",
+      "due_milestone": "2026-12-29 22:48 VN (S-DASH); hằng ngày 15:18–18:57",
+      "status": "9_LỊCH_SẠCH_ĐANG_CHẠY (0 trùng; task-4610 đã đóng)",
+      "evidence_path": "manage_task: task-4496..4499, task-4690..4692, task-4136, task-4825",
+      "next_action": "Giữ máy dev bật 22:45–23:30 tối 29/12 và 15:10–19:05 hằng ngày",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "S-TOTALVAR",
+      "group": "1_FINAL_A_TO_B",
+      "owner_assignee": "Agent Code",
+      "due_milestone": "Sau 2027-01-12 (ngoài lõi v2.2)",
+      "status": "ĐÃ_SỬA_BẢN_SAO (bộ đo cô lập sẵn, chưa đưa vào lõi cũ)",
+      "evidence_path": "docs/phien_20261223/ban_va_final_san_sang/do_luong_f_total_bien_the_rieng.py",
+      "next_action": "Giữ đo tách riêng, không trộn vào B-WAVE1",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "F-PROMPT",
+      "group": "2_MODEL_AND_PROMPT",
+      "owner_assignee": "Owner + Agent Code",
+      "due_milestone": "2026-12-30 15:18 VN (chờ duyệt v2.2p-gptoss nếu mở lại)",
+      "status": "ĐANG_CHẠY_V2_1B_OPUS (REGIME_1: 2/82; cổng 72/36 2-model KHÔNG_THỂ_ĐẠT_TRONG_R1; gpt-oss cũ PAUSED; v2.2p-gptoss ĐÃ_DRY_RUN_13_13)",
+      "evidence_path": "docs/phien_20261223/sandbox_pilot_c_prompt/runs/wave_20261229/scores_v2_1b_official/score_summary_2026-12-29.json",
+      "next_action": "Giữ Opus chạy hết 14 ngày REGIME_1; chờ Owner 1 dòng duyệt mở gpt-oss-120b@PINNED_V2_2 (Google, 16K, temp=0, REGIME_2 tách riêng, $0 phát sinh trước duyệt)",
+      "sub_items": [
+        {
+          "sub": "REGIME_0 (MN nội bộ, không gộp)",
+          "owner_assignee": "Agent Code",
+          "due_milestone": "2026-12-29",
+          "status": "ĐÃ_TÁCH_RIÊNG_1_SẠCH_1_CÁCH_LY",
+          "evidence_path": "score_summary_2026-12-29.json",
+          "next_action": "Opus AWS==AWS sạch; GPT-OSS PrimeIntellect!=Crusoe bị cách ly khỏi trục 2."
+        },
+        {
+          "sub": "REGIME_1 (Opus chính)",
+          "owner_assignee": "Agent Code",
+          "due_milestone": "2027-01-11",
+          "status": "ĐANG_CHẠY (2/41 sạch AWS==AWS)",
+          "evidence_path": "score_summary_2026-12-29.json",
+          "next_action": "MT P_FINAL_GOC trúng 18, P_C1 (58,92) trượt; tiếp tục đo riêng Opus tới 11/01."
+        },
+        {
+          "sub": "gpt-oss-120b cũ (không khóa provider, 8K)",
+          "owner_assignee": "Agent Code",
+          "due_milestone": "2026-12-29",
+          "status": "PAUSED_CẤU_HÌNH_LỖI (MT Crusoe 8189/8192 != Google 2950/8192)",
+          "evidence_path": "budget_state.json",
+          "next_action": "Giữ PAUSED vĩnh viễn cho cấu hình cũ; loại cặp MN & MT khỏi so sánh chất lượng prompt."
+        },
+        {
+          "sub": "gpt-oss-120b@PINNED_V2_2 (REGIME_2, 16K, Google)",
+          "owner_assignee": "Owner",
+          "due_milestone": "2026-12-30 15:18",
+          "status": "ĐÃ_TEST_BẢN_SAO_13_13_CHỜ_DUYỆT_MỞ",
+          "evidence_path": "ket_qua_tien_kiem_chuong_trinh_that_c_prompt_v2_1.json",
+          "next_action": "Chỉ chạy trả phí sau khi Owner duyệt 1 dòng (+~$0,24 trong trần $22,50)."
+        }
+      ],
+      "notes": "FINAL live gpt-oss-120b dùng max_tokens=16384, temp=0, json_object, transforms=[] (45 lượt 15–29/12: max reasoning_tokens=9384, 3/45 > 8000, 0/45 > 16000, late=0)."
+    },
+    {
+      "code": "S-PROMPT",
+      "group": "2_MODEL_AND_PROMPT",
+      "owner_assignee": "Agent Code",
+      "due_milestone": "Lưu trữ từ v2.2 (3/15)",
+      "status": "LƯU_TRỮ_LỊCH_SỬ_V2_2",
+      "evidence_path": "docs/phien_20261223/shadow_v2_doc_lap/live_15d/SV2_WAVE1_STOPPED_EARLY_20261229.json",
+      "next_action": "Không gộp vào Pilot; mọi thử tầng prompt mới chạy theo trục 2 tách provider",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "F-KEY",
+      "group": "3_FINAL_A_OPS",
+      "owner_assignee": "Agent Code",
+      "due_milestone": "D+7 = 2027-01-02",
+      "status": "NGHIỆM_THU_BAN_ĐẦU / THEO_DÕI_7_NGÀY (D0/D+1/D+3 ĐẠT, chờ D+7)",
+      "evidence_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/goi_doi_chieu_ngay1_20261229.json",
+      "next_action": "Kiểm D+7 ngày 2027-01-02 (0 lỗi 401/403/fallback khóa)",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "F-493",
+      "group": "3_FINAL_A_OPS",
+      "owner_assignee": "Agent Code",
+      "due_milestone": "Hạn gốc 2026-12-19 (CORE Linux lab)",
+      "status": "KỲ_27_12_ĐẠT · FU-493-CORE: QUÁ_HẠN / CHƯA_XÁC_MINH (chưa có biên nhận Linux lab)",
+      "evidence_path": "docs/phien_20261223/ung_vien_fu493_core_20261223/PHIEU_XIN_THU_LINUX_FU493_CORE_20261224.md",
+      "next_action": "Chạy Linux lab cho FU-493-CORE (không lấy Windows 16/16 thay Linux); tách W-a, Q6(b)",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "F-539a",
+      "group": "3_FINAL_A_OPS",
+      "owner_assignee": "Agent Code",
+      "due_milestone": "D+3 = 2026-12-31 · D+7 = 2027-01-04",
+      "status": "NGHIỆM_THU_BAN_ĐẦU / THEO_DÕI_7_NGÀY (D0=28/12 & D+1=29/12 ĐẠT; quarantine=0)",
+      "evidence_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/goi_doi_chieu_ngay1_20261229.json",
+      "next_action": "Kiểm D+3 ngày 2026-12-31 và D+7 ngày 2027-01-04; tách riêng F-539b/c",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "F-539b",
+      "group": "3_FINAL_A_OPS",
+      "owner_assignee": "Agent Code (tự tra) · Owner duyệt từng ô",
+      "due_milestone": "Sau 2027-01-04",
+      "status": "ĐÃ_PHÁT_HIỆN (chưa sửa DB lịch sử)",
+      "evidence_path": "docs/phien_20261223/fu539_fu496_ho_so/SO_DINH_CHINH_FU539_A2.md",
+      "next_action": "Tự tra bản công bố kết quả chính thức cho 5–6 ô lệch lịch sử (không gộp vào F-539a)",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "F-539c",
+      "group": "3_FINAL_A_OPS",
+      "owner_assignee": "Agent Code (tự tra) · Owner duyệt",
+      "due_milestone": "Sau 2027-01-04 · E2 Tết MB trước 2027-02-04",
+      "status": "ĐÃ_PHÁT_HIỆN (chưa sửa DB lịch sử)",
+      "evidence_path": "docs/phien_20261223/fu539_fu496_ho_so/SO_DINH_CHINH_FU539_A2.md",
+      "next_action": "Xử lý riêng MB 01/01 id=31, KG 18/10, ĐN 02/09, 235 dòng dư & E2 Tết MB",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "F-BT",
+      "group": "3_FINAL_A_OPS",
+      "owner_assignee": "Agent Code",
+      "due_milestone": "D+1 = 2026-12-30 · D+3 = 2027-01-01 · D+7 = 2027-01-05",
+      "status": "NGHIỆM_THU_BAN_ĐẦU / THEO_DÕI_7_NGÀY (D0=29/12 ĐẠT 2/2 nửa; kết quả dự đoán MN vẫn là THUA)",
+      "evidence_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/goi_doi_chieu_ngay1_20261229.json",
+      "next_action": "Kiểm D+1=30/12 (kiểm soát âm MN T4 không loại nhầm), D+3=01/01, D+7=05/01 (MN T3 kế tiếp)",
+      "sub_items": [],
+      "notes": "Phân biệt rõ: F-BT chạy đúng luật (DB thô giữ Bến Tre, chấm loại đúng) ≠ dự đoán MN thắng (MN vẫn thua 0/2)."
+    },
+    {
+      "code": "F-ML",
+      "group": "3_FINAL_A_OPS",
+      "owner_assignee": "Owner + Agent Code",
+      "due_milestone": "task-4825 = 2026-12-31 19:20 VN (trước hạn 20:00)",
+      "status": "CỔNG_A2_B_ĐÃ_DỰNG (CHƯA_THỰC_THI_HOÃN: retrain_pause_flag_exists=false)",
+      "evidence_path": "docs/phien_20261223/ke_hoach_lam_lai_abc_20261228/PHIEU_CHUAN_BI_HOAN_RIENG_RETRAIN_0301_PHUONG_AN_B.md",
+      "next_action": "Tại 31/12 19:20 kiểm A2 trước; CHỈ cài B nếu A2 thiếu; hậu kiểm biên nhận thực thi 03/01 02:20 & 04/01 06:40 (giữ cron 06:30, hết hiệu lực đêm 09/01)",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "F-545",
+      "group": "4_AUTH_UI_DASHBOARD",
+      "owner_assignee": "Owner + Agent Code",
+      "due_milestone": "Chờ phiên admin thật đi trọn 4 bước",
+      "status": "ĐÃ_TRIỂN_KHAI (chưa NGHIỆM_THU_BAN_ĐẦU: 29/12 có 0 POST /api/login 200)",
+      "evidence_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/goi_doi_chieu_ngay1_20261229.json",
+      "next_action": "Kiểm lại chuỗi 4 bước (303 -> /login?next= -> POST 200 -> trang đích 200); 3 POST 401 chưa quy cho FU-546",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "F-546/547",
+      "group": "4_AUTH_UI_DASHBOARD",
+      "owner_assignee": "Owner + Agent Code",
+      "due_milestone": "FU-546: chờ duyệt đêm riêng · FU-547: 2026-12-31",
+      "status": "TÁCH_RIÊNG: FU-546=ĐÃ_SỬA_BẢN_SAO (chưa cài) · FU-547=ĐÃ_PHÁT_HIỆN (MEASURED_BUT_NOT_FIXED)",
+      "evidence_path": "docs/phien_20261223/fu546_chan_dang_nhap/phieu_cai_fu546.md · docs/FOLLOW_UP_TRACKER.md (FU-547)",
+      "next_action": "Trình duyệt riêng FU-546 (1 đêm riêng) và lập hồ sơ riêng 4 việc (a)-(d) của FU-547 trước 31/12",
+      "sub_items": [
+        {
+          "sub": "FU-546 (rate-limit POST /api/login)",
+          "owner_assignee": "Owner",
+          "due_milestone": "Chờ duyệt đêm riêng",
+          "status": "ĐÃ_SỬA_BẢN_SAO (12/12 ca RM-15, chưa cài)",
+          "evidence_path": "docs/phien_20261223/fu546_chan_dang_nhap/fu546_main.diff",
+          "next_action": "Không gộp với bản vá khác; chưa có chứng cứ 3 POST 401 ngày 29/12 liên quan FU-546."
+        },
+        {
+          "sub": "FU-547 (4 việc gia cố phiên/cookie/HTTPS/ghim lib)",
+          "owner_assignee": "Agent Code",
+          "due_milestone": "2026-12-31",
+          "status": "ĐÃ_PHÁT_HIỆN (MEASURED_BUT_NOT_FIXED)",
+          "evidence_path": "docs/FOLLOW_UP_TRACKER.md (FU-547 · SC3112)",
+          "next_action": "Soạn phương án tách 4 mục (a) Secure cookie, (b) www/root, (c) HTTP->HTTPS, (d) pin deps."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "code": "F-496",
+      "group": "4_AUTH_UI_DASHBOARD",
+      "owner_assignee": "Owner + Agent Code",
+      "due_milestone": "Hạn gốc 2026-12-24 & mốc rà 2026-12-28",
+      "status": "QUÁ_HẠN / CHƯA_XÁC_MINH (DEPLOYED_PENDING_LIVE_VERIFY 7 trang thật)",
+      "evidence_path": "docs/phien_20261223/fu539_fu496_ho_so/PHIEU_KY_VONG_FU496_20261227.md",
+      "next_action": "Owner mở đủ 7 trang thật đối chiếu phiếu kỳ vọng (không dời ngày hạn để làm đẹp sổ); sửa lệch 804px chờ duyệt ảnh",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "S-DASH",
+      "group": "4_AUTH_UI_DASHBOARD",
+      "owner_assignee": "Agent Code",
+      "due_milestone": "task-4136 = 2026-12-29 22:48–23:27 VN",
+      "status": "ĐÃ_SỬA_BẢN_SAO (v1.2, 15/13/1, CHƯA_CÀI tại mốc §29/§30)",
+      "evidence_path": "docs/phien_20261223/bang_quan_tri_s_dash/PHIEU_CAI_RIENG_S_DASH_ADMIN_SHADOW_20261227.md",
+      "next_action": "Thực thi có điều kiện lúc 22:48 VN; tách Mốc 1 (mở được 2 link) khỏi Mốc 2 (dữ liệu đúng & lịch sử)",
+      "sub_items": [
+        {
+          "sub": "Backend hit_level='G8' MB",
+          "owner_assignee": "Agent Code",
+          "due_milestone": "Sau S-DASH (phiếu riêng)",
+          "status": "ĐÃ_PHÁT_HIỆN (mở riêng, không đóng theo S-DASH)",
+          "evidence_path": "web/backend/gpt_analyzer.py:5088",
+          "next_action": "Lập phiếu sửa backend riêng (87 dòng lịch sử / 11 dòng 30d)."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "code": "S-HT",
+      "group": "5_OLD_SHADOW_HERMES_RESTORE",
+      "owner_assignee": "Agent Code (xuất gói <= 12/01) · Owner (hPanel)",
+      "due_milestone": "2027-01-12 (hạn VPS 2027-01-15)",
+      "status": "ĐÃ_CÀI + DIỄN_TẬP_KHÔI_PHỤC_THƯ_MỤC_TẠM_ĐẠT (3/3 DB integrity_check=ok, đã dọn tạm)",
+      "evidence_path": "docs/phien_20261223/kiem_toan_chu_ky_live/ket_qua_dien_tap_khoi_phuc_hermes_20261229.json",
+      "next_action": "Xuất gói cuối trước 2027-01-12; vẫn giữ mở tới khi hoàn tất xuất ngoài VPS",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "S-KEY",
+      "group": "5_OLD_SHADOW_HERMES_RESTORE",
+      "owner_assignee": "Agent Code",
+      "due_milestone": "Dừng theo v2.2 (3/15)",
+      "status": "CHƯA_ĐỦ_D3_D7_DO_V2_2_DỪNG_Ở_3_15",
+      "evidence_path": "docs/phien_20261223/shadow_v2_doc_lap/live_15d/SV2_WAVE1_STOPPED_EARLY_20261229.json",
+      "next_action": "Giữ mở lịch sử; không lấy Pilot bù mốc D+3/D+7 của v2.2",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "S-ML",
+      "group": "5_OLD_SHADOW_HERMES_RESTORE",
+      "owner_assignee": "Agent Code",
+      "due_milestone": "Lưu trữ từ v2.2",
+      "status": "LƯU_TRỮ_LỊCH_SỬ_V2_2 (Ridge 0.0 reload; XGB/RF/Meta/LSTM chưa vào Shadow)",
+      "evidence_path": "docs/phien_20261223/shadow_v2_doc_lap/ket_qua_kiem_thu_shadow_v2_toan_dien.json",
+      "next_action": "Không trộn vào B-WAVE1",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "S-LIVE",
+      "group": "5_OLD_SHADOW_HERMES_RESTORE",
+      "owner_assignee": "Agent Code",
+      "due_milestone": "Đã dừng 2026-12-29 00:36 (3/15 ngày)",
+      "status": "DỪNG_SỚM_KHÔNG_CHỌN_LÀM_ỨNG_VIÊN (xác nhận 0 lượt mới ngày 29/12)",
+      "evidence_path": "docs/phien_20261223/shadow_v2_doc_lap/live_15d/SV2_WAVE1_STOPPED_EARLY_20261229.json",
+      "next_action": "Tách hẳn khỏi gói B-WAVE1 15 ngày; lưu giữ 45/45 tệp lịch sử",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "S-HIST",
+      "group": "5_OLD_SHADOW_HERMES_RESTORE",
+      "owner_assignee": "Agent Code",
+      "due_milestone": "Xuất gói lịch sử v2.2 <= 2027-01-12; tổng kết B-WAVE1 sau 2027-01-12",
+      "status": "TÁCH_2_GÓI: GÓI_V2_2_DỪNG_3_NGÀY (45/45 tệp đã sao lưu) · GÓI_B_WAVE1_15_NGÀY (mới 3/45 ô)",
+      "evidence_path": "docs/phien_20261223/kiem_toan_chu_ky_live/ket_qua_kiem_toan_45_o_20261228.json",
+      "next_action": "Không gộp v2.2 và B-WAVE1; chỉ tổng kết B-WAVE1 sau khi chấm xong 2027-01-12",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "S1-REF",
+      "group": "5_OLD_SHADOW_HERMES_RESTORE",
+      "owner_assignee": "Agent Code",
+      "due_milestone": "Đóng băng tham chiếu",
+      "status": "BLOCKED (/root 0550 trên vietnix; không nới quyền)",
+      "evidence_path": "docs/phien_20261223/shadow_s1_ref_cnt_cach_ly_20261224/isolation_proof_RUN_S1_20261225_01_BLOCKED.json",
+      "next_action": "Giữ nguyên BLOCKED, không nới /root để đánh dấu đạt",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "F-GON",
+      "group": "6_GOVERNANCE_CLEANUP",
+      "owner_assignee": "Agent Code + Owner",
+      "due_milestone": "Sau 2027-01-08",
+      "status": "ĐÃ_PHÁT_HIỆN (chỉ kiểm kê RM-20, 0 xóa — kiểm kê KHÔNG tính là đã dọn)",
+      "evidence_path": "docs/phien_20261223/ban_va_final_san_sang/DANH_SACH_TINH_GON_CO_KIEM_RM20_20261225.md",
+      "next_action": "Sau 08/01/2027 trình từng lô nhỏ kèm backup/khôi phục/replay 3 miền",
+      "sub_items": [],
+      "notes": ""
+    },
+    {
+      "code": "F-QT",
+      "group": "6_GOVERNANCE_CLEANUP",
+      "owner_assignee": "Owner + Agent Code",
+      "due_milestone": "Mốc rà ngoại lệ 2026-12-29 (giữ nguyên không dời ngày giả)",
+      "status": "ĐÃ_ĐĂNG_V11400 (tới dad9202, sắp bổ sung §30) · 0_PUSH_KHO_MÃ · 6_NGOẠI_LỆ_MỞ",
+      "evidence_path": "docs/phien_20261223/shadow_s1_ref_cnt_cach_ly_20261224/00_CHI_MUC_CHINH_S1_REF_CNT.md",
+      "next_action": "Xử lý từng quyền Owner tách riêng cho 12 báo cáo cũ, FU-550, push kho mã, QD-104 (b)-(f)",
+      "sub_items": [
+        {
+          "sub": "Ngoại lệ 1 — QD-056 (Luật 3 lớp + đo D-2 MN)",
+          "owner_assignee": "Agent Code",
+          "due_milestone": "2026-12-29",
+          "status": "QUÁ_HẠN / CHƯA_XÁC_MINH_LẠI_D2 (DB local cũ RM-01; cổng _v10925 & _v10921 vẫn hoạt động)",
+          "evidence_path": "docs/OWNER_DECISION_LEDGER.json (QD-056)",
+          "next_action": "Đồng bộ manifest/DB read-only hợp lệ (<6h) trước khi chạy lại _v11056_do_d2_mn.py nếu cần."
+        },
+        {
+          "sub": "Ngoại lệ 2 — QD-104 (còn mục b–f)",
+          "owner_assignee": "Owner + Agent Code",
+          "due_milestone": "Chờ đóng (b)–(f)",
+          "status": "MỞ_GIỮ_NGUYÊN",
+          "evidence_path": "docs/OWNER_DECISION_LEDGER.json (QD-104)",
+          "next_action": "Chỉ xét đóng sau khi xử lý xong hoặc tách rõ từng mục (b)–(f)."
+        },
+        {
+          "sub": "Ngoại lệ 3 — H0018/H0020/H0021",
+          "owner_assignee": "Agent Code",
+          "due_milestone": "2026-12-29",
+          "status": "QUÁ_HẠN / CHƯA_ĐỐI_SOÁT_THIẾU_BẢN_GỐC (0 tệp rời trong tar/HERMES_REPORTS; bảng gốc state.db có 86/56/38 hit cột [chưa khử trùng content vs reasoning_content]; 154/98/66 nếu tính cả FTS)",
+          "evidence_path": "ket_qua_dien_tap_khoi_phuc_hermes_20261229.json",
+          "next_action": "Ghi rõ chỉ có đoạn nhắc/trao đổi trong state.db, chưa có tệp báo cáo gốc độc lập."
+        },
+        {
+          "sub": "Ngoại lệ 4 — Google modelVersion lịch sử",
+          "owner_assignee": "Agent Code",
+          "due_milestone": "Sau 2026-12-29",
+          "status": "CHƯA_ĐỐI_SOÁT",
+          "evidence_path": "FINAL không lưu trường modelVersion trong DB/trace",
+          "next_action": "Chỉ ghi nhận thực trạng; không bịa phiên bản lịch sử."
+        },
+        {
+          "sub": "Ngoại lệ 5 — 12 báo cáo công khai cũ (V11386..V11399)",
+          "owner_assignee": "Owner",
+          "due_milestone": "Chờ quyền riêng",
+          "status": "THIẾU_CHƯA_ĐƯỢC_DUYỆT_ĐĂNG_BÙ",
+          "evidence_path": "web/backend/_v10921_report_gate.py (12/474)",
+          "next_action": "Giữ nguyên, không tự đăng bù khi Owner chưa duyệt."
+        },
+        {
+          "sub": "Ngoại lệ 6 — FU-550 (rút lại câu sai V10925 công khai)",
+          "owner_assignee": "Owner",
+          "due_milestone": "Chờ quyền riêng",
+          "status": "CHỜ_QUYỀN_ĐĂNG_CÔNG_KHAI",
+          "evidence_path": "docs/FOLLOW_UP_TRACKER.md (FU-550)",
+          "next_action": "Không tự sửa kho công khai cũ khi chưa có quyền Owner."
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

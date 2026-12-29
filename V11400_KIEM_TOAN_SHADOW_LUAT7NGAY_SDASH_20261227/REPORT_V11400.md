@@ -1139,3 +1139,52 @@ Quét toàn bộ `predictions >= 2026-08-01` (không trễ, không `shadow_auto_
 | **`F-BT` / `F-539a` / `F-KEY`** | **`giữ nguyên A` (đang chạy ổn định, theo dõi đủ `D+7`)** | Đã qua `D0` (`F-BT`), `D+1` (`F-539a`), `D+3` (`F-KEY`); không đóng non trước `D+7` |
 | **`SHADOW_V2 v2.2`** | **`loại` khỏi ứng viên, lưu trữ lịch sử (`45/45` tệp)** | Đã dừng sớm ở `3/15`, xác nhận `0` lượt mới `29/12`; xuất gói ngoài VPS trước `12/01/2027` |
 | **Toàn sổ `PRJ-NO-DROP-001`** | **`25/25` mã cố định, `0/25` đóng hẳn, `6` ngoại lệ giữ nguyên** | Không rơi mục; `S-HT` chưa diễn tập khôi phục; `F-493 CORE` chờ Linux lab; `F-496`, `F-539b/c`, `F-GON`, `G8` MB giữ mở |
+
+
+---
+
+## 30. Phụ lục tổng kiểm `25/25` mã (`29/12/2026 19:33 VN`) — Đính chính `dad9202` (`9` JSON + `1` MD) · Diễn tập khôi phục Hermes thư mục tạm (`3/3` DB `integrity_check=ok`) · Cổng `G12/G13` mở lại `gpt-oss-120b` khóa Provider (`13/13` dry-run `\$0,00`) & Phản biện độc lập
+
+> **Nguyên tắc & phạm vi:** **`\$0,00` API trả phí mới (`0` HTTP call OpenRouter)** · `0` sửa `web/` · `0` ghi `vietnix` · `0` push kho mã riêng.
+> **Số tệp trong commit này (nói rõ ngay từ đầu để tránh nhầm):** thư mục [`evidence_tong_kiem_20261229/`](evidence_tong_kiem_20261229/) chứa đúng **`3` tệp JSON** (`ket_qua_tong_kiem_25_ma_20261229.json`, `ket_qua_dien_tap_khoi_phuc_hermes_20261229.json`, `ket_qua_phan_bien_tong_kiem_25_ma_20261229.json`), cộng `1` tệp `REPORT_V11400.md` = **`4` tệp thay đổi trong commit**.
+
+### 30.1. Đính chính `PRJ-RETRACTION-001` (`dad9202`) & tách gói `v2.2` vs `B-WAVE1`
+- **Chỗ gốc:** `docs/SO_TUONG_TAC_OWNER.md` mục `2026-12-29 19:03:20` & tin báo cáo lượt trước.
+- **Nguyên văn dễ nhầm:** *«thư mục `evidence_ngay1_20261229/` (`10` tệp)»* / *«`10` tệp bằng chứng gốc trong `evidence_ngay1_20261229/`»*.
+- **Điều đúng tái lập được (`git -C E:\Lottery_AI_Notion_Reports show --stat dad9202`):** thư mục `evidence_ngay1_20261229/` có **đúng `9` tệp JSON**, cộng `1` tệp `REPORT_V11400.md` = `10` tệp thay đổi trong commit `dad9202`.
+- **Quyết định bị ảnh hưởng:** `0` quyết định vận hành hay số liệu nào thay đổi.
+- **Tách bạch 2 gói lịch sử:** **`SHADOW_V2 v2.2` đã dừng sớm ở `3/15` ngày (`9/45` ô, `45/45` tệp đã sao lưu ngoài Hermes VM, xuất chốt trước `12/01/2027`)** — tách hoàn toàn khỏi **`B-WAVE1` `15/15` ngày (`29/12–12/01/2027`, mới `3/45` ô `SCORED_OK`, `42/45` `CHUA_DEN_NGAY`, chỉ tổng kết sau chấm xong `12/01/2027 18:52`)**.
+
+### 30.2. Phát hiện gốc & thiết kế cổng mở lại `gpt-oss-120b` (`G12/G13` `13/13` dry-run `\$0,00`)
+- **Đối chiếu trực tiếp cấu hình `FINAL` live (`web/backend/gpt_analyzer.py:3947,4020-4045` & `45` lượt `15–29/12`):** `FINAL` dùng **`max_tokens=16384`**, `temperature=0`, `response_format=json_object`, `transforms=[]`; `reasoning_tokens` thực tế từng lên **`9.384 / 9.120 / 8.681`** (`3/45` lượt `> 8.000`, `0/45` `> 16.000`, `late=0`).
+- **Vì sao 2 cặp `gpt-oss-120b` Ngày `1` trong `Pilot v2.1b` bị nhiễu:** cấu hình cũ đặt `8.192`, `temp=0.2` và **không khóa `provider`** nên cả 2 cặp đều lệch nhà cung cấp giữa 2 nhánh:
+  - `2026-12-29:MN:gpt-oss-120b` (`REGIME_0`): `P_FINAL_GOC` trên **`PrimeIntellect`** vs `P_C1` trên **`Crusoe`**.
+  - `2026-12-29:MT:gpt-oss-120b` (`REGIME_1`): `P_FINAL_GOC` trên **`Crusoe`** (`8.189/8.192` cắt `length`) vs `P_C1` trên **`Google`** (`2.950/8.192` `stop`).
+- **Đã khóa mã & kiểm thử `\$0,00` (`13/13 PASS`, không gọi API trả phí mới):**
+  1. Giữ nguyên `paused_models["gpt-oss-120b"]` trên cấu hình không khóa provider vừa lỗi để `claude-opus-4-6` chạy ổn định hết `14` ngày (`REGIME_1`, `2/41` sạch `AWS==AWS`; **ghi rõ cổng `72/36` cho `2` model không thể đạt trong `REGIME_1`**, `planned_total=84` là toàn đợt / `82` ô khả dụng cho `REGIME_1`).
+  2. Dựng bộ chấm 2 trục (`G13`, `score_summary_2026-12-29.json` schema `1.3` — thay cho bản `1.2` nhúng trong `goi_doi_chieu_ngay1_20261229.json`): **Trục 1** (so model cùng bài trên `joint_completed_cells` song song `all_assigned_cells_operational`), **Trục 2** (chỉ đưa cặp `COMPLETE` cùng provider vào `clean_same_provider_pairs`; **đã cách ly đủ `2/2` cặp `gpt-oss-120b` trôi provider**; không dùng bảng tổng quan `regime0_internal_ab_only` hay `all_wave_operational_overview` để kết luận tầng prompt).
+  3. Dựng cấu hình riêng **`gpt-oss-120b@PINNED_V2_2`** (`REGIME_2_GPT_OSS_PINNED_16K_SAME_PROVIDER`, `provider={"order":["Google"],"allow_fallbacks":false}`, `max_tokens=16384`, `temp=0.0`, `json_object`, `transforms=[]`, khóa sau cờ `--confirm-v2-2p-gptoss-approved`, `G12` chặn silent fallback `RC=1`). **Chưa gọi trả phí — chờ Owner duyệt `1` dòng trước `30/12 15:18`.**
+- **Tham khảo `3` AI thật trên `FINAL` live `29/12` *(mô tả `n=3`, không gộp Pilot)*:** `claude-opus-4-6` (`MN 80 LOSE · MT 18,68 PARTIAL · MB 58 LOSE`), `gemini-2.5-flash` (`MN 59,05 PARTIAL · MT 18,29 WIN · MB 76,52 PARTIAL`), `gpt-oss-120b` (`MN 89 WIN · MT 18,68 PARTIAL · MB 18 LOSE`, `reasoning_tokens: 5417/4153/3424`, `late=0`).
+
+### 30.3. Diễn tập khôi phục Hermes thư mục tạm (`S-HT`, `\$0,00`) & tổng hợp đối chiếu
+- **`RESTORE_DRILL_PASS_TEMP_DIR_CLEANED`:** đối chiếu lại `SHA-256` khớp manifest (`281.959.524` B), duyệt đủ **`3.155/3.155`** tar members (`2.563` tệp, `588` thư mục, `4` special bỏ qua an toàn, **`0` lỗi**), đủ tệp cấu hình cốt lõi (`SOUL.md`, `config.yaml`, `Caddyfile`, `hermes-gateway.service`, `root_crontab.txt`), cả **`3/3` DB SQLite (`state.db` `39` bảng/`89.170` dòng, `kanban.db`, `projects.db`) đạt `PRAGMA integrity_check = ["ok"]`**, đã **xóa sạch thư mục tạm** (`temp_dir_cleaned_up=true`), giữ nguyên `.tar.gz` gốc.
+- **Tra cứu `H0018/H0020/H0021` trong bản sao lưu Hermes:** **`0` tệp báo cáo gốc rời**; trong `state.db` có **`86 / 56 / 38` hit cột trên bảng gốc** (`delivery_obligations:1` + `messages.content:60/45/29` + `messages.reasoning_content:25/11/9` — *chưa khử trùng giữa 2 cột cùng message*; con số `154/98/66` trước đó đã cộng trùng `messages_fts` và `messages_fts_trigram`).
+- **Tách bạch `21/444` lệch replay vs `3/5.610` lỗi cộng trùng `F-PROMPT-C`:** `21/444` (`5 PP-1 ×0,85` + `16 MN V10640`) là **lệch mô phỏng đã giải thích và khớp `100%` trong `B0 v1.2`**; còn `3/5.610` (`06/09 MB`, `06/09 MT`, `30/09 MB`) là **lỗi kỹ thuật thật trên `FINAL` đang theo dõi qua `A-Fix/B2-Fix`** (`29/12` `a_fix_triggered=false`).
+- **Tổng hợp nghiên cứu Phúc / Hermes:** *Đã thử & giữ:* write-once/truy nguồn `B0` & đối chiếu đa nguồn `F-539a` (Hermes), loại `Bến Tre` MN Thứ Ba `F-BT` (Phúc). *Đã thử & loại:* `TOTAL D/E`, `14 ngày`, `JEV`, `H3`, `Ridge thay 4 ML` (Hermes); `top-8`, `P2`, auto-bet (Phúc). *Đang đo tiến cứu:* hợp đồng 2 số có điều kiện `C1` (`Pilot`).
+
+### 30.4. Phản biện độc lập & danh sách đủ **`25/25` mã (`0/25` đóng hẳn)** + các mốc `QUÁ_HẠN / CHƯA_XÁC_MINH`
+- **Subagent phản biện độc lập (`5b2dc52d`):** xác nhận nền số liệu `B-WAVE1`, `Pilot v1.3`, diễn tập khôi phục `S-HT`, `dad9202` (`9+1=10`), tách `FU-546`/`FU-547` và `0/25` đóng hẳn đều ĐÚNG; bắt được `7` điểm lệch văn bản/cộng trùng FTS trong `00_CHI_MUC_CHINH_S1_REF_CNT.md` (`19:12`) — **đã sửa sạch toàn bộ `7/7` điểm ngay trong lượt này** (lưu nguyên văn trong `ket_qua_phan_bien_tong_kiem_25_ma_20261229.json`).
+- **`4` việc con `QUÁ_HẠN / CHƯA_XÁC_MINH` (không giấu, không dời ngày giả):**
+  1. **`F-493` (`FU-493-CORE` Linux lab):** hạn gốc `2026-12-19` — chưa có biên nhận Linux lab (không lấy Windows `16/16` thay Linux).
+  2. **`F-496` (`7` trang thật):** hạn gốc `2026-12-24` & rà `2026-12-28` — chưa nghiệm thu bằng mắt đủ `7` trang thật.
+  3. **`F-QT` (`QD-056` chạy lại `D-2` MN):** mốc `2026-12-29` — DB local cũ vi phạm `RM-01` (cổng `_v10925` & `_v10921` vẫn hoạt động).
+  4. **`F-QT` (`H0018/H0020/H0021` bản gốc rời):** mốc `2026-12-29` — `0` tệp rời (`86/56/38` hit cột trong `state.db`, chưa khử trùng giữa `content`/`reasoning_content`).
+
+| Nhóm | Mã đầy đủ (`25/25`, `0/25` đóng hẳn) | Trạng thái ngắn gọn |
+|---|---|---|
+| `1. FINAL A → B` | `F-TOTAL` · `S-EVAL1` · `S-DEV` · `S-TOTALVAR` | `B-WAVE1` `3/45 SCORED_OK`, `42/45 CHUA_DEN_NGAY`; `9` lịch sạch (`task-4610` đóng); `S-TOTALVAR` đo tách riêng |
+| `2. Model & Prompt` | `F-PROMPT` · `S-PROMPT` | `REGIME_1` Opus `2/41` sạch; `gpt-oss` cũ `PAUSED`; `v2.2p-gptoss` (`REGIME_2`, `13/13` dry-run) chờ duyệt; `S-PROMPT` lưu trữ `v2.2` |
+| `3. Lỗi & Vận hành A` | `F-KEY` · `F-493` · `F-539a` · `F-539b` · `F-539c` · `F-BT` · `F-ML` | `F-KEY` `D+3 ĐẠT`, `F-539a` `D+1 ĐẠT` (`quarantine=0`), `F-BT` `D0 ĐẠT` (MN vẫn thua `0/2`); `F-493 CORE` `QUÁ_HẠN`; `F-539b/c` mở; `F-ML` `pause_flag=false` chờ `task-4825` `31/12 19:20` |
+| `4. Đăng nhập/UI/Dash` | `F-545` · `F-546/547` · `F-496` · `S-DASH` | `F-545` `0 POST 200`; **`FU-546`** bản sao `12/12` (chưa cài) · **`FU-547`** `MEASURED_BUT_NOT_FIXED` hạn `31/12`; `F-496` `QUÁ_HẠN`; `S-DASH` hẹn `22:48` tối nay (`G8` MB mở riêng) |
+| `5. Shadow cũ & Backup` | `S-HT` · `S-KEY` · `S-ML` · `S-LIVE` · `S-HIST` · `S1-REF` | `S-HT` diễn tập khôi phục tạm ĐẠT (`3/3` DB `ok`); `S-LIVE` dừng `3/15`; `S-KEY` thiếu `D3/D7` trên `v2.2`; `S-ML` lưu trữ; `S-HIST` tách `v2.2` (`3/15`) vs `B-WAVE1` (`15/15`); `S1-REF` `BLOCKED` |
+| `6. Quản trị & Dọn dẹp` | `F-GON` · `F-QT` | `F-GON` kiểm kê `RM-20` (`0` xóa); `F-QT` giữ đủ `6` ngoại lệ (`QD-056`, `QD-104`, `H0018/H0020/H0021`, `modelVersion`, `12` báo cáo cũ, `FU-550`) |

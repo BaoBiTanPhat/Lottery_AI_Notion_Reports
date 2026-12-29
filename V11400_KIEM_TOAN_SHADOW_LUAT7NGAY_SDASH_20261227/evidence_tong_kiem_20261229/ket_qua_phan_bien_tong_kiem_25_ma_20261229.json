@@ -1,0 +1,25 @@
+{
+  "schema": "phan_bien_doc_lap_tong_kiem_25_ma/1.0",
+  "critic_subagent_id": "5b2dc52d-fd6e-417b-b96f-42a28c6484c4",
+  "reviewed_at_vn": "2026-12-29T19:31:03+07:00",
+  "verdict_before_fixes": "FINDINGS_MUST_FIX",
+  "summary": "Nền dữ liệu đối chiếu A/B Ngày 1/15 (B-WAVE1), tách trục Pilot v2.1b v1.3, diễn tập khôi phục Hermes (3/3 DB integrity_check=ok), đính chính dad9202 (9 JSON + 1 MD = 10) và tổng kiểm 25/25 mã (0/25 đóng hẳn) đều ĐÚNG về mặt số liệu & phân loại. Tuy nhiên, file gốc 00_CHI_MUC_CHINH_S1_REF_CNT.md (Mục 7.A) đang dừng ở mốc 19:12 VN nên lệch/mâu thuẫn với 3 tệp JSON 19:26–19:29 VN — gồm 1 chỗ ghi mốc 'rà ngoại lệ 30/12' ở F-QT làm mờ trạng thái quá hạn 29/12 của QD-056 và H0018/H0020/H0021, các dòng S-PROMPT/S-ML/S-TOTALVAR/S-HIST còn viết như v2.2 chưa dừng, và số db_row_hit_counts 154/98/66 bị cộng trùng bảng chỉ mục FTS.",
+  "checks_passed": [
+    "MN 29/12 loại Bến Tre đồng nhất: FINAL A (bundle id=1520, bt=81, lo2=[81,10], status=LOSE, journal VERIFY-BUNDLE LOSE) và 7/7 nhánh Shadow đều 0/0/0; 0/7 nhánh cứu MN. 81 (G5:3981), 13 (G4:91313), 24 (G2:84824) CHỈ có ở MN:Bến Tre (id=16278).",
+    "ST chính thức B-WAVE1 tách đúng mẫu khóa 2 số MT+MB (lock id=493, id=494, lock_covers_st=true) khỏi MN (lock id=492 chỉ [81], lock_covers_st=false). Đủ 3/45 SCORED_OK, 42/45 CHUA_DEN_NGAY, independent_rescore_all_exact_match=true.",
+    "Pilot v2.1b (score_summary_2026-12-29.json schema 1.3): tách chặt REGIME_0 (2 cặp MN) khỏi REGIME_1 (2 cặp MT+MB Opus); giữ nguyên cổng 72/36 (gate_pass=false, KHONG_DU_MAU, two_model_gate_72_36_unreachable_in_regime1=true); cách ly ĐỦ 2 cặp gpt-oss-120b lệch provider khỏi axis2_prompt_layer_within_model (MN: PrimeIntellect != Crusoe; MT: Crusoe != Google).",
+    "25/25 mã đều 0/25 ĐÃ_ĐÓNG. Không nâng tầng sớm ở F-BT, F-539a, F-KEY.",
+    "Tách bạch FU-546 vs FU-547 rõ ràng bên trong mã gộp F-546/547; không gộp v2.2 (3/15) vào B-WAVE1 (15/15) trong ket_qua_tong_kiem_25_ma_20261229.json.",
+    "Diễn tập khôi phục Hermes (S-HT): sha256 khớp manifest, 3.155/3.155 tar members, 0 failed, 6/6 core_artifacts_meta, 3/3 DB integrity_check=['ok'], temp_dir_cleaned_up=true, source_archive_unchanged=true; filename_hits_count=0 cho H0018/H0020/H0021.",
+    "Đính chính dad9202 đủ 4 phần PRJ-RETRACTION-001 (9 JSON trong evidence_ngay1_20261229/ + 1 REPORT_V11400.md = 10 tệp commit)."
+  ],
+  "findings_fixed_immediately": [
+    "HIGH #1 (F-QT dòng 206): giữ nguyên hạn gốc 2026-12-29 (bỏ 'rà ngoại lệ 30/12'), gắn rõ QUÁ_HẠN / CHƯA_XÁC_MINH cho QD-056 (RM-01) và H0018/H0020/H0021 (0 tệp rời, ghi rõ hit bảng gốc không tính FTS), bổ sung đính chính dad9202.",
+    "HIGH #2 (S-PROMPT, S-ML, S-TOTALVAR, S-HIST): đồng bộ rõ v2.2 đã dừng sớm ở 3/15 (lưu trữ), tách hoàn toàn khỏi B-WAVE1 15/15.",
+    "MEDIUM #3 (F-493, F-496): gắn nhãn QUÁ_HẠN / CHƯA_XÁC_MINH rõ ràng cho FU-493-CORE Linux lab (19/12) và F-496 (24/12 & 28/12), không dời ngày.",
+    "MEDIUM #4 (F-PROMPT, S-HT, B.1): cập nhật đồng bộ mốc 7.A lên 19:32 VN theo 3 JSON mới (cách ly MN/MT drift, REGIME_2 chờ duyệt, S-HT đã diễn tập khôi phục tạm đạt, B.1 còn 9 lịch bỏ task-4610 đã đóng).",
+    "MEDIUM #5 (FTS double-count): ghi rõ 154/98/66 đã gồm 2 bảng chỉ mục ảo FTS (messages_fts, messages_fts_trigram); số hit cột bảng gốc (chưa khử trùng content vs reasoning_content trong cùng message) là H0018=86 (1+60+25), H0020=56 (45+11), H0021=38 (29+9); 0 tệp báo cáo gốc rời.",
+    "LOW #6 (score_summary v1.3 vs v1.2): ghi chú rõ planned_total=84 là toàn đợt (82 ô khả dụng REGIME_1), không dùng regime0_internal_ab_only/all_wave_operational_overview cho tầng prompt, tham chiếu score_summary v1.3 thay cho bản v1.2 nhúng trong goi_doi_chieu_ngay1_20261229.json.",
+    "LOW #7 (F-546/547): bổ sung hạn riêng 2026-12-31 cho FU-547."
+  ]
+}
