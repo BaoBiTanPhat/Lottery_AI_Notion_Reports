@@ -1,0 +1,66 @@
+{
+  "schema": "dang_ky_truoc_ma_tran_2x2/1.1",
+  "locked_at_vn": "2026-12-29T22:19:00+07:00",
+  "status": "LOCKED_BEFORE_PROSPECTIVE_DATA",
+  "locked_before_first_eligible_date": "2026-12-30",
+  "excluded_already_viewed_dates": ["2026-12-29"],
+  "prospective_window": {
+    "start": "2026-12-30",
+    "end": "2027-01-12",
+    "max_days": 14,
+    "max_cells": 42,
+    "note": "Ô 2026-12-29 (3 ô) đã xem nên LOẠI khỏi mẫu tiến prereg này; kế hoạch B-WAVE1 vẫn chạy đủ 15 ngày (29/12–12/01)."
+  },
+  "locked_code_anchors": {
+    "matrix_script": "ma_tran_2x2_cap40_fpc_20261229.py",
+    "matrix_script_lf_sha256": "1dbfa4507aa589d7e8dc0e2de700d79a6c3ce65c2f55f191ca8f05f637c458be",
+    "runner_script": "chay_ung_vien_b_song_song.py",
+    "runner_version": "1.2.4",
+    "runner_lf_sha256": "3fc5ff5cc3fd8237f7887739d26c250026ef5e02168f31bb9b266057269cebeb",
+    "cap_threshold_locked": 0.40,
+    "ml_tree_meta_family": ["meta-learning", "random-forest", "smart-ensemble", "smart-ml", "xgboost"],
+    "v10640_mn_handling": {
+      "mode": "EXACT",
+      "evidence": "19/19 ghi đè V10640 MN W1+W2 tái lập chính xác, 0 false positive, 0 mismatch (xem v10640_repro_gate trong ket_qua_ma_tran_2x2_cap40_fpc_20261229.json)",
+      "note": "V10640 MN giữ nguyên theo QD-081 6c tới 2027-02-26; KHÔNG gỡ trong đợt đo này."
+    }
+  },
+  "locked_four_variants_exact_layer_order": {
+    "layer_order": [
+      "1) Điểm từng thành phần từ score_breakdown",
+      "2) [Nếu bật FPC]: bỏ phiếu hỏng và phiếu top2 trùng cặp của model thuộc dup_pair",
+      "3) Nhân tỉ lệ PP-1 thực tế stored/raw đã lưu của từng số (M1: không tái tính voter slot PP-1 sau FPC)",
+      "4) [Nếu bật cap40]: chặn họ ML_TREE_META <= 0,40 trên điểm đã chỉnh",
+      "5) Xếp hạng (tie-break đồng nhất với runner)",
+      "6) Áp V10640 MN (tái lập thuần bằng model_daily_eval < date)",
+      "7) Số #2 = số mạnh nhất còn lại theo xếp hạng của chính biến thể"
+    ],
+    "variants": ["A", "A_CAP40", "A_FPC", "A_CAP40_FPC"],
+    "decomposition_control": "B1_ORIG (giữ làm đối chứng phân rã, KHÔNG dùng thay A_CAP40)"
+  },
+  "cell_eligibility_and_fingerprint_gate": {
+    "method": "Replay sau xổ trên bundle RO từ vietnix",
+    "mandatory_fingerprint": "Replay 7 nhánh của ô đó bằng runner v1.2.4 phải khớp 7/7 cặp lo2 + top3/trạng thái nhánh trong biên nhận B-WAVE1 đã niêm phong trước cutoff. Giới hạn trung thực (H1): __seal.json v1.2.4 CHƯA lưu SHA-256 của source_predictions_json hay predictions thô nên cổng 7/7 chỉ chứng minh bất biến 7 cặp lo2 + top3/trạng thái nhánh (không chứng minh byte-level của mọi trường không ảnh hưởng top-2); bản nâng runner tiếp theo sau 12/01 hoặc đợt kế sẽ bổ sung hash SHA-256 của SPJ + canonical predictions trước cutoff.",
+    "mandatory_lock_check_bt": "Mọi ô (MN, MT, MB): money_board_daily_lock phải parse được ISO 'T', locked_at <= cutoff, và lock_st[0] == bach_thu.",
+    "mandatory_lock_check_official_st": "Riêng vào mẫu ST chính thức (MT/MB): yêu cầu thêm len(lock_st) >= 2 và lock_st[:2] == lo2[:2] (MN hiện không có khóa 2 số nên MN chỉ tính BT).",
+    "on_mismatch": "Loại ô khỏi mẫu tiến prereg, ghi rõ lý do, KHÔNG chạy bù"
+  },
+  "decision_criteria": {
+    "primary_metric": "Chênh lệch BT ròng (BT_W - BT_L) của A_CAP40 so với A, gộp 3 miền (MN, MT, MB)",
+    "bt_positive_threshold": "BT_W - BT_L >= 2 trên n >= 30 ô hợp lệ (lưu ý: n=30–42 chỉ là tín hiệu tiếp đo, KHÔNG phải bằng chứng ý nghĩa thống kê)",
+    "official_st_metric": "st_official_ge1 (0/1, trúng ít nhất 1/2 số trong cặp) — KHÔNG trộn ST thăm dò thay ST chính thức",
+    "official_st_min_sample_floor": 20,
+    "official_st_non_degradation_gate": "Trên MT+MB đủ khóa 2 số: nếu st_official_n < 20 thì nhãn ST là CHUA_DU_MAU_ST (không cho qua rỗng 0>=0); khi st_official_n >= 20 thì tổng (st_official_ge1 của A_CAP40 − st_official_ge1 của A) phải >= 0 (suy giảm ròng cho phép = 0).",
+    "per_region_guard": "Không miền nào (MN, MT, MB) có BT ròng (A_CAP40 − A) <= -2",
+    "min_eligible_cells": 30,
+    "labels": {
+      "under_30_cells": "CHUA_DU_MAU",
+      "st_under_20_cells_while_bt_ge_30": "CHUA_DU_MAU_ST",
+      "passes_bt_net_ge_2_and_st_ge_0_and_no_region_le_neg2": "TIN_HIEU_UNG_HO_TIEP_DO",
+      "otherwise": "KHONG_XAC_NHAN"
+    },
+    "fpc_evaluation_rule": "A_FPC và tương tác A_CAP40_FPC chỉ đánh giá theo TÍNH ĐÚNG (0 đổi ở mọi ô sạch; liệt kê mọi ô kích hoạt kèm cả lợi lẫn hại BT/ST), KHÔNG đánh giá thắng/thua theo tỷ lệ trúng BT"
+  },
+  "mandatory_closing_statement": "Không nhãn nào tự động đổi FINAL A; đề xuất đổi FINAL phải là quyết định riêng của Owner kèm phiếu cài. Giữ A + fix tính đúng là kết quả hợp lệ.",
+  "external_ideas_gate": "Mọi ý tưởng từ Phúc hoặc từ tài liệu nghiên cứu lưu trên VPS Hermes phải đi qua cùng cổng 7 trường trong ban_do_tang_final_a_va_so_de_xuat_20261229.json (nguồn gốc, tầng tác động, giả thuyết, ca phản ví dụ, điều kiện loại, cửa sổ đã đo, trạng thái) trước khi ghép. Tối 29/12 không ghép gì thêm."
+}

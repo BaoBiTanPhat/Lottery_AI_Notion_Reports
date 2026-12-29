@@ -1,0 +1,239 @@
+{
+  "schema": "san_loi_an_pp1_ghide_khoa/1.0",
+  "generated_at_vn": "2026-12-29T22:16:52+07:00",
+  "check_1_pp1_after_20260919": {
+    "verdict": "DU_LIEU_KHONG_DU_DIEU_KIEN",
+    "post_0919_bundles_checked": 303,
+    "pp1_flag_configs_seen": {
+      "{\"enabled\": true, \"factor\": 0.85, \"voters_threshold\": 3}": 202,
+      "{\"enabled\": true, \"factor\": 1.0, \"voters_threshold\": 3}": 101
+    },
+    "marker_rows_in_score_breakdown_models": 66,
+    "max_marker_voters_same_number_hist": {
+      "0": 254,
+      "1": 32,
+      "2": 17
+    },
+    "bundles_ge3_marker_voters_same_num": [],
+    "non_mt_ge3_unfired_count": 0,
+    "mt_ge3_disabled_by_v10749_count": 0,
+    "marker_rows_by_month_all_preds": {
+      "2026-04": {
+        "marked": 134,
+        "total": 1558,
+        "pct": 8.6
+      },
+      "2026-05": {
+        "marked": 260,
+        "total": 2539,
+        "pct": 10.24
+      },
+      "2026-06": {
+        "marked": 218,
+        "total": 2488,
+        "pct": 8.76
+      },
+      "2026-07": {
+        "marked": 263,
+        "total": 2463,
+        "pct": 10.68
+      },
+      "2026-08": {
+        "marked": 191,
+        "total": 2478,
+        "pct": 7.71
+      },
+      "2026-09": {
+        "marked": 75,
+        "total": 1664,
+        "pct": 4.51
+      },
+      "2026-10": {
+        "marked": 20,
+        "total": 1115,
+        "pct": 1.79
+      },
+      "2026-11": {
+        "marked": 8,
+        "total": 1026,
+        "pct": 0.78
+      },
+      "2026-12": {
+        "marked": 26,
+        "total": 960,
+        "pct": 2.71
+      }
+    },
+    "last_marker_date_all_preds": "2026-12-28",
+    "fu543_cross_check": {
+      "fu543_pp1_cases_found": [
+        {
+          "ngay": "2026-08-06",
+          "mien": "MN",
+          "pp1": [
+            "95"
+          ],
+          "ket_luan": "G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)"
+        },
+        {
+          "ngay": "2026-08-16",
+          "mien": "MN",
+          "pp1": [
+            "71"
+          ],
+          "ket_luan": "G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)"
+        },
+        {
+          "ngay": "2026-08-19",
+          "mien": "MN",
+          "pp1": [
+            "56"
+          ],
+          "ket_luan": "G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)"
+        },
+        {
+          "ngay": "2026-09-12",
+          "mien": "MN",
+          "pp1": [
+            "72"
+          ],
+          "ket_luan": "G1 ghi đè V10640 (hạng 1 theo điểm ≠ bạch thủ)"
+        },
+        {
+          "ngay": "2026-08-30",
+          "mien": "MB",
+          "pp1": [
+            "34"
+          ],
+          "ket_luan": "G2 PP-1 giảm 34 (cộng components ra 34, điểm sau giảm xếp 62)"
+        },
+        {
+          "ngay": "2026-08-31",
+          "mien": "MB",
+          "pp1": [
+            "46"
+          ],
+          "ket_luan": "G2 PP-1 giảm 46 (cộng components ra 46, điểm sau giảm xếp 42)"
+        },
+        {
+          "ngay": "2026-08-23",
+          "mien": "MN",
+          "pp1": [
+            "73"
+          ],
+          "ket_luan": "ghi đè + bước 0 đạt vì PP-1 giảm chính bạch thủ"
+        },
+        {
+          "ngay": "2026-09-02",
+          "mien": "MN",
+          "pp1": [
+            "39"
+          ],
+          "ket_luan": "ghi đè + bước 0 đạt vì PP-1 giảm chính bạch thủ"
+        },
+        {
+          "ngay": "2026-09-06",
+          "mien": "MN",
+          "pp1": [
+            "73"
+          ],
+          "ket_luan": "ghi đè + bước 0 đạt vì PP-1 giảm chính bạch thủ"
+        }
+      ],
+      "fu543_pp1_dates_after_0919": [],
+      "fu543_all_truot_dates_after_0919_non_pp1": [
+        "2026-10-10",
+        "2026-10-17",
+        "2026-10-26",
+        "2026-11-07",
+        "2026-11-11",
+        "2026-11-14"
+      ],
+      "contradiction": false
+    }
+  },
+  "check_2_second_pick_only_overrides": {
+    "unlabeled_diffs_count": 0,
+    "override_labels_by_window": {
+      "W0": {
+        "PRE_V10917_BT_OR_FULL": 68,
+        "PRE_V10917_SECOND_PICK_ONLY": 19
+      },
+      "W1": {
+        "V10640_MN": 16
+      },
+      "W2": {
+        "V10640_MN": 3
+      }
+    },
+    "sandbox_lo2_1_only_quarantined": {
+      "b0_equals_a_live": false,
+      "quarantined": true,
+      "b0_stage_trace": {
+        "stage1_raw_sum_top2": [
+          "12",
+          "34"
+        ],
+        "stage2_post_pp1_top2": [
+          "12",
+          "34"
+        ],
+        "stage3_post_v10640_top2": [
+          "12",
+          "34"
+        ],
+        "v10640_applied": false,
+        "v10640_override_bt": null,
+        "v10640_override_basis": null,
+        "mismatch_stage": "POST_RANKING_UNEXPLAINED"
+      }
+    },
+    "static_report_checks": {
+      "build_wave_comparison_checks_full_pair_lo2": true,
+      "compute_b_branches_checks_full_lo2_pair": true,
+      "run_daily_report_checks_changed_full_pair": true,
+      "run_daily_report_checks_b2_fix_full_pair": true,
+      "note_bt_win_loss_vs_st_win_loss": "build_wave_comparison_report tách riêng bt_outcome_vs_a và st_official_outcome_vs_a + change_mechanism_vs_a (DOI_SO_2_GIU_BT) nên đổi số #2 không bị che mất."
+    }
+  },
+  "check_3_real_locks_tz_and_stations": {
+    "total_locks_checked": 494,
+    "lock_stats_by_period": {
+      "2026-07_to_11": {
+        "total": 411,
+        "parse_err": 0,
+        "after_cutoff": 22,
+        "bt_mismatch": 190,
+        "pair_mismatch": 189
+      },
+      "2026-12_01_to_17": {
+        "total": 49,
+        "parse_err": 0,
+        "after_cutoff": 0,
+        "bt_mismatch": 2,
+        "pair_mismatch": 2
+      },
+      "2026-12_18_to_29": {
+        "total": 34,
+        "parse_err": 0,
+        "after_cutoff": 0,
+        "bt_mismatch": 0,
+        "pair_mismatch": 0,
+        "bundle_created_lt_locked": 34,
+        "bundle_created_ge_locked": 0
+      }
+    },
+    "dec_18_to_29_issues": [],
+    "dec_18_to_29_zero_issues": true,
+    "dec_18_to_29_coverage_note": "0 lỗi trên 34/34 lock hiện có (thiếu 2 lock MN thứ Bảy: 2026-12-19 MN, 2026-12-26 MN).",
+    "snapshot_columns_caveat": "Snapshot RO bảng predictions thiếu analysis_text/late/run_source; PP-1 chỉ đọc verdict_reason nên không bị ảnh hưởng; ghi nhận thêm 1 marker ngoài score_breakdown (2026-10-02 MB glm-5.1) và 3 ca lệch tập số nhưng vẫn max<=2 voter/số.",
+    "naive_created_at_tz_assumption": "bundle.created_at 804/804 dòng là NAIVE_SPACE (ngầm giả định +07:00 VN), còn lock.locked_at 494/494 dòng có +07:00.",
+    "station_count_mismatches_804_bundles": 0,
+    "updated_at_null_limitation": "final_bundles.updated_at là NULL ở 804/804 dòng — giới hạn cố hữu của replay lịch sử, KHÔNG suy diễn mọi đầu vào lịch sử đều đúng thời điểm."
+  },
+  "check_4_runner_w3_coverage": {
+    "runner_wave_start_date": "2026-12-29",
+    "runner_wave_planned_days": 15,
+    "runner_covers_through": "2027-01-12"
+  }
+}

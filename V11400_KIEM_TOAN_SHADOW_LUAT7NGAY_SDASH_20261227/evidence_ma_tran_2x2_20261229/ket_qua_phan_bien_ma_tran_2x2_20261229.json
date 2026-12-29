@@ -1,0 +1,28 @@
+{
+  "schema": "ket_qua_phan_bien_ma_tran_2x2/1.0",
+  "critic_subagent_id": "835411c4-54f3-4dbf-9e97-a73c1b1e47f6",
+  "critic_mode": "READ_ONLY_CRITIC",
+  "reviewed_at_vn": "2026-12-29T22:16:02+07:00",
+  "resolved_at_vn": "2026-12-29T22:19:00+07:00",
+  "initial_verdict": "DAT_CO_DIEU_KIEN_CAN_VA_PREREG_VA_GHI_CHU",
+  "final_verdict": "ALL_11_FINDINGS_FIXED_AND_REVERIFIED",
+  "summary_counts": {
+    "HIGH": 2,
+    "MEDIUM": 5,
+    "LOW": 4,
+    "fixed": 11
+  },
+  "findings_resolution": [
+    {"id": "H1", "severity": "HIGH", "status": "FIXED", "note": "Cập nhật mô tả prereg v1.1 trung thực: vân tay 7/7 chỉ chứng minh bất biến 7 cặp lo2 + top3/trạng thái nhánh (vì __seal.json v1.2.4 chưa băm source_predictions_json/predictions thô); ghi rõ sẽ thêm SHA-256 của SPJ + canonical predictions vào bản nâng runner tiếp theo (giữ nguyên runner v1.2.4 3fc5ff5c… cho task-5389)."},
+    {"id": "H2", "severity": "HIGH", "status": "FIXED", "note": "Khóa rõ tiêu chí prereg v1.1 trước 00:00 30/12: (a) ST chính thức = st_official_ge1 kèm sàn st_official_n >= 20 trên MT+MB (dưới 20 => CHUA_DU_MAU_ST); (b) BT dương = BT_W - BT_L >= 2 trên n >= 30 ô hợp lệ (ghi rõ chỉ là tín hiệu tiếp đo); (c) tách rõ điều kiện lock BT (MN: lock_st[0]==bach_thu) vs ST 2 số (MT/MB: lock_st[:2]==lo2[:2])."},
+    {"id": "M1", "severity": "MEDIUM", "status": "FIXED", "note": "Ghi rõ trong data_limitations rằng num_ratio giữ PP-1 đã lưu của FINAL A (không tái tính voter slot sau FPC); 5 ca PP-1 ảo factor=0,85 lịch sử đã kiểm không đổi top-2."},
+    {"id": "M2", "severity": "MEDIUM", "status": "FIXED", "note": "Ghi chú cạnh ca 2026-09-30 MB rằng gpt-oss-120b trùng ở #3 (64) nhưng đảo ['91','89']->['89','91'] (dBT=-1) do chuẩn hóa lại toàn cục tot_s/rem của cap40."},
+    {"id": "M3", "severity": "MEDIUM", "status": "FIXED", "note": "Sửa W1_W2_MAIN_ST_OFFICIAL chia theo thực tế 1,40 ô/ngày (+5pp ≈ 167 ngày, kèm ghi chú giả định 2,0 ô/ngày ≈ 117 ngày), cảnh báo chỉ 7 cặp bất đồng (4-88-3), gắn nhãn post-hoc cho kịch bản observed."},
+    {"id": "M4", "severity": "MEDIUM", "status": "FIXED", "note": "Sửa câu '18–29/12 0 lỗi' thành '0 lỗi trên 34/34 lock hiện có (thiếu 2 lock MN thứ Bảy: 2026-12-19, 2026-12-26)', ghi rõ giới hạn cột snapshot RO (thiếu analysis_text/late/run_source) và 1 marker ngoài sb + 3 ca lệch tập số nhưng vẫn max<=2 voter/số."},
+    {"id": "M5", "severity": "MEDIUM", "status": "FIXED", "note": "Bổ sung đủ 4 phần PRJ-RETRACTION-001 (kèm source_anchor cụ thể và decisions_based_on_wrong_claim) cho cả 4 mục R1..R4 trong retraction_20261229."},
+    {"id": "L1", "severity": "LOW", "status": "FIXED", "note": "Xóa nhánh chết pass, đổi assert == 800 thành == total_primary_checked và truyền fallback=[] (anti-tautology) khi kiểm B1_ORIG."},
+    {"id": "L2", "severity": "LOW", "status": "FIXED", "note": "Ghi nhận first_cause ưu tiên lớp đầu tiên (không gán nhầm; 25/55 ca tiền V10917 và 1/4 V10640_MN có đồng xuất hiện PP-1)."},
+    {"id": "L3", "severity": "LOW", "status": "FIXED", "note": "Ghi chú giả định múi giờ +07:00 cho bundle.created_at dạng NAIVE_SPACE; lưu ý tách mixed BT/ST trong runner bản sau."},
+    {"id": "L4", "severity": "LOW", "status": "FIXED", "note": "Ghi nhận khác biệt tie-break runner vs main.py (0 exact tie top-2 ở W1/W2/W3)."}
+  ]
+}
