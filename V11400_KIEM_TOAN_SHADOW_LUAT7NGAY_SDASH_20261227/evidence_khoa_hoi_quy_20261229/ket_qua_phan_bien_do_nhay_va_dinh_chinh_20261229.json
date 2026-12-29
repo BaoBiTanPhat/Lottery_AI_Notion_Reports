@@ -1,0 +1,56 @@
+{
+  "schema": "phan_bien_do_nhay_va_dinh_chinh/1.0",
+  "critic_conversation_id": "06ac360b-8bac-4917-b2bd-83b65b37bb4a",
+  "critic_role": "independent_critic_v11400_s34_3",
+  "overall_verdict": "PASS_WITH_FINDINGS",
+  "high_count": 0,
+  "medium_count": 4,
+  "low_count": 2,
+  "total_findings": 6,
+  "resolved_count": 6,
+  "findings": [
+    {
+      "id": "C343-1",
+      "severity": "MEDIUM",
+      "file": "REPORT_V11400.md (§34.3 PRJ-RETRACTION-001) · 7.A · SO_TUONG_TAC_OWNER.md:1143",
+      "summary": "Sửa chỗ gốc phần (1): §32.3:1281 (064e158, 29/12 21:39 — lần đầu) và §34.2:1358 (b6d5861, kho công khai, 29/12 22:45 — bỏ ghi chú thận trọng), cùng 7.A (L218, 220, 225, 238) và SO_TUONG_TAC_OWNER.md:1143; bỏ nhắc §33 (0 hit).",
+      "status": "FIXED_IN_SEC34_3_AND_7A"
+    },
+    {
+      "id": "C343-2",
+      "severity": "MEDIUM",
+      "file": "REPORT_V11400.md (§34.3 PRJ-RETRACTION-001 part 3)",
+      "summary": "Ghi rõ các mốc runtime task-4136 (22:48:00, iteration 1/1, vietnix RO 22:48:12 active, HEALTH=200, NO_SCOPE15_LOG) là quan sát phiên trực tiếp chưa lưu tệp biên nhận riêng, trong khi day_goi_s_dash_sau_xo.py:38,124,129 tái lập được từ kho.",
+      "status": "FIXED_IN_SEC34_3"
+    },
+    {
+      "id": "C343-3",
+      "severity": "MEDIUM",
+      "file": "do_nhay_2x2_bo_mn_thu_bay_20261229.py:180-191",
+      "summary": "Script chưa kiểm tường minh `'T' in locked_at`; phản biện kiểm độc lập trên snapshot xác nhận 0 dòng thiếu 'T' và 0 cặp (date, region) trùng dòng khóa nên 261/189 chính xác. Đã ghi rõ hạn chế này trong §34.3.",
+      "status": "DOCUMENTED_LIMITATION_FOR_FUTURE_RERUN"
+    },
+    {
+      "id": "C343-4",
+      "severity": "MEDIUM",
+      "file": "ket_qua_do_nhay_2x2_bo_mn_thu_bay_20261229.json · §34.3",
+      "summary": "Bổ sung bảng đầy đủ FULL_450 / S1_428 / S2_261 (n từng miền, A BT%, A_CAP40 dBT/W-T-L/p, FPC changed, SToff 48/95 vs 49/95) và làm rõ hiệu ứng chọn mẫu quanh mốc V11221 (02/12/2026, bcdbdfd): MT loại 108/150 (72,0%), MB loại 59/150 (39,3%).",
+      "status": "FIXED_IN_SEC34_3_AND_7A"
+    },
+    {
+      "id": "C343-5",
+      "severity": "LOW",
+      "file": "do_nhay_2x2_bo_mn_thu_bay_20261229.py:109-150",
+      "summary": "Diễn đạt chính xác cổng 64/64 là cổng đối chiếu khớp bản công bố W1_W2_MAIN (không phải tái tính độc lập thuật toán gốc); ghi rõ SHA raw vs LF của JSON đã công bố (a33a3ddf… vs 28e65057…).",
+      "status": "FIXED_IN_SEC34_3"
+    },
+    {
+      "id": "C343-6",
+      "severity": "LOW",
+      "file": "task-5633 · task-5634 · 7.A:202,240",
+      "summary": "Đồng bộ thu hẹp nhãn «replay…» trong 7.A (F-TOTAL, B.1), ghi rõ QD-056 D2 / 0 push cả hai kho khi chưa có quyền, và xác nhận task-5389 & task-5526 đã hủy (chỉ còn task-5633 & task-5634).",
+      "status": "FIXED_IN_7A_AND_VERIFIED"
+    }
+  ],
+  "verified_facts_count": 10
+}
