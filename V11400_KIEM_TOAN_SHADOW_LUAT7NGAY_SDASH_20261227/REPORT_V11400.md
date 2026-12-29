@@ -1009,3 +1009,39 @@ Quét toàn bộ `predictions >= 2026-08-01` (không trễ, không `shadow_auto_
 - **`S-KEY`:** ghi nhận trung thực **`v2.2` đã dừng ở `3/15` — KHÔNG lấy `"0 lỗi trên 0 lượt gọi"` làm bằng chứng đạt mốc `D+3`/`D+7`**.
 - **`F-TOTAL` / `S-DEV`:** `B-WAVE1 v1.2` giữ nguyên `4` cron (`task-4496..4499`, `0` lịch trùng), chờ biên nhận khóa thật đầu tiên **`15:44 VN`** hôm nay; `task-4610` (`19:05`) & `task-4136` (`22:48` `S-DASH`) giữ nguyên.
 - **Giữ rõ không rơi:** **backend `hit_level='G8'` MB** (`87` dòng lịch sử / `11` dòng `30d`), **`F-493 CORE` chờ Linux lab**, **`S-HT` chưa diễn tập khôi phục**, `S-DASH` tách `2` mốc (mở link ≠ đối soát dữ liệu `D0`), `F-539b/c`, `F-545`, `FU-546/547`, `F-496`, `F-GON`, và đủ **`6` ngoại lệ** (`QD-056`, `QD-104`, `H0018/H0020/H0021`, `modelVersion`, `12` báo cáo công khai cũ, `FU-550`).
+
+---
+
+## 27. Phụ lục cập nhật `29/12 09:45 VN` — Kiểm toán phép đo động `Pilot v2.1b`, bắt 2 lỗi sắp nổ trước `16:38 MT`, bằng chứng `F-KEY D+3 ĐẠT`, `F-BT` nửa sáng & mốc chốt `Retrain 03/01` (`$0,00` API mới, `0` rò số dự đoán `29/12`)
+
+> **Tuân thủ cứng:** `0` nêu số dự đoán 2 chữ số của ngày `2026-12-29` trước giờ xổ (`16:15 MN / 17:15 MT / 18:15 MB`), `0` khóa API / IP / SSH, `0` sửa `web/`, `0` ghi live `vietnix`, `0` gọi API trả phí mới trong sáng nay (`\$0,00`).
+
+### 27.1. Bảng trạng thái kỳ thật `A/B` (`B-WAVE1`) tại `09:45 VN` ngày `29/12`
+- **Biên nhận `SEAL` kỳ thật:** **`0/45`** · **Ô đã chấm `BT/ST`:** **`0/45`** *(không báo lại «sẵn sàng» thay cho kết quả thật; không tính replay/pilot thay thế)*.
+- **Lịch khóa & chấm kỳ đầu tiên hôm nay (`29/12`):** `MN` khóa `15:44` → chấm `16:46` · `MT` khóa `16:57` → chấm `17:46` · `MB` khóa `17:57` → chấm `18:52`.
+- **Sửa mốc đọc đủ `15` ngày (`spec_b_wave1_locked_20261229.json`):** `29/12/2026` là **Ngày 1/15** ⇒ **`12/01/2027` là Ngày 15/15** (`10–11/01` chỉ là giữa đợt Ngày 13–14/15; đọc tổng kết đủ `15` ngày vào **`13–14/01/2027`**).
+- **Gia cố `chay_ung_vien_b_song_song.py v1.2.1`:** khóa tiến trình HĐH không chặn (`b_wave1_active.lock`) + nhật ký `b_wave1_run_log.jsonl` (`started_at_vn`, `ended_at_vn`, `duration_sec`, `actions`) — **`7/7` ca selftest `RM-15` ĐẠT**.
+
+### 27.2. Số cặp `Pilot C-PROMPT v2.1b` hoàn chỉnh & kiểm toán phép đo động thực tế
+- **Tiến độ:** **`2/84` cặp hoàn chỉnh** (`2026-12-29:MN` — `claude-opus-4-6`: `1/42`, `gpt-oss-120b`: `1/42`; `0/84` đã chấm vì chưa qua giờ xổ `16:15`), `0` nửa cặp, `paused_models={}`, chi lũy kế **`\$0,832677`** (mức `\$10,33` mới là dự toán từ `2` cặp đầu; giữ ngắt `\$22,50` / trần `\$25,00`).
+- **Kiểm toán lệnh khởi chạy kép `MN` (`budget_ledger.jsonl`):** `16` sự kiện = **`8` cặp `OPEN_PAIR` / `SETTLE_PAIR` khớp `1–1`**, mỗi cặp chính thức `v21b` mở & tất toán **đúng `1` lần** (`\$0,18964601` + `\$0,00342751`), `2` tệp biên nhận chính thức, `0` mở lặp, `0` nửa cặp; lệnh đầu thiếu `--pair-prefix v21b` bị chặn ngay tại `DUPLICATE_PAIR_ID` (`0` HTTP call, `\$0,00`).
+- **Kiểm toán bất biến 1-biến-1-lần trên `prompt_sent_verbatim` đã lưu:** `stored_verbatim_hashes_match = true`, **`single_clause_delta_on_stored_verbatim.ok = true`** trên cả `2/2` biên nhận (`system_prompt` `5.952 == 5.952`; `user_prompt` `9.016` vs `9.340` chỉ khác điều khoản số phụ `139` vs `463` ch).
+- **Đối chiếu động với ca sáng `FINAL 2026-12-29:MN` (`prediction_trace.jsonl`: `14.540` ch, SHA `809552d11b2e7b96...`, `3/3` model khớp byte-for-byte, `contam_hits=0`; `opus` `id=39895` & `gpt-oss` `id=39897` trên `FINAL` đều `pick_count=1`):**
+  - **Khớp động:** `ctx_pack = 584 == 584` ch; `không tính: Bến Tre`, đài chơi `Bạc Liêu, Vũng Tàu`; `PHASE_FIRST_CONTRACT_MODELS` không áp dụng cho `gpt-oss-120b` sáng nay (`0` ch).
+  - **`2` lệch động đã bắt được ở `2026-12-29:MN` (`REGIME_0` — vẫn hợp lệ A/B nội bộ, không ghi đè, không gọi lại):**
+    1. `system_prompt`: Pilot `MN` dùng hằng AST `SYSTEM_PROMPT_THUAN` (`Strength ≥ 7: CHỐT HẠ 1 SỐ`), trong khi `FINAL` sáng `29/12` gọi `build_system_prompt(rules, thuan=True)` từ `17` rule DB (**`Strength ≥ 8: CHỐT HẠ 1 SỐ`**).
+    2. `user_prompt` (`3.447` vs `3.543` ch, chênh `96` ch): snapshot đầu `MN` thiếu `_attach_owner_priority_meta` (`NGUỒN ?`) thay vì `NGUỒN 1 MB(D-1) · NGUỒN 2 MT(D-1) · NGUỒN 3 MN(D-1)`.
+  - **`2` lỗi runtime sắp nổ lúc `16:38 MT` đã phát hiện & vá kịp bằng kiểm thử RO thật:** đổi `python3` → `/root/Lottery_AI_Test/venv/bin/python3` (tránh `ModuleNotFoundError: apscheduler`) và đổi `EXCLUDED_STATIONS_BY_REGION_WEEKDAY` → `EXCLUDED_PLAY_STATIONS_BY_SLOT` (đã test RO `MN/MT/MB` đạt `rc=0`).
+  - **Nâng cấp cho `82/84` cặp còn lại từ `2026-12-29:MT` (`REGIME_1`):** trích động `build_system_prompt(analysis_rules, thuan=True)` (`SHA 2c7a613e...`, `Strength ≥ 8`), khóa HĐH không chặn (`pilot_v2_1b_active.lock`), nhật ký `started_at_vn / ended_at_vn / duration_sec / upstream_coverage_at_extract`, cổng đủ đài chính xác theo thứ trừ `Bến Tre` + kiểm giải không rỗng, tách điểm `scores_by_model` & `scores_by_regime` (**`10/10` preflight dry-run ĐẠT, `\$0,00`**).
+
+### 27.3. Kết quả từng mốc đến hạn trong ngày `29/12` (tới `09:45 VN`)
+| Mục | Kết quả thực tế tại `09:45 VN` | Còn chờ |
+|---|---|---|
+| **`F-KEY` `D+3`** | **`ĐẠT`** (`05:15:42`, `gpt-oss-120b` `id=39897`, `5.417` reasoning tokens, `openrouter_http_200=1`, `final_bundles.id=1520` `ACTIVE`, `0` lỗi `401/402/403/429`, `0` fallback, `0` Traceback, `0` alerts) | **`D+7 = 02/01/2027`** |
+| **`F-BT` `D0`** | **Nửa trước xổ ĐẠT (`1/2` — chưa chốt `D0`):** `05:15:00` `[V2.4] Deep Focus: Thứ Ba, target=MN, đài=[Bạc Liêu, Vũng Tàu]` (`3/3` AI), `25/25` dự đoán sáng, `0` Traceback | `19:05` sau xổ kiểm thô giữ `Bến Tre` & chấm loại `Bến Tre` |
+| **`S-KEY`** | **Sửa trung thực:** **KHÔNG** lấy `Pilot v2.1b` thay thế `D+3/D+7` của `SHADOW_V2 v2.2` đã dừng ở `3/15` (`CHƯA_ĐỦ_D3_D7_DO_V2_2_DỪNG_Ở_3_15`) | Quyết định đóng sổ lịch sử `v2.2` |
+| **`F-539a` `D+1`** | Chưa đến giờ xổ | `19:05` kiểm `6/6` đài & cách ly |
+| **`F-545` / `F-546`** | `access.log` sáng `29/12` (`0` IP): `4` lượt `GET /login?next=... 200`, `0` `POST /api/login 200`; `3` lượt `POST /api/login 401` (`01:44:17–19`) | Phiên đăng nhập lại `200` thật cho `FU-545`; duyệt riêng `FU-546` |
+| **`S-DASH`** | Chưa cài | Đêm `29/12 22:48–23:27` (tách Mốc 1 mở link vs Mốc 2 dữ liệu/lịch sử) |
+| **`F-ML` (`Retrain 03/01`)** | **`live_job_currently_paused_on_vps = false`** (`HOLD` chưa hoãn job trên VPS; `20261227_020000__pre_retrain` khác `2da443c2887ca9aa` vì chụp trước `27/12`, không phải lỗi model; `pause_patch_apply_check_ok=true`, `auto_restore_allowed=false`) | Đã lập phiếu `6` mục Phương án B (lưu ý bẫy `8` ngày `04/01 06:30`) + đặt lịch **`31/12 19:20 VN`** trước hạn `20:00` |
+| **Mục mở khác** | `25/25` mã cố định, `0/25` đóng; giữ mở backend `G8` MB, `F-493 CORE` Linux lab, diễn tập khôi phục `S-HT` (`<= 12/01`), `F-496`, `F-539b/c`, `F-GON`, `6` nhóm ngoại lệ `F-QT` | Theo dõi đủ `D+7` |
