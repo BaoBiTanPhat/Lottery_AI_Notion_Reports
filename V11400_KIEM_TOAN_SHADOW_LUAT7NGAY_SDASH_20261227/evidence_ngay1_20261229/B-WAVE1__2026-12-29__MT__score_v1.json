@@ -1,0 +1,106 @@
+{
+  "schema": "candidate_b_wave1_score/1.2",
+  "spec_version": "B-WAVE1-LOCKED-v1.1",
+  "runner_version": "1.2.2",
+  "mode": "live",
+  "scored_at_vn": "2026-12-29T17:46:47+07:00",
+  "date": "2026-12-29",
+  "region": "MT",
+  "seal_receipt_sha256": "65f887352e02625feead653d9243d1fa8413b06771fc8f27aa82a0a65309cf51",
+  "final_runtime_anchor": {
+    "observed_at_vps": "2026-12-29T16:57:10+0700",
+    "lottery_active": "active",
+    "lottery_pid": "1016842",
+    "ntp_sync": "yes",
+    "serving_28_manifest_sha16": "2da443c2887ca9aa",
+    "serving_files_count": 28,
+    "main_py_lf_sha16": "8a9a9040d0f1bce4",
+    "gpt_analyzer_lf_sha16": "2563a60cad355d7a",
+    "station_identity_lf_sha16": "245822c600701287",
+    "git_head": "68f0ea6"
+  },
+  "b0_equals_a_live": true,
+  "comparison_quarantined_until_b0_explained": false,
+  "a_fix_triggered": false,
+  "winning_tails_count": 28,
+  "scores": {
+    "A_LIVE": {
+      "lo2": [
+        "24",
+        "18"
+      ],
+      "bt_hit": 0,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B0_A_TRACE": {
+      "lo2": [
+        "24",
+        "18"
+      ],
+      "bt_hit": 0,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "A_FIX": {
+      "lo2": [
+        "24",
+        "18"
+      ],
+      "bt_hit": 0,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B1_D6_CAP40": {
+      "lo2": [
+        "18",
+        "24"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B2_EQ_ELIG": {
+      "lo2": [
+        "24",
+        "18"
+      ],
+      "bt_hit": 0,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B2_FIX": {
+      "lo2": [
+        "24",
+        "18"
+      ],
+      "bt_hit": 0,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B3_CNT_S1": {
+      "lo2": [
+        "24",
+        "82"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    }
+  },
+  "diff_reasons": {
+    "B0": "KHOP_100_A_LIVE",
+    "A_FIX": "TRUNG_A_LIVE",
+    "B1": "BT: 24->18 [gpt-oss-120b(top1:0.0196), gemini-2.5-flash(top1:0.1053), claude-opus-4-6(top1:0.0191)]; ST: 18->24 [random-forest(top1:0.0654), xgboost(top2:0.0589), meta-learning(top1:0.0664)]",
+    "B2": "TRUNG_A_LIVE",
+    "B2_FIX": "TRUNG_A_LIVE",
+    "B3": "ST: 18->82 [lstm(top1:0.0681)]"
+  },
+  "hit_trace": {
+    "82": [],
+    "18": [
+      "Quảng Nam:Giải nhất(41618)"
+    ],
+    "24": []
+  }
+}

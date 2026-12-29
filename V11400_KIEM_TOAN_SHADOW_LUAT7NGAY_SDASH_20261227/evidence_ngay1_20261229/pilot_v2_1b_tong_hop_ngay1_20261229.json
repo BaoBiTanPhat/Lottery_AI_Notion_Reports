@@ -1,0 +1,840 @@
+{
+  "schema": "pilot_v2_1b_day1_evidence_sanitized/1.0",
+  "generated_at_vn": "2026-12-29T19:09:28+07:00",
+  "security_note": "Đã lược toàn văn prompt/raw response & tuyệt đối 0 khóa API; chỉ giữ mã băm, marker, token, trạng thái & chi phí.",
+  "score_summary_2026_12_29": {
+    "schema": "pilot_v2_1b_score_summary/1.2",
+    "scored_at_vn": "2026-12-29T18:57:53+07:00",
+    "target_date": "2026-12-29",
+    "wave_window": "2026-12-29..2027-01-11",
+    "day_pairs_seen": [
+      {
+        "pair_id": "v21b:2026-12-29:MB:claude-opus-4-6",
+        "model": "claude-opus-4-6",
+        "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "pair_cost_usd_incl_fee": 0.22233207,
+        "winning_tails_count": 24
+      },
+      {
+        "pair_id": "v21b:2026-12-29:MN:claude-opus-4-6",
+        "model": "claude-opus-4-6",
+        "payload_regime": "REGIME_0_MN_DAY1_STATIC_SP7_NO_PRIORITY_META",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "pair_cost_usd_incl_fee": 0.18964601,
+        "winning_tails_count": 26
+      },
+      {
+        "pair_id": "v21b:2026-12-29:MN:gpt-oss-120b",
+        "model": "gpt-oss-120b",
+        "payload_regime": "REGIME_0_MN_DAY1_STATIC_SP7_NO_PRIORITY_META",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "pair_cost_usd_incl_fee": 0.00342751,
+        "winning_tails_count": 26
+      },
+      {
+        "pair_id": "v21b:2026-12-29:MT:claude-opus-4-6",
+        "model": "claude-opus-4-6",
+        "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "pair_cost_usd_incl_fee": 0.2052762,
+        "winning_tails_count": 28
+      },
+      {
+        "pair_id": "v21b:2026-12-29:MT:gpt-oss-120b",
+        "model": "gpt-oss-120b",
+        "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+        "pair_status": "INCOMPLETE_PAIR_LATE_OR_ERROR",
+        "pair_reason": "ERROR/OK",
+        "model_auto_paused": true,
+        "pair_cost_usd_incl_fee": 0.00446774,
+        "winning_tails_count": 28
+      }
+    ],
+    "cells_waiting_full_stations_or_prizes": {},
+    "missing_no_backfill_pairs": [],
+    "primary_regime1_final_aligned": {
+      "note": "CHỈ tính các cặp REGIME_1 khớp động Strength≥8 & nhãn nguồn đánh số; KHÔNG hạ ngưỡng đủ mẫu đã duyệt (72 tổng / 36 mỗi model).",
+      "sample_gate_unchanged": {
+        "models": [
+          "claude-opus-4-6",
+          "gpt-oss-120b"
+        ],
+        "complete_total": 2,
+        "planned_total": 84,
+        "min_total_required": 72,
+        "total_ok": false,
+        "complete_by_model": {
+          "claude-opus-4-6": 2,
+          "gpt-oss-120b": 0
+        },
+        "min_per_model_required": 36,
+        "models_ok": false,
+        "gate_pass": false,
+        "sample_status": "KHONG_DU_MAU"
+      },
+      "regime1_verbatim_verified_pairs": 2,
+      "score_goc": {
+        "valid_pairs": 2,
+        "has_secondary_count": 0,
+        "empty_secondary_count": 2,
+        "bt_hits": 1,
+        "bt_rate": 0.5,
+        "st_0_1_2": {
+          "0/2": 1,
+          "1/2": 1,
+          "2/2": 0
+        },
+        "st_ge1_rate": 0.5,
+        "secondary_hit_on_all_valid_pairs": 0.0,
+        "secondary_hit_when_present": 0.0,
+        "secondary_rescue_on_all_valid_pairs": 0.0,
+        "secondary_rescue_when_present": 0.0
+      },
+      "score_c1": {
+        "valid_pairs": 2,
+        "has_secondary_count": 2,
+        "empty_secondary_count": 0,
+        "bt_hits": 0,
+        "bt_rate": 0.0,
+        "st_0_1_2": {
+          "0/2": 2,
+          "1/2": 0,
+          "2/2": 0
+        },
+        "st_ge1_rate": 0.0,
+        "secondary_hit_on_all_valid_pairs": 0.0,
+        "secondary_hit_when_present": 0.0,
+        "secondary_rescue_on_all_valid_pairs": 0.0,
+        "secondary_rescue_when_present": 0.0
+      }
+    },
+    "regime0_internal_ab_only_not_final_aligned": {
+      "note": "2 cặp đầu 2026-12-29:MN (Strength≥7, thiếu nhãn ưu tiên nguồn). Chỉ dùng so nội bộ 2 prompt; KHÔNG gộp vào kết luận chính bám FINAL live.",
+      "complete_by_model": {
+        "claude-opus-4-6": 1,
+        "gpt-oss-120b": 1
+      },
+      "score_goc": {
+        "valid_pairs": 2,
+        "has_secondary_count": 1,
+        "empty_secondary_count": 1,
+        "bt_hits": 0,
+        "bt_rate": 0.0,
+        "st_0_1_2": {
+          "0/2": 1,
+          "1/2": 1,
+          "2/2": 0
+        },
+        "st_ge1_rate": 0.5,
+        "secondary_hit_on_all_valid_pairs": 0.5,
+        "secondary_hit_when_present": 1.0,
+        "secondary_rescue_on_all_valid_pairs": 0.5,
+        "secondary_rescue_when_present": 1.0
+      },
+      "score_c1": {
+        "valid_pairs": 2,
+        "has_secondary_count": 2,
+        "empty_secondary_count": 0,
+        "bt_hits": 0,
+        "bt_rate": 0.0,
+        "st_0_1_2": {
+          "0/2": 1,
+          "1/2": 1,
+          "2/2": 0
+        },
+        "st_ge1_rate": 0.5,
+        "secondary_hit_on_all_valid_pairs": 0.5,
+        "secondary_hit_when_present": 0.5,
+        "secondary_rescue_on_all_valid_pairs": 0.5,
+        "secondary_rescue_when_present": 0.5
+      }
+    },
+    "all_wave_operational_overview": {
+      "sample_gate": {
+        "models": [
+          "claude-opus-4-6",
+          "gpt-oss-120b"
+        ],
+        "complete_total": 4,
+        "planned_total": 84,
+        "min_total_required": 72,
+        "total_ok": false,
+        "complete_by_model": {
+          "claude-opus-4-6": 3,
+          "gpt-oss-120b": 1
+        },
+        "min_per_model_required": 36,
+        "models_ok": false,
+        "gate_pass": false,
+        "sample_status": "KHONG_DU_MAU"
+      },
+      "score_goc_all": {
+        "valid_pairs": 4,
+        "has_secondary_count": 1,
+        "empty_secondary_count": 3,
+        "bt_hits": 1,
+        "bt_rate": 0.25,
+        "st_0_1_2": {
+          "0/2": 2,
+          "1/2": 2,
+          "2/2": 0
+        },
+        "st_ge1_rate": 0.5,
+        "secondary_hit_on_all_valid_pairs": 0.25,
+        "secondary_hit_when_present": 1.0,
+        "secondary_rescue_on_all_valid_pairs": 0.25,
+        "secondary_rescue_when_present": 1.0
+      },
+      "score_c1_all": {
+        "valid_pairs": 4,
+        "has_secondary_count": 4,
+        "empty_secondary_count": 0,
+        "bt_hits": 0,
+        "bt_rate": 0.0,
+        "st_0_1_2": {
+          "0/2": 3,
+          "1/2": 1,
+          "2/2": 0
+        },
+        "st_ge1_rate": 0.25,
+        "secondary_hit_on_all_valid_pairs": 0.25,
+        "secondary_hit_when_present": 0.25,
+        "secondary_rescue_on_all_valid_pairs": 0.25,
+        "secondary_rescue_when_present": 0.25
+      }
+    },
+    "scores_by_model": {
+      "claude-opus-4-6": {
+        "P_FINAL_GOC": {
+          "valid_pairs": 3,
+          "has_secondary_count": 0,
+          "empty_secondary_count": 3,
+          "bt_hits": 1,
+          "bt_rate": 0.3333,
+          "st_0_1_2": {
+            "0/2": 2,
+            "1/2": 1,
+            "2/2": 0
+          },
+          "st_ge1_rate": 0.3333,
+          "secondary_hit_on_all_valid_pairs": 0.0,
+          "secondary_hit_when_present": 0.0,
+          "secondary_rescue_on_all_valid_pairs": 0.0,
+          "secondary_rescue_when_present": 0.0
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "valid_pairs": 3,
+          "has_secondary_count": 3,
+          "empty_secondary_count": 0,
+          "bt_hits": 0,
+          "bt_rate": 0.0,
+          "st_0_1_2": {
+            "0/2": 3,
+            "1/2": 0,
+            "2/2": 0
+          },
+          "st_ge1_rate": 0.0,
+          "secondary_hit_on_all_valid_pairs": 0.0,
+          "secondary_hit_when_present": 0.0,
+          "secondary_rescue_on_all_valid_pairs": 0.0,
+          "secondary_rescue_when_present": 0.0
+        }
+      },
+      "gpt-oss-120b": {
+        "P_FINAL_GOC": {
+          "valid_pairs": 1,
+          "has_secondary_count": 1,
+          "empty_secondary_count": 0,
+          "bt_hits": 0,
+          "bt_rate": 0.0,
+          "st_0_1_2": {
+            "0/2": 0,
+            "1/2": 1,
+            "2/2": 0
+          },
+          "st_ge1_rate": 1.0,
+          "secondary_hit_on_all_valid_pairs": 1.0,
+          "secondary_hit_when_present": 1.0,
+          "secondary_rescue_on_all_valid_pairs": 1.0,
+          "secondary_rescue_when_present": 1.0
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "valid_pairs": 1,
+          "has_secondary_count": 1,
+          "empty_secondary_count": 0,
+          "bt_hits": 0,
+          "bt_rate": 0.0,
+          "st_0_1_2": {
+            "0/2": 0,
+            "1/2": 1,
+            "2/2": 0
+          },
+          "st_ge1_rate": 1.0,
+          "secondary_hit_on_all_valid_pairs": 1.0,
+          "secondary_hit_when_present": 1.0,
+          "secondary_rescue_on_all_valid_pairs": 1.0,
+          "secondary_rescue_when_present": 1.0
+        }
+      }
+    },
+    "scores_by_regime": {
+      "REGIME_0_MN_DAY1_STATIC_SP7_NO_PRIORITY_META": {
+        "pair_count": 2,
+        "P_FINAL_GOC": {
+          "valid_pairs": 2,
+          "has_secondary_count": 1,
+          "empty_secondary_count": 1,
+          "bt_hits": 0,
+          "bt_rate": 0.0,
+          "st_0_1_2": {
+            "0/2": 1,
+            "1/2": 1,
+            "2/2": 0
+          },
+          "st_ge1_rate": 0.5,
+          "secondary_hit_on_all_valid_pairs": 0.5,
+          "secondary_hit_when_present": 1.0,
+          "secondary_rescue_on_all_valid_pairs": 0.5,
+          "secondary_rescue_when_present": 1.0
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "valid_pairs": 2,
+          "has_secondary_count": 2,
+          "empty_secondary_count": 0,
+          "bt_hits": 0,
+          "bt_rate": 0.0,
+          "st_0_1_2": {
+            "0/2": 1,
+            "1/2": 1,
+            "2/2": 0
+          },
+          "st_ge1_rate": 0.5,
+          "secondary_hit_on_all_valid_pairs": 0.5,
+          "secondary_hit_when_present": 0.5,
+          "secondary_rescue_on_all_valid_pairs": 0.5,
+          "secondary_rescue_when_present": 0.5
+        }
+      },
+      "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META": {
+        "pair_count": 2,
+        "P_FINAL_GOC": {
+          "valid_pairs": 2,
+          "has_secondary_count": 0,
+          "empty_secondary_count": 2,
+          "bt_hits": 1,
+          "bt_rate": 0.5,
+          "st_0_1_2": {
+            "0/2": 1,
+            "1/2": 1,
+            "2/2": 0
+          },
+          "st_ge1_rate": 0.5,
+          "secondary_hit_on_all_valid_pairs": 0.0,
+          "secondary_hit_when_present": 0.0,
+          "secondary_rescue_on_all_valid_pairs": 0.0,
+          "secondary_rescue_when_present": 0.0
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "valid_pairs": 2,
+          "has_secondary_count": 2,
+          "empty_secondary_count": 0,
+          "bt_hits": 0,
+          "bt_rate": 0.0,
+          "st_0_1_2": {
+            "0/2": 2,
+            "1/2": 0,
+            "2/2": 0
+          },
+          "st_ge1_rate": 0.0,
+          "secondary_hit_on_all_valid_pairs": 0.0,
+          "secondary_hit_when_present": 0.0,
+          "secondary_rescue_on_all_valid_pairs": 0.0,
+          "secondary_rescue_when_present": 0.0
+        }
+      }
+    },
+    "per_branch_truncation_and_lateness": {
+      "claude-opus-4-6": {
+        "P_FINAL_GOC": {
+          "calls_total": 3,
+          "ok_count": 3,
+          "truncated_length_count": 0,
+          "parse_error_count": 0,
+          "http_error_count": 0,
+          "late_count": 0,
+          "truncation_rate": 0.0,
+          "late_rate": 0.0
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "calls_total": 3,
+          "ok_count": 3,
+          "truncated_length_count": 0,
+          "parse_error_count": 0,
+          "http_error_count": 0,
+          "late_count": 0,
+          "truncation_rate": 0.0,
+          "late_rate": 0.0
+        },
+        "c1_minus_goc_truncation_rate_diff": 0.0,
+        "asymmetric_truncation_warning": false
+      },
+      "gpt-oss-120b": {
+        "P_FINAL_GOC": {
+          "calls_total": 2,
+          "ok_count": 1,
+          "truncated_length_count": 1,
+          "parse_error_count": 0,
+          "http_error_count": 0,
+          "late_count": 0,
+          "truncation_rate": 0.5,
+          "late_rate": 0.0
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "calls_total": 2,
+          "ok_count": 2,
+          "truncated_length_count": 0,
+          "parse_error_count": 0,
+          "http_error_count": 0,
+          "late_count": 0,
+          "truncation_rate": 0.0,
+          "late_rate": 0.0
+        },
+        "c1_minus_goc_truncation_rate_diff": -0.5,
+        "asymmetric_truncation_warning": true
+      }
+    },
+    "budget": {
+      "spent_actual_usd": 1.264753,
+      "stop_threshold_usd": 22.5,
+      "hard_cap_usd": 25.0,
+      "paused_models": {
+        "gpt-oss-120b": "TRUNCATED_LENGTH_P_FINAL_GOC_AWAIT_DECISION"
+      },
+      "opened_half_pairs": 0,
+      "cost_unknown_halted": false
+    }
+  },
+  "budget_state_snapshot": {
+    "schema": "pilot_c_prompt_budget_state/1.0",
+    "updated_at_vn": "2026-12-29T17:40:14.899168+07:00",
+    "hard_cap_usd": 25.0,
+    "stop_threshold_usd": 22.5,
+    "auto_topup_enabled_observed": false,
+    "auto_topup_raises_cap": false,
+    "spent_actual_usd": 1.26475306,
+    "in_flight_reserved_usd": 0,
+    "active_reservations": {},
+    "cost_unknown_halted": false,
+    "paused_models": {
+      "gpt-oss-120b": "TRUNCATED_LENGTH_P_FINAL_GOC_AWAIT_DECISION"
+    },
+    "opened_pairs": [
+      "2026-12-29:MN:claude-opus-4-6",
+      "2026-12-29:MN:gemini-2.5-flash",
+      "2026-12-29:MN:gpt-oss-120b",
+      "calib_v2:2026-12-29:MN:claude-opus-4-6",
+      "calib_v2:2026-12-29:MN:gpt-oss-120b",
+      "calib_v3:2026-12-29:MN:claude-opus-4-6",
+      "v21b:2026-12-29:MN:claude-opus-4-6",
+      "v21b:2026-12-29:MN:gpt-oss-120b",
+      "v21b:2026-12-29:MT:claude-opus-4-6",
+      "v21b:2026-12-29:MT:gpt-oss-120b",
+      "v21b:2026-12-29:MB:claude-opus-4-6"
+    ],
+    "blocked_pairs": [],
+    "opened_half_pairs": 0
+  },
+  "budget_ledger_event_count": 23,
+  "budget_ledger_open_count": 11,
+  "budget_ledger_settle_count": 11,
+  "receipts_official_day1": [
+    {
+      "receipt_file": "v21b__2026-12-29__MN__claude-opus-4-6__receipt.json",
+      "receipt_sha256_16": "20215ff1bab49f14",
+      "seal_receipt_sha256_16": "8155a143e3af2c7e",
+      "input_snapshot_sha256_16": "7614587bbde7cc25",
+      "pair_id": "v21b:2026-12-29:MN:claude-opus-4-6",
+      "region": "MN",
+      "model": "claude-opus-4-6",
+      "payload_regime": "REGIME_0_MN_DAY1_STATIC_SP7_NO_PRIORITY_META",
+      "pair_status": "COMPLETE",
+      "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+      "model_auto_paused": false,
+      "cutoff_vn": "2026-12-29T15:45:00+07:00",
+      "regime1_verbatim_markers": null,
+      "diff_guard_ok": true,
+      "pair_cost_usd_incl_fee": 0.18964601,
+      "branches": {
+        "P_FINAL_GOC": {
+          "status": "OK",
+          "requested_model": "anthropic/claude-opus-4-6",
+          "returned_model_id": "anthropic/claude-opus-4.6",
+          "provider": "Claude Platform on AWS",
+          "http_code": 200,
+          "max_tokens_sent": 4096,
+          "finish_reason": "stop",
+          "prompt_tokens": 8769,
+          "completion_tokens": 1918,
+          "reasoning_tokens": 0,
+          "cost_usd_incl_fee": 0.09587529,
+          "attempts_used": 1,
+          "started_at_vn": "2026-12-29T01:44:14.270044+07:00",
+          "finished_at_vn": "2026-12-29T01:44:55.103177+07:00",
+          "sealed_before_cutoff": true,
+          "parse_ok": true,
+          "main": "80",
+          "secondary": null,
+          "has_secondary": false,
+          "prompt_system_sha256_16": "1c04bc48182c9e49",
+          "prompt_user_sha256_16": "79b520ff0f993299"
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "status": "OK",
+          "requested_model": "anthropic/claude-opus-4-6",
+          "returned_model_id": "anthropic/claude-opus-4.6",
+          "provider": "Claude Platform on AWS",
+          "http_code": 200,
+          "max_tokens_sent": 4096,
+          "finish_reason": "stop",
+          "prompt_tokens": 8931,
+          "completion_tokens": 1805,
+          "reasoning_tokens": 0,
+          "cost_usd_incl_fee": 0.09377072,
+          "attempts_used": 1,
+          "started_at_vn": "2026-12-29T01:44:55.103177+07:00",
+          "finished_at_vn": "2026-12-29T01:45:32.328534+07:00",
+          "sealed_before_cutoff": true,
+          "parse_ok": true,
+          "main": "80",
+          "secondary": "29",
+          "has_secondary": true,
+          "prompt_system_sha256_16": "1c04bc48182c9e49",
+          "prompt_user_sha256_16": "773214e0bb142b90"
+        }
+      }
+    },
+    {
+      "receipt_file": "v21b__2026-12-29__MN__gpt-oss-120b__receipt.json",
+      "receipt_sha256_16": "19da92eb35e9b940",
+      "seal_receipt_sha256_16": "e7283b7d66bc424a",
+      "input_snapshot_sha256_16": "7614587bbde7cc25",
+      "pair_id": "v21b:2026-12-29:MN:gpt-oss-120b",
+      "region": "MN",
+      "model": "gpt-oss-120b",
+      "payload_regime": "REGIME_0_MN_DAY1_STATIC_SP7_NO_PRIORITY_META",
+      "pair_status": "COMPLETE",
+      "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+      "model_auto_paused": false,
+      "cutoff_vn": "2026-12-29T15:45:00+07:00",
+      "regime1_verbatim_markers": null,
+      "diff_guard_ok": true,
+      "pair_cost_usd_incl_fee": 0.00342751,
+      "branches": {
+        "P_FINAL_GOC": {
+          "status": "OK",
+          "requested_model": "openai/gpt-oss-120b",
+          "returned_model_id": "openai/gpt-oss-120b",
+          "provider": "PrimeIntellect",
+          "http_code": 200,
+          "max_tokens_sent": 8192,
+          "finish_reason": "stop",
+          "prompt_tokens": 6164,
+          "completion_tokens": 4444,
+          "reasoning_tokens": 4236,
+          "cost_usd_incl_fee": 0.00171983,
+          "attempts_used": 1,
+          "started_at_vn": "2026-12-29T01:45:32.420616+07:00",
+          "finished_at_vn": "2026-12-29T01:45:50.884917+07:00",
+          "sealed_before_cutoff": true,
+          "parse_ok": true,
+          "main": "70",
+          "secondary": "89",
+          "has_secondary": true,
+          "prompt_system_sha256_16": "1c04bc48182c9e49",
+          "prompt_user_sha256_16": "79b520ff0f993299"
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "status": "OK",
+          "requested_model": "openai/gpt-oss-120b",
+          "returned_model_id": "openai/gpt-oss-120b",
+          "provider": "Crusoe",
+          "http_code": 200,
+          "max_tokens_sent": 8192,
+          "finish_reason": "stop",
+          "prompt_tokens": 6255,
+          "completion_tokens": 5289,
+          "reasoning_tokens": 5085,
+          "cost_usd_incl_fee": 0.00170768,
+          "attempts_used": 1,
+          "started_at_vn": "2026-12-29T01:45:50.884917+07:00",
+          "finished_at_vn": "2026-12-29T01:46:34.925019+07:00",
+          "sealed_before_cutoff": true,
+          "parse_ok": true,
+          "main": "70",
+          "secondary": "97",
+          "has_secondary": true,
+          "prompt_system_sha256_16": "1c04bc48182c9e49",
+          "prompt_user_sha256_16": "773214e0bb142b90"
+        }
+      }
+    },
+    {
+      "receipt_file": "v21b__2026-12-29__MT__claude-opus-4-6__receipt.json",
+      "receipt_sha256_16": "370dc9baf52e6dce",
+      "seal_receipt_sha256_16": "08fb7b6e132fc623",
+      "input_snapshot_sha256_16": "0bd194f5bc30905d",
+      "pair_id": "v21b:2026-12-29:MT:claude-opus-4-6",
+      "region": "MT",
+      "model": "claude-opus-4-6",
+      "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+      "pair_status": "COMPLETE",
+      "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+      "model_auto_paused": false,
+      "cutoff_vn": "2026-12-29T16:58:00+07:00",
+      "regime1_verbatim_markers": {
+        "ok": true,
+        "region": "MT",
+        "expected_markers_count": 4,
+        "branches": {
+          "P_FINAL_GOC": {
+            "ok": true,
+            "system_has_strength_8_only": true,
+            "user_has_no_question_mark_source": true,
+            "missing_numbered_source_markers": []
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "ok": true,
+            "system_has_strength_8_only": true,
+            "user_has_no_question_mark_source": true,
+            "missing_numbered_source_markers": []
+          }
+        }
+      },
+      "diff_guard_ok": true,
+      "pair_cost_usd_incl_fee": 0.2052762,
+      "branches": {
+        "P_FINAL_GOC": {
+          "status": "OK",
+          "requested_model": "anthropic/claude-opus-4-6",
+          "returned_model_id": "anthropic/claude-opus-4.6",
+          "provider": "Claude Platform on AWS",
+          "http_code": 200,
+          "max_tokens_sent": 4096,
+          "finish_reason": "stop",
+          "prompt_tokens": 9183,
+          "completion_tokens": 1693,
+          "reasoning_tokens": 0,
+          "cost_usd_incl_fee": 0.09216227,
+          "attempts_used": 1,
+          "started_at_vn": "2026-12-29T16:47:07.224814+07:00",
+          "finished_at_vn": "2026-12-29T16:47:39.352161+07:00",
+          "sealed_before_cutoff": true,
+          "parse_ok": true,
+          "main": "18",
+          "secondary": null,
+          "has_secondary": false,
+          "prompt_system_sha256_16": "1698919c5b7768be",
+          "prompt_user_sha256_16": "e21434257f94c515"
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "status": "OK",
+          "requested_model": "anthropic/claude-opus-4-6",
+          "returned_model_id": "anthropic/claude-opus-4.6",
+          "provider": "Claude Platform on AWS",
+          "http_code": 200,
+          "max_tokens_sent": 4096,
+          "finish_reason": "stop",
+          "prompt_tokens": 9345,
+          "completion_tokens": 2463,
+          "reasoning_tokens": 0,
+          "cost_usd_incl_fee": 0.11311393,
+          "attempts_used": 1,
+          "started_at_vn": "2026-12-29T16:47:39.352161+07:00",
+          "finished_at_vn": "2026-12-29T16:48:27.054693+07:00",
+          "sealed_before_cutoff": true,
+          "parse_ok": true,
+          "main": "58",
+          "secondary": "92",
+          "has_secondary": true,
+          "prompt_system_sha256_16": "1698919c5b7768be",
+          "prompt_user_sha256_16": "cf200be41bb32649"
+        }
+      }
+    },
+    {
+      "receipt_file": "v21b__2026-12-29__MT__gpt-oss-120b__receipt.json",
+      "receipt_sha256_16": "212375459dfaad8c",
+      "seal_receipt_sha256_16": "1f8a77738874ed2b",
+      "input_snapshot_sha256_16": "0bd194f5bc30905d",
+      "pair_id": "v21b:2026-12-29:MT:gpt-oss-120b",
+      "region": "MT",
+      "model": "gpt-oss-120b",
+      "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+      "pair_status": "INCOMPLETE_PAIR_LATE_OR_ERROR",
+      "pair_reason": "ERROR/OK",
+      "model_auto_paused": true,
+      "cutoff_vn": "2026-12-29T16:58:00+07:00",
+      "regime1_verbatim_markers": {
+        "ok": true,
+        "region": "MT",
+        "expected_markers_count": 4,
+        "branches": {
+          "P_FINAL_GOC": {
+            "ok": true,
+            "system_has_strength_8_only": true,
+            "user_has_no_question_mark_source": true,
+            "missing_numbered_source_markers": []
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "ok": true,
+            "system_has_strength_8_only": true,
+            "user_has_no_question_mark_source": true,
+            "missing_numbered_source_markers": []
+          }
+        }
+      },
+      "diff_guard_ok": true,
+      "pair_cost_usd_incl_fee": 0.00446774,
+      "branches": {
+        "P_FINAL_GOC": {
+          "status": "ERROR",
+          "requested_model": "openai/gpt-oss-120b",
+          "returned_model_id": "openai/gpt-oss-120b",
+          "provider": "Crusoe",
+          "http_code": 200,
+          "max_tokens_sent": 8192,
+          "finish_reason": "length",
+          "prompt_tokens": 6531,
+          "completion_tokens": 8192,
+          "reasoning_tokens": 8189,
+          "cost_usd_incl_fee": 0.0024801,
+          "attempts_used": 1,
+          "started_at_vn": "2026-12-29T16:48:27.139341+07:00",
+          "finished_at_vn": "2026-12-29T16:48:56.765978+07:00",
+          "sealed_before_cutoff": true,
+          "parse_ok": false,
+          "main": null,
+          "secondary": null,
+          "has_secondary": false,
+          "prompt_system_sha256_16": "1698919c5b7768be",
+          "prompt_user_sha256_16": "e21434257f94c515"
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "status": "OK",
+          "requested_model": "openai/gpt-oss-120b",
+          "returned_model_id": "openai/gpt-oss-120b",
+          "provider": "Google",
+          "http_code": 200,
+          "max_tokens_sent": 8192,
+          "finish_reason": "stop",
+          "prompt_tokens": 6605,
+          "completion_tokens": 3635,
+          "reasoning_tokens": 2950,
+          "cost_usd_incl_fee": 0.00198764,
+          "attempts_used": 1,
+          "started_at_vn": "2026-12-29T16:48:56.765978+07:00",
+          "finished_at_vn": "2026-12-29T16:49:07.266813+07:00",
+          "sealed_before_cutoff": true,
+          "parse_ok": true,
+          "main": "18",
+          "secondary": null,
+          "has_secondary": false,
+          "prompt_system_sha256_16": "1698919c5b7768be",
+          "prompt_user_sha256_16": "cf200be41bb32649"
+        }
+      }
+    },
+    {
+      "receipt_file": "v21b__2026-12-29__MB__claude-opus-4-6__receipt.json",
+      "receipt_sha256_16": "3c673eb6a55c3f39",
+      "seal_receipt_sha256_16": "884be867d18301d4",
+      "input_snapshot_sha256_16": "f4f9eb2399faefc6",
+      "pair_id": "v21b:2026-12-29:MB:claude-opus-4-6",
+      "region": "MB",
+      "model": "claude-opus-4-6",
+      "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+      "pair_status": "COMPLETE",
+      "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+      "model_auto_paused": false,
+      "cutoff_vn": "2026-12-29T17:58:00+07:00",
+      "regime1_verbatim_markers": {
+        "ok": true,
+        "region": "MB",
+        "expected_markers_count": 5,
+        "branches": {
+          "P_FINAL_GOC": {
+            "ok": true,
+            "system_has_strength_8_only": true,
+            "user_has_no_question_mark_source": true,
+            "missing_numbered_source_markers": []
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "ok": true,
+            "system_has_strength_8_only": true,
+            "user_has_no_question_mark_source": true,
+            "missing_numbered_source_markers": []
+          }
+        }
+      },
+      "diff_guard_ok": true,
+      "pair_cost_usd_incl_fee": 0.22233207,
+      "branches": {
+        "P_FINAL_GOC": {
+          "status": "OK",
+          "requested_model": "anthropic/claude-opus-4-6",
+          "returned_model_id": "anthropic/claude-opus-4.6",
+          "provider": "Claude Platform on AWS",
+          "http_code": 200,
+          "max_tokens_sent": 4096,
+          "finish_reason": "stop",
+          "prompt_tokens": 9331,
+          "completion_tokens": 1982,
+          "reasoning_tokens": 0,
+          "cost_usd_incl_fee": 0.10048131,
+          "attempts_used": 1,
+          "started_at_vn": "2026-12-29T17:38:43.715608+07:00",
+          "finished_at_vn": "2026-12-29T17:39:24.621229+07:00",
+          "sealed_before_cutoff": true,
+          "parse_ok": true,
+          "main": "58",
+          "secondary": null,
+          "has_secondary": false,
+          "prompt_system_sha256_16": "1698919c5b7768be",
+          "prompt_user_sha256_16": "75b9abbf7b46f9bd"
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "status": "OK",
+          "requested_model": "anthropic/claude-opus-4-6",
+          "returned_model_id": "anthropic/claude-opus-4.6",
+          "provider": "Claude Platform on AWS",
+          "http_code": 200,
+          "max_tokens_sent": 4096,
+          "finish_reason": "stop",
+          "prompt_tokens": 9493,
+          "completion_tokens": 2768,
+          "reasoning_tokens": 0,
+          "cost_usd_incl_fee": 0.12185076,
+          "attempts_used": 1,
+          "started_at_vn": "2026-12-29T17:39:24.621229+07:00",
+          "finished_at_vn": "2026-12-29T17:40:14.874894+07:00",
+          "sealed_before_cutoff": true,
+          "parse_ok": true,
+          "main": "58",
+          "secondary": "94",
+          "has_secondary": true,
+          "prompt_system_sha256_16": "1698919c5b7768be",
+          "prompt_user_sha256_16": "7c53e4da0fa69fcd"
+        }
+      }
+    }
+  ]
+}

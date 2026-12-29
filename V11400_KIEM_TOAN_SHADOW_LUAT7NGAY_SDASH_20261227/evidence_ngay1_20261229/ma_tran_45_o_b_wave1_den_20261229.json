@@ -1,0 +1,884 @@
+{
+  "schema": "b_wave1_matrix_45_cells/1.0",
+  "generated_at_vn": "2026-12-29T19:09:28+07:00",
+  "wave_window": "2026-12-29..2027-01-12",
+  "planned_cells": 45,
+  "scored_ok_cells": 3,
+  "invalid_cells": 0,
+  "missing_cells": 0,
+  "future_not_yet_due_cells": 42,
+  "independent_rescore_all_exact_match": true,
+  "final_day_interpretation": "CHUA_DU_BANG_CHUNG (Ngày 1/15 — chỉ mô tả vận hành & đối chiếu kỳ đầu, KHÔNG kết luận chất lượng).",
+  "day1_branch_totals_descriptive_only": {
+    "A_LIVE": {
+      "bt_hits": 0,
+      "bt_n": 3,
+      "st_ge1_lock_covered_hits": 1,
+      "st_ge1_lock_covered_n": 2,
+      "st_ge1_all3_exploratory_hits": 1,
+      "st_ge1_all3_exploratory_n": 3,
+      "note": "MN ST không có khóa 2 số (lock_covers_st=false) nên tách khỏi mẫu xác nhận MT+MB."
+    },
+    "B0_A_TRACE": {
+      "bt_hits": 0,
+      "bt_n": 3,
+      "st_ge1_lock_covered_hits": 1,
+      "st_ge1_lock_covered_n": 2,
+      "st_ge1_all3_exploratory_hits": 1,
+      "st_ge1_all3_exploratory_n": 3,
+      "note": "MN ST không có khóa 2 số (lock_covers_st=false) nên tách khỏi mẫu xác nhận MT+MB."
+    },
+    "A_FIX": {
+      "bt_hits": 0,
+      "bt_n": 3,
+      "st_ge1_lock_covered_hits": 1,
+      "st_ge1_lock_covered_n": 2,
+      "st_ge1_all3_exploratory_hits": 1,
+      "st_ge1_all3_exploratory_n": 3,
+      "note": "MN ST không có khóa 2 số (lock_covers_st=false) nên tách khỏi mẫu xác nhận MT+MB."
+    },
+    "B1_D6_CAP40": {
+      "bt_hits": 1,
+      "bt_n": 3,
+      "st_ge1_lock_covered_hits": 1,
+      "st_ge1_lock_covered_n": 2,
+      "st_ge1_all3_exploratory_hits": 1,
+      "st_ge1_all3_exploratory_n": 3,
+      "note": "MN ST không có khóa 2 số (lock_covers_st=false) nên tách khỏi mẫu xác nhận MT+MB."
+    },
+    "B2_EQ_ELIG": {
+      "bt_hits": 0,
+      "bt_n": 3,
+      "st_ge1_lock_covered_hits": 1,
+      "st_ge1_lock_covered_n": 2,
+      "st_ge1_all3_exploratory_hits": 1,
+      "st_ge1_all3_exploratory_n": 3,
+      "note": "MN ST không có khóa 2 số (lock_covers_st=false) nên tách khỏi mẫu xác nhận MT+MB."
+    },
+    "B2_FIX": {
+      "bt_hits": 0,
+      "bt_n": 3,
+      "st_ge1_lock_covered_hits": 1,
+      "st_ge1_lock_covered_n": 2,
+      "st_ge1_all3_exploratory_hits": 1,
+      "st_ge1_all3_exploratory_n": 3,
+      "note": "MN ST không có khóa 2 số (lock_covers_st=false) nên tách khỏi mẫu xác nhận MT+MB."
+    },
+    "B3_CNT_S1": {
+      "bt_hits": 0,
+      "bt_n": 3,
+      "st_ge1_lock_covered_hits": 0,
+      "st_ge1_lock_covered_n": 2,
+      "st_ge1_all3_exploratory_hits": 0,
+      "st_ge1_all3_exploratory_n": 3,
+      "note": "MN ST không có khóa 2 số (lock_covers_st=false) nên tách khỏi mẫu xác nhận MT+MB."
+    }
+  },
+  "day1_copied_files_manifest": [
+    {
+      "file": "B-WAVE1__2026-12-29__MN__seal.json",
+      "bytes": 4359,
+      "sha256": "5e5d1bf7f733b2731d90d72eed6f17ac93c12ac440e3253b0604834f8fd80d70"
+    },
+    {
+      "file": "B-WAVE1__2026-12-29__MN__score_v1.json",
+      "bytes": 2393,
+      "sha256": "e51fee39efe9a63eeec3391908d72fd93263b8c9708d03eacf20c67c248abafa"
+    },
+    {
+      "file": "B-WAVE1__2026-12-29__MT__seal.json",
+      "bytes": 4260,
+      "sha256": "4547f289c46f3ac11f580d07814acd1c5a51a0e83e47775772f8806bfd12e786"
+    },
+    {
+      "file": "B-WAVE1__2026-12-29__MT__score_v1.json",
+      "bytes": 2324,
+      "sha256": "dbc7be3681b53f52576bbbf7e362334230b4fddc1fb550667853026bff0e2389"
+    },
+    {
+      "file": "B-WAVE1__2026-12-29__MB__seal.json",
+      "bytes": 4534,
+      "sha256": "60212241995effab7c02ccd35d08e530d66ac4de85f1cbe1ad6ca6e7618f9f19"
+    },
+    {
+      "file": "B-WAVE1__2026-12-29__MB__score_v1.json",
+      "bytes": 2548,
+      "sha256": "5256553190c06e0cf3ea649d9d8d1ad677bcd1ab769a0321a0a575ea84112a89"
+    }
+  ],
+  "rows": [
+    {
+      "day_number": 1,
+      "date": "2026-12-29",
+      "region": "MN",
+      "cell_status": "SCORED_OK",
+      "a_bundle_id": 1520,
+      "a_locked_at": "2026-12-29T15:43:01+07:00",
+      "a_lock_method": "MN_BT1_OFFICIAL_V1",
+      "lock_covers_bt": true,
+      "lock_covers_st": false,
+      "b_sealed_at_vn": "2026-12-29T15:44:14+07:00",
+      "cutoff_vn": "2026-12-29T15:45:00+07:00",
+      "draw_vn": "2026-12-29T16:15:00+07:00",
+      "sealed_before_cutoff": true,
+      "sealed_before_draw": true,
+      "results_table_empty": true,
+      "seal_receipt_sha256": "bcd293e8ea325ae6d9eae0c3a3748755fc2b6bd292dac613da7cd7777faf2b14",
+      "serving_28_manifest_sha16": "2da443c2887ca9aa",
+      "main_py_lf_sha16": "8a9a9040d0f1bce4",
+      "gpt_analyzer_lf_sha16": "2563a60cad355d7a",
+      "station_identity_lf_sha16": "245822c600701287",
+      "lottery_pid": "1016842",
+      "b0_equals_a_live": true,
+      "a_fix_triggered": false,
+      "b2_fix_changed_vs_b2": false,
+      "family_raw_share_pct": {
+        "AI_TOKEN": 19.4,
+        "ML_TREE_META": 61.8,
+        "ML_SEQ_COMBO": 18.8
+      },
+      "winning_tails_count": 26,
+      "independent_rescore_exact_match": true,
+      "branches": {
+        "A_LIVE": {
+          "lo2": [
+            "81",
+            "10"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "81": [],
+            "10": []
+          },
+          "excluded_bentre_hits": {
+            "81": [
+              "Bến Tre:Giải năm:3981"
+            ],
+            "10": []
+          }
+        },
+        "B0_A_TRACE": {
+          "lo2": [
+            "81",
+            "10"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "81": [],
+            "10": []
+          },
+          "excluded_bentre_hits": {
+            "81": [
+              "Bến Tre:Giải năm:3981"
+            ],
+            "10": []
+          }
+        },
+        "A_FIX": {
+          "lo2": [
+            "81",
+            "10"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "81": [],
+            "10": []
+          },
+          "excluded_bentre_hits": {
+            "81": [
+              "Bến Tre:Giải năm:3981"
+            ],
+            "10": []
+          }
+        },
+        "B1_D6_CAP40": {
+          "lo2": [
+            "45",
+            "13"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "45": [],
+            "13": []
+          },
+          "excluded_bentre_hits": {
+            "45": [],
+            "13": [
+              "Bến Tre:Giải tư:91313"
+            ]
+          }
+        },
+        "B2_EQ_ELIG": {
+          "lo2": [
+            "81",
+            "10"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "81": [],
+            "10": []
+          },
+          "excluded_bentre_hits": {
+            "81": [
+              "Bến Tre:Giải năm:3981"
+            ],
+            "10": []
+          }
+        },
+        "B2_FIX": {
+          "lo2": [
+            "81",
+            "10"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "81": [],
+            "10": []
+          },
+          "excluded_bentre_hits": {
+            "81": [
+              "Bến Tre:Giải năm:3981"
+            ],
+            "10": []
+          }
+        },
+        "B3_CNT_S1": {
+          "lo2": [
+            "10",
+            "81"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "10": [],
+            "81": []
+          },
+          "excluded_bentre_hits": {
+            "10": [],
+            "81": [
+              "Bến Tre:Giải năm:3981"
+            ]
+          }
+        }
+      },
+      "evidence_files": [
+        "B-WAVE1__2026-12-29__MN__seal.json",
+        "B-WAVE1__2026-12-29__MN__score_v1.json"
+      ]
+    },
+    {
+      "day_number": 1,
+      "date": "2026-12-29",
+      "region": "MT",
+      "cell_status": "SCORED_OK",
+      "a_bundle_id": 1522,
+      "a_locked_at": "2026-12-29T16:56:01+07:00",
+      "a_lock_method": "MT_ST_OFFICIAL_V1",
+      "lock_covers_bt": true,
+      "lock_covers_st": true,
+      "b_sealed_at_vn": "2026-12-29T16:57:10+07:00",
+      "cutoff_vn": "2026-12-29T16:58:00+07:00",
+      "draw_vn": "2026-12-29T17:15:00+07:00",
+      "sealed_before_cutoff": true,
+      "sealed_before_draw": true,
+      "results_table_empty": true,
+      "seal_receipt_sha256": "65f887352e02625feead653d9243d1fa8413b06771fc8f27aa82a0a65309cf51",
+      "serving_28_manifest_sha16": "2da443c2887ca9aa",
+      "main_py_lf_sha16": "8a9a9040d0f1bce4",
+      "gpt_analyzer_lf_sha16": "2563a60cad355d7a",
+      "station_identity_lf_sha16": "245822c600701287",
+      "lottery_pid": "1016842",
+      "b0_equals_a_live": true,
+      "a_fix_triggered": false,
+      "b2_fix_changed_vs_b2": false,
+      "family_raw_share_pct": {
+        "AI_TOKEN": 29.5,
+        "ML_TREE_META": 54.9,
+        "ML_SEQ_COMBO": 15.6
+      },
+      "winning_tails_count": 28,
+      "independent_rescore_exact_match": true,
+      "branches": {
+        "A_LIVE": {
+          "lo2": [
+            "24",
+            "18"
+          ],
+          "bt_hit": 0,
+          "st_hits": 1,
+          "st_ge1": 1,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "24": [],
+            "18": [
+              "Quảng Nam:Giải nhất:41618"
+            ]
+          },
+          "excluded_bentre_hits": {}
+        },
+        "B0_A_TRACE": {
+          "lo2": [
+            "24",
+            "18"
+          ],
+          "bt_hit": 0,
+          "st_hits": 1,
+          "st_ge1": 1,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "24": [],
+            "18": [
+              "Quảng Nam:Giải nhất:41618"
+            ]
+          },
+          "excluded_bentre_hits": {}
+        },
+        "A_FIX": {
+          "lo2": [
+            "24",
+            "18"
+          ],
+          "bt_hit": 0,
+          "st_hits": 1,
+          "st_ge1": 1,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "24": [],
+            "18": [
+              "Quảng Nam:Giải nhất:41618"
+            ]
+          },
+          "excluded_bentre_hits": {}
+        },
+        "B1_D6_CAP40": {
+          "lo2": [
+            "18",
+            "24"
+          ],
+          "bt_hit": 1,
+          "st_hits": 1,
+          "st_ge1": 1,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "18": [
+              "Quảng Nam:Giải nhất:41618"
+            ],
+            "24": []
+          },
+          "excluded_bentre_hits": {}
+        },
+        "B2_EQ_ELIG": {
+          "lo2": [
+            "24",
+            "18"
+          ],
+          "bt_hit": 0,
+          "st_hits": 1,
+          "st_ge1": 1,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "24": [],
+            "18": [
+              "Quảng Nam:Giải nhất:41618"
+            ]
+          },
+          "excluded_bentre_hits": {}
+        },
+        "B2_FIX": {
+          "lo2": [
+            "24",
+            "18"
+          ],
+          "bt_hit": 0,
+          "st_hits": 1,
+          "st_ge1": 1,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "24": [],
+            "18": [
+              "Quảng Nam:Giải nhất:41618"
+            ]
+          },
+          "excluded_bentre_hits": {}
+        },
+        "B3_CNT_S1": {
+          "lo2": [
+            "24",
+            "82"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "24": [],
+            "82": []
+          },
+          "excluded_bentre_hits": {}
+        }
+      },
+      "evidence_files": [
+        "B-WAVE1__2026-12-29__MT__seal.json",
+        "B-WAVE1__2026-12-29__MT__score_v1.json"
+      ]
+    },
+    {
+      "day_number": 1,
+      "date": "2026-12-29",
+      "region": "MB",
+      "cell_status": "SCORED_OK",
+      "a_bundle_id": 1524,
+      "a_locked_at": "2026-12-29T17:56:02+07:00",
+      "a_lock_method": "MB_ST_OFFICIAL_V1",
+      "lock_covers_bt": true,
+      "lock_covers_st": true,
+      "b_sealed_at_vn": "2026-12-29T17:57:10+07:00",
+      "cutoff_vn": "2026-12-29T17:58:00+07:00",
+      "draw_vn": "2026-12-29T18:15:00+07:00",
+      "sealed_before_cutoff": true,
+      "sealed_before_draw": true,
+      "results_table_empty": true,
+      "seal_receipt_sha256": "46019bdd33735cc268c5adddd046fe5fb3945f6d3422653c586c17983bfa141f",
+      "serving_28_manifest_sha16": "2da443c2887ca9aa",
+      "main_py_lf_sha16": "8a9a9040d0f1bce4",
+      "gpt_analyzer_lf_sha16": "2563a60cad355d7a",
+      "station_identity_lf_sha16": "245822c600701287",
+      "lottery_pid": "1016842",
+      "b0_equals_a_live": true,
+      "a_fix_triggered": false,
+      "b2_fix_changed_vs_b2": false,
+      "family_raw_share_pct": {
+        "AI_TOKEN": 19.2,
+        "ML_TREE_META": 65.9,
+        "ML_SEQ_COMBO": 14.9
+      },
+      "winning_tails_count": 24,
+      "independent_rescore_exact_match": true,
+      "branches": {
+        "A_LIVE": {
+          "lo2": [
+            "83",
+            "10"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "83": [],
+            "10": []
+          },
+          "excluded_bentre_hits": {}
+        },
+        "B0_A_TRACE": {
+          "lo2": [
+            "83",
+            "10"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "83": [],
+            "10": []
+          },
+          "excluded_bentre_hits": {}
+        },
+        "A_FIX": {
+          "lo2": [
+            "83",
+            "10"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "83": [],
+            "10": []
+          },
+          "excluded_bentre_hits": {}
+        },
+        "B1_D6_CAP40": {
+          "lo2": [
+            "52",
+            "83"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "52": [],
+            "83": []
+          },
+          "excluded_bentre_hits": {}
+        },
+        "B2_EQ_ELIG": {
+          "lo2": [
+            "83",
+            "33"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "83": [],
+            "33": []
+          },
+          "excluded_bentre_hits": {}
+        },
+        "B2_FIX": {
+          "lo2": [
+            "83",
+            "33"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "83": [],
+            "33": []
+          },
+          "excluded_bentre_hits": {}
+        },
+        "B3_CNT_S1": {
+          "lo2": [
+            "33",
+            "83"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "st_ge1": 0,
+          "matches_score_v1": true,
+          "valid_station_hits": {
+            "33": [],
+            "83": []
+          },
+          "excluded_bentre_hits": {}
+        }
+      },
+      "evidence_files": [
+        "B-WAVE1__2026-12-29__MB__seal.json",
+        "B-WAVE1__2026-12-29__MB__score_v1.json"
+      ]
+    },
+    {
+      "day_number": 2,
+      "date": "2026-12-30",
+      "region": "MN",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 2,
+      "date": "2026-12-30",
+      "region": "MT",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 2,
+      "date": "2026-12-30",
+      "region": "MB",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 3,
+      "date": "2026-12-31",
+      "region": "MN",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 3,
+      "date": "2026-12-31",
+      "region": "MT",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 3,
+      "date": "2026-12-31",
+      "region": "MB",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 4,
+      "date": "2027-01-01",
+      "region": "MN",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 4,
+      "date": "2027-01-01",
+      "region": "MT",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 4,
+      "date": "2027-01-01",
+      "region": "MB",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 5,
+      "date": "2027-01-02",
+      "region": "MN",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 5,
+      "date": "2027-01-02",
+      "region": "MT",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 5,
+      "date": "2027-01-02",
+      "region": "MB",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 6,
+      "date": "2027-01-03",
+      "region": "MN",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 6,
+      "date": "2027-01-03",
+      "region": "MT",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 6,
+      "date": "2027-01-03",
+      "region": "MB",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 7,
+      "date": "2027-01-04",
+      "region": "MN",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 7,
+      "date": "2027-01-04",
+      "region": "MT",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 7,
+      "date": "2027-01-04",
+      "region": "MB",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 8,
+      "date": "2027-01-05",
+      "region": "MN",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 8,
+      "date": "2027-01-05",
+      "region": "MT",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 8,
+      "date": "2027-01-05",
+      "region": "MB",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 9,
+      "date": "2027-01-06",
+      "region": "MN",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 9,
+      "date": "2027-01-06",
+      "region": "MT",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 9,
+      "date": "2027-01-06",
+      "region": "MB",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 10,
+      "date": "2027-01-07",
+      "region": "MN",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 10,
+      "date": "2027-01-07",
+      "region": "MT",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 10,
+      "date": "2027-01-07",
+      "region": "MB",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 11,
+      "date": "2027-01-08",
+      "region": "MN",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 11,
+      "date": "2027-01-08",
+      "region": "MT",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 11,
+      "date": "2027-01-08",
+      "region": "MB",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 12,
+      "date": "2027-01-09",
+      "region": "MN",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 12,
+      "date": "2027-01-09",
+      "region": "MT",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 12,
+      "date": "2027-01-09",
+      "region": "MB",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 13,
+      "date": "2027-01-10",
+      "region": "MN",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 13,
+      "date": "2027-01-10",
+      "region": "MT",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 13,
+      "date": "2027-01-10",
+      "region": "MB",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 14,
+      "date": "2027-01-11",
+      "region": "MN",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 14,
+      "date": "2027-01-11",
+      "region": "MT",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 14,
+      "date": "2027-01-11",
+      "region": "MB",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 15,
+      "date": "2027-01-12",
+      "region": "MN",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 15,
+      "date": "2027-01-12",
+      "region": "MT",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    },
+    {
+      "day_number": 15,
+      "date": "2027-01-12",
+      "region": "MB",
+      "cell_status": "CHUA_DEN_NGAY",
+      "note": "Chưa đến ngày chạy theo lịch 15 ngày 2026-12-29..2027-01-12 (không phải ô thiếu)."
+    }
+  ]
+}

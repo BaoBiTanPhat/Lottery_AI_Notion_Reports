@@ -1,0 +1,105 @@
+{
+  "schema": "candidate_b_wave1_score/1.2",
+  "spec_version": "B-WAVE1-LOCKED-v1.1",
+  "runner_version": "1.2.2",
+  "mode": "live",
+  "scored_at_vn": "2026-12-29T18:52:20+07:00",
+  "date": "2026-12-29",
+  "region": "MB",
+  "seal_receipt_sha256": "46019bdd33735cc268c5adddd046fe5fb3945f6d3422653c586c17983bfa141f",
+  "final_runtime_anchor": {
+    "observed_at_vps": "2026-12-29T17:57:10+0700",
+    "lottery_active": "active",
+    "lottery_pid": "1016842",
+    "ntp_sync": "yes",
+    "serving_28_manifest_sha16": "2da443c2887ca9aa",
+    "serving_files_count": 28,
+    "main_py_lf_sha16": "8a9a9040d0f1bce4",
+    "gpt_analyzer_lf_sha16": "2563a60cad355d7a",
+    "station_identity_lf_sha16": "245822c600701287",
+    "git_head": "68f0ea6"
+  },
+  "b0_equals_a_live": true,
+  "comparison_quarantined_until_b0_explained": false,
+  "a_fix_triggered": false,
+  "winning_tails_count": 24,
+  "scores": {
+    "A_LIVE": {
+      "lo2": [
+        "83",
+        "10"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    },
+    "B0_A_TRACE": {
+      "lo2": [
+        "83",
+        "10"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    },
+    "A_FIX": {
+      "lo2": [
+        "83",
+        "10"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    },
+    "B1_D6_CAP40": {
+      "lo2": [
+        "52",
+        "83"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    },
+    "B2_EQ_ELIG": {
+      "lo2": [
+        "83",
+        "33"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    },
+    "B2_FIX": {
+      "lo2": [
+        "83",
+        "33"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    },
+    "B3_CNT_S1": {
+      "lo2": [
+        "33",
+        "83"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    }
+  },
+  "diff_reasons": {
+    "B0": "KHOP_100_A_LIVE",
+    "A_FIX": "TRUNG_A_LIVE",
+    "B1": "BT: 83->52 [gemini-2.5-flash(top2:0.0406), lstm(top1:0.0684)]; ST: 10->83 [combo-super(top2:0.0114), xgboost(top1:0.0891), meta-learning(top1:0.0558)]",
+    "B2": "ST: 10->33 [combo-super(top1:0.0139), xgboost(top2:0.0775), meta-learning(top2:0.0458)]",
+    "B2_FIX": "ST: 10->33 [combo-super(top1:0.0139), xgboost(top2:0.0775), meta-learning(top2:0.0458)]",
+    "B3": "BT: 83->33 [combo-super(top1:0.0139), xgboost(top2:0.0775), meta-learning(top2:0.0458)]; ST: 10->83 [combo-super(top2:0.0114), xgboost(top1:0.0891), meta-learning(top1:0.0558)]"
+  },
+  "hit_trace": {
+    "83": [],
+    "33": [],
+    "10": [],
+    "52": []
+  }
+}

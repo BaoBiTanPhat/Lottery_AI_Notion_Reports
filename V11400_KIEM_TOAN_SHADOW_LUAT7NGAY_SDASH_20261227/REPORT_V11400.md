@@ -1068,3 +1068,74 @@ Quét toàn bộ `predictions >= 2026-08-01` (không trễ, không `shadow_auto_
 4. **`F-539a` — khôi phục đủ `4` mốc (không rút gọn mất `D+3`):**
    - **`D0 = 28/12 ĐẠT` · `D+1 = 29/12 CHỜ (19:05)` · `D+3 = 31/12 CHỜ` · `D+7 = 04/01/2027 CHỜ`**.
    - Các mốc còn mở giữ nguyên: `F-BT` (đợi đủ 2 nửa sau `19:05` mới chốt `D0`), `F-KEY` (`D+3 ĐẠT`, chờ `D+7 = 02/01`), `S-KEY` (`KHÔNG_ĐỦ_D3_D7_DO_V2_2_DỪNG_SỚM_3_15`), `F-496` (7 trang thật), `S-DASH` (`22:48` tách mở 2 link vs đối soát dữ liệu), phiếu backend `G8` MB, `F-493 CORE`, diễn tập khôi phục `S-HT` (`<= 12/01`), `6` nhóm ngoại lệ `F-QT`.
+
+
+---
+
+## 29. Phụ lục cuối ngày `29/12/2026 19:10 VN` — Gói đối chiếu Ngày `1/15` (`B-WAVE1` `3/45` `SCORED_OK`) · `Pilot C-PROMPT v2.1b` Ngày `1/14` (`REGIME_1` `2/82`, `gpt-oss-120b` tự tạm dừng do `Crusoe length`) · `F-BT D0` (`2/2` nửa ĐẠT) · `F-539a D+1` ĐẠT · `F-KEY D+3` ĐẠT
+
+> **Đính chính ngữ cảnh lịch (quan trọng):** Ngày `29/12/2026` là **Ngày `1/15`** của đợt `B-WAVE1` (`2026-12-29 → 2027-01-12`, **`3/45` ô đã chấm, `42/45` ô chưa đến ngày — KHÔNG phải kết thúc chu kỳ hay thiếu ô**), và **Ngày `1/14`** của `Pilot C-PROMPT v2.1b` (`2026-12-29 → 2027-01-11`). Trước đó kho công khai chỉ có `§28 (aabadef)` chụp lúc `10:12 VN` (trước giờ khóa/xổ chiều). **Không có gọi API mới (`\$0,00`), không sửa `web/`, không ghi DB `vietnix`, không push kho mã riêng.**
+> **Thư mục bằng chứng gốc kèm cùng commit:** [`evidence_ngay1_20261229/`](evidence_ngay1_20261229/) — gồm `ma_tran_45_o_b_wave1_den_20261229.json`, `6` tệp biên nhận write-once `B-WAVE1__2026-12-29__{MN,MT,MB}__{seal,score_v1}.json`, `pilot_v2_1b_tong_hop_ngay1_20261229.json` (đã lược toàn văn prompt/raw response & `0` khóa API), và `kiem_toan_1905_fbt_d0_f539a_d1_20261229.json`.
+
+### 29.1. Phần 1 — `Shadow B-WAVE1 vs FINAL A` (Ma trận `45` ô, `3/45` Ngày 1 `SCORED_OK`, tái chấm độc lập khớp `100%`)
+
+- **Tổng hợp ma trận `45` ô (`2026-12-29..2027-01-12 × MN/MT/MB`):** **`3/45` `SCORED_OK`** · **`0` invalid** · **`0` missing** · **`0` overlap** · **`42/45` `CHUA_DEN_NGAY`**.
+- **Neo runtime thực tế `3/3` miền giống hệt nhau:** `lottery_pid=1016842` · `serving_28_manifest_sha16=2da443c2887ca9aa` (`28/28`) · `main_py_lf_sha16=8a9a9040d0f1bce4` · `gpt_analyzer_lf_sha16=2563a60cad355d7a` · `station_identity_lf_sha16=245822c600701287` · `b0_equals_a_live=true` (`3/3`) · `a_fix_triggered=false` (`3/3`) · `b2_fix_changed_vs_b2=false` (`3/3`).
+- **Tái chấm độc lập từ bảng thô `lottery_results` (`mode=ro`, loại `Bến Tre` cho MN Thứ Ba):** **`independent_rescore_all_exact_match = true`** (`3/3` miền, `7/7` nhánh).
+
+| Miền (`29/12`) | `bundle` · khóa `A` · phủ lock | Giờ khóa `B` (< cutoff) | `B0==A` · `A-Fix` · đuôi hợp lệ | `A_LIVE` / `B0` / `A_FIX` | `B1_D6_CAP40` | `B2_EQ_ELIG` / `B2_FIX` | `B3_CNT_S1` |
+|---|---|---|---|---|---|---|---|
+| **MN** *(loại Bến Tre)* | `1520` · `15:43:01` · **`BT=✓, ST=✗`** *(ST thăm dò)* | `15:44:14` (`< 15:45`) | `✓` · `False` · `26` | `81–10` (`BT 0, ST 0/2`) | `45–13` (`BT 0, ST 0/2`) | `81–10` (`BT 0, ST 0/2`) | `10–81` (`BT 0, ST 0/2`) |
+| **MT** | `1522` · `16:56:01` · `BT=✓, ST=✓` | `16:57:10` (`< 16:58`) | `✓` · `False` · `28` | `24–18` (`BT 0, ST 1/2`) | **`18–24` (`BT 1 ★, ST 1/2`)** | `24–18` (`BT 0, ST 1/2`) | `24–82` (`BT 0, ST 0/2`) |
+| **MB** | `1524` · `17:56:02` · `BT=✓, ST=✓` | `17:57:10` (`< 17:58`) | `✓` · `False` · `24` | `83–10` (`BT 0, ST 0/2`) | `52–83` (`BT 0, ST 0/2`) | `83–33` (`BT 0, ST 0/2`) | `33–83` (`BT 0, ST 0/2`) |
+
+- **Cộng dồn mô tả Ngày `1/15` *(chưa đủ mẫu kết luận)*:** **`A_LIVE` / `B0` / `A_FIX` / `B2` / `B2_FIX`**: `BT 0/3 · ST≥1 1/2` (mẫu có khóa `MT+MB`) · **`B1_D6_CAP40`**: `BT 1/3 · ST≥1 1/2` (`WIN_OVER_A` `BT` tại `MT`, nhờ đảo `18` `Quảng Nam Giải nhất: 41618` lên `#1`) · **`B3_CNT_S1`**: `BT 0/3 · ST≥1 0/2` (`LOSE_TO_A` `ST` tại `MT`).
+- **Tỷ trọng họ điểm thô `ML_TREE_META`:** `MN 61,8%` · `MT 54,9%` · `MB 65,9%` (đều kích hoạt trần mềm `b1_cap_triggered=true` ở `B1`).
+- **Chứng nhận `MN 29/12` áp đúng cùng phạm vi `F-BT` cho CẢ `FINAL` lẫn mọi nhánh `Shadow` (`Bạc Liêu + Vũng Tàu`, loại `Bến Tre`):**
+  - **Các số CHỈ trúng tại `Bến Tre` (đã bị loại đồng nhất trên cả `FINAL` và `Shadow`):** `81` (`Giải năm: 3981`, số `#1` của `FINAL A_LIVE`/`B0`/`A_FIX`/`B2`/`B2_FIX` và `#2` của `B3`), `13` (`Giải tư: 91313`, số `#2` của `B1`), `24` (`Giải nhì: 84824`). **Không số nào trong số này về ở `Bạc Liêu` hoặc `Vũng Tàu`.**
+  - **Số nhánh Shadow cứu được `MN 29/12`:** **`0/7`** (`mn_any_shadow_branch_rescued=false` — cả `7/7` nhánh đều `LOSE 0/2`).
+  - **Chi tiết đài trúng hợp lệ `MT`/`MB`:** `MT`: `18` (`Quảng Nam: Giải nhất 41618`), `24`/`82` trượt cả 2 đài; `MB` (`Quảng Ninh`): `81` về `Giải bảy: 81`, còn `83, 10, 52, 33` đều trượt.
+
+### 29.2. Phần 2 — `Pilot C-PROMPT v2.1b` Ngày `1/14` (tách chặt `REGIME_1` vs `REGIME_0`, giữ nguyên cổng `72/36`)
+
+- **Sổ ngân sách (`budget_state.json` & `23` sự kiện `budget_ledger.jsonl`, `11` OPEN / `11` SETTLE):** đã chi lũy kế **`\$1,264753` / ngưỡng ngắt `\$22,50` (trần cứng `\$25,00`)**, **`0` nửa cặp**, `cost_unknown_halted=false`, `cells_waiting={}`.
+
+| Cặp chính thức (`receipt_sha256_16`) | `REGIME` | Trạng thái | `P_FINAL_GOC` (`provider` · `tok/max` · `finish` · `pick`) | `P_C1` (`provider` · `tok/max` · `finish` · `pick`) | `G11` · `diff_guard` | Chi phí (USD) |
+|---|---|---|---|---|---|---:|
+| `MN:claude-opus-4-6` (`20215ff1bab49f14`) | `REGIME_0` | `COMPLETE` | AWS · `1918(0r)/4096` · `stop` · `(80, None)` | AWS · `1805(0r)/4096` · `stop` · `(80, 29)` | `N/A` · `✓` | `\$0,189646` |
+| `MN:gpt-oss-120b` (`19da92eb35e9b940`) | `REGIME_0` | `COMPLETE` | PrimeIntellect · `4444(4236r)/8192` · `stop` · `(70, 89)` | Crusoe · `5289(5085r)/8192` · `stop` · `(70, 97)` | `N/A` · `✓` | `\$0,003428` |
+| `MT:claude-opus-4-6` (`370dc9baf52e6dce`) | **`REGIME_1`** | `COMPLETE` | AWS · `1693(0r)/4096` · `stop` · `(18, None)` | AWS · `2463(0r)/4096` · `stop` · `(58, 92)` | **`✓ (4/4)` · `✓`** | `\$0,205276` |
+| `MT:gpt-oss-120b` (`212375459dfaad8c`) | **`REGIME_1`** | **`INCOMPLETE` → tự tạm dừng** | **`Crusoe` · `8192(8189r)/8192` · `length` · `INVALID_JSON`** | **`Google` · `3635(2950r)/8192` · `stop` · `(18, None)`** | **`✓ (4/4)` · `✓`** | `\$0,004468` |
+| `MB:claude-opus-4-6` (`3c673eb6a55c3f39`) | **`REGIME_1`** | `COMPLETE` | AWS · `1982(0r)/4096` · `stop` · `(58, None)` | AWS · `2768(0r)/4096` · `stop` · `(58, 94)` | **`✓ (5/5)` · `✓`** | `\$0,222332` |
+
+*(Ghi chú chi tiết MB: `MT` gọi `16:47:07 → 16:49:07` `< 16:58`; `MB` gọi `17:38:43 → 17:40:14` `< 17:58`; `MB gpt-oss-120b` được bỏ qua sạch vì đang `paused_models`.)*
+
+- **Điểm tách riêng theo `REGIME` *(không gộp `REGIME_0` vào kết luận chính; giữ nguyên cổng `>= 72` tổng & `>= 36`/model)*:**
+  - **`primary_regime1_final_aligned` (`n=2/82`, chỉ `claude-opus-4-6` ⇒ `KHONG_DU_MAU`):** `P_FINAL_GOC` (`has_sec=0/2`): **`BT 1/2 (50%) · ST≥1 1/2 (50%)`** (`18` trúng `MT Quảng Nam G1:41618`) · `P_C1` (`has_sec=2/2`): **`BT 0/2 · ST≥1 0/2`**, `sec_rescue=0/2`.
+  - **`regime0_internal_ab_only_not_final_aligned` (`MN n=2` Opus + GPT-OSS, KHÔNG gộp):** `P_FINAL_GOC` (`has_sec=1/2`): `BT 0/2 · ST≥1 1/2` (`sec_rescue=50% / 100%`) · `P_C1` (`has_sec=2/2`): `BT 0/2 · ST≥1 1/2` (`sec_rescue=50% / 50%`).
+- **Tỷ lệ cắt/trễ từng nhánh:** `claude-opus-4-6`: `0/3` cắt & `0/3` trễ ở cả `2` nhánh (`asymmetric_truncation_warning=false`). `gpt-oss-120b`: `P_FINAL_GOC` **`1/2` cắt (`50%`)**, `P_C1` `0/2` cắt (`asymmetric_truncation_warning=true`) — lưu ý trên `MT`, nhánh bị cắt định tuyến vào **`Crusoe`** (`8189/8192` reasoning tokens), còn nhánh `stop` định tuyến vào **`Google`** (`2950/8192`). **Đang chờ Owner quyết định giữ tạm dừng `gpt-oss-120b` để `claude-opus-4-6` chạy sạch trọn `14` ngày** (không tự nâng `max_tokens` giữa đợt).
+
+### 29.3. Phần 3 — Kiểm toán `FINAL A` & vận hành mốc `19:05 VN` ngày `29/12`
+
+| Mã | Kết quả kiểm thật `29/12 19:05+ VN` (`vietnix` `mode=ro`, `PID 1016842`) | Lộ trình `7` ngày (`0` đóng non) |
+|---|---|---|
+| **`F-BT`** | **`D0 = 29/12 ĐẠT` (`2/2` nửa):** sáng `05:15` `[V2.4] Deep Focus: Thứ Ba, target=MN, đài=[Bạc Liêu, Vũng Tàu]`; sau xổ `lottery_results` thô **vẫn giữ `Bến Tre` (`id=16278`)**, `[VERIFY-BUNDLE] MN: bach_thu=LOSE, lo2=LOSE`, `81` (`G5:3981`) & `13` (`G4:91313`) chỉ trúng ở `Bến Tre` bị loại đúng luật; `MT`/`MB` hoạt động bình thường (`MT bundle=1522 verified 17:31:03`, `MB bundle=1524 verified 18:31:33`). | `D0=29/12 ĐẠT` · `D+1=30/12` · `D+3=01/01` · `D+7=05/01` |
+| **`F-539a`** | **`D+1 = 29/12 ĐẠT`:** ghi đủ `6/6` đài (`id=16278..16283`), `quarantine_total=0`, `quarantine_today=[]`, `quarantine_logs_1500=0`, `traceback_all_today=0`, `traceback_1500=0`, `alerts_today=0`. *(Lưu ý trung thực: chưa có ca dữ liệu sai tự nhiên kích hoạt cách ly.)* | `D0=28/12 ĐẠT` · `D+1=29/12 ĐẠT` · `D+3=31/12` · `D+7=04/01` |
+| **`F-KEY`** | **`D+3 = 29/12 ĐẠT` trọn ngày:** `openrouter_auth_err_all_today=0`, `openrouter_auth_err_1500=0` (gọi sáng `05:15:42` `HTTP 200`, `5.417` reasoning tokens + chiều sạch). | `D0=26/12` · `D+1=27/12` · `D+3=29/12 ĐẠT` · `D+7=02/01` |
+| **`F-545`** | **Chưa nghiệm thu:** `access.log` `29/12` (`2.094` dòng, `0` IP): `login_next_200=8`, **`post_login_200=0`**, `post_login_401=3` (`< 5` ngưỡng `FU-546`, chưa chứng minh liên quan `FU-546`). | Chờ chuỗi `4` bước phiên admin thật |
+| **`F-ML`** | **`retrain_pause_flag_exists=false`** (`live_job_currently_paused_on_vps=false`). `task-4825` (`31/12 19:20 VN`) sẽ kiểm `A2` trước, **CHỈ thực thi `B` nếu `A2` thiếu**; nếu dùng `B`, giữ cron `06:30` hoạt động, chặn riêng chạy bù kỳ `03/01`, hết hiệu lực đêm `09/01 22:48–23:27 VN`. | `task-4825` `31/12 19:20 VN` |
+| **`S-DASH`** | **Chưa cài:** hẹn khung đêm **`29/12 22:48–23:27 VN`** (`task-4136`, có điều kiện riêng `S-DASH v1.2`). Tách riêng **Mốc 1** (truy cập `2` link) vs **Mốc 2** (dữ liệu & lịch sử). Phiếu backend `hit_level='G8'` MB vẫn mở riêng. | `task-4136` `29/12 22:48 VN` |
+| **`S-LIVE v2.2`** | **Xác nhận dừng sạch:** `SV2_WAVE1_STOPPED_EARLY_20261229.json`, `0` thư mục/lượt chạy `2026-12-29` mới (`confirmed_zero_new_v2_2_runs=true`). | Đã chuyển sang `B-WAVE1` |
+
+### 29.4. Phần 4 — Bảng quyết định tạm thời Ngày `1/15` & `PRJ-NO-DROP-001` (`25/25`, `0/25` đóng)
+
+| Hạng mục | Đề xuất trạng thái quyết định (`đưa vào FINAL B / giữ nguyên A / loại / chưa đủ bằng chứng`) | Lý do ngắn gọn |
+|---|---|---|
+| **`B1_D6_CAP40`** | **`chưa đủ bằng chứng`** *(tiếp tục đo `B-WAVE1` tới `12/01/2027`)* | Ngày `1/15` dẫn đầu mô tả (`BT 1/3 · ST 1/2` vs `A 0/3 · 1/2`), nhưng `n=3/45` quá nhỏ |
+| **`B2_EQ_ELIG` / `B2_FIX` / `A_FIX`** | **`chưa đủ bằng chứng`** *(tiếp tục đo `B-WAVE1`)* | Ngày `1/15` bằng `A_LIVE` (`BT 0/3 · ST 1/2`), `a_fix_triggered=false` |
+| **`B3_CNT_S1` (0 AI)** | **`chưa đủ bằng chứng`** *(tiếp tục đối chứng)* | Ngày `1/15` thấp nhất (`BT 0/3 · ST 0/2`) |
+| **`P_C1` (`Pilot C-PROMPT v2.1b`)** | **`chưa đủ bằng chứng`** *(giữ nguyên `A`, đo tiếp tới `11/01/2027`)* | `REGIME_1` mới `2/82` cặp (`BT 0/2 · ST 0/2` vs gốc `1/2 · 1/2`), chưa qua cổng `72/36` |
+| **`gpt-oss-120b` trong Pilot** | **`chưa đủ bằng chứng` — đề nghị Owner giữ tạm dừng** | Bị cắt `8189/8192` reasoning tokens tại `MT P_FINAL_GOC` (`Crusoe`); không tự nâng `max_tokens` giữa đợt |
+| **`F-BT` / `F-539a` / `F-KEY`** | **`giữ nguyên A` (đang chạy ổn định, theo dõi đủ `D+7`)** | Đã qua `D0` (`F-BT`), `D+1` (`F-539a`), `D+3` (`F-KEY`); không đóng non trước `D+7` |
+| **`SHADOW_V2 v2.2`** | **`loại` khỏi ứng viên, lưu trữ lịch sử (`45/45` tệp)** | Đã dừng sớm ở `3/15`, xác nhận `0` lượt mới `29/12`; xuất gói ngoài VPS trước `12/01/2027` |
+| **Toàn sổ `PRJ-NO-DROP-001`** | **`25/25` mã cố định, `0/25` đóng hẳn, `6` ngoại lệ giữ nguyên** | Không rơi mục; `S-HT` chưa diễn tập khôi phục; `F-493 CORE` chờ Linux lab; `F-496`, `F-539b/c`, `F-GON`, `G8` MB giữ mở |

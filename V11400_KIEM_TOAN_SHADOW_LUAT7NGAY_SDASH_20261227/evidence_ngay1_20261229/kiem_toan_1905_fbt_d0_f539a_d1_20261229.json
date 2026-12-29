@@ -1,0 +1,869 @@
+{
+  "schema": "kiem_toan_1905_day1_final_and_ops/1.0",
+  "generated_at_vn": "2026-12-29T19:09:28+07:00",
+  "vietnix_observed_at_vn": "2026-12-29T19:09:29+07:00",
+  "lottery_active": "active",
+  "lottery_pid": "1016842",
+  "lr_count_today": 6,
+  "stations_today": {
+    "MB:Quảng Ninh": {
+      "id": 16283,
+      "region": "MB",
+      "province": "Quảng Ninh",
+      "excluded_under_f_bt": false,
+      "distinct_tails_count": 24,
+      "distinct_tails": [
+        "02",
+        "16",
+        "17",
+        "19",
+        "21",
+        "30",
+        "35",
+        "37",
+        "54",
+        "56",
+        "57",
+        "59",
+        "60",
+        "63",
+        "65",
+        "68",
+        "76",
+        "79",
+        "80",
+        "81",
+        "87",
+        "89",
+        "91",
+        "93"
+      ],
+      "tail_map": {
+        "54": [
+          "Giải Đặc Biệt:83154"
+        ],
+        "21": [
+          "Giải nhất:44021",
+          "Giải tư:6421"
+        ],
+        "59": [
+          "Giải nhì:52259"
+        ],
+        "57": [
+          "Giải nhì:59857"
+        ],
+        "17": [
+          "Giải ba:90117",
+          "Giải tư:3617"
+        ],
+        "19": [
+          "Giải ba:83619"
+        ],
+        "30": [
+          "Giải ba:22130"
+        ],
+        "87": [
+          "Giải ba:29087"
+        ],
+        "63": [
+          "Giải ba:98463"
+        ],
+        "68": [
+          "Giải ba:72368"
+        ],
+        "80": [
+          "Giải tư:5380"
+        ],
+        "89": [
+          "Giải tư:8889"
+        ],
+        "79": [
+          "Giải năm:1479"
+        ],
+        "91": [
+          "Giải năm:4791"
+        ],
+        "16": [
+          "Giải năm:1116"
+        ],
+        "35": [
+          "Giải năm:1135"
+        ],
+        "37": [
+          "Giải năm:6437"
+        ],
+        "65": [
+          "Giải năm:9965",
+          "Giải sáu:765"
+        ],
+        "56": [
+          "Giải sáu:756"
+        ],
+        "02": [
+          "Giải sáu:702"
+        ],
+        "93": [
+          "Giải bảy:93"
+        ],
+        "76": [
+          "Giải bảy:76"
+        ],
+        "81": [
+          "Giải bảy:81"
+        ],
+        "60": [
+          "Giải bảy:60"
+        ]
+      }
+    },
+    "MN:Bến Tre": {
+      "id": 16278,
+      "region": "MN",
+      "province": "Bến Tre",
+      "excluded_under_f_bt": true,
+      "distinct_tails_count": 16,
+      "distinct_tails": [
+        "01",
+        "13",
+        "21",
+        "24",
+        "31",
+        "42",
+        "47",
+        "50",
+        "51",
+        "54",
+        "67",
+        "69",
+        "72",
+        "81",
+        "94",
+        "98"
+      ],
+      "tail_map": {
+        "42": [
+          "Giải Đặc Biệt:051742"
+        ],
+        "01": [
+          "Giải nhất:47001"
+        ],
+        "24": [
+          "Giải nhì:84824"
+        ],
+        "21": [
+          "Giải ba:66221"
+        ],
+        "50": [
+          "Giải ba:81450"
+        ],
+        "13": [
+          "Giải tư:91313"
+        ],
+        "72": [
+          "Giải tư:37072"
+        ],
+        "69": [
+          "Giải tư:11869"
+        ],
+        "31": [
+          "Giải tư:85731"
+        ],
+        "98": [
+          "Giải tư:01198",
+          "Giải tư:78398"
+        ],
+        "47": [
+          "Giải tư:11347"
+        ],
+        "81": [
+          "Giải năm:3981"
+        ],
+        "67": [
+          "Giải sáu:0067",
+          "Giải sáu:1567"
+        ],
+        "51": [
+          "Giải sáu:9651"
+        ],
+        "54": [
+          "Giải bảy:154"
+        ],
+        "94": [
+          "Giải tám:94"
+        ]
+      }
+    },
+    "MN:Vũng Tàu": {
+      "id": 16279,
+      "region": "MN",
+      "province": "Vũng Tàu",
+      "excluded_under_f_bt": false,
+      "distinct_tails_count": 16,
+      "distinct_tails": [
+        "01",
+        "18",
+        "19",
+        "28",
+        "35",
+        "38",
+        "52",
+        "55",
+        "58",
+        "59",
+        "63",
+        "66",
+        "75",
+        "88",
+        "94",
+        "97"
+      ],
+      "tail_map": {
+        "18": [
+          "Giải Đặc Biệt:152318"
+        ],
+        "38": [
+          "Giải nhất:06338",
+          "Giải tư:16938"
+        ],
+        "58": [
+          "Giải nhì:52658"
+        ],
+        "19": [
+          "Giải ba:08819"
+        ],
+        "88": [
+          "Giải ba:61988"
+        ],
+        "35": [
+          "Giải tư:26135",
+          "Giải sáu:5735"
+        ],
+        "94": [
+          "Giải tư:18194"
+        ],
+        "52": [
+          "Giải tư:01352"
+        ],
+        "01": [
+          "Giải tư:96301"
+        ],
+        "63": [
+          "Giải tư:75263"
+        ],
+        "75": [
+          "Giải tư:77875"
+        ],
+        "28": [
+          "Giải năm:5628"
+        ],
+        "97": [
+          "Giải sáu:5097"
+        ],
+        "66": [
+          "Giải sáu:8766"
+        ],
+        "59": [
+          "Giải bảy:459"
+        ],
+        "55": [
+          "Giải tám:55"
+        ]
+      }
+    },
+    "MN:Bạc Liêu": {
+      "id": 16280,
+      "region": "MN",
+      "province": "Bạc Liêu",
+      "excluded_under_f_bt": false,
+      "distinct_tails_count": 15,
+      "distinct_tails": [
+        "01",
+        "04",
+        "06",
+        "18",
+        "20",
+        "35",
+        "43",
+        "52",
+        "57",
+        "58",
+        "67",
+        "82",
+        "89",
+        "91",
+        "92"
+      ],
+      "tail_map": {
+        "57": [
+          "Giải Đặc Biệt:266857",
+          "Giải tư:11757",
+          "Giải sáu:0157"
+        ],
+        "20": [
+          "Giải nhất:24320"
+        ],
+        "52": [
+          "Giải nhì:86152"
+        ],
+        "01": [
+          "Giải ba:87701"
+        ],
+        "89": [
+          "Giải ba:98689"
+        ],
+        "35": [
+          "Giải tư:36635"
+        ],
+        "82": [
+          "Giải tư:17282"
+        ],
+        "04": [
+          "Giải tư:19104"
+        ],
+        "06": [
+          "Giải tư:73406"
+        ],
+        "43": [
+          "Giải tư:83543",
+          "Giải tám:43"
+        ],
+        "91": [
+          "Giải tư:90191"
+        ],
+        "58": [
+          "Giải năm:5258"
+        ],
+        "18": [
+          "Giải sáu:5018"
+        ],
+        "67": [
+          "Giải sáu:9867"
+        ],
+        "92": [
+          "Giải bảy:892"
+        ]
+      }
+    },
+    "MT:Đắk Lắk": {
+      "id": 16281,
+      "region": "MT",
+      "province": "Đắk Lắk",
+      "excluded_under_f_bt": false,
+      "distinct_tails_count": 15,
+      "distinct_tails": [
+        "07",
+        "11",
+        "13",
+        "26",
+        "29",
+        "34",
+        "43",
+        "45",
+        "52",
+        "60",
+        "61",
+        "76",
+        "77",
+        "81",
+        "99"
+      ],
+      "tail_map": {
+        "45": [
+          "Giải Đặc Biệt:462645"
+        ],
+        "60": [
+          "Giải nhất:43360",
+          "Giải tư:59460"
+        ],
+        "76": [
+          "Giải nhì:45876"
+        ],
+        "26": [
+          "Giải ba:50326"
+        ],
+        "13": [
+          "Giải ba:03813"
+        ],
+        "52": [
+          "Giải tư:12552"
+        ],
+        "07": [
+          "Giải tư:58107"
+        ],
+        "81": [
+          "Giải tư:12981"
+        ],
+        "61": [
+          "Giải tư:32461"
+        ],
+        "11": [
+          "Giải tư:40211"
+        ],
+        "34": [
+          "Giải tư:11434",
+          "Giải năm:1834"
+        ],
+        "77": [
+          "Giải sáu:7177"
+        ],
+        "43": [
+          "Giải sáu:0743"
+        ],
+        "29": [
+          "Giải sáu:3329"
+        ],
+        "99": [
+          "Giải bảy:199",
+          "Giải tám:99"
+        ]
+      }
+    },
+    "MT:Quảng Nam": {
+      "id": 16282,
+      "region": "MT",
+      "province": "Quảng Nam",
+      "excluded_under_f_bt": false,
+      "distinct_tails_count": 16,
+      "distinct_tails": [
+        "02",
+        "18",
+        "19",
+        "29",
+        "31",
+        "32",
+        "33",
+        "35",
+        "36",
+        "49",
+        "52",
+        "70",
+        "76",
+        "78",
+        "84",
+        "86"
+      ],
+      "tail_map": {
+        "52": [
+          "Giải Đặc Biệt:845652"
+        ],
+        "18": [
+          "Giải nhất:41618"
+        ],
+        "76": [
+          "Giải nhì:30176"
+        ],
+        "32": [
+          "Giải ba:35832",
+          "Giải tư:97432"
+        ],
+        "78": [
+          "Giải ba:94678"
+        ],
+        "70": [
+          "Giải tư:58570"
+        ],
+        "29": [
+          "Giải tư:11529"
+        ],
+        "35": [
+          "Giải tư:98135"
+        ],
+        "49": [
+          "Giải tư:14649"
+        ],
+        "86": [
+          "Giải tư:00186"
+        ],
+        "02": [
+          "Giải tư:38502"
+        ],
+        "36": [
+          "Giải năm:6836"
+        ],
+        "84": [
+          "Giải sáu:3484"
+        ],
+        "31": [
+          "Giải sáu:7131",
+          "Giải tám:31"
+        ],
+        "33": [
+          "Giải sáu:6833"
+        ],
+        "19": [
+          "Giải bảy:719"
+        ]
+      }
+    }
+  },
+  "f_bt_d0_verification": {
+    "status": "D0_2026-12-29_DAT_2_OF_2_HALVES",
+    "half1_pre_draw_morning": [
+      "Dec 29 05:15:00 lotteryai-aulb python3[1016842]:   📍 [V2.4] Deep Focus: Thứ Ba, target=MN, đài=[Bạc Liêu, Vũng Tàu]",
+      "Dec 29 05:15:00 lotteryai-aulb python3[1016842]:   📍 [V2.4] Deep Focus: Thứ Ba, target=MN, đài=[Bạc Liêu, Vũng Tàu]",
+      "Dec 29 05:15:00 lotteryai-aulb python3[1016842]:   📍 [V2.4] Deep Focus: Thứ Ba, target=MN, đài=[Bạc Liêu, Vũng Tàu]",
+      "Dec 29 16:39:47 lotteryai-aulb python3[1016842]:   📍 [V2.4] Deep Focus: Thứ Ba, target=MT, đài=[Quảng Nam, Đắk Lắk]",
+      "Dec 29 16:39:47 lotteryai-aulb python3[1016842]:   📍 [V2.4] Deep Focus: Thứ Ba, target=MT, đài=[Quảng Nam, Đắk Lắk]"
+    ],
+    "half2_raw_db_kept_bentre": true,
+    "half2_scoring_excluded_bentre": true,
+    "mn_verify_bundle_log": [
+      "Dec 29 16:39:40 lotteryai-aulb python3[1016842]: [VERIFY-BUNDLE] MN 2026-12-29: bach_thu=LOSE, lo2=LOSE, lo3=LOSE, xien2=LOSE, xien3=LOSE"
+    ],
+    "mn_station_hit_breakdown": {
+      "10": {
+        "bentre_excluded_hits": [],
+        "valid_baclieu_vungtau_hits": []
+      },
+      "13": {
+        "bentre_excluded_hits": [
+          "Bến Tre:Giải tư:91313"
+        ],
+        "valid_baclieu_vungtau_hits": []
+      },
+      "24": {
+        "bentre_excluded_hits": [
+          "Bến Tre:Giải nhì:84824"
+        ],
+        "valid_baclieu_vungtau_hits": []
+      },
+      "28": {
+        "bentre_excluded_hits": [],
+        "valid_baclieu_vungtau_hits": [
+          "Vũng Tàu:Giải năm:5628"
+        ]
+      },
+      "45": {
+        "bentre_excluded_hits": [],
+        "valid_baclieu_vungtau_hits": []
+      },
+      "59": {
+        "bentre_excluded_hits": [],
+        "valid_baclieu_vungtau_hits": [
+          "Vũng Tàu:Giải bảy:459"
+        ]
+      },
+      "81": {
+        "bentre_excluded_hits": [
+          "Bến Tre:Giải năm:3981"
+        ],
+        "valid_baclieu_vungtau_hits": []
+      },
+      "89": {
+        "bentre_excluded_hits": [],
+        "valid_baclieu_vungtau_hits": [
+          "Bạc Liêu:Giải ba:98689"
+        ]
+      }
+    },
+    "mn_any_shadow_branch_rescued": false,
+    "mt_station_hit_breakdown": {
+      "13": [
+        "Đắk Lắk:Giải ba:03813"
+      ],
+      "18": [
+        "Quảng Nam:Giải nhất:41618"
+      ],
+      "24": [],
+      "33": [
+        "Quảng Nam:Giải sáu:6833"
+      ],
+      "45": [
+        "Đắk Lắk:Giải Đặc Biệt:462645"
+      ],
+      "52": [
+        "Đắk Lắk:Giải tư:12552",
+        "Quảng Nam:Giải Đặc Biệt:845652"
+      ],
+      "81": [
+        "Đắk Lắk:Giải tư:12981"
+      ],
+      "82": []
+    },
+    "mb_station_hit_breakdown": {
+      "10": [],
+      "33": [],
+      "52": [],
+      "81": [
+        "Quảng Ninh:Giải bảy:81"
+      ],
+      "83": []
+    },
+    "follow_up_milestones": {
+      "D0": "2026-12-29 ĐẠT",
+      "D+1": "2026-12-30 CHỜ",
+      "D+3": "2027-01-01 CHỜ",
+      "D+7": "2027-01-05 CHỜ"
+    }
+  },
+  "f_539a_d1_verification": {
+    "status": "D+1_2026-12-29_DAT",
+    "valid_stations_written": 6,
+    "expected_stations": 6,
+    "quarantine_total": 0,
+    "quarantine_today": [],
+    "quarantine_logs_1500": 0,
+    "traceback_1500": 0,
+    "traceback_all_today": 0,
+    "alerts_today": 0,
+    "note": "quarantine=0 nên chưa có ca dữ liệu sai tự nhiên kích hoạt trên production; tiếp tục theo dõi D+3 & D+7.",
+    "follow_up_milestones": {
+      "D0": "2026-12-28 ĐẠT",
+      "D+1": "2026-12-29 ĐẠT",
+      "D+3": "2026-12-31 CHỜ",
+      "D+7": "2027-01-04 CHỜ"
+    }
+  },
+  "f_key_d3_verification": {
+    "status": "D+3_2026-12-29_DAT_FULL_DAY",
+    "openrouter_auth_err_all_today": 0,
+    "openrouter_auth_err_1500": 0,
+    "follow_up_milestones": {
+      "D0": "2026-12-26 ĐẠT",
+      "D+1": "2026-12-27 ĐẠT",
+      "D+3": "2026-12-29 ĐẠT",
+      "D+7": "2027-01-02 CHỜ"
+    }
+  },
+  "f_545_status": {
+    "accepted": false,
+    "note": "0 lượt POST /api/login 200 hoàn tất chuỗi 4 bước trong access.log ngày 29/12; 3 lượt POST 401 chưa chứng minh nguyên nhân là FU-546.",
+    "access_log_20261229_no_ip": {
+      "total_lines": 2094,
+      "login_next_200": 8,
+      "post_login_200": 0,
+      "post_login_401": 3
+    }
+  },
+  "f_ml_retrain_0301_status": {
+    "live_job_currently_paused_on_vps": false,
+    "next_gate_schedule": "task-4825 (2026-12-31 19:20 VN — kiểm A2 trước, CHỈ thực thi B nếu A2 thiếu)",
+    "branch_0401_0630_note": "Nếu dùng B: giữ cron 06:30 hoạt động, chặn riêng lượt chạy bù kỳ 03/01, hết hiệu lực đêm 09/01 22:48–23:27 VN."
+  },
+  "s_dash_status": {
+    "deployed": false,
+    "next_gate_schedule": "task-4136 (2026-12-29 22:48–23:27 VN, có điều kiện riêng S-DASH v1.2, tách Mốc 1 mở link vs Mốc 2 dữ liệu)",
+    "separate_backend_ticket": "hit_level='G8' MB vẫn mở riêng (không đóng theo S-DASH)."
+  },
+  "shadow_v2_2_stopped_check": {
+    "stopped_early_at": "2026-12-29T00:36:00+07:00",
+    "live_15d_subdirs": [
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "has_2026_12_29_dir": false,
+    "confirmed_zero_new_v2_2_runs": true
+  },
+  "final_bundles_20261229": [
+    {
+      "id": 1524,
+      "date": "2026-12-29",
+      "region": "MB",
+      "bach_thu": "83",
+      "lo2": "[\"83\", \"10\"]",
+      "status": "ACTIVE",
+      "model_count": 10,
+      "is_fallback": 0,
+      "bach_thu_status": "LOSE",
+      "lo2_status": "LOSE",
+      "created_at": "2026-12-29 17:31:59",
+      "updated_at": "2026-12-29 18:31:33",
+      "verified_at": "2026-12-29 18:31:33"
+    },
+    {
+      "id": 1520,
+      "date": "2026-12-29",
+      "region": "MN",
+      "bach_thu": "81",
+      "lo2": "[\"81\", \"10\"]",
+      "status": "ACTIVE",
+      "model_count": 10,
+      "is_fallback": 0,
+      "bach_thu_status": "LOSE",
+      "lo2_status": "LOSE",
+      "created_at": "2026-12-29 05:15:42",
+      "updated_at": "2026-12-29 16:39:40",
+      "verified_at": "2026-12-29 16:39:40"
+    },
+    {
+      "id": 1522,
+      "date": "2026-12-29",
+      "region": "MT",
+      "bach_thu": "24",
+      "lo2": "[\"24\", \"18\"]",
+      "status": "ACTIVE",
+      "model_count": 10,
+      "is_fallback": 0,
+      "bach_thu_status": "LOSE",
+      "lo2_status": "PARTIAL",
+      "created_at": "2026-12-29 16:40:58",
+      "updated_at": "2026-12-29 17:31:03",
+      "verified_at": "2026-12-29 17:31:03"
+    }
+  ],
+  "locks_20261229": [
+    {
+      "id": 494,
+      "date": "2026-12-29",
+      "region": "MB",
+      "songthu": "[\"83\", \"10\"]",
+      "method_label": "MB_ST_OFFICIAL_V1",
+      "locked_at": "2026-12-29T17:56:02+07:00"
+    },
+    {
+      "id": 492,
+      "date": "2026-12-29",
+      "region": "MN",
+      "songthu": "[\"81\"]",
+      "method_label": "MN_BT1_OFFICIAL_V1",
+      "locked_at": "2026-12-29T15:43:01+07:00"
+    },
+    {
+      "id": 493,
+      "date": "2026-12-29",
+      "region": "MT",
+      "songthu": "[\"24\", \"18\"]",
+      "method_label": "MT_ST_OFFICIAL_V1",
+      "locked_at": "2026-12-29T16:56:01+07:00"
+    }
+  ],
+  "pred_summary_20261229": [
+    {
+      "target_region": "MB",
+      "status": "LOSE",
+      "cnt": 10,
+      "hit_rows": 0
+    },
+    {
+      "target_region": "MB",
+      "status": "PARTIAL",
+      "cnt": 1,
+      "hit_rows": 1
+    },
+    {
+      "target_region": "MN",
+      "status": "LOSE",
+      "cnt": 8,
+      "hit_rows": 0
+    },
+    {
+      "target_region": "MN",
+      "status": "PARTIAL",
+      "cnt": 2,
+      "hit_rows": 2
+    },
+    {
+      "target_region": "MN",
+      "status": "WIN",
+      "cnt": 1,
+      "hit_rows": 1
+    },
+    {
+      "target_region": "MT",
+      "status": "LOSE",
+      "cnt": 6,
+      "hit_rows": 0
+    },
+    {
+      "target_region": "MT",
+      "status": "PARTIAL",
+      "cnt": 4,
+      "hit_rows": 4
+    },
+    {
+      "target_region": "MT",
+      "status": "WIN",
+      "cnt": 1,
+      "hit_rows": 1
+    }
+  ],
+  "mn_preds_20261229": [
+    {
+      "id": 39895,
+      "ai_model": "claude-opus-4-6",
+      "main_numbers": "[\"80\"]",
+      "status": "LOSE",
+      "hit_numbers": "[]"
+    },
+    {
+      "id": 39881,
+      "ai_model": "combo-no-token",
+      "main_numbers": "[\"10\", \"81\"]",
+      "status": "LOSE",
+      "hit_numbers": "[]"
+    },
+    {
+      "id": 39898,
+      "ai_model": "combo-super",
+      "main_numbers": "[\"44\", \"45\"]",
+      "status": "LOSE",
+      "hit_numbers": "[]"
+    },
+    {
+      "id": 39896,
+      "ai_model": "gemini-2.5-flash",
+      "main_numbers": "[\"59\", \"05\"]",
+      "status": "PARTIAL",
+      "hit_numbers": "[\"59\"]"
+    },
+    {
+      "id": 39897,
+      "ai_model": "gpt-oss-120b",
+      "main_numbers": "[\"89\"]",
+      "status": "WIN",
+      "hit_numbers": "[\"89\"]"
+    },
+    {
+      "id": 39878,
+      "ai_model": "lstm",
+      "main_numbers": "[\"45\", \"13\"]",
+      "status": "LOSE",
+      "hit_numbers": "[]"
+    },
+    {
+      "id": 39877,
+      "ai_model": "meta-learning",
+      "main_numbers": "[\"10\", \"81\"]",
+      "status": "LOSE",
+      "hit_numbers": "[]"
+    },
+    {
+      "id": 39880,
+      "ai_model": "random-forest",
+      "main_numbers": "[\"81\", \"28\"]",
+      "status": "PARTIAL",
+      "hit_numbers": "[\"28\"]"
+    },
+    {
+      "id": 39873,
+      "ai_model": "smart-ensemble",
+      "main_numbers": "[\"45\", \"13\"]",
+      "status": "LOSE",
+      "hit_numbers": "[]"
+    },
+    {
+      "id": 39876,
+      "ai_model": "smart-ml",
+      "main_numbers": "[\"81\", \"10\"]",
+      "status": "LOSE",
+      "hit_numbers": "[]"
+    },
+    {
+      "id": 39879,
+      "ai_model": "xgboost",
+      "main_numbers": "[\"10\", \"81\"]",
+      "status": "LOSE",
+      "hit_numbers": "[]"
+    }
+  ],
+  "journal_stats": {
+    "journal_all_lines": 5344,
+    "journal_1500_lines": 3531,
+    "verify_bundle_lines": [
+      "Dec 29 16:39:40 lotteryai-aulb python3[1016842]: [VERIFY-BUNDLE] MN 2026-12-29: bach_thu=LOSE, lo2=LOSE, lo3=LOSE, xien2=LOSE, xien3=LOSE",
+      "Dec 29 17:31:03 lotteryai-aulb python3[1016842]: [VERIFY-BUNDLE] MT 2026-12-29: bach_thu=LOSE, lo2=PARTIAL, lo3=LOSE, xien2=LOSE, xien3=LOSE",
+      "Dec 29 18:31:33 lotteryai-aulb python3[1016842]: [VERIFY-BUNDLE] MB 2026-12-29: bach_thu=LOSE, lo2=LOSE, lo3=LOSE, xien2=LOSE, xien3=LOSE"
+    ]
+  }
+}

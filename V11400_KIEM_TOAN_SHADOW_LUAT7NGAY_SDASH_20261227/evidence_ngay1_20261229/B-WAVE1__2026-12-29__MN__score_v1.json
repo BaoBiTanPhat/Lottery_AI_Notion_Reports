@@ -1,0 +1,105 @@
+{
+  "schema": "candidate_b_wave1_score/1.2",
+  "spec_version": "B-WAVE1-LOCKED-v1.1",
+  "runner_version": "1.2.2",
+  "mode": "live",
+  "scored_at_vn": "2026-12-29T16:46:54+07:00",
+  "date": "2026-12-29",
+  "region": "MN",
+  "seal_receipt_sha256": "bcd293e8ea325ae6d9eae0c3a3748755fc2b6bd292dac613da7cd7777faf2b14",
+  "final_runtime_anchor": {
+    "observed_at_vps": "2026-12-29T15:44:14+0700",
+    "lottery_active": "active",
+    "lottery_pid": "1016842",
+    "ntp_sync": "yes",
+    "serving_28_manifest_sha16": "2da443c2887ca9aa",
+    "serving_files_count": 28,
+    "main_py_lf_sha16": "8a9a9040d0f1bce4",
+    "gpt_analyzer_lf_sha16": "2563a60cad355d7a",
+    "station_identity_lf_sha16": "245822c600701287",
+    "git_head": "68f0ea6"
+  },
+  "b0_equals_a_live": true,
+  "comparison_quarantined_until_b0_explained": false,
+  "a_fix_triggered": false,
+  "winning_tails_count": 26,
+  "scores": {
+    "A_LIVE": {
+      "lo2": [
+        "81",
+        "10"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    },
+    "B0_A_TRACE": {
+      "lo2": [
+        "81",
+        "10"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    },
+    "A_FIX": {
+      "lo2": [
+        "81",
+        "10"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    },
+    "B1_D6_CAP40": {
+      "lo2": [
+        "45",
+        "13"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    },
+    "B2_EQ_ELIG": {
+      "lo2": [
+        "81",
+        "10"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    },
+    "B2_FIX": {
+      "lo2": [
+        "81",
+        "10"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    },
+    "B3_CNT_S1": {
+      "lo2": [
+        "10",
+        "81"
+      ],
+      "bt_hit": 0,
+      "st_hits": 0,
+      "st_ge1": 0
+    }
+  },
+  "diff_reasons": {
+    "B0": "KHOP_100_A_LIVE",
+    "A_FIX": "TRUNG_A_LIVE",
+    "B1": "BT: 81->45 [combo-super(top2:0.0176), lstm(top1:0.0827), smart-ensemble(top1:0.0874)]; ST: 10->13 [lstm(top2:0.0661), smart-ensemble(top2:0.0700)]",
+    "B2": "TRUNG_A_LIVE",
+    "B2_FIX": "TRUNG_A_LIVE",
+    "B3": "BT: 81->10 [xgboost(top1:0.0690), meta-learning(top1:0.0932), smart-ml(top2:0.0453)]; ST: 10->81 [random-forest(top1:0.0390), xgboost(top2:0.0552), meta-learning(top2:0.0746)]"
+  },
+  "hit_trace": {
+    "13": [],
+    "10": [],
+    "45": [],
+    "81": []
+  }
+}

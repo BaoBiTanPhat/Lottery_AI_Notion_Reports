@@ -1,0 +1,188 @@
+{
+  "schema": "candidate_b_wave1_seal/1.2",
+  "spec_version": "B-WAVE1-LOCKED-v1.1",
+  "runner_version": "1.2.2",
+  "mode": "live",
+  "run_id": "B-WAVE1",
+  "date": "2026-12-29",
+  "region": "MT",
+  "sealed_at_vn": "2026-12-29T16:57:10+07:00",
+  "cutoff_vn": "2026-12-29T16:58:00+07:00",
+  "draw_vn": "2026-12-29T17:15:00+07:00",
+  "sealed_before_cutoff": true,
+  "sealed_before_draw": true,
+  "results_table_empty": true,
+  "final_code_version": "68f0ea6 + FU-545 + F-539a + F-BT",
+  "final_runtime_anchor": {
+    "observed_at_vps": "2026-12-29T16:57:10+0700",
+    "lottery_active": "active",
+    "lottery_pid": "1016842",
+    "ntp_sync": "yes",
+    "serving_28_manifest_sha16": "2da443c2887ca9aa",
+    "serving_files_count": 28,
+    "main_py_lf_sha16": "8a9a9040d0f1bce4",
+    "gpt_analyzer_lf_sha16": "2563a60cad355d7a",
+    "station_identity_lf_sha16": "245822c600701287",
+    "git_head": "68f0ea6"
+  },
+  "a_live_bundle_id": 1522,
+  "a_live_created_at": "2026-12-29 16:40:58",
+  "a_live_verified_at": null,
+  "lock_row": {
+    "id": 493,
+    "date": "2026-12-29",
+    "region": "MT",
+    "songthu": "[\"24\", \"18\"]",
+    "method_label": "MT_ST_OFFICIAL_V1",
+    "locked_at": "2026-12-29T16:56:01+07:00"
+  },
+  "lock_covers_bt": true,
+  "lock_covers_st": true,
+  "ai_calls_made": 0,
+  "comparison_quarantined_until_b0_explained": false,
+  "branches": {
+    "A_LIVE": [
+      "24",
+      "18"
+    ],
+    "B0_A_TRACE": [
+      "24",
+      "18"
+    ],
+    "A_FIX": [
+      "24",
+      "18"
+    ],
+    "B1_D6_CAP40": [
+      "18",
+      "24"
+    ],
+    "B2_EQ_ELIG": [
+      "24",
+      "18"
+    ],
+    "B2_FIX": [
+      "24",
+      "18"
+    ],
+    "B3_CNT_S1": [
+      "24",
+      "82"
+    ],
+    "b0_equals_a_live": true,
+    "b0_status": "KHOP_100_A_LIVE",
+    "comparison_quarantined_until_b0_explained": false,
+    "b0_stage_trace": {
+      "stage1_raw_sum_top2": [
+        "24",
+        "18"
+      ],
+      "stage2_post_pp1_top2": [
+        "24",
+        "18"
+      ],
+      "stage3_post_v10640_top2": [
+        "24",
+        "18"
+      ],
+      "v10640_applied": false,
+      "v10640_override_bt": null,
+      "v10640_override_basis": null,
+      "mismatch_stage": null
+    },
+    "pp1_events_count": 0,
+    "pp1_modified_numbers": [],
+    "a_fix_rule": "F-PROMPT-C (patch_f_prompt_c_khong_cong_dup_total.diff ae80790558da1fb8)",
+    "a_fix_triggered": false,
+    "a_fix_changed_vs_a": false,
+    "b2_fix_changed_vs_b2": false,
+    "f_prompt_c_events": [],
+    "family_raw_share_pct": {
+      "AI_TOKEN": 29.5,
+      "ML_TREE_META": 54.9,
+      "ML_SEQ_COMBO": 15.6
+    },
+    "b1_cap_triggered": true,
+    "diff_reasons": {
+      "B0": "KHOP_100_A_LIVE",
+      "A_FIX": "TRUNG_A_LIVE",
+      "B1": "BT: 24->18 [gpt-oss-120b(top1:0.0196), gemini-2.5-flash(top1:0.1053), claude-opus-4-6(top1:0.0191)]; ST: 18->24 [random-forest(top1:0.0654), xgboost(top2:0.0589), meta-learning(top1:0.0664)]",
+      "B2": "TRUNG_A_LIVE",
+      "B2_FIX": "TRUNG_A_LIVE",
+      "B3": "ST: 18->82 [lstm(top1:0.0681)]"
+    },
+    "output_eligible_row_count": 10,
+    "scoreable_model_count": 10,
+    "top3_b0": [
+      {
+        "number": "24",
+        "score": 0.229
+      },
+      {
+        "number": "18",
+        "score": 0.144
+      },
+      {
+        "number": "29",
+        "score": 0.1063
+      }
+    ],
+    "top3_a_fix": [
+      {
+        "number": "24",
+        "score": 0.229
+      },
+      {
+        "number": "18",
+        "score": 0.144
+      },
+      {
+        "number": "29",
+        "score": 0.1063
+      }
+    ],
+    "top3_b1": [
+      {
+        "number": "18",
+        "score": 0.1917
+      },
+      {
+        "number": "24",
+        "score": 0.1667
+      },
+      {
+        "number": "29",
+        "score": 0.1417
+      }
+    ],
+    "top3_b2": [
+      {
+        "number": "24",
+        "score": 3.75
+      },
+      {
+        "number": "18",
+        "score": 3.0
+      },
+      {
+        "number": "29",
+        "score": 1.75
+      }
+    ],
+    "top3_b2_fix": [
+      {
+        "number": "24",
+        "score": 3.75
+      },
+      {
+        "number": "18",
+        "score": 3.0
+      },
+      {
+        "number": "29",
+        "score": 1.75
+      }
+    ]
+  },
+  "seal_receipt_sha256": "65f887352e02625feead653d9243d1fa8413b06771fc8f27aa82a0a65309cf51"
+}
