@@ -1,0 +1,207 @@
+{
+  "schema": "pilot_c_prompt_v2_1_runner/1.0",
+  "mode": "preflight-dry-run",
+  "runner_file": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\sandbox_pilot_c_prompt\\chay_pilot_c_prompt_v2_1.py",
+  "runner_sha16": "257ab54fcad60674",
+  "tested_at_vn": "2026-12-29T19:51:43.467728+07:00",
+  "pilot_cost_approval_status": "DA_DUYET_CHI_PHI_CHO_MOC_MO_01_02_01_2027_V2_1B_CHO_DUYET_PHAM_VI_2_MODEL",
+  "verdict": "ALL_14_REAL_RUNNER_PREFLIGHT_PASS_ZERO_COST",
+  "api_calls_made": 0,
+  "cost_usd": 0.0,
+  "opened_half_pairs": 0,
+  "hard_cap_usd": 25.0,
+  "stop_threshold_usd": 22.5,
+  "auto_topup_raises_cap": false,
+  "auto_extend_allowed": false,
+  "hermes_vps_dependency": false,
+  "local_backup_dir": "E:\\Lottery_AI_Test_Backups\\sandbox_pilot_c_prompt",
+  "anchor": {
+    "final_git_base": "68f0ea6",
+    "gpt_analyzer_post_fbt_sha16": "2563a60cad355d7a",
+    "station_identity_post_fbt_sha16": "245822c600701287",
+    "env_lane": "LLM_CONTEXT_ONLY_V2_LANE=all",
+    "prompt_bundle": "PB-22.0 (SP-5.0 + USER_BODY + CTX-20.0 + RR-18.0)",
+    "fbt_rule_note": "MN Thứ Ba loại Bến Tre ở đầu vào/chấm; giữ nguyên dữ liệu thô lottery_results"
+  },
+  "gates_passed": 14,
+  "gates_total": 14,
+  "gates": {
+    "G1_SINGLE_CLAUSE_DIFF_GUARD": {
+      "pass": true,
+      "extracted_via_ast": true,
+      "local_gpt_analyzer_lf_sha16": "86abf4e39358e95b",
+      "live_post_fbt_anchor_sha16": "2563a60cad355d7a",
+      "kl_count_goc_c1": [
+        1,
+        1
+      ],
+      "one_num_clause_count_goc_c1": [
+        1,
+        0
+      ],
+      "diff_guard": {
+        "ok": true,
+        "system_prompt_identical": true,
+        "prefix_identical_incl_user_body_and_rules": true,
+        "suffix_identical_incl_json_schema": true,
+        "clause_actually_changed": true,
+        "clause_exact_expected": true,
+        "goc_clause_chars": 139,
+        "c1_clause_chars": 463
+      },
+      "tamper_blocked": true
+    },
+    "G2_BUDGET_CAP_INFLIGHT_AND_AUTO_TOPUP_IGNORED": {
+      "pass": true,
+      "auto_topup_raises_cap": false,
+      "blocked_second_inflight_opus_reason": "BUDGET_STOP_THRESHOLD_22_50",
+      "blocked_half_pair_reason": "HALF_PAIR_FORBIDDEN",
+      "blocked_post_settle_opus_reason": "BUDGET_STOP_THRESHOLD_22_50",
+      "persisted_spent_usd": 22.2351,
+      "opened_half_pairs": 0
+    },
+    "G3_COST_UNKNOWN_FAIL_CLOSED": {
+      "pass": true,
+      "cost_unknown_halted": true,
+      "next_pair_blocked_reason": "BLOCKED_COST_UNKNOWN_FAIL_CLOSED"
+    },
+    "G4_RETRY_CAP_MAX_1_AND_COST_ACCOUNTED": {
+      "pass": true,
+      "recover_on_retry_1": {
+        "status": "OK",
+        "attempts": 2,
+        "cost": 0.11605
+      },
+      "capped_after_retry_1": {
+        "status": "ERROR",
+        "attempts": 2,
+        "cost": 0.0211
+      }
+    },
+    "G5_INCOMPLETE_PAIR_LATE_OR_ERROR_DENOMINATOR": {
+      "pass": true,
+      "pair_status": "INCOMPLETE_PAIR_LATE_OR_ERROR",
+      "pair_reason": "OK/LATE"
+    },
+    "G6_VERBATIM_EVIDENCE_PERSISTENCE": {
+      "pass": true,
+      "overwrite_blocked_by_o_excl": true,
+      "returned_model_id_captured": "openai/gpt-oss-120b-202601",
+      "provider_captured": "OpenAI-OR",
+      "hermes_vps_dependency": false
+    },
+    "G7_SAMPLE_GATE_108_TOTAL_AND_36_PER_MODEL": {
+      "pass": true,
+      "case_107": "KHONG_DU_MAU",
+      "case_108_opus_35": "KHONG_DU_MAU",
+      "case_108_36_each": "DU_DU_LIEU_DE_DOC_KHONG_SUY_LA_THANG"
+    },
+    "G8_DUAL_DENOMINATOR_SCORER_AND_3_LEVEL_VERDICT": {
+      "pass": true,
+      "p_final_goc": {
+        "valid_pairs": 4,
+        "has_secondary_count": 2,
+        "empty_secondary_count": 2,
+        "bt_hits": 1,
+        "bt_rate": 0.25,
+        "st_0_1_2": {
+          "0/2": 2,
+          "1/2": 2,
+          "2/2": 0
+        },
+        "st_ge1_rate": 0.5,
+        "secondary_hit_on_all_valid_pairs": 0.25,
+        "secondary_hit_when_present": 0.5,
+        "secondary_rescue_on_all_valid_pairs": 0.25,
+        "secondary_rescue_when_present": 0.5
+      },
+      "p_c1_forced_wrong_secondary": {
+        "valid_pairs": 4,
+        "has_secondary_count": 4,
+        "empty_secondary_count": 0,
+        "bt_hits": 1,
+        "bt_rate": 0.25,
+        "st_0_1_2": {
+          "0/2": 2,
+          "1/2": 2,
+          "2/2": 0
+        },
+        "st_ge1_rate": 0.5,
+        "secondary_hit_on_all_valid_pairs": 0.25,
+        "secondary_hit_when_present": 0.25,
+        "secondary_rescue_on_all_valid_pairs": 0.25,
+        "secondary_rescue_when_present": 0.25
+      },
+      "verdict_under_sample": "CHUA_DU_BANG_CHUNG",
+      "verdict_no_gain": "KHONG_THAY_CAI_THIEN"
+    },
+    "G9_MODEL_AUTO_PAUSE_ON_TRUNCATION_AND_PER_BRANCH_STATS": {
+      "pass": true,
+      "opus_paused_reason": "BLOCKED_MODEL_PAUSED:TRUNCATED_LENGTH_P_C1_AWAIT_DECISION",
+      "gpt_still_allowed": true,
+      "per_branch_stats": {
+        "claude-opus-4-6": {
+          "P_FINAL_GOC": {
+            "calls_total": 1,
+            "ok_count": 1,
+            "truncated_length_count": 0,
+            "parse_error_count": 0,
+            "http_error_count": 0,
+            "late_count": 0,
+            "truncation_rate": 0.0,
+            "late_rate": 0.0
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "calls_total": 1,
+            "ok_count": 0,
+            "truncated_length_count": 1,
+            "parse_error_count": 0,
+            "http_error_count": 0,
+            "late_count": 0,
+            "truncation_rate": 1.0,
+            "late_rate": 0.0
+          },
+          "c1_minus_goc_truncation_rate_diff": 1.0,
+          "asymmetric_truncation_warning": true
+        }
+      }
+    },
+    "G10_DYNAMIC_SYSTEM_PROMPT_OVERRIDE_AND_REGIME": {
+      "pass": true,
+      "system_prompt_source": "dynamic_db_build_system_prompt_rules_thuan_True",
+      "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+      "diff_guard_ok": true
+    },
+    "G11_REGIME1_VERBATIM_STRENGTH8_AND_NUMBERED_SOURCES": {
+      "pass": true,
+      "good_mt_ok": true,
+      "question_mark_rejected": true,
+      "strength_7_rejected": true
+    },
+    "G12_PROVIDER_PIN_NO_SILENT_FALLBACK": {
+      "pass": true,
+      "payload_provider_field": {
+        "order": [
+          "Google"
+        ],
+        "allow_fallbacks": false
+      },
+      "fallback_crusoe_blocked_reason": "PROVIDER_MISMATCH_OR_BRANCH_ERROR",
+      "google_same_provider_status": "COMPLETE",
+      "old_unpinned_pause_preserved": true
+    },
+    "G13_TWO_AXIS_SCORER_AND_PROVIDER_DRIFT_QUARANTINE": {
+      "pass": true,
+      "quarantined_drift_count": 2,
+      "opus_clean_bt_lost": 1,
+      "opus_clean_sec_rescue": 1
+    },
+    "G14_ONE_PAIR_CANARY_GATE_BEFORE_REGIME2_SCHEDULE": {
+      "pass": true,
+      "unapproved_status": "BLOCKED_CANARY_NOT_APPROVED_BY_OWNER",
+      "failed_canary_unlocked": false,
+      "failed_canary_paused": true,
+      "passed_canary_unlocked": true
+    }
+  }
+}

@@ -1188,3 +1188,44 @@ Quét toàn bộ `predictions >= 2026-08-01` (không trễ, không `shadow_auto_
 | `4. Đăng nhập/UI/Dash` | `F-545` · `F-546/547` · `F-496` · `S-DASH` | `F-545` `0 POST 200`; **`FU-546`** bản sao `12/12` (chưa cài) · **`FU-547`** `MEASURED_BUT_NOT_FIXED` hạn `31/12`; `F-496` `QUÁ_HẠN`; `S-DASH` hẹn `22:48` tối nay (`G8` MB mở riêng) |
 | `5. Shadow cũ & Backup` | `S-HT` · `S-KEY` · `S-ML` · `S-LIVE` · `S-HIST` · `S1-REF` | `S-HT` diễn tập khôi phục tạm ĐẠT (`3/3` DB `ok`); `S-LIVE` dừng `3/15`; `S-KEY` thiếu `D3/D7` trên `v2.2`; `S-ML` lưu trữ; `S-HIST` tách `v2.2` (`3/15`) vs `B-WAVE1` (`15/15`); `S1-REF` `BLOCKED` |
 | `6. Quản trị & Dọn dẹp` | `F-GON` · `F-QT` | `F-GON` kiểm kê `RM-20` (`0` xóa); `F-QT` giữ đủ `6` ngoại lệ (`QD-056`, `QD-104`, `H0018/H0020/H0021`, `modelVersion`, `12` báo cáo cũ, `FU-550`) |
+
+
+---
+
+## 31. Phụ lục `29/12/2026 19:56 VN` — **`FINAL A vs Final Shadow (B-WAVE1)` đặt đầu (`v1.2.3`, `8/8 RM-15`)** · Cổng Canary `1` cặp `G14` cho `GPT-OSS` (`14/14` dry-run `\$0,00`) · Chuẩn hóa `VPS Hermes` / `kế hoạch 15 ngày` & `4` nhóm quá hạn
+
+> **Số tệp trong commit này:** thư mục [`evidence_doi_chieu_shadow_20261229/`](evidence_doi_chieu_shadow_20261229/) chứa đúng **`3` tệp JSON** (`bao_cao_doi_chieu_a_vs_b_20261229.json`, `ket_qua_tong_kiem_25_ma_20261229.json`, `ket_qua_tien_kiem_chuong_trinh_that_c_prompt_v2_1.json`), cộng `1` tệp `REPORT_V11400.md` = **`4` tệp thay đổi**. **`\$0,00` API trả phí mới · `0` sửa `web/` · `0` ghi `vietnix` · `0` push kho mã.**
+
+### 31.1. **`FINAL A vs Final Shadow (B-WAVE1)` — đứng đầu báo cáo**
+
+- **Xác nhận đồng hồ thực & phạm vi kỳ đối chiếu:** thời điểm kiểm tra là **`2026-12-29 ~19:56 VN`** (cả đồng hồ máy dev lẫn máy chủ `vietnix` đều là tối `29/12`, NTP đồng bộ `yes`) ⇒ **chưa có bất kỳ kỳ xổ nào sau `29/12` diễn ra trên thực tế**. Trong **kế hoạch 15 ngày (`2026-12-29..2027-01-12`, `45` ô dự kiến)**: **`3/45` `HOP_LE_DA_CHAM` (`MN/MT/MB` ngày `29/12`)** · **`0` thiếu biên nhận** · **`0` không hợp lệ** · **`0` cách ly `B0 != A`** · **`42/45` `CHUA_DEN_LICH`**.
+
+| Nhánh | BT: Thắng–Hòa–Thua vs `A` (`3` miền) | ST: Thắng–Hòa–Thua vs `A` (`2` miền đủ khóa `MT/MB`) | Thay đổi hit thô | Cơ chế & ghi chú |
+|---|---|---|---|---|
+| **`B0_A_TRACE`** | `0–3–0` | `0–2–0` | `0` thêm / `0` mất | `GIU_NGUYEN_CAP` `3/3` — tái hiện khớp `100%` `A_LIVE` |
+| **`A_FIX`** (`F-PROMPT-C`) | `0–3–0` | `0–2–0` | `0` thêm / `0` mất | `live_trigger_count = 0` (chưa gặp cặp trùng trên kỳ thật này) |
+| **`B1_D6_CAP40`** | **`1–2–0`** | `0–2–0` | `0` thêm / `0` mất | **`MT`: `CHI_DAO_THU_TU_1_2` (`24–18 → 18–24`, thắng BT, không tăng số hit ST)**; `MN` đổi cả 2 số (vẫn trượt); `MB` đổi BT giữ `83` (vẫn trượt) |
+| **`B2_EQ_ELIG` / `B2_FIX`** | `0–3–0` | `0–2–0` | `0` thêm / `0` mất | `MB`: `DOI_SO_2_GIU_BT` (`83–10 → 83–33`, cả cũ lẫn mới đều trượt) |
+| **`B3_CNT_S1`** (`0` AI) | `0–3–0` | **`0–1–1`** | **`0` thêm / `1` mất** | **`MT`: `DOI_SO_2_GIU_BT` (`24–18 → 24–82`, bỏ `18` trúng thay `82` trượt — mất `1` hit ST)** |
+
+- **Khóa phạm vi `MN 29/12`:** `FINAL A` **vẫn thua `0/2`** khi loại `Bến Tre` (đúng luật `F-BT`); không nhánh nào cứu được `MN`. Không đưa `Bến Tre` trở lại và **không đổi `FINAL A` theo số liệu `1` ngày**.
+- **Nâng cấp công cụ sau chấm (`chay_ung_vien_b_song_song.py v1.2.3`, `8/8 RM-15`):** `0` sửa logic chọn số hay biên nhận cũ (mã băm `live_b/2026-12-29/` khớp `100%` `dad9202`); nay `--cmd auto-score`, `--cmd daily-report`, và `--cmd wave-report` **tự động đặt khối `top_wave_comparison` (bảng Thắng–Hòa–Thua, phân rã cơ chế đổi số vs chỉ đảo thứ tự, ô thiếu quá giờ gắn `CHUA_XAC_MINH_THIEU_BIEN_NHAN` không chạy bù) và `3` bộ theo dõi `Final B` (`B1` lặp lại BT · `B3` mất ST · `F-PROMPT-C` kích hoạt/đổi hạng/lợi-hại) lên ĐẦU TIÊN**.
+
+### 31.2. Cổng Canary `1` cặp có điều kiện cho `GPT-OSS` (`G14`, `14/14` dry-run `\$0,00`, chưa mở cả lịch `REGIME_2`)
+- **Trạng thái:** cấu hình cũ không khóa provider vẫn `PAUSED`; chưa chạy thêm bất kỳ lượt trả phí nào (`\$0,00`). Đã thêm cổng **`G14_ONE_PAIR_CANARY_GATE_BEFORE_REGIME2_SCHEDULE`** (`14/14` dry-run `RC=0`):
+  - Khi Owner duyệt **`1` cặp xác nhận đầu tiên** (`Google/16K/temp=0/json_object/transforms=[]`), chỉ mở lịch `REGIME_2` khi cả **`5/5` điều kiện** đạt: (1) cả 2 nhánh đi đúng `Google` (`0` fallback); (2) JSON hợp lệ & `finish_reason="stop"`; (3) khóa trước cutoff; (4) chi phí xác định & tổng chi `<= \$22,50` (`~\$0,24` chỉ là dự toán, giữ nguyên trần cứng `\$25,00`); (5) cặp `COMPLETE`, `model_auto_paused=False`. Trượt bất kỳ điều kiện nào ⇒ giữ pause, `0` tự đổi provider, `0` gọi bù.
+- **Giới hạn phép đo `2` trục:** (a) so `GPT-OSS` vs `Opus` là trên **cấu hình thực chạy**, không quy thành sức mạnh nội tại tuyệt đối của model; (b) `P_FINAL_GOC vs P_C1` chỉ đo riêng **điều khoản số phụ** (kỷ luật JSON và thứ tự nguồn/ngữ cảnh cần phép thử 1-tầng riêng, không gộp `REGIME_2` vào `72/36`).
+
+### 31.3. Chuẩn hóa thuật ngữ **`VPS Hermes`** / **`kế hoạch 15 ngày`** & `4` nhóm quá hạn
+- **Chuẩn hóa 3 cụm từ về `VPS Hermes`:** (1) máy chủ = **`VPS Hermes`** (`srv2277540.hstgr.cloud`); (2) bản sao lưu = **`bản sao lưu của VPS Hermes`** — *«Đã diễn tập khôi phục bản sao lưu của VPS Hermes vào thư mục tạm; `3/3` cơ sở dữ liệu qua kiểm tra toàn vẹn. Chưa nghiệm thu khôi phục dịch vụ trên VPS Hermes.»*; (3) tài liệu tham khảo = **`tài liệu nghiên cứu lưu trên VPS Hermes`**.
+- **Chuẩn hóa kế hoạch:** mọi chỗ `B-WAVE1` đều ghi là **kế hoạch 15 ngày (hiện đã chấm `3/45` ô)**, không ghi «15/15 ngày».
+- **Đủ `4` trường cho `4` nhóm quá hạn *(giữ nguyên hạn gốc, không dời ngày)*:**
+
+| Nhóm quá hạn | Hạn gốc | Người phụ trách | Việc kế tiếp | Mốc kiểm lại |
+|---|---|---|---|---|
+| **`F-493` (`FU-493-CORE` Linux lab)** | `2026-12-19` | `Agent Code + Owner` (chọn lab) | Chạy kiểm thử `FU-493-CORE` trên Linux cách ly (`0` đụng `FINAL`, không lấy Windows thay Linux) | `2026-12-30 19:05 VN` |
+| **`F-496` (`7` trang thật)** | `2026-12-24` / `2026-12-28` | `Owner + Agent Code` | Xuất phiếu kỳ vọng mới cùng giờ Owner mở đủ `7` trang thật đối chiếu `5` điểm (`804 px` chờ duyệt ảnh) | `2026-12-30 19:05 VN` |
+| **`F-QT` (`QD-056` `D-2` `RM-01`)** | `2026-12-29` | `Agent Code` | Kiểm đồng bộ manifest DB local `< 6h` theo `RM-01` trước khi chạy lại `_v11056_do_d2_mn.py` | `2026-12-30 19:05 VN` |
+| **`F-QT` (`H0018/H0020/H0021` bản gốc rời)** | `2026-12-29` | `Agent Code + Owner` | Giữ thiếu bản gốc độc lập (mã trong `state.db` của bản sao lưu **VPS Hermes** không thay bản gốc); trình Owner quyết định đóng/miễn trừ | `2026-12-30 19:05 VN` |
+
+- **Toàn sổ `PRJ-NO-DROP-001`:** giữ nguyên đủ **`25/25` mã (`0/25` đóng hẳn)** (`F-KEY`, `F-493`, `F-539a`, `F-539b`, `F-539c`, `F-BT`, `F-PROMPT`, `F-ML`, `F-TOTAL`, `F-545`, `F-546/547`, `F-496`, `F-GON`, `F-QT`, `S-HT`, `S-KEY`, `S-PROMPT`, `S-ML`, `S-LIVE`, `S-DEV`, `S-TOTALVAR`, `S-DASH`, `S-HIST`, `S-EVAL1`, `S1-REF`). Đang trực `task-4136` tối nay `22:48 VN` (`S-DASH v1.2`).
