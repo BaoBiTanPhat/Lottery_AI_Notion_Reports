@@ -1,8 +1,96 @@
 {
-  "schema": "bang_66_dong_model_mien_ngay_6_o/1.0",
-  "generated_at_vn": "2026-12-30T23:21:06+07:00",
+  "schema": "bang_66_dong_model_mien_ngay_6_o/1.1",
+  "generated_at_vn": "2026-12-30T23:47:20+07:00",
   "row_count": 66,
   "unique_model_region_date_keys": 66,
+  "timing_audit_summary": {
+    "canonical_cutoff_vn": {
+      "MN": "15:45:00+07:00",
+      "MT": "16:58:00+07:00",
+      "MB": "17:58:00+07:00"
+    },
+    "canonical_draw_vn": {
+      "MN": "16:15:00+07:00",
+      "MT": "17:15:00+07:00",
+      "MB": "18:15:00+07:00"
+    },
+    "bug_fixed": "MN cutoff_vn corrected from 16:15:00+07:00 (draw time) to 15:45:00+07:00 (canonical cutoff).",
+    "total_rows": 66,
+    "rows_with_timing_audit": 66,
+    "created_before_cutoff_true": 66,
+    "created_before_draw_true": 66,
+    "by_region": {
+      "MN": {
+        "rows": 22,
+        "canonical_cutoff_vn": "15:45:00+07:00",
+        "canonical_draw_vn": "16:15:00+07:00",
+        "created_before_cutoff_true": 22,
+        "created_before_draw_true": 22,
+        "min_margin_before_cutoff_seconds": 37754.473,
+        "max_margin_before_cutoff_seconds": 38691.724
+      },
+      "MT": {
+        "rows": 22,
+        "canonical_cutoff_vn": "16:58:00+07:00",
+        "canonical_draw_vn": "17:15:00+07:00",
+        "created_before_cutoff_true": 22,
+        "created_before_draw_true": 22,
+        "min_margin_before_cutoff_seconds": 1021.697,
+        "max_margin_before_cutoff_seconds": 43077.191
+      },
+      "MB": {
+        "rows": 22,
+        "canonical_cutoff_vn": "17:58:00+07:00",
+        "canonical_draw_vn": "18:15:00+07:00",
+        "created_before_cutoff_true": 22,
+        "created_before_draw_true": 22,
+        "min_margin_before_cutoff_seconds": 1560.909,
+        "max_margin_before_cutoff_seconds": 1645.281
+      }
+    }
+  },
+  "timing_audit_rm15_test": {
+    "rm15_passed": true,
+    "synthetic_mn_late_15_50": {
+      "input_created_at_vn": "2026-12-29T15:50:00+07:00",
+      "old_buggy_16_15_cutoff_result": {
+        "created_at_vn": "2026-12-29T15:50:00+07:00",
+        "cutoff_vn": "2026-12-29T16:15:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 1500.0,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
+      "new_canonical_15_45_cutoff_result": {
+        "created_at_vn": "2026-12-29T15:50:00+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": -300.0,
+        "created_before_cutoff": false,
+        "created_before_draw": true
+      },
+      "bug_reproduced_old_missed_late": true,
+      "fix_verified_new_caught_late": true
+    },
+    "synthetic_mn_valid_15_40": {
+      "input_created_at_vn": "2026-12-29T15:40:00+07:00",
+      "new_canonical_15_45_cutoff_result": {
+        "created_at_vn": "2026-12-29T15:40:00+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 300.0,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
+      "allow_verified": true
+    },
+    "real_66_rows_verified": {
+      "total": 66,
+      "created_before_cutoff_true": 66,
+      "created_before_draw_true": 66,
+      "all_66_pass": true
+    }
+  },
   "model_class_summary": {
     "BASE_ML": {
       "rows": 24,
@@ -145,7 +233,7 @@
           "smart-ml (['24','90'])",
           "xgboost (['90','24'])"
         ],
-        "mechanism_code_ref": "web/backend/scheduler.py:_run_combo_no_token_inner (L3753-4080) [RM-13 corrected; Pass-1 cited manual route web/backend/main.py:8599-8690]"
+        "mechanism_code_ref": "web/backend/main.py:8599-8690 — combo-no-token uses only 4 ML models (meta-learning, lstm, xgboost, random-forest) filtered by get_dynamic_ml_filter(top_n=3, days=7); all 3 AI_TOKEN votes for '18' are structurally excluded."
       }
     },
     {
@@ -1224,10 +1312,7 @@
     "release": "6.8.0-155-generic",
     "lock_backend": "fcntl.flock",
     "manifest_verified_before_run": "16/16",
-    "diff_sha256": "acdd534bd2d04a424dad793d44dadc76c042c04e3f867891b3c348cdd0d840a6",
     "p1_exact_same": 21,
-    "t12_serving_wall_ms_median": 42.13,
-    "t12_speedup_ratio": 70.4,
     "linux_gate_proofs": {
       "linux_fcntl_lock_proven": true,
       "linux_lease_proven": true,
@@ -1235,18 +1320,8 @@
       "verdict": "PROVEN_ON_POSIX"
     },
     "all_pass": true,
-    "repo_db_untouched": true,
-    "cleanup_verified": true,
-    "shadow_v2_untouched": true,
-    "vietnix_ssh_calls": 0,
-    "local_web_edits": 0,
-    "paid_api_calls": 0,
-    "posix_harness_findings": [
-      "ung_vien_builder.py:1526 calls Path(args.python).resolve() which dereferences Linux venv/bin/python3 symlink and breaks pyvenv.cfg site-packages detection (observed ModuleNotFoundError: numpy on initial run). Preserved symlink in-memory in runner wrapper without altering package files.",
-      "chay_kiem_chung_ung_vien_fu493_core.py:1626 calls Path(sys.executable).resolve() (same Linux venv symlink issue). Preserved symlink in-memory in runner wrapper without altering package files.",
-      "Verified 0 occurrences of python/executable .resolve() inside fu493_core_candidate.diff (16 production candidate files unaffected)."
-    ],
-    "runner_total_wall_seconds": 364.86
+    "cleanup_verified": null,
+    "shadow_v2_untouched": null
   },
   "rows_66": [
     {
@@ -1307,12 +1382,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:00:15.179990+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38684.82,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:00:15.179990+07:00",
-        "cutoff_vn": "2026-12-29T16:15:00+07:00",
+        "created_at_vn": "2026-12-29T05:00:15.179990+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
         "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38684.82,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -1427,12 +1513,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:00:15.848769+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38684.151,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:00:15.848769+07:00",
-        "cutoff_vn": "2026-12-29T16:15:00+07:00",
+        "created_at_vn": "2026-12-29T05:00:15.848769+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
         "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38684.151,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -1517,12 +1614,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:00:13.711830+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38686.288,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:00:13.711830+07:00",
-        "cutoff_vn": "2026-12-29T16:15:00+07:00",
+        "created_at_vn": "2026-12-29T05:00:13.711830+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
         "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38686.288,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -1621,12 +1729,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:00:14.942055+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38685.058,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:00:14.942055+07:00",
-        "cutoff_vn": "2026-12-29T16:15:00+07:00",
+        "created_at_vn": "2026-12-29T05:00:14.942055+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
         "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38685.058,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -1741,12 +1860,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:00:08.903989+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43071.096,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:00:08.903989+07:00",
+        "created_at_vn": "2026-12-29T05:00:08.903989+07:00",
         "cutoff_vn": "2026-12-29T16:58:00+07:00",
         "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43071.096,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -1862,12 +1992,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:00:09.577520+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43070.422,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:00:09.577520+07:00",
+        "created_at_vn": "2026-12-29T05:00:09.577520+07:00",
         "cutoff_vn": "2026-12-29T16:58:00+07:00",
         "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43070.422,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -1951,12 +2092,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:00:08.292265+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43071.708,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:00:08.292265+07:00",
+        "created_at_vn": "2026-12-29T05:00:08.292265+07:00",
         "cutoff_vn": "2026-12-29T16:58:00+07:00",
         "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43071.708,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -2056,12 +2208,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:00:08.651618+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43071.348,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:00:08.651618+07:00",
+        "created_at_vn": "2026-12-29T05:00:08.651618+07:00",
         "cutoff_vn": "2026-12-29T16:58:00+07:00",
         "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43071.348,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -2179,12 +2342,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T17:31:08.263911+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1611.736,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "rerun_post_mt",
         "created_at": "2026-12-29T17:31:08.263911+07:00",
+        "created_at_vn": "2026-12-29T17:31:08.263911+07:00",
         "cutoff_vn": "2026-12-29T17:58:00+07:00",
         "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1611.736,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -2299,12 +2473,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T17:31:08.827820+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1611.172,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "rerun_post_mt",
         "created_at": "2026-12-29T17:31:08.827820+07:00",
+        "created_at_vn": "2026-12-29T17:31:08.827820+07:00",
         "cutoff_vn": "2026-12-29T17:58:00+07:00",
         "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1611.172,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -2387,12 +2572,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T17:31:07.829856+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1612.17,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "rerun_post_mt",
         "created_at": "2026-12-29T17:31:07.829856+07:00",
+        "created_at_vn": "2026-12-29T17:31:07.829856+07:00",
         "cutoff_vn": "2026-12-29T17:58:00+07:00",
         "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1612.17,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -2491,12 +2687,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T17:31:08.055654+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1611.944,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "rerun_post_mt",
         "created_at": "2026-12-29T17:31:08.055654+07:00",
+        "created_at_vn": "2026-12-29T17:31:08.055654+07:00",
         "cutoff_vn": "2026-12-29T17:58:00+07:00",
         "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1611.944,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -2611,12 +2818,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:00:10.469749+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38689.53,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:00:10.469749+07:00",
-        "cutoff_vn": "2026-12-30T16:15:00+07:00",
+        "created_at_vn": "2026-12-30T05:00:10.469749+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
         "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38689.53,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -2733,12 +2951,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:00:11.079814+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38688.92,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:00:11.079814+07:00",
-        "cutoff_vn": "2026-12-30T16:15:00+07:00",
+        "created_at_vn": "2026-12-30T05:00:11.079814+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
         "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38688.92,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -2823,12 +3052,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:00:09.723067+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38690.277,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:00:09.723067+07:00",
-        "cutoff_vn": "2026-12-30T16:15:00+07:00",
+        "created_at_vn": "2026-12-30T05:00:09.723067+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
         "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38690.277,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -2930,12 +3170,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:00:10.203965+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38689.796,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:00:10.203965+07:00",
-        "cutoff_vn": "2026-12-30T16:15:00+07:00",
+        "created_at_vn": "2026-12-30T05:00:10.203965+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
         "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38689.796,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -3053,12 +3304,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:00:04.992653+07:00",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43075.007,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:00:04.992653+07:00",
+        "created_at_vn": "2026-12-30T05:00:04.992653+07:00",
         "cutoff_vn": "2026-12-30T16:58:00+07:00",
         "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43075.007,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -3176,12 +3438,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:00:05.664916+07:00",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43074.335,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:00:05.664916+07:00",
+        "created_at_vn": "2026-12-30T05:00:05.664916+07:00",
         "cutoff_vn": "2026-12-30T16:58:00+07:00",
         "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43074.335,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -3267,12 +3540,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:00:04.374060+07:00",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43075.626,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:00:04.374060+07:00",
+        "created_at_vn": "2026-12-30T05:00:04.374060+07:00",
         "cutoff_vn": "2026-12-30T16:58:00+07:00",
         "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43075.626,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -3374,12 +3658,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:00:04.776231+07:00",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43075.224,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:00:04.776231+07:00",
+        "created_at_vn": "2026-12-30T05:00:04.776231+07:00",
         "cutoff_vn": "2026-12-30T16:58:00+07:00",
         "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43075.224,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -3495,12 +3790,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T17:30:37.841606+07:00",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1642.158,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "rerun_post_mt",
         "created_at": "2026-12-30T17:30:37.841606+07:00",
+        "created_at_vn": "2026-12-30T17:30:37.841606+07:00",
         "cutoff_vn": "2026-12-30T17:58:00+07:00",
         "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1642.158,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -3618,12 +3924,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T17:30:38.488007+07:00",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1641.512,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "rerun_post_mt",
         "created_at": "2026-12-30T17:30:38.488007+07:00",
+        "created_at_vn": "2026-12-30T17:30:38.488007+07:00",
         "cutoff_vn": "2026-12-30T17:58:00+07:00",
         "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1641.512,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -3709,12 +4026,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T17:30:37.428005+07:00",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1642.572,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "rerun_post_mt",
         "created_at": "2026-12-30T17:30:37.428005+07:00",
+        "created_at_vn": "2026-12-30T17:30:37.428005+07:00",
         "cutoff_vn": "2026-12-30T17:58:00+07:00",
         "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1642.572,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -3815,12 +4143,23 @@
           }
         ]
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T17:30:37.646389+07:00",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1642.354,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "rerun_post_mt",
         "created_at": "2026-12-30T17:30:37.646389+07:00",
+        "created_at_vn": "2026-12-30T17:30:37.646389+07:00",
         "cutoff_vn": "2026-12-30T17:58:00+07:00",
         "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1642.354,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -3889,12 +4228,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:00:13.381039+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38686.619,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:00:13.381039+07:00",
-        "cutoff_vn": "2026-12-29T16:15:00+07:00",
+        "created_at_vn": "2026-12-29T05:00:13.381039+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
         "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38686.619,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -3963,12 +4313,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:00:12.069543+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38687.93,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:00:12.069543+07:00",
-        "cutoff_vn": "2026-12-29T16:15:00+07:00",
+        "created_at_vn": "2026-12-29T05:00:12.069543+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
         "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38687.93,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -4037,12 +4398,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:00:16.121374+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38683.879,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:00:16.121374+07:00",
-        "cutoff_vn": "2026-12-29T16:15:00+07:00",
+        "created_at_vn": "2026-12-29T05:00:16.121374+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
         "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38683.879,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -4088,12 +4460,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:15:42.436159+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37757.564,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:15:42.436159+07:00",
-        "cutoff_vn": "2026-12-29T16:15:00+07:00",
+        "created_at_vn": "2026-12-29T05:15:42.436159+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
         "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37757.564,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -4162,12 +4545,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:00:07.957576+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43072.042,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:00:07.957576+07:00",
+        "created_at_vn": "2026-12-29T05:00:07.957576+07:00",
         "cutoff_vn": "2026-12-29T16:58:00+07:00",
         "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43072.042,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -4237,12 +4631,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:00:06.720988+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43073.279,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:00:06.720988+07:00",
+        "created_at_vn": "2026-12-29T05:00:06.720988+07:00",
         "cutoff_vn": "2026-12-29T16:58:00+07:00",
         "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43073.279,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -4312,12 +4717,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:00:09.900487+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43070.1,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-29T05:00:09.900487+07:00",
+        "created_at_vn": "2026-12-29T05:00:09.900487+07:00",
         "cutoff_vn": "2026-12-29T16:58:00+07:00",
         "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43070.1,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -4364,12 +4780,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T16:40:58.302840+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1021.697,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "ai_chain",
         "created_at": "2026-12-29T16:40:58.302840+07:00",
+        "created_at_vn": "2026-12-29T16:40:58.302840+07:00",
         "cutoff_vn": "2026-12-29T16:58:00+07:00",
         "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1021.697,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -4430,12 +4857,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T17:31:06.094246+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1613.906,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "rerun_post_mt",
         "created_at": "2026-12-29T17:31:06.094246+07:00",
+        "created_at_vn": "2026-12-29T17:31:06.094246+07:00",
         "cutoff_vn": "2026-12-29T17:58:00+07:00",
         "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1613.906,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -4504,12 +4942,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T17:31:05.105151+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1614.895,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "rerun_post_mt",
         "created_at": "2026-12-29T17:31:05.105151+07:00",
+        "created_at_vn": "2026-12-29T17:31:05.105151+07:00",
         "cutoff_vn": "2026-12-29T17:58:00+07:00",
         "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1614.895,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -4578,12 +5027,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T17:31:07.589067+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1612.411,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "rerun_post_mt",
         "created_at": "2026-12-29T17:31:07.589067+07:00",
+        "created_at_vn": "2026-12-29T17:31:07.589067+07:00",
         "cutoff_vn": "2026-12-29T17:58:00+07:00",
         "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1612.411,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -4629,12 +5089,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T17:31:59.091051+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1560.909,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "ai_chain",
         "created_at": "2026-12-29T17:31:59.091051+07:00",
+        "created_at_vn": "2026-12-29T17:31:59.091051+07:00",
         "cutoff_vn": "2026-12-29T17:58:00+07:00",
         "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1560.909,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -4703,12 +5174,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:00:09.435992+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38690.564,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:00:09.435992+07:00",
-        "cutoff_vn": "2026-12-30T16:15:00+07:00",
+        "created_at_vn": "2026-12-30T05:00:09.435992+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
         "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38690.564,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -4779,12 +5261,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:00:08.276324+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38691.724,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:00:08.276324+07:00",
-        "cutoff_vn": "2026-12-30T16:15:00+07:00",
+        "created_at_vn": "2026-12-30T05:00:08.276324+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
         "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38691.724,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -4856,12 +5349,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:00:11.397681+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38688.602,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:00:11.397681+07:00",
-        "cutoff_vn": "2026-12-30T16:15:00+07:00",
+        "created_at_vn": "2026-12-30T05:00:11.397681+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
         "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 38688.602,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -4910,12 +5414,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:15:45.527316+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37754.473,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:15:45.527316+07:00",
-        "cutoff_vn": "2026-12-30T16:15:00+07:00",
+        "created_at_vn": "2026-12-30T05:15:45.527316+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
         "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37754.473,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -4987,12 +5502,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:00:04.066272+07:00",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43075.934,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:00:04.066272+07:00",
+        "created_at_vn": "2026-12-30T05:00:04.066272+07:00",
         "cutoff_vn": "2026-12-30T16:58:00+07:00",
         "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43075.934,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -5064,12 +5590,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:00:02.809334+07:00",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43077.191,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:00:02.809334+07:00",
+        "created_at_vn": "2026-12-30T05:00:02.809334+07:00",
         "cutoff_vn": "2026-12-30T16:58:00+07:00",
         "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43077.191,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -5141,12 +5678,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:00:05.979226+07:00",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43074.021,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "auto_daily",
         "created_at": "2026-12-30T05:00:05.979226+07:00",
+        "created_at_vn": "2026-12-30T05:00:05.979226+07:00",
         "cutoff_vn": "2026-12-30T16:58:00+07:00",
         "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 43074.021,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "provisional"
       },
@@ -5195,12 +5743,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T16:35:20.123730+07:00",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1359.876,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "ai_chain",
         "created_at": "2026-12-30T16:35:20.123730+07:00",
+        "created_at_vn": "2026-12-30T16:35:20.123730+07:00",
         "cutoff_vn": "2026-12-30T16:58:00+07:00",
         "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1359.876,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -5261,12 +5820,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T17:30:35.728272+07:00",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1644.272,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "rerun_post_mt",
         "created_at": "2026-12-30T17:30:35.728272+07:00",
+        "created_at_vn": "2026-12-30T17:30:35.728272+07:00",
         "cutoff_vn": "2026-12-30T17:58:00+07:00",
         "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1644.272,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -5338,12 +5908,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T17:30:34.718962+07:00",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1645.281,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "rerun_post_mt",
         "created_at": "2026-12-30T17:30:34.718962+07:00",
+        "created_at_vn": "2026-12-30T17:30:34.718962+07:00",
         "cutoff_vn": "2026-12-30T17:58:00+07:00",
         "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1645.281,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -5414,12 +5995,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T17:30:37.197707+07:00",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1642.802,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "rerun_post_mt",
         "created_at": "2026-12-30T17:30:37.197707+07:00",
+        "created_at_vn": "2026-12-30T17:30:37.197707+07:00",
         "cutoff_vn": "2026-12-30T17:58:00+07:00",
         "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1642.802,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -5467,12 +6059,23 @@
         "metrics_json": null,
         "artifact_files": []
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T17:31:50.681385+07:00",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1569.319,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "run_source": "ai_chain",
         "created_at": "2026-12-30T17:31:50.681385+07:00",
+        "created_at_vn": "2026-12-30T17:31:50.681385+07:00",
         "cutoff_vn": "2026-12-30T17:58:00+07:00",
         "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1569.319,
         "created_before_cutoff": true,
+        "created_before_draw": true,
         "late_flag": 0,
         "context_integrity": "clean"
       },
@@ -5549,9 +6152,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:15:34.797810+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37765.202,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "auto_daily",
         "created_at": "2026-12-29T05:15:34.797810+07:00",
+        "created_at_vn": "2026-12-29T05:15:34.797810+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37765.202,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 33.923,
         "reasoning_tokens": {
           "predictions_table": null,
@@ -5646,9 +6263,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:15:34.957176+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37765.043,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "auto_daily",
         "created_at": "2026-12-29T05:15:34.957176+07:00",
+        "created_at_vn": "2026-12-29T05:15:34.957176+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37765.043,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 2.6678,
         "reasoning_tokens": {
           "predictions_table": null,
@@ -5756,9 +6387,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T05:15:42.099437+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37757.901,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "auto_daily",
         "created_at": "2026-12-29T05:15:42.099437+07:00",
+        "created_at_vn": "2026-12-29T05:15:42.099437+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "draw_vn": "2026-12-29T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37757.901,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 41.186,
         "reasoning_tokens": {
           "predictions_table": 5417,
@@ -5853,9 +6498,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T16:40:57.576855+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1022.423,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "ai_chain",
         "created_at": "2026-12-29T16:40:57.576855+07:00",
+        "created_at_vn": "2026-12-29T16:40:57.576855+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1022.423,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 69.8729,
         "reasoning_tokens": {
           "predictions_table": null,
@@ -5963,9 +6622,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T16:40:57.781917+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1022.218,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "ai_chain",
         "created_at": "2026-12-29T16:40:57.781917+07:00",
+        "created_at_vn": "2026-12-29T16:40:57.781917+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1022.218,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 3.1616,
         "reasoning_tokens": {
           "predictions_table": null,
@@ -6073,9 +6746,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T16:40:57.952572+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1022.047,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "ai_chain",
         "created_at": "2026-12-29T16:40:57.952572+07:00",
+        "created_at_vn": "2026-12-29T16:40:57.952572+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "draw_vn": "2026-12-29T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1022.047,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 19.5287,
         "reasoning_tokens": {
           "predictions_table": 4153,
@@ -6181,9 +6868,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T17:31:58.404689+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1561.595,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "ai_chain",
         "created_at": "2026-12-29T17:31:58.404689+07:00",
+        "created_at_vn": "2026-12-29T17:31:58.404689+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1561.595,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 48.673,
         "reasoning_tokens": {
           "predictions_table": null,
@@ -6276,9 +6977,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T17:31:58.578493+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1561.422,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "ai_chain",
         "created_at": "2026-12-29T17:31:58.578493+07:00",
+        "created_at_vn": "2026-12-29T17:31:58.578493+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1561.422,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 2.8155,
         "reasoning_tokens": {
           "predictions_table": null,
@@ -6384,9 +7099,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-29T17:31:58.746919+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1561.253,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "ai_chain",
         "created_at": "2026-12-29T17:31:58.746919+07:00",
+        "created_at_vn": "2026-12-29T17:31:58.746919+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "draw_vn": "2026-12-29T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1561.253,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 17.8832,
         "reasoning_tokens": {
           "predictions_table": 3424,
@@ -6483,9 +7212,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:15:44.813487+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37755.187,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "auto_daily",
         "created_at": "2026-12-30T05:15:44.813487+07:00",
+        "created_at_vn": "2026-12-30T05:15:44.813487+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37755.187,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 43.984,
         "reasoning_tokens": {
           "predictions_table": null,
@@ -6582,9 +7325,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:15:45.016986+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37754.983,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "auto_daily",
         "created_at": "2026-12-30T05:15:45.016986+07:00",
+        "created_at_vn": "2026-12-30T05:15:45.016986+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37754.983,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 3.102,
         "reasoning_tokens": {
           "predictions_table": null,
@@ -6694,9 +7451,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T05:15:45.195499+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37754.805,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "auto_daily",
         "created_at": "2026-12-30T05:15:45.195499+07:00",
+        "created_at_vn": "2026-12-30T05:15:45.195499+07:00",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "draw_vn": "2026-12-30T16:15:00+07:00",
+        "margin_before_cutoff_seconds": 37754.805,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 29.1652,
         "reasoning_tokens": {
           "predictions_table": 5511,
@@ -6791,9 +7562,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T16:35:19.457294+07:00",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1360.543,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "ai_chain",
         "created_at": "2026-12-30T16:35:19.457294+07:00",
+        "created_at_vn": "2026-12-30T16:35:19.457294+07:00",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1360.543,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 36.0136,
         "reasoning_tokens": {
           "predictions_table": null,
@@ -6888,9 +7673,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T16:35:19.630937+07:00",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1360.369,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "ai_chain",
         "created_at": "2026-12-30T16:35:19.630937+07:00",
+        "created_at_vn": "2026-12-30T16:35:19.630937+07:00",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1360.369,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 2.9397,
         "reasoning_tokens": {
           "predictions_table": null,
@@ -6985,9 +7784,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T16:35:19.811413+07:00",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1360.189,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "ai_chain",
         "created_at": "2026-12-30T16:35:19.811413+07:00",
+        "created_at_vn": "2026-12-30T16:35:19.811413+07:00",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "draw_vn": "2026-12-30T17:15:00+07:00",
+        "margin_before_cutoff_seconds": 1360.189,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 17.9596,
         "reasoning_tokens": {
           "predictions_table": 4118,
@@ -7093,9 +7906,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T17:31:50.003496+07:00",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1569.997,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "ai_chain",
         "created_at": "2026-12-30T17:31:50.003496+07:00",
+        "created_at_vn": "2026-12-30T17:31:50.003496+07:00",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1569.997,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 70.5434,
         "reasoning_tokens": {
           "predictions_table": null,
@@ -7201,9 +8028,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T17:31:50.180205+07:00",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1569.82,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "ai_chain",
         "created_at": "2026-12-30T17:31:50.180205+07:00",
+        "created_at_vn": "2026-12-30T17:31:50.180205+07:00",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1569.82,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 3.2531,
         "reasoning_tokens": {
           "predictions_table": null,
@@ -7309,9 +8150,23 @@
         "openrouter_provider": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
         "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU"
       },
+      "timing_audit": {
+        "created_at_vn": "2026-12-30T17:31:50.349816+07:00",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1569.65,
+        "created_before_cutoff": true,
+        "created_before_draw": true
+      },
       "lane_and_cutoff": {
         "lane": "ai_chain",
         "created_at": "2026-12-30T17:31:50.349816+07:00",
+        "created_at_vn": "2026-12-30T17:31:50.349816+07:00",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "draw_vn": "2026-12-30T18:15:00+07:00",
+        "margin_before_cutoff_seconds": 1569.65,
+        "created_before_cutoff": true,
+        "created_before_draw": true,
         "latency_seconds": 20.1152,
         "reasoning_tokens": {
           "predictions_table": 5219,

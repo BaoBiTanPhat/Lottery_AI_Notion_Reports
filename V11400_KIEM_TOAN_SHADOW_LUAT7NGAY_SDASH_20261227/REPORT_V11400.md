@@ -1618,3 +1618,12 @@ Quét toàn bộ `predictions >= 2026-08-01` (không trễ, không `shadow_auto_
 - **Hiện vật bằng chứng công khai (`evidence_mo_xe_6_o_20261230/`, `0` `.py`, `0` đường dẫn gốc máy chủ, `0` IPv4, `0` email, `0` bí mật):** `bang_66_dong_model_mien_ngay_6_o_20261230.json`, `ket_qua_tuyen1_total_20261230.json`, `ket_qua_tuyen2_ml_20261230.json`, `ket_qua_tuyen3_ai_prompt_20261230.json`, `ket_qua_tuyen4_final_phuc_hermes_20261230.json`, `ket_qua_phan_bien_doc_lap_4_o_lech_20261230.json`, `ket_qua_lab_linux_fu493_core_20261230.json`; cập nhật `evidence_ngay2_20261230/score_summary_2026-12-30.json` (schema **`1.4`**).
 
 TanPhatAI cần làm: kiểm độc lập `4/4` ca lệch (`bang_66_dong` & `ket_qua_phan_bien_doc_lap`), đối chiếu `378/804` dương tính giả `1`-ULP (`RUNNER-LOG-01`), rà `FU-493-CORE` Linux lab (`PROVEN_ON_POSIX`, `CHƯA_CÀI_WEBAPP`, ghi nhận `.resolve()` chỉ ở test harness), xác nhận `Pilot v1.4` (`5/84` · `5/82` · `N/A`), và giữ nguyên **`26/26` mã (`0` đóng)** cho tới đủ mốc `D0/D+1/D+3/D+7`.
+---
+
+## 37. Phụ lục cập nhật `30/12 23:55 VN` — Đính chính `PRJ-RETRACTION-001` cho nhãn `MN cutoff_vn` & trỏ sang `V11401`
+
+- **Chỗ gốc:** `evidence_mo_xe_6_o_20261230/bang_66_dong_model_mien_ngay_6_o_20261230.json` (bản `schema 1.0`, đăng tại commit `17ed488`, `30/12/2026`).
+- **Nguyên văn câu/nhãn sai:** các bản ghi `MN` trong `lane_and_cutoff` ghi `"cutoff_vn": "2026-12-29T16:15:00+07:00"` (và `2026-12-30T16:15:00+07:00`) — tức dùng **giờ xổ `16:15`** làm giờ khóa.
+- **Điều đúng kèm phép đo tái lập:** giờ khóa chuẩn `MN` là **`15:45:00+07:00`**, tách biệt giờ xổ **`16:15:00+07:00`**. Đã cập nhật `bang_66_dong_model_mien_ngay_6_o_20261230.json` lên **`schema 1.1`** (`66/66` dòng đủ `timing_audit`: `created_at_vn`, `cutoff_vn`, `draw_vn`, `margin_before_cutoff_seconds`, `created_before_cutoff`, `created_before_draw`). Kiểm `RM-15`: giả lập `MN 15:50:00` bị chặn đúng (`created_before_cutoff=False`, `-300,0s`); toàn bộ `66/66` bản ghi thật `29–30/12` đều `created_before_cutoff=True` (bản ghi `MN` đều tạo lúc `05:00–05:15`).
+- **Quyết định bị ảnh hưởng:** **không** quyết định nào đổi trạng thái hợp lệ/muộn trên `29–30/12`, nhưng sửa dứt điểm trước khi dùng bảng cho các ngày sau.
+- **Báo cáo đầy đủ lượt mổ GỐC sinh số vs NGỌN `TOTAL`, bản sao `RUNNER-LOG-01 v2`, phiếu riêng `F-PROMPT-C`, `428` ô tách `GỐC/NGỌN` & nêu rõ `FU-551`:** xem [REPORT_V11401.md](../V11401_MO_XE_GOC_SINH_SO_VA_TACH_GOC_NGON_20261231/REPORT_V11401.md).

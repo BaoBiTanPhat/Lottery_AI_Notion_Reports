@@ -1,0 +1,2294 @@
+{
+  "schema": "kiem_ban_sao_runner_log_01_va_fpc/1.0",
+  "generated_at_vn": "2026-12-30T23:49:01+07:00",
+  "constraints_honored": {
+    "paid_api_cost_usd": 0.0,
+    "edits_to_web": 0,
+    "ssh_writes": 0,
+    "locked_files_modified": 0,
+    "live_b_modified": 0
+  },
+  "part_a_runner_log_01_v2": {
+    "rm15_synthetic_test": {
+      "rm15_passed": true,
+      "case_1_metadata_1ulp_false_positive": {
+        "old": [
+          "52"
+        ],
+        "new": [],
+        "mode": "METADATA_EVENTS"
+      },
+      "case_2_metadata_mt_factor_1_0": {
+        "old": [],
+        "new": [
+          "42"
+        ],
+        "mode": "METADATA_EVENTS"
+      },
+      "case_3_fallback_within_decimal_tol": {
+        "old": [
+          "11"
+        ],
+        "new": [],
+        "mode": "DECIMAL_FALLBACK_NO_METADATA"
+      },
+      "case_4_fallback_real_drift_exceeds_tol": {
+        "old": [
+          "77"
+        ],
+        "new": [
+          "77"
+        ],
+        "mode": "DECIMAL_FALLBACK_NO_METADATA"
+      }
+    },
+    "scope": {
+      "historical_bundles": 804,
+      "historical_candidate_numbers": 7928,
+      "live_29_30_bundles": 6,
+      "total_bundle_evaluations": 810,
+      "unique_date_region_cells": 807,
+      "overlap_date_region_cells": [
+        "2026-12-29_MB",
+        "2026-12-29_MN",
+        "2026-12-29_MT"
+      ],
+      "metadata_present_bundles_hist": 744,
+      "pre_pp1_no_metadata_bundles_hist": 60
+    },
+    "old_detector_gt_1e4": {
+      "false_positive_1ulp_only_events_empty_bundles": 378,
+      "false_positive_1ulp_any_events_empty_bundles": 386,
+      "false_positive_1ulp_numbers": 553,
+      "false_positive_post_pp1_multi_voter_bundles": 10,
+      "false_positive_post_pp1_multi_voter_numbers": 10,
+      "false_positive_post_pp1_multi_voter_details": [
+        {
+          "date": "2026-05-01",
+          "region": "MN",
+          "number": "51",
+          "len_components": 7,
+          "voter_count_field": 7,
+          "components_truncated": false,
+          "stored": 0.1479,
+          "comp_sum": 0.1477,
+          "abs_diff": 0.0002,
+          "theoretical_max_rounding_err": 0.0004
+        },
+        {
+          "date": "2026-06-05",
+          "region": "MT",
+          "number": "46",
+          "len_components": 5,
+          "voter_count_field": 5,
+          "components_truncated": false,
+          "stored": 0.1405,
+          "comp_sum": 0.1407,
+          "abs_diff": 0.0002,
+          "theoretical_max_rounding_err": 0.0003
+        },
+        {
+          "date": "2026-06-11",
+          "region": "MB",
+          "number": "75",
+          "len_components": 8,
+          "voter_count_field": 9,
+          "components_truncated": true,
+          "stored": 0.2659,
+          "comp_sum": 0.2251,
+          "abs_diff": 0.0408,
+          "theoretical_max_rounding_err": 0.00045
+        },
+        {
+          "date": "2026-06-29",
+          "region": "MT",
+          "number": "78",
+          "len_components": 4,
+          "voter_count_field": 4,
+          "components_truncated": false,
+          "stored": 0.1084,
+          "comp_sum": 0.1082,
+          "abs_diff": 0.0002,
+          "theoretical_max_rounding_err": 0.00025
+        },
+        {
+          "date": "2026-07-22",
+          "region": "MN",
+          "number": "20",
+          "len_components": 5,
+          "voter_count_field": 5,
+          "components_truncated": false,
+          "stored": 0.0971,
+          "comp_sum": 0.0973,
+          "abs_diff": 0.0002,
+          "theoretical_max_rounding_err": 0.0003
+        },
+        {
+          "date": "2026-08-20",
+          "region": "MN",
+          "number": "72",
+          "len_components": 4,
+          "voter_count_field": 4,
+          "components_truncated": false,
+          "stored": 0.106,
+          "comp_sum": 0.1058,
+          "abs_diff": 0.0002,
+          "theoretical_max_rounding_err": 0.00025
+        },
+        {
+          "date": "2026-09-01",
+          "region": "MN",
+          "number": "21",
+          "len_components": 5,
+          "voter_count_field": 5,
+          "components_truncated": false,
+          "stored": 0.1626,
+          "comp_sum": 0.1628,
+          "abs_diff": 0.0002,
+          "theoretical_max_rounding_err": 0.0003
+        },
+        {
+          "date": "2026-09-16",
+          "region": "MT",
+          "number": "01",
+          "len_components": 7,
+          "voter_count_field": 7,
+          "components_truncated": false,
+          "stored": 0.2337,
+          "comp_sum": 0.2339,
+          "abs_diff": 0.0002,
+          "theoretical_max_rounding_err": 0.0004
+        },
+        {
+          "date": "2026-12-03",
+          "region": "MN",
+          "number": "07",
+          "len_components": 6,
+          "voter_count_field": 6,
+          "components_truncated": false,
+          "stored": 0.4103,
+          "comp_sum": 0.4105,
+          "abs_diff": 0.0002,
+          "theoretical_max_rounding_err": 0.00035
+        },
+        {
+          "date": "2026-12-07",
+          "region": "MN",
+          "number": "10",
+          "len_components": 5,
+          "voter_count_field": 5,
+          "components_truncated": false,
+          "stored": 0.3528,
+          "comp_sum": 0.353,
+          "abs_diff": 0.0002,
+          "theoretical_max_rounding_err": 0.0003
+        }
+      ],
+      "pre_pp1_gt_00011_bundles": 4,
+      "pre_pp1_gt_00011_details": [
+        {
+          "date": "2026-04-09",
+          "region": "MN",
+          "number": "32",
+          "len_components": 8,
+          "voter_count_field": 9,
+          "stored": 0.456,
+          "comp_sum": 0.3742,
+          "abs_diff": 0.0818
+        },
+        {
+          "date": "2026-04-14",
+          "region": "MT",
+          "number": "31",
+          "len_components": 8,
+          "voter_count_field": 9,
+          "stored": 0.3052,
+          "comp_sum": 0.2859,
+          "abs_diff": 0.0193
+        },
+        {
+          "date": "2026-04-23",
+          "region": "MN",
+          "number": "60",
+          "len_components": 8,
+          "voter_count_field": 9,
+          "stored": 0.1966,
+          "comp_sum": 0.1852,
+          "abs_diff": 0.0114
+        },
+        {
+          "date": "2026-04-23",
+          "region": "MT",
+          "number": "72",
+          "len_components": 8,
+          "voter_count_field": 12,
+          "stored": 0.3532,
+          "comp_sum": 0.1473,
+          "abs_diff": 0.2059
+        }
+      ],
+      "real_pp1_bundles_total": 156,
+      "real_pp1_bundles_with_any_flag": 148,
+      "real_pp1_bundles_completely_missed_mt_factor_1_0": 8,
+      "real_pp1_bundles_missed_list": [
+        {
+          "date": "2026-07-09",
+          "region": "MT",
+          "factors": [
+            1.0
+          ],
+          "events_numbers": [
+            "16",
+            "40"
+          ]
+        },
+        {
+          "date": "2026-07-15",
+          "region": "MT",
+          "factors": [
+            1.0
+          ],
+          "events_numbers": [
+            "19"
+          ]
+        },
+        {
+          "date": "2026-07-23",
+          "region": "MT",
+          "factors": [
+            1.0
+          ],
+          "events_numbers": [
+            "54",
+            "61"
+          ]
+        },
+        {
+          "date": "2026-08-11",
+          "region": "MT",
+          "factors": [
+            1.0
+          ],
+          "events_numbers": [
+            "37"
+          ]
+        },
+        {
+          "date": "2026-08-15",
+          "region": "MT",
+          "factors": [
+            1.0
+          ],
+          "events_numbers": [
+            "02"
+          ]
+        },
+        {
+          "date": "2026-08-22",
+          "region": "MT",
+          "factors": [
+            1.0
+          ],
+          "events_numbers": [
+            "82"
+          ]
+        },
+        {
+          "date": "2026-08-27",
+          "region": "MT",
+          "factors": [
+            1.0
+          ],
+          "events_numbers": [
+            "68"
+          ]
+        },
+        {
+          "date": "2026-08-29",
+          "region": "MT",
+          "factors": [
+            1.0
+          ],
+          "events_numbers": [
+            "02"
+          ]
+        }
+      ],
+      "real_pp1_numbers_total": 189,
+      "real_pp1_numbers_missed_mt_factor_1_0": 17,
+      "real_pp1_bundles_with_at_least_one_missed_number": 15,
+      "live_29_30_false_positive_count": 2,
+      "live_29_30_details": [
+        {
+          "date": "2026-12-29",
+          "region": "MN",
+          "mode": "METADATA_EVENTS",
+          "events_count": 0,
+          "old_flagged": [],
+          "new_flagged": []
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MT",
+          "mode": "METADATA_EVENTS",
+          "events_count": 0,
+          "old_flagged": [],
+          "new_flagged": []
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MB",
+          "mode": "METADATA_EVENTS",
+          "events_count": 0,
+          "old_flagged": [
+            "52"
+          ],
+          "new_flagged": []
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MN",
+          "mode": "METADATA_EVENTS",
+          "events_count": 0,
+          "old_flagged": [],
+          "new_flagged": []
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MT",
+          "mode": "METADATA_EVENTS",
+          "events_count": 0,
+          "old_flagged": [],
+          "new_flagged": []
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MB",
+          "mode": "METADATA_EVENTS",
+          "events_count": 0,
+          "old_flagged": [
+            "10"
+          ],
+          "new_flagged": []
+        }
+      ]
+    },
+    "new_detector_v2": {
+      "false_positive_1ulp_bundles": 0,
+      "false_positive_1ulp_ratio": "0/386",
+      "false_positive_post_pp1_events_empty_bundles": 0,
+      "live_29_30_false_positive_count": 0,
+      "live_29_30_false_positive_ratio": "0/2",
+      "real_pp1_bundles_caught": "156/156",
+      "real_pp1_numbers_caught": "189/189",
+      "pre_pp1_fallback_flagged_count": 4,
+      "pre_pp1_fallback_flagged_details": [
+        {
+          "date": "2026-04-09",
+          "region": "MN",
+          "number": "32",
+          "len_components": 8,
+          "voter_count_field": 9,
+          "components_truncated": true,
+          "stored": 0.456,
+          "comp_sum": 0.3742
+        },
+        {
+          "date": "2026-04-14",
+          "region": "MT",
+          "number": "31",
+          "len_components": 8,
+          "voter_count_field": 9,
+          "components_truncated": true,
+          "stored": 0.3052,
+          "comp_sum": 0.2859
+        },
+        {
+          "date": "2026-04-23",
+          "region": "MN",
+          "number": "60",
+          "len_components": 8,
+          "voter_count_field": 9,
+          "components_truncated": true,
+          "stored": 0.1966,
+          "comp_sum": 0.1852
+        },
+        {
+          "date": "2026-04-23",
+          "region": "MT",
+          "number": "72",
+          "len_components": 8,
+          "voter_count_field": 12,
+          "components_truncated": true,
+          "stored": 0.3532,
+          "comp_sum": 0.1473
+        }
+      ],
+      "max_score_diff_across_all_810": 0.0,
+      "lo2_changed_count_across_all_810": 0
+    },
+    "subtle_findings": [
+      "OLD missed 8 bundles completely (no flag on any number) and missed 17 individual MT factor=1.0 event numbers across 15 bundles (7 of those 15 bundles had another incidental number flagged by 1-ULP).",
+      "All 5 large discrepancies (>0.001) across the 804 bundles (4 pre-PP1 + 1 post-PP1 2026-06-11 MB #75) occur where len(score_breakdown.components)==8 while voter_count>8 (component list truncation in score_breakdown), NOT PP-1 drift.",
+      "2026-12-29 (MN/MT/MB) appears in both the 804 gz snapshot and the 6 live bundles => 810 bundle evaluations cover 807 unique date-region cells."
+    ]
+  },
+  "part_b_a_fix_f_prompt_c": {
+    "diff_file": "patch_f_prompt_c_khong_cong_dup_total.diff",
+    "diff_bytes": 8130,
+    "diff_sha256_raw": "ae80790558da1fb8a11932e8cfb7818fbd1e9017450696cd83ce604891959e66",
+    "diff_sha256_lf": "ae80790558da1fb8a11932e8cfb7818fbd1e9017450696cd83ce604891959e66",
+    "diff_sha16": "ae80790558da1fb8",
+    "diff_sha16_matches_expected": true,
+    "git_apply_check_rc": 0,
+    "git_apply_check_stderr": "",
+    "historical_804_result": {
+      "label": "historical_804_bundles_20260406_20261229",
+      "total_bundles": 804,
+      "clean_bundles_count": 788,
+      "clean_a_fix_eq_b0_count": 788,
+      "clean_a_fix_eq_a_live_count": 688,
+      "clean_a_fix_ne_a_live_due_to_b0_trace_count": 100,
+      "clean_a_fix_ne_a_live_date_span": [
+        "2026-06-01",
+        "2026-11-14"
+      ],
+      "clean_a_fix_ne_a_live_due_to_b0_trace_samples": [
+        {
+          "date": "2026-06-01",
+          "region": "MT",
+          "A_LIVE": [
+            "83",
+            "39"
+          ],
+          "B0_A_TRACE": [
+            "39",
+            "99"
+          ],
+          "A_FIX": [
+            "39",
+            "99"
+          ],
+          "b0_mismatch_stage": "POST_RANKING_UNEXPLAINED"
+        },
+        {
+          "date": "2026-06-02",
+          "region": "MN",
+          "A_LIVE": [
+            "39",
+            "26"
+          ],
+          "B0_A_TRACE": [
+            "26",
+            "07"
+          ],
+          "A_FIX": [
+            "26",
+            "07"
+          ],
+          "b0_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED"
+        },
+        {
+          "date": "2026-06-03",
+          "region": "MB",
+          "A_LIVE": [
+            "40",
+            "29"
+          ],
+          "B0_A_TRACE": [
+            "29",
+            "40"
+          ],
+          "A_FIX": [
+            "29",
+            "40"
+          ],
+          "b0_mismatch_stage": "POST_RANKING_UNEXPLAINED"
+        },
+        {
+          "date": "2026-06-03",
+          "region": "MN",
+          "A_LIVE": [
+            "47",
+            "53"
+          ],
+          "B0_A_TRACE": [
+            "53",
+            "47"
+          ],
+          "A_FIX": [
+            "53",
+            "47"
+          ],
+          "b0_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1"
+        },
+        {
+          "date": "2026-06-04",
+          "region": "MB",
+          "A_LIVE": [
+            "94",
+            "16"
+          ],
+          "B0_A_TRACE": [
+            "16",
+            "24"
+          ],
+          "A_FIX": [
+            "16",
+            "24"
+          ],
+          "b0_mismatch_stage": "POST_RANKING_UNEXPLAINED"
+        },
+        {
+          "date": "2026-06-04",
+          "region": "MT",
+          "A_LIVE": [
+            "42",
+            "87"
+          ],
+          "B0_A_TRACE": [
+            "87",
+            "42"
+          ],
+          "A_FIX": [
+            "87",
+            "42"
+          ],
+          "b0_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1"
+        },
+        {
+          "date": "2026-06-05",
+          "region": "MN",
+          "A_LIVE": [
+            "61",
+            "16"
+          ],
+          "B0_A_TRACE": [
+            "16",
+            "61"
+          ],
+          "A_FIX": [
+            "16",
+            "61"
+          ],
+          "b0_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED"
+        },
+        {
+          "date": "2026-06-07",
+          "region": "MB",
+          "A_LIVE": [
+            "16",
+            "69"
+          ],
+          "B0_A_TRACE": [
+            "69",
+            "16"
+          ],
+          "A_FIX": [
+            "69",
+            "16"
+          ],
+          "b0_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1"
+        },
+        {
+          "date": "2026-06-09",
+          "region": "MB",
+          "A_LIVE": [
+            "39",
+            "71"
+          ],
+          "B0_A_TRACE": [
+            "71",
+            "87"
+          ],
+          "A_FIX": [
+            "71",
+            "87"
+          ],
+          "b0_mismatch_stage": "POST_RANKING_UNEXPLAINED"
+        },
+        {
+          "date": "2026-06-09",
+          "region": "MN",
+          "A_LIVE": [
+            "61",
+            "94"
+          ],
+          "B0_A_TRACE": [
+            "94",
+            "50"
+          ],
+          "A_FIX": [
+            "94",
+            "50"
+          ],
+          "b0_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED"
+        }
+      ],
+      "max_score_diff_clean_top3": 0.0,
+      "direct_sb_duplicate_entries_count": 16,
+      "triggered_bundles_count": 16,
+      "triggered_bundles_pre_2026_08_01": 13,
+      "triggered_bundles_post_2026_08_01": 3,
+      "b0_changed_count_among_triggered": 2,
+      "a_changed_count_among_triggered": 8,
+      "triggered_bundles": [
+        {
+          "date": "2026-04-28",
+          "region": "MN",
+          "window_tag": "PRE_2026_08_01",
+          "is_known_3_case": false,
+          "sb_duplicates": [
+            {
+              "number": "64",
+              "model": "gpt-5-mini",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0077
+                },
+                {
+                  "position": "top2",
+                  "score": 0.0062
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-04-28",
+              "region": "MN",
+              "prediction_id": 11111,
+              "model": "gpt-5-mini",
+              "raw_main_numbers": "[\"64\", \"64\"]",
+              "verdict": "SKIP",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 0,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.0062,
+          "A_LIVE": [
+            "19",
+            "79"
+          ],
+          "B0_A_TRACE": [
+            "19",
+            "79"
+          ],
+          "A_FIX": [
+            "19",
+            "79"
+          ],
+          "a_changed_by_fix": false,
+          "b0_changed_by_fix": false,
+          "top3_before_fix": [
+            {
+              "number": "19",
+              "score": 0.1264
+            },
+            {
+              "number": "79",
+              "score": 0.1216
+            },
+            {
+              "number": "20",
+              "score": 0.1068
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "19",
+              "score": 0.1264
+            },
+            {
+              "number": "79",
+              "score": 0.1216
+            },
+            {
+              "number": "20",
+              "score": 0.1068
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 29,
+            "A_LIVE_score": {
+              "lo2": [
+                "19",
+                "79"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "19",
+                "79"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            }
+          }
+        },
+        {
+          "date": "2026-05-21",
+          "region": "MT",
+          "window_tag": "PRE_2026_08_01",
+          "is_known_3_case": false,
+          "sb_duplicates": [
+            {
+              "number": "97",
+              "model": "gemini-2.5-pro",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0048
+                },
+                {
+                  "position": "top2",
+                  "score": 0.0042
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-05-21",
+              "region": "MT",
+              "prediction_id": 14594,
+              "model": "gemini-2.5-pro",
+              "raw_main_numbers": "[\"97\", \"97\"]",
+              "verdict": "SKIP",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 2,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.0042,
+          "A_LIVE": [
+            "76",
+            "60"
+          ],
+          "B0_A_TRACE": [
+            "76",
+            "60"
+          ],
+          "A_FIX": [
+            "76",
+            "60"
+          ],
+          "a_changed_by_fix": false,
+          "b0_changed_by_fix": false,
+          "top3_before_fix": [
+            {
+              "number": "76",
+              "score": 0.262
+            },
+            {
+              "number": "60",
+              "score": 0.2467
+            },
+            {
+              "number": "33",
+              "score": 0.0473
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "76",
+              "score": 0.262
+            },
+            {
+              "number": "60",
+              "score": 0.2467
+            },
+            {
+              "number": "33",
+              "score": 0.0473
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 39,
+            "A_LIVE_score": {
+              "lo2": [
+                "76",
+                "60"
+              ],
+              "bt_hit": 0,
+              "st_hits": 1,
+              "st_ge1": 1
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "76",
+                "60"
+              ],
+              "bt_hit": 0,
+              "st_hits": 1,
+              "st_ge1": 1
+            }
+          }
+        },
+        {
+          "date": "2026-05-22",
+          "region": "MT",
+          "window_tag": "PRE_2026_08_01",
+          "is_known_3_case": false,
+          "sb_duplicates": [
+            {
+              "number": "86",
+              "model": "gemini-2.5-pro",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0032
+                },
+                {
+                  "position": "top2",
+                  "score": 0.0028
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-05-22",
+              "region": "MT",
+              "prediction_id": 14744,
+              "model": "gemini-2.5-pro",
+              "raw_main_numbers": "[\"86\", \"86\"]",
+              "verdict": "SKIP",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 0,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.0028,
+          "A_LIVE": [
+            "76",
+            "52"
+          ],
+          "B0_A_TRACE": [
+            "76",
+            "52"
+          ],
+          "A_FIX": [
+            "76",
+            "52"
+          ],
+          "a_changed_by_fix": false,
+          "b0_changed_by_fix": false,
+          "top3_before_fix": [
+            {
+              "number": "76",
+              "score": 0.2623
+            },
+            {
+              "number": "52",
+              "score": 0.1712
+            },
+            {
+              "number": "20",
+              "score": 0.0627
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "76",
+              "score": 0.2623
+            },
+            {
+              "number": "52",
+              "score": 0.1712
+            },
+            {
+              "number": "20",
+              "score": 0.0627
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 31,
+            "A_LIVE_score": {
+              "lo2": [
+                "76",
+                "52"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "76",
+                "52"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            }
+          }
+        },
+        {
+          "date": "2026-06-16",
+          "region": "MT",
+          "window_tag": "PRE_2026_08_01",
+          "is_known_3_case": false,
+          "sb_duplicates": [
+            {
+              "number": "92",
+              "model": "deepseek-reasoner",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0056
+                },
+                {
+                  "position": "top2",
+                  "score": 0.0048
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-06-16",
+              "region": "MT",
+              "prediction_id": 18545,
+              "model": "deepseek-reasoner",
+              "raw_main_numbers": "[\"92\", \"92\"]",
+              "verdict": "SKIP",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 2,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.0048,
+          "A_LIVE": [
+            "62",
+            "42"
+          ],
+          "B0_A_TRACE": [
+            "42",
+            "37"
+          ],
+          "A_FIX": [
+            "42",
+            "37"
+          ],
+          "a_changed_by_fix": true,
+          "b0_changed_by_fix": false,
+          "top3_before_fix": [
+            {
+              "number": "42",
+              "score": 0.138
+            },
+            {
+              "number": "37",
+              "score": 0.1237
+            },
+            {
+              "number": "13",
+              "score": 0.1156
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "42",
+              "score": 0.138
+            },
+            {
+              "number": "37",
+              "score": 0.1237
+            },
+            {
+              "number": "13",
+              "score": 0.1156
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 29,
+            "A_LIVE_score": {
+              "lo2": [
+                "62",
+                "42"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "42",
+                "37"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            }
+          }
+        },
+        {
+          "date": "2026-07-07",
+          "region": "MB",
+          "window_tag": "PRE_2026_08_01",
+          "is_known_3_case": false,
+          "sb_duplicates": [
+            {
+              "number": "42",
+              "model": "claude-opus-4-6",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0039
+                },
+                {
+                  "position": "top2",
+                  "score": 0.0032
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-07-07",
+              "region": "MB",
+              "prediction_id": 21681,
+              "model": "claude-opus-4-6",
+              "raw_main_numbers": "[\"42\", \"42\"]",
+              "verdict": "SKIP",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 1,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.0032,
+          "A_LIVE": [
+            "87",
+            "73"
+          ],
+          "B0_A_TRACE": [
+            "62",
+            "87"
+          ],
+          "A_FIX": [
+            "62",
+            "87"
+          ],
+          "a_changed_by_fix": true,
+          "b0_changed_by_fix": false,
+          "top3_before_fix": [
+            {
+              "number": "62",
+              "score": 0.1428
+            },
+            {
+              "number": "87",
+              "score": 0.0991
+            },
+            {
+              "number": "08",
+              "score": 0.071
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "62",
+              "score": 0.1428
+            },
+            {
+              "number": "87",
+              "score": 0.0991
+            },
+            {
+              "number": "08",
+              "score": 0.071
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 22,
+            "A_LIVE_score": {
+              "lo2": [
+                "87",
+                "73"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "62",
+                "87"
+              ],
+              "bt_hit": 1,
+              "st_hits": 1,
+              "st_ge1": 1
+            }
+          }
+        },
+        {
+          "date": "2026-07-08",
+          "region": "MB",
+          "window_tag": "PRE_2026_08_01",
+          "is_known_3_case": false,
+          "sb_duplicates": [
+            {
+              "number": "81",
+              "model": "deepseek-reasoner",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0205
+                },
+                {
+                  "position": "top2",
+                  "score": 0.0178
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-07-08",
+              "region": "MB",
+              "prediction_id": 21812,
+              "model": "deepseek-reasoner",
+              "raw_main_numbers": "[\"81\", \"81\"]",
+              "verdict": "CHOT_HA",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 1,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.0178,
+          "A_LIVE": [
+            "44",
+            "10"
+          ],
+          "B0_A_TRACE": [
+            "44",
+            "77"
+          ],
+          "A_FIX": [
+            "44",
+            "77"
+          ],
+          "a_changed_by_fix": true,
+          "b0_changed_by_fix": false,
+          "top3_before_fix": [
+            {
+              "number": "44",
+              "score": 0.094
+            },
+            {
+              "number": "77",
+              "score": 0.077
+            },
+            {
+              "number": "10",
+              "score": 0.0634
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "44",
+              "score": 0.094
+            },
+            {
+              "number": "77",
+              "score": 0.077
+            },
+            {
+              "number": "10",
+              "score": 0.0634
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 22,
+            "A_LIVE_score": {
+              "lo2": [
+                "44",
+                "10"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "44",
+                "77"
+              ],
+              "bt_hit": 0,
+              "st_hits": 1,
+              "st_ge1": 1
+            }
+          }
+        },
+        {
+          "date": "2026-07-09",
+          "region": "MT",
+          "window_tag": "PRE_2026_08_01",
+          "is_known_3_case": false,
+          "sb_duplicates": [
+            {
+              "number": "16",
+              "model": "gpt-5-mini",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0174
+                },
+                {
+                  "position": "top2",
+                  "score": 0.0151
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-07-09",
+              "region": "MT",
+              "prediction_id": 21902,
+              "model": "gpt-5-mini",
+              "raw_main_numbers": "[\"16\", \"16\"]",
+              "verdict": "CHOT_HA",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 0,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.0151,
+          "A_LIVE": [
+            "59",
+            "40"
+          ],
+          "B0_A_TRACE": [
+            "40",
+            "59"
+          ],
+          "A_FIX": [
+            "40",
+            "59"
+          ],
+          "a_changed_by_fix": true,
+          "b0_changed_by_fix": false,
+          "top3_before_fix": [
+            {
+              "number": "40",
+              "score": 0.1788
+            },
+            {
+              "number": "59",
+              "score": 0.1014
+            },
+            {
+              "number": "65",
+              "score": 0.0847
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "40",
+              "score": 0.1788
+            },
+            {
+              "number": "59",
+              "score": 0.1014
+            },
+            {
+              "number": "65",
+              "score": 0.0847
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 45,
+            "A_LIVE_score": {
+              "lo2": [
+                "59",
+                "40"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "40",
+                "59"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            }
+          }
+        },
+        {
+          "date": "2026-07-12",
+          "region": "MT",
+          "window_tag": "PRE_2026_08_01",
+          "is_known_3_case": false,
+          "sb_duplicates": [
+            {
+              "number": "03",
+              "model": "gpt-5-mini",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0133
+                },
+                {
+                  "position": "top2",
+                  "score": 0.0116
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-07-12",
+              "region": "MT",
+              "prediction_id": 22292,
+              "model": "gpt-5-mini",
+              "raw_main_numbers": "[\"03\", \"03\"]",
+              "verdict": "CHOT_HA",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 0,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.0116,
+          "A_LIVE": [
+            "64",
+            "10"
+          ],
+          "B0_A_TRACE": [
+            "64",
+            "40"
+          ],
+          "A_FIX": [
+            "64",
+            "40"
+          ],
+          "a_changed_by_fix": true,
+          "b0_changed_by_fix": false,
+          "top3_before_fix": [
+            {
+              "number": "64",
+              "score": 0.2212
+            },
+            {
+              "number": "40",
+              "score": 0.1083
+            },
+            {
+              "number": "03",
+              "score": 0.1019
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "64",
+              "score": 0.2212
+            },
+            {
+              "number": "40",
+              "score": 0.1083
+            },
+            {
+              "number": "10",
+              "score": 0.097
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 44,
+            "A_LIVE_score": {
+              "lo2": [
+                "64",
+                "10"
+              ],
+              "bt_hit": 1,
+              "st_hits": 2,
+              "st_ge1": 1
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "64",
+                "40"
+              ],
+              "bt_hit": 1,
+              "st_hits": 1,
+              "st_ge1": 1
+            }
+          }
+        },
+        {
+          "date": "2026-07-17",
+          "region": "MB",
+          "window_tag": "PRE_2026_08_01",
+          "is_known_3_case": false,
+          "sb_duplicates": [
+            {
+              "number": "46",
+              "model": "gpt-5.4",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0136
+                },
+                {
+                  "position": "top2",
+                  "score": 0.0112
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-07-17",
+              "region": "MB",
+              "prediction_id": 22985,
+              "model": "gpt-5.4",
+              "raw_main_numbers": "[\"46\", \"46\"]",
+              "verdict": "CHOT_HA",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 0,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.0112,
+          "A_LIVE": [
+            "34",
+            "86"
+          ],
+          "B0_A_TRACE": [
+            "34",
+            "43"
+          ],
+          "A_FIX": [
+            "34",
+            "43"
+          ],
+          "a_changed_by_fix": true,
+          "b0_changed_by_fix": false,
+          "top3_before_fix": [
+            {
+              "number": "34",
+              "score": 0.1021
+            },
+            {
+              "number": "43",
+              "score": 0.0898
+            },
+            {
+              "number": "25",
+              "score": 0.047
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "34",
+              "score": 0.1021
+            },
+            {
+              "number": "43",
+              "score": 0.0898
+            },
+            {
+              "number": "25",
+              "score": 0.047
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 22,
+            "A_LIVE_score": {
+              "lo2": [
+                "34",
+                "86"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "34",
+                "43"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            }
+          }
+        },
+        {
+          "date": "2026-07-22",
+          "region": "MB",
+          "window_tag": "PRE_2026_08_01",
+          "is_known_3_case": false,
+          "sb_duplicates": [
+            {
+              "number": "82",
+              "model": "gemini-2.5-pro",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0231
+                },
+                {
+                  "position": "top2",
+                  "score": 0.0201
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-07-22",
+              "region": "MB",
+              "prediction_id": 23649,
+              "model": "gemini-2.5-pro",
+              "raw_main_numbers": "[\"82\", \"82\"]",
+              "verdict": "CHOT_HA",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 1,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.0201,
+          "A_LIVE": [
+            "97",
+            "82"
+          ],
+          "B0_A_TRACE": [
+            "97",
+            "82"
+          ],
+          "A_FIX": [
+            "97",
+            "06"
+          ],
+          "a_changed_by_fix": true,
+          "b0_changed_by_fix": true,
+          "top3_before_fix": [
+            {
+              "number": "97",
+              "score": 0.1126
+            },
+            {
+              "number": "82",
+              "score": 0.0431
+            },
+            {
+              "number": "06",
+              "score": 0.0412
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "97",
+              "score": 0.1126
+            },
+            {
+              "number": "06",
+              "score": 0.0412
+            },
+            {
+              "number": "47",
+              "score": 0.0382
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 23,
+            "A_LIVE_score": {
+              "lo2": [
+                "97",
+                "82"
+              ],
+              "bt_hit": 0,
+              "st_hits": 1,
+              "st_ge1": 1
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "97",
+                "06"
+              ],
+              "bt_hit": 0,
+              "st_hits": 1,
+              "st_ge1": 1
+            }
+          }
+        },
+        {
+          "date": "2026-07-26",
+          "region": "MN",
+          "window_tag": "PRE_2026_08_01",
+          "is_known_3_case": false,
+          "sb_duplicates": [
+            {
+              "number": "43",
+              "model": "gemini-2.5-flash",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.006
+                },
+                {
+                  "position": "top2",
+                  "score": 0.0048
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-07-26",
+              "region": "MN",
+              "prediction_id": 24104,
+              "model": "gemini-2.5-flash",
+              "raw_main_numbers": "[\"43\", \"43\"]",
+              "verdict": "SKIP",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 1,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.0048,
+          "A_LIVE": [
+            "50",
+            "14"
+          ],
+          "B0_A_TRACE": [
+            "50",
+            "14"
+          ],
+          "A_FIX": [
+            "50",
+            "14"
+          ],
+          "a_changed_by_fix": false,
+          "b0_changed_by_fix": false,
+          "top3_before_fix": [
+            {
+              "number": "50",
+              "score": 0.1124
+            },
+            {
+              "number": "14",
+              "score": 0.0851
+            },
+            {
+              "number": "62",
+              "score": 0.0827
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "50",
+              "score": 0.1124
+            },
+            {
+              "number": "14",
+              "score": 0.0851
+            },
+            {
+              "number": "62",
+              "score": 0.0827
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 42,
+            "A_LIVE_score": {
+              "lo2": [
+                "50",
+                "14"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "50",
+                "14"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            }
+          }
+        },
+        {
+          "date": "2026-07-28",
+          "region": "MN",
+          "window_tag": "PRE_2026_08_01",
+          "is_known_3_case": false,
+          "sb_duplicates": [
+            {
+              "number": "96",
+              "model": "gemini-2.5-flash",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0059
+                },
+                {
+                  "position": "top2",
+                  "score": 0.0047
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-07-28",
+              "region": "MN",
+              "prediction_id": 24369,
+              "model": "gemini-2.5-flash",
+              "raw_main_numbers": "[\"96\", \"96\"]",
+              "verdict": "SKIP",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 3,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.0047,
+          "A_LIVE": [
+            "95",
+            "54"
+          ],
+          "B0_A_TRACE": [
+            "95",
+            "54"
+          ],
+          "A_FIX": [
+            "95",
+            "54"
+          ],
+          "a_changed_by_fix": false,
+          "b0_changed_by_fix": false,
+          "top3_before_fix": [
+            {
+              "number": "95",
+              "score": 0.1143
+            },
+            {
+              "number": "54",
+              "score": 0.0685
+            },
+            {
+              "number": "96",
+              "score": 0.0608
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "95",
+              "score": 0.1143
+            },
+            {
+              "number": "54",
+              "score": 0.0685
+            },
+            {
+              "number": "96",
+              "score": 0.0568
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 32,
+            "A_LIVE_score": {
+              "lo2": [
+                "95",
+                "54"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "95",
+                "54"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            }
+          }
+        },
+        {
+          "date": "2026-07-30",
+          "region": "MN",
+          "window_tag": "PRE_2026_08_01",
+          "is_known_3_case": false,
+          "sb_duplicates": [
+            {
+              "number": "98",
+              "model": "gemini-2.5-flash",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0166
+                },
+                {
+                  "position": "top2",
+                  "score": 0.0133
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-07-30",
+              "region": "MN",
+              "prediction_id": 24631,
+              "model": "gemini-2.5-flash",
+              "raw_main_numbers": "[\"98\", \"98\"]",
+              "verdict": "CHOT_HA",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 3,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.0133,
+          "A_LIVE": [
+            "86",
+            "31"
+          ],
+          "B0_A_TRACE": [
+            "86",
+            "31"
+          ],
+          "A_FIX": [
+            "86",
+            "31"
+          ],
+          "a_changed_by_fix": false,
+          "b0_changed_by_fix": false,
+          "top3_before_fix": [
+            {
+              "number": "86",
+              "score": 0.1265
+            },
+            {
+              "number": "31",
+              "score": 0.1032
+            },
+            {
+              "number": "36",
+              "score": 0.072
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "86",
+              "score": 0.1265
+            },
+            {
+              "number": "31",
+              "score": 0.1032
+            },
+            {
+              "number": "36",
+              "score": 0.072
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 37,
+            "A_LIVE_score": {
+              "lo2": [
+                "86",
+                "31"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "86",
+                "31"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            }
+          }
+        },
+        {
+          "date": "2026-09-06",
+          "region": "MB",
+          "window_tag": "POST_2026_08_01",
+          "is_known_3_case": true,
+          "sb_duplicates": [
+            {
+              "number": "45",
+              "model": "deepseek-reasoner",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0156
+                },
+                {
+                  "position": "top2",
+                  "score": 0.0128
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-09-06",
+              "region": "MB",
+              "prediction_id": 29721,
+              "model": "deepseek-reasoner",
+              "raw_main_numbers": "[\"45\", \"45\"]",
+              "verdict": "CHON_CAN_THAN",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 0,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.0128,
+          "A_LIVE": [
+            "13",
+            "98"
+          ],
+          "B0_A_TRACE": [
+            "13",
+            "98"
+          ],
+          "A_FIX": [
+            "13",
+            "98"
+          ],
+          "a_changed_by_fix": false,
+          "b0_changed_by_fix": false,
+          "top3_before_fix": [
+            {
+              "number": "13",
+              "score": 0.1128
+            },
+            {
+              "number": "98",
+              "score": 0.0894
+            },
+            {
+              "number": "60",
+              "score": 0.0752
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "13",
+              "score": 0.1128
+            },
+            {
+              "number": "98",
+              "score": 0.0894
+            },
+            {
+              "number": "60",
+              "score": 0.0752
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 25,
+            "A_LIVE_score": {
+              "lo2": [
+                "13",
+                "98"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "13",
+                "98"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            }
+          }
+        },
+        {
+          "date": "2026-09-06",
+          "region": "MT",
+          "window_tag": "POST_2026_08_01",
+          "is_known_3_case": true,
+          "sb_duplicates": [
+            {
+              "number": "20",
+              "model": "claude-opus-4-6",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0138
+                },
+                {
+                  "position": "top2",
+                  "score": 0.012
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-09-06",
+              "region": "MT",
+              "prediction_id": 29679,
+              "model": "claude-opus-4-6",
+              "raw_main_numbers": "[\"20\", \"20\"]",
+              "verdict": "SKIP",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 0,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.012,
+          "A_LIVE": [
+            "39",
+            "20"
+          ],
+          "B0_A_TRACE": [
+            "39",
+            "20"
+          ],
+          "A_FIX": [
+            "39",
+            "66"
+          ],
+          "a_changed_by_fix": true,
+          "b0_changed_by_fix": true,
+          "top3_before_fix": [
+            {
+              "number": "39",
+              "score": 0.1306
+            },
+            {
+              "number": "20",
+              "score": 0.0731
+            },
+            {
+              "number": "66",
+              "score": 0.071
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "39",
+              "score": 0.1306
+            },
+            {
+              "number": "66",
+              "score": 0.071
+            },
+            {
+              "number": "20",
+              "score": 0.0611
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 40,
+            "A_LIVE_score": {
+              "lo2": [
+                "39",
+                "20"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "39",
+                "66"
+              ],
+              "bt_hit": 0,
+              "st_hits": 0,
+              "st_ge1": 0
+            }
+          }
+        },
+        {
+          "date": "2026-09-30",
+          "region": "MB",
+          "window_tag": "POST_2026_08_01",
+          "is_known_3_case": true,
+          "sb_duplicates": [
+            {
+              "number": "64",
+              "model": "gpt-oss-120b",
+              "components": [
+                {
+                  "position": "top1",
+                  "score": 0.0264
+                },
+                {
+                  "position": "top2",
+                  "score": 0.023
+                }
+              ]
+            }
+          ],
+          "duplicate_predictions": [
+            {
+              "date": "2026-09-30",
+              "region": "MB",
+              "prediction_id": 32157,
+              "model": "gpt-oss-120b",
+              "raw_main_numbers": "[\"64\", \"64\"]",
+              "verdict": "UNKNOWN",
+              "entered_score_breakdown_dup": true
+            }
+          ],
+          "malformed_in_cell_count": 0,
+          "a_fix_triggered_by_runner": true,
+          "score_removed_from_duplicate_top2": 0.023,
+          "A_LIVE": [
+            "91",
+            "89"
+          ],
+          "B0_A_TRACE": [
+            "91",
+            "89"
+          ],
+          "A_FIX": [
+            "91",
+            "89"
+          ],
+          "a_changed_by_fix": false,
+          "b0_changed_by_fix": false,
+          "top3_before_fix": [
+            {
+              "number": "91",
+              "score": 0.0628
+            },
+            {
+              "number": "89",
+              "score": 0.0495
+            },
+            {
+              "number": "64",
+              "score": 0.0494
+            }
+          ],
+          "top3_after_fix": [
+            {
+              "number": "91",
+              "score": 0.0628
+            },
+            {
+              "number": "89",
+              "score": 0.0495
+            },
+            {
+              "number": "70",
+              "score": 0.0478
+            }
+          ],
+          "draw_scores": {
+            "winning_tails_count": 23,
+            "A_LIVE_score": {
+              "lo2": [
+                "91",
+                "89"
+              ],
+              "bt_hit": 1,
+              "st_hits": 1,
+              "st_ge1": 1
+            },
+            "A_FIX_score": {
+              "lo2": [
+                "91",
+                "89"
+              ],
+              "bt_hit": 1,
+              "st_hits": 1,
+              "st_ge1": 1
+            }
+          }
+        }
+      ],
+      "duplicate_predictions_not_in_sb_dup": [
+        {
+          "date": "2026-05-13",
+          "region": "MB",
+          "prediction_id": 13411,
+          "model": "claude-opus-4-20250514",
+          "raw_main_numbers": "[\"54\", \"54\"]",
+          "verdict": "SKIP",
+          "entered_score_breakdown_dup": false
+        },
+        {
+          "date": "2026-05-16",
+          "region": "MB",
+          "prediction_id": 13869,
+          "model": "claude-opus-4-20250514",
+          "raw_main_numbers": "[\"03\", \"03\"]",
+          "verdict": "SKIP",
+          "entered_score_breakdown_dup": false
+        },
+        {
+          "date": "2026-07-31",
+          "region": "MB",
+          "prediction_id": 24828,
+          "model": "gpt-5-mini",
+          "raw_main_numbers": "[\"28\", \"28\"]",
+          "verdict": "SKIP",
+          "entered_score_breakdown_dup": false
+        }
+      ],
+      "malformed_predictions_reasons": {
+        "diagnostic_empty_or_malformed": 46,
+        "empty_list": 157
+      },
+      "malformed_entered_score_breakdown_count": 0,
+      "malformed_entered_score_breakdown": []
+    },
+    "live_6_result": {
+      "label": "live_6_bundles_20261229_20261230",
+      "total_bundles": 6,
+      "clean_bundles_count": 6,
+      "clean_a_fix_eq_b0_count": 6,
+      "clean_a_fix_eq_a_live_count": 6,
+      "clean_a_fix_ne_a_live_due_to_b0_trace_count": 0,
+      "clean_a_fix_ne_a_live_date_span": [],
+      "clean_a_fix_ne_a_live_due_to_b0_trace_samples": [],
+      "max_score_diff_clean_top3": 0.0,
+      "direct_sb_duplicate_entries_count": 0,
+      "triggered_bundles_count": 0,
+      "triggered_bundles_pre_2026_08_01": 0,
+      "triggered_bundles_post_2026_08_01": 0,
+      "b0_changed_count_among_triggered": 0,
+      "a_changed_count_among_triggered": 0,
+      "triggered_bundles": [],
+      "duplicate_predictions_not_in_sb_dup": [],
+      "malformed_predictions_reasons": {},
+      "malformed_entered_score_breakdown_count": 0,
+      "malformed_entered_score_breakdown": []
+    },
+    "known_3_cases_post_2026_08_01_confirmed": [
+      "2026-09-06_MB",
+      "2026-09-06_MT",
+      "2026-09-30_MB"
+    ],
+    "honest_evidence_scope": "6/6 ô live sạch ngày 29–30/12/2026 CHỈ chứng minh không hồi quy (non-regression: A_FIX == A_LIVE, max_score_diff_clean == 0.0), KHÔNG chứng minh kích hoạt nhánh sửa lỗi trên dữ liệu sống. Bằng chứng kích hoạt thật nằm ở lịch sử snapshot 804 ô (16 ô có cộng đúp trong score_breakdown: 13 ô trước 2026-08-01 + 3 ô từ 2026-08-01 trở đi).",
+    "note_gz_columns": "Bảng predictions trong snapshot gz không mang các cột late/run_source/analysis_text, nên kiểm malformed dựa trên main_numbers + verdict_reason; còn score_breakdown kiểm trực tiếp mọi cặp trùng (number, model) đã thực sự đi vào TOTAL."
+  },
+  "security_scan": {
+    "root_hits": 0,
+    "ipv4_hits": 0,
+    "secret_hits": 0,
+    "email_hits": 0,
+    "sec_clean": true
+  }
+}
