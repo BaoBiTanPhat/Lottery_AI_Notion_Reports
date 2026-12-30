@@ -1536,3 +1536,85 @@ Quét toàn bộ `predictions >= 2026-08-01` (không trễ, không `shadow_auto_
 | **Kế hoạch kế tiếp — `F-ML` (`task-4825`) & `B-WAVE1` / `Pilot`** | Kiểm cổng `A2/B` cho `Retrain 03/01/2027` trước hạn `31/12 20:00 VN`; giữ nguyên đo `15` ngày `B-WAVE1` & `Pilot v2.1b`. | Đã giữ nguyên `task-4825` (`31/12 19:20 VN`), `4/4` daemon `B-WAVE1`, `3/3` daemon `Pilot v2.1b`; giữ nguyên đủ **`26/26` mã (`0` đã đóng)** trong Mục `7.A`. | Chạy `task-4825` `31/12 19:20` (chỉ hoãn `B` nếu `A2` thiếu); giữ đo `B-WAVE1` tới `12/01/2027` (đọc `13–14/01/2027`). | **Agent Code** | **`31/12 19:20`** · **`12–14/01/2027`** |
 
 - **Hiện vật bằng chứng công khai (`evidence_ngay2_20261230/`, `0` `.py`, `0` đường dẫn gốc máy chủ, `0` IPv4, `0` bí mật):** `B-WAVE1__2026-12-30__{MN,MT,MB}__{seal,score_v1}.json` (`6` phiếu) · `ket_qua_kiem_chuoi_van_hanh_va_khop_phieu_20261230.json` · `bao_cao_doi_chieu_a_vs_b_20261229.json` · `goi_doi_chieu_ngay2_20261230.json` · `score_summary_2026-12-30.json`.
+---
+
+## 36. Phụ lục cập nhật `30/12 ~23:25 VN` — Mổ xẻ gốc→ngọn `6/6` ô live (`29–30/12`), giải xong `4/4` ca lệch điểm (`B1`/`B3`), căn nguyên `RUNNER-LOG-01`, sửa `Pilot v1.4` & biên nhận `FU-493-CORE` Linux lab cách ly (`PROVEN_ON_POSIX`)
+
+> **Phạm vi & ranh giới cứng:** `$0,00` API trả phí mới · `0` sửa `web/` · `0` ghi/deploy/restart `vietnix` · `0` sửa `4` tệp khóa (`chay_ung_vien_b_song_song.py` LF `3fc5ff5c…`, `ma_tran_2x2_cap40_fpc_20261229.py` LF `1dbfa450…`, `dang_ky_truoc_ma_tran_2x2_20261229.json` LF `ae9b638c…`, `ket_qua_ma_tran_2x2_cap40_fpc_20261229.json` `a33a3ddf…`) · `0` chạm `live_b/2026-12-{29,30}/*` · `0` chạm `SHADOW_V2` trên VM cách ly (`/var/lib/shadow-v2`: `84` tệp, SHA `349d608f…`) · `0` push kho mã. **Phản biện độc lập (`7a214cbf`) Pass 1 tái lập độc lập từ dữ liệu thô trước khi đọc kết luận nhóm (`ĐÃ_TÁI_LẬP`, `36/36` phép so: `21 SAME_PAIR + 11 PAIR_DIV_ZERO_PT + 4 POINT_DIV`, `0` lệch ẩn); Pass 2 `PASS_WITH_NOTES` (`contradictions=[]`).**
+
+### 36.1. Giải mã dứt điểm `4/4` ca lệch điểm (`B1_D6_CAP40` & `B3_CNT_S1`) — kèm `LOO` & sửa `RM-13`
+
+| # | Ô × Nhánh | Đổi cặp & điểm | Nguyên nhân gốc chính xác (đã kiểm độc lập `ĐÃ_TÁI_LẬP`) | Kiểm phản thực `LOO` (bỏ `1` phiếu / `1` model) |
+|---|---|---|---|---|
+| **1** | **`29/12 MT` × `B1_D6_CAP40`** | `24–18 → 18–24` · **`BT 0→1 (+1)`**, `ST 1→1` (`18`: *Quảng Nam G1 `41618`*) | `ML_TREE_META = 0,5016 / 0,9130` (**`54,94%`**), `sc_tree=0,728070`, `sc_rem=1,331551`. **`24`:** `0,2290 → 0,166728` (`−0,062272`) · **`18`:** `0,1440 → 0,191743` (`+0,047743`) · **chênh `+0,025015`**. `cap40` là yếu tố duy nhất (`PP-1=0`, `FPC=0`, `V10640 MN=False`). | Bỏ **`xgboost top1` `#90` (`0,0677`)** khôi phục `24` (`+0,000925`). `0` lượt bỏ trọn `1` model khôi phục `24`. |
+| **2** | **`29/12 MT` × `B3_CNT_S1`** | `24–18 → 24–82` · **`ST` chính thức `1→0 (−1)`**, `BT 0→0` | **`KHONG_CO_TRONG_DAU_RA_ML`.** `0/4` ML gốc sinh `'18'` ở bất kỳ vị trí nào trong **`25` slot xếp hạng** (`5+10+5+5`), `0/3` ML dẫn xuất & `0/1` `combo-super` có `'18'`; ngược lại **`3/3` AI** (`ai_chain` `16:40:57 VN`) xếp `'18'` hạng **`#1`**. **Sửa `RM-13`:** đường chạy `auto_daily` thật là `scheduler.py:_run_combo_no_token_inner` (`L3753–4080`, **không** phải route manual `main.py:8599` mà Pass 1 dẫn nhầm ban đầu); trong bước `DIVERSITY` (`L3953–3965`), `'54'` (`1,60`, cũng trượt) bị thay bằng `'82'` (`1,50`, từ `lstm`). | Cả hai hàm đều xác nhận `0/4` ML gốc có `'18'`; chỉ ứng viên ML `lstm rank2` `'99'` là trúng trong top-6 nội bộ `combo-no-token`. |
+| **3** | **`30/12 MT` × `B1_D6_CAP40`** | `76–38 → 38–76` · **`BT 1→0 (−1)`**, `ST 1→1` (`76`: *Đà Nẵng G4 `38176`*) | `ML_TREE_META = 0,4781 / 0,7848` (**`60,92%`**), `sc_tree=0,656599`, `sc_rem=1,535311`. **`76`:** `0,2333 → 0,153185` (`−0,080115`) · **`38`:** `0,1270 → 0,194985` (`+0,067985`) · **chênh `+0,041800`**. `cap40` là yếu tố duy nhất. | **`0` phiếu đơn và `0` model trọn vẹn** khôi phục `'76'` về `#1` dưới `cap40` (bỏ `gemini` `'38'` làm `76>38` nhưng lại đẩy `'82'` lên `#1` — trượt). |
+| **4** | **`30/12 MB` × `B1_D6_CAP40`** | `44–91 → 91–44` · **`BT 1→0 (−1)`**, `ST 1→1` (`44`: *Bắc Ninh G3 `93244`*) | `ML_TREE_META = 0,4476 / 0,8453` (**`52,95%`**), `sc_tree=0,755407`, `sc_rem=1,275283`. **`44`:** `0,2436 → 0,190152` (`−0,053448`) · **`91`:** `0,1734 → 0,217183` (`+0,043783`) · **chênh `+0,027031`**. `cap40` là yếu tố duy nhất. | Khôi phục `'44'`: bỏ `xgboost top2` `#10` (`0,0791`), hoặc bỏ vé `'91'` của `lstm`/`gpt-oss`/`gemini`, hoặc bỏ trọn model `lstm`. |
+
+- **Lưu ý không khái quát hóa sai:** Trên đúng `6` ô `29–30/12`, `B1_D6_CAP40` trùng khít `A + cap40` (`6/6`), nhưng trong `800` ô lịch sử có **`80/800` ô** `B1 != A` ngay cả khi `cap40` không kích hoạt (`PP1_EVENT: 21`, `GHI_DE_TIEN_V10917_BT: 39`, `SO2: 16`, `V10640_MN: 4`). **Mẫu số khóa chính thức giữ nguyên:** `BT` `n=6`, `ST` chính thức `n=4` (`MT/MB`; khóa `MN` `492`/`495` chỉ phủ `BT`).
+
+### 36.2. Căn nguyên `RUNNER-LOG-01` (quét toàn bộ `804` gói lịch sử / `7.928` số)
+
+- **Chỗ sinh cảnh báo giả:** `chay_ung_vien_b_song_song.py:423` kiểm `abs(s_stored - s_comp) > 1e-4`, trong khi `main.py:10224-10225` lưu `round(score, 4)` cho từng component nhưng cộng tổng bằng `float64` chưa làm tròn (`main.py:10209`).
+- **Hiện tượng nhị phân IEEE-754 (`1–2` ULP):** `29/12 MB #52` (`0,1089` vs `0,109`) và `30/12 MB #10` (`0,094` vs `0,0941`) đều có `abs = 0.00010000000000000286 > 1e-4` dù `voter_count = 2 < 3` và `events=[]`.
+- **Đối soát toàn lịch sử (`2026-04-06..2026-12-29`, `804` gói, `7.928` ứng viên):**
+  - Tổng gắn cờ `> 1e-4`: **`540` gói / `871` số** (`689` số đúng `Dec 0.0001` nhưng `float64 > 1e-4`).
+  - Dương tính giả thuần `1`-ULP (`events=[]`, `1e-4 < abs <= 0.00011`): **`378` gói / `553` số**.
+  - `events=[]` vượt `0.00011`: **`14` gói / `14` số** (`4` trước `PP-1` `< 26/04`, `10` sau `PP-1` do cộng dồn làm tròn nhiều voters).
+  - Sự kiện `PP-1` thật: **`156` gói / `189` số** (`148/172` có cờ `> 1e-4`; `8/17` không cờ do `MT factor=1,0`), kèm **`127`** số phụ `1`-ULP và **`5`** số phụ `> 0.00011` tình cờ nằm cùng gói `PP-1`.
+  - **Cân đối chính xác:** gói `378 + 14 + (156 − 8) = 540` · số `553 + 14 + 172 + 127 + 5 = 871`.
+- **Ảnh hưởng lên `lo2` và điểm `29–30/12`:** **`0.0`**. *(Ghi nhận vào backlog sửa ngưỡng `RUNNER-LOG-01` sau `12/01/2027`; không sửa runner `v1.2.4` đang khóa.)*
+
+### 36.3. Phân tích gốc→ngọn `6/6` `FINAL A`, nền `RM-18` & bảng chủ `66` dòng (`11 model × 6 ô`)
+
+| Ngày · Miền | `FINAL A` (`BT` / `ST`) | Phân loại gốc | `U_10` / `W` (trúng trong `U_10`) | Nền siêu bội `RM-18` (`BT` / `any in U_10`) | Cắt `ranked[:10]` (`main.py:10693`) |
+|---|---|---|---|---|---|
+| **`29/12 MN`** | `81–10` (`0` / `0`) | `TRUNG_TAI_DAI_DA_LOAI_FBT` (`81` `#1`, `13` `#4` chỉ về *Bến Tre*) | `10` / `26` (`3`) | `26,0%` / `95,85%` | `[]` |
+| **`29/12 MT`** | `24–18` (`0` / `1`) | `CO_SO_TRUNG_NHUNG_XEP_SAU_TOP1` (`18` `#2`, `−0,0850` vs `24`) | `11` / `28` (`3`) | `28,0%` / `97,87%` | `['53']` |
+| **`29/12 MB`** | `83–10` (`0` / `0`) | `CO_SO_TRUNG_NHUNG_XEP_SAU_TOP1` (`76` `#8`, `gemini`) | `8` / `24` (`1`) | `24,0%` / `89,87%` | `[]` |
+| **`30/12 MN`** | `75–45` (`1` / `2`) | `CHON_DUNG_TOP1_VA_TRUNG` | `10` / `43` (`6`) | `43,0%` / `99,75%` | `[]` |
+| **`30/12 MT`** | `76–38` (`1` / `1`) | `CHON_DUNG_TOP1_VA_TRUNG` | `11` / `31` (`4`) | `31,0%` / `98,71%` | `['37']` *(có về)* |
+| **`30/12 MB`** | `44–91` (`1` / `1`) | `CHON_DUNG_TOP1_VA_TRUNG` | `11` / `23` (`3`) | `23,0%` / `95,28%` | `['74']` |
+
+- **Tổng `RM-18` `6` ô:** kỳ vọng ngẫu nhiên `BT = 1,75/6` (thực tế **`3/6`**) · kỳ vọng `>= 1` số trúng trong `U_10 = 5,7733/6` (thực tế **`6/6`**). *Lưu ý cỡ mẫu `n=6` quá nhỏ — chưa được phép kết luận (`RM-04`).*
+- **Tổng hợp `66` dòng (`bang_66_dong_model_mien_ngay_6_o_20261230.json`, `unique=66`, `sec_clean=True`):**
+  - **`BASE_ML` (`24` dòng — `xgboost`, `random-forest`, `meta-learning`, `lstm`):** `BT 9/24 (37,5%)`, `ST≥1 12/24 (50,0%)`.
+  - **`DERIVED_ML` (`18` dòng — `smart-ml`, `smart-ensemble`, `combo-no-token`):** `BT 8/18 (44,4%)`, `ST≥1 9/18 (50,0%)`.
+  - **`DERIVED_HYBRID` (`6` dòng — `combo-super`):** `BT 3/6 (50,0%)`, `ST≥1 4/6 (66,7%)` *(danh sách `3` model con của từng kỳ: `CHUA_TRUY_DUOC_DO_KHONG_LUU`)*.
+  - **`ACTIVE_AI` (`18` dòng — đúng `3` model `QD-087`):** `BT 9/18 (50,0%)` (`gemini-2.5-flash` `4/6`, `gpt-oss-120b` `3/6`, `claude-opus-4-6` `2/6`), `ST≥1 9/18 (50,0%)`, **`0/18` lượt bỏ phiếu trúng `BT` của `FINAL A`**, `18/18` khớp `DB↔trace`, `0` fallback/late, `0` lượt live/trace của `claude-sonnet-4-6`, `glm-5.1`, `gpt-5-mini`. `29/12 MN` cả `3/3` AI loại đúng *Bến Tre*; `30/12 MN` giữ đủ `3` đài T4; `MT lane_weight=0,95` xác minh `6/6` dòng.
+- **Trường chưa được lưu trên production (ghi trung thực `CHUA_TRUY_DUOC_DO_KHONG_LUU`):** `openrouter_provider`, `google_model_version`, `full_prompt` nguyên văn trong `prediction_trace.jsonl` (`0` dòng trong `10.483` dòng journal từ `29/12`), và `combo-super` danh sách `3` model con.
+
+### 36.4. Kế thừa `16` quy tắc (`FINAL gốc · Nguồn Phúc · Hermes`)
+
+- Đã lập bảng đầy đủ `16` quy tắc (`ket_qua_tuyen4_final_phuc_hermes_20261230.json`): **`0` quy tắc chọn số của Nguồn Phúc hoặc Hermes gây ra `2` ca mất `BT` ngày `30/12` của `B1`** — **`100%`** do cơ chế nội bộ `cap40` của nhánh `B1_D6_CAP40`.
+- Phản thực bỏ `mt_ai_chain_downweight=0,95` (`×1/0,95`): **`29/12 MT`** (`18`: `0,1440 → 0,1516 < 0,2290`) và **`30/12 MT`** (`38`: `0,1270 → 0,1337 < 0,2333`) đều **`changed_top2=False`**.
+
+### 36.5. Sửa `2` lỗi báo cáo `Pilot C-PROMPT v2.1b` (schema **`1.4`**, `$0,00` API mới)
+
+- **`dual_plan_denominators`:** ghi rõ song song **`5/84`** (kế hoạch gốc `2` model × `42` ô), **`5/82`** (`REGIME_1` sau tách `2` cặp `REGIME_0` `29/12 MN`), **`5/41`** (`Opus REGIME_1`), **`6/42`** (`Opus` cả wave), **`0/41 (PAUSED)`** (`gpt-oss-120b`).
+- **Mẫu số `0/0` → `null` / `N/A`:** `P_FINAL_GOC` (`has_secondary_count=0`) trả `secondary_hit_when_present=null`, `secondary_rescue_when_present=null`, `secondary_when_present_label="N/A (0 cặp có số phụ)"` (đã cập nhật `score_summary_2026-12-30.json` schema **`1.4`**; `preflight-dry-run` **`14/14` PASS**, ngân sách giữ nguyên **`$1.915472 / $22.50`**).
+
+### 36.6. Biên nhận `FU-493-CORE` trên Linux lab cách ly (`srv2277540` — **`PROVEN_ON_POSIX`**)
+
+- **Tầng verdict bắt buộc:** **`LINUX_LAB_PROVEN_ISOLATED_VM — CHƯA_CÀI_WEBAPP`** *(không nâng lên `DEPLOYED` hay `ĐÃ_ĐÓNG`; `vietnix_ssh_calls=0`, `local_web_edits=0`, `paid_api_calls=0`)*.
+- **Môi trường & toàn vẹn:** `Linux 6.8.0-155-generic x86_64`, `Python 3.10.22`, **`fcntl.flock`**, `manifest_verified_before_run="16/16"`, `diff_sha256=acdd534b…`, `base_commit=99c6e9ad…`.
+- **Kết quả (`runner_total_wall_seconds=364,86s`, `step_a rc=0`, `step_b rc=0`, `all_pass=True`):**
+  - **`P1` (`27/27` artifact SHA khớp):** **`21/21` cặp trùng khít**.
+  - **`T1..T13` (`2/2` vòng):** **`ALL_PASS`**; `T8` **`fcntl.flock`**, `T11` POSIX lease, `T13a` `fsync(dir_fd)` (`linux_fcntl_lock_proven=True`, `linux_lease_proven=True`, `linux_fsync_dir_proven=True`).
+  - **`T12` chi phí kiểm preflight:** `serving_default_sha256` trung vị **`42,13 ms`** (`0,0144%` ngân sách `5` phút PM, nhanh gấp **`70,4×`** so với `deep_dry_load` `2.967,42 ms`).
+  - **Dọn dẹp & cách ly:** `repo_db_untouched=True`, `cleanup_verified=True`, **`shadow_v2_untouched=True`** (`84` tệp, SHA `349d608f…` khớp trước = sau).
+  - **Phát hiện nhỏ trong test harness POSIX:** `ung_vien_builder.py:1526` và `chay_kiem_chung_ung_vien_fu493_core.py:1626` gọi `Path(...).resolve()` làm đứt symlink venv Linux (`pyvenv.cfg`); wrapper đã giữ symlink trong bộ nhớ mà không sửa tệp gói. **`0` dòng tương tự trong `16` tệp production của `fu493_core_candidate.diff`.**
+
+### 36.7. Bảng `5` cột — tồn đọng sau `§36` (`26/26` mã, `0` đã đóng, giữ nguyên hạn gốc)
+
+| Hạng mục | Nguyên nhân | Đã sửa và kiểm | Còn thiếu | Ai | Mốc |
+|---|---|---|---|---|---|
+| **`F-493` (`FU-493-CORE` Linux lab)** *(hạn gốc **`2026-12-19`**)* | Đã chạy thật trên VM Linux cách ly ngoài `vietnix`; chưa cài lên WebApp chính | **`PROVEN_ON_POSIX` (`16/16`, `P1 21/21`, `T1..T13 2/2`, `T12 42,13ms`, `cleanup=True`)**; harness `.resolve()` tách riêng (`0` trong diff prod) | Chờ Owner duyệt phiếu cài riêng + tách `W-a`, `Q6(b)` (**`CHƯA_CÀI_WEBAPP`**) | Owner + Agent Code | **`QUÁ_HẠN 2026-12-19`** |
+| **`F-496` `7` trang thật** *(hạn gốc **`2026-12-24 / 2026-12-28`**)* | Chưa có xác nhận mở mắt `7` trang thật của Owner | Đã xuất `PHIEU_KY_VONG_FU496_20261230.md`; kiểm ẩn danh `HTTP 303` | Mở đối chiếu `7` trang thật & duyệt ảnh `804 px` | Owner + Agent Code | **`QUÁ_HẠN 24/12 & 28/12`** |
+| **`QD-056 D2`** *(hạn gốc **`2026-12-29`**)* | Chờ quyết định đóng chính thức sau đề xuất dừng `D2` | Đo trực tiếp RO `n=2.479` (`+0,018 → +0,037pp`, tập `+29,2%`) | Owner chốt dừng chính thức | Owner | **`QUÁ_HẠN 2026-12-29`** |
+| **`H0018/H0020/H0021`** *(hạn gốc **`2026-12-29`**)* | Chờ Owner nghiệm thu sau sao lưu & giải nén `2.396/2.396` tệp | Đã đối soát `6/6` SHA khớp VPS Hermes, `0` luận điểm rơi | Owner nghiệm thu đóng | Owner | **`QUÁ_HẠN 2026-12-29`** |
+| **`F-TOTAL` / `RUNNER-LOG-01` & `F-PROMPT` (`v1.4`)** | Giải xong `4/4` ca lệch `B1`/`B3`, chứng minh `378/804` cờ giả `1`-ULP & sửa `2` lỗi báo cáo Pilot | `bang_66_dong` (`66/66`), `Pilot v1.4` (`14/14` dry-run, `5/84`, `5/82`, `5/41`, `N/A`) | Giữ đo `B-WAVE1` tới `12/01/2027`; sửa `RUNNER-LOG-01` sau `12/01`; `G14` Canary `gpt-oss` chờ duyệt | Agent Code + Owner | **`31/12` → `12–14/01/2027`** |
+
+- **Hiện vật bằng chứng công khai (`evidence_mo_xe_6_o_20261230/`, `0` `.py`, `0` đường dẫn gốc máy chủ, `0` IPv4, `0` email, `0` bí mật):** `bang_66_dong_model_mien_ngay_6_o_20261230.json`, `ket_qua_tuyen1_total_20261230.json`, `ket_qua_tuyen2_ml_20261230.json`, `ket_qua_tuyen3_ai_prompt_20261230.json`, `ket_qua_tuyen4_final_phuc_hermes_20261230.json`, `ket_qua_phan_bien_doc_lap_4_o_lech_20261230.json`, `ket_qua_lab_linux_fu493_core_20261230.json`; cập nhật `evidence_ngay2_20261230/score_summary_2026-12-30.json` (schema **`1.4`**).
+
+TanPhatAI cần làm: kiểm độc lập `4/4` ca lệch (`bang_66_dong` & `ket_qua_phan_bien_doc_lap`), đối chiếu `378/804` dương tính giả `1`-ULP (`RUNNER-LOG-01`), rà `FU-493-CORE` Linux lab (`PROVEN_ON_POSIX`, `CHƯA_CÀI_WEBAPP`, ghi nhận `.resolve()` chỉ ở test harness), xác nhận `Pilot v1.4` (`5/84` · `5/82` · `N/A`), và giữ nguyên **`26/26` mã (`0` đóng)** cho tới đủ mốc `D0/D+1/D+3/D+7`.

@@ -1,0 +1,2860 @@
+{
+  "schema": "tuyen4_final_phuc_hermes_6_cell/1.0",
+  "generated_at_vn": "2026-12-30T23:11:33+07:00",
+  "paid_api_cost_usd": 0.0,
+  "edits_to_web": 0,
+  "ssh_writes": 0,
+  "locked_files_modified": 0,
+  "inputs_verified": {
+    "du_lieu_goc_schema": "du_lieu_goc_6_o_29_30_12/1.0",
+    "ra_soat_6_tang_schema": "ra_soat_6_tang_va_phan_vi_du/1.0",
+    "chi_muc_has_muc_7ac": true,
+    "all_6_live_b_seals_exact_repro_7of7": true
+  },
+  "rule_inheritance_and_execution_table": [
+    {
+      "rule_id": "F-BT",
+      "rule_name": "Loại đài Bến Tre khỏi MN Thứ Ba (giữ nguyên DB thô)",
+      "source_origin": "NGUON_PHUC",
+      "code_location": "web/backend/station_identity.py:is_excluded_play_station (patch_lo2_ben_tre_7_tang.diff — đã cài 28/12); shadow_v2_common.py:get_slot_info; chay_ung_vien_b_song_song.py:is_bentre_tue",
+      "category": "SUA_DUNG_DAI",
+      "active_in_branches": [
+        "FINAL_A_LIVE",
+        "B0_A_TRACE",
+        "A_FIX",
+        "B1_D6_CAP40",
+        "B2_EQ_ELIG",
+        "B2_FIX",
+        "B3_CNT_S1",
+        "SHADOW_V2_v2_2"
+      ],
+      "output_changed_cells_in_6_live": {
+        "count": 1,
+        "cells": [
+          "2026-12-29_MN"
+        ],
+        "evidence": "29/12 MN Thứ Ba: trace 3/3 AI khóa đúng ['Bạc Liêu', 'Vũng Tàu'] (loại 'Bến Tre'); khi chấm, số #1='81' trúng duy nhất 'Bến Tre:Giải năm(3981)' và #4='13' trúng duy nhất 'Bến Tre:Giải tư(91313)' => bị loại thành LOSE đúng luật chơi thật. 30/12 MN Thứ Tư giữ đủ 3 đài ['Cần Thơ', 'Sóc Trăng', 'Đồng Nai']."
+      }
+    },
+    {
+      "rule_id": "P_C1_F_PROMPT_A_B",
+      "rule_name": "Kỷ luật 2 số chính–phụ khác nhau & chuẩn hóa parser (P_C1 / F-PROMPT-A / F-PROMPT-B)",
+      "source_origin": "NGUON_PHUC",
+      "code_location": "docs/phien_20261223/ban_va_final_san_sang/patch_f_prompt_a_hop_dong_chinh_phu.diff (gpt_analyzer.py); patch_f_prompt_b_chuan_hoa_parser.diff (gpt_analyzer.py:parse_and_validate_ai_pair); shadow_v2_generator.py:build_shadow_prompt (SH_P1)",
+      "category": "KIEM_DU_LIEU",
+      "active_in_branches": [
+        "PILOT_V2_1B_P_C1 (riêng, ngoài FINAL A)",
+        "SHADOW_V2_v2_2_SH_P1 (đã dừng ở 3/15)"
+      ],
+      "output_changed_cells_in_6_live": {
+        "count": 0,
+        "cells": [],
+        "evidence": "CHƯA cài vào FINAL A hay B-WAVE1. Quan sát triệu chứng nền trên FINAL A đang live: 8/18 lượt AI trong 6 ô chỉ trả 1 số (2026-12-29_MB, 2026-12-29_MN, 2026-12-30_MN, 2026-12-30_MT) — nhưng F-PROMPT-A/B KHÔNG tác động bất kỳ nhánh nào của 6 ô live."
+      }
+    },
+    {
+      "rule_id": "F-PROMPT-C_A_FIX",
+      "rule_name": "Khử cộng đúp cặp trùng ['XX','XX'] & loại phiếu hỏng trước TOTAL (A_FIX / B2_FIX)",
+      "source_origin": "FINAL_GOC",
+      "code_location": "docs/phien_20261223/ban_va_final_san_sang/patch_f_prompt_c_khong_cong_dup_total.diff (main.py:generate_final_bundle); chay_ung_vien_b_song_song.py:inspect_f_prompt_c_for_preds",
+      "category": "KIEM_DU_LIEU",
+      "active_in_branches": [
+        "A_FIX",
+        "B2_FIX"
+      ],
+      "output_changed_cells_in_6_live": {
+        "count": 0,
+        "cells": [],
+        "evidence": "0/6 ô kích hoạt (0 phiếu trùng cặp hoặc diagnostic_empty/malformed trong 66 dòng predictions của 6 ô) => A_FIX == A_LIVE 6/6 và B2_FIX == B2_EQ_ELIG 6/6."
+      }
+    },
+    {
+      "rule_id": "PHUC_TOP8_AUTO_BET",
+      "rule_name": "Bộ công thức chọn Top-8 cùng thứ 120 kỳ (P120) / chống lặp / chặn biến thể & auto-bet",
+      "source_origin": "NGUON_PHUC",
+      "code_location": "KHÔNG có trong web/ hay B-WAVE1 (chỉ kiểm chứng hồi cứu tại ket_qua_ra_soat_6_tang_va_phan_vi_du_20261230.json: P1_P120_WEEKDAY_TOP8_BOOST / P2_ANTI_REPEAT_2_LOSS / P3_NO_VARIANT_PAIR_GUARD)",
+      "category": "THUAT_TOAN_CHON_SO",
+      "active_in_branches": [],
+      "output_changed_cells_in_6_live": {
+        "count": 0,
+        "cells": [],
+        "evidence": "KHÔNG áp dụng vào FINAL A, B-WAVE1 hay SHADOW_V2 (bị loại vì P1 đổi 40 ô suy giảm 12, P2 suy giảm 1/1, P3 suy giảm 4/23 ST; auto-bet chỉ tham khảo, Owner chốt không triển khai từ 20/12 00:51)."
+      }
+    },
+    {
+      "rule_id": "HERMES_F539A_539C_V3",
+      "rule_name": "Đối chiếu đa nguồn (539c v3) & cổng chặn/cách ly kết quả sai mới (F-539a)",
+      "source_origin": "HERMES",
+      "code_location": "web/backend/scraper.py:scrape_region (539c v3); web/backend/database.py:save_lottery_result + validate_lottery_result_row + _fu539a_record_quarantine (patch_fu539a_chan_ghi_sai_moi.diff, cài 27/12 22:50 theo QD-109); shadow_v2_scorer.py:score_single_cell",
+      "category": "KIEM_DU_LIEU",
+      "active_in_branches": [
+        "FINAL_A_LIVE (tầng ghi lottery_results)",
+        "B-WAVE1_SCORE (đọc DB sạch)",
+        "SHADOW_V2_v2_2"
+      ],
+      "output_changed_cells_in_6_live": {
+        "count": 0,
+        "cells": [],
+        "evidence": "F-539a D0=28/12, D+1=29/12, D+2=30/12: 0 dòng cách ly sai (quarantine=0); toàn bộ 12 dòng đài của 29–30/12 hợp lệ cấu trúc, không đổi số dự đoán hay nhãn chấm."
+      }
+    },
+    {
+      "rule_id": "HERMES_WRITE_ONCE_CUTOFF_OP_GAP_01",
+      "rule_name": "Niêm phong write-once O_EXCL, cổng cutoff trước xổ & kiểm khớp SHA/lo2 báo cáo (OP-GAP-01)",
+      "source_origin": "HERMES",
+      "code_location": "chay_ung_vien_b_song_song.py:write_once_json, seal_region; shadow_v2_common.py:write_once_json; shadow_v2_generator.py:generate_and_seal; kiem_chuoi_van_hanh_va_khop_phieu_20261230.py (OP-GAP-01 v1.1)",
+      "category": "KHOA_BIEN_NHAN",
+      "active_in_branches": [
+        "B-WAVE1 (chứng từ 7 nhánh)",
+        "SHADOW_V2_v2_2",
+        "OP-GAP-01_v1_1 (đối soát báo cáo)"
+      ],
+      "output_changed_cells_in_6_live": {
+        "count": 0,
+        "cells": [],
+        "evidence": "Chỉ khóa biên nhận bất biến O_CREAT|O_EXCL trước cutoff & đối chiếu SHA-256; 0/6 ô bị chặn/cách ly, 6/6 ô khớp seal_receipt_sha256 & 7/7 lo2; KHÔNG can thiệp điểm hay thứ hạng số."
+      }
+    },
+    {
+      "rule_id": "HERMES_TOTAL_DE_14D_JEV",
+      "rule_name": "Công thức Hermes TOTAL D/E, 14 ngày (F14), Bayes 60d (E3), Rule H & AI chốt TOTAL (JEV)",
+      "source_origin": "HERMES",
+      "code_location": "KHÔNG có trong web/ hay B-WAVE1 (chỉ kiểm chứng hồi cứu tại ket_qua_ra_soat_6_tang_va_phan_vi_du_20261230.json: H2_F14_MARGIN_TIEBREAK / H3_E3_BAYES60D_WEIGHT / H4_RULE_H_V11387)",
+      "category": "THUAT_TOAN_CHON_SO",
+      "active_in_branches": [],
+      "output_changed_cells_in_6_live": {
+        "count": 0,
+        "cells": [],
+        "evidence": "KHÔNG áp dụng vào FINAL A, B-WAVE1 hay SHADOW_V2 (hồi cứu D/E đạt 100/300 & 105/300 < FINAL 110/300; F14 suy giảm 6/29, E3 suy giảm 27/150, Rule H suy giảm 115/444; JEV chưa vượt cổng kiểm mù)."
+      }
+    },
+    {
+      "rule_id": "B1_D6_CAP40",
+      "rule_name": "Trần họ mềm ML_TREE_META <= 40% (chống đếm lặp họ cây/meta trong TOTAL)",
+      "source_origin": "FINAL_GOC",
+      "code_location": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/chay_ung_vien_b_song_song.py:compute_b_branches (L514-527); phan_ra_co_che_b_va_final_a_20261229.py:apply_family_cap_scores",
+      "category": "THUAT_TOAN_CHON_SO",
+      "active_in_branches": [
+        "B1_D6_CAP40"
+      ],
+      "output_changed_cells_in_6_live": {
+        "count": 6,
+        "cells": [
+          "2026-12-29_MB",
+          "2026-12-29_MN",
+          "2026-12-29_MT",
+          "2026-12-30_MB",
+          "2026-12-30_MN",
+          "2026-12-30_MT"
+        ],
+        "evidence": "Kích hoạt cả 6/6 ô vì ML_TREE_META chiếm 53.0%–67.6% > 40%; đổi #1 BT ở cả 6/6 ô (3/6 ô 29/12 đổi sang cặp khác, 3/6 ô 30/12 đảo #1↔#2): 29/12 MN (81→45, ST 0→0, BT 0→0), 29/12 MT (24→18, BT 0→1 THẮNG), 29/12 MB (83→52, BT 0→0), 30/12 MN (75→45 đảo #1↔#2, BT 1→1 hòa), 30/12 MT (76→38 đảo #1↔#2, BT 1→0 THUA), 30/12 MB (44→91 đảo #1↔#2, BT 1→0 THUA)."
+      }
+    },
+    {
+      "rule_id": "B2_EQ_ELIG",
+      "rule_name": "Trọng số đều output-eligible (top1=1.0, top2=0.75, bỏ trọng số WR/BT/strength/verdict/lane)",
+      "source_origin": "FINAL_GOC",
+      "code_location": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/chay_ung_vien_b_song_song.py:compute_b_branches (L460-470)",
+      "category": "THUAT_TOAN_CHON_SO",
+      "active_in_branches": [
+        "B2_EQ_ELIG",
+        "B2_FIX"
+      ],
+      "output_changed_cells_in_6_live": {
+        "count": 2,
+        "cells": [
+          "2026-12-29_MB",
+          "2026-12-30_MT"
+        ],
+        "evidence": "Đổi vị trí #2 ở 2/6 ô (0/6 đổi BT): 29/12 MB ['83','10']→['83','33'] (ST 0→0); 30/12 MT ['76','38']→['76','82'] (ST 1→1)."
+      }
+    },
+    {
+      "rule_id": "B3_CNT_S1",
+      "rule_name": "Nhánh đối chiếu combo-no-token (4 model ML, 0 AI)",
+      "source_origin": "FINAL_GOC",
+      "code_location": "web/backend/model_registry.py:855 ('combo-no-token'); web/backend/main.py:9887-9917 (loại khỏi FINAL A); chay_ung_vien_b_song_song.py:compute_b_branches (L534-542)",
+      "category": "THUAT_TOAN_CHON_SO",
+      "active_in_branches": [
+        "B3_CNT_S1"
+      ],
+      "output_changed_cells_in_6_live": {
+        "count": 5,
+        "cells": [
+          "2026-12-29_MB",
+          "2026-12-29_MN",
+          "2026-12-29_MT",
+          "2026-12-30_MB",
+          "2026-12-30_MT"
+        ],
+        "evidence": "Khác A_LIVE ở 5/6 ô (riêng 30/12 MN trùng ['75','45']): 29/12 MN ['10','81'] (BT 0→0, ST 0→0); 29/12 MT ['24','82'] (BT 0→0, ST 1→0 THUA ST); 29/12 MB ['33','83'] (BT 0→0, ST 0→0); 30/12 MT ['76','82'] (BT 1→1, ST 1→1); 30/12 MB ['44','31'] (BT 1→1, ST 1→1)."
+      }
+    },
+    {
+      "rule_id": "PP1_CONVERGENCE_DAMPENER",
+      "rule_name": "PP-1 giảm điểm hội tụ (×0.85 khi >=3 voters mang cờ [CONV-DOWNGRADE]/[DIVERSITY-V10.5]; tắt ở MT=1.0 từ V10749)",
+      "source_origin": "FINAL_GOC",
+      "code_location": "web/backend/main.py:generate_final_bundle (L10249-10314, L10772-10779)",
+      "category": "THUAT_TOAN_CHON_SO",
+      "active_in_branches": [
+        "FINAL_A_LIVE",
+        "B0_A_TRACE",
+        "A_FIX"
+      ],
+      "output_changed_cells_in_6_live": {
+        "count": 0,
+        "cells": [],
+        "evidence": "enabled=True (factor=0.85 MN/MB, 1.0 MT) nhưng events=[] cả 6/6 ô (0 cờ hội tụ kích hoạt; ghi nhận log hiển thị phụ RUNNER-LOG-01 ở 29/12 MB '52' & 30/12 MB '10' do sai số làm tròn, 0 đổi lo2/điểm)."
+      }
+    },
+    {
+      "rule_id": "PP5_FAMILY_DIVERSITY_BONUS",
+      "rule_name": "PP-5 thưởng đa dạng họ (>=2 họ ×1.15)",
+      "source_origin": "FINAL_GOC",
+      "code_location": "web/backend/main.py:generate_final_bundle (L10326-10354, ENABLE_FAMILY_BONUS=False; L10780)",
+      "category": "THUAT_TOAN_CHON_SO",
+      "active_in_branches": [],
+      "output_changed_cells_in_6_live": {
+        "count": 0,
+        "cells": [],
+        "evidence": "enabled=False cả 6/6 ô, events=[] (tắt cứng trong mã nguồn)."
+      }
+    },
+    {
+      "rule_id": "V10640_MN_SPECIALIST_OVERRIDE",
+      "rule_name": "V10640 ghi đè BT sau xếp hạng (CHỈ MN bật specialist; MT/MB tắt)",
+      "source_origin": "FINAL_GOC",
+      "code_location": "web/backend/_v10640_official_perslice_override.py:get_override_bt (OVERRIDE_CONFIG['MN']['enabled']=True, MT/MB=False); web/backend/main.py:generate_final_bundle (L10436-10437)",
+      "category": "THUAT_TOAN_CHON_SO",
+      "active_in_branches": [
+        "FINAL_A_LIVE (MN)",
+        "B0_A_TRACE (MN)",
+        "A_FIX (MN)"
+      ],
+      "output_changed_cells_in_6_live": {
+        "count": 0,
+        "cells": [],
+        "evidence": "Đã kiểm trên MN 29/12 & MN 30/12 (b0_stage_trace.v10640_applied=False cả 2 ô MN; MT/MB tắt cứng) => 0/6 ô bị ghi đè."
+      }
+    },
+    {
+      "rule_id": "MT_LANE_FUSION_095_115",
+      "rule_name": "Hệ số làn MT: mt_ai_chain_downweight=0.95 & mt_rerun_post_mn_boost=1.15",
+      "source_origin": "FINAL_GOC",
+      "code_location": "web/backend/main.py:generate_final_bundle (L10178-10186, L10743-10748)",
+      "category": "THUAT_TOAN_CHON_SO",
+      "active_in_branches": [
+        "FINAL_A_LIVE (MT)",
+        "B0_A_TRACE (MT)",
+        "A_FIX (MT)",
+        "B1_D6_CAP40 (MT, đầu vào raw_score đã nhân lane_weight)"
+      ],
+      "output_changed_cells_in_6_live": {
+        "count": 0,
+        "cells": [],
+        "evidence": "Áp hệ số 0.95 lên 4 phiếu ai_chain ở cả 2 ô MT (2026-12-29_MT, 2026-12-30_MT), nhưng kiểm lại khi nâng 4 phiếu ai_chain từ 0.95 về 1.0 (×1/0.95): 29/12 MT #2='18' tăng 0.1440→0.1516 (vẫn < #1='24' 0.2290); 30/12 MT #2='38' tăng 0.1270→0.1337 (vẫn < #1='76' 0.2333) => 0/6 ô đổi cặp top-2/BT."
+      }
+    },
+    {
+      "rule_id": "WR_GATE_BT_GATE",
+      "rule_name": "Cổng loại model yếu BT/WR trước voting (MN 15/30 · MT 14/28 · MB 0/0 tắt từ V11220)",
+      "source_origin": "FINAL_GOC",
+      "code_location": "web/backend/main.py:generate_final_bundle (L9943-10014, REGION_GATE_OVERRIDE)",
+      "category": "BO_LOC_CONG",
+      "active_in_branches": [
+        "FINAL_A_LIVE (MN/MT)",
+        "B0_A_TRACE (MN/MT)",
+        "A_FIX (MN/MT)"
+      ],
+      "output_changed_cells_in_6_live": {
+        "count": 0,
+        "cells": [],
+        "evidence": "wr_gate_filtered=[] ở cả 6/6 ô (10/10 model đều qua cổng trên MN & MT; MB đặt 0/0 nên không loại ai) => 0/6 ô bị loại phiếu."
+      }
+    },
+    {
+      "rule_id": "F-LOCK-MN_V10781_E5",
+      "rule_name": "Nghỉ khóa tiền Thứ Bảy MN (4 đài, vốn cao nhất tuần — V10781 E5 chủ đích)",
+      "source_origin": "FINAL_GOC",
+      "code_location": "web/backend/_v10759_money_board.py (L61-65, L529, L595-602, MN_BT1_SKIP_WEEKDAY=5)",
+      "category": "KHOA_BIEN_NHAN",
+      "active_in_branches": [
+        "FINAL_A_LIVE (chính sách khóa tiền MN Thứ Bảy)"
+      ],
+      "output_changed_cells_in_6_live": {
+        "count": 0,
+        "cells": [],
+        "evidence": "29/12 là Thứ Ba & 30/12 là Thứ Tư (0 phải Thứ Bảy): khóa tiền MN Thứ Tư 30/12 id=495 ĐẠT (songthu=['75']); MT/MB đều đủ khóa. Không tác động chọn số hay kết quả 6 ô."
+      }
+    }
+  ],
+  "mt_lane_fusion_counterfactual": [
+    {
+      "cell": "2026-12-29_MT",
+      "orig_top3": [
+        [
+          "24",
+          0.229
+        ],
+        [
+          "18",
+          0.144
+        ],
+        [
+          "29",
+          0.1064
+        ]
+      ],
+      "without_095_downweight_top3": [
+        [
+          "24",
+          0.229
+        ],
+        [
+          "18",
+          0.1516
+        ],
+        [
+          "29",
+          0.112
+        ]
+      ],
+      "changed_top2": false
+    },
+    {
+      "cell": "2026-12-30_MT",
+      "orig_top3": [
+        [
+          "76",
+          0.2333
+        ],
+        [
+          "38",
+          0.127
+        ],
+        [
+          "82",
+          0.0966
+        ]
+      ],
+      "without_095_downweight_top3": [
+        [
+          "76",
+          0.2333
+        ],
+        [
+          "38",
+          0.1337
+        ],
+        [
+          "82",
+          0.0975
+        ]
+      ],
+      "changed_top2": false
+    }
+  ],
+  "b1_3012_bt_loss_attribution": {
+    "did_any_phuc_or_hermes_selection_rule_cause_b1_3012_losses": false,
+    "verdict": "KHONG — 100% do quy tac noi bo cap40 (ML_TREE_META <= 40%) cua nhanh B1_D6_CAP40",
+    "phuc_selection_rules_in_b1": false,
+    "hermes_selection_rules_in_b1": false,
+    "f_bt_involved_in_3012_mt_mb": false,
+    "f_prompt_c_involved_in_3012_mt_mb": false,
+    "evidence_3012_mt": {
+      "final_a_bt": "76",
+      "final_a_bt_hit": true,
+      "b1_cap40_lo2": [
+        "38",
+        "76"
+      ],
+      "b1_cap40_bt_hit": false,
+      "cap40_detail": {
+        "tot_raw_score": 0.7848,
+        "family_raw_sums": {
+          "AI_TOKEN": 0.1774,
+          "ML_TREE_META": 0.4781,
+          "ML_SEQ_COMBO": 0.1293
+        },
+        "family_raw_share_pct": {
+          "AI_TOKEN": 22.6,
+          "ML_TREE_META": 60.9,
+          "ML_SEQ_COMBO": 16.5
+        },
+        "cap_triggered": true,
+        "mult_ml_tree_meta": 0.6566,
+        "mult_ai_and_seq_combo": 1.5353,
+        "raw_top2": [
+          "76",
+          "38"
+        ],
+        "cap40_top2": [
+          "38",
+          "76"
+        ],
+        "flipped_bt": true,
+        "top3_after_cap40": [
+          {
+            "number": "38",
+            "raw_score": 0.127,
+            "cap40_score": 0.195,
+            "delta_score": 0.068,
+            "families": [
+              "AI_TOKEN",
+              "ML_SEQ_COMBO"
+            ],
+            "voters": [
+              "combo-super(ML_SEQ_COMBO:top1:0.0156)",
+              "gemini-2.5-flash(AI_TOKEN:top1:0.1114)"
+            ]
+          },
+          {
+            "number": "76",
+            "raw_score": 0.2333,
+            "cap40_score": 0.1532,
+            "delta_score": -0.0801,
+            "families": [
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "random-forest(ML_TREE_META:top1:0.0597)",
+              "xgboost(ML_TREE_META:top1:0.0690)",
+              "meta-learning(ML_TREE_META:top1:0.0679)",
+              "smart-ml(ML_TREE_META:top1:0.0367)"
+            ]
+          },
+          {
+            "number": "82",
+            "raw_score": 0.0966,
+            "cap40_score": 0.1312,
+            "delta_score": 0.0346,
+            "families": [
+              "AI_TOKEN",
+              "ML_SEQ_COMBO",
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "gpt-oss-120b(AI_TOKEN:top1:0.0163)",
+              "lstm(ML_SEQ_COMBO:top1:0.0608)",
+              "smart-ensemble(ML_TREE_META:top2:0.0195)"
+            ]
+          }
+        ]
+      },
+      "explanation": "76 có 4 phiếu đều thuộc ML_TREE_META (0.2333) nên bị nhân hệ số nén 0.6566 -> 0.1532; 38 có 2 phiếu AI_TOKEN + ML_SEQ_COMBO (0.1270) nên được nhân hệ số phóng 1.5353 -> 0.1950; đảo #1 76→38 làm mất BT trúng."
+    },
+    "evidence_3012_mb": {
+      "final_a_bt": "44",
+      "final_a_bt_hit": true,
+      "b1_cap40_lo2": [
+        "91",
+        "44"
+      ],
+      "b1_cap40_bt_hit": false,
+      "cap40_detail": {
+        "tot_raw_score": 0.8453,
+        "family_raw_sums": {
+          "AI_TOKEN": 0.2585,
+          "ML_TREE_META": 0.4476,
+          "ML_SEQ_COMBO": 0.1392
+        },
+        "family_raw_share_pct": {
+          "AI_TOKEN": 30.6,
+          "ML_TREE_META": 53.0,
+          "ML_SEQ_COMBO": 16.5
+        },
+        "cap_triggered": true,
+        "mult_ml_tree_meta": 0.7554,
+        "mult_ai_and_seq_combo": 1.2753,
+        "raw_top2": [
+          "44",
+          "91"
+        ],
+        "cap40_top2": [
+          "91",
+          "44"
+        ],
+        "flipped_bt": true,
+        "top3_after_cap40": [
+          {
+            "number": "91",
+            "raw_score": 0.1734,
+            "cap40_score": 0.2172,
+            "delta_score": 0.0438,
+            "families": [
+              "AI_TOKEN",
+              "ML_SEQ_COMBO",
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "gpt-oss-120b(AI_TOKEN:top1:0.0479)",
+              "gemini-2.5-flash(AI_TOKEN:top1:0.0479)",
+              "lstm(ML_SEQ_COMBO:top1:0.0700)",
+              "smart-ensemble(ML_TREE_META:top1:0.0076)"
+            ]
+          },
+          {
+            "number": "44",
+            "raw_score": 0.2436,
+            "cap40_score": 0.1902,
+            "delta_score": -0.0534,
+            "families": [
+              "ML_SEQ_COMBO",
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "combo-super(ML_SEQ_COMBO:top1:0.0118)",
+              "random-forest(ML_TREE_META:top1:0.0700)",
+              "xgboost(ML_TREE_META:top1:0.0909)",
+              "meta-learning(ML_TREE_META:top2:0.0465)",
+              "smart-ml(ML_TREE_META:top1:0.0182)",
+              "smart-ensemble(ML_TREE_META:top2:0.0062)"
+            ]
+          },
+          {
+            "number": "90",
+            "raw_score": 0.0574,
+            "cap40_score": 0.0732,
+            "delta_score": 0.0158,
+            "families": [
+              "ML_SEQ_COMBO"
+            ],
+            "voters": [
+              "lstm(ML_SEQ_COMBO:top2:0.0574)"
+            ]
+          }
+        ]
+      },
+      "explanation": "44 (combo-super(ML_SEQ_COMBO:top1:0.0118), random-forest(ML_TREE_META:top1:0.0700), xgboost(ML_TREE_META:top1:0.0909), meta-learning(ML_TREE_META:top2:0.0465), smart-ml(ML_TREE_META:top1:0.0182), smart-ensemble(ML_TREE_META:top2:0.0062)) bị nén từ 0.2436 -> 0.1902 (hệ số ML_TREE_META=0.7554, AI/SEQ=1.2753); 91 (gpt-oss-120b(AI_TOKEN:top1:0.0479), gemini-2.5-flash(AI_TOKEN:top1:0.0479), lstm(ML_SEQ_COMBO:top1:0.0700), smart-ensemble(ML_TREE_META:top1:0.0076)) được phóng từ 0.1734 -> 0.2172; đảo #1 44→91 làm mất BT trúng."
+    }
+  },
+  "final_a_6_cell_root_to_tip": [
+    {
+      "cell": "2026-12-29_MB",
+      "date": "2026-12-29",
+      "region": "MB",
+      "bundle_id": 1524,
+      "final_a_lo2": [
+        "83",
+        "10"
+      ],
+      "final_a_bt": "83",
+      "final_a_bt_hit": false,
+      "final_a_st_hits": 0,
+      "final_a_st_ge1": false,
+      "b1_cap40_lo2": [
+        "52",
+        "83"
+      ],
+      "b1_cap40_bt_hit": false,
+      "b2_eq_lo2": [
+        "83",
+        "33"
+      ],
+      "b3_cnt_lo2": [
+        "33",
+        "83"
+      ],
+      "play_stations": [
+        "Quảng Ninh"
+      ],
+      "excluded_stations_fbt": [],
+      "W_play_distinct_tails": 24,
+      "U_10_sorted": [
+        "10",
+        "18",
+        "33",
+        "45",
+        "52",
+        "58",
+        "76",
+        "83"
+      ],
+      "U_10_size": 8,
+      "U_11_sorted": [
+        "10",
+        "18",
+        "33",
+        "45",
+        "52",
+        "58",
+        "76",
+        "83"
+      ],
+      "U_11_size": 8,
+      "combo_no_token_pick": [
+        "33",
+        "83"
+      ],
+      "combo_no_token_adds_new_to_U11": [],
+      "ranked_numbers_size": 8,
+      "truncated_from_ranked_top10": [],
+      "hypergeometric_baseline_RM18": {
+        "p_rand_single_bt": 0.24,
+        "p_rand_single_bt_pct": 24.0,
+        "k_for_U10": 8,
+        "p_rand_any_hit_in_U10": 0.898672,
+        "p_rand_any_hit_in_U10_pct": 89.87,
+        "k_for_ranked_top10": 8,
+        "p_rand_any_hit_in_ranked_top10": 0.898672,
+        "p_rand_any_hit_in_ranked_top10_pct": 89.87,
+        "note": "RM-18: nền siêu bội không hoàn lại cho tập k số khác nhau trên 100 đuôi 00–99."
+      },
+      "winning_tails_in_U10": [
+        "76"
+      ],
+      "winning_tails_in_U10_count": 1,
+      "winning_tails_in_U11_only": [],
+      "winning_tails_in_U10_excluded_station_only": [],
+      "winning_hits_by_station_in_U10": {
+        "Quảng Ninh": [
+          "76"
+        ]
+      },
+      "winning_in_ranked_numbers": [
+        {
+          "rank": 8,
+          "number": "76",
+          "score": 0.0466,
+          "score_gap_vs_top1": 0.1732,
+          "voters": [
+            "gemini-2.5-flash"
+          ],
+          "voter_count": 1,
+          "prizes_on_play_stations": [
+            "Quảng Ninh:Giải bảy(76)"
+          ]
+        }
+      ],
+      "excluded_fbt_only_hits_in_ranked_numbers": [],
+      "winning_in_U10_truncated_past_top10": [],
+      "top1_detail": {
+        "number": "83",
+        "score": 0.2198,
+        "voters": [
+          "combo-super",
+          "xgboost",
+          "meta-learning",
+          "smart-ml"
+        ],
+        "voter_count": 4,
+        "prizes_on_play_stations": [],
+        "prizes_on_excluded_station_only": []
+      },
+      "top2_detail": {
+        "number": "10",
+        "score": 0.2043,
+        "score_gap_vs_top1": 0.0155,
+        "voters": [
+          "random-forest",
+          "smart-ml",
+          "smart-ensemble"
+        ],
+        "voter_count": 3,
+        "hit_on_play_stations": false,
+        "prizes_on_play_stations": []
+      },
+      "all_ranked_numbers_table": [
+        {
+          "rank": 1,
+          "number": "83",
+          "score": 0.2198,
+          "gap_vs_top1": 0.0,
+          "voters": [
+            "combo-super",
+            "xgboost",
+            "meta-learning",
+            "smart-ml"
+          ],
+          "voter_count": 4,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 2,
+          "number": "10",
+          "score": 0.2043,
+          "gap_vs_top1": 0.0155,
+          "voters": [
+            "random-forest",
+            "smart-ml",
+            "smart-ensemble"
+          ],
+          "voter_count": 3,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 3,
+          "number": "33",
+          "score": 0.2038,
+          "gap_vs_top1": 0.016,
+          "voters": [
+            "combo-super",
+            "xgboost",
+            "meta-learning",
+            "smart-ensemble"
+          ],
+          "voter_count": 4,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 4,
+          "number": "58",
+          "score": 0.1186,
+          "gap_vs_top1": 0.1012,
+          "voters": [
+            "claude-opus-4-6",
+            "random-forest"
+          ],
+          "voter_count": 2,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 5,
+          "number": "52",
+          "score": 0.1089,
+          "gap_vs_top1": 0.1109,
+          "voters": [
+            "gemini-2.5-flash",
+            "lstm"
+          ],
+          "voter_count": 2,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 6,
+          "number": "45",
+          "score": 0.0561,
+          "gap_vs_top1": 0.1637,
+          "voters": [
+            "lstm"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 7,
+          "number": "18",
+          "score": 0.0466,
+          "gap_vs_top1": 0.1732,
+          "voters": [
+            "gpt-oss-120b"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 8,
+          "number": "76",
+          "score": 0.0466,
+          "gap_vs_top1": 0.1732,
+          "voters": [
+            "gemini-2.5-flash"
+          ],
+          "voter_count": 1,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        }
+      ],
+      "root_cause_classification": "CO_SO_TRUNG_NHUNG_XEP_SAU_TOP1",
+      "cap40_recompute_detail": {
+        "tot_raw_score": 1.0047,
+        "family_raw_sums": {
+          "AI_TOKEN": 0.1932,
+          "ML_TREE_META": 0.6617,
+          "ML_SEQ_COMBO": 0.1498
+        },
+        "family_raw_share_pct": {
+          "AI_TOKEN": 19.2,
+          "ML_TREE_META": 65.9,
+          "ML_SEQ_COMBO": 14.9
+        },
+        "cap_triggered": true,
+        "mult_ml_tree_meta": 0.6073,
+        "mult_ai_and_seq_combo": 1.7575,
+        "raw_top2": [
+          "83",
+          "10"
+        ],
+        "cap40_top2": [
+          "52",
+          "83"
+        ],
+        "flipped_bt": true,
+        "top3_after_cap40": [
+          {
+            "number": "52",
+            "raw_score": 0.109,
+            "cap40_score": 0.1916,
+            "delta_score": 0.0826,
+            "families": [
+              "AI_TOKEN",
+              "ML_SEQ_COMBO"
+            ],
+            "voters": [
+              "gemini-2.5-flash(AI_TOKEN:top2:0.0406)",
+              "lstm(ML_SEQ_COMBO:top1:0.0684)"
+            ]
+          },
+          {
+            "number": "83",
+            "raw_score": 0.2198,
+            "cap40_score": 0.1466,
+            "delta_score": -0.0732,
+            "families": [
+              "ML_SEQ_COMBO",
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "combo-super(ML_SEQ_COMBO:top2:0.0114)",
+              "xgboost(ML_TREE_META:top1:0.0891)",
+              "meta-learning(ML_TREE_META:top1:0.0558)",
+              "smart-ml(ML_TREE_META:top2:0.0635)"
+            ]
+          },
+          {
+            "number": "58",
+            "raw_score": 0.1186,
+            "cap40_score": 0.1403,
+            "delta_score": 0.0217,
+            "families": [
+              "AI_TOKEN",
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "claude-opus-4-6(AI_TOKEN:top1:0.0594)",
+              "random-forest(ML_TREE_META:top2:0.0592)"
+            ]
+          }
+        ]
+      },
+      "seal_receipt_sha256_prefix16": "46019bdd33735cc2"
+    },
+    {
+      "cell": "2026-12-29_MN",
+      "date": "2026-12-29",
+      "region": "MN",
+      "bundle_id": 1520,
+      "final_a_lo2": [
+        "81",
+        "10"
+      ],
+      "final_a_bt": "81",
+      "final_a_bt_hit": false,
+      "final_a_st_hits": 0,
+      "final_a_st_ge1": false,
+      "b1_cap40_lo2": [
+        "45",
+        "13"
+      ],
+      "b1_cap40_bt_hit": false,
+      "b2_eq_lo2": [
+        "81",
+        "10"
+      ],
+      "b3_cnt_lo2": [
+        "10",
+        "81"
+      ],
+      "play_stations": [
+        "Bạc Liêu",
+        "Vũng Tàu"
+      ],
+      "excluded_stations_fbt": [
+        "Bến Tre"
+      ],
+      "W_play_distinct_tails": 26,
+      "U_10_sorted": [
+        "05",
+        "10",
+        "13",
+        "28",
+        "44",
+        "45",
+        "59",
+        "80",
+        "81",
+        "89"
+      ],
+      "U_10_size": 10,
+      "U_11_sorted": [
+        "05",
+        "10",
+        "13",
+        "28",
+        "44",
+        "45",
+        "59",
+        "80",
+        "81",
+        "89"
+      ],
+      "U_11_size": 10,
+      "combo_no_token_pick": [
+        "10",
+        "81"
+      ],
+      "combo_no_token_adds_new_to_U11": [],
+      "ranked_numbers_size": 10,
+      "truncated_from_ranked_top10": [],
+      "hypergeometric_baseline_RM18": {
+        "p_rand_single_bt": 0.26,
+        "p_rand_single_bt_pct": 26.0,
+        "k_for_U10": 10,
+        "p_rand_any_hit_in_U10": 0.958498,
+        "p_rand_any_hit_in_U10_pct": 95.85,
+        "k_for_ranked_top10": 10,
+        "p_rand_any_hit_in_ranked_top10": 0.958498,
+        "p_rand_any_hit_in_ranked_top10_pct": 95.85,
+        "note": "RM-18: nền siêu bội không hoàn lại cho tập k số khác nhau trên 100 đuôi 00–99."
+      },
+      "winning_tails_in_U10": [
+        "28",
+        "59",
+        "89"
+      ],
+      "winning_tails_in_U10_count": 3,
+      "winning_tails_in_U11_only": [],
+      "winning_tails_in_U10_excluded_station_only": [
+        "13",
+        "81"
+      ],
+      "winning_hits_by_station_in_U10": {
+        "Bến Tre": [
+          "13",
+          "81"
+        ],
+        "Vũng Tàu": [
+          "28",
+          "59"
+        ],
+        "Bạc Liêu": [
+          "89"
+        ]
+      },
+      "winning_in_ranked_numbers": [
+        {
+          "rank": 5,
+          "number": "59",
+          "score": 0.0772,
+          "score_gap_vs_top1": 0.1482,
+          "voters": [
+            "gemini-2.5-flash"
+          ],
+          "voter_count": 1,
+          "prizes_on_play_stations": [
+            "Vũng Tàu:Giải bảy(459)"
+          ]
+        },
+        {
+          "rank": 8,
+          "number": "28",
+          "score": 0.0293,
+          "score_gap_vs_top1": 0.1961,
+          "voters": [
+            "random-forest"
+          ],
+          "voter_count": 1,
+          "prizes_on_play_stations": [
+            "Vũng Tàu:Giải năm(5628)"
+          ]
+        },
+        {
+          "rank": 9,
+          "number": "89",
+          "score": 0.0232,
+          "score_gap_vs_top1": 0.2022,
+          "voters": [
+            "gpt-oss-120b"
+          ],
+          "voter_count": 1,
+          "prizes_on_play_stations": [
+            "Bạc Liêu:Giải ba(98689)"
+          ]
+        }
+      ],
+      "excluded_fbt_only_hits_in_ranked_numbers": [
+        {
+          "rank": 1,
+          "number": "81",
+          "score": 0.2254,
+          "score_gap_vs_top1": 0.0,
+          "voters": [
+            "random-forest",
+            "xgboost",
+            "meta-learning",
+            "smart-ml"
+          ],
+          "voter_count": 4,
+          "prizes_on_excluded_station_only": [
+            "Bến Tre:Giải năm(3981)"
+          ]
+        },
+        {
+          "rank": 4,
+          "number": "13",
+          "score": 0.1361,
+          "score_gap_vs_top1": 0.0893,
+          "voters": [
+            "lstm",
+            "smart-ensemble"
+          ],
+          "voter_count": 2,
+          "prizes_on_excluded_station_only": [
+            "Bến Tre:Giải tư(91313)"
+          ]
+        }
+      ],
+      "winning_in_U10_truncated_past_top10": [],
+      "top1_detail": {
+        "number": "81",
+        "score": 0.2254,
+        "voters": [
+          "random-forest",
+          "xgboost",
+          "meta-learning",
+          "smart-ml"
+        ],
+        "voter_count": 4,
+        "prizes_on_play_stations": [],
+        "prizes_on_excluded_station_only": [
+          "Bến Tre:Giải năm(3981)"
+        ]
+      },
+      "top2_detail": {
+        "number": "10",
+        "score": 0.2076,
+        "score_gap_vs_top1": 0.0178,
+        "voters": [
+          "xgboost",
+          "meta-learning",
+          "smart-ml"
+        ],
+        "voter_count": 3,
+        "hit_on_play_stations": false,
+        "prizes_on_play_stations": []
+      },
+      "all_ranked_numbers_table": [
+        {
+          "rank": 1,
+          "number": "81",
+          "score": 0.2254,
+          "gap_vs_top1": 0.0,
+          "voters": [
+            "random-forest",
+            "xgboost",
+            "meta-learning",
+            "smart-ml"
+          ],
+          "voter_count": 4,
+          "hit_play": false,
+          "hit_excluded_fbt_only": true
+        },
+        {
+          "rank": 2,
+          "number": "10",
+          "score": 0.2076,
+          "gap_vs_top1": 0.0178,
+          "voters": [
+            "xgboost",
+            "meta-learning",
+            "smart-ml"
+          ],
+          "voter_count": 3,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 3,
+          "number": "45",
+          "score": 0.1877,
+          "gap_vs_top1": 0.0377,
+          "voters": [
+            "combo-super",
+            "lstm",
+            "smart-ensemble"
+          ],
+          "voter_count": 3,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 4,
+          "number": "13",
+          "score": 0.1361,
+          "gap_vs_top1": 0.0893,
+          "voters": [
+            "lstm",
+            "smart-ensemble"
+          ],
+          "voter_count": 2,
+          "hit_play": false,
+          "hit_excluded_fbt_only": true
+        },
+        {
+          "rank": 5,
+          "number": "59",
+          "score": 0.0772,
+          "gap_vs_top1": 0.1482,
+          "voters": [
+            "gemini-2.5-flash"
+          ],
+          "voter_count": 1,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 6,
+          "number": "05",
+          "score": 0.0618,
+          "gap_vs_top1": 0.1636,
+          "voters": [
+            "gemini-2.5-flash"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 7,
+          "number": "80",
+          "score": 0.032,
+          "gap_vs_top1": 0.1934,
+          "voters": [
+            "claude-opus-4-6"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 8,
+          "number": "28",
+          "score": 0.0293,
+          "gap_vs_top1": 0.1961,
+          "voters": [
+            "random-forest"
+          ],
+          "voter_count": 1,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 9,
+          "number": "89",
+          "score": 0.0232,
+          "gap_vs_top1": 0.2022,
+          "voters": [
+            "gpt-oss-120b"
+          ],
+          "voter_count": 1,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 10,
+          "number": "44",
+          "score": 0.022,
+          "gap_vs_top1": 0.2034,
+          "voters": [
+            "combo-super"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        }
+      ],
+      "root_cause_classification": "TRUNG_TAI_DAI_DA_LOAI_FBT",
+      "cap40_recompute_detail": {
+        "tot_raw_score": 1.0022,
+        "family_raw_sums": {
+          "AI_TOKEN": 0.1942,
+          "ML_TREE_META": 0.6196,
+          "ML_SEQ_COMBO": 0.1884
+        },
+        "family_raw_share_pct": {
+          "AI_TOKEN": 19.4,
+          "ML_TREE_META": 61.8,
+          "ML_SEQ_COMBO": 18.8
+        },
+        "cap_triggered": true,
+        "mult_ml_tree_meta": 0.647,
+        "mult_ai_and_seq_combo": 1.5717,
+        "raw_top2": [
+          "81",
+          "10"
+        ],
+        "cap40_top2": [
+          "45",
+          "13"
+        ],
+        "flipped_bt": true,
+        "top3_after_cap40": [
+          {
+            "number": "45",
+            "raw_score": 0.1877,
+            "cap40_score": 0.2142,
+            "delta_score": 0.0265,
+            "families": [
+              "ML_SEQ_COMBO",
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "combo-super(ML_SEQ_COMBO:top2:0.0176)",
+              "lstm(ML_SEQ_COMBO:top1:0.0827)",
+              "smart-ensemble(ML_TREE_META:top1:0.0874)"
+            ]
+          },
+          {
+            "number": "13",
+            "raw_score": 0.1361,
+            "cap40_score": 0.1492,
+            "delta_score": 0.0131,
+            "families": [
+              "ML_SEQ_COMBO",
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "lstm(ML_SEQ_COMBO:top2:0.0661)",
+              "smart-ensemble(ML_TREE_META:top2:0.0700)"
+            ]
+          },
+          {
+            "number": "81",
+            "raw_score": 0.2254,
+            "cap40_score": 0.1458,
+            "delta_score": -0.0796,
+            "families": [
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "random-forest(ML_TREE_META:top1:0.0390)",
+              "xgboost(ML_TREE_META:top2:0.0552)",
+              "meta-learning(ML_TREE_META:top2:0.0746)",
+              "smart-ml(ML_TREE_META:top1:0.0566)"
+            ]
+          }
+        ]
+      },
+      "seal_receipt_sha256_prefix16": "bcd293e8ea325ae6"
+    },
+    {
+      "cell": "2026-12-29_MT",
+      "date": "2026-12-29",
+      "region": "MT",
+      "bundle_id": 1522,
+      "final_a_lo2": [
+        "24",
+        "18"
+      ],
+      "final_a_bt": "24",
+      "final_a_bt_hit": false,
+      "final_a_st_hits": 1,
+      "final_a_st_ge1": true,
+      "b1_cap40_lo2": [
+        "18",
+        "24"
+      ],
+      "b1_cap40_bt_hit": true,
+      "b2_eq_lo2": [
+        "24",
+        "18"
+      ],
+      "b3_cnt_lo2": [
+        "24",
+        "82"
+      ],
+      "play_stations": [
+        "Quảng Nam",
+        "Đắk Lắk"
+      ],
+      "excluded_stations_fbt": [],
+      "W_play_distinct_tails": 28,
+      "U_10_sorted": [
+        "18",
+        "24",
+        "29",
+        "53",
+        "54",
+        "59",
+        "68",
+        "82",
+        "90",
+        "91",
+        "99"
+      ],
+      "U_10_size": 11,
+      "U_11_sorted": [
+        "18",
+        "24",
+        "29",
+        "53",
+        "54",
+        "59",
+        "68",
+        "82",
+        "90",
+        "91",
+        "99"
+      ],
+      "U_11_size": 11,
+      "combo_no_token_pick": [
+        "24",
+        "82"
+      ],
+      "combo_no_token_adds_new_to_U11": [],
+      "ranked_numbers_size": 10,
+      "truncated_from_ranked_top10": [
+        "53"
+      ],
+      "hypergeometric_baseline_RM18": {
+        "p_rand_single_bt": 0.28,
+        "p_rand_single_bt_pct": 28.0,
+        "k_for_U10": 11,
+        "p_rand_any_hit_in_U10": 0.978661,
+        "p_rand_any_hit_in_U10_pct": 97.87,
+        "k_for_ranked_top10": 10,
+        "p_rand_any_hit_in_ranked_top10": 0.969024,
+        "p_rand_any_hit_in_ranked_top10_pct": 96.9,
+        "note": "RM-18: nền siêu bội không hoàn lại cho tập k số khác nhau trên 100 đuôi 00–99."
+      },
+      "winning_tails_in_U10": [
+        "18",
+        "29",
+        "99"
+      ],
+      "winning_tails_in_U10_count": 3,
+      "winning_tails_in_U11_only": [],
+      "winning_tails_in_U10_excluded_station_only": [],
+      "winning_hits_by_station_in_U10": {
+        "Đắk Lắk": [
+          "29",
+          "99"
+        ],
+        "Quảng Nam": [
+          "18",
+          "29"
+        ]
+      },
+      "winning_in_ranked_numbers": [
+        {
+          "rank": 2,
+          "number": "18",
+          "score": 0.144,
+          "score_gap_vs_top1": 0.085,
+          "voters": [
+            "gpt-oss-120b",
+            "gemini-2.5-flash",
+            "claude-opus-4-6"
+          ],
+          "voter_count": 3,
+          "prizes_on_play_stations": [
+            "Quảng Nam:Giải nhất(41618)"
+          ]
+        },
+        {
+          "rank": 3,
+          "number": "29",
+          "score": 0.1063,
+          "score_gap_vs_top1": 0.1227,
+          "voters": [
+            "combo-super",
+            "gemini-2.5-flash"
+          ],
+          "voter_count": 2,
+          "prizes_on_play_stations": [
+            "Đắk Lắk:Giải sáu(3329)",
+            "Quảng Nam:Giải tư(11529)"
+          ]
+        },
+        {
+          "rank": 7,
+          "number": "99",
+          "score": 0.0592,
+          "score_gap_vs_top1": 0.1698,
+          "voters": [
+            "lstm"
+          ],
+          "voter_count": 1,
+          "prizes_on_play_stations": [
+            "Đắk Lắk:Giải bảy(199)",
+            "Đắk Lắk:Giải tám(99)"
+          ]
+        }
+      ],
+      "excluded_fbt_only_hits_in_ranked_numbers": [],
+      "winning_in_U10_truncated_past_top10": [],
+      "top1_detail": {
+        "number": "24",
+        "score": 0.229,
+        "voters": [
+          "random-forest",
+          "xgboost",
+          "meta-learning",
+          "smart-ml"
+        ],
+        "voter_count": 4,
+        "prizes_on_play_stations": [],
+        "prizes_on_excluded_station_only": []
+      },
+      "top2_detail": {
+        "number": "18",
+        "score": 0.144,
+        "score_gap_vs_top1": 0.085,
+        "voters": [
+          "gpt-oss-120b",
+          "gemini-2.5-flash",
+          "claude-opus-4-6"
+        ],
+        "voter_count": 3,
+        "hit_on_play_stations": true,
+        "prizes_on_play_stations": [
+          "Quảng Nam:Giải nhất(41618)"
+        ]
+      },
+      "all_ranked_numbers_table": [
+        {
+          "rank": 1,
+          "number": "24",
+          "score": 0.229,
+          "gap_vs_top1": 0.0,
+          "voters": [
+            "random-forest",
+            "xgboost",
+            "meta-learning",
+            "smart-ml"
+          ],
+          "voter_count": 4,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 2,
+          "number": "18",
+          "score": 0.144,
+          "gap_vs_top1": 0.085,
+          "voters": [
+            "gpt-oss-120b",
+            "gemini-2.5-flash",
+            "claude-opus-4-6"
+          ],
+          "voter_count": 3,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 3,
+          "number": "29",
+          "score": 0.1063,
+          "gap_vs_top1": 0.1227,
+          "voters": [
+            "combo-super",
+            "gemini-2.5-flash"
+          ],
+          "voter_count": 2,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 4,
+          "number": "90",
+          "score": 0.101,
+          "gap_vs_top1": 0.128,
+          "voters": [
+            "xgboost",
+            "smart-ml"
+          ],
+          "voter_count": 2,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 5,
+          "number": "54",
+          "score": 0.0834,
+          "gap_vs_top1": 0.1456,
+          "voters": [
+            "random-forest",
+            "smart-ensemble"
+          ],
+          "voter_count": 2,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 6,
+          "number": "82",
+          "score": 0.0681,
+          "gap_vs_top1": 0.1609,
+          "voters": [
+            "lstm"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 7,
+          "number": "99",
+          "score": 0.0592,
+          "gap_vs_top1": 0.1698,
+          "voters": [
+            "lstm"
+          ],
+          "voter_count": 1,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 8,
+          "number": "59",
+          "score": 0.0578,
+          "gap_vs_top1": 0.1712,
+          "voters": [
+            "meta-learning"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 9,
+          "number": "68",
+          "score": 0.0337,
+          "gap_vs_top1": 0.1953,
+          "voters": [
+            "gpt-oss-120b",
+            "claude-opus-4-6"
+          ],
+          "voter_count": 2,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 10,
+          "number": "91",
+          "score": 0.0304,
+          "gap_vs_top1": 0.1986,
+          "voters": [
+            "smart-ensemble"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        }
+      ],
+      "root_cause_classification": "CO_SO_TRUNG_NHUNG_XEP_SAU_TOP1",
+      "cap40_recompute_detail": {
+        "tot_raw_score": 0.913,
+        "family_raw_sums": {
+          "AI_TOKEN": 0.2693,
+          "ML_TREE_META": 0.5016,
+          "ML_SEQ_COMBO": 0.1421
+        },
+        "family_raw_share_pct": {
+          "AI_TOKEN": 29.5,
+          "ML_TREE_META": 54.9,
+          "ML_SEQ_COMBO": 15.6
+        },
+        "cap_triggered": true,
+        "mult_ml_tree_meta": 0.7281,
+        "mult_ai_and_seq_combo": 1.3316,
+        "raw_top2": [
+          "24",
+          "18"
+        ],
+        "cap40_top2": [
+          "18",
+          "24"
+        ],
+        "flipped_bt": true,
+        "top3_after_cap40": [
+          {
+            "number": "18",
+            "raw_score": 0.144,
+            "cap40_score": 0.1917,
+            "delta_score": 0.0477,
+            "families": [
+              "AI_TOKEN"
+            ],
+            "voters": [
+              "gpt-oss-120b(AI_TOKEN:top1:0.0196)",
+              "gemini-2.5-flash(AI_TOKEN:top1:0.1053)",
+              "claude-opus-4-6(AI_TOKEN:top1:0.0191)"
+            ]
+          },
+          {
+            "number": "24",
+            "raw_score": 0.229,
+            "cap40_score": 0.1667,
+            "delta_score": -0.0623,
+            "families": [
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "random-forest(ML_TREE_META:top1:0.0654)",
+              "xgboost(ML_TREE_META:top2:0.0589)",
+              "meta-learning(ML_TREE_META:top1:0.0664)",
+              "smart-ml(ML_TREE_META:top1:0.0383)"
+            ]
+          },
+          {
+            "number": "29",
+            "raw_score": 0.1064,
+            "cap40_score": 0.1417,
+            "delta_score": 0.0353,
+            "families": [
+              "AI_TOKEN",
+              "ML_SEQ_COMBO"
+            ],
+            "voters": [
+              "combo-super(ML_SEQ_COMBO:top1:0.0148)",
+              "gemini-2.5-flash(AI_TOKEN:top2:0.0916)"
+            ]
+          }
+        ]
+      },
+      "seal_receipt_sha256_prefix16": "65f887352e02625f"
+    },
+    {
+      "cell": "2026-12-30_MB",
+      "date": "2026-12-30",
+      "region": "MB",
+      "bundle_id": 1530,
+      "final_a_lo2": [
+        "44",
+        "91"
+      ],
+      "final_a_bt": "44",
+      "final_a_bt_hit": true,
+      "final_a_st_hits": 1,
+      "final_a_st_ge1": true,
+      "b1_cap40_lo2": [
+        "91",
+        "44"
+      ],
+      "b1_cap40_bt_hit": false,
+      "b2_eq_lo2": [
+        "44",
+        "91"
+      ],
+      "b3_cnt_lo2": [
+        "44",
+        "31"
+      ],
+      "play_stations": [
+        "Bắc Ninh"
+      ],
+      "excluded_stations_fbt": [],
+      "W_play_distinct_tails": 23,
+      "U_10_sorted": [
+        "10",
+        "19",
+        "31",
+        "42",
+        "44",
+        "50",
+        "57",
+        "74",
+        "81",
+        "90",
+        "91"
+      ],
+      "U_10_size": 11,
+      "U_11_sorted": [
+        "10",
+        "19",
+        "31",
+        "42",
+        "44",
+        "50",
+        "57",
+        "74",
+        "81",
+        "90",
+        "91"
+      ],
+      "U_11_size": 11,
+      "combo_no_token_pick": [
+        "44",
+        "31"
+      ],
+      "combo_no_token_adds_new_to_U11": [],
+      "ranked_numbers_size": 10,
+      "truncated_from_ranked_top10": [
+        "74"
+      ],
+      "hypergeometric_baseline_RM18": {
+        "p_rand_single_bt": 0.23,
+        "p_rand_single_bt_pct": 23.0,
+        "k_for_U10": 11,
+        "p_rand_any_hit_in_U10": 0.952823,
+        "p_rand_any_hit_in_U10_pct": 95.28,
+        "k_for_ranked_top10": 10,
+        "p_rand_any_hit_in_ranked_top10": 0.936628,
+        "p_rand_any_hit_in_ranked_top10_pct": 93.66,
+        "note": "RM-18: nền siêu bội không hoàn lại cho tập k số khác nhau trên 100 đuôi 00–99."
+      },
+      "winning_tails_in_U10": [
+        "10",
+        "44",
+        "50"
+      ],
+      "winning_tails_in_U10_count": 3,
+      "winning_tails_in_U11_only": [],
+      "winning_tails_in_U10_excluded_station_only": [],
+      "winning_hits_by_station_in_U10": {
+        "Bắc Ninh": [
+          "10",
+          "44",
+          "50"
+        ]
+      },
+      "winning_in_ranked_numbers": [
+        {
+          "rank": 1,
+          "number": "44",
+          "score": 0.2437,
+          "score_gap_vs_top1": 0.0,
+          "voters": [
+            "combo-super",
+            "random-forest",
+            "xgboost",
+            "meta-learning",
+            "smart-ml",
+            "smart-ensemble"
+          ],
+          "voter_count": 6,
+          "prizes_on_play_stations": [
+            "Bắc Ninh:Giải ba(93244)"
+          ]
+        },
+        {
+          "rank": 3,
+          "number": "10",
+          "score": 0.094,
+          "score_gap_vs_top1": 0.1497,
+          "voters": [
+            "xgboost",
+            "smart-ml"
+          ],
+          "voter_count": 2,
+          "prizes_on_play_stations": [
+            "Bắc Ninh:Giải ba(97310)"
+          ]
+        },
+        {
+          "rank": 4,
+          "number": "50",
+          "score": 0.0574,
+          "score_gap_vs_top1": 0.1863,
+          "voters": [
+            "random-forest"
+          ],
+          "voter_count": 1,
+          "prizes_on_play_stations": [
+            "Bắc Ninh:Giải nhất(00450)",
+            "Bắc Ninh:Giải sáu(450)"
+          ]
+        }
+      ],
+      "excluded_fbt_only_hits_in_ranked_numbers": [],
+      "winning_in_U10_truncated_past_top10": [],
+      "top1_detail": {
+        "number": "44",
+        "score": 0.2437,
+        "voters": [
+          "combo-super",
+          "random-forest",
+          "xgboost",
+          "meta-learning",
+          "smart-ml",
+          "smart-ensemble"
+        ],
+        "voter_count": 6,
+        "prizes_on_play_stations": [
+          "Bắc Ninh:Giải ba(93244)"
+        ],
+        "prizes_on_excluded_station_only": []
+      },
+      "top2_detail": {
+        "number": "91",
+        "score": 0.1733,
+        "score_gap_vs_top1": 0.0704,
+        "voters": [
+          "gpt-oss-120b",
+          "gemini-2.5-flash",
+          "lstm",
+          "smart-ensemble"
+        ],
+        "voter_count": 4,
+        "hit_on_play_stations": false,
+        "prizes_on_play_stations": []
+      },
+      "all_ranked_numbers_table": [
+        {
+          "rank": 1,
+          "number": "44",
+          "score": 0.2437,
+          "gap_vs_top1": 0.0,
+          "voters": [
+            "combo-super",
+            "random-forest",
+            "xgboost",
+            "meta-learning",
+            "smart-ml",
+            "smart-ensemble"
+          ],
+          "voter_count": 6,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 2,
+          "number": "91",
+          "score": 0.1733,
+          "gap_vs_top1": 0.0704,
+          "voters": [
+            "gpt-oss-120b",
+            "gemini-2.5-flash",
+            "lstm",
+            "smart-ensemble"
+          ],
+          "voter_count": 4,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 3,
+          "number": "10",
+          "score": 0.094,
+          "gap_vs_top1": 0.1497,
+          "voters": [
+            "xgboost",
+            "smart-ml"
+          ],
+          "voter_count": 2,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 4,
+          "number": "50",
+          "score": 0.0574,
+          "gap_vs_top1": 0.1863,
+          "voters": [
+            "random-forest"
+          ],
+          "voter_count": 1,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 5,
+          "number": "90",
+          "score": 0.0574,
+          "gap_vs_top1": 0.1863,
+          "voters": [
+            "lstm"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 6,
+          "number": "31",
+          "score": 0.0567,
+          "gap_vs_top1": 0.187,
+          "voters": [
+            "meta-learning"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 7,
+          "number": "57",
+          "score": 0.0424,
+          "gap_vs_top1": 0.2013,
+          "voters": [
+            "claude-opus-4-6"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 8,
+          "number": "42",
+          "score": 0.0417,
+          "gap_vs_top1": 0.202,
+          "voters": [
+            "gpt-oss-120b"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 9,
+          "number": "19",
+          "score": 0.0417,
+          "gap_vs_top1": 0.202,
+          "voters": [
+            "gemini-2.5-flash"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 10,
+          "number": "81",
+          "score": 0.0369,
+          "gap_vs_top1": 0.2068,
+          "voters": [
+            "claude-opus-4-6"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        }
+      ],
+      "root_cause_classification": "CHON_DUNG_TOP1_VA_TRUNG",
+      "cap40_recompute_detail": {
+        "tot_raw_score": 0.8453,
+        "family_raw_sums": {
+          "AI_TOKEN": 0.2585,
+          "ML_TREE_META": 0.4476,
+          "ML_SEQ_COMBO": 0.1392
+        },
+        "family_raw_share_pct": {
+          "AI_TOKEN": 30.6,
+          "ML_TREE_META": 53.0,
+          "ML_SEQ_COMBO": 16.5
+        },
+        "cap_triggered": true,
+        "mult_ml_tree_meta": 0.7554,
+        "mult_ai_and_seq_combo": 1.2753,
+        "raw_top2": [
+          "44",
+          "91"
+        ],
+        "cap40_top2": [
+          "91",
+          "44"
+        ],
+        "flipped_bt": true,
+        "top3_after_cap40": [
+          {
+            "number": "91",
+            "raw_score": 0.1734,
+            "cap40_score": 0.2172,
+            "delta_score": 0.0438,
+            "families": [
+              "AI_TOKEN",
+              "ML_SEQ_COMBO",
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "gpt-oss-120b(AI_TOKEN:top1:0.0479)",
+              "gemini-2.5-flash(AI_TOKEN:top1:0.0479)",
+              "lstm(ML_SEQ_COMBO:top1:0.0700)",
+              "smart-ensemble(ML_TREE_META:top1:0.0076)"
+            ]
+          },
+          {
+            "number": "44",
+            "raw_score": 0.2436,
+            "cap40_score": 0.1902,
+            "delta_score": -0.0534,
+            "families": [
+              "ML_SEQ_COMBO",
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "combo-super(ML_SEQ_COMBO:top1:0.0118)",
+              "random-forest(ML_TREE_META:top1:0.0700)",
+              "xgboost(ML_TREE_META:top1:0.0909)",
+              "meta-learning(ML_TREE_META:top2:0.0465)",
+              "smart-ml(ML_TREE_META:top1:0.0182)",
+              "smart-ensemble(ML_TREE_META:top2:0.0062)"
+            ]
+          },
+          {
+            "number": "90",
+            "raw_score": 0.0574,
+            "cap40_score": 0.0732,
+            "delta_score": 0.0158,
+            "families": [
+              "ML_SEQ_COMBO"
+            ],
+            "voters": [
+              "lstm(ML_SEQ_COMBO:top2:0.0574)"
+            ]
+          }
+        ]
+      },
+      "seal_receipt_sha256_prefix16": "2261456fd992a87e"
+    },
+    {
+      "cell": "2026-12-30_MN",
+      "date": "2026-12-30",
+      "region": "MN",
+      "bundle_id": 1526,
+      "final_a_lo2": [
+        "75",
+        "45"
+      ],
+      "final_a_bt": "75",
+      "final_a_bt_hit": true,
+      "final_a_st_hits": 2,
+      "final_a_st_ge1": true,
+      "b1_cap40_lo2": [
+        "45",
+        "75"
+      ],
+      "b1_cap40_bt_hit": true,
+      "b2_eq_lo2": [
+        "75",
+        "45"
+      ],
+      "b3_cnt_lo2": [
+        "75",
+        "45"
+      ],
+      "play_stations": [
+        "Cần Thơ",
+        "Sóc Trăng",
+        "Đồng Nai"
+      ],
+      "excluded_stations_fbt": [],
+      "W_play_distinct_tails": 43,
+      "U_10_sorted": [
+        "11",
+        "18",
+        "25",
+        "45",
+        "51",
+        "54",
+        "58",
+        "75",
+        "76",
+        "81"
+      ],
+      "U_10_size": 10,
+      "U_11_sorted": [
+        "11",
+        "18",
+        "25",
+        "45",
+        "51",
+        "54",
+        "58",
+        "75",
+        "76",
+        "81"
+      ],
+      "U_11_size": 10,
+      "combo_no_token_pick": [
+        "75",
+        "45"
+      ],
+      "combo_no_token_adds_new_to_U11": [],
+      "ranked_numbers_size": 10,
+      "truncated_from_ranked_top10": [],
+      "hypergeometric_baseline_RM18": {
+        "p_rand_single_bt": 0.43,
+        "p_rand_single_bt_pct": 43.0,
+        "k_for_U10": 10,
+        "p_rand_any_hit_in_U10": 0.997505,
+        "p_rand_any_hit_in_U10_pct": 99.75,
+        "k_for_ranked_top10": 10,
+        "p_rand_any_hit_in_ranked_top10": 0.997505,
+        "p_rand_any_hit_in_ranked_top10_pct": 99.75,
+        "note": "RM-18: nền siêu bội không hoàn lại cho tập k số khác nhau trên 100 đuôi 00–99."
+      },
+      "winning_tails_in_U10": [
+        "45",
+        "51",
+        "54",
+        "58",
+        "75",
+        "81"
+      ],
+      "winning_tails_in_U10_count": 6,
+      "winning_tails_in_U11_only": [],
+      "winning_tails_in_U10_excluded_station_only": [],
+      "winning_hits_by_station_in_U10": {
+        "Đồng Nai": [
+          "81"
+        ],
+        "Cần Thơ": [
+          "45",
+          "51",
+          "58",
+          "75",
+          "81"
+        ],
+        "Sóc Trăng": [
+          "54"
+        ]
+      },
+      "winning_in_ranked_numbers": [
+        {
+          "rank": 1,
+          "number": "75",
+          "score": 0.2367,
+          "score_gap_vs_top1": 0.0,
+          "voters": [
+            "random-forest",
+            "xgboost",
+            "meta-learning",
+            "smart-ml"
+          ],
+          "voter_count": 4,
+          "prizes_on_play_stations": [
+            "Cần Thơ:Giải tư(23675)"
+          ]
+        },
+        {
+          "rank": 2,
+          "number": "45",
+          "score": 0.1308,
+          "score_gap_vs_top1": 0.1059,
+          "voters": [
+            "combo-super",
+            "lstm",
+            "smart-ensemble"
+          ],
+          "voter_count": 3,
+          "prizes_on_play_stations": [
+            "Cần Thơ:Giải tư(79145)"
+          ]
+        },
+        {
+          "rank": 3,
+          "number": "81",
+          "score": 0.1295,
+          "score_gap_vs_top1": 0.1072,
+          "voters": [
+            "meta-learning",
+            "smart-ensemble"
+          ],
+          "voter_count": 2,
+          "prizes_on_play_stations": [
+            "Đồng Nai:Giải tư(40581)",
+            "Cần Thơ:Giải nhì(03381)"
+          ]
+        },
+        {
+          "rank": 5,
+          "number": "51",
+          "score": 0.063,
+          "score_gap_vs_top1": 0.1737,
+          "voters": [
+            "lstm"
+          ],
+          "voter_count": 1,
+          "prizes_on_play_stations": [
+            "Cần Thơ:Giải bảy(451)"
+          ]
+        },
+        {
+          "rank": 7,
+          "number": "54",
+          "score": 0.0434,
+          "score_gap_vs_top1": 0.1933,
+          "voters": [
+            "combo-super",
+            "gpt-oss-120b"
+          ],
+          "voter_count": 2,
+          "prizes_on_play_stations": [
+            "Sóc Trăng:Giải tư(42154)"
+          ]
+        },
+        {
+          "rank": 8,
+          "number": "58",
+          "score": 0.0195,
+          "score_gap_vs_top1": 0.2172,
+          "voters": [
+            "gemini-2.5-flash"
+          ],
+          "voter_count": 1,
+          "prizes_on_play_stations": [
+            "Cần Thơ:Giải tư(23358)"
+          ]
+        }
+      ],
+      "excluded_fbt_only_hits_in_ranked_numbers": [],
+      "winning_in_U10_truncated_past_top10": [],
+      "top1_detail": {
+        "number": "75",
+        "score": 0.2367,
+        "voters": [
+          "random-forest",
+          "xgboost",
+          "meta-learning",
+          "smart-ml"
+        ],
+        "voter_count": 4,
+        "prizes_on_play_stations": [
+          "Cần Thơ:Giải tư(23675)"
+        ],
+        "prizes_on_excluded_station_only": []
+      },
+      "top2_detail": {
+        "number": "45",
+        "score": 0.1308,
+        "score_gap_vs_top1": 0.1059,
+        "voters": [
+          "combo-super",
+          "lstm",
+          "smart-ensemble"
+        ],
+        "voter_count": 3,
+        "hit_on_play_stations": true,
+        "prizes_on_play_stations": [
+          "Cần Thơ:Giải tư(79145)"
+        ]
+      },
+      "all_ranked_numbers_table": [
+        {
+          "rank": 1,
+          "number": "75",
+          "score": 0.2367,
+          "gap_vs_top1": 0.0,
+          "voters": [
+            "random-forest",
+            "xgboost",
+            "meta-learning",
+            "smart-ml"
+          ],
+          "voter_count": 4,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 2,
+          "number": "45",
+          "score": 0.1308,
+          "gap_vs_top1": 0.1059,
+          "voters": [
+            "combo-super",
+            "lstm",
+            "smart-ensemble"
+          ],
+          "voter_count": 3,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 3,
+          "number": "81",
+          "score": 0.1295,
+          "gap_vs_top1": 0.1072,
+          "voters": [
+            "meta-learning",
+            "smart-ensemble"
+          ],
+          "voter_count": 2,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 4,
+          "number": "25",
+          "score": 0.072,
+          "gap_vs_top1": 0.1647,
+          "voters": [
+            "random-forest",
+            "smart-ml"
+          ],
+          "voter_count": 2,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 5,
+          "number": "51",
+          "score": 0.063,
+          "gap_vs_top1": 0.1737,
+          "voters": [
+            "lstm"
+          ],
+          "voter_count": 1,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 6,
+          "number": "11",
+          "score": 0.0522,
+          "gap_vs_top1": 0.1845,
+          "voters": [
+            "xgboost"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 7,
+          "number": "54",
+          "score": 0.0434,
+          "gap_vs_top1": 0.1933,
+          "voters": [
+            "combo-super",
+            "gpt-oss-120b"
+          ],
+          "voter_count": 2,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 8,
+          "number": "58",
+          "score": 0.0195,
+          "gap_vs_top1": 0.2172,
+          "voters": [
+            "gemini-2.5-flash"
+          ],
+          "voter_count": 1,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 9,
+          "number": "76",
+          "score": 0.0195,
+          "gap_vs_top1": 0.2172,
+          "voters": [
+            "claude-opus-4-6"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 10,
+          "number": "18",
+          "score": 0.0156,
+          "gap_vs_top1": 0.2211,
+          "voters": [
+            "gemini-2.5-flash"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        }
+      ],
+      "root_cause_classification": "CHON_DUNG_TOP1_VA_TRUNG",
+      "cap40_recompute_detail": {
+        "tot_raw_score": 0.7822,
+        "family_raw_sums": {
+          "AI_TOKEN": 0.0808,
+          "ML_TREE_META": 0.5286,
+          "ML_SEQ_COMBO": 0.1728
+        },
+        "family_raw_share_pct": {
+          "AI_TOKEN": 10.3,
+          "ML_TREE_META": 67.6,
+          "ML_SEQ_COMBO": 22.1
+        },
+        "cap_triggered": true,
+        "mult_ml_tree_meta": 0.5919,
+        "mult_ai_and_seq_combo": 1.8506,
+        "raw_top2": [
+          "75",
+          "45"
+        ],
+        "cap40_top2": [
+          "45",
+          "75"
+        ],
+        "flipped_bt": true,
+        "top3_after_cap40": [
+          {
+            "number": "45",
+            "raw_score": 0.1308,
+            "cap40_score": 0.194,
+            "delta_score": 0.0632,
+            "families": [
+              "ML_SEQ_COMBO",
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "combo-super(ML_SEQ_COMBO:top2:0.0138)",
+              "lstm(ML_SEQ_COMBO:top1:0.0788)",
+              "smart-ensemble(ML_TREE_META:top1:0.0382)"
+            ]
+          },
+          {
+            "number": "75",
+            "raw_score": 0.2367,
+            "cap40_score": 0.1401,
+            "delta_score": -0.0966,
+            "families": [
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "random-forest(ML_TREE_META:top1:0.0374)",
+              "xgboost(ML_TREE_META:top1:0.0653)",
+              "meta-learning(ML_TREE_META:top2:0.0791)",
+              "smart-ml(ML_TREE_META:top1:0.0549)"
+            ]
+          },
+          {
+            "number": "51",
+            "raw_score": 0.063,
+            "cap40_score": 0.1166,
+            "delta_score": 0.0536,
+            "families": [
+              "ML_SEQ_COMBO"
+            ],
+            "voters": [
+              "lstm(ML_SEQ_COMBO:top2:0.0630)"
+            ]
+          }
+        ]
+      },
+      "seal_receipt_sha256_prefix16": "240eecebcd407ea8"
+    },
+    {
+      "cell": "2026-12-30_MT",
+      "date": "2026-12-30",
+      "region": "MT",
+      "bundle_id": 1528,
+      "final_a_lo2": [
+        "76",
+        "38"
+      ],
+      "final_a_bt": "76",
+      "final_a_bt_hit": true,
+      "final_a_st_hits": 1,
+      "final_a_st_ge1": true,
+      "b1_cap40_lo2": [
+        "38",
+        "76"
+      ],
+      "b1_cap40_bt_hit": false,
+      "b2_eq_lo2": [
+        "76",
+        "82"
+      ],
+      "b3_cnt_lo2": [
+        "76",
+        "82"
+      ],
+      "play_stations": [
+        "Khánh Hòa",
+        "Đà Nẵng"
+      ],
+      "excluded_stations_fbt": [],
+      "W_play_distinct_tails": 31,
+      "U_10_sorted": [
+        "07",
+        "37",
+        "38",
+        "57",
+        "59",
+        "60",
+        "76",
+        "81",
+        "82",
+        "96",
+        "99"
+      ],
+      "U_10_size": 11,
+      "U_11_sorted": [
+        "07",
+        "37",
+        "38",
+        "57",
+        "59",
+        "60",
+        "76",
+        "81",
+        "82",
+        "96",
+        "99"
+      ],
+      "U_11_size": 11,
+      "combo_no_token_pick": [
+        "76",
+        "82"
+      ],
+      "combo_no_token_adds_new_to_U11": [],
+      "ranked_numbers_size": 10,
+      "truncated_from_ranked_top10": [
+        "37"
+      ],
+      "hypergeometric_baseline_RM18": {
+        "p_rand_single_bt": 0.31,
+        "p_rand_single_bt_pct": 31.0,
+        "k_for_U10": 11,
+        "p_rand_any_hit_in_U10": 0.987123,
+        "p_rand_any_hit_in_U10_pct": 98.71,
+        "k_for_ranked_top10": 10,
+        "p_rand_any_hit_in_ranked_top10": 0.980357,
+        "p_rand_any_hit_in_ranked_top10_pct": 98.04,
+        "note": "RM-18: nền siêu bội không hoàn lại cho tập k số khác nhau trên 100 đuôi 00–99."
+      },
+      "winning_tails_in_U10": [
+        "37",
+        "57",
+        "76",
+        "96"
+      ],
+      "winning_tails_in_U10_count": 4,
+      "winning_tails_in_U11_only": [],
+      "winning_tails_in_U10_excluded_station_only": [],
+      "winning_hits_by_station_in_U10": {
+        "Đà Nẵng": [
+          "37",
+          "76",
+          "96"
+        ],
+        "Khánh Hòa": [
+          "57"
+        ]
+      },
+      "winning_in_ranked_numbers": [
+        {
+          "rank": 1,
+          "number": "76",
+          "score": 0.2333,
+          "score_gap_vs_top1": 0.0,
+          "voters": [
+            "random-forest",
+            "xgboost",
+            "meta-learning",
+            "smart-ml"
+          ],
+          "voter_count": 4,
+          "prizes_on_play_stations": [
+            "Đà Nẵng:Giải tư(38176)"
+          ]
+        },
+        {
+          "rank": 8,
+          "number": "57",
+          "score": 0.0355,
+          "score_gap_vs_top1": 0.1978,
+          "voters": [
+            "claude-opus-4-6"
+          ],
+          "voter_count": 1,
+          "prizes_on_play_stations": [
+            "Khánh Hòa:Giải ba(00057)"
+          ]
+        },
+        {
+          "rank": 9,
+          "number": "96",
+          "score": 0.0224,
+          "score_gap_vs_top1": 0.2109,
+          "voters": [
+            "smart-ensemble"
+          ],
+          "voter_count": 1,
+          "prizes_on_play_stations": [
+            "Đà Nẵng:Giải năm(9496)",
+            "Đà Nẵng:Giải tám(96)"
+          ]
+        }
+      ],
+      "excluded_fbt_only_hits_in_ranked_numbers": [],
+      "winning_in_U10_truncated_past_top10": [
+        {
+          "number": "37",
+          "sources": [
+            "combo-super:top2"
+          ],
+          "reason_not_in_ranked_numbers": "main.py:10693 ranked[:10] truncation",
+          "prizes_on_play_stations": [
+            "Đà Nẵng:Giải ba(53437)"
+          ]
+        }
+      ],
+      "top1_detail": {
+        "number": "76",
+        "score": 0.2333,
+        "voters": [
+          "random-forest",
+          "xgboost",
+          "meta-learning",
+          "smart-ml"
+        ],
+        "voter_count": 4,
+        "prizes_on_play_stations": [
+          "Đà Nẵng:Giải tư(38176)"
+        ],
+        "prizes_on_excluded_station_only": []
+      },
+      "top2_detail": {
+        "number": "38",
+        "score": 0.127,
+        "score_gap_vs_top1": 0.1063,
+        "voters": [
+          "combo-super",
+          "gemini-2.5-flash"
+        ],
+        "voter_count": 2,
+        "hit_on_play_stations": false,
+        "prizes_on_play_stations": []
+      },
+      "all_ranked_numbers_table": [
+        {
+          "rank": 1,
+          "number": "76",
+          "score": 0.2333,
+          "gap_vs_top1": 0.0,
+          "voters": [
+            "random-forest",
+            "xgboost",
+            "meta-learning",
+            "smart-ml"
+          ],
+          "voter_count": 4,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 2,
+          "number": "38",
+          "score": 0.127,
+          "gap_vs_top1": 0.1063,
+          "voters": [
+            "combo-super",
+            "gemini-2.5-flash"
+          ],
+          "voter_count": 2,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 3,
+          "number": "82",
+          "score": 0.0966,
+          "gap_vs_top1": 0.1367,
+          "voters": [
+            "gpt-oss-120b",
+            "lstm",
+            "smart-ensemble"
+          ],
+          "voter_count": 3,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 4,
+          "number": "59",
+          "score": 0.0838,
+          "gap_vs_top1": 0.1495,
+          "voters": [
+            "random-forest",
+            "smart-ml"
+          ],
+          "voter_count": 2,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 5,
+          "number": "07",
+          "score": 0.0601,
+          "gap_vs_top1": 0.1732,
+          "voters": [
+            "xgboost"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 6,
+          "number": "60",
+          "score": 0.059,
+          "gap_vs_top1": 0.1743,
+          "voters": [
+            "meta-learning"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 7,
+          "number": "99",
+          "score": 0.0529,
+          "gap_vs_top1": 0.1804,
+          "voters": [
+            "lstm"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 8,
+          "number": "57",
+          "score": 0.0355,
+          "gap_vs_top1": 0.1978,
+          "voters": [
+            "claude-opus-4-6"
+          ],
+          "voter_count": 1,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 9,
+          "number": "96",
+          "score": 0.0224,
+          "gap_vs_top1": 0.2109,
+          "voters": [
+            "smart-ensemble"
+          ],
+          "voter_count": 1,
+          "hit_play": true,
+          "hit_excluded_fbt_only": false
+        },
+        {
+          "rank": 10,
+          "number": "81",
+          "score": 0.0142,
+          "gap_vs_top1": 0.2191,
+          "voters": [
+            "gpt-oss-120b"
+          ],
+          "voter_count": 1,
+          "hit_play": false,
+          "hit_excluded_fbt_only": false
+        }
+      ],
+      "root_cause_classification": "CHON_DUNG_TOP1_VA_TRUNG",
+      "cap40_recompute_detail": {
+        "tot_raw_score": 0.7848,
+        "family_raw_sums": {
+          "AI_TOKEN": 0.1774,
+          "ML_TREE_META": 0.4781,
+          "ML_SEQ_COMBO": 0.1293
+        },
+        "family_raw_share_pct": {
+          "AI_TOKEN": 22.6,
+          "ML_TREE_META": 60.9,
+          "ML_SEQ_COMBO": 16.5
+        },
+        "cap_triggered": true,
+        "mult_ml_tree_meta": 0.6566,
+        "mult_ai_and_seq_combo": 1.5353,
+        "raw_top2": [
+          "76",
+          "38"
+        ],
+        "cap40_top2": [
+          "38",
+          "76"
+        ],
+        "flipped_bt": true,
+        "top3_after_cap40": [
+          {
+            "number": "38",
+            "raw_score": 0.127,
+            "cap40_score": 0.195,
+            "delta_score": 0.068,
+            "families": [
+              "AI_TOKEN",
+              "ML_SEQ_COMBO"
+            ],
+            "voters": [
+              "combo-super(ML_SEQ_COMBO:top1:0.0156)",
+              "gemini-2.5-flash(AI_TOKEN:top1:0.1114)"
+            ]
+          },
+          {
+            "number": "76",
+            "raw_score": 0.2333,
+            "cap40_score": 0.1532,
+            "delta_score": -0.0801,
+            "families": [
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "random-forest(ML_TREE_META:top1:0.0597)",
+              "xgboost(ML_TREE_META:top1:0.0690)",
+              "meta-learning(ML_TREE_META:top1:0.0679)",
+              "smart-ml(ML_TREE_META:top1:0.0367)"
+            ]
+          },
+          {
+            "number": "82",
+            "raw_score": 0.0966,
+            "cap40_score": 0.1312,
+            "delta_score": 0.0346,
+            "families": [
+              "AI_TOKEN",
+              "ML_SEQ_COMBO",
+              "ML_TREE_META"
+            ],
+            "voters": [
+              "gpt-oss-120b(AI_TOKEN:top1:0.0163)",
+              "lstm(ML_SEQ_COMBO:top1:0.0608)",
+              "smart-ensemble(ML_TREE_META:top2:0.0195)"
+            ]
+          }
+        ]
+      },
+      "seal_receipt_sha256_prefix16": "678e56f652291393"
+    }
+  ],
+  "six_cell_summary": {
+    "total_cells": 6,
+    "final_a_bt_hits": 3,
+    "final_a_st_ge1_hits": 4,
+    "sum_expected_random_single_bt": 1.75,
+    "sum_expected_random_any_hit_U10": 5.7733,
+    "cells_with_at_least_1_win_in_U10": 6,
+    "root_cause_counts": {
+      "CO_SO_TRUNG_NHUNG_XEP_SAU_TOP1": 2,
+      "TRUNG_TAI_DAI_DA_LOAI_FBT": 1,
+      "CHON_DUNG_TOP1_VA_TRUNG": 3
+    },
+    "b1_flipped_bt_cells": [
+      "2026-12-29_MB",
+      "2026-12-29_MN",
+      "2026-12-29_MT",
+      "2026-12-30_MB",
+      "2026-12-30_MN",
+      "2026-12-30_MT"
+    ],
+    "b1_lost_bt_cells": [
+      "2026-12-30_MB",
+      "2026-12-30_MT"
+    ],
+    "b1_gained_bt_cells": [
+      "2026-12-29_MT"
+    ],
+    "one_number_ai_ticket_count": 8,
+    "one_number_ai_total_ai_tickets": 18,
+    "sample_size_caveat_RM04": "n=6 ô (2 ngày 29–30/12) là rất nhỏ — CHƯA ĐƯỢC PHÉP KẾT LUẬN ưu/nhược về năng lực dự đoán của bất kỳ nhánh nào; bảng này chỉ mổ xẻ cơ chế & đối chiếu kế thừa luật."
+  },
+  "security_self_scan": {
+    "sec_clean": true,
+    "root_path_hits": 0,
+    "ipv4_hits": 0,
+    "email_hits": 0,
+    "api_key_hits": 0
+  }
+}

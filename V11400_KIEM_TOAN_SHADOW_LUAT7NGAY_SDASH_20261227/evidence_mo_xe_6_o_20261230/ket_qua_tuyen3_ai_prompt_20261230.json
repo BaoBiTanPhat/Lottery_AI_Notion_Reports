@@ -1,0 +1,2942 @@
+{
+  "schema": "tuyen3_ai_prompt_forensic/1.0",
+  "generated_at_vn": "2026-12-30T23:10:52+07:00",
+  "api_cost_usd": 0.0,
+  "source_file": "du_lieu_goc_6_o_29_30_12_20261230.json",
+  "active_ai_roster_verification": {
+    "qd_reference": "QD-087",
+    "roster_version_in_journal": "token_call_roster/2026.12.01-1",
+    "active_core_ai": [
+      "claude-opus-4-6",
+      "gemini-2.5-flash",
+      "gpt-oss-120b"
+    ],
+    "active_core_ai_predictions_count": 18,
+    "active_core_ai_trace_count": 18,
+    "token_roster_lines_count": 6,
+    "non_active_watch_models_zero_live_calls": {
+      "claude-sonnet-4-6": {
+        "live_predictions_count_29_30": 0,
+        "live_trace_calls_29_30": 0,
+        "appears_in_model_wr_cells": [
+          {
+            "cell": "2026-12-29:MN",
+            "win_rate": 33.3,
+            "weight": 0.069
+          },
+          {
+            "cell": "2026-12-30:MN",
+            "win_rate": 25.0,
+            "weight": 0.053
+          }
+        ],
+        "appears_in_model_bt_cells": [
+          {
+            "cell": "2026-12-29:MN",
+            "bt_rate": 33.3,
+            "bt_weight": 0.071,
+            "bt_hits": 1,
+            "total": 3
+          },
+          {
+            "cell": "2026-12-30:MN",
+            "bt_rate": 50.0,
+            "bt_weight": 0.103,
+            "bt_hits": 1,
+            "total": 2
+          }
+        ],
+        "appears_in_token_roster_quarantined": false,
+        "reason": "Model cũ không còn trong core token_call_roster/2026.12.01-1 (QD-087 chỉ gọi 3 AI: claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b). Vẫn xuất hiện trong bảng thống kê trượt 30 ngày model_wr/model_bt của MN (total=3 ngày 29/12, total=2 ngày 30/12) do dữ liệu lịch sử cũ; 0 lượt gọi live trên 29–30/12."
+      },
+      "glm-5.1": {
+        "live_predictions_count_29_30": 0,
+        "live_trace_calls_29_30": 0,
+        "appears_in_model_wr_cells": [
+          {
+            "cell": "2026-12-29:MT",
+            "win_rate": 33.3,
+            "weight": 0.075
+          },
+          {
+            "cell": "2026-12-29:MB",
+            "win_rate": 0.0,
+            "weight": 0.0
+          },
+          {
+            "cell": "2026-12-30:MT",
+            "win_rate": 25.0,
+            "weight": 0.058
+          },
+          {
+            "cell": "2026-12-30:MB",
+            "win_rate": 0.0,
+            "weight": 0.0
+          }
+        ],
+        "appears_in_model_bt_cells": [
+          {
+            "cell": "2026-12-29:MT",
+            "bt_rate": 33.3,
+            "bt_weight": 0.074,
+            "bt_hits": 1,
+            "total": 3
+          },
+          {
+            "cell": "2026-12-29:MB",
+            "bt_rate": 0.0,
+            "bt_weight": 0.0,
+            "bt_hits": 0,
+            "total": 3
+          },
+          {
+            "cell": "2026-12-30:MT",
+            "bt_rate": 50.0,
+            "bt_weight": 0.106,
+            "bt_hits": 1,
+            "total": 2
+          },
+          {
+            "cell": "2026-12-30:MB",
+            "bt_rate": 0.0,
+            "bt_weight": 0.0,
+            "bt_hits": 0,
+            "total": 2
+          }
+        ],
+        "appears_in_token_roster_quarantined": false,
+        "reason": "Model cũ không còn trong core token_call_roster/2026.12.01-1 (QD-087). Vẫn xuất hiện trong bảng thống kê trượt 30 ngày model_wr/model_bt của MT/MB (total=3 ngày 29/12, total=2 ngày 30/12) do dữ liệu lịch sử cũ; 0 lượt gọi live trên 29–30/12."
+      },
+      "gpt-5-mini": {
+        "live_predictions_count_29_30": 0,
+        "live_trace_calls_29_30": 0,
+        "appears_in_model_wr_cells": [],
+        "appears_in_model_bt_cells": [],
+        "appears_in_token_roster_quarantined": true,
+        "reason": "Nằm trong danh sách cách ly quarantined=['gpt-5-mini', 'gpt-5.4'] của [TOKEN_ROSTER] version=token_call_roster/2026.12.01-1; không có trong model_wr/model_bt; 0 lượt gọi live trên 29–30/12."
+      }
+    },
+    "combo_super_note": "combo-super có 6 bản ghi trong predictions_29_30 (bộ tổng hợp lai, không phải lượt gọi LLM trực tiếp; 0 bản ghi trong prediction_trace_29_30).",
+    "prediction_model_counts_all_66": {
+      "claude-opus-4-6": 6,
+      "combo-no-token": 6,
+      "combo-super": 6,
+      "gemini-2.5-flash": 6,
+      "gpt-oss-120b": 6,
+      "lstm": 6,
+      "meta-learning": 6,
+      "random-forest": 6,
+      "smart-ensemble": 6,
+      "smart-ml": 6,
+      "xgboost": 6
+    }
+  },
+  "overall_ai_summary_18_rows": {
+    "total_rows": 18,
+    "individual_bt_hits": 9,
+    "individual_bt_rate": 0.5,
+    "individual_st_hit_ge1": 9,
+    "individual_st_hit_ge1_rate": 0.5,
+    "fpc_ok_rows": 18,
+    "timeout_or_fallback_rows": 0,
+    "late_rows": 0,
+    "mt_ai_chain_095_verified_count": 6,
+    "mt_ai_chain_rows_total": 6,
+    "mn_20261229_bentre_excluded_all_3_ai": true,
+    "mn_20261230_three_wed_stations_all_3_ai": true,
+    "by_model": {
+      "claude-opus-4-6": {
+        "rows": 6,
+        "individual_bt_hits": 2,
+        "individual_bt_rate": 0.3333,
+        "individual_st_hit_ge1": 2,
+        "individual_st_hit_ge1_rate": 0.3333,
+        "total_picks": 8,
+        "fpc_ok_rows": 6,
+        "timeout_or_fallback_rows": 0,
+        "late_rows": 0,
+        "latency_mean_sec": 50.502,
+        "latency_min_sec": 33.923,
+        "latency_max_sec": 70.543,
+        "reasoning_tokens_sum": 0,
+        "reasoning_tokens_by_row_present": 0,
+        "total_points_contributed_to_final_a": 0.2614,
+        "voted_for_final_a_bt_count": 0,
+        "voted_for_final_a_lo2_count": 1,
+        "finish_reasons": {
+          "end_turn": 6
+        }
+      },
+      "gemini-2.5-flash": {
+        "rows": 6,
+        "individual_bt_hits": 4,
+        "individual_bt_rate": 0.6667,
+        "individual_st_hit_ge1": 4,
+        "individual_st_hit_ge1_rate": 0.6667,
+        "total_picks": 11,
+        "fpc_ok_rows": 6,
+        "timeout_or_fallback_rows": 0,
+        "late_rows": 0,
+        "latency_mean_sec": 2.99,
+        "latency_min_sec": 2.668,
+        "latency_max_sec": 3.253,
+        "reasoning_tokens_sum": 0,
+        "reasoning_tokens_by_row_present": 0,
+        "total_points_contributed_to_final_a": 0.6592,
+        "voted_for_final_a_bt_count": 0,
+        "voted_for_final_a_lo2_count": 3,
+        "finish_reasons": {
+          "FinishReason.STOP": 6
+        }
+      },
+      "gpt-oss-120b": {
+        "rows": 6,
+        "individual_bt_hits": 3,
+        "individual_bt_rate": 0.5,
+        "individual_st_hit_ge1": 3,
+        "individual_st_hit_ge1_rate": 0.5,
+        "total_picks": 9,
+        "fpc_ok_rows": 6,
+        "timeout_or_fallback_rows": 0,
+        "late_rows": 0,
+        "latency_mean_sec": 24.306,
+        "latency_min_sec": 17.883,
+        "latency_max_sec": 41.186,
+        "reasoning_tokens_sum": 27842,
+        "reasoning_tokens_by_row_present": 6,
+        "total_points_contributed_to_final_a": 0.2528,
+        "voted_for_final_a_bt_count": 0,
+        "voted_for_final_a_lo2_count": 2,
+        "finish_reasons": {
+          "stop": 6
+        }
+      }
+    }
+  },
+  "prompt_consistency_by_cell": {
+    "2026-12-29:MN": {
+      "prompt_versions": [
+        "PB-22.0"
+      ],
+      "unique_runtime_prompt_sha256": [
+        "809552d11b2e7b96b4a70dbd8630b50f1ec1ac4806cef563e32d557f37431049"
+      ],
+      "all_3_ai_identical_runtime_prompt_sha256": true,
+      "runtime_prompt_chars": [
+        14540
+      ],
+      "context_pack_chars": [
+        584
+      ],
+      "rules_count": [
+        17
+      ],
+      "station_set_check": {
+        "trace_station_set": [
+          "Bạc Liêu",
+          "Vũng Tàu"
+        ],
+        "expected_play_station_set": [
+          "Bạc Liêu",
+          "Vũng Tàu"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": true,
+        "mn_20261230_three_wed_stations_ok": null
+      }
+    },
+    "2026-12-29:MT": {
+      "prompt_versions": [
+        "PB-22.0"
+      ],
+      "unique_runtime_prompt_sha256": [
+        "8adf9ed331a33b12a56d3c0cb2667c69f95da9c1f09c2829f676a75844801690"
+      ],
+      "all_3_ai_identical_runtime_prompt_sha256": true,
+      "runtime_prompt_chars": [
+        14997
+      ],
+      "context_pack_chars": [
+        584
+      ],
+      "rules_count": [
+        17
+      ],
+      "station_set_check": {
+        "trace_station_set": [
+          "Quảng Nam",
+          "Đắk Lắk"
+        ],
+        "expected_play_station_set": [
+          "Quảng Nam",
+          "Đắk Lắk"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      }
+    },
+    "2026-12-29:MB": {
+      "prompt_versions": [
+        "PB-22.0"
+      ],
+      "unique_runtime_prompt_sha256": [
+        "5095d90ee117671b3f9061cda25de2fe02e95af6602a83d629492f7244fa7fcc"
+      ],
+      "all_3_ai_identical_runtime_prompt_sha256": true,
+      "runtime_prompt_chars": [
+        15209
+      ],
+      "context_pack_chars": [
+        691
+      ],
+      "rules_count": [
+        17
+      ],
+      "station_set_check": {
+        "trace_station_set": [
+          "Quảng Ninh"
+        ],
+        "expected_play_station_set": [
+          "Quảng Ninh"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      }
+    },
+    "2026-12-30:MN": {
+      "prompt_versions": [
+        "PB-22.0"
+      ],
+      "unique_runtime_prompt_sha256": [
+        "f1127d00afcb0e5d54b65f482ca61aa95116bedb2a769f7016a7471c2c264c14"
+      ],
+      "all_3_ai_identical_runtime_prompt_sha256": true,
+      "runtime_prompt_chars": [
+        14700
+      ],
+      "context_pack_chars": [
+        584
+      ],
+      "rules_count": [
+        17
+      ],
+      "station_set_check": {
+        "trace_station_set": [
+          "Cần Thơ",
+          "Sóc Trăng",
+          "Đồng Nai"
+        ],
+        "expected_play_station_set": [
+          "Cần Thơ",
+          "Sóc Trăng",
+          "Đồng Nai"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": true
+      }
+    },
+    "2026-12-30:MT": {
+      "prompt_versions": [
+        "PB-22.0"
+      ],
+      "unique_runtime_prompt_sha256": [
+        "e18de1b894187e076ccfbd185447b8e0784b2450c938b3c7c1d801f399f78a00"
+      ],
+      "all_3_ai_identical_runtime_prompt_sha256": true,
+      "runtime_prompt_chars": [
+        14993
+      ],
+      "context_pack_chars": [
+        584
+      ],
+      "rules_count": [
+        17
+      ],
+      "station_set_check": {
+        "trace_station_set": [
+          "Khánh Hòa",
+          "Đà Nẵng"
+        ],
+        "expected_play_station_set": [
+          "Khánh Hòa",
+          "Đà Nẵng"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      }
+    },
+    "2026-12-30:MB": {
+      "prompt_versions": [
+        "PB-22.0"
+      ],
+      "unique_runtime_prompt_sha256": [
+        "6bb1eb64b8381aac2d1daf529af7a5079897eb3c25b1b80304ae76be62e2d2e4"
+      ],
+      "all_3_ai_identical_runtime_prompt_sha256": true,
+      "runtime_prompt_chars": [
+        15204
+      ],
+      "context_pack_chars": [
+        691
+      ],
+      "rules_count": [
+        17
+      ],
+      "station_set_check": {
+        "trace_station_set": [
+          "Bắc Ninh"
+        ],
+        "expected_play_station_set": [
+          "Bắc Ninh"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      }
+    }
+  },
+  "rows_18_joined": [
+    {
+      "date": "2026-12-29",
+      "target_region": "MN",
+      "model": "claude-opus-4-6",
+      "prediction_id": 39895,
+      "run_source": "auto_daily",
+      "created_at": "2026-12-29T05:15:34.797810+07:00",
+      "verified_at": "2026-12-29T16:39:40.699972+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "809552d11b2e7b96b4a70dbd8630b50f1ec1ac4806cef563e32d557f37431049",
+      "runtime_prompt_chars": 14540,
+      "context_pack_chars": 584,
+      "prompt_total_chars": 14528,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Bạc Liêu",
+          "Vũng Tàu"
+        ],
+        "expected_play_station_set": [
+          "Bạc Liêu",
+          "Vũng Tàu"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": true,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MB,MT,MN",
+      "pick_count": 1,
+      "main_numbers": [
+        "80"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 1,
+        "pick_count_db": 1,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": null,
+        "trace_table": null,
+        "match": true
+      },
+      "token_count_trace": 10210,
+      "tokens_trace": 10210,
+      "latency_seconds": 33.923,
+      "duration_seconds": 33.923,
+      "finish_reason": "end_turn",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "provisional",
+      "degraded_flag": false,
+      "cost_estimate_trace": null,
+      "weight_info": {
+        "bt_weight": 0.078,
+        "bt_rate_30d": 36.7,
+        "bt_hits_30d": 11,
+        "bt_total_30d": 30,
+        "wr_weight": 0.086,
+        "win_rate_30d": 41.7,
+        "lane_weights_applied": [
+          1.0
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": null,
+        "effective_weights_seen": [
+          0.078
+        ],
+        "strength_weights_seen": [
+          0.41
+        ],
+        "verdict_weights_seen": [
+          1.0
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "81",
+        "final_a_lo2": [
+          "81",
+          "10"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": false,
+        "components": [
+          {
+            "number": "80",
+            "number_total_score": 0.032,
+            "position": "top1",
+            "run_source": "auto_daily",
+            "position_weight": 1.0,
+            "verdict_weight": 1.0,
+            "lane_weight": 1.0,
+            "effective_weight": 0.078,
+            "strength_weight": 0.41,
+            "score_contributed": 0.032
+          }
+        ],
+        "total_points_contributed": 0.032
+      },
+      "individual_bt_hit": false,
+      "individual_st_hit_ge1": false,
+      "hit_numbers_verified": [],
+      "winning_tails_count": 26,
+      "db_status": "LOSE",
+      "db_hit_level": null,
+      "db_verdict": "CHOT_1_SO",
+      "db_strength": 4.1,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 7137,
+        "reasoning_json_chars": 3940,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "target_region": "MN",
+      "model": "gemini-2.5-flash",
+      "prediction_id": 39896,
+      "run_source": "auto_daily",
+      "created_at": "2026-12-29T05:15:34.957176+07:00",
+      "verified_at": "2026-12-29T16:39:40.735698+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "809552d11b2e7b96b4a70dbd8630b50f1ec1ac4806cef563e32d557f37431049",
+      "runtime_prompt_chars": 14540,
+      "context_pack_chars": 584,
+      "prompt_total_chars": 14528,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Bạc Liêu",
+          "Vũng Tàu"
+        ],
+        "expected_play_station_set": [
+          "Bạc Liêu",
+          "Vũng Tàu"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": true,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MB,MT,MN",
+      "pick_count": 2,
+      "main_numbers": [
+        "59",
+        "05"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 2,
+        "pick_count_db": 2,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": null,
+        "trace_table": null,
+        "match": true
+      },
+      "token_count_trace": 6915,
+      "tokens_trace": 6915,
+      "latency_seconds": 2.6678,
+      "duration_seconds": 2.6678,
+      "finish_reason": "FinishReason.STOP",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "provisional",
+      "degraded_flag": false,
+      "cost_estimate_trace": null,
+      "weight_info": {
+        "bt_weight": 0.078,
+        "bt_rate_30d": 36.7,
+        "bt_hits_30d": 11,
+        "bt_total_30d": 30,
+        "wr_weight": 0.076,
+        "win_rate_30d": 36.7,
+        "lane_weights_applied": [
+          1.0
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": null,
+        "effective_weights_seen": [
+          0.078
+        ],
+        "strength_weights_seen": [
+          0.66
+        ],
+        "verdict_weights_seen": [
+          1.5
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "81",
+        "final_a_lo2": [
+          "81",
+          "10"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": false,
+        "components": [
+          {
+            "number": "59",
+            "number_total_score": 0.0772,
+            "position": "top1",
+            "run_source": "auto_daily",
+            "position_weight": 1.0,
+            "verdict_weight": 1.5,
+            "lane_weight": 1.0,
+            "effective_weight": 0.078,
+            "strength_weight": 0.66,
+            "score_contributed": 0.0772
+          },
+          {
+            "number": "05",
+            "number_total_score": 0.0618,
+            "position": "top2",
+            "run_source": "auto_daily",
+            "position_weight": 0.8,
+            "verdict_weight": 1.5,
+            "lane_weight": 1.0,
+            "effective_weight": 0.078,
+            "strength_weight": 0.66,
+            "score_contributed": 0.0618
+          }
+        ],
+        "total_points_contributed": 0.139
+      },
+      "individual_bt_hit": true,
+      "individual_st_hit_ge1": true,
+      "hit_numbers_verified": [
+        "59"
+      ],
+      "winning_tails_count": 26,
+      "db_status": "PARTIAL",
+      "db_hit_level": "OTHER",
+      "db_verdict": "CHOT_HA",
+      "db_strength": 6.6,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 5445,
+        "reasoning_json_chars": 3208,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "target_region": "MN",
+      "model": "gpt-oss-120b",
+      "prediction_id": 39897,
+      "run_source": "auto_daily",
+      "created_at": "2026-12-29T05:15:42.099437+07:00",
+      "verified_at": "2026-12-29T16:39:40.747600+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "809552d11b2e7b96b4a70dbd8630b50f1ec1ac4806cef563e32d557f37431049",
+      "runtime_prompt_chars": 14540,
+      "context_pack_chars": 584,
+      "prompt_total_chars": 14528,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Bạc Liêu",
+          "Vũng Tàu"
+        ],
+        "expected_play_station_set": [
+          "Bạc Liêu",
+          "Vũng Tàu"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": true,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MB,MT,MN",
+      "pick_count": 1,
+      "main_numbers": [
+        "89"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 1,
+        "pick_count_db": 1,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": 5417,
+        "trace_table": 5417,
+        "match": true
+      },
+      "token_count_trace": 12219,
+      "tokens_trace": 12219,
+      "latency_seconds": 41.186,
+      "duration_seconds": 41.186,
+      "finish_reason": "stop",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "provisional",
+      "degraded_flag": false,
+      "cost_estimate_trace": 0.0122,
+      "weight_info": {
+        "bt_weight": 0.092,
+        "bt_rate_30d": 43.3,
+        "bt_hits_30d": 13,
+        "bt_total_30d": 30,
+        "wr_weight": 0.079,
+        "win_rate_30d": 38.3,
+        "lane_weights_applied": [
+          1.0
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": null,
+        "effective_weights_seen": [
+          0.092
+        ],
+        "strength_weights_seen": [
+          0.36
+        ],
+        "verdict_weights_seen": [
+          0.7
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "81",
+        "final_a_lo2": [
+          "81",
+          "10"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": false,
+        "components": [
+          {
+            "number": "89",
+            "number_total_score": 0.0232,
+            "position": "top1",
+            "run_source": "auto_daily",
+            "position_weight": 1.0,
+            "verdict_weight": 0.7,
+            "lane_weight": 1.0,
+            "effective_weight": 0.092,
+            "strength_weight": 0.36,
+            "score_contributed": 0.0232
+          }
+        ],
+        "total_points_contributed": 0.0232
+      },
+      "individual_bt_hit": true,
+      "individual_st_hit_ge1": true,
+      "hit_numbers_verified": [
+        "89"
+      ],
+      "winning_tails_count": 26,
+      "db_status": "WIN",
+      "db_hit_level": "OTHER",
+      "db_verdict": "SKIP",
+      "db_strength": 3.6,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 8554,
+        "reasoning_json_chars": 6127,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "target_region": "MT",
+      "model": "claude-opus-4-6",
+      "prediction_id": 39916,
+      "run_source": "ai_chain",
+      "created_at": "2026-12-29T16:40:57.576855+07:00",
+      "verified_at": "2026-12-29T17:31:03.036666+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "8adf9ed331a33b12a56d3c0cb2667c69f95da9c1f09c2829f676a75844801690",
+      "runtime_prompt_chars": 14997,
+      "context_pack_chars": 584,
+      "prompt_total_chars": 14985,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Quảng Nam",
+          "Đắk Lắk"
+        ],
+        "expected_play_station_set": [
+          "Quảng Nam",
+          "Đắk Lắk"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MT_D1,MB_D1,MN_D1,MN",
+      "pick_count": 2,
+      "main_numbers": [
+        "18",
+        "68"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 2,
+        "pick_count_db": 2,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": null,
+        "trace_table": null,
+        "match": true
+      },
+      "token_count_trace": 12815,
+      "tokens_trace": 12815,
+      "latency_seconds": 69.8729,
+      "duration_seconds": 69.8729,
+      "finish_reason": "end_turn",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "clean",
+      "degraded_flag": false,
+      "cost_estimate_trace": null,
+      "weight_info": {
+        "bt_weight": 0.082,
+        "bt_rate_30d": 36.7,
+        "bt_hits_30d": 11,
+        "bt_total_30d": 30,
+        "wr_weight": 0.083,
+        "win_rate_30d": 36.7,
+        "lane_weights_applied": [
+          0.95
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": true,
+        "effective_weights_seen": [
+          0.082
+        ],
+        "strength_weights_seen": [
+          0.35
+        ],
+        "verdict_weights_seen": [
+          0.7
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "24",
+        "final_a_lo2": [
+          "24",
+          "18"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": true,
+        "components": [
+          {
+            "number": "18",
+            "number_total_score": 0.144,
+            "position": "top1",
+            "run_source": "ai_chain",
+            "position_weight": 1.0,
+            "verdict_weight": 0.7,
+            "lane_weight": 0.95,
+            "effective_weight": 0.082,
+            "strength_weight": 0.35,
+            "score_contributed": 0.0191
+          },
+          {
+            "number": "68",
+            "number_total_score": 0.0337,
+            "position": "top2",
+            "run_source": "ai_chain",
+            "position_weight": 0.87,
+            "verdict_weight": 0.7,
+            "lane_weight": 0.95,
+            "effective_weight": 0.082,
+            "strength_weight": 0.35,
+            "score_contributed": 0.0166
+          }
+        ],
+        "total_points_contributed": 0.0357
+      },
+      "individual_bt_hit": true,
+      "individual_st_hit_ge1": true,
+      "hit_numbers_verified": [
+        "18"
+      ],
+      "winning_tails_count": 28,
+      "db_status": "PARTIAL",
+      "db_hit_level": "OTHER",
+      "db_verdict": "SKIP",
+      "db_strength": 3.4999999999999996,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 8626,
+        "reasoning_json_chars": 5136,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "target_region": "MT",
+      "model": "gemini-2.5-flash",
+      "prediction_id": 39917,
+      "run_source": "ai_chain",
+      "created_at": "2026-12-29T16:40:57.781917+07:00",
+      "verified_at": "2026-12-29T17:31:03.094776+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "8adf9ed331a33b12a56d3c0cb2667c69f95da9c1f09c2829f676a75844801690",
+      "runtime_prompt_chars": 14997,
+      "context_pack_chars": 584,
+      "prompt_total_chars": 14985,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Quảng Nam",
+          "Đắk Lắk"
+        ],
+        "expected_play_station_set": [
+          "Quảng Nam",
+          "Đắk Lắk"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MT_D1,MB_D1,MN_D1,MN",
+      "pick_count": 2,
+      "main_numbers": [
+        "18",
+        "29"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 2,
+        "pick_count_db": 2,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": null,
+        "trace_table": null,
+        "match": true
+      },
+      "token_count_trace": 7391,
+      "tokens_trace": 7391,
+      "latency_seconds": 3.1616,
+      "duration_seconds": 3.1616,
+      "finish_reason": "FinishReason.STOP",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "clean",
+      "degraded_flag": false,
+      "cost_estimate_trace": null,
+      "weight_info": {
+        "bt_weight": 0.089,
+        "bt_rate_30d": 40.0,
+        "bt_hits_30d": 12,
+        "bt_total_30d": 30,
+        "wr_weight": 0.075,
+        "win_rate_30d": 33.3,
+        "lane_weights_applied": [
+          0.95
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": true,
+        "effective_weights_seen": [
+          0.089
+        ],
+        "strength_weights_seen": [
+          0.83
+        ],
+        "verdict_weights_seen": [
+          1.5
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "24",
+        "final_a_lo2": [
+          "24",
+          "18"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": true,
+        "components": [
+          {
+            "number": "18",
+            "number_total_score": 0.144,
+            "position": "top1",
+            "run_source": "ai_chain",
+            "position_weight": 1.0,
+            "verdict_weight": 1.5,
+            "lane_weight": 0.95,
+            "effective_weight": 0.089,
+            "strength_weight": 0.83,
+            "score_contributed": 0.1053
+          },
+          {
+            "number": "29",
+            "number_total_score": 0.1063,
+            "position": "top2",
+            "run_source": "ai_chain",
+            "position_weight": 0.87,
+            "verdict_weight": 1.5,
+            "lane_weight": 0.95,
+            "effective_weight": 0.089,
+            "strength_weight": 0.83,
+            "score_contributed": 0.0916
+          }
+        ],
+        "total_points_contributed": 0.1969
+      },
+      "individual_bt_hit": true,
+      "individual_st_hit_ge1": true,
+      "hit_numbers_verified": [
+        "18",
+        "29"
+      ],
+      "winning_tails_count": 28,
+      "db_status": "WIN",
+      "db_hit_level": "MULTI",
+      "db_verdict": "CHOT_HA",
+      "db_strength": 8.3,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 6124,
+        "reasoning_json_chars": 3600,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "target_region": "MT",
+      "model": "gpt-oss-120b",
+      "prediction_id": 39918,
+      "run_source": "ai_chain",
+      "created_at": "2026-12-29T16:40:57.952572+07:00",
+      "verified_at": "2026-12-29T17:31:03.105779+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "8adf9ed331a33b12a56d3c0cb2667c69f95da9c1f09c2829f676a75844801690",
+      "runtime_prompt_chars": 14997,
+      "context_pack_chars": 584,
+      "prompt_total_chars": 14985,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Quảng Nam",
+          "Đắk Lắk"
+        ],
+        "expected_play_station_set": [
+          "Quảng Nam",
+          "Đắk Lắk"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MT_D1,MB_D1,MN_D1,MN",
+      "pick_count": 2,
+      "main_numbers": [
+        "18",
+        "68"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 2,
+        "pick_count_db": 2,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": 4153,
+        "trace_table": 4153,
+        "match": true
+      },
+      "token_count_trace": 11345,
+      "tokens_trace": 11345,
+      "latency_seconds": 19.5287,
+      "duration_seconds": 19.5287,
+      "finish_reason": "stop",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "clean",
+      "degraded_flag": false,
+      "cost_estimate_trace": 0.0113,
+      "weight_info": {
+        "bt_weight": 0.059,
+        "bt_rate_30d": 26.7,
+        "bt_hits_30d": 8,
+        "bt_total_30d": 30,
+        "wr_weight": 0.049,
+        "win_rate_30d": 21.7,
+        "lane_weights_applied": [
+          0.95
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": true,
+        "effective_weights_seen": [
+          0.059
+        ],
+        "strength_weights_seen": [
+          0.5
+        ],
+        "verdict_weights_seen": [
+          0.7
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "24",
+        "final_a_lo2": [
+          "24",
+          "18"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": true,
+        "components": [
+          {
+            "number": "18",
+            "number_total_score": 0.144,
+            "position": "top1",
+            "run_source": "ai_chain",
+            "position_weight": 1.0,
+            "verdict_weight": 0.7,
+            "lane_weight": 0.95,
+            "effective_weight": 0.059,
+            "strength_weight": 0.5,
+            "score_contributed": 0.0196
+          },
+          {
+            "number": "68",
+            "number_total_score": 0.0337,
+            "position": "top2",
+            "run_source": "ai_chain",
+            "position_weight": 0.87,
+            "verdict_weight": 0.7,
+            "lane_weight": 0.95,
+            "effective_weight": 0.059,
+            "strength_weight": 0.5,
+            "score_contributed": 0.0171
+          }
+        ],
+        "total_points_contributed": 0.0367
+      },
+      "individual_bt_hit": true,
+      "individual_st_hit_ge1": true,
+      "hit_numbers_verified": [
+        "18"
+      ],
+      "winning_tails_count": 28,
+      "db_status": "PARTIAL",
+      "db_hit_level": "OTHER",
+      "db_verdict": "SKIP",
+      "db_strength": 5.0,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 9819,
+        "reasoning_json_chars": 7043,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "target_region": "MB",
+      "model": "claude-opus-4-6",
+      "prediction_id": 39937,
+      "run_source": "ai_chain",
+      "created_at": "2026-12-29T17:31:58.404689+07:00",
+      "verified_at": "2026-12-29T18:31:33.486162+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "5095d90ee117671b3f9061cda25de2fe02e95af6602a83d629492f7244fa7fcc",
+      "runtime_prompt_chars": 15209,
+      "context_pack_chars": 691,
+      "prompt_total_chars": 15197,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Quảng Ninh"
+        ],
+        "expected_play_station_set": [
+          "Quảng Ninh"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MT_D1,MB_D1,MN_D1,MN,MT",
+      "pick_count": 1,
+      "main_numbers": [
+        "58"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 1,
+        "pick_count_db": 1,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": null,
+        "trace_table": null,
+        "match": true
+      },
+      "token_count_trace": 11516,
+      "tokens_trace": 11516,
+      "latency_seconds": 48.673,
+      "duration_seconds": 48.673,
+      "finish_reason": "end_turn",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "clean",
+      "degraded_flag": false,
+      "cost_estimate_trace": null,
+      "weight_info": {
+        "bt_weight": 0.099,
+        "bt_rate_30d": 26.7,
+        "bt_hits_30d": 8,
+        "bt_total_30d": 30,
+        "wr_weight": 0.091,
+        "win_rate_30d": 25.0,
+        "lane_weights_applied": [
+          1.0
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": null,
+        "effective_weights_seen": [
+          0.099
+        ],
+        "strength_weights_seen": [
+          0.6
+        ],
+        "verdict_weights_seen": [
+          1.0
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "83",
+        "final_a_lo2": [
+          "83",
+          "10"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": false,
+        "components": [
+          {
+            "number": "58",
+            "number_total_score": 0.1186,
+            "position": "top1",
+            "run_source": "ai_chain",
+            "position_weight": 1.0,
+            "verdict_weight": 1.0,
+            "lane_weight": 1.0,
+            "effective_weight": 0.099,
+            "strength_weight": 0.6,
+            "score_contributed": 0.0594
+          }
+        ],
+        "total_points_contributed": 0.0594
+      },
+      "individual_bt_hit": false,
+      "individual_st_hit_ge1": false,
+      "hit_numbers_verified": [],
+      "winning_tails_count": 24,
+      "db_status": "LOSE",
+      "db_hit_level": null,
+      "db_verdict": "CHOT_1_SO",
+      "db_strength": 6.0,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 6101,
+        "reasoning_json_chars": 3449,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "target_region": "MB",
+      "model": "gemini-2.5-flash",
+      "prediction_id": 39938,
+      "run_source": "ai_chain",
+      "created_at": "2026-12-29T17:31:58.578493+07:00",
+      "verified_at": "2026-12-29T18:31:33.523286+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "5095d90ee117671b3f9061cda25de2fe02e95af6602a83d629492f7244fa7fcc",
+      "runtime_prompt_chars": 15209,
+      "context_pack_chars": 691,
+      "prompt_total_chars": 15197,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Quảng Ninh"
+        ],
+        "expected_play_station_set": [
+          "Quảng Ninh"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MT_D1,MB_D1,MN_D1,MN,MT",
+      "pick_count": 2,
+      "main_numbers": [
+        "76",
+        "52"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 2,
+        "pick_count_db": 2,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": null,
+        "trace_table": null,
+        "match": true
+      },
+      "token_count_trace": 7359,
+      "tokens_trace": 7359,
+      "latency_seconds": 2.8155,
+      "duration_seconds": 2.8155,
+      "finish_reason": "FinishReason.STOP",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "clean",
+      "degraded_flag": false,
+      "cost_estimate_trace": null,
+      "weight_info": {
+        "bt_weight": 0.111,
+        "bt_rate_30d": 30.0,
+        "bt_hits_30d": 9,
+        "bt_total_30d": 30,
+        "wr_weight": 0.104,
+        "win_rate_30d": 28.3,
+        "lane_weights_applied": [
+          1.0
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": null,
+        "effective_weights_seen": [
+          0.111
+        ],
+        "strength_weights_seen": [
+          0.6
+        ],
+        "verdict_weights_seen": [
+          0.7
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "83",
+        "final_a_lo2": [
+          "83",
+          "10"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": false,
+        "components": [
+          {
+            "number": "52",
+            "number_total_score": 0.1089,
+            "position": "top2",
+            "run_source": "ai_chain",
+            "position_weight": 0.87,
+            "verdict_weight": 0.7,
+            "lane_weight": 1.0,
+            "effective_weight": 0.111,
+            "strength_weight": 0.6,
+            "score_contributed": 0.0406
+          },
+          {
+            "number": "76",
+            "number_total_score": 0.0466,
+            "position": "top1",
+            "run_source": "ai_chain",
+            "position_weight": 1.0,
+            "verdict_weight": 0.7,
+            "lane_weight": 1.0,
+            "effective_weight": 0.111,
+            "strength_weight": 0.6,
+            "score_contributed": 0.0466
+          }
+        ],
+        "total_points_contributed": 0.0872
+      },
+      "individual_bt_hit": true,
+      "individual_st_hit_ge1": true,
+      "hit_numbers_verified": [
+        "76"
+      ],
+      "winning_tails_count": 24,
+      "db_status": "PARTIAL",
+      "db_hit_level": "OTHER",
+      "db_verdict": "SKIP",
+      "db_strength": 6.0,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 5201,
+        "reasoning_json_chars": 3069,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "target_region": "MB",
+      "model": "gpt-oss-120b",
+      "prediction_id": 39939,
+      "run_source": "ai_chain",
+      "created_at": "2026-12-29T17:31:58.746919+07:00",
+      "verified_at": "2026-12-29T18:31:33.536359+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "5095d90ee117671b3f9061cda25de2fe02e95af6602a83d629492f7244fa7fcc",
+      "runtime_prompt_chars": 15209,
+      "context_pack_chars": 691,
+      "prompt_total_chars": 15197,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Quảng Ninh"
+        ],
+        "expected_play_station_set": [
+          "Quảng Ninh"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MT_D1,MB_D1,MN_D1,MN,MT",
+      "pick_count": 1,
+      "main_numbers": [
+        "18"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 1,
+        "pick_count_db": 1,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": 3424,
+        "trace_table": 3424,
+        "match": true
+      },
+      "token_count_trace": 10585,
+      "tokens_trace": 10585,
+      "latency_seconds": 17.8832,
+      "duration_seconds": 17.8832,
+      "finish_reason": "stop",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "clean",
+      "degraded_flag": false,
+      "cost_estimate_trace": 0.0106,
+      "weight_info": {
+        "bt_weight": 0.111,
+        "bt_rate_30d": 30.0,
+        "bt_hits_30d": 9,
+        "bt_total_30d": 30,
+        "wr_weight": 0.091,
+        "win_rate_30d": 25.0,
+        "lane_weights_applied": [
+          1.0
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": null,
+        "effective_weights_seen": [
+          0.111
+        ],
+        "strength_weights_seen": [
+          0.6
+        ],
+        "verdict_weights_seen": [
+          0.7
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "83",
+        "final_a_lo2": [
+          "83",
+          "10"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": false,
+        "components": [
+          {
+            "number": "18",
+            "number_total_score": 0.0466,
+            "position": "top1",
+            "run_source": "ai_chain",
+            "position_weight": 1.0,
+            "verdict_weight": 0.7,
+            "lane_weight": 1.0,
+            "effective_weight": 0.111,
+            "strength_weight": 0.6,
+            "score_contributed": 0.0466
+          }
+        ],
+        "total_points_contributed": 0.0466
+      },
+      "individual_bt_hit": false,
+      "individual_st_hit_ge1": false,
+      "hit_numbers_verified": [],
+      "winning_tails_count": 24,
+      "db_status": "LOSE",
+      "db_hit_level": null,
+      "db_verdict": "SKIP",
+      "db_strength": 6.0,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 8226,
+        "reasoning_json_chars": 5912,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "target_region": "MN",
+      "model": "claude-opus-4-6",
+      "prediction_id": 39980,
+      "run_source": "auto_daily",
+      "created_at": "2026-12-30T05:15:44.813487+07:00",
+      "verified_at": "2026-12-30T16:34:36.560551+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "f1127d00afcb0e5d54b65f482ca61aa95116bedb2a769f7016a7471c2c264c14",
+      "runtime_prompt_chars": 14700,
+      "context_pack_chars": 584,
+      "prompt_total_chars": 14688,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Cần Thơ",
+          "Sóc Trăng",
+          "Đồng Nai"
+        ],
+        "expected_play_station_set": [
+          "Cần Thơ",
+          "Sóc Trăng",
+          "Đồng Nai"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": true
+      },
+      "source_regions": "MB,MT,MN",
+      "pick_count": 1,
+      "main_numbers": [
+        "76"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 1,
+        "pick_count_db": 1,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": null,
+        "trace_table": null,
+        "match": true
+      },
+      "token_count_trace": 10729,
+      "tokens_trace": 10729,
+      "latency_seconds": 43.984,
+      "duration_seconds": 43.984,
+      "finish_reason": "end_turn",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "provisional",
+      "degraded_flag": false,
+      "cost_estimate_trace": null,
+      "weight_info": {
+        "bt_weight": 0.068,
+        "bt_rate_30d": 33.3,
+        "bt_hits_30d": 10,
+        "bt_total_30d": 30,
+        "wr_weight": 0.084,
+        "win_rate_30d": 40.0,
+        "lane_weights_applied": [
+          1.0
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": null,
+        "effective_weights_seen": [
+          0.068
+        ],
+        "strength_weights_seen": [
+          0.41
+        ],
+        "verdict_weights_seen": [
+          0.7
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "75",
+        "final_a_lo2": [
+          "75",
+          "45"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": false,
+        "components": [
+          {
+            "number": "76",
+            "number_total_score": 0.0195,
+            "position": "top1",
+            "run_source": "auto_daily",
+            "position_weight": 1.0,
+            "verdict_weight": 0.7,
+            "lane_weight": 1.0,
+            "effective_weight": 0.068,
+            "strength_weight": 0.41,
+            "score_contributed": 0.0195
+          }
+        ],
+        "total_points_contributed": 0.0195
+      },
+      "individual_bt_hit": false,
+      "individual_st_hit_ge1": false,
+      "hit_numbers_verified": [],
+      "winning_tails_count": 43,
+      "db_status": "LOSE",
+      "db_hit_level": null,
+      "db_verdict": "SKIP",
+      "db_strength": 4.1,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 8938,
+        "reasoning_json_chars": 5019,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "target_region": "MN",
+      "model": "gemini-2.5-flash",
+      "prediction_id": 39981,
+      "run_source": "auto_daily",
+      "created_at": "2026-12-30T05:15:45.016986+07:00",
+      "verified_at": "2026-12-30T16:34:36.598896+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "f1127d00afcb0e5d54b65f482ca61aa95116bedb2a769f7016a7471c2c264c14",
+      "runtime_prompt_chars": 14700,
+      "context_pack_chars": 584,
+      "prompt_total_chars": 14688,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Cần Thơ",
+          "Sóc Trăng",
+          "Đồng Nai"
+        ],
+        "expected_play_station_set": [
+          "Cần Thơ",
+          "Sóc Trăng",
+          "Đồng Nai"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": true
+      },
+      "source_regions": "MB,MT,MN",
+      "pick_count": 2,
+      "main_numbers": [
+        "58",
+        "18"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 2,
+        "pick_count_db": 2,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": null,
+        "trace_table": null,
+        "match": true
+      },
+      "token_count_trace": 7125,
+      "tokens_trace": 7125,
+      "latency_seconds": 3.102,
+      "duration_seconds": 3.102,
+      "finish_reason": "FinishReason.STOP",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "provisional",
+      "degraded_flag": false,
+      "cost_estimate_trace": null,
+      "weight_info": {
+        "bt_weight": 0.082,
+        "bt_rate_30d": 40.0,
+        "bt_hits_30d": 12,
+        "bt_total_30d": 30,
+        "wr_weight": 0.081,
+        "win_rate_30d": 38.3,
+        "lane_weights_applied": [
+          1.0
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": null,
+        "effective_weights_seen": [
+          0.082
+        ],
+        "strength_weights_seen": [
+          0.34
+        ],
+        "verdict_weights_seen": [
+          0.7
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "75",
+        "final_a_lo2": [
+          "75",
+          "45"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": false,
+        "components": [
+          {
+            "number": "58",
+            "number_total_score": 0.0195,
+            "position": "top1",
+            "run_source": "auto_daily",
+            "position_weight": 1.0,
+            "verdict_weight": 0.7,
+            "lane_weight": 1.0,
+            "effective_weight": 0.082,
+            "strength_weight": 0.34,
+            "score_contributed": 0.0195
+          },
+          {
+            "number": "18",
+            "number_total_score": 0.0156,
+            "position": "top2",
+            "run_source": "auto_daily",
+            "position_weight": 0.8,
+            "verdict_weight": 0.7,
+            "lane_weight": 1.0,
+            "effective_weight": 0.082,
+            "strength_weight": 0.34,
+            "score_contributed": 0.0156
+          }
+        ],
+        "total_points_contributed": 0.0351
+      },
+      "individual_bt_hit": true,
+      "individual_st_hit_ge1": true,
+      "hit_numbers_verified": [
+        "58"
+      ],
+      "winning_tails_count": 43,
+      "db_status": "PARTIAL",
+      "db_hit_level": "OTHER",
+      "db_verdict": "SKIP",
+      "db_strength": 3.4,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 6291,
+        "reasoning_json_chars": 3758,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "target_region": "MN",
+      "model": "gpt-oss-120b",
+      "prediction_id": 39982,
+      "run_source": "auto_daily",
+      "created_at": "2026-12-30T05:15:45.195499+07:00",
+      "verified_at": "2026-12-30T16:34:36.612464+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "f1127d00afcb0e5d54b65f482ca61aa95116bedb2a769f7016a7471c2c264c14",
+      "runtime_prompt_chars": 14700,
+      "context_pack_chars": 584,
+      "prompt_total_chars": 14688,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Cần Thơ",
+          "Sóc Trăng",
+          "Đồng Nai"
+        ],
+        "expected_play_station_set": [
+          "Cần Thơ",
+          "Sóc Trăng",
+          "Đồng Nai"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": true
+      },
+      "source_regions": "MB,MT,MN",
+      "pick_count": 1,
+      "main_numbers": [
+        "54"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 1,
+        "pick_count_db": 1,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": 5511,
+        "trace_table": 5511,
+        "match": true
+      },
+      "token_count_trace": 12336,
+      "tokens_trace": 12336,
+      "latency_seconds": 29.1652,
+      "duration_seconds": 29.1652,
+      "finish_reason": "stop",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "provisional",
+      "degraded_flag": false,
+      "cost_estimate_trace": 0.0123,
+      "weight_info": {
+        "bt_weight": 0.096,
+        "bt_rate_30d": 46.7,
+        "bt_hits_30d": 14,
+        "bt_total_30d": 30,
+        "wr_weight": 0.088,
+        "win_rate_30d": 41.7,
+        "lane_weights_applied": [
+          1.0
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": null,
+        "effective_weights_seen": [
+          0.096
+        ],
+        "strength_weights_seen": [
+          0.39
+        ],
+        "verdict_weights_seen": [
+          0.7
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "75",
+        "final_a_lo2": [
+          "75",
+          "45"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": false,
+        "components": [
+          {
+            "number": "54",
+            "number_total_score": 0.0434,
+            "position": "top1",
+            "run_source": "auto_daily",
+            "position_weight": 1.0,
+            "verdict_weight": 0.7,
+            "lane_weight": 1.0,
+            "effective_weight": 0.096,
+            "strength_weight": 0.39,
+            "score_contributed": 0.0262
+          }
+        ],
+        "total_points_contributed": 0.0262
+      },
+      "individual_bt_hit": true,
+      "individual_st_hit_ge1": true,
+      "hit_numbers_verified": [
+        "54"
+      ],
+      "winning_tails_count": 43,
+      "db_status": "WIN",
+      "db_hit_level": "OTHER",
+      "db_verdict": "SKIP",
+      "db_strength": 3.9000000000000004,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 8508,
+        "reasoning_json_chars": 6150,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "target_region": "MT",
+      "model": "claude-opus-4-6",
+      "prediction_id": 40001,
+      "run_source": "ai_chain",
+      "created_at": "2026-12-30T16:35:19.457294+07:00",
+      "verified_at": "2026-12-30T17:30:32.369402+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "e18de1b894187e076ccfbd185447b8e0784b2450c938b3c7c1d801f399f78a00",
+      "runtime_prompt_chars": 14993,
+      "context_pack_chars": 584,
+      "prompt_total_chars": 14981,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Khánh Hòa",
+          "Đà Nẵng"
+        ],
+        "expected_play_station_set": [
+          "Khánh Hòa",
+          "Đà Nẵng"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MT_D1,MB_D1,MN_D1,MN",
+      "pick_count": 1,
+      "main_numbers": [
+        "57"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 1,
+        "pick_count_db": 1,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": null,
+        "trace_table": null,
+        "match": true
+      },
+      "token_count_trace": 10611,
+      "tokens_trace": 10611,
+      "latency_seconds": 36.0136,
+      "duration_seconds": 36.0136,
+      "finish_reason": "end_turn",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "clean",
+      "degraded_flag": false,
+      "cost_estimate_trace": null,
+      "weight_info": {
+        "bt_weight": 0.085,
+        "bt_rate_30d": 40.0,
+        "bt_hits_30d": 12,
+        "bt_total_30d": 30,
+        "wr_weight": 0.089,
+        "win_rate_30d": 38.3,
+        "lane_weights_applied": [
+          0.95
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": true,
+        "effective_weights_seen": [
+          0.085
+        ],
+        "strength_weights_seen": [
+          0.44
+        ],
+        "verdict_weights_seen": [
+          1.0
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "76",
+        "final_a_lo2": [
+          "76",
+          "38"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": false,
+        "components": [
+          {
+            "number": "57",
+            "number_total_score": 0.0355,
+            "position": "top1",
+            "run_source": "ai_chain",
+            "position_weight": 1.0,
+            "verdict_weight": 1.0,
+            "lane_weight": 0.95,
+            "effective_weight": 0.085,
+            "strength_weight": 0.44,
+            "score_contributed": 0.0355
+          }
+        ],
+        "total_points_contributed": 0.0355
+      },
+      "individual_bt_hit": true,
+      "individual_st_hit_ge1": true,
+      "hit_numbers_verified": [
+        "57"
+      ],
+      "winning_tails_count": 31,
+      "db_status": "WIN",
+      "db_hit_level": "OTHER",
+      "db_verdict": "CHOT_1_SO",
+      "db_strength": 4.3999999999999995,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 7565,
+        "reasoning_json_chars": 4312,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "target_region": "MT",
+      "model": "gemini-2.5-flash",
+      "prediction_id": 40002,
+      "run_source": "ai_chain",
+      "created_at": "2026-12-30T16:35:19.630937+07:00",
+      "verified_at": "2026-12-30T17:30:32.411457+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "e18de1b894187e076ccfbd185447b8e0784b2450c938b3c7c1d801f399f78a00",
+      "runtime_prompt_chars": 14993,
+      "context_pack_chars": 584,
+      "prompt_total_chars": 14981,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Khánh Hòa",
+          "Đà Nẵng"
+        ],
+        "expected_play_station_set": [
+          "Khánh Hòa",
+          "Đà Nẵng"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MT_D1,MB_D1,MN_D1,MN",
+      "pick_count": 1,
+      "main_numbers": [
+        "38"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 1,
+        "pick_count_db": 1,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": null,
+        "trace_table": null,
+        "match": true
+      },
+      "token_count_trace": 7312,
+      "tokens_trace": 7312,
+      "latency_seconds": 2.9397,
+      "duration_seconds": 2.9397,
+      "finish_reason": "FinishReason.STOP",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "clean",
+      "degraded_flag": false,
+      "cost_estimate_trace": null,
+      "weight_info": {
+        "bt_weight": 0.092,
+        "bt_rate_30d": 43.3,
+        "bt_hits_30d": 13,
+        "bt_total_30d": 30,
+        "wr_weight": 0.085,
+        "win_rate_30d": 36.7,
+        "lane_weights_applied": [
+          0.95
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": true,
+        "effective_weights_seen": [
+          0.092
+        ],
+        "strength_weights_seen": [
+          0.85
+        ],
+        "verdict_weights_seen": [
+          1.5
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "76",
+        "final_a_lo2": [
+          "76",
+          "38"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": true,
+        "components": [
+          {
+            "number": "38",
+            "number_total_score": 0.127,
+            "position": "top1",
+            "run_source": "ai_chain",
+            "position_weight": 1.0,
+            "verdict_weight": 1.5,
+            "lane_weight": 0.95,
+            "effective_weight": 0.092,
+            "strength_weight": 0.85,
+            "score_contributed": 0.1114
+          }
+        ],
+        "total_points_contributed": 0.1114
+      },
+      "individual_bt_hit": false,
+      "individual_st_hit_ge1": false,
+      "hit_numbers_verified": [],
+      "winning_tails_count": 31,
+      "db_status": "LOSE",
+      "db_hit_level": null,
+      "db_verdict": "CHOT_HA",
+      "db_strength": 8.5,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 5532,
+        "reasoning_json_chars": 3183,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "target_region": "MT",
+      "model": "gpt-oss-120b",
+      "prediction_id": 40003,
+      "run_source": "ai_chain",
+      "created_at": "2026-12-30T16:35:19.811413+07:00",
+      "verified_at": "2026-12-30T17:30:32.423347+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "e18de1b894187e076ccfbd185447b8e0784b2450c938b3c7c1d801f399f78a00",
+      "runtime_prompt_chars": 14993,
+      "context_pack_chars": 584,
+      "prompt_total_chars": 14981,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Khánh Hòa",
+          "Đà Nẵng"
+        ],
+        "expected_play_station_set": [
+          "Khánh Hòa",
+          "Đà Nẵng"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MT_D1,MB_D1,MN_D1,MN",
+      "pick_count": 2,
+      "main_numbers": [
+        "82",
+        "81"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 2,
+        "pick_count_db": 2,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": 4118,
+        "trace_table": 4118,
+        "match": true
+      },
+      "token_count_trace": 12713,
+      "tokens_trace": 12713,
+      "latency_seconds": 17.9596,
+      "duration_seconds": 17.9596,
+      "finish_reason": "stop",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "clean",
+      "degraded_flag": false,
+      "cost_estimate_trace": 0.0127,
+      "weight_info": {
+        "bt_weight": 0.057,
+        "bt_rate_30d": 26.7,
+        "bt_hits_30d": 8,
+        "bt_total_30d": 30,
+        "wr_weight": 0.05,
+        "win_rate_30d": 21.7,
+        "lane_weights_applied": [
+          0.95
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": true,
+        "effective_weights_seen": [
+          0.057
+        ],
+        "strength_weights_seen": [
+          0.43
+        ],
+        "verdict_weights_seen": [
+          0.7
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "76",
+        "final_a_lo2": [
+          "76",
+          "38"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": false,
+        "components": [
+          {
+            "number": "82",
+            "number_total_score": 0.0966,
+            "position": "top1",
+            "run_source": "ai_chain",
+            "position_weight": 1.0,
+            "verdict_weight": 0.7,
+            "lane_weight": 0.95,
+            "effective_weight": 0.057,
+            "strength_weight": 0.43,
+            "score_contributed": 0.0163
+          },
+          {
+            "number": "81",
+            "number_total_score": 0.0142,
+            "position": "top2",
+            "run_source": "ai_chain",
+            "position_weight": 0.87,
+            "verdict_weight": 0.7,
+            "lane_weight": 0.95,
+            "effective_weight": 0.057,
+            "strength_weight": 0.43,
+            "score_contributed": 0.0142
+          }
+        ],
+        "total_points_contributed": 0.0305
+      },
+      "individual_bt_hit": false,
+      "individual_st_hit_ge1": false,
+      "hit_numbers_verified": [],
+      "winning_tails_count": 31,
+      "db_status": "LOSE",
+      "db_hit_level": null,
+      "db_verdict": "SKIP",
+      "db_strength": 4.3,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 9801,
+        "reasoning_json_chars": 6629,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "target_region": "MB",
+      "model": "claude-opus-4-6",
+      "prediction_id": 40022,
+      "run_source": "ai_chain",
+      "created_at": "2026-12-30T17:31:50.003496+07:00",
+      "verified_at": "2026-12-30T18:32:04.777102+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "6bb1eb64b8381aac2d1daf529af7a5079897eb3c25b1b80304ae76be62e2d2e4",
+      "runtime_prompt_chars": 15204,
+      "context_pack_chars": 691,
+      "prompt_total_chars": 15192,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Bắc Ninh"
+        ],
+        "expected_play_station_set": [
+          "Bắc Ninh"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MT_D1,MB_D1,MN_D1,MN,MT",
+      "pick_count": 2,
+      "main_numbers": [
+        "57",
+        "81"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 2,
+        "pick_count_db": 2,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": null,
+        "trace_table": null,
+        "match": true
+      },
+      "token_count_trace": 12950,
+      "tokens_trace": 12950,
+      "latency_seconds": 70.5434,
+      "duration_seconds": 70.5434,
+      "finish_reason": "end_turn",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "clean",
+      "degraded_flag": false,
+      "cost_estimate_trace": null,
+      "weight_info": {
+        "bt_weight": 0.101,
+        "bt_rate_30d": 26.7,
+        "bt_hits_30d": 8,
+        "bt_total_30d": 30,
+        "wr_weight": 0.095,
+        "win_rate_30d": 25.0,
+        "lane_weights_applied": [
+          1.0
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": null,
+        "effective_weights_seen": [
+          0.101
+        ],
+        "strength_weights_seen": [
+          0.6
+        ],
+        "verdict_weights_seen": [
+          0.7
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "44",
+        "final_a_lo2": [
+          "44",
+          "91"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": false,
+        "components": [
+          {
+            "number": "57",
+            "number_total_score": 0.0424,
+            "position": "top1",
+            "run_source": "ai_chain",
+            "position_weight": 1.0,
+            "verdict_weight": 0.7,
+            "lane_weight": 1.0,
+            "effective_weight": 0.101,
+            "strength_weight": 0.6,
+            "score_contributed": 0.0424
+          },
+          {
+            "number": "81",
+            "number_total_score": 0.0369,
+            "position": "top2",
+            "run_source": "ai_chain",
+            "position_weight": 0.87,
+            "verdict_weight": 0.7,
+            "lane_weight": 1.0,
+            "effective_weight": 0.101,
+            "strength_weight": 0.6,
+            "score_contributed": 0.0369
+          }
+        ],
+        "total_points_contributed": 0.0793
+      },
+      "individual_bt_hit": false,
+      "individual_st_hit_ge1": false,
+      "hit_numbers_verified": [],
+      "winning_tails_count": 23,
+      "db_status": "LOSE",
+      "db_hit_level": null,
+      "db_verdict": "SKIP",
+      "db_strength": 6.0,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 7531,
+        "reasoning_json_chars": 4338,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "target_region": "MB",
+      "model": "gemini-2.5-flash",
+      "prediction_id": 40023,
+      "run_source": "ai_chain",
+      "created_at": "2026-12-30T17:31:50.180205+07:00",
+      "verified_at": "2026-12-30T18:32:04.822782+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "6bb1eb64b8381aac2d1daf529af7a5079897eb3c25b1b80304ae76be62e2d2e4",
+      "runtime_prompt_chars": 15204,
+      "context_pack_chars": 691,
+      "prompt_total_chars": 15192,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Bắc Ninh"
+        ],
+        "expected_play_station_set": [
+          "Bắc Ninh"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MT_D1,MB_D1,MN_D1,MN,MT",
+      "pick_count": 2,
+      "main_numbers": [
+        "91",
+        "19"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 2,
+        "pick_count_db": 2,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": null,
+        "trace_table": null,
+        "match": true
+      },
+      "token_count_trace": 7531,
+      "tokens_trace": 7531,
+      "latency_seconds": 3.2531,
+      "duration_seconds": 3.2531,
+      "finish_reason": "FinishReason.STOP",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "clean",
+      "degraded_flag": false,
+      "cost_estimate_trace": null,
+      "weight_info": {
+        "bt_weight": 0.114,
+        "bt_rate_30d": 30.0,
+        "bt_hits_30d": 9,
+        "bt_total_30d": 30,
+        "wr_weight": 0.107,
+        "win_rate_30d": 28.3,
+        "lane_weights_applied": [
+          1.0
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": null,
+        "effective_weights_seen": [
+          0.114
+        ],
+        "strength_weights_seen": [
+          0.6
+        ],
+        "verdict_weights_seen": [
+          0.7
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "44",
+        "final_a_lo2": [
+          "44",
+          "91"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": true,
+        "components": [
+          {
+            "number": "91",
+            "number_total_score": 0.1733,
+            "position": "top1",
+            "run_source": "ai_chain",
+            "position_weight": 1.0,
+            "verdict_weight": 0.7,
+            "lane_weight": 1.0,
+            "effective_weight": 0.114,
+            "strength_weight": 0.6,
+            "score_contributed": 0.0479
+          },
+          {
+            "number": "19",
+            "number_total_score": 0.0417,
+            "position": "top2",
+            "run_source": "ai_chain",
+            "position_weight": 0.87,
+            "verdict_weight": 0.7,
+            "lane_weight": 1.0,
+            "effective_weight": 0.114,
+            "strength_weight": 0.6,
+            "score_contributed": 0.0417
+          }
+        ],
+        "total_points_contributed": 0.0896
+      },
+      "individual_bt_hit": false,
+      "individual_st_hit_ge1": false,
+      "hit_numbers_verified": [],
+      "winning_tails_count": 23,
+      "db_status": "LOSE",
+      "db_hit_level": null,
+      "db_verdict": "SKIP",
+      "db_strength": 6.0,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 6051,
+        "reasoning_json_chars": 3498,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "target_region": "MB",
+      "model": "gpt-oss-120b",
+      "prediction_id": 40024,
+      "run_source": "ai_chain",
+      "created_at": "2026-12-30T17:31:50.349816+07:00",
+      "verified_at": "2026-12-30T18:32:04.835756+07:00",
+      "prompt_version": "PB-22.0",
+      "prompt_layers": {
+        "system_prompt": "SP-5.0",
+        "reasoning_rulebook": "RR-18.0",
+        "context_pack": "CTX-20.0",
+        "prompt_bundle": "PB-22.0"
+      },
+      "declared_but_inactive_layers": [],
+      "runtime_prompt_sha256": "6bb1eb64b8381aac2d1daf529af7a5079897eb3c25b1b80304ae76be62e2d2e4",
+      "runtime_prompt_chars": 15204,
+      "context_pack_chars": 691,
+      "prompt_total_chars": 15192,
+      "rules_count": 17,
+      "rules_injected_len": 1,
+      "target_station_set": {
+        "trace_station_set": [
+          "Bắc Ninh"
+        ],
+        "expected_play_station_set": [
+          "Bắc Ninh"
+        ],
+        "exact_match_play_stations": true,
+        "mn_20261229_bentre_excluded_ok": null,
+        "mn_20261230_three_wed_stations_ok": null
+      },
+      "source_regions": "MT_D1,MB_D1,MN_D1,MN,MT",
+      "pick_count": 2,
+      "main_numbers": [
+        "91",
+        "42"
+      ],
+      "fpc_check": {
+        "ok": true,
+        "count": 2,
+        "pick_count_db": 2,
+        "pick_count_matches": true,
+        "duplicates": [],
+        "malformed": []
+      },
+      "reasoning_tokens": {
+        "predictions_table": 5219,
+        "trace_table": 5219,
+        "match": true
+      },
+      "token_count_trace": 14001,
+      "tokens_trace": 14001,
+      "latency_seconds": 20.1152,
+      "duration_seconds": 20.1152,
+      "finish_reason": "stop",
+      "timeout_or_fallback": false,
+      "late": 0,
+      "context_integrity": "clean",
+      "degraded_flag": false,
+      "cost_estimate_trace": 0.014,
+      "weight_info": {
+        "bt_weight": 0.114,
+        "bt_rate_30d": 30.0,
+        "bt_hits_30d": 9,
+        "bt_total_30d": 30,
+        "wr_weight": 0.095,
+        "win_rate_30d": 25.0,
+        "lane_weights_applied": [
+          1.0
+        ],
+        "mt_ai_chain_downweight_policy": 0.95,
+        "mt_ai_chain_095_verified": null,
+        "effective_weights_seen": [
+          0.114
+        ],
+        "strength_weights_seen": [
+          0.6
+        ],
+        "verdict_weights_seen": [
+          0.7
+        ]
+      },
+      "points_contributed_to_final_a": {
+        "final_a_bach_thu": "44",
+        "final_a_lo2": [
+          "44",
+          "91"
+        ],
+        "voted_for_final_a_bt": false,
+        "voted_for_final_a_lo2": true,
+        "components": [
+          {
+            "number": "91",
+            "number_total_score": 0.1733,
+            "position": "top1",
+            "run_source": "ai_chain",
+            "position_weight": 1.0,
+            "verdict_weight": 0.7,
+            "lane_weight": 1.0,
+            "effective_weight": 0.114,
+            "strength_weight": 0.6,
+            "score_contributed": 0.0479
+          },
+          {
+            "number": "42",
+            "number_total_score": 0.0417,
+            "position": "top2",
+            "run_source": "ai_chain",
+            "position_weight": 0.87,
+            "verdict_weight": 0.7,
+            "lane_weight": 1.0,
+            "effective_weight": 0.114,
+            "strength_weight": 0.6,
+            "score_contributed": 0.0417
+          }
+        ],
+        "total_points_contributed": 0.0896
+      },
+      "individual_bt_hit": false,
+      "individual_st_hit_ge1": false,
+      "hit_numbers_verified": [],
+      "winning_tails_count": 23,
+      "db_status": "LOSE",
+      "db_hit_level": null,
+      "db_verdict": "SKIP",
+      "db_strength": 6.0,
+      "trace_has_openrouter_provider_field": false,
+      "trace_has_google_model_version_field": false,
+      "trace_has_full_prompt_text_stored": false,
+      "extra_flags": {
+        "analysis_text_chars": 8592,
+        "reasoning_json_chars": 6449,
+        "rj_has_provider": false,
+        "rj_has_model_version": false
+      }
+    }
+  ],
+  "unstored_telemetry": {
+    "status_code": "CHUA_TRUY_DUOC_DO_KHONG_LUU_TRONG_DB_FINAL",
+    "unstored_fields": [
+      {
+        "field": "openrouter_upstream_provider",
+        "trace_rows_present": 0,
+        "extra_flags_core_ai_present": 0,
+        "journal_lines_mentioning_openrouter_provider": 0,
+        "impact": "Không xác minh hồi cứu được gpt-oss-120b trong FINAL A đã route qua provider nào (Google/Crusoe/PrimeIntellect/...)."
+      },
+      {
+        "field": "google_model_version",
+        "trace_rows_present": 0,
+        "extra_flags_all_present": 0,
+        "journal_lines_mentioning_modelversion": 0,
+        "impact": "Không xác minh hồi cứu được snapshot modelVersion chính xác của gemini-2.5-flash."
+      },
+      {
+        "field": "full_verbatim_prompt_text",
+        "trace_rows_present": 0,
+        "impact": "Chỉ lưu runtime_prompt_sha256, runtime_prompt_chars, context_pack_chars, rules_count; không lưu nguyên văn prompt trong DB FINAL."
+      },
+      {
+        "field": "returned_model_id_and_http_retry_detail",
+        "trace_rows_present": 0,
+        "impact": "Không lưu ID model upstream trả về từng lượt hay chi tiết mã HTTP/provider retry ngoài timeout_or_fallback."
+      }
+    ],
+    "journal_stats_checked": {
+      "total_lines_since_20261229": 10483,
+      "lines_mentioning_modelversion": 0,
+      "lines_mentioning_openrouter_provider": 0,
+      "openrouter_200_lines_29_30": 7,
+      "traceback_count_29_30": 0,
+      "or_err_count_29_30": 0
+    },
+    "extra_flags_provider_clarification": {
+      "total_flag_rows": 66,
+      "core_ai_18_rj_has_provider_count": 0,
+      "core_ai_18_rj_has_model_version_count": 0,
+      "combo_super_6_rj_has_provider_count": 6,
+      "combo_super_6_rj_has_model_version_count": 0,
+      "all_rows_rj_has_model_version_count": 0,
+      "note": "18/18 hàng core AI có rj_has_provider=False và rj_has_model_version=False. 6 hàng có rj_has_provider=True đều thuộc combo-super (bộ tổng hợp lai, không phải lượt gọi LLM trực tiếp)."
+    },
+    "post_freeze_minimal_logging_recommendation": {
+      "applied_now": false,
+      "reason": "Đang đóng băng web/ trong quá trình khảo sát; chỉ kiến nghị áp dụng sau freeze và khi có QD duyệt.",
+      "fields_to_add_in_prediction_trace_only": [
+        "upstream_provider (từ OpenRouter response['provider'])",
+        "returned_model_id (từ response['model'] hoặc Gemini response.model_version)",
+        "http_status_code & attempts_used",
+        "prompt_snapshot_ref (trỏ tới tệp nén/hash riêng thay vì nhét full text vào SQLite nóng)"
+      ],
+      "estimated_risk": "Thấp — chỉ thêm trường telemetry vào trace JSONL, không đổi prompt, trọng số, model hay FINAL."
+    }
+  },
+  "pilot_v2_1b_fix_summary": {
+    "score_summary_schema": "pilot_v2_1b_score_summary/1.4",
+    "scored_at_vn": "2026-12-30T23:10:48+07:00",
+    "preflight_gates_passed": 14,
+    "preflight_gates_total": 14,
+    "preflight_verdict": "ALL_14_REAL_RUNNER_PREFLIGHT_PASS_ZERO_COST",
+    "all_completed_pairs": 7,
+    "split_regime0_pairs": 2,
+    "split_regime1_pairs": 5,
+    "dual_plan_denominators": {
+      "completed_over_original_2model_plan_84": "5/84",
+      "completed_over_regime1_remaining_slots_82": "5/82",
+      "opus_completed_over_regime1_slots_41": "5/41",
+      "opus_all_wave_over_42": "6/42",
+      "gpt_oss_regime1_status": "0/41 (PAUSED)",
+      "denominator_note": "5/84 là hoàn tất REGIME_1 trên kế hoạch gốc 2 model × 42 ô; 5/82 là hoàn tất REGIME_1 sau khi tách riêng 2 cặp REGIME_0 ngày 29/12 MN."
+    },
+    "regime1_p_final_goc": {
+      "valid_pairs": 5,
+      "has_secondary_count": 0,
+      "bt_hits": 2,
+      "st_ge1_rate": 0.4,
+      "secondary_hit_when_present": null,
+      "secondary_rescue_when_present": null,
+      "secondary_when_present_label": "N/A (0 cặp có số phụ)"
+    },
+    "regime1_p_c1": {
+      "valid_pairs": 5,
+      "has_secondary_count": 5,
+      "bt_hits": 1,
+      "st_ge1_rate": 0.4,
+      "secondary_hit_when_present": 0.2,
+      "secondary_rescue_when_present": 0.2,
+      "secondary_when_present_label": "5/5 cặp có số phụ"
+    },
+    "regime0_breakdown": {
+      "claude-opus-4-6": 1,
+      "gpt-oss-120b": 1
+    },
+    "paused_models": {
+      "gpt-oss-120b": "TRUNCATED_LENGTH_P_FINAL_GOC_AWAIT_DECISION"
+    },
+    "spent_actual_usd": 1.915472,
+    "two_model_gate_72_36_unreachable_in_regime1": true
+  },
+  "security_scan": {
+    "sec_clean": true,
+    "root_path_hits": 0,
+    "ipv4_hits_count": 0,
+    "email_hits_count": 0,
+    "api_key_hits_count": 0
+  }
+}

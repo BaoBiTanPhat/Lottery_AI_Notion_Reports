@@ -1,0 +1,688 @@
+{
+  "package_id": "FU-493-CORE",
+  "executed_at_vn": "2026-12-30T23:18:37+07:00",
+  "manifest_verified_before_run": "16/16",
+  "diff_sha256": "acdd534bd2d04a424dad793d44dadc76c042c04e3f867891b3c348cdd0d840a6",
+  "artifact_provenance": {
+    "base_commit_checkout": "99c6e9ad6ec77985d0ee3249f67472c7e8dace1d",
+    "checkout_method": "git archive (clean, non-worktree)",
+    "diff_applied": "fu493_core_candidate.diff",
+    "diff_sha256": "acdd534bd2d04a424dad793d44dadc76c042c04e3f867891b3c348cdd0d840a6",
+    "v_seed_0_provenance": "saved_seed_flat_dir",
+    "v_retrain_1_provenance": "trained_fresh_in_sandbox_via__v10646_retrain_guard"
+  },
+  "environment": {
+    "python": "3.10.22",
+    "os": "Linux",
+    "release": "6.8.0-155-generic",
+    "lock_backend": "fcntl.flock",
+    "libs": {
+      "torch": "2.11.0+cpu",
+      "xgboost": "3.2.0",
+      "sklearn": "1.7.2",
+      "lightgbm": "4.6.0",
+      "joblib": "1.5.3",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "apscheduler": "3.11.2",
+      "fastapi": "0.136.0",
+      "openpyxl": "3.1.5"
+    }
+  },
+  "execution_status_label": "TESTED_SANDBOX_LINUX",
+  "linux_gate_proofs": {
+    "linux_fcntl_lock_proven": true,
+    "linux_lease_proven": true,
+    "linux_fsync_dir_proven": true,
+    "verdict": "PROVEN_ON_POSIX"
+  },
+  "repo_db_sha_before": "f170034e8de574c98c9d1c52a0811e70d3266a8e734bf91ddc776b9da41209e8",
+  "repo_db_sha_after": "f170034e8de574c98c9d1c52a0811e70d3266a8e734bf91ddc776b9da41209e8",
+  "repo_db_untouched": true,
+  "P1_same_27_artifacts_parity": {
+    "id": "P1",
+    "artifacts_sha256_identical": "27/27",
+    "artifacts_sha_diffs": [],
+    "total_pairs_compared": 21,
+    "exact_same_pairs": 21,
+    "diffs": [],
+    "new_model_versions_seen": [
+      "v_seed_0@286a89c8a822"
+    ],
+    "old_has_any_model_version": false,
+    "pass": true
+  },
+  "T12_preflight_cost": {
+    "id": "T12",
+    "serving_default_sha256": {
+      "mode": "serving_default_sha256",
+      "platform": "linux",
+      "n_runs": 5,
+      "ok": true,
+      "wall_ms_runs": [
+        42.08,
+        42.13,
+        41.78,
+        43.24,
+        42.96
+      ],
+      "wall_ms_median": 42.13,
+      "wall_ms_max": 43.24,
+      "cpu_ms_parent_max": 40.49,
+      "peak_rss_mb_parent": 29.46,
+      "pct_of_pm_5min_budget": 0.0144,
+      "pct_of_am_15min_budget": 0.0048
+    },
+    "commit_time_dry_load": {
+      "mode": "deep_dry_load_subprocess",
+      "platform": "linux",
+      "n_runs": 1,
+      "ok": true,
+      "wall_ms_runs": [
+        2967.42
+      ],
+      "wall_ms_median": 2967.42,
+      "wall_ms_max": 2967.42,
+      "cpu_ms_parent_max": 44.15,
+      "peak_rss_mb_parent": 28.37,
+      "dry_load_child_wall_ms": 755.1,
+      "dry_load_child_cpu_ms": 2801.7,
+      "dry_load_child_peak_rss_mb": 403.6,
+      "pct_of_pm_5min_budget": 0.9891
+    },
+    "speedup_ratio_serving_vs_deep": 70.4,
+    "pass": true
+  },
+  "rounds": [
+    {
+      "T1": {
+        "id": "T1",
+        "old": {
+          "reads": 16126,
+          "errors": 16031,
+          "lstm_pt_metrics_mismatch": 95
+        },
+        "new": {
+          "flips": 12,
+          "reads": 18,
+          "errors": 0,
+          "mixed_version": 0,
+          "lstm_calls": 18,
+          "ml_calls": 36,
+          "meta_calls": 18
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T2": {
+        "id": "T2",
+        "old": {
+          "kills": 20,
+          "mixed_bundles_left": 20
+        },
+        "new": {
+          "kills": 20,
+          "active_corrupt_or_changed": 0,
+          "orphans_before_cleanup": 20,
+          "orphans_removed": 20,
+          "orphans_after_cleanup": 0
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T3": {
+        "id": "T3",
+        "old": {
+          "preflight_ok": true,
+          "checked": 27,
+          "corrupt": []
+        },
+        "new": {
+          "garbage_nonempty_xgb": {
+            "rejected": true,
+            "err": "Dry-load subprocess FAILED (rc=1):  \"<string>\", line 32, in <module>\n  File \"<HOME>Lottery_AI_Test/venv/lib/python3.10/site-packages/joblib/numpy_pickle.py\", line 749, in load\n    "
+          },
+          "zero_byte_lstm_metrics": {
+            "rejected": true,
+            "err": "Bộ model 'bad_zero_byte_lstm_metrics' không hợp lệ: thiếu 0 tệp [], rỗng 1 tệp ['lstm_MT_metrics.json']."
+          },
+          "missing_lstm_mb_pt": {
+            "rejected": true,
+            "err": "Bộ model 'bad_missing_lstm_mb_pt' không hợp lệ: thiếu 1 tệp ['lstm_MB.pt'], rỗng 0 tệp []."
+          },
+          "active_after": "v_base"
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T4": {
+        "id": "T4",
+        "old": {
+          "loaded_without_scaler": true,
+          "scaler_is_none": true,
+          "unscaled_prob_returned": true
+        },
+        "new": {
+          "commit_rejected_missing_scaler": true,
+          "commit_rejected_wrong_dim_scaler": true,
+          "loader_rejected_wrong_dim_scaler": true
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T5": {
+        "id": "T5",
+        "old": {
+          "old_loaded_mutated_feature_cols": true
+        },
+        "new": {
+          "commit_rejected_meta_schema": true,
+          "loader_rejected_meta_schema": true,
+          "commit_rejected_lstm_meta_size": true,
+          "loader_rejected_lstm_meta_size": true
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T6": {
+        "id": "T6",
+        "old": {
+          "old_tampered_accepted": true
+        },
+        "new": {
+          "pin_rejected_1byte_tamper": true,
+          "lstm_rejected_1byte_tamper": true,
+          "xgb_rejected_1byte_tamper": true
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T7": {
+        "id": "T7",
+        "old": {
+          "n_saved": 7,
+          "n_with_model_version": 0,
+          "versions_set": [],
+          "health_model_age_days": 9.6972,
+          "selfcheck_v10800": {
+            "selfcheck_files_found": 18
+          }
+        },
+        "new": {
+          "n_saved": 7,
+          "n_with_model_version": 7,
+          "versions_set": [
+            "v_retrain_1@dd075afd523c"
+          ],
+          "health_model_age_days": 0.0012,
+          "selfcheck_v10800": {
+            "selfcheck_files_found": 18
+          }
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T8": {
+        "id": "T8",
+        "old": {
+          "both_processes_entered": true,
+          "overlap_seconds": 0.55
+        },
+        "new": {
+          "os_lock_backend": "fcntl.flock",
+          "cron_blocked_rc": 2,
+          "cron_has_lock_busy": true,
+          "spoof_blocked": true,
+          "delegated_child_ok": true,
+          "acquire_after_release_ok": true
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T9": {
+        "id": "T9",
+        "old": {
+          "old_recorded_status": "OK",
+          "old_recorded_auc": null
+        },
+        "new": {
+          "so_loi": 3,
+          "active_unchanged": true,
+          "skipped_commit": true,
+          "mb_lstm_status": "FAILED"
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T10": {
+        "id": "T10",
+        "old": {
+          "stage1_expected_p10": 0.1111,
+          "stage2_read_p10": 0.2222,
+          "mixed_mid_cycle": true
+        },
+        "new_am": {
+          "start_vid": "v_retrain_1",
+          "test_date": "2026-12-30",
+          "flipped_mid_cycle": true,
+          "tickets_in_morning_batch": 21,
+          "unique_versions_in_batch": [
+            "v_retrain_1@dd075afd523c"
+          ],
+          "all_21_pinned_to_v_retrain_1": true,
+          "next_cycle_version": "v_seed_0@286a89c8a822",
+          "next_cycle_picked_v_seed_0": true
+        },
+        "new_pm": {
+          "flipped_mid_cycle": true,
+          "tickets_in_pm_batch": 7,
+          "unique_versions_in_batch": [
+            "v_retrain_1@dd075afd523c"
+          ],
+          "all_7_pinned_to_v_retrain_1": true,
+          "next_cycle_version": "v_seed_0@286a89c8a822",
+          "next_cycle_picked_v_seed_0": true
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T11": {
+        "id": "T11",
+        "v_seed_0_skipped_during_read": true,
+        "v_seed_0_survived_during_read": true,
+        "reader_completed_cleanly": true,
+        "reader_detail": {
+          "ok": true,
+          "pinned_vid": "v_seed_0",
+          "xgb_model_version": "v_seed_0@286a89c8a822",
+          "vdir_still_exists_before_exit": true
+        },
+        "prune_after_exit_removed": [
+          "v_seed_0"
+        ],
+        "v_seed_0_deleted_after_exit": true,
+        "pass": true
+      },
+      "T13": {
+        "id": "T13",
+        "T13a_first_install": {
+          "bootstrapped_vid": "v_seed_first",
+          "previous_version_id": null,
+          "no_previous_error_raised": true,
+          "err_msg": "Không có previous_version_id trong ACTIVE_VERSION (cài lần đầu chưa có bản trước để quay lui).",
+          "active_still_v_seed_first": true,
+          "flat_files_preserved": 27,
+          "valid_12_models_after": 12,
+          "pass": true
+        },
+        "T13b_model_rollback": {
+          "rolled_back_to": "v_seed_0",
+          "pointer_flip_and_sha27_ms": 45.23,
+          "first_single_model_valid_pred_ms": 115.37,
+          "all_12_models_valid_pred_ms": 2580.38,
+          "total_to_12_valid_preds_ms": 2625.61,
+          "valid_count": 12,
+          "sandbox_db_unchanged": true,
+          "pass": true
+        },
+        "T13c_code_rollback_to_head": {
+          "head_code_valid_12_models": 12,
+          "head_code_all_12_pred_ms": 2759.75,
+          "head_health_age_ok": true,
+          "versions_dir_harmlessly_coexists": true,
+          "pass": true
+        },
+        "pass": true
+      },
+      "round_seconds": 105.85
+    },
+    {
+      "T1": {
+        "id": "T1",
+        "old": {
+          "reads": 9270,
+          "errors": 9191,
+          "lstm_pt_metrics_mismatch": 79
+        },
+        "new": {
+          "flips": 12,
+          "reads": 18,
+          "errors": 0,
+          "mixed_version": 0,
+          "lstm_calls": 18,
+          "ml_calls": 36,
+          "meta_calls": 18
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T2": {
+        "id": "T2",
+        "old": {
+          "kills": 20,
+          "mixed_bundles_left": 20
+        },
+        "new": {
+          "kills": 20,
+          "active_corrupt_or_changed": 0,
+          "orphans_before_cleanup": 20,
+          "orphans_removed": 20,
+          "orphans_after_cleanup": 0
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T3": {
+        "id": "T3",
+        "old": {
+          "preflight_ok": true,
+          "checked": 27,
+          "corrupt": []
+        },
+        "new": {
+          "garbage_nonempty_xgb": {
+            "rejected": true,
+            "err": "Dry-load subprocess FAILED (rc=1):  \"<string>\", line 32, in <module>\n  File \"<HOME>Lottery_AI_Test/venv/lib/python3.10/site-packages/joblib/numpy_pickle.py\", line 749, in load\n    "
+          },
+          "zero_byte_lstm_metrics": {
+            "rejected": true,
+            "err": "Bộ model 'bad_zero_byte_lstm_metrics' không hợp lệ: thiếu 0 tệp [], rỗng 1 tệp ['lstm_MT_metrics.json']."
+          },
+          "missing_lstm_mb_pt": {
+            "rejected": true,
+            "err": "Bộ model 'bad_missing_lstm_mb_pt' không hợp lệ: thiếu 1 tệp ['lstm_MB.pt'], rỗng 0 tệp []."
+          },
+          "active_after": "v_base"
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T4": {
+        "id": "T4",
+        "old": {
+          "loaded_without_scaler": true,
+          "scaler_is_none": true,
+          "unscaled_prob_returned": true
+        },
+        "new": {
+          "commit_rejected_missing_scaler": true,
+          "commit_rejected_wrong_dim_scaler": true,
+          "loader_rejected_wrong_dim_scaler": true
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T5": {
+        "id": "T5",
+        "old": {
+          "old_loaded_mutated_feature_cols": true
+        },
+        "new": {
+          "commit_rejected_meta_schema": true,
+          "loader_rejected_meta_schema": true,
+          "commit_rejected_lstm_meta_size": true,
+          "loader_rejected_lstm_meta_size": true
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T6": {
+        "id": "T6",
+        "old": {
+          "old_tampered_accepted": true
+        },
+        "new": {
+          "pin_rejected_1byte_tamper": true,
+          "lstm_rejected_1byte_tamper": true,
+          "xgb_rejected_1byte_tamper": true
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T7": {
+        "id": "T7",
+        "old": {
+          "n_saved": 7,
+          "n_with_model_version": 0,
+          "versions_set": [],
+          "health_model_age_days": 9.6984,
+          "selfcheck_v10800": {
+            "selfcheck_files_found": 18
+          }
+        },
+        "new": {
+          "n_saved": 7,
+          "n_with_model_version": 7,
+          "versions_set": [
+            "v_retrain_1@dd075afd523c"
+          ],
+          "health_model_age_days": 0.0024,
+          "selfcheck_v10800": {
+            "selfcheck_files_found": 18
+          }
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T8": {
+        "id": "T8",
+        "old": {
+          "both_processes_entered": true,
+          "overlap_seconds": 0.555
+        },
+        "new": {
+          "os_lock_backend": "fcntl.flock",
+          "cron_blocked_rc": 2,
+          "cron_has_lock_busy": true,
+          "spoof_blocked": true,
+          "delegated_child_ok": true,
+          "acquire_after_release_ok": true
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T9": {
+        "id": "T9",
+        "old": {
+          "old_recorded_status": "OK",
+          "old_recorded_auc": null
+        },
+        "new": {
+          "so_loi": 3,
+          "active_unchanged": true,
+          "skipped_commit": true,
+          "mb_lstm_status": "FAILED"
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T10": {
+        "id": "T10",
+        "old": {
+          "stage1_expected_p10": 0.1111,
+          "stage2_read_p10": 0.2222,
+          "mixed_mid_cycle": true
+        },
+        "new_am": {
+          "start_vid": "v_retrain_1",
+          "test_date": "2026-12-30",
+          "flipped_mid_cycle": true,
+          "tickets_in_morning_batch": 21,
+          "unique_versions_in_batch": [
+            "v_retrain_1@dd075afd523c"
+          ],
+          "all_21_pinned_to_v_retrain_1": true,
+          "next_cycle_version": "v_seed_0@286a89c8a822",
+          "next_cycle_picked_v_seed_0": true
+        },
+        "new_pm": {
+          "flipped_mid_cycle": true,
+          "tickets_in_pm_batch": 7,
+          "unique_versions_in_batch": [
+            "v_retrain_1@dd075afd523c"
+          ],
+          "all_7_pinned_to_v_retrain_1": true,
+          "next_cycle_version": "v_seed_0@286a89c8a822",
+          "next_cycle_picked_v_seed_0": true
+        },
+        "old_expected_fail": true,
+        "new_pass": true,
+        "pass": true
+      },
+      "T11": {
+        "id": "T11",
+        "v_seed_0_skipped_during_read": true,
+        "v_seed_0_survived_during_read": true,
+        "reader_completed_cleanly": true,
+        "reader_detail": {
+          "ok": true,
+          "pinned_vid": "v_seed_0",
+          "xgb_model_version": "v_seed_0@286a89c8a822",
+          "vdir_still_exists_before_exit": true
+        },
+        "prune_after_exit_removed": [
+          "v_seed_0"
+        ],
+        "v_seed_0_deleted_after_exit": true,
+        "pass": true
+      },
+      "T13": {
+        "id": "T13",
+        "T13a_first_install": {
+          "bootstrapped_vid": "v_seed_first",
+          "previous_version_id": null,
+          "no_previous_error_raised": true,
+          "err_msg": "Không có previous_version_id trong ACTIVE_VERSION (cài lần đầu chưa có bản trước để quay lui).",
+          "active_still_v_seed_first": true,
+          "flat_files_preserved": 27,
+          "valid_12_models_after": 12,
+          "pass": true
+        },
+        "T13b_model_rollback": {
+          "rolled_back_to": "v_seed_0",
+          "pointer_flip_and_sha27_ms": 76.46,
+          "first_single_model_valid_pred_ms": 133.91,
+          "all_12_models_valid_pred_ms": 2864.67,
+          "total_to_12_valid_preds_ms": 2941.13,
+          "valid_count": 12,
+          "sandbox_db_unchanged": true,
+          "pass": true
+        },
+        "T13c_code_rollback_to_head": {
+          "head_code_valid_12_models": 12,
+          "head_code_all_12_pred_ms": 2859.53,
+          "head_health_age_ok": true,
+          "versions_dir_harmlessly_coexists": true,
+          "pass": true
+        },
+        "pass": true
+      },
+      "round_seconds": 103.55
+    }
+  ],
+  "core_guards": {
+    "Q2-a": {
+      "old": {
+        "blocked": false,
+        "out": {
+          "status": "training_started",
+          "model": "xgboost",
+          "region": "MB"
+        }
+      },
+      "new": {
+        "blocked": true,
+        "status_code": 410,
+        "detail": "Đường /api/ml-models/train đã KHOÁ (Q2-a · FU-493-CORE); hãy dùng /api/scheduler/run-retrain."
+      },
+      "pass": true
+    },
+    "D2(a)": {
+      "new": {
+        "aborted_cleanly": true
+      },
+      "pass": true
+    }
+  },
+  "all_pass": true,
+  "total_seconds": 252.82,
+  "linux_lab_metadata": {
+    "lab_host_label": "srv2277540.hstgr.cloud (isolated VM outside vietnix)",
+    "lab_uname": "Linux srv2277540 6.8.0-155-generic #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026 x86_64",
+    "lab_executed_at_vn": "2026-12-30T23:18:39+07:00",
+    "vietnix_ssh_calls": 0,
+    "local_web_edits": 0,
+    "paid_api_calls": 0,
+    "base_commit_streamed": "99c6e9ad6ec77985d0ee3249f67472c7e8dace1d",
+    "remote_setup": {
+      "diff_sha16": "acdd534bd2d04a42",
+      "manifest_sha16": "8333fd352fadf42a",
+      "head_modified_verified": "15/15",
+      "copied_required_models": "27/27",
+      "missing_models": [],
+      "db_bytes": 1087705088,
+      "copy_seconds": 1.68,
+      "ml_py_found": true
+    },
+    "step_a_build_rc": 0,
+    "step_a_build_wall_seconds": 98.04,
+    "step_b_runner_rc": 0,
+    "step_b_runner_wall_seconds": 252.89,
+    "cleanup_verified": true,
+    "shadow_v2_pre": {
+      "exists": true,
+      "file_count": 84,
+      "listing_sha256": "349d608f8d191e31f31238e6807cafb6240cf6b2b86857216454031f5d057f46"
+    },
+    "shadow_v2_post": {
+      "exists": true,
+      "file_count": 84,
+      "listing_sha256": "349d608f8d191e31f31238e6807cafb6240cf6b2b86857216454031f5d057f46"
+    },
+    "shadow_v2_untouched": true,
+    "runner_total_wall_seconds": 364.86,
+    "posix_harness_findings": [
+      "ung_vien_builder.py:1526 calls Path(args.python).resolve() which dereferences Linux venv/bin/python3 symlink and breaks pyvenv.cfg site-packages detection (observed ModuleNotFoundError: numpy on initial run). Preserved symlink in-memory in runner wrapper without altering package files.",
+      "chay_kiem_chung_ung_vien_fu493_core.py:1626 calls Path(sys.executable).resolve() (same Linux venv symlink issue). Preserved symlink in-memory in runner wrapper without altering package files.",
+      "Verified 0 occurrences of python/executable .resolve() inside fu493_core_candidate.diff (16 production candidate files unaffected)."
+    ],
+    "run_error": null,
+    "tier_verdict": "LINUX_LAB_PROVEN_ISOLATED_VM — CHƯA_CÀI_WEBAPP",
+    "security_scrub": {
+      "json": {
+        "root_path_hits": 0,
+        "ipv4_hits": 0,
+        "email_hits": 0,
+        "key_hits": 0,
+        "sec_clean": true
+      },
+      "log": {
+        "root_path_hits": 0,
+        "ipv4_hits": 0,
+        "email_hits": 0,
+        "key_hits": 0,
+        "sec_clean": true
+      },
+      "sec_clean": true
+    }
+  }
+}

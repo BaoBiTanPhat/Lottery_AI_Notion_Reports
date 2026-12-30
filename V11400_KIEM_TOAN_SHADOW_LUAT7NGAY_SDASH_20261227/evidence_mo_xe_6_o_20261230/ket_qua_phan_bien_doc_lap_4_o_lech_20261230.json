@@ -1,0 +1,264 @@
+{
+  "role": "Subagent 5 — Independent 4-Divergence & PP1 Reconstructor (read-only)",
+  "isolation": "Computed purely from raw receipts, du_lieu_goc_6_o_29_30_12_20261230.json, chay_ung_vien_b_song_song.py, score_summary_2026-12-30.json, and web/backend/main.py. Did NOT read any ket_qua_tuyen* or bang_66_dong* files.",
+  "overall_verdict": "ĐÃ_TÁI_LẬP",
+  "task1_36_comparisons": {
+    "verdict": "ĐÃ_TÁI_LẬP",
+    "cells": 6,
+    "non_a_branches_per_cell": 6,
+    "total_comparisons": 36,
+    "counts": {
+      "SAME_PAIR": 21,
+      "PAIR_DIV_ZERO_PT": 11,
+      "POINT_DIV": 4
+    },
+    "integrity_checks": {
+      "seal_vs_score_v1_sha256_match": "6/6 True",
+      "seal_vs_score_v1_branches_match": "36/36 True",
+      "b0_equals_a_live": "6/6 True (comparison_quarantined_until_b0_explained=False on all 6)",
+      "a_fix_triggered": "0/6 False (0 malformed/duplicate pairs across 66 prediction rows)",
+      "raw_tails_vs_score_v1_winning_tails_count": {
+        "2026-12-29_MN": {"included": ["Vũng Tàu", "Bạc Liêu"], "excluded": ["Bến Tre"], "tails": 26, "match": true},
+        "2026-12-29_MT": {"included": ["Đắk Lắk", "Quảng Nam"], "excluded": [], "tails": 28, "match": true},
+        "2026-12-29_MB": {"included": ["Quảng Ninh"], "excluded": [], "tails": 24, "match": true},
+        "2026-12-30_MN": {"included": ["Đồng Nai", "Cần Thơ", "Sóc Trăng"], "excluded": [], "tails": 43, "match": true},
+        "2026-12-30_MT": {"included": ["Đà Nẵng", "Khánh Hòa"], "excluded": [], "tails": 31, "match": true},
+        "2026-12-30_MB": {"included": ["Bắc Ninh"], "excluded": [], "tails": 23, "match": true}
+      },
+      "independent_recompute_vs_seal": "36/36 exact match (B0, A_FIX, B1_D6_CAP40, B2_EQ_ELIG, B2_FIX, B3_CNT_S1)"
+    }
+  },
+  "task2_four_point_divergences": [
+    {
+      "id": 1,
+      "cell": "2026-12-29 MT (bundle_id=1522)",
+      "branch": "B1_D6_CAP40",
+      "verdict": "ĐÃ_TÁI_LẬP",
+      "pair_change": "A_LIVE=['24','18'] -> B1=['18','24']",
+      "point_delta": {"BT": "0->1 (+1)", "ST_hits": "1->1 (0)", "ST_ge1": "1->1 (0)", "official_lock_covered_bt": true, "official_lock_covered_st": true},
+      "hit_evidence": {"24": [], "18": ["Quảng Nam:Giải nhất(41618)"]},
+      "exact_decimal_cap_math": {
+        "tot_s": "0.9130",
+        "ML_TREE_META_sum": "0.5016",
+        "ML_TREE_META_share": "0.5493975904 (54.939759%)",
+        "rem_sum": "0.4114 (AI_TOKEN=0.2693, ML_SEQ_COMBO=0.1421)",
+        "sc_tree": "0.728070175439",
+        "sc_rem": "1.331550802139",
+        "num_24": {"stored": 0.229, "raw_sum": "0.2290", "tree_sum": "0.2290", "rem_sum": "0", "post_cap": "0.166728070175", "delta": "-0.062271929825"},
+        "num_18": {"stored": 0.144, "raw_sum": "0.1440", "tree_sum": "0", "rem_sum": "0.1440", "post_cap": "0.191743315508", "delta": "+0.047743315508"},
+        "margin_18_minus_24": "+0.025015245333",
+        "note_num_29": {"stored": 0.1063, "raw_sum": "0.1064", "post_cap": "0.141677005348", "rank": "#3"}
+      },
+      "flipping_tickets": {
+        "24_downweighted_ML_TREE_META": [
+          "random-forest(top1: 0.0654 -> 0.04761579, d=-0.01778421)",
+          "xgboost(top2: 0.0589 -> 0.04288333, d=-0.01601667)",
+          "meta-learning(top1: 0.0664 -> 0.04834386, d=-0.01805614)",
+          "smart-ml(top1: 0.0383 -> 0.02788509, d=-0.01041491)"
+        ],
+        "18_upweighted_AI_TOKEN": [
+          "gpt-oss-120b(top1: 0.0196 -> 0.02609840, d=+0.00649840)",
+          "gemini-2.5-flash(top1: 0.1053 -> 0.14021230, d=+0.03491230)",
+          "claude-opus-4-6(top1: 0.0191 -> 0.02543262, d=+0.00633262)"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "cell": "2026-12-29 MT (bundle_id=1522)",
+      "branch": "B3_CNT_S1",
+      "verdict": "ĐÃ_TÁI_LẬP",
+      "pair_change": "A_LIVE=['24','18'] -> B3=['24','82']",
+      "point_delta": {"BT": "0->0 (0)", "ST_hits": "1->0 (-1)", "ST_ge1": "1->0 (-1)", "official_lock_covered_bt": true, "official_lock_covered_st": true},
+      "hit_evidence": {"24": [], "18": ["Quảng Nam:Giải nhất(41618)"], "82": []},
+      "combo_no_token_row": {
+        "id": 39868,
+        "main_numbers": ["24", "82"],
+        "strength": 6.8,
+        "verdict": "CHOT_HA",
+        "status": "LOSE",
+        "late": 0,
+        "run_source": "auto_daily",
+        "created_at": "2026-12-29T05:00:09.900487+07:00"
+      },
+      "all_10_other_models_18_vs_82": {
+        "voted_18_all_AI_TOKEN_only": [
+          "claude-opus-4-6 (id=39916, ['18','68'], top1, str=3.5, SKIP, ai_chain)",
+          "gemini-2.5-flash (id=39917, ['18','29'], top1, str=8.3, CHOT_HA, ai_chain)",
+          "gpt-oss-120b (id=39918, ['18','68'], top1, str=5.0, SKIP, ai_chain)"
+        ],
+        "voted_82_ML_only": [
+          "lstm (id=39865, ['82','99'], top1, str=5.1, CHOT_HA, auto_daily, sb_score=0.0681)"
+        ],
+        "voted_neither_18_nor_82": [
+          "combo-super (['29','53'])",
+          "meta-learning (['24','59'])",
+          "random-forest (['24','54'])",
+          "smart-ensemble (['91','54'])",
+          "smart-ml (['24','90'])",
+          "xgboost (['90','24'])"
+        ],
+        "mechanism_code_ref": "web/backend/main.py:8599-8690 — combo-no-token uses only 4 ML models (meta-learning, lstm, xgboost, random-forest) filtered by get_dynamic_ml_filter(top_n=3, days=7); all 3 AI_TOKEN votes for '18' are structurally excluded."
+      }
+    },
+    {
+      "id": 3,
+      "cell": "2026-12-30 MT (bundle_id=1528)",
+      "branch": "B1_D6_CAP40",
+      "verdict": "ĐÃ_TÁI_LẬP",
+      "pair_change": "A_LIVE=['76','38'] -> B1=['38','76']",
+      "point_delta": {"BT": "1->0 (-1)", "ST_hits": "1->1 (0)", "ST_ge1": "1->1 (0)", "official_lock_covered_bt": true, "official_lock_covered_st": true},
+      "hit_evidence": {"76": ["Đà Nẵng:Giải tư(38176)"], "38": []},
+      "exact_decimal_cap_math": {
+        "tot_s": "0.7848",
+        "ML_TREE_META_sum": "0.4781",
+        "ML_TREE_META_share": "0.6091997961 (60.919980%)",
+        "rem_sum": "0.3067 (AI_TOKEN=0.1774, ML_SEQ_COMBO=0.1293)",
+        "sc_tree": "0.656599037858",
+        "sc_rem": "1.535311379198",
+        "num_76": {"stored": 0.2333, "raw_sum": "0.2333", "tree_sum": "0.2333", "rem_sum": "0", "post_cap": "0.153184555532", "delta": "-0.080115444468"},
+        "num_38": {"stored": 0.127, "raw_sum": "0.1270", "tree_sum": "0", "rem_sum": "0.1270", "post_cap": "0.194984545158", "delta": "+0.067984545158"},
+        "margin_38_minus_76": "+0.041799989626"
+      },
+      "flipping_tickets": {
+        "76_downweighted_ML_TREE_META": [
+          "random-forest(top1: 0.0597 -> 0.03919896, d=-0.02050104)",
+          "xgboost(top1: 0.0690 -> 0.04530533, d=-0.02369467)",
+          "meta-learning(top1: 0.0679 -> 0.04458307, d=-0.02331693)",
+          "smart-ml(top1: 0.0367 -> 0.02409718, d=-0.01260282)"
+        ],
+        "38_upweighted_NON_TREE": [
+          "combo-super(top1, ML_SEQ_COMBO: 0.0156 -> 0.02395086, d=+0.00835086)",
+          "gemini-2.5-flash(top1, AI_TOKEN: 0.1114 -> 0.17103369, d=+0.05963369)"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "cell": "2026-12-30 MB (bundle_id=1530)",
+      "branch": "B1_D6_CAP40",
+      "verdict": "ĐÃ_TÁI_LẬP",
+      "pair_change": "A_LIVE=['44','91'] -> B1=['91','44']",
+      "point_delta": {"BT": "1->0 (-1)", "ST_hits": "1->1 (0)", "ST_ge1": "1->1 (0)", "official_lock_covered_bt": true, "official_lock_covered_st": true},
+      "hit_evidence": {"44": ["Bắc Ninh:Giải ba(93244)"], "91": []},
+      "exact_decimal_cap_math": {
+        "tot_s": "0.8453",
+        "ML_TREE_META_sum": "0.4476",
+        "ML_TREE_META_share": "0.5295161481 (52.951615%)",
+        "rem_sum": "0.3977 (AI_TOKEN=0.2585, ML_SEQ_COMBO=0.1392)",
+        "sc_tree": "0.755406613047",
+        "sc_rem": "1.275282876540",
+        "num_44": {"stored": 0.2437, "raw_sum": "0.2436", "tree_sum": "0.2318", "rem_sum": "0.0118", "post_cap": "0.190151590848", "delta": "-0.053448409152"},
+        "num_91": {"stored": 0.1733, "raw_sum": "0.1734", "tree_sum": "0.0076", "rem_sum": "0.1658", "post_cap": "0.217182991190", "delta": "+0.043782991190"},
+        "margin_91_minus_44": "+0.027031400342"
+      },
+      "flipping_tickets": {
+        "44_mixed": [
+          "combo-super(top1, ML_SEQ_COMBO: 0.0118 -> 0.01504834, d=+0.00324834)",
+          "random-forest(top1, ML_TREE_META: 0.0700 -> 0.05287846, d=-0.01712154)",
+          "xgboost(top1, ML_TREE_META: 0.0909 -> 0.06866646, d=-0.02223354)",
+          "meta-learning(top2, ML_TREE_META: 0.0465 -> 0.03512641, d=-0.01137359)",
+          "smart-ml(top1, ML_TREE_META: 0.0182 -> 0.01374840, d=-0.00445160)",
+          "smart-ensemble(top2, ML_TREE_META: 0.0062 -> 0.00468352, d=-0.00151648)"
+        ],
+        "91_mixed": [
+          "gpt-oss-120b(top1, AI_TOKEN: 0.0479 -> 0.06108605, d=+0.01318605)",
+          "gemini-2.5-flash(top1, AI_TOKEN: 0.0479 -> 0.06108605, d=+0.01318605)",
+          "lstm(top1, ML_SEQ_COMBO: 0.0700 -> 0.08926980, d=+0.01926980)",
+          "smart-ensemble(top1, ML_TREE_META: 0.0076 -> 0.00574109, d=-0.00185891)"
+        ]
+      }
+    }
+  ],
+  "task3_eleven_pair_divergent_zero_pt_cases": {
+    "verdict": "ĐÃ_TÁI_LẬP",
+    "hidden_point_discrepancies": 0,
+    "cases": [
+      "2026-12-29 MN B1_D6_CAP40: ['81','10']->['45','13'] hits=[] bt=0(0) st=0(0) [lock_st=False]",
+      "2026-12-29 MN B3_CNT_S1:   ['81','10']->['10','81'] hits=[] bt=0(0) st=0(0) [lock_st=False]",
+      "2026-12-29 MB B1_D6_CAP40: ['83','10']->['52','83'] hits=[] bt=0(0) st=0(0)",
+      "2026-12-29 MB B2_EQ_ELIG:  ['83','10']->['83','33'] hits=[] bt=0(0) st=0(0)",
+      "2026-12-29 MB B2_FIX:      ['83','10']->['83','33'] hits=[] bt=0(0) st=0(0)",
+      "2026-12-29 MB B3_CNT_S1:   ['83','10']->['33','83'] hits=[] bt=0(0) st=0(0)",
+      "2026-12-30 MN B1_D6_CAP40: ['75','45']->['45','75'] hits=['45','75'] bt=1(0) st_hits=2(0) st_ge1=1(0) [lock_st=False]",
+      "2026-12-30 MT B2_EQ_ELIG:  ['76','38']->['76','82'] hits=['76'] bt=1(0) st_hits=1(0) st_ge1=1(0)",
+      "2026-12-30 MT B2_FIX:      ['76','38']->['76','82'] hits=['76'] bt=1(0) st_hits=1(0) st_ge1=1(0)",
+      "2026-12-30 MT B3_CNT_S1:   ['76','38']->['76','82'] hits=['76'] bt=1(0) st_hits=1(0) st_ge1=1(0)",
+      "2026-12-30 MB B3_CNT_S1:   ['44','91']->['44','31'] hits=['44'] bt=1(0) st_hits=1(0) st_ge1=1(0)"
+    ]
+  },
+  "task4_denominator_audit": {
+    "verdict": "ĐÃ_TÁI_LẬP",
+    "live_b_locks": {
+      "BT_valid": 6,
+      "Official_ST_lock_covered": 4,
+      "rows": {
+        "2026-12-29_MN": {"lock_id": 492, "songthu": "[\"81\"]", "method_label": "MN_BT1_OFFICIAL_V1", "bt": true, "st": false},
+        "2026-12-29_MT": {"lock_id": 493, "songthu": "[\"24\", \"18\"]", "method_label": "MT_ST_OFFICIAL_V1", "bt": true, "st": true},
+        "2026-12-29_MB": {"lock_id": 494, "songthu": "[\"83\", \"10\"]", "method_label": "MB_ST_OFFICIAL_V1", "bt": true, "st": true},
+        "2026-12-30_MN": {"lock_id": 495, "songthu": "[\"75\"]", "method_label": "MN_BT1_OFFICIAL_V1", "bt": true, "st": false},
+        "2026-12-30_MT": {"lock_id": 496, "songthu": "[\"76\", \"38\"]", "method_label": "MT_ST_OFFICIAL_V1", "bt": true, "st": true},
+        "2026-12-30_MB": {"lock_id": 497, "songthu": "[\"44\", \"91\"]", "method_label": "MB_ST_OFFICIAL_V1", "bt": true, "st": true}
+      },
+      "raw_extractor_note": "du_lieu_goc_6_o_29_30_12_20261230.json omitted method_label on money_board_daily_lock rows (present in all 6 seal.json files)."
+    },
+    "pilot_score_summary_2026_12_30": {
+      "wave_window": "2026-12-29..2027-01-11 (14 days x 3 regions = 42 per model = 84 total)",
+      "denominators": {
+        "5/84": "primary_regime1_final_aligned.sample_gate_unchanged mixes REGIME_1 numerator (5) with full 2-model wave denominator (84). 2 pairs (2026-12-29:MN x 2 models) were spent in REGIME_0.",
+        "5/82": "Remaining planned 2-model pairs under REGIME_1 after subtracting 2 REGIME_0 pairs (84 - 2 = 82). Unreachable for 2-model 72/36 gate because gpt-oss-120b is PAUSED (0 complete REGIME_1 pairs).",
+        "5/41": "Opus-only (claude-opus-4-6) REGIME_1 denominator after 1 REGIME_0 cell (42 - 1 = 41), explicitly referenced in two_model_gate_note ('>= 36/41')."
+      },
+      "zero_denominator_must_be_NA": [
+        "primary_regime1_final_aligned.score_goc: valid_pairs=5, has_secondary_count=0 -> secondary_hit_when_present=0.0, secondary_rescue_when_present=0.0 (MUST be N/A, 0/0 undefined)",
+        "scores_by_model.claude-opus-4-6.P_FINAL_GOC: valid_pairs=6, has_secondary_count=0 -> secondary_hit_when_present=0.0, secondary_rescue_when_present=0.0 (MUST be N/A)",
+        "scores_by_regime.REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META.P_FINAL_GOC: valid_pairs=5, has_secondary_count=0 -> secondary_hit_when_present=0.0, secondary_rescue_when_present=0.0 (MUST be N/A)"
+      ],
+      "other_note": "all_wave_operational_overview.score_goc_all (7 pairs) combines 2 REGIME_0 + 5 REGIME_1 pairs; its single has_secondary_count=1 is 2026-12-29:MN:gpt-oss-120b (REGIME_0, also in quarantined_provider_drift_pairs)."
+    }
+  },
+  "task5_runner_log_01": {
+    "verdict": "ĐÃ_TÁI_LẬP",
+    "code_refs": {
+      "runner_pp1_flag": "chay_ung_vien_b_song_song.py:422-423 (`if abs(s_stored - s_comp) > 1e-4: pp1_items.append(num)`), :533-534",
+      "runner_diff_reason": "chay_ung_vien_b_song_song.py:506-515 (logs `by_num_comps.get(num, [])[:3]` — raw insertion order, unrounded/pre-cap, truncating >3 components e.g. 30/12 MB '44' has 6 and '91' has 4)",
+      "main_py_rounding": "web/backend/main.py:10225 stores each component as `round(score, 4)` while accumulating unrounded floats in `number_scores[num]`",
+      "main_py_pp1": "web/backend/main.py:10231-10315 requires >=3 eligible voters carrying [CONV-DOWNGRADE] or [DIVERSITY-V10.5(-SWAP)] in verdict_reason; disabled for MT (factor=1.0)"
+    },
+    "raw_evidence_all_6_cells": {
+      "spj_pp1_events_count": "0 on ALL 6 cells (seal.pp1_events_count=0 on all 6)",
+      "false_positives_in_pp1_modified_numbers": [
+        {
+          "cell": "2026-12-29 MB",
+          "number": "52",
+          "voter_count": 2,
+          "components": [0.0406, 0.0684],
+          "s_stored": 0.1089,
+          "s_comp": 0.109,
+          "ieee754_diff": "-0.000100000000000003",
+          "abs_gt_1e4": true,
+          "real_pp1_event": false
+        },
+        {
+          "cell": "2026-12-30 MB",
+          "number": "10",
+          "voter_count": 2,
+          "components": [0.0791, 0.015],
+          "s_stored": 0.094,
+          "s_comp": 0.0941,
+          "ieee754_diff": "-0.000100000000000003",
+          "abs_gt_1e4": true,
+          "real_pp1_event": false
+        }
+      ],
+      "five_other_0_0001_diffs_not_flagged": [
+        "2026-12-29 MN '10' (+0.000099999999999989, abs>1e-4=False, voter_count=3)",
+        "2026-12-29 MT '29' (-0.000099999999999989, abs>1e-4=False, voter_count=2, MT factor=1.0)",
+        "2026-12-29 MB '10' (+0.000099999999999989, abs>1e-4=False, voter_count=3)",
+        "2026-12-30 MB '44' (+0.000099999999999989, abs>1e-4=False, voter_count=6)",
+        "2026-12-30 MB '91' (-0.000099999999999989, abs>1e-4=False, voter_count=4)"
+      ],
+      "root_cause": "IEEE-754 representation artifact on 4-decimal component rounding difference ±0.0001 combined with strict `> 1e-4` heuristic instead of reading `spj['pp1_convergence_dampener']['events']`. Note: both flagged numbers ('52' and '10') have voter_count=2 (< threshold 3) and zero PP-1 events."
+    }
+  }
+}

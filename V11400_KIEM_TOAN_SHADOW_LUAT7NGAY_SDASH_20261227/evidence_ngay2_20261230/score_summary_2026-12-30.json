@@ -1,6 +1,6 @@
 {
-  "schema": "pilot_v2_1b_score_summary/1.3",
-  "scored_at_vn": "2026-12-30T18:57:36+07:00",
+  "schema": "pilot_v2_1b_score_summary/1.4",
+  "scored_at_vn": "2026-12-30T23:10:48+07:00",
   "target_date": "2026-12-30",
   "wave_window": "2026-12-29..2027-01-11",
   "day_pairs_seen": [
@@ -41,6 +41,14 @@
   "two_model_gate_note": "gpt-oss-120b cấu hình REGIME_1 không khóa provider đang PAUSED; cổng 72/36 gốc cho 2 model không thể đạt trong REGIME_1. Chỉ đọc riêng Opus REGIME_1 (>= 36/41) và cấu hình mới REGIME_2 khóa provider (nếu Owner duyệt).",
   "primary_regime1_final_aligned": {
     "note": "CHỈ tính các cặp REGIME_1 khớp động Strength≥8 & nhãn nguồn đánh số; KHÔNG hạ ngưỡng đủ mẫu đã duyệt (72 tổng / 36 mỗi model).",
+    "dual_plan_denominators": {
+      "completed_over_original_2model_plan_84": "5/84",
+      "completed_over_regime1_remaining_slots_82": "5/82",
+      "opus_completed_over_regime1_slots_41": "5/41",
+      "opus_all_wave_over_42": "6/42",
+      "gpt_oss_regime1_status": "0/41 (PAUSED)",
+      "denominator_note": "5/84 là hoàn tất REGIME_1 trên kế hoạch gốc 2 model × 42 ô; 5/82 là hoàn tất REGIME_1 sau khi tách riêng 2 cặp REGIME_0 ngày 29/12 MN."
+    },
     "sample_gate_unchanged": {
       "models": [
         "claude-opus-4-6",
@@ -73,9 +81,10 @@
       },
       "st_ge1_rate": 0.4,
       "secondary_hit_on_all_valid_pairs": 0.0,
-      "secondary_hit_when_present": 0.0,
+      "secondary_hit_when_present": null,
       "secondary_rescue_on_all_valid_pairs": 0.0,
-      "secondary_rescue_when_present": 0.0
+      "secondary_rescue_when_present": null,
+      "secondary_when_present_label": "N/A (0 cặp có số phụ)"
     },
     "score_c1": {
       "valid_pairs": 5,
@@ -92,7 +101,8 @@
       "secondary_hit_on_all_valid_pairs": 0.2,
       "secondary_hit_when_present": 0.2,
       "secondary_rescue_on_all_valid_pairs": 0.2,
-      "secondary_rescue_when_present": 0.2
+      "secondary_rescue_when_present": 0.2,
+      "secondary_when_present_label": "5/5 cặp có số phụ"
     }
   },
   "regime0_internal_ab_only_not_final_aligned": {
@@ -116,7 +126,8 @@
       "secondary_hit_on_all_valid_pairs": 0.5,
       "secondary_hit_when_present": 1.0,
       "secondary_rescue_on_all_valid_pairs": 0.5,
-      "secondary_rescue_when_present": 1.0
+      "secondary_rescue_when_present": 1.0,
+      "secondary_when_present_label": "1/2 cặp có số phụ"
     },
     "score_c1": {
       "valid_pairs": 2,
@@ -133,7 +144,8 @@
       "secondary_hit_on_all_valid_pairs": 0.5,
       "secondary_hit_when_present": 0.5,
       "secondary_rescue_on_all_valid_pairs": 0.5,
-      "secondary_rescue_when_present": 0.5
+      "secondary_rescue_when_present": 0.5,
+      "secondary_when_present_label": "2/2 cặp có số phụ"
     }
   },
   "two_axis_evaluation": {
@@ -452,7 +464,8 @@
       "secondary_hit_on_all_valid_pairs": 0.1429,
       "secondary_hit_when_present": 1.0,
       "secondary_rescue_on_all_valid_pairs": 0.1429,
-      "secondary_rescue_when_present": 1.0
+      "secondary_rescue_when_present": 1.0,
+      "secondary_when_present_label": "1/7 cặp có số phụ"
     },
     "score_c1_all": {
       "valid_pairs": 7,
@@ -469,7 +482,8 @@
       "secondary_hit_on_all_valid_pairs": 0.2857,
       "secondary_hit_when_present": 0.2857,
       "secondary_rescue_on_all_valid_pairs": 0.2857,
-      "secondary_rescue_when_present": 0.2857
+      "secondary_rescue_when_present": 0.2857,
+      "secondary_when_present_label": "7/7 cặp có số phụ"
     }
   },
   "scores_by_model": {
@@ -487,9 +501,10 @@
         },
         "st_ge1_rate": 0.3333,
         "secondary_hit_on_all_valid_pairs": 0.0,
-        "secondary_hit_when_present": 0.0,
+        "secondary_hit_when_present": null,
         "secondary_rescue_on_all_valid_pairs": 0.0,
-        "secondary_rescue_when_present": 0.0
+        "secondary_rescue_when_present": null,
+        "secondary_when_present_label": "N/A (0 cặp có số phụ)"
       },
       "P_C1_2SO_CO_DIEU_KIEN": {
         "valid_pairs": 6,
@@ -506,7 +521,8 @@
         "secondary_hit_on_all_valid_pairs": 0.1667,
         "secondary_hit_when_present": 0.1667,
         "secondary_rescue_on_all_valid_pairs": 0.1667,
-        "secondary_rescue_when_present": 0.1667
+        "secondary_rescue_when_present": 0.1667,
+        "secondary_when_present_label": "6/6 cặp có số phụ"
       }
     },
     "gpt-oss-120b": {
@@ -525,7 +541,8 @@
         "secondary_hit_on_all_valid_pairs": 1.0,
         "secondary_hit_when_present": 1.0,
         "secondary_rescue_on_all_valid_pairs": 1.0,
-        "secondary_rescue_when_present": 1.0
+        "secondary_rescue_when_present": 1.0,
+        "secondary_when_present_label": "1/1 cặp có số phụ"
       },
       "P_C1_2SO_CO_DIEU_KIEN": {
         "valid_pairs": 1,
@@ -542,7 +559,8 @@
         "secondary_hit_on_all_valid_pairs": 1.0,
         "secondary_hit_when_present": 1.0,
         "secondary_rescue_on_all_valid_pairs": 1.0,
-        "secondary_rescue_when_present": 1.0
+        "secondary_rescue_when_present": 1.0,
+        "secondary_when_present_label": "1/1 cặp có số phụ"
       }
     }
   },
@@ -564,7 +582,8 @@
         "secondary_hit_on_all_valid_pairs": 0.5,
         "secondary_hit_when_present": 1.0,
         "secondary_rescue_on_all_valid_pairs": 0.5,
-        "secondary_rescue_when_present": 1.0
+        "secondary_rescue_when_present": 1.0,
+        "secondary_when_present_label": "1/2 cặp có số phụ"
       },
       "P_C1_2SO_CO_DIEU_KIEN": {
         "valid_pairs": 2,
@@ -581,7 +600,8 @@
         "secondary_hit_on_all_valid_pairs": 0.5,
         "secondary_hit_when_present": 0.5,
         "secondary_rescue_on_all_valid_pairs": 0.5,
-        "secondary_rescue_when_present": 0.5
+        "secondary_rescue_when_present": 0.5,
+        "secondary_when_present_label": "2/2 cặp có số phụ"
       }
     },
     "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META": {
@@ -599,9 +619,10 @@
         },
         "st_ge1_rate": 0.4,
         "secondary_hit_on_all_valid_pairs": 0.0,
-        "secondary_hit_when_present": 0.0,
+        "secondary_hit_when_present": null,
         "secondary_rescue_on_all_valid_pairs": 0.0,
-        "secondary_rescue_when_present": 0.0
+        "secondary_rescue_when_present": null,
+        "secondary_when_present_label": "N/A (0 cặp có số phụ)"
       },
       "P_C1_2SO_CO_DIEU_KIEN": {
         "valid_pairs": 5,
@@ -618,7 +639,8 @@
         "secondary_hit_on_all_valid_pairs": 0.2,
         "secondary_hit_when_present": 0.2,
         "secondary_rescue_on_all_valid_pairs": 0.2,
-        "secondary_rescue_when_present": 0.2
+        "secondary_rescue_when_present": 0.2,
+        "secondary_when_present_label": "5/5 cặp có số phụ"
       }
     }
   },
