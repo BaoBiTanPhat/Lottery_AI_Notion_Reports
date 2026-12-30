@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-27 21:18:10 (giờ VN) · **663 thư mục báo cáo**
+**Sinh lúc:** 2026-12-31 01:14:34 (giờ VN) · **666 thư mục báo cáo**
 
-**Mới nhất: `V11400`** — KIEM TOAN SHADOW LUAT7NGAY SDASH · 2026-12-27
+**Mới nhất: `V11403`** — DOI SONG SONG SUA GOC FBT CHUAN HOA DOI CHUNG · 2026-12-31
 
-- [REPORT_V11400.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11400_KIEM_TOAN_SHADOW_LUAT7NGAY_SDASH_20261227/REPORT_V11400.md)
-- [CONVERSATION_CONTEXT_V11400_20261227.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11400_KIEM_TOAN_SHADOW_LUAT7NGAY_SDASH_20261227/CONVERSATION_CONTEXT_V11400_20261227.md)
+- [REPORT_V11403.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11403_DOI_SONG_SONG_SUA_GOC_FBT_CHUAN_HOA_DOI_CHUNG_20261231/REPORT_V11403.md)
+- [CONVERSATION_CONTEXT_V11403_20261231.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11403_DOI_SONG_SONG_SUA_GOC_FBT_CHUAN_HOA_DOI_CHUNG_20261231/CONVERSATION_CONTEXT_V11403_20261231.md)
 
 ---
 
@@ -15,6 +15,9 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11403` | 2026-12-31 | DOI SONG SONG SUA GOC FBT CHUAN HOA DOI CHUNG | [REPORT_V11403.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11403_DOI_SONG_SONG_SUA_GOC_FBT_CHUAN_HOA_DOI_CHUNG_20261231/REPORT_V11403.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11403_DOI_SONG_SONG_SUA_GOC_FBT_CHUAN_HOA_DOI_CHUNG_20261231/CONVERSATION_CONTEXT_V11403_20261231.md) | ✓ |
+| `V11402` | 2026-12-31 | CHI THI TONG LUC 6 TUYEN GOC NGON | [REPORT_V11402.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11402_CHI_THI_TONG_LUC_6_TUYEN_GOC_NGON_20261231/REPORT_V11402.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11402_CHI_THI_TONG_LUC_6_TUYEN_GOC_NGON_20261231/CONVERSATION_CONTEXT_V11402.md) | ✓ |
+| `V11401` | 2026-12-31 | MO XE GOC SINH SO VA TACH GOC NGON | [REPORT_V11401.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11401_MO_XE_GOC_SINH_SO_VA_TACH_GOC_NGON_20261231/REPORT_V11401.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11401_MO_XE_GOC_SINH_SO_VA_TACH_GOC_NGON_20261231/CONVERSATION_CONTEXT_V11401.md) | ✓ |
 | `V11400` | 2026-12-27 | KIEM TOAN SHADOW LUAT7NGAY SDASH | [REPORT_V11400.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11400_KIEM_TOAN_SHADOW_LUAT7NGAY_SDASH_20261227/REPORT_V11400.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11400_KIEM_TOAN_SHADOW_LUAT7NGAY_SDASH_20261227/CONVERSATION_CONTEXT_V11400_20261227.md) | — |
 | `V11391` | 2026-12-20 | KIEM SOAT DOI CHIEU KET QUA XO SO | [REPORT_V11391.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11391_KIEM_SOAT_DOI_CHIEU_KET_QUA_XO_SO_20261220/REPORT_V11391.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11391_KIEM_SOAT_DOI_CHIEU_KET_QUA_XO_SO_20261220/CONVERSATION_CONTEXT_V11391_20261220.md) | — |
 | `V11389` | 2026-12-20 | KIEM NGUON VA BANG HOC WEBAPP | [REPORT_V11389.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11389_KIEM_NGUON_VA_BANG_HOC_WEBAPP_20261220/REPORT_V11389.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11389_KIEM_NGUON_VA_BANG_HOC_WEBAPP_20261220/CONVERSATION_CONTEXT_V11389_20261220.md) | — |

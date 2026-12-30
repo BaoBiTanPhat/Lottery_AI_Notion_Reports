@@ -1634,3 +1634,10 @@ TanPhatAI cần làm: kiểm độc lập `4/4` ca lệch (`bang_66_dong` & `ket
 
 - **Báo cáo đầy đủ `V11402` (mở đầu bằng bảng thật `FINAL A vs Shadow` `6/45` ô, `9` mục `A55.3`, `4` dấu `§62`, `26/26` mã `Mục 7.A` `0` đóng + `FU-551` tường minh):** xem [REPORT_V11402.md](../V11402_CHI_THI_TONG_LUC_6_TUYEN_GOC_NGON_20261231/REPORT_V11402.md) (`evidence/` `5` JSON sạch, `0` `.py`, phản biện độc lập 2 lượt `PASS_WITH_NOTES`, `contradictions=[]`).
 - **Tóm tắt 4 điểm chính:** (1) `F-BT` là sai lệch định nghĩa nhãn mục tiêu (`211/740` CSV, `791/2.928` NPZ) + `train-serve skew` sau `28/12 22:49`; (2) `1A` (`TOP_N_LUC_HOC=30` vs `40..100`, `optuna=False`) & `1B` (`xgb TRUE_RAW -10,00pp` / bỏ *Bến Tre* T3 `-3,33pp`) chưa có căn cứ đổi production; (3) `F-PROMPT-C v1.1` khớp trực tiếp `main.py` sống `vietnix` (`8a9a9040… → 169abe23…`, `rc=0`, `0` xung đột, `NOT_DEPLOYED`); (4) Cổng Retrain `03/01` `HOLD_SWITCH_TO_B_PAUSE_ONLY_0301` (chờ `task-4825` `31/12 19:20 VN`), `lottery-scope15` `30/12 22:35` `30/30`.
+
+---
+
+## 39. Phụ lục cập nhật `31/12 01:20 VN` — Trỏ sang `V11403` (Đội song song A–F & đồng bộ chỉ mục công khai)
+
+- **Báo cáo đầy đủ `V11403` (mở đầu bằng bảng thật `FINAL A vs Shadow` `6/45` ô, đủ `9` phần `A55.3`, `4` dấu `§62`, `26/26` mã `Mục 7.A` `0` đóng + `FU-551` tường minh):** xem [REPORT_V11403.md](../V11403_DOI_SONG_SONG_SUA_GOC_FBT_CHUAN_HOA_DOI_CHUNG_20261231/REPORT_V11403.md) (`evidence/` `6` JSON sạch, `0` `.py`, phản biện độc lập 2 lượt `PASS_WITH_NOTES`, `contradictions=[]`).
+- **Tóm tắt 4 điểm chính:** (1) `patch_f_bt_bo_sung_dong_bo_ml_mn_20261231.diff` (`f0f2529c…`, RAM `211/740 → 0/537`, `791/2.928 → 0/2.137`, parity `7/7` `0.0`, `NOT_DEPLOYED`); (2) cổng Retrain `03/01` RO `01:07:41 VN` `HOLD_SWITCH_TO_B_PAUSE_ONLY_0301` (`paused=false`, chưa có TTL tự hết hạn → gỡ đêm `09/01`); (3) vá `1` dòng POSIX sidecar (`326e8113…`) đạt `0o700/0o600` thật trên `srv2277540` (`shadow_v2_untouched=True`, `5/5` hooks `0.0`); (4) `100/100` `B0≠A_LIVE`, `58 vs 61`, `F-PROMPT-C v1.2` `3/3` thứ tự vá, `S-DASH v1.3` `17/17` & `DRY_RUN_PASS`, và chạy `_v11083_sinh_dieu_huong.py` sửa `LATEST_REPORT.json` / `NEXT_ACTION.md`.

@@ -1,0 +1,115 @@
+{
+  "schema": "doi_f_phan_bien_doc_lap/1.0",
+  "version_ref": "V11403",
+  "generated_at_vn": "2026-12-31T01:13:00+07:00",
+  "review_protocol": "BLIND_PASS1_THEN_CROSSCHECK_PASS2",
+  "verdict": "PASS_WITH_NOTES",
+  "contradictions": [],
+  "pass1_vs_pass2_checks": {
+    "b0_ne_a_live_100_of_788": {
+      "match": true,
+      "unclassified_count": 0,
+      "breakdown_check": "81 pre-V10917 (MB=31, MT=29, MN=21) + 19 post-V10917 MN (W1=16, W2=3) = 100",
+      "homogeneous_slices_check": "135/135 (2026-11-15..2026-12-29), 129/129 excl MN Sat, 299/299 MT+MB post-V10917",
+      "note": "5/19 MN post-V10917 duoc gan AFTER_STAGE1_OR_STAGE2_PP1 trong b0_stage_trace do thu tu if/elif trong chay_ung_vien_b_song_song.py:450-459."
+    },
+    "pool_58_vs_61_combo_super": {
+      "match": true,
+      "main_py_lines": [10366, 10692, 10693, 10700, 10702],
+      "dropped_numbers_verified": {
+        "2026-12-29_MT_53": {"hit_fbt": false, "unique_tails": 28},
+        "2026-12-30_MT_37": {"hit_fbt": true, "unique_tails": 31},
+        "2026-12-30_MB_74": {"hit_fbt": false, "unique_tails": 23}
+      }
+    },
+    "live_b_6_of_45_and_retrain_pause_flag": {
+      "match": true,
+      "live_cells": 6,
+      "dir_2026_12_31_exists": false,
+      "live_job_currently_paused_on_vps": false,
+      "decision": "HOLD_SWITCH_TO_B_PAUSE_ONLY_0301",
+      "has_code_level_auto_expiry_ttl": false
+    },
+    "public_index_and_tracker_drift": {
+      "match": true,
+      "latest_report_json": "V11400 (2026-12-27 21:18:10, bo sot V11401/V11402)",
+      "fu545_due_diff": "Mục 7.A ghi 2026-12-23 vs FOLLOW_UP_TRACKER/NEXT_ACTION ghi 2026-12-24",
+      "fu545_status_diff": "Mục 7.A ĐÃ_TRIỂN_KHAI (25/12) vs tracker/NEXT_ACTION READY_NOT_DEPLOYED",
+      "fu547_status_diff": "Mục 7.A ĐÃ_LẬP_PHƯƠNG_ÁN_TÁCH_4_MỤC vs tracker/NEXT_ACTION MEASURED_BUT_NOT_FIXED",
+      "duplicate_headings_in_tracker": ["FU-545 (L29,L223)", "FU-546 (L43,L246)", "FU-551 (L78,L197)", "FU-550 (L97,L178)", "FU-493 (nhieu block)"]
+    }
+  },
+  "team_reviews": {
+    "team_a_f_bt_sync": {
+      "status": "PASS_WITH_NOTES",
+      "label_definition_mismatch_confirmed": true,
+      "future_label_leakage_claimed": false,
+      "meta_csv_bt_only": "211/740 -> 0/537",
+      "lstm_npz_bt_only": "791/2928 -> 0/2137",
+      "ml_t1_hunk_conflict_disclosed": true,
+      "mt_limit_70_effect_disclosed": true,
+      "minor_note": "JSON ghi label_hit_changed_count=165 trong khi PHIEU_CAI_RIENG_DONG_BO_F_BT_ML_MN_20261231.md:67 ghi 158 (RM-11)."
+    },
+    "team_b_retrain_gate_0301": {
+      "status": "PASS",
+      "live_job_currently_paused_on_vps": false,
+      "decision": "HOLD_SWITCH_TO_B_PAUSE_ONLY_0301",
+      "no_ttl_manual_remove_night_09_01_disclosed": true,
+      "dev_restore_rehearsal_28_of_28_ok": true,
+      "vietnix_writes": 0
+    },
+    "team_c_posix_sidecar": {
+      "status": "PASS",
+      "sidecar_lf_sha256": "326e811302307e55ed9456c7f584003ce3f7de1e8344e294374c138cf48da6d5",
+      "all_dirs_0700": true,
+      "all_files_0600": true,
+      "overall_pass": true,
+      "shadow_v2_untouched": true,
+      "shadow_v2_file_counts": {"var_lib": 84, "opt": 2614},
+      "cleanup_verified": true,
+      "five_hooks_max_diff": 0.0
+    },
+    "team_d_total_100_58_61_22": {
+      "status": "PASS",
+      "unclassified_count": 0,
+      "u_10_vs_sb": "61 vs 58 (30/12 MT '37' hit_fbt=true)",
+      "inheritance_table": {"total": 22, "GIU_DANG_CHAY": 10, "DANG_THU_BAN_SAO": 7, "BO_KHONG_AP_DUNG": 5}
+    },
+    "team_e_f_patch_order_and_sdash_v13": {
+      "status": "PASS_WITH_NOTES",
+      "patch_orders_passed": "3/3",
+      "f_prompt_c_v12_two_sha_pairs_ok": true,
+      "sdash_v13_b_wave1_cells": 6,
+      "sdash_v13_sv2_archive_cells": 9,
+      "sdash_v13_pooling_forbidden": true,
+      "sdash_v13_cross_wave_pooling_blocked": true,
+      "sdash_v13_predraw_leak": false,
+      "sdash_v13_tests": "17/17 ALL_TESTS_PASS",
+      "sdash_v13_dry_run": "DRY_RUN_PASS",
+      "minor_note": "patch_s_dash_admin_shadow.diff (e6329165dd5c7665) van o ban v1.2 — can diff bo sung truoc dem cai de hien thi archived_waves live va doi cua so 29/12->12/01."
+    }
+  },
+  "notes": [
+    "Doi chieu/ghi ro su khac biet 165 (JSON diff_vs_live_csv.label_hit_changed_count) vs 158 (PHIEU_CAI_RIENG_DONG_BO_F_BT_ML_MN_20261231.md:67) de dat RM-11.",
+    "Trong Mục 7.A vs FOLLOW_UP_TRACKER.md/NEXT_ACTION.md: thong nhat han goc FU-545 (2026-12-23 vs 2026-12-24), cap nhat trang thai FU-545/FU-547 va don tieu de trung trong FOLLOW_UP_TRACKER.md.",
+    "LATEST_REPORT.json va NEXT_ACTION.md van dung o V11400 (2026-12-27 21:18:10); can sinh lai khi duoc phep cap nhat dieu huong cong khai.",
+    "S-DASH v1.3 can diff cap nhat reader/template truoc dem cai that (hien chi moi doi builder/feed/preview/dry-run).",
+    "Luu y tuesday_pos_total meta_training_MN.csv giam 740 -> 533 (delta=207) so voi 211 nhan duong chi do Ben Tre do tap top-40 ung vien thay doi 4 cap."
+  ],
+  "required_disclosures_for_v11403": [
+    "Giu dung tang NOT_DEPLOYED (RM-12) cho ca 4 phieu: F-BT bo sung, F-PROMPT-C v1.2, DX-TRUY-NGUON v1.2, S-DASH v1.3.",
+    "Cong retrain 03/01 hien live_job_currently_paused_on_vps=false, chua co TTL tu het han trong ma -> bat buoc go co dem 2027-01-09 neu kich hoat nhanh B.",
+    "Xung dot hunk meta_data_collector.py:252-282 giua F-BT bo sung va ML-T1; khong gop chung dem cai.",
+    "patch_s_dash_admin_shadow.diff van o v1.2; can cap nhat hien thi archived_waves + cua so 29/12->12/01 truoc khi trinh cai live.",
+    "Tach ro sai lech 165 vs 158 trong phieu F-BT bo sung va lech han FU-545 (2026-12-23 vs 2026-12-24)."
+  ],
+  "security_hygiene_check": {
+    "files_scanned": 14,
+    "ipv4_hits": 0,
+    "home_root_hits": 0,
+    "email_hits": 0,
+    "secret_key_hits": 0,
+    "forbidden_ready_phrase_hits": 0,
+    "clean": true
+  }
+}

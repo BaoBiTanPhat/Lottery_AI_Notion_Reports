@@ -1,0 +1,550 @@
+{
+  "schema": "doi_c_ai_prompt_posix_sidecar/1.0",
+  "version_tag": "V11403",
+  "generated_at_vn": "2026-12-31T01:07:54+07:00",
+  "deployment_status": "NOT_DEPLOYED",
+  "constraints_verified": {
+    "paid_api_cost_usd": 0.0,
+    "edits_to_web": 0,
+    "writes_to_vietnix": 0,
+    "git_commits_or_pushes": 0,
+    "b_wave1_or_live_b_touched": false,
+    "governance_ledgers_touched": false,
+    "script_filename": "doi_c_ai_prompt_posix_sidecar_20261231.py",
+    "script_lf_sha256": "4a291505f515fac8a11f8a7be434dc1b88247c734a043b573fe92239ac5678c0",
+    "sidecar_pre_fix_sha256": "9961a2b99b56507bbdb96df35a0a83d24dc8987ce2dfcaaa027a6617f7f706ba",
+    "sidecar_post_fix_sha256": "326e811302307e55ed9456c7f584003ce3f7de1e8344e294374c138cf48da6d5",
+    "sidecar_lf_sha256": "326e811302307e55ed9456c7f584003ce3f7de1e8344e294374c138cf48da6d5",
+    "sidecar_minimal_fix_applied": "Added _ensure_secure_dir(root / 'provenance_prompts') before _ensure_secure_dir(blob_dir) so intermediate dir mode is 0o700 on Linux POSIX (not 0o755)"
+  },
+  "task1_ai_1var_isolation_and_missing_ledger": {
+    "source_parity_verified": {
+      "tuyen2_json_lf_sha256": "0818894e8048f9e99dc1d35e42d5aed9f8e53066b6b29a4808232a7ebb51a19f",
+      "raw_receipts_count": 8,
+      "opus_regime1_verified": 5,
+      "opus_regime0_verified": 1,
+      "gpt_oss_confounded_verified": 2,
+      "matches_tuyen2_counts": true
+    },
+    "isolation_table_by_model": [
+      {
+        "model": "claude-opus-4-6",
+        "variable_isolated": "prompt_variant (P_FINAL_GOC <-> P_C1_2SO_CO_DIEU_KIEN)",
+        "regime": "REGIME_1 (FINAL-aligned, dynamic DB rules & numbered source markers)",
+        "n_pairs": 5,
+        "fixed_conditions": {
+          "provider": "Claude Platform on AWS (0 drift across 5/5 pairs)",
+          "returned_model_id": "anthropic/claude-opus-4.6",
+          "diff_guard_ok": "5/5",
+          "input_snapshot": "identical per pair"
+        },
+        "valid_single_variable_contrast": true,
+        "metric_DIEM_AI_TU_DU_DOAN": {
+          "P_FINAL_GOC_bt_k1": "2/5 (40.0% vs exp 29.8%)",
+          "P_C1_bt_k1": "1/5 (20.0% vs exp 29.8%)",
+          "P_FINAL_GOC_st_ge1_actual_k": "2/5 (k_bar=1.0)",
+          "P_C1_st_ge1_actual_k": "2/5 (k_bar=2.0, exp_hg=50.41%, secondary_rescue=1/5 @ 2026-12-30:MN)",
+          "rm04_verdict": "CHUA_DUOC_PHEP_KET_LUAN (n=5 qua nho)"
+        },
+        "metric_DIEM_TOTAL_REPLAY_THAY_1_VE_AI": {
+          "note": "Thay 1 ve Opus vao bo tong hop 10 model trong so dong bang — KHONG PHAI diem tu du doan cua AI",
+          "bt_k1": "3/5 (GOC va C1 bang nhau)",
+          "st_ge1_k2": "4/5 (GOC va C1 bang nhau)",
+          "lo2_changed_at_top2w_075": "0/5",
+          "lo2_changed_at_top2w_087": "1/5 (2026-12-30_MT: ['76','38'] -> ['76','82'])"
+        },
+        "separate_regime0_excluded": {
+          "n_pairs": 1,
+          "cell": "2026-12-29:MN",
+          "reason": "Static SP7, thieu nhan uu tien nguon — tach rieng khoi REGIME_1"
+        }
+      },
+      {
+        "model": "gemini-2.5-flash",
+        "variable_isolated": "KHONG_CO_CAP_PILOT_V2_1B (chi quan sat live & lich su)",
+        "regime": "LIVE_FINAL_ONLY (khong chay doi chung P_C1)",
+        "n_pairs": 0,
+        "fixed_conditions": {
+          "google_model_version": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
+          "prompt_sha256_shared_with_2_other_ai": "6/6 o live (29-30/12)"
+        },
+        "valid_single_variable_contrast": false,
+        "metric_DIEM_AI_TU_DU_DOAN": {
+          "live_6_cells_29_30_bt_k1": "4/6 (66.67% vs exp 29.17%)",
+          "live_6_cells_29_30_actual_k": "4/6 (k_bar=1.8333, exp_hg=45.98%)",
+          "hist_531_bt_k1": "173/531 (32.58% vs exp 33.53%)",
+          "hist_531_actual_k": "274/531 (51.6% vs exp 54.59%)",
+          "rm04_verdict": "KHONG_CO_DOI_CHUNG_1_BIEN; live n=6 CHUA_DUOC_PHEP_KET_LUAN"
+        },
+        "metric_DIEM_TOTAL_REPLAY_THAY_1_VE_AI": null
+      },
+      {
+        "model": "gpt-oss-120b",
+        "variable_isolated": "BI_NHIEM_2_BIEN (provider drift + prompt_variant) — 0 cap REGIME_1 hop le",
+        "regime": "PAUSED (0/41 REGIME_1 hoan tat; 2 cap cu bi nhiem troi provider)",
+        "n_pairs": 0,
+        "fixed_conditions": {
+          "openrouter_provider_pinned": false,
+          "returned_model_id": "openai/gpt-oss-120b"
+        },
+        "valid_single_variable_contrast": false,
+        "confounded_provider_drift_cases": [
+          {
+            "cell": "2026-12-29:MN",
+            "regime": "REGIME_0",
+            "pair_status": "COMPLETE",
+            "provider_goc": "PrimeIntellect",
+            "provider_c1": "Crusoe",
+            "issue": "CONFOUNDED_PROVIDER_AND_PROMPT (PrimeIntellect <-> Crusoe) + REGIME_0",
+            "outcome_goc": "70,89 (BT=0, ST>=1=1, secondary_rescue=1)",
+            "outcome_c1": "70,97 (BT=0, ST>=1=1, secondary_rescue=1)"
+          },
+          {
+            "cell": "2026-12-29:MT",
+            "regime": "REGIME_1",
+            "pair_status": "INCOMPLETE_PAIR_LATE_OR_ERROR",
+            "provider_goc": "Crusoe",
+            "provider_c1": "Google",
+            "issue": "CONFOUNDED_PROVIDER_AND_PROMPT (Crusoe <-> Google) + TRUNCATED_LENGTH (reasoning_tokens=8189/8192, INVALID_JSON)",
+            "outcome_goc": "ERROR (finish_reason=length, INVALID_JSON)",
+            "outcome_c1": "OK: 18 (BT=1, ST>=1=1)"
+          }
+        ],
+        "metric_DIEM_AI_TU_DU_DOAN": {
+          "live_6_cells_29_30_bt_k1": "3/6 (50.0% vs exp 29.17%)",
+          "hist_531_bt_k1": "177/531 (33.33% vs exp 33.53%)",
+          "rm04_verdict": "KHONG_DUNG_DE_SO_PROMPT_DO_TROI_PROVIDER (0/41 REGIME_1 hop le)"
+        },
+        "metric_DIEM_TOTAL_REPLAY_THAY_1_VE_AI": null
+      }
+    ],
+    "raw_receipts_audit_8": [
+      {
+        "receipt_file": "v21b__2026-12-29__MB__claude-opus-4-6__receipt.json",
+        "date": "2026-12-29",
+        "region": "MB",
+        "model": "claude-opus-4-6",
+        "regime": "REGIME_1",
+        "pair_status": "COMPLETE",
+        "diff_guard_ok": true,
+        "provider_goc": "Claude Platform on AWS",
+        "provider_c1": "Claude Platform on AWS",
+        "provider_drift_within_pair": false,
+        "returned_model_id_goc": "anthropic/claude-opus-4.6",
+        "returned_model_id_c1": "anthropic/claude-opus-4.6",
+        "finish_reason_goc": "stop",
+        "finish_reason_c1": "stop",
+        "reasoning_tokens_goc": 0,
+        "reasoning_tokens_c1": 0,
+        "parsed_main_goc": "58",
+        "parsed_sec_goc": null,
+        "parsed_main_c1": "58",
+        "parsed_sec_c1": "94"
+      },
+      {
+        "receipt_file": "v21b__2026-12-29__MN__claude-opus-4-6__receipt.json",
+        "date": "2026-12-29",
+        "region": "MN",
+        "model": "claude-opus-4-6",
+        "regime": "REGIME_0",
+        "pair_status": "COMPLETE",
+        "diff_guard_ok": true,
+        "provider_goc": "Claude Platform on AWS",
+        "provider_c1": "Claude Platform on AWS",
+        "provider_drift_within_pair": false,
+        "returned_model_id_goc": "anthropic/claude-opus-4.6",
+        "returned_model_id_c1": "anthropic/claude-opus-4.6",
+        "finish_reason_goc": "stop",
+        "finish_reason_c1": "stop",
+        "reasoning_tokens_goc": 0,
+        "reasoning_tokens_c1": 0,
+        "parsed_main_goc": "80",
+        "parsed_sec_goc": null,
+        "parsed_main_c1": "80",
+        "parsed_sec_c1": "29"
+      },
+      {
+        "receipt_file": "v21b__2026-12-29__MN__gpt-oss-120b__receipt.json",
+        "date": "2026-12-29",
+        "region": "MN",
+        "model": "gpt-oss-120b",
+        "regime": "REGIME_0",
+        "pair_status": "COMPLETE",
+        "diff_guard_ok": true,
+        "provider_goc": "PrimeIntellect",
+        "provider_c1": "Crusoe",
+        "provider_drift_within_pair": true,
+        "returned_model_id_goc": "openai/gpt-oss-120b",
+        "returned_model_id_c1": "openai/gpt-oss-120b",
+        "finish_reason_goc": "stop",
+        "finish_reason_c1": "stop",
+        "reasoning_tokens_goc": 4236,
+        "reasoning_tokens_c1": 5085,
+        "parsed_main_goc": "70",
+        "parsed_sec_goc": "89",
+        "parsed_main_c1": "70",
+        "parsed_sec_c1": "97"
+      },
+      {
+        "receipt_file": "v21b__2026-12-29__MT__claude-opus-4-6__receipt.json",
+        "date": "2026-12-29",
+        "region": "MT",
+        "model": "claude-opus-4-6",
+        "regime": "REGIME_1",
+        "pair_status": "COMPLETE",
+        "diff_guard_ok": true,
+        "provider_goc": "Claude Platform on AWS",
+        "provider_c1": "Claude Platform on AWS",
+        "provider_drift_within_pair": false,
+        "returned_model_id_goc": "anthropic/claude-opus-4.6",
+        "returned_model_id_c1": "anthropic/claude-opus-4.6",
+        "finish_reason_goc": "stop",
+        "finish_reason_c1": "stop",
+        "reasoning_tokens_goc": 0,
+        "reasoning_tokens_c1": 0,
+        "parsed_main_goc": "18",
+        "parsed_sec_goc": null,
+        "parsed_main_c1": "58",
+        "parsed_sec_c1": "92"
+      },
+      {
+        "receipt_file": "v21b__2026-12-29__MT__gpt-oss-120b__receipt.json",
+        "date": "2026-12-29",
+        "region": "MT",
+        "model": "gpt-oss-120b",
+        "regime": "REGIME_1",
+        "pair_status": "INCOMPLETE_PAIR_LATE_OR_ERROR",
+        "diff_guard_ok": true,
+        "provider_goc": "Crusoe",
+        "provider_c1": "Google",
+        "provider_drift_within_pair": true,
+        "returned_model_id_goc": "openai/gpt-oss-120b",
+        "returned_model_id_c1": "openai/gpt-oss-120b",
+        "finish_reason_goc": "length",
+        "finish_reason_c1": "stop",
+        "reasoning_tokens_goc": 8189,
+        "reasoning_tokens_c1": 2950,
+        "parsed_main_goc": null,
+        "parsed_sec_goc": null,
+        "parsed_main_c1": "18",
+        "parsed_sec_c1": null
+      },
+      {
+        "receipt_file": "v21b__2026-12-30__MB__claude-opus-4-6__receipt.json",
+        "date": "2026-12-30",
+        "region": "MB",
+        "model": "claude-opus-4-6",
+        "regime": "REGIME_1",
+        "pair_status": "COMPLETE",
+        "diff_guard_ok": true,
+        "provider_goc": "Claude Platform on AWS",
+        "provider_c1": "Claude Platform on AWS",
+        "provider_drift_within_pair": false,
+        "returned_model_id_goc": "anthropic/claude-opus-4.6",
+        "returned_model_id_c1": "anthropic/claude-opus-4.6",
+        "finish_reason_goc": "stop",
+        "finish_reason_c1": "stop",
+        "reasoning_tokens_goc": 0,
+        "reasoning_tokens_c1": 0,
+        "parsed_main_goc": "57",
+        "parsed_sec_goc": null,
+        "parsed_main_c1": "57",
+        "parsed_sec_c1": "31"
+      },
+      {
+        "receipt_file": "v21b__2026-12-30__MN__claude-opus-4-6__receipt.json",
+        "date": "2026-12-30",
+        "region": "MN",
+        "model": "claude-opus-4-6",
+        "regime": "REGIME_1",
+        "pair_status": "COMPLETE",
+        "diff_guard_ok": true,
+        "provider_goc": "Claude Platform on AWS",
+        "provider_c1": "Claude Platform on AWS",
+        "provider_drift_within_pair": false,
+        "returned_model_id_goc": "anthropic/claude-opus-4.6",
+        "returned_model_id_c1": "anthropic/claude-opus-4.6",
+        "finish_reason_goc": "stop",
+        "finish_reason_c1": "stop",
+        "reasoning_tokens_goc": 0,
+        "reasoning_tokens_c1": 0,
+        "parsed_main_goc": "76",
+        "parsed_sec_goc": null,
+        "parsed_main_c1": "76",
+        "parsed_sec_c1": "54"
+      },
+      {
+        "receipt_file": "v21b__2026-12-30__MT__claude-opus-4-6__receipt.json",
+        "date": "2026-12-30",
+        "region": "MT",
+        "model": "claude-opus-4-6",
+        "regime": "REGIME_1",
+        "pair_status": "COMPLETE",
+        "diff_guard_ok": true,
+        "provider_goc": "Claude Platform on AWS",
+        "provider_c1": "Claude Platform on AWS",
+        "provider_drift_within_pair": false,
+        "returned_model_id_goc": "anthropic/claude-opus-4.6",
+        "returned_model_id_c1": "anthropic/claude-opus-4.6",
+        "finish_reason_goc": "stop",
+        "finish_reason_c1": "stop",
+        "reasoning_tokens_goc": 0,
+        "reasoning_tokens_c1": 0,
+        "parsed_main_goc": "76",
+        "parsed_sec_goc": null,
+        "parsed_main_c1": "57",
+        "parsed_sec_c1": "82"
+      }
+    ],
+    "vif_and_correlation_rm18_rm21": {
+      "rm21_rule": "Tu do truc tiep tren thuoc do 3 AI loi — KHONG muon hang so cu 2.92 (16 model/ngay).",
+      "shared_prompt_proof": {
+        "live_6_cells_all_3_ai_identical_runtime_prompt_sha256": true,
+        "note": "3 AI dung chung 1 prompt/o => KHONG phai 3 mau doc lap."
+      },
+      "historical_2026_06_17_to_2026_12_28_n531_cells_181_days": {
+        "top1_k1_cluster_by_cell_vif": 1.2976,
+        "top1_k1_cluster_by_cell_kish_vif": 1.3072,
+        "top1_k1_cluster_by_day_vif": 1.4066,
+        "top1_k1_cluster_by_day_kish_vif": 1.3961,
+        "actual_k_cluster_by_cell_vif": 1.317,
+        "actual_k_cluster_by_day_vif": 1.3245,
+        "sensitivity_excl_mn_sat_n506_top1_k1_by_cell_vif": 1.318,
+        "sensitivity_excl_mn_sat_n506_top1_k1_by_day_vif": 1.3794,
+        "pairwise_top1_exact_match_rate": {
+          "claude-opus-4-6__vs__gemini-2.5-flash": 0.1412,
+          "claude-opus-4-6__vs__gpt-oss-120b": 0.0791,
+          "gemini-2.5-flash__vs__gpt-oss-120b": 0.2222
+        },
+        "pairwise_mean_jaccard": {
+          "claude-opus-4-6__vs__gemini-2.5-flash": 0.1321,
+          "claude-opus-4-6__vs__gpt-oss-120b": 0.0819,
+          "gemini-2.5-flash__vs__gpt-oss-120b": 0.1729
+        },
+        "all_3_same_top1_rate": 0.0339
+      },
+      "measured_range_headline": "1.2976 (cluster theo o, top1 k=1) — 1.4066 (cluster theo ngay, top1 k=1)"
+    },
+    "missing_fields_ledger_historical": [
+      {
+        "field": "openrouter_provider",
+        "status": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
+        "affected_surface": "FINAL live (OpenRouter: claude/gpt-oss qua _call_openrouter)",
+        "current_code_gap": "gpt_analyzer.py:4087-4138 dung _Resp nhung bo qua data.get('provider')",
+        "impact": "Khong phat hien duoc troi provider tren FINAL nhu ca PrimeIntellect/Crusoe/Google o Pilot v2.1b",
+        "covered_by_sidecar_hook": "api_response_meta"
+      },
+      {
+        "field": "returned_model_id",
+        "status": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
+        "affected_surface": "FINAL live (OpenRouter)",
+        "current_code_gap": "_Resp bo qua data.get('model') tra ve tu OpenRouter",
+        "impact": "Khong doi soat duoc requested_model_id vs returned_model_id thuc su duoc serve",
+        "covered_by_sidecar_hook": "api_response_meta"
+      },
+      {
+        "field": "google_model_version",
+        "status": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
+        "affected_surface": "FINAL live (gemini-2.5-flash qua _call_gemini)",
+        "current_code_gap": "gpt_analyzer.py:3615-3632 khong trich response.model_version",
+        "impact": "Khong phat hien duoc nang cap ngam model cua Google giua cac ngay",
+        "covered_by_sidecar_hook": "api_response_meta"
+      },
+      {
+        "field": "full_prompt_payload_gzip",
+        "status": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
+        "affected_surface": "FINAL live (tat ca 3 AI)",
+        "current_code_gap": "prediction_trace chi luu runtime_prompt_sha256 + so ky tu (cat custom_prompt 500 ky tu)",
+        "impact": "Khong dung lai nguyen van payload HTTP de kiem RM-14 hoac soi loi ngu canh sau khi chay xong",
+        "covered_by_sidecar_hook": "prompt_build"
+      },
+      {
+        "field": "finish_reason_normalized_and_token_split",
+        "status": "LƯU_MOT_PHAN_THIEU_CHI_TIET",
+        "affected_surface": "FINAL live (tat ca 3 AI)",
+        "current_code_gap": "prediction_trace CO luu finish_reason tho (end_turn/FinishReason.STOP/stop) va tong token_count + reasoning_tokens (khi co), NHUNG KHONG luu prompt_tokens/completion_tokens/max_tokens_sent/raw_response_verbatim/http_status/retry_count",
+        "impact": "Khong phan biet duoc het ngan sach reasoning vs loi JSON khi khong co bien nhan chi tiet",
+        "covered_by_sidecar_hook": "api_response_meta (mo rong nhe meta khong doi logic)"
+      },
+      {
+        "field": "train_data_max_date_and_row_hash_sha256",
+        "status": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
+        "affected_surface": "Auto-retrain (4 ML x 3 mien)",
+        "current_code_gap": "scheduler.py:8242-8318 & _v10952_training_journal.py khong luu max(date), row_count, SHA-256 tap huan luyen va artifact_sha256",
+        "impact": "Khong chung minh duoc artifact ML dang serve da hoc den ngay nao",
+        "covered_by_sidecar_hook": "retrain_manifest"
+      },
+      {
+        "field": "combo_super_selected_3_models",
+        "status": "CHUA_TRUY_DUOC_DO_KHONG_LUU",
+        "affected_surface": "combo_super.py:1351-1450",
+        "current_code_gap": "Chon Unified Top-3 chi in stdout, khong co ban ghi side-car co cau truc ben vung",
+        "impact": "Khong truy vet tuc thi bo 3 model da chon + danh sach loai do thieu tra loi theo run_id",
+        "covered_by_sidecar_hook": "bundle_voter_provenance"
+      }
+    ]
+  },
+  "task2_linux_posix_0700_0600_lab": {
+    "host_label": "srv2277540.hstgr.cloud (isolated Linux VM outside vietnix)",
+    "uname": "Linux srv2277540 6.8.0-155-generic #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026 x86_64",
+    "temp_dir_used": "/tmp/lab_dx_truy_nguon_20261231",
+    "cleanup_verified": true,
+    "shadow_v2_var_lib_pre": {
+      "exists": true,
+      "file_count": 84,
+      "listing_sha256": "349d608f8d191e31f31238e6807cafb6240cf6b2b86857216454031f5d057f46"
+    },
+    "shadow_v2_var_lib_post": {
+      "exists": true,
+      "file_count": 84,
+      "listing_sha256": "349d608f8d191e31f31238e6807cafb6240cf6b2b86857216454031f5d057f46"
+    },
+    "shadow_v2_opt_pre": {
+      "exists": true,
+      "file_count": 2614,
+      "listing_sha256": "7477fcacd7187cb10a995ad6bb57873815916c117c9a271a4d2f24f395432f2c"
+    },
+    "shadow_v2_opt_post": {
+      "exists": true,
+      "file_count": 2614,
+      "listing_sha256": "7477fcacd7187cb10a995ad6bb57873815916c117c9a271a4d2f24f395432f2c"
+    },
+    "shadow_v2_untouched": true,
+    "remote_tests": {
+      "remote_sidecar_sha256": "326e811302307e55ed9456c7f584003ce3f7de1e8344e294374c138cf48da6d5",
+      "remote_sha_matches_local": true,
+      "platform_system": "Linux",
+      "kernel_release": "6.8.0-155-generic",
+      "python_version": "3.12.3",
+      "geteuid": 0,
+      "is_root_session": true,
+      "posix_modes_and_dedup": {
+        "pass": true,
+        "default_off_skipped_ok": true,
+        "all_dirs_0700": true,
+        "all_files_0600": true,
+        "modes": {
+          "base_dir_mode": "0o700",
+          "prompts_root_mode": "0o700",
+          "blob_month_dir_mode": "0o700",
+          "calls_jsonl_mode": "0o600",
+          "retrain_jsonl_mode": "0o600",
+          "blob_gz_mode": "0o600"
+        },
+        "unique_gz_blobs": 1,
+        "dedup_second_call_ok": true,
+        "orig_eq_redacted_when_clean": true,
+        "roundtrip_payload_match": true
+      },
+      "redaction_8_of_8": {
+        "pass": true,
+        "groups_caught_count": 8,
+        "groups_expected_count": 8,
+        "redaction_counts": {
+          "api_key_sk": 1,
+          "bearer_token": 1,
+          "api_key_aiza": 1,
+          "github_pat": 1,
+          "ipv4": 1,
+          "sys_root_path": 1,
+          "email": 1,
+          "sensitive_dict_key": 2
+        },
+        "raw_literal_leaks_on_disk": 0,
+        "regex_hits_on_disk": {},
+        "benign_numeric_tokens_preserved": true,
+        "orig_differs_from_redacted": true,
+        "red_jsonl_mode": "0o600",
+        "red_blob_mode": "0o600"
+      },
+      "retention_and_cap": {
+        "pass": true,
+        "age_90d_365d_ok": true,
+        "deleted_raw_count": 1,
+        "deleted_meta_count": 1,
+        "cap_prune_ok": true,
+        "cap_deleted_oldest_count": 2,
+        "cap_bytes_remaining": 1030,
+        "disk_guard_skip_blob_keep_meta_ok": true,
+        "disk_guard_reason": "disk_guard_total_cap"
+      },
+      "fail_open_linux": {
+        "pass": true,
+        "root_bypassed_chmod_0500_as_expected": true,
+        "root_probe_mechanism": "SSH session has geteuid()==0; Linux kernel lets root bypass DAC chmod 0500",
+        "non_root_nobody_kernel_eacces": {
+          "pass": true,
+          "child_rc": 0,
+          "child_euid": 65534,
+          "ok": false,
+          "fail_open": true,
+          "error_type": "PermissionError"
+        },
+        "monkeypatch_and_oserror": {
+          "pass": true,
+          "os_open_permission_error": "PermissionError",
+          "os_open_error_msg_redacted": true,
+          "os_chmod_permission_error": "PermissionError",
+          "file_as_dir_error": "FileExistsError"
+        }
+      },
+      "all_linux_posix_tests_pass": true
+    },
+    "run_error": null,
+    "overall_pass": true
+  },
+  "task3_five_hook_copy_integration": {
+    "pass": true,
+    "sidecar_lf_sha256": "326e811302307e55ed9456c7f584003ce3f7de1e8344e294374c138cf48da6d5",
+    "web_files_modified": 0,
+    "five_hooks_tested": [
+      "prompt_build (gpt_analyzer.py:6356-6395)",
+      "api_response_meta (gpt_analyzer.py:4087-4138, 3615-3632)",
+      "bundle_voter_provenance (combo_super.py:1351-1450)",
+      "retrain_manifest (scheduler.py:8242-8318, _v10952_training_journal.py)",
+      "daily_prune (scheduler.py daily maintenance)"
+    ],
+    "parity_ON_vs_OFF": {
+      "max_diff": 0.0,
+      "numbers_and_scores_identical_100pct": true
+    },
+    "parity_FAIL_OPEN_vs_OFF": {
+      "max_diff": 0.0,
+      "numbers_and_scores_identical_100pct": true
+    },
+    "mode_OFF_evidence": {
+      "files_created": 0,
+      "api_hook_all_skipped": true,
+      "combo_hook_all_skipped": true,
+      "retrain_hook_all_skipped": true
+    },
+    "mode_ON_evidence": {
+      "calls_jsonl_rows": 12,
+      "retrain_jsonl_rows": 3,
+      "unique_gz_blobs_after_dedup": 3,
+      "dedup_ratio_9_calls_to_3_blobs_ok": true,
+      "sidecar_disk_output_sec_clean": true,
+      "daily_prune_ok": true
+    },
+    "mode_FAIL_OPEN_evidence": {
+      "exceptions_escaped_to_caller": 0,
+      "all_sidecar_hooks_caught_and_failed_open": true,
+      "daily_prune_error_type": "PermissionError"
+    },
+    "temp_dir_cleaned": true
+  },
+  "overall_pass": true,
+  "wall_seconds": 3.68,
+  "security_scan": {
+    "ipv4": 0,
+    "sys_root": 0,
+    "email": 0,
+    "api_sk": 0,
+    "bearer": 0,
+    "aiza": 0,
+    "ghp": 0,
+    "ssh_key": 0,
+    "forbidden_phrase_vn": 0,
+    "sec_clean": true
+  }
+}

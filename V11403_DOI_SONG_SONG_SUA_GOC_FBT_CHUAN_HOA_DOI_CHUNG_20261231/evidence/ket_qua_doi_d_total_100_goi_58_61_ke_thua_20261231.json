@@ -1,0 +1,4347 @@
+{
+  "schema": "doi_d_total_100_goi_58_61_ke_thua/1.0",
+  "version_ref": "V11403",
+  "generated_at_vn": "2026-12-31T01:07:37+07:00",
+  "constraints_honored": {
+    "paid_api_cost_usd": 0.0,
+    "web_edits": 0,
+    "vps_writes_deploys_restarts": 0,
+    "git_commit_or_push": 0,
+    "governance_ledgers_modified": 0,
+    "locked_b_wave1_modified": 0,
+    "live_b_29_30_modified": 0
+  },
+  "input_anchors_lf_sha256": {
+    "ket_qua_kiem_ban_sao_runner_log_01_va_fpc_20261231.json": "1c54491e6a598551f5d60273a601ed9433522fe7a06b19f184bb8481043f7b96",
+    "du_lieu_goc_6_o_29_30_12_20261230.json": "5fd002d449df923e8e29ec1ab9dac855dd571cf37c37ba753ad9566040c94d2f",
+    "ket_qua_tuyen3_ngon_total_phieu_ca_lech_ke_thua_20261231.json": "954f6292404a6e7d886c890b508cb6b8fd8e12a2b7cde2aeeef0ffc27bec59d7",
+    "web_backend_main_py": "cb99c943c6a0ade52d2c621e6542a89f3ccdadc63484635564f578dc4cdfb425"
+  },
+  "phan_1_giai_phau_100_goi_b0_ne_a_live": {
+    "scope_historical_snapshot": {
+      "date_span": [
+        "2026-04-06",
+        "2026-12-29"
+      ],
+      "total_bundles": 804,
+      "dup_f_prompt_c_bundles": 16,
+      "clean_bundles": 788,
+      "b0_eq_a_live_clean": 688,
+      "b0_ne_a_live_clean": 100,
+      "unclassified_count": 0
+    },
+    "aux_logs_override_windows_verified": {
+      "v10767_mb_prevday_shadow": {
+        "applied_rows": 32,
+        "applied_min_date": "2026-06-25",
+        "applied_max_date": "2026-07-31",
+        "calendar_days_in_span": 37
+      },
+      "v10789_mb_lane_promote_log": {
+        "applied_rows": 23,
+        "applied_min_date": "2026-07-09",
+        "applied_max_date": "2026-07-31",
+        "calendar_days_in_span": 23,
+        "applied_every_single_day": true
+      },
+      "v10790_mt_lane_promote_log": {
+        "applied_rows": 22,
+        "applied_min_date": "2026-07-10",
+        "applied_max_date": "2026-07-31",
+        "calendar_days_in_span": 22,
+        "applied_every_single_day": true
+      },
+      "v10883_connector_apply_log_total_rows": 0,
+      "v10917_disable_date": "2026-08-01",
+      "v10917_effect": "Tắt MT (V10640 + V10790) & MB (V10640 + V10767 + V10789); chỉ giữ MN V10640 specialist."
+    },
+    "secondary_forensic_notes": {
+      "pp1_note": "Cờ stage1_ne_stage2_pp1 chỉ báo sự khác nhau giữa tổng components và score đã nhân PP-1 trong B0_A_TRACE; KHÔNG phải căn nguyên gây B0_A_TRACE != A_LIVE (vì B0_A_TRACE đã dùng score sau PP-1).",
+      "components_top8_truncation_entries_in_804": [
+        {
+          "date": "2026-04-09",
+          "region": "MN",
+          "number": "32",
+          "voter_count": 9,
+          "len_components": 8
+        },
+        {
+          "date": "2026-04-14",
+          "region": "MT",
+          "number": "31",
+          "voter_count": 9,
+          "len_components": 8
+        },
+        {
+          "date": "2026-04-23",
+          "region": "MN",
+          "number": "60",
+          "voter_count": 9,
+          "len_components": 8
+        },
+        {
+          "date": "2026-04-23",
+          "region": "MT",
+          "number": "72",
+          "voter_count": 12,
+          "len_components": 8
+        },
+        {
+          "date": "2026-04-27",
+          "region": "MN",
+          "number": "04",
+          "voter_count": 9,
+          "len_components": 8
+        },
+        {
+          "date": "2026-04-29",
+          "region": "MT",
+          "number": "62",
+          "voter_count": 9,
+          "len_components": 8
+        },
+        {
+          "date": "2026-06-01",
+          "region": "MN",
+          "number": "73",
+          "voter_count": 9,
+          "len_components": 8
+        },
+        {
+          "date": "2026-06-11",
+          "region": "MB",
+          "number": "75",
+          "voter_count": 9,
+          "len_components": 8
+        },
+        {
+          "date": "2026-06-24",
+          "region": "MT",
+          "number": "47",
+          "voter_count": 9,
+          "len_components": 8
+        },
+        {
+          "date": "2026-08-04",
+          "region": "MN",
+          "number": "22",
+          "voter_count": 9,
+          "len_components": 8
+        },
+        {
+          "date": "2026-09-19",
+          "region": "MN",
+          "number": "54",
+          "voter_count": 9,
+          "len_components": 8
+        }
+      ],
+      "components_top8_truncation_count": 11,
+      "top2_tie_in_sb_count_among_100": 0,
+      "a_outside_score_breakdown_count_among_100": 4,
+      "a_outside_score_breakdown_cases": [
+        {
+          "date": "2026-07-02",
+          "region": "MB",
+          "A_LIVE": [
+            "56",
+            "88"
+          ],
+          "B0_A_TRACE": [
+            "38",
+            "96"
+          ],
+          "cause_group": "MB_V10767_PREVDAY_OR_V10770_COND_WINDOW"
+        },
+        {
+          "date": "2026-07-16",
+          "region": "MB",
+          "A_LIVE": [
+            "69",
+            "32"
+          ],
+          "B0_A_TRACE": [
+            "69",
+            "57"
+          ],
+          "cause_group": "MB_V10789_K11A_LANE_PROMOTE"
+        },
+        {
+          "date": "2026-07-23",
+          "region": "MB",
+          "A_LIVE": [
+            "28",
+            "32"
+          ],
+          "B0_A_TRACE": [
+            "39",
+            "28"
+          ],
+          "cause_group": "MB_V10789_K11A_LANE_PROMOTE"
+        },
+        {
+          "date": "2026-07-25",
+          "region": "MB",
+          "A_LIVE": [
+            "05",
+            "52"
+          ],
+          "B0_A_TRACE": [
+            "05",
+            "28"
+          ],
+          "cause_group": "MB_V10789_K11A_LANE_PROMOTE"
+        }
+      ],
+      "note_roster_and_weights_era": "0/100 ca lệch do đổi roster/trọng số theo thời kỳ (vì B0_A_TRACE đọc trực tiếp components và score đã lưu trong source_predictions_json của từng gói); 100/100 ca lệch đều là lớp ghi đè hậu xếp hạng (V10640 / V10767 / V10789 / V10790).",
+      "note_dup_16_excluded_separately": "16/804 gói F-PROMPT-C cộng đúp được tách riêng trước tập 788 gói sạch: ['2026-04-28_MN', '2026-05-21_MT', '2026-05-22_MT', '2026-06-16_MT', '2026-07-07_MB', '2026-07-08_MB', '2026-07-09_MT', '2026-07-12_MT', '2026-07-17_MB', '2026-07-22_MB', '2026-07-26_MN', '2026-07-28_MN', '2026-07-30_MN', '2026-09-06_MB', '2026-09-06_MT', '2026-09-30_MB']",
+      "limitation_aux_logs_summary_only": "aux_logs trong snapshot gz chỉ lưu tổng số dòng và dải ngày (không lưu bản ghi từng ngày); riêng V10789 (23/23 ngày 09-31/07) và V10790 (22/22 ngày 10-31/07) phủ kín 100% ngày lịch. Với MB 25/06..08/07 (V10767), 2 ngày bt_only=True (25/06 & 01/07) không tách tuyệt đối giữa V10640 và V10767 trùng B0[0] chỉ từ metadata summary."
+    },
+    "group_summaries": {
+      "MB_V10640_D_W06_PRE_V10767": {
+        "count": 7,
+        "regions": [
+          "MB"
+        ],
+        "date_min": "2026-06-03",
+        "date_max": "2026-06-20",
+        "bt_only_override_count": 7,
+        "pp1_cooccur_count": 4,
+        "stage1_ne_stage2_pp1_count": 3,
+        "a_outside_sb_count": 0,
+        "has_components_top8_trunc_count": 0
+      },
+      "MB_V10767_PREVDAY_OR_V10770_COND_WINDOW": {
+        "count": 7,
+        "regions": [
+          "MB"
+        ],
+        "date_min": "2026-06-25",
+        "date_max": "2026-07-06",
+        "bt_only_override_count": 2,
+        "pp1_cooccur_count": 3,
+        "stage1_ne_stage2_pp1_count": 2,
+        "a_outside_sb_count": 1,
+        "has_components_top8_trunc_count": 0
+      },
+      "MB_V10789_K11A_LANE_PROMOTE": {
+        "count": 17,
+        "regions": [
+          "MB"
+        ],
+        "date_min": "2026-07-10",
+        "date_max": "2026-07-31",
+        "bt_only_override_count": 8,
+        "pp1_cooccur_count": 9,
+        "stage1_ne_stage2_pp1_count": 2,
+        "a_outside_sb_count": 3,
+        "has_components_top8_trunc_count": 0
+      },
+      "MN_V10640_PRE_V10753_BT_OVERRIDE": {
+        "count": 9,
+        "regions": [
+          "MN"
+        ],
+        "date_min": "2026-06-02",
+        "date_max": "2026-06-21",
+        "bt_only_override_count": 9,
+        "pp1_cooccur_count": 5,
+        "stage1_ne_stage2_pp1_count": 1,
+        "a_outside_sb_count": 0,
+        "has_components_top8_trunc_count": 0
+      },
+      "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE": {
+        "count": 31,
+        "regions": [
+          "MN"
+        ],
+        "date_min": "2026-06-27",
+        "date_max": "2026-11-14",
+        "bt_only_override_count": 31,
+        "pp1_cooccur_count": 12,
+        "stage1_ne_stage2_pp1_count": 8,
+        "a_outside_sb_count": 0,
+        "has_components_top8_trunc_count": 0
+      },
+      "MT_V10640_NT_CONSENSUS_PRE_V10790": {
+        "count": 12,
+        "regions": [
+          "MT"
+        ],
+        "date_min": "2026-06-01",
+        "date_max": "2026-07-04",
+        "bt_only_override_count": 12,
+        "pp1_cooccur_count": 2,
+        "stage1_ne_stage2_pp1_count": 1,
+        "a_outside_sb_count": 0,
+        "has_components_top8_trunc_count": 1
+      },
+      "MT_V10790_K15_LANE_PROMOTE": {
+        "count": 17,
+        "regions": [
+          "MT"
+        ],
+        "date_min": "2026-07-10",
+        "date_max": "2026-07-31",
+        "bt_only_override_count": 2,
+        "pp1_cooccur_count": 7,
+        "stage1_ne_stage2_pp1_count": 0,
+        "a_outside_sb_count": 0,
+        "has_components_top8_trunc_count": 0
+      }
+    },
+    "homogeneous_post_lock_slices": {
+      "all_3_regions_all_days": {
+        "start": "2026-11-15",
+        "end": "2026-12-29",
+        "regions": [
+          "MB",
+          "MN",
+          "MT"
+        ],
+        "excl_mn_sat": false,
+        "total_bundles": 135,
+        "dup_fpc_excluded": 0,
+        "clean_bundles": 135,
+        "b0_eq_a_live_clean": 135,
+        "b0_ne_a_live_clean": 0,
+        "b0_eq_a_live_pct_of_clean": 100.0,
+        "b0_eq_a_live_pct_of_total": 100.0
+      },
+      "all_3_regions_excl_mn_sat": {
+        "start": "2026-11-15",
+        "end": "2026-12-29",
+        "regions": [
+          "MB",
+          "MN",
+          "MT"
+        ],
+        "excl_mn_sat": true,
+        "total_bundles": 129,
+        "dup_fpc_excluded": 0,
+        "clean_bundles": 129,
+        "b0_eq_a_live_clean": 129,
+        "b0_ne_a_live_clean": 0,
+        "b0_eq_a_live_pct_of_clean": 100.0,
+        "b0_eq_a_live_pct_of_total": 100.0
+      },
+      "mt_mb_post_v10917": {
+        "start": "2026-08-01",
+        "end": "2026-12-29",
+        "regions": [
+          "MB",
+          "MT"
+        ],
+        "excl_mn_sat": false,
+        "total_bundles": 302,
+        "dup_fpc_excluded": 3,
+        "clean_bundles": 299,
+        "b0_eq_a_live_clean": 299,
+        "b0_ne_a_live_clean": 0,
+        "b0_eq_a_live_pct_of_clean": 100.0,
+        "b0_eq_a_live_pct_of_total": 99.0066
+      },
+      "w1_w2_428_excl_mn_sat_selection_window": {
+        "start": "2026-08-01",
+        "end": "2026-12-28",
+        "regions": [
+          "MB",
+          "MN",
+          "MT"
+        ],
+        "excl_mn_sat": true,
+        "total_bundles": 428,
+        "dup_fpc_excluded": 3,
+        "clean_bundles": 425,
+        "b0_eq_a_live_clean": 411,
+        "b0_ne_a_live_clean": 14,
+        "b0_eq_a_live_pct_of_clean": 96.7059,
+        "b0_eq_a_live_pct_of_total": 96.028
+      },
+      "selection_window_warning": "PRJ-SELECTION-WINDOW-001: lát 2026-11-15..2026-12-29 chỉ là đối chiếu đồng nhất B0==A_LIVE=100% (không phải xác nhận ngoài mẫu cho hiệu năng thắng/thua). Mọi con số W1+W2 (428 ô) mang nhãn CỬA_SỔ_CHỌN.",
+      "last_clean_mismatch_observed": "2026-11-14"
+    },
+    "all_100_mismatches": [
+      {
+        "date": "2026-06-01",
+        "region": "MT",
+        "A_LIVE": [
+          "83",
+          "39"
+        ],
+        "B0_A_TRACE": [
+          "39",
+          "99"
+        ],
+        "bt_rank_in_b0": 6,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10640_NT_CONSENSUS_PRE_V10790",
+        "reason_detail": "V10640/V10655 (chooser nt_consensus, trước V10790 2026-07-10, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=39 giữ top1 của B0 (bt_rk=6, st_rk=1)."
+      },
+      {
+        "date": "2026-06-02",
+        "region": "MN",
+        "A_LIVE": [
+          "39",
+          "26"
+        ],
+        "B0_A_TRACE": [
+          "26",
+          "07"
+        ],
+        "bt_rank_in_b0": 3,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_PRE_V10753_BT_OVERRIDE",
+        "reason_detail": "V10640/V10672 (chooser d_w06, 2026-06-02..2026-06-25): ghi đè BT sau xếp hạng; lo2[1]=26 vẫn là top1 của B0 (bt_rk=3, st_rk=1)."
+      },
+      {
+        "date": "2026-06-03",
+        "region": "MB",
+        "A_LIVE": [
+          "40",
+          "29"
+        ],
+        "B0_A_TRACE": [
+          "29",
+          "40"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10640_D_W06_PRE_V10767",
+        "reason_detail": "V10640/V10677 (chooser d_w06, trước V10767 2026-06-25, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=29 giữ top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-03",
+        "region": "MN",
+        "A_LIVE": [
+          "47",
+          "53"
+        ],
+        "B0_A_TRACE": [
+          "53",
+          "47"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MN_V10640_PRE_V10753_BT_OVERRIDE",
+        "reason_detail": "V10640/V10672 (chooser d_w06, 2026-06-02..2026-06-25): ghi đè BT sau xếp hạng; lo2[1]=53 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-04",
+        "region": "MB",
+        "A_LIVE": [
+          "94",
+          "16"
+        ],
+        "B0_A_TRACE": [
+          "16",
+          "24"
+        ],
+        "bt_rank_in_b0": 5,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10640_D_W06_PRE_V10767",
+        "reason_detail": "V10640/V10677 (chooser d_w06, trước V10767 2026-06-25, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=16 giữ top1 của B0 (bt_rk=5, st_rk=1)."
+      },
+      {
+        "date": "2026-06-04",
+        "region": "MT",
+        "A_LIVE": [
+          "42",
+          "87"
+        ],
+        "B0_A_TRACE": [
+          "87",
+          "42"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MT_V10640_NT_CONSENSUS_PRE_V10790",
+        "reason_detail": "V10640/V10655 (chooser nt_consensus, trước V10790 2026-07-10, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=87 giữ top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-05",
+        "region": "MN",
+        "A_LIVE": [
+          "61",
+          "16"
+        ],
+        "B0_A_TRACE": [
+          "16",
+          "61"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_PRE_V10753_BT_OVERRIDE",
+        "reason_detail": "V10640/V10672 (chooser d_w06, 2026-06-02..2026-06-25): ghi đè BT sau xếp hạng; lo2[1]=16 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-07",
+        "region": "MB",
+        "A_LIVE": [
+          "16",
+          "69"
+        ],
+        "B0_A_TRACE": [
+          "69",
+          "16"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MB_V10640_D_W06_PRE_V10767",
+        "reason_detail": "V10640/V10677 (chooser d_w06, trước V10767 2026-06-25, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=69 giữ top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-09",
+        "region": "MB",
+        "A_LIVE": [
+          "39",
+          "71"
+        ],
+        "B0_A_TRACE": [
+          "71",
+          "87"
+        ],
+        "bt_rank_in_b0": 5,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10640_D_W06_PRE_V10767",
+        "reason_detail": "V10640/V10677 (chooser d_w06, trước V10767 2026-06-25, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=71 giữ top1 của B0 (bt_rk=5, st_rk=1)."
+      },
+      {
+        "date": "2026-06-09",
+        "region": "MN",
+        "A_LIVE": [
+          "61",
+          "94"
+        ],
+        "B0_A_TRACE": [
+          "94",
+          "50"
+        ],
+        "bt_rank_in_b0": 3,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_PRE_V10753_BT_OVERRIDE",
+        "reason_detail": "V10640/V10672 (chooser d_w06, 2026-06-02..2026-06-25): ghi đè BT sau xếp hạng; lo2[1]=94 vẫn là top1 của B0 (bt_rk=3, st_rk=1)."
+      },
+      {
+        "date": "2026-06-09",
+        "region": "MT",
+        "A_LIVE": [
+          "69",
+          "74"
+        ],
+        "B0_A_TRACE": [
+          "74",
+          "47"
+        ],
+        "bt_rank_in_b0": 8,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10640_NT_CONSENSUS_PRE_V10790",
+        "reason_detail": "V10640/V10655 (chooser nt_consensus, trước V10790 2026-07-10, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=74 giữ top1 của B0 (bt_rk=8, st_rk=1)."
+      },
+      {
+        "date": "2026-06-11",
+        "region": "MN",
+        "A_LIVE": [
+          "92",
+          "18"
+        ],
+        "B0_A_TRACE": [
+          "18",
+          "92"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_PRE_V10753_BT_OVERRIDE",
+        "reason_detail": "V10640/V10672 (chooser d_w06, 2026-06-02..2026-06-25): ghi đè BT sau xếp hạng; lo2[1]=18 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-11",
+        "region": "MT",
+        "A_LIVE": [
+          "88",
+          "08"
+        ],
+        "B0_A_TRACE": [
+          "08",
+          "42"
+        ],
+        "bt_rank_in_b0": 4,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10640_NT_CONSENSUS_PRE_V10790",
+        "reason_detail": "V10640/V10655 (chooser nt_consensus, trước V10790 2026-07-10, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=08 giữ top1 của B0 (bt_rk=4, st_rk=1)."
+      },
+      {
+        "date": "2026-06-12",
+        "region": "MB",
+        "A_LIVE": [
+          "79",
+          "75"
+        ],
+        "B0_A_TRACE": [
+          "75",
+          "79"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MB_V10640_D_W06_PRE_V10767",
+        "reason_detail": "V10640/V10677 (chooser d_w06, trước V10767 2026-06-25, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=75 giữ top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-14",
+        "region": "MB",
+        "A_LIVE": [
+          "52",
+          "37"
+        ],
+        "B0_A_TRACE": [
+          "37",
+          "41"
+        ],
+        "bt_rank_in_b0": 4,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MB_V10640_D_W06_PRE_V10767",
+        "reason_detail": "V10640/V10677 (chooser d_w06, trước V10767 2026-06-25, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=37 giữ top1 của B0 (bt_rk=4, st_rk=1)."
+      },
+      {
+        "date": "2026-06-15",
+        "region": "MN",
+        "A_LIVE": [
+          "90",
+          "60"
+        ],
+        "B0_A_TRACE": [
+          "60",
+          "90"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_PRE_V10753_BT_OVERRIDE",
+        "reason_detail": "V10640/V10672 (chooser d_w06, 2026-06-02..2026-06-25): ghi đè BT sau xếp hạng; lo2[1]=60 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-15",
+        "region": "MT",
+        "A_LIVE": [
+          "74",
+          "42"
+        ],
+        "B0_A_TRACE": [
+          "42",
+          "74"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10640_NT_CONSENSUS_PRE_V10790",
+        "reason_detail": "V10640/V10655 (chooser nt_consensus, trước V10790 2026-07-10, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=42 giữ top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-17",
+        "region": "MN",
+        "A_LIVE": [
+          "42",
+          "93"
+        ],
+        "B0_A_TRACE": [
+          "93",
+          "63"
+        ],
+        "bt_rank_in_b0": 3,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_PRE_V10753_BT_OVERRIDE",
+        "reason_detail": "V10640/V10672 (chooser d_w06, 2026-06-02..2026-06-25): ghi đè BT sau xếp hạng; lo2[1]=93 vẫn là top1 của B0 (bt_rk=3, st_rk=1)."
+      },
+      {
+        "date": "2026-06-17",
+        "region": "MT",
+        "A_LIVE": [
+          "81",
+          "92"
+        ],
+        "B0_A_TRACE": [
+          "92",
+          "45"
+        ],
+        "bt_rank_in_b0": 4,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10640_NT_CONSENSUS_PRE_V10790",
+        "reason_detail": "V10640/V10655 (chooser nt_consensus, trước V10790 2026-07-10, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=92 giữ top1 của B0 (bt_rk=4, st_rk=1)."
+      },
+      {
+        "date": "2026-06-18",
+        "region": "MN",
+        "A_LIVE": [
+          "99",
+          "03"
+        ],
+        "B0_A_TRACE": [
+          "03",
+          "99"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_PRE_V10753_BT_OVERRIDE",
+        "reason_detail": "V10640/V10672 (chooser d_w06, 2026-06-02..2026-06-25): ghi đè BT sau xếp hạng; lo2[1]=03 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-20",
+        "region": "MB",
+        "A_LIVE": [
+          "91",
+          "46"
+        ],
+        "B0_A_TRACE": [
+          "46",
+          "91"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10640_D_W06_PRE_V10767",
+        "reason_detail": "V10640/V10677 (chooser d_w06, trước V10767 2026-06-25, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=46 giữ top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-20",
+        "region": "MT",
+        "A_LIVE": [
+          "55",
+          "43"
+        ],
+        "B0_A_TRACE": [
+          "43",
+          "55"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10640_NT_CONSENSUS_PRE_V10790",
+        "reason_detail": "V10640/V10655 (chooser nt_consensus, trước V10790 2026-07-10, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=43 giữ top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-21",
+        "region": "MN",
+        "A_LIVE": [
+          "00",
+          "60"
+        ],
+        "B0_A_TRACE": [
+          "60",
+          "00"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_PRE_V10753_BT_OVERRIDE",
+        "reason_detail": "V10640/V10672 (chooser d_w06, 2026-06-02..2026-06-25): ghi đè BT sau xếp hạng; lo2[1]=60 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-21",
+        "region": "MT",
+        "A_LIVE": [
+          "34",
+          "81"
+        ],
+        "B0_A_TRACE": [
+          "81",
+          "34"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10640_NT_CONSENSUS_PRE_V10790",
+        "reason_detail": "V10640/V10655 (chooser nt_consensus, trước V10790 2026-07-10, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=81 giữ top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-24",
+        "region": "MT",
+        "A_LIVE": [
+          "44",
+          "47"
+        ],
+        "B0_A_TRACE": [
+          "47",
+          "44"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 2,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": true,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10640_NT_CONSENSUS_PRE_V10790",
+        "reason_detail": "V10640/V10655 (chooser nt_consensus, trước V10790 2026-07-10, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=47 giữ top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-25",
+        "region": "MB",
+        "A_LIVE": [
+          "43",
+          "32"
+        ],
+        "B0_A_TRACE": [
+          "32",
+          "43"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10767_PREVDAY_OR_V10770_COND_WINDOW",
+        "reason_detail": "V10767/V10770 cửa sổ MB prev-day/đầu tháng (2026-06-25..2026-07-08, trước V10789 2026-07-09, tắt bởi V10917 01/08) [bt_only=True: do summary-only aux_logs thiếu dòng từng ngày, có thể V10640/prior_region hoặc V10767 trùng B0[0]]."
+      },
+      {
+        "date": "2026-06-27",
+        "region": "MN",
+        "A_LIVE": [
+          "23",
+          "55"
+        ],
+        "B0_A_TRACE": [
+          "55",
+          "23"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=55 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-27",
+        "region": "MT",
+        "A_LIVE": [
+          "34",
+          "48"
+        ],
+        "B0_A_TRACE": [
+          "48",
+          "34"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10640_NT_CONSENSUS_PRE_V10790",
+        "reason_detail": "V10640/V10655 (chooser nt_consensus, trước V10790 2026-07-10, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=48 giữ top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-28",
+        "region": "MN",
+        "A_LIVE": [
+          "65",
+          "21"
+        ],
+        "B0_A_TRACE": [
+          "21",
+          "65"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=21 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-06-28",
+        "region": "MT",
+        "A_LIVE": [
+          "34",
+          "93"
+        ],
+        "B0_A_TRACE": [
+          "93",
+          "34"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10640_NT_CONSENSUS_PRE_V10790",
+        "reason_detail": "V10640/V10655 (chooser nt_consensus, trước V10790 2026-07-10, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=93 giữ top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-07-01",
+        "region": "MB",
+        "A_LIVE": [
+          "56",
+          "90"
+        ],
+        "B0_A_TRACE": [
+          "90",
+          "56"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10767_PREVDAY_OR_V10770_COND_WINDOW",
+        "reason_detail": "V10767/V10770 cửa sổ MB prev-day/đầu tháng (2026-06-25..2026-07-08, trước V10789 2026-07-09, tắt bởi V10917 01/08) [bt_only=True: do summary-only aux_logs thiếu dòng từng ngày, có thể V10640/prior_region hoặc V10767 trùng B0[0]]."
+      },
+      {
+        "date": "2026-07-02",
+        "region": "MB",
+        "A_LIVE": [
+          "56",
+          "88"
+        ],
+        "B0_A_TRACE": [
+          "38",
+          "96"
+        ],
+        "bt_rank_in_b0": 9,
+        "st_rank_in_b0": -1,
+        "bt_only_override": false,
+        "a_in_score_breakdown": false,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MB_V10767_PREVDAY_OR_V10770_COND_WINDOW",
+        "reason_detail": "V10767/V10770 cửa sổ MB prev-day/đầu tháng (2026-06-25..2026-07-08, trước V10789 2026-07-09, tắt bởi V10917 01/08)."
+      },
+      {
+        "date": "2026-07-02",
+        "region": "MN",
+        "A_LIVE": [
+          "43",
+          "45"
+        ],
+        "B0_A_TRACE": [
+          "45",
+          "43"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=45 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-07-03",
+        "region": "MB",
+        "A_LIVE": [
+          "99",
+          "77"
+        ],
+        "B0_A_TRACE": [
+          "87",
+          "99"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 6,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10767_PREVDAY_OR_V10770_COND_WINDOW",
+        "reason_detail": "V10767/V10770 cửa sổ MB prev-day/đầu tháng (2026-06-25..2026-07-08, trước V10789 2026-07-09, tắt bởi V10917 01/08)."
+      },
+      {
+        "date": "2026-07-04",
+        "region": "MB",
+        "A_LIVE": [
+          "29",
+          "62"
+        ],
+        "B0_A_TRACE": [
+          "68",
+          "62"
+        ],
+        "bt_rank_in_b0": 3,
+        "st_rank_in_b0": 2,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10767_PREVDAY_OR_V10770_COND_WINDOW",
+        "reason_detail": "V10767/V10770 cửa sổ MB prev-day/đầu tháng (2026-06-25..2026-07-08, trước V10789 2026-07-09, tắt bởi V10917 01/08)."
+      },
+      {
+        "date": "2026-07-04",
+        "region": "MN",
+        "A_LIVE": [
+          "68",
+          "56"
+        ],
+        "B0_A_TRACE": [
+          "56",
+          "68"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=56 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-07-04",
+        "region": "MT",
+        "A_LIVE": [
+          "98",
+          "34"
+        ],
+        "B0_A_TRACE": [
+          "34",
+          "98"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10640_NT_CONSENSUS_PRE_V10790",
+        "reason_detail": "V10640/V10655 (chooser nt_consensus, trước V10790 2026-07-10, tắt bởi V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=34 giữ top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-07-05",
+        "region": "MB",
+        "A_LIVE": [
+          "70",
+          "61"
+        ],
+        "B0_A_TRACE": [
+          "48",
+          "50"
+        ],
+        "bt_rank_in_b0": 9,
+        "st_rank_in_b0": 8,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10767_PREVDAY_OR_V10770_COND_WINDOW",
+        "reason_detail": "V10767/V10770 cửa sổ MB prev-day/đầu tháng (2026-06-25..2026-07-08, trước V10789 2026-07-09, tắt bởi V10917 01/08)."
+      },
+      {
+        "date": "2026-07-05",
+        "region": "MN",
+        "A_LIVE": [
+          "71",
+          "96"
+        ],
+        "B0_A_TRACE": [
+          "96",
+          "71"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=96 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-07-06",
+        "region": "MB",
+        "A_LIVE": [
+          "29",
+          "42"
+        ],
+        "B0_A_TRACE": [
+          "16",
+          "45"
+        ],
+        "bt_rank_in_b0": 3,
+        "st_rank_in_b0": 4,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MB_V10767_PREVDAY_OR_V10770_COND_WINDOW",
+        "reason_detail": "V10767/V10770 cửa sổ MB prev-day/đầu tháng (2026-06-25..2026-07-08, trước V10789 2026-07-09, tắt bởi V10917 01/08)."
+      },
+      {
+        "date": "2026-07-09",
+        "region": "MN",
+        "A_LIVE": [
+          "13",
+          "02"
+        ],
+        "B0_A_TRACE": [
+          "02",
+          "13"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=02 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-07-10",
+        "region": "MB",
+        "A_LIVE": [
+          "86",
+          "36"
+        ],
+        "B0_A_TRACE": [
+          "36",
+          "49"
+        ],
+        "bt_rank_in_b0": 3,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất (lo2[1] trùng B0[0])."
+      },
+      {
+        "date": "2026-07-10",
+        "region": "MN",
+        "A_LIVE": [
+          "69",
+          "36"
+        ],
+        "B0_A_TRACE": [
+          "36",
+          "46"
+        ],
+        "bt_rank_in_b0": 4,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=36 vẫn là top1 của B0 (bt_rk=4, st_rk=1)."
+      },
+      {
+        "date": "2026-07-10",
+        "region": "MT",
+        "A_LIVE": [
+          "16",
+          "85"
+        ],
+        "B0_A_TRACE": [
+          "64",
+          "94"
+        ],
+        "bt_rank_in_b0": 3,
+        "st_rank_in_b0": 4,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-07-11",
+        "region": "MB",
+        "A_LIVE": [
+          "64",
+          "38"
+        ],
+        "B0_A_TRACE": [
+          "38",
+          "64"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất (lo2[1] trùng B0[0])."
+      },
+      {
+        "date": "2026-07-11",
+        "region": "MT",
+        "A_LIVE": [
+          "61",
+          "63"
+        ],
+        "B0_A_TRACE": [
+          "61",
+          "94"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": 4,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-07-12",
+        "region": "MB",
+        "A_LIVE": [
+          "72",
+          "17"
+        ],
+        "B0_A_TRACE": [
+          "17",
+          "69"
+        ],
+        "bt_rank_in_b0": 3,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất (lo2[1] trùng B0[0])."
+      },
+      {
+        "date": "2026-07-14",
+        "region": "MN",
+        "A_LIVE": [
+          "12",
+          "04"
+        ],
+        "B0_A_TRACE": [
+          "04",
+          "12"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=04 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-07-14",
+        "region": "MT",
+        "A_LIVE": [
+          "17",
+          "59"
+        ],
+        "B0_A_TRACE": [
+          "45",
+          "59"
+        ],
+        "bt_rank_in_b0": 3,
+        "st_rank_in_b0": 2,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-07-15",
+        "region": "MB",
+        "A_LIVE": [
+          "64",
+          "92"
+        ],
+        "B0_A_TRACE": [
+          "92",
+          "64"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất (lo2[1] trùng B0[0])."
+      },
+      {
+        "date": "2026-07-15",
+        "region": "MT",
+        "A_LIVE": [
+          "19",
+          "39"
+        ],
+        "B0_A_TRACE": [
+          "19",
+          "22"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": 3,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-07-16",
+        "region": "MB",
+        "A_LIVE": [
+          "69",
+          "32"
+        ],
+        "B0_A_TRACE": [
+          "69",
+          "57"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": -1,
+        "bt_only_override": false,
+        "a_in_score_breakdown": false,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất."
+      },
+      {
+        "date": "2026-07-16",
+        "region": "MN",
+        "A_LIVE": [
+          "72",
+          "96"
+        ],
+        "B0_A_TRACE": [
+          "96",
+          "72"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=96 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-07-16",
+        "region": "MT",
+        "A_LIVE": [
+          "40",
+          "57"
+        ],
+        "B0_A_TRACE": [
+          "40",
+          "94"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": 3,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-07-17",
+        "region": "MT",
+        "A_LIVE": [
+          "63",
+          "84"
+        ],
+        "B0_A_TRACE": [
+          "84",
+          "63"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất (lo2[1] trùng B0[0])."
+      },
+      {
+        "date": "2026-07-18",
+        "region": "MB",
+        "A_LIVE": [
+          "80",
+          "93"
+        ],
+        "B0_A_TRACE": [
+          "93",
+          "86"
+        ],
+        "bt_rank_in_b0": 3,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất (lo2[1] trùng B0[0])."
+      },
+      {
+        "date": "2026-07-18",
+        "region": "MT",
+        "A_LIVE": [
+          "41",
+          "46"
+        ],
+        "B0_A_TRACE": [
+          "97",
+          "41"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 4,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-07-19",
+        "region": "MB",
+        "A_LIVE": [
+          "69",
+          "46"
+        ],
+        "B0_A_TRACE": [
+          "46",
+          "74"
+        ],
+        "bt_rank_in_b0": 5,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất (lo2[1] trùng B0[0])."
+      },
+      {
+        "date": "2026-07-19",
+        "region": "MN",
+        "A_LIVE": [
+          "90",
+          "50"
+        ],
+        "B0_A_TRACE": [
+          "50",
+          "90"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=50 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-07-19",
+        "region": "MT",
+        "A_LIVE": [
+          "34",
+          "67"
+        ],
+        "B0_A_TRACE": [
+          "88",
+          "34"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 3,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-07-20",
+        "region": "MB",
+        "A_LIVE": [
+          "26",
+          "38"
+        ],
+        "B0_A_TRACE": [
+          "26",
+          "52"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": 4,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất."
+      },
+      {
+        "date": "2026-07-20",
+        "region": "MT",
+        "A_LIVE": [
+          "87",
+          "58"
+        ],
+        "B0_A_TRACE": [
+          "58",
+          "81"
+        ],
+        "bt_rank_in_b0": 3,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất (lo2[1] trùng B0[0])."
+      },
+      {
+        "date": "2026-07-21",
+        "region": "MB",
+        "A_LIVE": [
+          "50",
+          "09"
+        ],
+        "B0_A_TRACE": [
+          "09",
+          "50"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất (lo2[1] trùng B0[0])."
+      },
+      {
+        "date": "2026-07-22",
+        "region": "MT",
+        "A_LIVE": [
+          "82",
+          "09"
+        ],
+        "B0_A_TRACE": [
+          "82",
+          "51"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": 10,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-07-23",
+        "region": "MB",
+        "A_LIVE": [
+          "28",
+          "32"
+        ],
+        "B0_A_TRACE": [
+          "39",
+          "28"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": -1,
+        "bt_only_override": false,
+        "a_in_score_breakdown": false,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất."
+      },
+      {
+        "date": "2026-07-23",
+        "region": "MN",
+        "A_LIVE": [
+          "07",
+          "12"
+        ],
+        "B0_A_TRACE": [
+          "12",
+          "07"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=12 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-07-24",
+        "region": "MB",
+        "A_LIVE": [
+          "17",
+          "75"
+        ],
+        "B0_A_TRACE": [
+          "17",
+          "58"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": 3,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất."
+      },
+      {
+        "date": "2026-07-24",
+        "region": "MT",
+        "A_LIVE": [
+          "60",
+          "96"
+        ],
+        "B0_A_TRACE": [
+          "60",
+          "54"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": 5,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-07-25",
+        "region": "MB",
+        "A_LIVE": [
+          "05",
+          "52"
+        ],
+        "B0_A_TRACE": [
+          "05",
+          "28"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": -1,
+        "bt_only_override": false,
+        "a_in_score_breakdown": false,
+        "pp1_events_count": 2,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất."
+      },
+      {
+        "date": "2026-07-25",
+        "region": "MT",
+        "A_LIVE": [
+          "02",
+          "39"
+        ],
+        "B0_A_TRACE": [
+          "02",
+          "74"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": 3,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-07-26",
+        "region": "MB",
+        "A_LIVE": [
+          "69",
+          "35"
+        ],
+        "B0_A_TRACE": [
+          "54",
+          "38"
+        ],
+        "bt_rank_in_b0": 7,
+        "st_rank_in_b0": 4,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất."
+      },
+      {
+        "date": "2026-07-26",
+        "region": "MT",
+        "A_LIVE": [
+          "03",
+          "44"
+        ],
+        "B0_A_TRACE": [
+          "58",
+          "40"
+        ],
+        "bt_rank_in_b0": 7,
+        "st_rank_in_b0": 4,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-07-27",
+        "region": "MB",
+        "A_LIVE": [
+          "37",
+          "16"
+        ],
+        "B0_A_TRACE": [
+          "37",
+          "14"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": 3,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất."
+      },
+      {
+        "date": "2026-07-27",
+        "region": "MN",
+        "A_LIVE": [
+          "42",
+          "32"
+        ],
+        "B0_A_TRACE": [
+          "32",
+          "42"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 2,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=32 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-07-27",
+        "region": "MT",
+        "A_LIVE": [
+          "15",
+          "25"
+        ],
+        "B0_A_TRACE": [
+          "15",
+          "29"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": 8,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-07-28",
+        "region": "MB",
+        "A_LIVE": [
+          "55",
+          "05"
+        ],
+        "B0_A_TRACE": [
+          "05",
+          "69"
+        ],
+        "bt_rank_in_b0": 3,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất (lo2[1] trùng B0[0])."
+      },
+      {
+        "date": "2026-07-28",
+        "region": "MT",
+        "A_LIVE": [
+          "39",
+          "87"
+        ],
+        "B0_A_TRACE": [
+          "39",
+          "19"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": 6,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-07-29",
+        "region": "MB",
+        "A_LIVE": [
+          "00",
+          "40"
+        ],
+        "B0_A_TRACE": [
+          "00",
+          "12"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": 3,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất."
+      },
+      {
+        "date": "2026-07-29",
+        "region": "MT",
+        "A_LIVE": [
+          "15",
+          "32"
+        ],
+        "B0_A_TRACE": [
+          "25",
+          "40"
+        ],
+        "bt_rank_in_b0": 5,
+        "st_rank_in_b0": 3,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-07-31",
+        "region": "MB",
+        "A_LIVE": [
+          "19",
+          "28"
+        ],
+        "B0_A_TRACE": [
+          "19",
+          "36"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": 3,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MB_V10789_K11A_LANE_PROMOTE",
+        "reason_detail": "V10789-K11a MB_OUTPUT_V1 lane promote (applied 23/23 ngày 2026-07-09..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-8 mạnh nhất."
+      },
+      {
+        "date": "2026-07-31",
+        "region": "MT",
+        "A_LIVE": [
+          "68",
+          "95"
+        ],
+        "B0_A_TRACE": [
+          "68",
+          "49"
+        ],
+        "bt_rank_in_b0": 1,
+        "st_rank_in_b0": 4,
+        "bt_only_override": false,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 2,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "POST_RANKING_UNEXPLAINED",
+        "cause_group": "MT_V10790_K15_LANE_PROMOTE",
+        "reason_detail": "V10790-K15 MT_OUTPUT_V1 lane promote (applied 22/22 ngày 2026-07-10..2026-07-31, tắt bởi V10917 01/08): thay cả BT+lo2 theo top-10 mạnh nhất."
+      },
+      {
+        "date": "2026-08-06",
+        "region": "MN",
+        "A_LIVE": [
+          "95",
+          "60"
+        ],
+        "B0_A_TRACE": [
+          "60",
+          "95"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=60 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-08-07",
+        "region": "MN",
+        "A_LIVE": [
+          "13",
+          "60"
+        ],
+        "B0_A_TRACE": [
+          "60",
+          "93"
+        ],
+        "bt_rank_in_b0": 4,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=60 vẫn là top1 của B0 (bt_rk=4, st_rk=1)."
+      },
+      {
+        "date": "2026-08-09",
+        "region": "MN",
+        "A_LIVE": [
+          "54",
+          "22"
+        ],
+        "B0_A_TRACE": [
+          "22",
+          "36"
+        ],
+        "bt_rank_in_b0": 4,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=22 vẫn là top1 của B0 (bt_rk=4, st_rk=1)."
+      },
+      {
+        "date": "2026-08-14",
+        "region": "MN",
+        "A_LIVE": [
+          "41",
+          "14"
+        ],
+        "B0_A_TRACE": [
+          "14",
+          "41"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=14 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-08-16",
+        "region": "MN",
+        "A_LIVE": [
+          "71",
+          "32"
+        ],
+        "B0_A_TRACE": [
+          "32",
+          "80"
+        ],
+        "bt_rank_in_b0": 4,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=32 vẫn là top1 của B0 (bt_rk=4, st_rk=1)."
+      },
+      {
+        "date": "2026-08-17",
+        "region": "MN",
+        "A_LIVE": [
+          "89",
+          "96"
+        ],
+        "B0_A_TRACE": [
+          "96",
+          "71"
+        ],
+        "bt_rank_in_b0": 3,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=96 vẫn là top1 của B0 (bt_rk=3, st_rk=1)."
+      },
+      {
+        "date": "2026-08-19",
+        "region": "MN",
+        "A_LIVE": [
+          "56",
+          "02"
+        ],
+        "B0_A_TRACE": [
+          "02",
+          "82"
+        ],
+        "bt_rank_in_b0": 3,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=02 vẫn là top1 của B0 (bt_rk=3, st_rk=1)."
+      },
+      {
+        "date": "2026-08-23",
+        "region": "MN",
+        "A_LIVE": [
+          "73",
+          "46"
+        ],
+        "B0_A_TRACE": [
+          "46",
+          "73"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=46 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-08-24",
+        "region": "MN",
+        "A_LIVE": [
+          "45",
+          "50"
+        ],
+        "B0_A_TRACE": [
+          "50",
+          "45"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=50 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-09-02",
+        "region": "MN",
+        "A_LIVE": [
+          "39",
+          "92"
+        ],
+        "B0_A_TRACE": [
+          "92",
+          "39"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=92 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-09-06",
+        "region": "MN",
+        "A_LIVE": [
+          "73",
+          "04"
+        ],
+        "B0_A_TRACE": [
+          "04",
+          "73"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=04 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-09-09",
+        "region": "MN",
+        "A_LIVE": [
+          "39",
+          "77"
+        ],
+        "B0_A_TRACE": [
+          "77",
+          "39"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=77 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-09-12",
+        "region": "MN",
+        "A_LIVE": [
+          "72",
+          "99"
+        ],
+        "B0_A_TRACE": [
+          "99",
+          "56"
+        ],
+        "bt_rank_in_b0": 4,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 1,
+        "stage1_ne_stage2_pp1_flag": true,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "AFTER_STAGE1_OR_STAGE2_PP1",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=99 vẫn là top1 của B0 (bt_rk=4, st_rk=1)."
+      },
+      {
+        "date": "2026-10-10",
+        "region": "MN",
+        "A_LIVE": [
+          "70",
+          "10"
+        ],
+        "B0_A_TRACE": [
+          "10",
+          "70"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=10 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-10-17",
+        "region": "MN",
+        "A_LIVE": [
+          "69",
+          "73"
+        ],
+        "B0_A_TRACE": [
+          "73",
+          "42"
+        ],
+        "bt_rank_in_b0": 6,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=73 vẫn là top1 của B0 (bt_rk=6, st_rk=1)."
+      },
+      {
+        "date": "2026-10-26",
+        "region": "MN",
+        "A_LIVE": [
+          "35",
+          "28"
+        ],
+        "B0_A_TRACE": [
+          "28",
+          "35"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=28 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-11-07",
+        "region": "MN",
+        "A_LIVE": [
+          "52",
+          "65"
+        ],
+        "B0_A_TRACE": [
+          "65",
+          "52"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=65 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      },
+      {
+        "date": "2026-11-11",
+        "region": "MN",
+        "A_LIVE": [
+          "04",
+          "92"
+        ],
+        "B0_A_TRACE": [
+          "92",
+          "90"
+        ],
+        "bt_rank_in_b0": 4,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=92 vẫn là top1 của B0 (bt_rk=4, st_rk=1)."
+      },
+      {
+        "date": "2026-11-14",
+        "region": "MN",
+        "A_LIVE": [
+          "19",
+          "85"
+        ],
+        "B0_A_TRACE": [
+          "85",
+          "19"
+        ],
+        "bt_rank_in_b0": 2,
+        "st_rank_in_b0": 1,
+        "bt_only_override": true,
+        "a_in_score_breakdown": true,
+        "pp1_events_count": 0,
+        "stage1_ne_stage2_pp1_flag": false,
+        "top2_tie_in_sb": false,
+        "has_components_top8_trunc": false,
+        "b0_runner_mismatch_stage": "STAGE3_MN_V10640_OR_POST_RANKING_UNMATCHED",
+        "cause_group": "MN_V10640_V10753_SPECIALIST_BT_OVERRIDE",
+        "reason_detail": "V10640/V10753 (chooser specialist, giữ bật sau V10917 01/08): ghi đè BT sau xếp hạng; lo2[1]=85 vẫn là top1 của B0 (bt_rk=2, st_rk=1)."
+      }
+    ]
+  },
+  "phan_2_chuan_hoa_58_vs_61": {
+    "main_py_code_evidence": {
+      "source_file": "web/backend/main.py",
+      "function": "generate_final_bundle",
+      "line_sort_no_tiebreak": {
+        "line": 10366,
+        "code": "ranked = sorted(number_scores.items(), key=lambda x: -x[1])"
+      },
+      "line_ranked_numbers_top10_slice": {
+        "lines": "10692-10693",
+        "code": "'ranked_numbers': [{'number': n, 'score': round(s, 4), 'voters': number_voters.get(n, [])} for n, s in ranked[:10]],"
+      },
+      "line_score_breakdown_components_top8_slice": {
+        "line": 10700,
+        "code": "'components': number_breakdown.get(n, [])[:8],"
+      },
+      "line_score_breakdown_top10_slice": {
+        "line": 10702,
+        "code": "for n, s in ranked[:10]"
+      },
+      "explanation": "number_scores chứa ĐẦY ĐỦ mọi số hợp lệ từ 10 phiếu output-eligible (61 số trên 6 ô live), nhưng khi ghi source_summary vào final_bundles, web/backend/main.py:10693 ('ranked_numbers') và 10702 ('score_breakdown') đều cắt cứng ranked[:10]. Ngoài ra dòng 10700 cắt components[:8], gây 5 ca lệch tổng component so với score >0.001 trong snapshot 804 gói lịch sử."
+    },
+    "locked_measurement_convention": {
+      "U_eligible_raw": "Dùng cho tầng GỐC sinh số (mọi số hợp lệ từ các phiếu output-eligible, KHÔNG bị cắt bởi ranked[:10]).",
+      "U_bundle_scored": "Dùng cho tầng NGỌN TOTAL (các số còn lại trong final_bundles.score_breakdown sau ranked[:10]).",
+      "prohibition": "CẤM dùng score_breakdown để kết luận model/gốc có sinh số trúng hay không, vì số ở hạng >= 11 bị cắt im lặng (vd 30/12 MT số '37' TRÚNG bị rơi!)."
+    },
+    "live_6_cells_58_vs_61": {
+      "U_10_full_eligible_total": 61,
+      "U_bundle_scored_total": 58,
+      "dropped_total": 3,
+      "dropped_winning_fbt_count": 1,
+      "by_cell": [
+        {
+          "date": "2026-12-29",
+          "region": "MN",
+          "U_10_full_eligible_count": 10,
+          "U_bundle_scored_count": 10,
+          "dropped_count": 0,
+          "dropped_details": []
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MT",
+          "U_10_full_eligible_count": 11,
+          "U_bundle_scored_count": 10,
+          "dropped_count": 1,
+          "dropped_details": [
+            {
+              "number": "53",
+              "hit_fbt": false,
+              "voters": {
+                "combo-super": "top2"
+              },
+              "estimated_score_main_py": 0.0128,
+              "rank10_number": "91",
+              "rank10_score": 0.0304,
+              "gap_below_rank10": 0.0176,
+              "reason": "CUT_BY_RANKED_TOP10_MAIN_PY_10693_10702"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MB",
+          "U_10_full_eligible_count": 8,
+          "U_bundle_scored_count": 8,
+          "dropped_count": 0,
+          "dropped_details": []
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MN",
+          "U_10_full_eligible_count": 10,
+          "U_bundle_scored_count": 10,
+          "dropped_count": 0,
+          "dropped_details": []
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MT",
+          "U_10_full_eligible_count": 11,
+          "U_bundle_scored_count": 10,
+          "dropped_count": 1,
+          "dropped_details": [
+            {
+              "number": "37",
+              "hit_fbt": true,
+              "voters": {
+                "combo-super": "top2"
+              },
+              "estimated_score_main_py": 0.0135,
+              "rank10_number": "81",
+              "rank10_score": 0.0142,
+              "gap_below_rank10": 0.0007,
+              "reason": "CUT_BY_RANKED_TOP10_MAIN_PY_10693_10702"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MB",
+          "U_10_full_eligible_count": 11,
+          "U_bundle_scored_count": 10,
+          "dropped_count": 1,
+          "dropped_details": [
+            {
+              "number": "74",
+              "hit_fbt": false,
+              "voters": {
+                "combo-super": "top2"
+              },
+              "estimated_score_main_py": 0.0097,
+              "rank10_number": "81",
+              "rank10_score": 0.0369,
+              "gap_below_rank10": 0.0272,
+              "reason": "CUT_BY_RANKED_TOP10_MAIN_PY_10693_10702"
+            }
+          ]
+        }
+      ]
+    },
+    "historical_428_w1_w2_excl_mn_sat": {
+      "selection_window_label": "CỬA_SỔ_CHỌN (PRJ-SELECTION-WINDOW-001 — W1 2026-08-01..2026-10-31 + W2 2026-11-01..2026-12-28, loại 22 MN Thứ Bảy; KHÔNG phải xác nhận ngoài mẫu)",
+      "summary": {
+        "n_cells": 428,
+        "cells_with_gate_diagnostics": 401,
+        "cells_mb_post_v11220_canonical10": 27,
+        "cells_sb_eq_10": 388,
+        "cells_sb_lt_10": 40,
+        "cells_with_drop_when_sb_lt_10_output_raw": 5,
+        "cells_with_drop_when_sb_lt_10_scoring_pass": 0,
+        "cells_scoreable_gt_sb_models": 167,
+        "tot_U_eligible_output_raw": 5557,
+        "tot_U_eligible_scoring_pass": 5421,
+        "tot_U_sb_models_lower_bound": 5035,
+        "tot_U_bundle_scored": 4205,
+        "pure_top10_dropped_numbers": 1216,
+        "pure_top10_dropped_hits_fbt": 406,
+        "pure_top10_dropped_hits_raw": 414,
+        "pure_top10_cells_with_drop": 352,
+        "pure_top10_cells_with_hit_drop_fbt": 232,
+        "output_raw_minus_sb_numbers": 1352,
+        "output_raw_minus_sb_hits_fbt": 450,
+        "output_raw_minus_sb_hits_raw": 458,
+        "output_raw_minus_sb_cells_with_drop": 362,
+        "sb_lb_dropped_numbers": 830,
+        "sb_lb_dropped_hits_fbt": 260,
+        "sb_lb_dropped_hits_raw": 266
+      },
+      "by_region": {
+        "MB": {
+          "n_cells": 150,
+          "u_output_raw": 1931,
+          "u_scoring_pass": 1854,
+          "u_bundle_scored": 1467,
+          "pure_top10_dropped": 387,
+          "pure_top10_dropped_hits_fbt": 92,
+          "output_raw_minus_sb_dropped": 464,
+          "output_raw_minus_sb_hits_fbt": 111
+        },
+        "MN": {
+          "n_cells": 128,
+          "u_output_raw": 1673,
+          "u_scoring_pass": 1673,
+          "u_bundle_scored": 1263,
+          "pure_top10_dropped": 410,
+          "pure_top10_dropped_hits_fbt": 159,
+          "output_raw_minus_sb_dropped": 410,
+          "output_raw_minus_sb_hits_fbt": 159
+        },
+        "MT": {
+          "n_cells": 150,
+          "u_output_raw": 1953,
+          "u_scoring_pass": 1894,
+          "u_bundle_scored": 1475,
+          "pure_top10_dropped": 419,
+          "pure_top10_dropped_hits_fbt": 155,
+          "output_raw_minus_sb_dropped": 478,
+          "output_raw_minus_sb_hits_fbt": 180
+        }
+      },
+      "top_models_dropped_pure_top10": [
+        {
+          "model": "combo-super",
+          "dropped_occurrences": 288,
+          "dropped_winning_fbt_occurrences": 110
+        },
+        {
+          "model": "gemini-2.5-flash",
+          "dropped_occurrences": 161,
+          "dropped_winning_fbt_occurrences": 47
+        },
+        {
+          "model": "claude-opus-4-6",
+          "dropped_occurrences": 142,
+          "dropped_winning_fbt_occurrences": 50
+        },
+        {
+          "model": "gpt-oss-120b",
+          "dropped_occurrences": 122,
+          "dropped_winning_fbt_occurrences": 39
+        },
+        {
+          "model": "lstm",
+          "dropped_occurrences": 74,
+          "dropped_winning_fbt_occurrences": 28
+        },
+        {
+          "model": "random-forest",
+          "dropped_occurrences": 73,
+          "dropped_winning_fbt_occurrences": 22
+        },
+        {
+          "model": "glm-5.1",
+          "dropped_occurrences": 69,
+          "dropped_winning_fbt_occurrences": 17
+        },
+        {
+          "model": "meta-learning",
+          "dropped_occurrences": 66,
+          "dropped_winning_fbt_occurrences": 19
+        },
+        {
+          "model": "xgboost",
+          "dropped_occurrences": 58,
+          "dropped_winning_fbt_occurrences": 17
+        },
+        {
+          "model": "claude-sonnet-4-6",
+          "dropped_occurrences": 58,
+          "dropped_winning_fbt_occurrences": 18
+        },
+        {
+          "model": "gemini-2.5-pro",
+          "dropped_occurrences": 43,
+          "dropped_winning_fbt_occurrences": 17
+        },
+        {
+          "model": "gpt-5.4",
+          "dropped_occurrences": 38,
+          "dropped_winning_fbt_occurrences": 13
+        }
+      ],
+      "top_models_dropped_output_raw": [
+        {
+          "model": "combo-super",
+          "dropped_occurrences": 288,
+          "dropped_winning_fbt_occurrences": 110
+        },
+        {
+          "model": "gemini-2.5-flash",
+          "dropped_occurrences": 167,
+          "dropped_winning_fbt_occurrences": 50
+        },
+        {
+          "model": "claude-opus-4-6",
+          "dropped_occurrences": 159,
+          "dropped_winning_fbt_occurrences": 54
+        },
+        {
+          "model": "gpt-oss-120b",
+          "dropped_occurrences": 136,
+          "dropped_winning_fbt_occurrences": 45
+        },
+        {
+          "model": "lstm",
+          "dropped_occurrences": 108,
+          "dropped_winning_fbt_occurrences": 44
+        },
+        {
+          "model": "glm-5.1",
+          "dropped_occurrences": 96,
+          "dropped_winning_fbt_occurrences": 22
+        },
+        {
+          "model": "random-forest",
+          "dropped_occurrences": 89,
+          "dropped_winning_fbt_occurrences": 26
+        },
+        {
+          "model": "meta-learning",
+          "dropped_occurrences": 83,
+          "dropped_winning_fbt_occurrences": 24
+        },
+        {
+          "model": "xgboost",
+          "dropped_occurrences": 80,
+          "dropped_winning_fbt_occurrences": 20
+        },
+        {
+          "model": "claude-sonnet-4-6",
+          "dropped_occurrences": 73,
+          "dropped_winning_fbt_occurrences": 23
+        },
+        {
+          "model": "gemini-2.5-pro",
+          "dropped_occurrences": 44,
+          "dropped_winning_fbt_occurrences": 17
+        },
+        {
+          "model": "gpt-5.4",
+          "dropped_occurrences": 40,
+          "dropped_winning_fbt_occurrences": 13
+        }
+      ],
+      "note_gate_vs_top10_split": "U_eligible_scoring_pass \\ U_bundle_scored đo RIÊNG phần bị cắt bởi ranked[:10] (khi số đã vào number_scores). U_eligible_output_raw \\ U_bundle_scored đo gộp cả model bị cổng BT/WR loại lẫn số bị cắt bởi ranked[:10]."
+    }
+  },
+  "phan_3_phan_loai_4_nhom_va_phieu_6_o_live": {
+    "rm04_note": "n=6 ô BT (n=4 ô ST khóa chính thức MT+MB; MN không khóa ST) — CHƯA ĐƯỢC PHÉP kết luận hiệu năng.",
+    "canonical_labels": [
+      "TRUNG_DUNG_HANG",
+      "KHONG_SINH_DUOC_SO_TRUNG",
+      "BI_LOC_TRUOC_TOTAL",
+      "CO_SO_NHUNG_XEP_THAP",
+      "DAO_HANG_DO_BO_CHON"
+    ],
+    "bt_label_counts_6_cells": {
+      "CO_SO_NHUNG_XEP_THAP": 3,
+      "TRUNG_DUNG_HANG": 3
+    },
+    "st_label_counts_6_cells_bundle": {
+      "CO_SO_NHUNG_XEP_THAP": 4,
+      "TRUNG_DUNG_HANG": 2
+    },
+    "st_label_counts_4_official_locked_cells": {
+      "TRUNG_DUNG_HANG": 1,
+      "CO_SO_NHUNG_XEP_THAP": 3
+    },
+    "double_counting_f_prompt_c_check": {
+      "duplicate_pair_tickets_in_live_6": [],
+      "duplicate_pair_count": 0,
+      "singleton_tickets_in_live_6_count": 8,
+      "singleton_tickets_in_live_6": [
+        {
+          "date": "2026-12-29",
+          "region": "MN",
+          "model": "claude-opus-4-6",
+          "main_numbers": [
+            "80"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MN",
+          "model": "gpt-oss-120b",
+          "main_numbers": [
+            "89"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MB",
+          "model": "claude-opus-4-6",
+          "main_numbers": [
+            "58"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MB",
+          "model": "gpt-oss-120b",
+          "main_numbers": [
+            "18"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MN",
+          "model": "claude-opus-4-6",
+          "main_numbers": [
+            "76"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MN",
+          "model": "gpt-oss-120b",
+          "main_numbers": [
+            "54"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MT",
+          "model": "claude-opus-4-6",
+          "main_numbers": [
+            "57"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MT",
+          "model": "gemini-2.5-flash",
+          "main_numbers": [
+            "38"
+          ]
+        }
+      ]
+    },
+    "tie_break_audit_live_6": {
+      "total_tie_groups_in_sb": 4,
+      "ties_affecting_top2_count": 0,
+      "all_ties": [
+        {
+          "date": "2026-12-29",
+          "region": "MB",
+          "tied_score": 0.0466,
+          "items_in_order": [
+            {
+              "rank": 7,
+              "number": "18",
+              "hit_fbt": false,
+              "score_stored": 0.0466,
+              "comp_sum": 0.0466,
+              "models": [
+                "gpt-oss-120b"
+              ]
+            },
+            {
+              "rank": 8,
+              "number": "76",
+              "hit_fbt": true,
+              "score_stored": 0.0466,
+              "comp_sum": 0.0466,
+              "models": [
+                "gemini-2.5-flash"
+              ]
+            }
+          ],
+          "affects_top2": false,
+          "tie_break_mechanism": "Python Timsort insertion order (web/backend/main.py:10366 không có khóa phụ)"
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MN",
+          "tied_score": 0.0195,
+          "items_in_order": [
+            {
+              "rank": 8,
+              "number": "58",
+              "hit_fbt": true,
+              "score_stored": 0.0195,
+              "comp_sum": 0.0195,
+              "models": [
+                "gemini-2.5-flash"
+              ]
+            },
+            {
+              "rank": 9,
+              "number": "76",
+              "hit_fbt": false,
+              "score_stored": 0.0195,
+              "comp_sum": 0.0195,
+              "models": [
+                "claude-opus-4-6"
+              ]
+            }
+          ],
+          "affects_top2": false,
+          "tie_break_mechanism": "Python Timsort insertion order (web/backend/main.py:10366 không có khóa phụ)"
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MB",
+          "tied_score": 0.0574,
+          "items_in_order": [
+            {
+              "rank": 4,
+              "number": "50",
+              "hit_fbt": true,
+              "score_stored": 0.0574,
+              "comp_sum": 0.0574,
+              "models": [
+                "random-forest"
+              ]
+            },
+            {
+              "rank": 5,
+              "number": "90",
+              "hit_fbt": false,
+              "score_stored": 0.0574,
+              "comp_sum": 0.0574,
+              "models": [
+                "lstm"
+              ]
+            }
+          ],
+          "affects_top2": false,
+          "tie_break_mechanism": "Python Timsort insertion order (web/backend/main.py:10366 không có khóa phụ)"
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MB",
+          "tied_score": 0.0417,
+          "items_in_order": [
+            {
+              "rank": 8,
+              "number": "42",
+              "hit_fbt": false,
+              "score_stored": 0.0417,
+              "comp_sum": 0.0417,
+              "models": [
+                "gpt-oss-120b"
+              ]
+            },
+            {
+              "rank": 9,
+              "number": "19",
+              "hit_fbt": false,
+              "score_stored": 0.0417,
+              "comp_sum": 0.0417,
+              "models": [
+                "gemini-2.5-flash"
+              ]
+            }
+          ],
+          "affects_top2": false,
+          "tie_break_mechanism": "Python Timsort insertion order (web/backend/main.py:10366 không có khóa phụ)"
+        }
+      ]
+    },
+    "cells": [
+      {
+        "date": "2026-12-29",
+        "region": "MN",
+        "lock_method": "MN_BT1_ONLY",
+        "lock_songthu": [
+          "81"
+        ],
+        "lock_covers_st": false,
+        "A_LIVE": [
+          "81",
+          "10"
+        ],
+        "bt_hit_fbt": false,
+        "st_hit_fbt": false,
+        "st_ge1_bundle_fbt": false,
+        "bt_hit_raw": true,
+        "f_bt_note": "29/12 MN: '81' chỉ trúng Bến Tre (đã loại đúng theo QD-108).",
+        "winners_in_U_eligible_raw": [
+          "28",
+          "59",
+          "89"
+        ],
+        "winners_in_score_breakdown": [
+          "59",
+          "28",
+          "89"
+        ],
+        "winners_dropped_by_top10": [],
+        "bt_classification": "CO_SO_NHUNG_XEP_THAP",
+        "bt_reason": "Số trúng có trong score_breakdown (['59', '28', '89']) nhưng xếp hạng thấp hơn BT='81'.",
+        "st_classification": "CO_SO_NHUNG_XEP_THAP",
+        "st_reason": "Số trúng có trong score_breakdown (['59', '28', '89']) nhưng xếp hạng dưới ST='10'. — LƯU Ý: MN chỉ khóa BT1, lock_covers_st=False.",
+        "cross_selector_flip_note": {
+          "B1_D6_CAP40_lo2": [
+            "45",
+            "13"
+          ],
+          "B1_vs_A_BT": "KHONG_DOI_KET_QUA_BT",
+          "B2_EQ_ELIG_lo2": [
+            "81",
+            "10"
+          ],
+          "B3_CNT_S1_lo2": [
+            "10",
+            "81"
+          ],
+          "B3_vs_A_ST_ge1": "KHONG_DOI_KET_QUA_ST_GE1"
+        },
+        "vote_score_split_bundle_sb": {
+          "raw_ml_4_score_pct": 50.8,
+          "raw_ai_3_score_pct": 19.4,
+          "raw_total_7_score_pct": 70.2,
+          "derived_3_score_pct": 29.8,
+          "raw_ml_component_count": 8,
+          "raw_ai_component_count": 4,
+          "derived_component_count": 6,
+          "total_component_count": 18
+        },
+        "bt_pick_family_breakdown": {
+          "in_sb": true,
+          "score_stored": 0.2254,
+          "raw_ml_share_pct": 74.9,
+          "raw_ai_share_pct": 0.0,
+          "derived_share_pct": 25.1,
+          "components": [
+            {
+              "model": "random-forest",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.039
+            },
+            {
+              "model": "xgboost",
+              "family": "RAW_ML",
+              "position": "top2",
+              "score": 0.0552
+            },
+            {
+              "model": "meta-learning",
+              "family": "RAW_ML",
+              "position": "top2",
+              "score": 0.0746
+            },
+            {
+              "model": "smart-ml",
+              "family": "DERIVED",
+              "position": "top1",
+              "score": 0.0566
+            }
+          ]
+        },
+        "st_pick_family_breakdown": {
+          "in_sb": true,
+          "score_stored": 0.2076,
+          "raw_ml_share_pct": 78.2,
+          "raw_ai_share_pct": 0.0,
+          "derived_share_pct": 21.8,
+          "components": [
+            {
+              "model": "xgboost",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.069
+            },
+            {
+              "model": "meta-learning",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.0932
+            },
+            {
+              "model": "smart-ml",
+              "family": "DERIVED",
+              "position": "top2",
+              "score": 0.0453
+            }
+          ]
+        },
+        "ties_in_score_breakdown": []
+      },
+      {
+        "date": "2026-12-29",
+        "region": "MT",
+        "lock_method": "ST_OFFICIAL",
+        "lock_songthu": [
+          "24",
+          "18"
+        ],
+        "lock_covers_st": true,
+        "A_LIVE": [
+          "24",
+          "18"
+        ],
+        "bt_hit_fbt": false,
+        "st_hit_fbt": true,
+        "st_ge1_bundle_fbt": true,
+        "bt_hit_raw": false,
+        "f_bt_note": null,
+        "winners_in_U_eligible_raw": [
+          "18",
+          "29",
+          "99"
+        ],
+        "winners_in_score_breakdown": [
+          "18",
+          "29",
+          "99"
+        ],
+        "winners_dropped_by_top10": [],
+        "bt_classification": "CO_SO_NHUNG_XEP_THAP",
+        "bt_reason": "Số trúng có trong score_breakdown (['18', '29', '99']) nhưng xếp hạng thấp dưới BT='24' (ràng buộc ML/dẫn xuất). Ghi chú đối chứng: nhánh thử B1_D6_CAP40 đảo hạng trúng BT='18' (đại diện cho DAO_HANG_DO_BO_CHON nếu so chéo A vs B1).",
+        "st_classification": "TRUNG_DUNG_HANG",
+        "st_reason": "ST='18' TRÚNG (hạng #2)",
+        "cross_selector_flip_note": {
+          "B1_D6_CAP40_lo2": [
+            "18",
+            "24"
+          ],
+          "B1_vs_A_BT": "DAO_HANG_DO_BO_CHON_THANG",
+          "B2_EQ_ELIG_lo2": [
+            "24",
+            "18"
+          ],
+          "B3_CNT_S1_lo2": [
+            "24",
+            "82"
+          ],
+          "B3_vs_A_ST_ge1": "DAO_HANG_DO_BO_CHON_THUA"
+        },
+        "vote_score_split_bundle_sb": {
+          "raw_ml_4_score_pct": 54.8,
+          "raw_ai_3_score_pct": 29.5,
+          "raw_total_7_score_pct": 84.3,
+          "derived_3_score_pct": 15.7,
+          "raw_ml_component_count": 8,
+          "raw_ai_component_count": 6,
+          "derived_component_count": 5,
+          "total_component_count": 19
+        },
+        "bt_pick_family_breakdown": {
+          "in_sb": true,
+          "score_stored": 0.229,
+          "raw_ml_share_pct": 83.3,
+          "raw_ai_share_pct": 0.0,
+          "derived_share_pct": 16.7,
+          "components": [
+            {
+              "model": "random-forest",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.0654
+            },
+            {
+              "model": "xgboost",
+              "family": "RAW_ML",
+              "position": "top2",
+              "score": 0.0589
+            },
+            {
+              "model": "meta-learning",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.0664
+            },
+            {
+              "model": "smart-ml",
+              "family": "DERIVED",
+              "position": "top1",
+              "score": 0.0383
+            }
+          ]
+        },
+        "st_pick_family_breakdown": {
+          "in_sb": true,
+          "score_stored": 0.144,
+          "raw_ml_share_pct": 0.0,
+          "raw_ai_share_pct": 100.0,
+          "derived_share_pct": 0.0,
+          "components": [
+            {
+              "model": "gpt-oss-120b",
+              "family": "RAW_AI",
+              "position": "top1",
+              "score": 0.0196
+            },
+            {
+              "model": "gemini-2.5-flash",
+              "family": "RAW_AI",
+              "position": "top1",
+              "score": 0.1053
+            },
+            {
+              "model": "claude-opus-4-6",
+              "family": "RAW_AI",
+              "position": "top1",
+              "score": 0.0191
+            }
+          ]
+        },
+        "ties_in_score_breakdown": []
+      },
+      {
+        "date": "2026-12-29",
+        "region": "MB",
+        "lock_method": "ST_OFFICIAL",
+        "lock_songthu": [
+          "83",
+          "10"
+        ],
+        "lock_covers_st": true,
+        "A_LIVE": [
+          "83",
+          "10"
+        ],
+        "bt_hit_fbt": false,
+        "st_hit_fbt": false,
+        "st_ge1_bundle_fbt": false,
+        "bt_hit_raw": false,
+        "f_bt_note": null,
+        "winners_in_U_eligible_raw": [
+          "76"
+        ],
+        "winners_in_score_breakdown": [
+          "76"
+        ],
+        "winners_dropped_by_top10": [],
+        "bt_classification": "CO_SO_NHUNG_XEP_THAP",
+        "bt_reason": "Số trúng có trong score_breakdown (['76']) nhưng xếp hạng thấp hơn BT='83'.",
+        "st_classification": "CO_SO_NHUNG_XEP_THAP",
+        "st_reason": "Số trúng có trong score_breakdown (['76']) nhưng xếp hạng dưới ST='10'.",
+        "cross_selector_flip_note": {
+          "B1_D6_CAP40_lo2": [
+            "52",
+            "83"
+          ],
+          "B1_vs_A_BT": "KHONG_DOI_KET_QUA_BT",
+          "B2_EQ_ELIG_lo2": [
+            "83",
+            "33"
+          ],
+          "B3_CNT_S1_lo2": [
+            "33",
+            "83"
+          ],
+          "B3_vs_A_ST_ge1": "KHONG_DOI_KET_QUA_ST_GE1"
+        },
+        "vote_score_split_bundle_sb": {
+          "raw_ml_4_score_pct": 52.2,
+          "raw_ai_3_score_pct": 19.2,
+          "raw_total_7_score_pct": 71.4,
+          "derived_3_score_pct": 28.6,
+          "raw_ml_component_count": 8,
+          "raw_ai_component_count": 4,
+          "derived_component_count": 6,
+          "total_component_count": 18
+        },
+        "bt_pick_family_breakdown": {
+          "in_sb": true,
+          "score_stored": 0.2198,
+          "raw_ml_share_pct": 65.9,
+          "raw_ai_share_pct": 0.0,
+          "derived_share_pct": 34.1,
+          "components": [
+            {
+              "model": "combo-super",
+              "family": "DERIVED",
+              "position": "top2",
+              "score": 0.0114
+            },
+            {
+              "model": "xgboost",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.0891
+            },
+            {
+              "model": "meta-learning",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.0558
+            },
+            {
+              "model": "smart-ml",
+              "family": "DERIVED",
+              "position": "top2",
+              "score": 0.0635
+            }
+          ]
+        },
+        "st_pick_family_breakdown": {
+          "in_sb": true,
+          "score_stored": 0.2043,
+          "raw_ml_share_pct": 35.4,
+          "raw_ai_share_pct": 0.0,
+          "derived_share_pct": 64.6,
+          "components": [
+            {
+              "model": "random-forest",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.0722
+            },
+            {
+              "model": "smart-ml",
+              "family": "DERIVED",
+              "position": "top1",
+              "score": 0.0774
+            },
+            {
+              "model": "smart-ensemble",
+              "family": "DERIVED",
+              "position": "top2",
+              "score": 0.0546
+            }
+          ]
+        },
+        "ties_in_score_breakdown": [
+          {
+            "date": "2026-12-29",
+            "region": "MB",
+            "tied_score": 0.0466,
+            "items_in_order": [
+              {
+                "rank": 7,
+                "number": "18",
+                "hit_fbt": false,
+                "score_stored": 0.0466,
+                "comp_sum": 0.0466,
+                "models": [
+                  "gpt-oss-120b"
+                ]
+              },
+              {
+                "rank": 8,
+                "number": "76",
+                "hit_fbt": true,
+                "score_stored": 0.0466,
+                "comp_sum": 0.0466,
+                "models": [
+                  "gemini-2.5-flash"
+                ]
+              }
+            ],
+            "affects_top2": false,
+            "tie_break_mechanism": "Python Timsort insertion order (web/backend/main.py:10366 không có khóa phụ)"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "region": "MN",
+        "lock_method": "MN_BT1_OFFICIAL_V1",
+        "lock_songthu": [
+          "75"
+        ],
+        "lock_covers_st": false,
+        "A_LIVE": [
+          "75",
+          "45"
+        ],
+        "bt_hit_fbt": true,
+        "st_hit_fbt": true,
+        "st_ge1_bundle_fbt": true,
+        "bt_hit_raw": true,
+        "f_bt_note": null,
+        "winners_in_U_eligible_raw": [
+          "45",
+          "51",
+          "54",
+          "58",
+          "75",
+          "81"
+        ],
+        "winners_in_score_breakdown": [
+          "75",
+          "45",
+          "81",
+          "51",
+          "54",
+          "58"
+        ],
+        "winners_dropped_by_top10": [],
+        "bt_classification": "TRUNG_DUNG_HANG",
+        "bt_reason": "BT='75' TRÚNG (hạng #1 trong score_breakdown).",
+        "st_classification": "TRUNG_DUNG_HANG",
+        "st_reason": "ST='45' TRÚNG (hạng #2) — LƯU Ý: MN chỉ khóa BT1, ST chỉ tính ở tầng bundle.",
+        "cross_selector_flip_note": {
+          "B1_D6_CAP40_lo2": [
+            "45",
+            "75"
+          ],
+          "B1_vs_A_BT": "KHONG_DOI_KET_QUA_BT",
+          "B2_EQ_ELIG_lo2": [
+            "75",
+            "45"
+          ],
+          "B3_CNT_S1_lo2": [
+            "75",
+            "45"
+          ],
+          "B3_vs_A_ST_ge1": "KHONG_DOI_KET_QUA_ST_GE1"
+        },
+        "vote_score_split_bundle_sb": {
+          "raw_ml_4_score_pct": 64.3,
+          "raw_ai_3_score_pct": 10.3,
+          "raw_total_7_score_pct": 74.6,
+          "derived_3_score_pct": 25.4,
+          "raw_ml_component_count": 8,
+          "raw_ai_component_count": 4,
+          "derived_component_count": 6,
+          "total_component_count": 18
+        },
+        "bt_pick_family_breakdown": {
+          "in_sb": true,
+          "score_stored": 0.2367,
+          "raw_ml_share_pct": 76.8,
+          "raw_ai_share_pct": 0.0,
+          "derived_share_pct": 23.2,
+          "components": [
+            {
+              "model": "random-forest",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.0374
+            },
+            {
+              "model": "xgboost",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.0653
+            },
+            {
+              "model": "meta-learning",
+              "family": "RAW_ML",
+              "position": "top2",
+              "score": 0.0791
+            },
+            {
+              "model": "smart-ml",
+              "family": "DERIVED",
+              "position": "top1",
+              "score": 0.0549
+            }
+          ]
+        },
+        "st_pick_family_breakdown": {
+          "in_sb": true,
+          "score_stored": 0.1308,
+          "raw_ml_share_pct": 60.2,
+          "raw_ai_share_pct": 0.0,
+          "derived_share_pct": 39.8,
+          "components": [
+            {
+              "model": "combo-super",
+              "family": "DERIVED",
+              "position": "top2",
+              "score": 0.0138
+            },
+            {
+              "model": "lstm",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.0788
+            },
+            {
+              "model": "smart-ensemble",
+              "family": "DERIVED",
+              "position": "top1",
+              "score": 0.0382
+            }
+          ]
+        },
+        "ties_in_score_breakdown": [
+          {
+            "date": "2026-12-30",
+            "region": "MN",
+            "tied_score": 0.0195,
+            "items_in_order": [
+              {
+                "rank": 8,
+                "number": "58",
+                "hit_fbt": true,
+                "score_stored": 0.0195,
+                "comp_sum": 0.0195,
+                "models": [
+                  "gemini-2.5-flash"
+                ]
+              },
+              {
+                "rank": 9,
+                "number": "76",
+                "hit_fbt": false,
+                "score_stored": 0.0195,
+                "comp_sum": 0.0195,
+                "models": [
+                  "claude-opus-4-6"
+                ]
+              }
+            ],
+            "affects_top2": false,
+            "tie_break_mechanism": "Python Timsort insertion order (web/backend/main.py:10366 không có khóa phụ)"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "region": "MT",
+        "lock_method": "MT_ST_OFFICIAL_V1",
+        "lock_songthu": [
+          "76",
+          "38"
+        ],
+        "lock_covers_st": true,
+        "A_LIVE": [
+          "76",
+          "38"
+        ],
+        "bt_hit_fbt": true,
+        "st_hit_fbt": false,
+        "st_ge1_bundle_fbt": true,
+        "bt_hit_raw": true,
+        "f_bt_note": null,
+        "winners_in_U_eligible_raw": [
+          "37",
+          "57",
+          "76",
+          "96"
+        ],
+        "winners_in_score_breakdown": [
+          "76",
+          "57",
+          "96"
+        ],
+        "winners_dropped_by_top10": [
+          "37"
+        ],
+        "bt_classification": "TRUNG_DUNG_HANG",
+        "bt_reason": "BT='76' TRÚNG (hạng #1 trong score_breakdown).",
+        "st_classification": "CO_SO_NHUNG_XEP_THAP",
+        "st_reason": "Số trúng có trong score_breakdown (['76', '57', '96']) nhưng xếp hạng dưới ST='38'; ngoài ra có số trúng bị cắt top-10: ['37'].",
+        "cross_selector_flip_note": {
+          "B1_D6_CAP40_lo2": [
+            "38",
+            "76"
+          ],
+          "B1_vs_A_BT": "DAO_HANG_DO_BO_CHON_THUA",
+          "B2_EQ_ELIG_lo2": [
+            "76",
+            "82"
+          ],
+          "B3_CNT_S1_lo2": [
+            "76",
+            "82"
+          ],
+          "B3_vs_A_ST_ge1": "KHONG_DOI_KET_QUA_ST_GE1"
+        },
+        "vote_score_split_bundle_sb": {
+          "raw_ml_4_score_pct": 61.3,
+          "raw_ai_3_score_pct": 22.6,
+          "raw_total_7_score_pct": 83.9,
+          "derived_3_score_pct": 16.1,
+          "raw_ml_component_count": 8,
+          "raw_ai_component_count": 4,
+          "derived_component_count": 5,
+          "total_component_count": 17
+        },
+        "bt_pick_family_breakdown": {
+          "in_sb": true,
+          "score_stored": 0.2333,
+          "raw_ml_share_pct": 84.3,
+          "raw_ai_share_pct": 0.0,
+          "derived_share_pct": 15.7,
+          "components": [
+            {
+              "model": "random-forest",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.0597
+            },
+            {
+              "model": "xgboost",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.069
+            },
+            {
+              "model": "meta-learning",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.0679
+            },
+            {
+              "model": "smart-ml",
+              "family": "DERIVED",
+              "position": "top1",
+              "score": 0.0367
+            }
+          ]
+        },
+        "st_pick_family_breakdown": {
+          "in_sb": true,
+          "score_stored": 0.127,
+          "raw_ml_share_pct": 0.0,
+          "raw_ai_share_pct": 87.7,
+          "derived_share_pct": 12.3,
+          "components": [
+            {
+              "model": "combo-super",
+              "family": "DERIVED",
+              "position": "top1",
+              "score": 0.0156
+            },
+            {
+              "model": "gemini-2.5-flash",
+              "family": "RAW_AI",
+              "position": "top1",
+              "score": 0.1114
+            }
+          ]
+        },
+        "ties_in_score_breakdown": []
+      },
+      {
+        "date": "2026-12-30",
+        "region": "MB",
+        "lock_method": "MB_ST_OFFICIAL_V1",
+        "lock_songthu": [
+          "44",
+          "91"
+        ],
+        "lock_covers_st": true,
+        "A_LIVE": [
+          "44",
+          "91"
+        ],
+        "bt_hit_fbt": true,
+        "st_hit_fbt": false,
+        "st_ge1_bundle_fbt": true,
+        "bt_hit_raw": true,
+        "f_bt_note": null,
+        "winners_in_U_eligible_raw": [
+          "10",
+          "44",
+          "50"
+        ],
+        "winners_in_score_breakdown": [
+          "44",
+          "10",
+          "50"
+        ],
+        "winners_dropped_by_top10": [],
+        "bt_classification": "TRUNG_DUNG_HANG",
+        "bt_reason": "BT='44' TRÚNG (hạng #1 trong score_breakdown).",
+        "st_classification": "CO_SO_NHUNG_XEP_THAP",
+        "st_reason": "Số trúng có trong score_breakdown (['44', '10', '50']) nhưng xếp hạng dưới ST='91'.",
+        "cross_selector_flip_note": {
+          "B1_D6_CAP40_lo2": [
+            "91",
+            "44"
+          ],
+          "B1_vs_A_BT": "DAO_HANG_DO_BO_CHON_THUA",
+          "B2_EQ_ELIG_lo2": [
+            "44",
+            "91"
+          ],
+          "B3_CNT_S1_lo2": [
+            "44",
+            "31"
+          ],
+          "B3_vs_A_ST_ge1": "KHONG_DOI_KET_QUA_ST_GE1"
+        },
+        "vote_score_split_bundle_sb": {
+          "raw_ml_4_score_pct": 62.5,
+          "raw_ai_3_score_pct": 30.6,
+          "raw_total_7_score_pct": 93.0,
+          "derived_3_score_pct": 7.0,
+          "raw_ml_component_count": 8,
+          "raw_ai_component_count": 6,
+          "derived_component_count": 5,
+          "total_component_count": 19
+        },
+        "bt_pick_family_breakdown": {
+          "in_sb": true,
+          "score_stored": 0.2437,
+          "raw_ml_share_pct": 85.1,
+          "raw_ai_share_pct": 0.0,
+          "derived_share_pct": 14.9,
+          "components": [
+            {
+              "model": "combo-super",
+              "family": "DERIVED",
+              "position": "top1",
+              "score": 0.0118
+            },
+            {
+              "model": "random-forest",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.07
+            },
+            {
+              "model": "xgboost",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.0909
+            },
+            {
+              "model": "meta-learning",
+              "family": "RAW_ML",
+              "position": "top2",
+              "score": 0.0465
+            },
+            {
+              "model": "smart-ml",
+              "family": "DERIVED",
+              "position": "top1",
+              "score": 0.0182
+            },
+            {
+              "model": "smart-ensemble",
+              "family": "DERIVED",
+              "position": "top2",
+              "score": 0.0062
+            }
+          ]
+        },
+        "st_pick_family_breakdown": {
+          "in_sb": true,
+          "score_stored": 0.1733,
+          "raw_ml_share_pct": 40.4,
+          "raw_ai_share_pct": 55.2,
+          "derived_share_pct": 4.4,
+          "components": [
+            {
+              "model": "gpt-oss-120b",
+              "family": "RAW_AI",
+              "position": "top1",
+              "score": 0.0479
+            },
+            {
+              "model": "gemini-2.5-flash",
+              "family": "RAW_AI",
+              "position": "top1",
+              "score": 0.0479
+            },
+            {
+              "model": "lstm",
+              "family": "RAW_ML",
+              "position": "top1",
+              "score": 0.07
+            },
+            {
+              "model": "smart-ensemble",
+              "family": "DERIVED",
+              "position": "top1",
+              "score": 0.0076
+            }
+          ]
+        },
+        "ties_in_score_breakdown": [
+          {
+            "date": "2026-12-30",
+            "region": "MB",
+            "tied_score": 0.0574,
+            "items_in_order": [
+              {
+                "rank": 4,
+                "number": "50",
+                "hit_fbt": true,
+                "score_stored": 0.0574,
+                "comp_sum": 0.0574,
+                "models": [
+                  "random-forest"
+                ]
+              },
+              {
+                "rank": 5,
+                "number": "90",
+                "hit_fbt": false,
+                "score_stored": 0.0574,
+                "comp_sum": 0.0574,
+                "models": [
+                  "lstm"
+                ]
+              }
+            ],
+            "affects_top2": false,
+            "tie_break_mechanism": "Python Timsort insertion order (web/backend/main.py:10366 không có khóa phụ)"
+          },
+          {
+            "date": "2026-12-30",
+            "region": "MB",
+            "tied_score": 0.0417,
+            "items_in_order": [
+              {
+                "rank": 8,
+                "number": "42",
+                "hit_fbt": false,
+                "score_stored": 0.0417,
+                "comp_sum": 0.0417,
+                "models": [
+                  "gpt-oss-120b"
+                ]
+              },
+              {
+                "rank": 9,
+                "number": "19",
+                "hit_fbt": false,
+                "score_stored": 0.0417,
+                "comp_sum": 0.0417,
+                "models": [
+                  "gemini-2.5-flash"
+                ]
+              }
+            ],
+            "affects_top2": false,
+            "tie_break_mechanism": "Python Timsort insertion order (web/backend/main.py:10366 không có khóa phụ)"
+          }
+        ]
+      }
+    ]
+  },
+  "phan_4_bang_ke_thua_22_muc_chuan_hoa": {
+    "tong_muc": 22,
+    "required_new_fields": [
+      "luat_nao_chay",
+      "nhanh_nao",
+      "doi_dau_ra_nao"
+    ],
+    "counts_by_trang_thai": {
+      "GIỮ_ĐANG_CHẠY": 10,
+      "ĐANG_THỬ_BẢN_SAO": 7,
+      "BỎ_KHÔNG_ÁP_DỤNG": 5
+    },
+    "counts_by_nguon_goc": {
+      "NGUON_PHUC": 3,
+      "HERMES": 5,
+      "FINAL_GOC": 14
+    },
+    "khong_chay_count": 7,
+    "zero_doi_so_count": 16,
+    "bang_ke_thua_chuan_hoa_22": [
+      {
+        "ma_muc": "PHUC-01__F_BT",
+        "ten": "Luật đài MN Thứ Ba loại Bến Tre (giữ nguyên DB thô)",
+        "nguon_goc": "NGUON_PHUC",
+        "trang_thai": "GIỮ_ĐANG_CHẠY",
+        "luat_nao_chay": "is_excluded_play_station() loại đài Bến Tre vào Thứ Ba MN khi chấm & lấy ngữ cảnh (giữ nguyên DB thô; QD-108)",
+        "nhanh_nao": "NHANH_CHINH_VIETNIX (chưa đồng bộ về web/backend cục bộ)",
+        "doi_dau_ra_nao": "CHOT_CHAM_VA_NGU_CANH_MN_THU_BA (6 ô live: 1 ô đổi kết quả chấm — 29/12 MN loại #1='81' chỉ trúng Bến Tre; 0 đổi BT/ST thẻ chốt ngày 29/12 vì không dùng lại)",
+        "tac_dong_6_o_live": 1,
+        "bang_chung_code_hoac_artifact": "Đã cài trên vietnix (QD-108, 28/12 22:50:14); lottery_active=active, f_bt_d_plus_1=D+1_FULL_DAY_PASS. LƯU Ý ĐỒNG BỘ MÁY DEV (RM-13): bản vá docs/phien_20261223/ban_va_final_san_sang/patch_lo2_ben_tre_7_tang.diff (14.390 B) chưa áp vào web/backend/station_identity.py cục bộ (hiện 0 hit is_excluded_play_station). Bằng chứng live 29/12 MN: trace 3/3 AI khóa ['Bạc Liêu','Vũng Tàu'], số #1='81' chỉ trúng Bến Tre bị loại đúng.",
+        "ghi_chu": "Đang theo dõi D+1/D+3/D+7 theo QD-108."
+      },
+      {
+        "ma_muc": "PHUC-02__P_C1_F_PROMPT_A_B",
+        "ten": "Kỷ luật 2 số chính-phụ khác nhau & chuẩn hóa parser (P_C1 / F-PROMPT-A / F-PROMPT-B)",
+        "nguon_goc": "NGUON_PHUC",
+        "trang_thai": "ĐANG_THỬ_BẢN_SAO",
+        "luat_nao_chay": "KHONG_CHAY (chỉ chạy trong bản sao Pilot v2.1b; chưa cài vào gpt_analyzer.py)",
+        "nhanh_nao": "BAN_SAO_PILOT_V2_1B_OFFLINE_ISOLATED",
+        "doi_dau_ra_nao": "0_DOI_SO (0/6 ô live FINAL A; Pilot REGIME_1 n=5: 2/5 vs 1/5 BT độc lập, 0/5 đổi lo2 ở ngưỡng 0.75)",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "docs/phien_20261223/ban_va_final_san_sang/patch_f_prompt_a_hop_dong_chinh_phu.diff (21.841 B) & patch_f_prompt_b_chuan_hoa_parser.diff (37.576 B); docs/phien_20261223/sandbox_pilot_c_prompt/van_hanh_pilot_v2_1b_tu_dong.py. CHƯA cài vào web/backend/gpt_analyzer.py (0 hit parse_and_validate_ai_pair).",
+        "ghi_chu": "Triệu chứng nền trên FINAL A live: 8/18 lượt AI trong 6 ô chỉ trả 1 số. Chỉ thử riêng ở Pilot v2.1b."
+      },
+      {
+        "ma_muc": "PHUC-03__TOP8_P120_P2_P3_AUTO_BET",
+        "ten": "Công thức Top-8 cùng thứ 120 kỳ (P120), chống lặp 2 thua (P2), chặn biến thể (P3) & đường hầm tự cược",
+        "nguon_goc": "NGUON_PHUC",
+        "trang_thai": "BỎ_KHÔNG_ÁP_DỤNG",
+        "luat_nao_chay": "KHONG_CHAY (đã loại sau hồi cứu 444 ô; tự đặt cược đã dừng từ 20/12 00:51)",
+        "nhanh_nao": "KHONG_CO_NHANH_HOAT_DONG",
+        "doi_dau_ra_nao": "0_DOI_SO",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "0 có trong web/backend/ hay B-WAVE1. Hồi cứu tại ket_qua_ra_soat_6_tang_va_phan_vi_du_20261230.json & ket_qua_ma_tran_thi_nghiem_444_o_20261229.json (P1 đổi 40 ô mất 12, P2 W2 0/0, P3 mất 4/23 ST; Phúc top-8 108/300 BT < FINAL 110/300). Tự động đặt cược bị Owner dừng từ 20/12 00:51.",
+        "ghi_chu": "Không lặp lại."
+      },
+      {
+        "ma_muc": "HERMES-01__539C_V3",
+        "ten": "Đối chiếu đa nguồn xổ số (539c v3) trong scraper",
+        "nguon_goc": "HERMES",
+        "trang_thai": "GIỮ_ĐANG_CHẠY",
+        "luat_nao_chay": "539c v3 đối chiếu đa nguồn trong web/backend/scraper.py (dòng 291, 306, 335, 428, 621, 739, 848, 918)",
+        "nhanh_nao": "NHANH_CHINH_SCRAPER_INGEST",
+        "doi_dau_ra_nao": "0_DOI_SO_TRONG_6_O_LIVE (bảo vệ tầng thu thập kết quả xổ số, không chọn BT/ST)",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "web/backend/scraper.py có '539c' tại các dòng [291, 306, 335, 428, 621, 739, 848, 918] và scrape_region tại [1116, 1271, 1302].",
+        "ghi_chu": "Đang hoạt động ở tầng thu thập kết quả xổ số."
+      },
+      {
+        "ma_muc": "HERMES-02__F_539A",
+        "ten": "Cổng chặn & cách ly ghi kết quả xổ số sai mới (F-539a)",
+        "nguon_goc": "HERMES",
+        "trang_thai": "GIỮ_ĐANG_CHẠY",
+        "luat_nao_chay": "validate_lottery_result_row() & _fu539a_record_quarantine() chặn/cách ly ghi lottery_results sai mới (QD-109)",
+        "nhanh_nao": "NHANH_CHINH_VIETNIX_DATABASE_WRITE (chưa đồng bộ về web/backend cục bộ)",
+        "doi_dau_ra_nao": "0_DOI_SO_TRONG_6_O_LIVE (0 dòng bị cách ly D0/D+1/D+2; 12/12 dòng đài 29-30/12 hợp lệ)",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "Đã cài trên vietnix (QD-109, 27/12 22:50:52); D0=28/12, D+1=29/12, D+2=30/12 ghi nhận 0 dòng cách ly sai, 12/12 dòng đài 29-30/12 hợp lệ cấu trúc. LƯU Ý ĐỒNG BỘ MÁY DEV (RM-13): bản vá docs/phien_20261223/ban_va_final_san_sang/patch_fu539a_chan_ghi_sai_moi.diff (88.690 B) chưa áp vào web/backend/database.py cục bộ (0 hit _fu539a_record_quarantine / validate_lottery_result_row).",
+        "ghi_chu": "Cổng bảo vệ tầng ghi lottery_results, đang theo dõi đủ chu kỳ 7 ngày."
+      },
+      {
+        "ma_muc": "HERMES-03__WRITE_ONCE_CUTOFF_OP_GAP_01",
+        "ten": "Niêm phong write-once O_CREAT|O_EXCL, cổng cutoff trước xổ & đối soát SHA/lo2 báo cáo (OP-GAP-01)",
+        "nguon_goc": "HERMES",
+        "trang_thai": "ĐANG_THỬ_BẢN_SAO",
+        "luat_nao_chay": "write_once_json() O_CREAT|O_EXCL, cổng cutoff trước giờ xổ & đối soát SHA/lo2 báo cáo (OP-GAP-01 v1.1)",
+        "nhanh_nao": "CHI_CONG_CU_DO_SONG_SONG_LIVE_B_NGOAI_WEB",
+        "doi_dau_ra_nao": "0_DOI_SO (chỉ niêm phong tệp đo ngoài web/, không đổi FINAL A)",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/chay_ung_vien_b_song_song.py (write_once_json, seal_region); kiem_chuoi_van_hanh_va_khop_phieu_20261230.py (OP-GAP-01 v1.1); 12/12 tệp seal+score trong live_b/2026-12-{29,30}/ khớp SHA-256. KHÔNG nằm trong web/backend/ (FINAL A vẫn cập nhật updated_at/verified_at trên final_bundles).",
+        "ghi_chu": "Chỉ đang chạy trong công cụ đo song song & đối soát ngoài web/; không ghi đè FINAL."
+      },
+      {
+        "ma_muc": "HERMES-04__TOTAL_DE_F14_E3_RULEH_JEV",
+        "ten": "Công thức Hermes TOTAL D/E, 14d (F14), Bayes 60d (E3), Rule H (V11387) & AI chốt TOTAL (JEV)",
+        "nguon_goc": "HERMES",
+        "trang_thai": "BỎ_KHÔNG_ÁP_DỤNG",
+        "luat_nao_chay": "KHONG_CHAY (đã loại vì giảm BT/ST trong ma trận 444 ô & đối chứng công khai)",
+        "nhanh_nao": "KHONG_CO_NHANH_HOAT_DONG",
+        "doi_dau_ra_nao": "0_DOI_SO",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "0 có trong web/backend/ hay B-WAVE1. Hồi cứu: Hermes TOTAL D/E 100/300 & 105/300 BT < FINAL 110/300; JEV AI 23.83% < luật đếm 25.70% trên công khai; H3_E3_BAYES60D_WEIGHT W2 -4 BT (phá BT khi ghép LOO: 54->59 khi bỏ H3); H4_RULE_H_V11387 DEV -6/-7 (ket_qua_ma_tran_thi_nghiem_444_o_20261229.json).",
+        "ghi_chu": "Chạy hạ tầng Hermes cũ ≠ kế thừa thuật toán TOTAL của Hermes."
+      },
+      {
+        "ma_muc": "HERMES-05__DIEN_TAP_KHOI_PHUC_TAM",
+        "ten": "Diễn tập khôi phục Hermes tạm ngoài VPS",
+        "nguon_goc": "HERMES",
+        "trang_thai": "BỎ_KHÔNG_ÁP_DỤNG",
+        "luat_nao_chay": "KHONG_CHAY (chỉ là script diễn tập khôi phục tạm ngày 29/12 ngoài VPS)",
+        "nhanh_nao": "TAI_LIEU_DIEN_TAP_LUU_TRU",
+        "doi_dau_ra_nao": "0_DOI_SO",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "docs/phien_20261223/kiem_toan_chu_ky_live/dien_tap_khoi_phuc_hermes_tam_20261229.py & ket_qua_dien_tap_khoi_phuc_hermes_20261229.json (chỉ là bài diễn tập khôi phục dữ liệu, không chạy production).",
+        "ghi_chu": "Tài liệu tham khảo diễn tập."
+      },
+      {
+        "ma_muc": "FINAL-01__PB22_CONTEXT_ONLY",
+        "ten": "Prompt thuần ngữ cảnh PB-22.0 (LLM_CONTEXT_ONLY_V2_LANE=all, QD-094)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai": "GIỮ_ĐANG_CHẠY",
+        "luat_nao_chay": "LLM_CONTEXT_ONLY_V2_LANE='all' — prompt thuần ngữ cảnh PB-22.0 trong gpt_analyzer.py (QD-094)",
+        "nhanh_nao": "NHANH_CHINH_3_AI_LIVE (claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b)",
+        "doi_dau_ra_nao": "SINH_PHIEU_3_AI_TREN_18_18_TRACE_29_30_12 (đầu vào gốc cho tầng TOTAL)",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "web/backend/gpt_analyzer.py 'PB-22' dòng [1062], 'LLM_CONTEXT_ONLY_V2_LANE' dòng [675, 676, 1059, 1064, 1096, 1097, 1100, 1101]; web/backend/main.py 'LLM_CONTEXT_ONLY_V2_LANE' dòng [9726, 9727, 15020]. 18/18 trace ngày 29-30/12 ghi nhận prompt PB-22.0.",
+        "ghi_chu": "Đang phục vụ 3 AI live (Opus 4.6, Gemini 2.5 Flash, GPT-OSS 120B)."
+      },
+      {
+        "ma_muc": "FINAL-02__ROSTER_3AI_4ML_DERIV",
+        "ten": "Đội hình 3 AI + 4 ML (meta-learning, xgboost, random-forest, lstm) + smart-ml + smart-ensemble + combo-super",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai": "GIỮ_ĐANG_CHẠY",
+        "luat_nao_chay": "Đội hình 10 phiếu output-eligible: 3 AI + 4 ML + 3 dẫn xuất (smart-ml, smart-ensemble, combo-super); loại combo-no-token",
+        "nhanh_nao": "NHANH_CHINH_GENERATE_FINAL_BUNDLE (web/backend/main.py & model_registry.py)",
+        "doi_dau_ra_nao": "TAO_60_66_PHIEU_DI_VAO_TOTAL_6_O_LIVE (gốc toàn bộ điểm xếp hạng BT/ST)",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "web/backend/model_registry.py 'combo-super' dòng [882, 885, 954]; 66/66 dòng predictions_29_30 trong du_lieu_goc_6_o_29_30_12_20261230.json (11 model × 6 ô, loại combo-no-token còn đúng 10 phiếu đi vào TOTAL).",
+        "ghi_chu": "Mọi nhánh đo song song (B1/B2) đọc trực tiếp đầu ra của đội hình này."
+      },
+      {
+        "ma_muc": "FINAL-03__MINED_RULES_OFF_AND_WR_GATE",
+        "ten": "MINED_RULES_MODE='off' & cổng loại model yếu BT/WR (MN 15/30, MT 14/28, MB 0/0 tắt từ V11220)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai": "GIỮ_ĐANG_CHẠY",
+        "luat_nao_chay": "MINED_RULES_MODE='off' & cổng BT/WR (MN 15/30, MT 14/28, MB 0/0 tắt từ V11220)",
+        "nhanh_nao": "NHANH_CHINH_GENERATE_FINAL_BUNDLE (web/backend/main.py:9951-9955)",
+        "doi_dau_ra_nao": "0_DOI_SO_TRONG_6_O_LIVE (wr_gate_filtered=[] trên cả 6/6 ô 29-30/12)",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "web/backend/main.py 'MINED_RULES_MODE' dòng [129, 4126, 4895, 4897, 5097, 8224, 8437, 8696]; 'REGION_GATE_OVERRIDE' dòng [9951, 9955]. 6/6 ô live ghi nhận wr_gate_filtered=[].",
+        "ghi_chu": "Đang bật trên code thật nhưng 0 loại model trong 6 ô 29-30/12."
+      },
+      {
+        "ma_muc": "FINAL-04__PP1_CONVERGENCE_DAMPENER",
+        "ten": "PP-1 giảm điểm hội tụ (×0.85 MN/MB, 1.0 MT từ V10749; ngưỡng >=3 voters)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai": "GIỮ_ĐANG_CHẠY",
+        "luat_nao_chay": "PP-1 giảm điểm hội tụ ×0.85 cho MN/MB (MT=1.0 từ V10749) khi >=3 voters mang cờ [CONV-DOWNGRADE]/[DIVERSITY-V10.5]",
+        "nhanh_nao": "NHANH_CHINH_GENERATE_FINAL_BUNDLE (web/backend/main.py:10251-10302)",
+        "doi_dau_ra_nao": "0_DOI_SO_TRONG_6_O_LIVE (events=[] trên cả 6/6 ô; 2 cờ cũ 29/12 MB #52 & 30/12 MB #10 là FP float64 1-ULP)",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "web/backend/main.py '_PP1_DAMPENER_FACTOR' dòng [10251, 10260, 10295, 10302, 10774]. 6/6 ô live: enabled=True, events=[] (không kích hoạt; 2 cờ 29/12 MB #52 & 30/12 MB #10 là FP float64 1-ULP).",
+        "ghi_chu": "Đang có trong pipeline production (RM-13)."
+      },
+      {
+        "ma_muc": "FINAL-05__V10640_MN_OVERRIDE",
+        "ten": "V10640 ghi đè BT sau xếp hạng (CHỈ MN bật; MT/MB tắt)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai": "GIỮ_ĐANG_CHẠY",
+        "luat_nao_chay": "get_override_bt() ghi đè BT sau xếp hạng (CHỈ MN chooser='specialist' bật; MT/MB tắt từ V10917 01/08)",
+        "nhanh_nao": "NHANH_CHINH_GENERATE_FINAL_BUNDLE_MN_ONLY (web/backend/_v10640_official_perslice_override.py)",
+        "doi_dau_ra_nao": "0_DOI_SO_TRONG_6_O_LIVE (2/2 ô MN live v10640_applied=False; lịch sử 40/788 ô sạch MN bị ghi đè BT trong 2026-06-02..2026-11-14)",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "web/backend/_v10640_official_perslice_override.py 'OVERRIDE_CONFIG' dòng [12, 28, 219, 322]; web/backend/main.py 'get_override_bt' dòng [10436, 10437]. 2/2 ô MN live 29-30/12: v10640_applied=False.",
+        "ghi_chu": "Đang bật ở MN (từng kích hoạt ở 4/80 ô lịch sử B1!=A_LIVE)."
+      },
+      {
+        "ma_muc": "FINAL-06__MT_LANE_FUSION_095_115",
+        "ten": "Hệ số làn MT (mt_ai_chain_downweight=0.95 & mt_rerun_post_mn_boost=1.15)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai": "GIỮ_ĐANG_CHẠY",
+        "luat_nao_chay": "lane_weight MT: ai_chain=0.95, rerun_post_mn=1.15 (main.py:10193-10196)",
+        "nhanh_nao": "NHANH_CHINH_GENERATE_FINAL_BUNDLE_MT_ONLY",
+        "doi_dau_ra_nao": "0_DOI_SO_TOP2_6_O_LIVE (áp trên 4 phiếu ai_chain ở 2 ô MT 29-30/12; kiểm nâng 0.95->1.0 không đổi BT/ST)",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "web/backend/main.py 'mt_ai_chain_downweight' dòng [10744], 'mt_rerun_post_mn_boost' dòng [10743]. Áp trên 4 phiếu ai_chain ở 2 ô MT live 29-30/12 (phản chứng nâng 0.95->1.0 không đổi top-2/BT).",
+        "ghi_chu": "Đang chạy trên lane MT."
+      },
+      {
+        "ma_muc": "FINAL-07__F_LOCK_MN_SAT_V10781_E5",
+        "ten": "Chính sách nghỉ khóa tiền Thứ Bảy MN (V10781 E5 chủ đích)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai": "GIỮ_ĐANG_CHẠY",
+        "luat_nao_chay": "MN_BT1_SKIP_WEEKDAY nghỉ khóa tiền MN vào Thứ Bảy (chủ đích V10781 E5); ngày thường MN khóa 1 số BT1",
+        "nhanh_nao": "NHANH_CHINH_MONEY_BOARD_LOCK (_v10759_money_board.py)",
+        "doi_dau_ra_nao": "0_DOI_SO_TRONG_6_O_LIVE (29/12 T3 & 30/12 T4 không phải T7; khóa MN chỉ phủ BT1, lock_covers_st=False)",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "web/backend/_v10759_money_board.py 'MN_BT1_SKIP_WEEKDAY' dòng [64, 529, 559, 642, 784, 792, 853].",
+        "ghi_chu": "29/12 Thứ Ba & 30/12 Thứ Tư không phải Thứ Bảy; MN chỉ khóa BT1 (lock_covers_st=False)."
+      },
+      {
+        "ma_muc": "FINAL-08__F_PROMPT_C_A_FIX_B2_FIX",
+        "ten": "Khử cộng đúp cặp trùng ['XX','XX'] & loại phiếu hỏng trước TOTAL (F-PROMPT-C / A_FIX / B2_FIX)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai": "ĐANG_THỬ_BẢN_SAO",
+        "luat_nao_chay": "F-PROMPT-C khử cộng đúp cặp trùng ['XX','XX'] & loại phiếu hỏng trước TOTAL (ae80790558da1fb8) — CHƯA cài web/",
+        "nhanh_nao": "CHI_BAN_SAO_A_FIX_VA_B2_FIX_TRONG_LIVE_B",
+        "doi_dau_ra_nao": "0_DOI_SO_TRONG_6_O_LIVE (6/6 ô live sạch 0 cặp trùng; bằng chứng kích hoạt ở 16/804 ô lịch sử: đổi 8/16 A_LIVE, 2/16 B0)",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "docs/phien_20261223/ban_va_final_san_sang/patch_f_prompt_c_khong_cong_dup_total.diff (8.130 B, sha16=ae80790558da1fb8); đang chạy đo song song trong live_b (A_FIX, B2_FIX). CHƯA cài vào web/backend/main.py. Copy-test: 6/6 ô live sạch (chỉ non-regression); 16/804 ô lịch sử có cộng đúp.",
+        "ghi_chu": "Khi ghép FPC lên B2 (804 ô) làm ST 0 thắng / 2 thua / 14 hòa; ghép lên cap40 (428 ô) làm BT -1."
+      },
+      {
+        "ma_muc": "FINAL-09__B1_D6_CAP40",
+        "ten": "Trần họ mềm ML_TREE_META <= 40% trong TOTAL (B1_D6_CAP40)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai": "ĐANG_THỬ_BẢN_SAO",
+        "luat_nao_chay": "D6 trần họ mềm ML_TREE_META <= 40% trong TOTAL (chỉ bản sao B1_D6_CAP40)",
+        "nhanh_nao": "CHI_BAN_SAO_LIVE_B_B1_D6_CAP40",
+        "doi_dau_ra_nao": "DOI_6_O_LO2_TREN_LIVE_B (6/6 ô đổi cặp so với A_LIVE: BT 2/6 vs 3/6 [-1 ở 30/12 MT & MB, +1 ở 29/12 MT]; ST>=1 4/6 không đổi)",
+        "tac_dong_6_o_live": 6,
+        "bang_chung_code_hoac_artifact": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/chay_ung_vien_b_song_song.py (compute_b_branches); chỉ đo song song trong live_b/2026-12-{29,30}/. Không có trong web/backend/.",
+        "ghi_chu": "Đổi cả 6/6 ô live (+1 BT ngày 29/12 MT, -2 BT ngày 30/12 MT & MB). Cửa sổ chọn 428: A+cap40 BT +7 / ST>=1 +5."
+      },
+      {
+        "ma_muc": "FINAL-10__B2_EQ_ELIG",
+        "ten": "Trọng số đều output-eligible (top1=1.0, top2=0.75 trên 10 phiếu hợp lệ)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai": "ĐANG_THỬ_BẢN_SAO",
+        "luat_nao_chay": "Trọng số đều output-eligible top1=1.0, top2=0.75 trên 10 phiếu (chỉ bản sao B2_EQ_ELIG)",
+        "nhanh_nao": "CHI_BAN_SAO_LIVE_B_B2_EQ_ELIG",
+        "doi_dau_ra_nao": "DOI_2_O_LO2_TREN_LIVE_B (2/6 ô đổi ST nhưng BT 3/6 & ST>=1 4/6 không đổi điểm so với A_LIVE)",
+        "tac_dong_6_o_live": 2,
+        "bang_chung_code_hoac_artifact": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/chay_ung_vien_b_song_song.py (compute_b_branches); chỉ đo song song trong live_b/. Không có trong web/backend/.",
+        "ghi_chu": "Đổi 2/6 ô live (0 điểm lệch). Đánh đổi ở DEV 276: +3 BT / -5 ST>=1."
+      },
+      {
+        "ma_muc": "FINAL-11__B3_CNT_S1_COMBO_NO_TOKEN",
+        "ten": "Mốc đối chiếu 0-AI combo-no-token (4 model ML; sinh phiếu trong DB nhưng bị lọc khỏi FINAL A)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai": "ĐANG_THỬ_BẢN_SAO",
+        "luat_nao_chay": "combo-no-token (4 model ML, 0 AI) — sinh phiếu eval-only trong DB nhưng bị lọc khỏi FINAL A",
+        "nhanh_nao": "CHI_BAN_SAO_DOI_CHIEU_LIVE_B_B3_CNT_S1",
+        "doi_dau_ra_nao": "DOI_5_O_LO2_TREN_LIVE_B (5/6 ô khác A_LIVE; BT 3/6 bằng A, ST>=1 3/6 & 2/4 khóa [-1 ST tại 29/12 MT])",
+        "tac_dong_6_o_live": 5,
+        "bang_chung_code_hoac_artifact": "web/backend/model_registry.py 'combo-no-token' dòng [169, 175, 855]; bị lọc khỏi FINAL A tại web/backend/main.py dòng [125, 264, 291, 472, 1725, 2128, 2137, 2301]; dùng làm nhánh đối chiếu B3_CNT_S1 trong live_b/.",
+        "ghi_chu": "Khác A_LIVE 5/6 ô live (thua 1 ST tại 29/12 MT). Model vẫn ghi phiếu eval-only nhưng KHÔNG tham gia chốt FINAL A."
+      },
+      {
+        "ma_muc": "FINAL-12__PP5_FAMILY_BONUS",
+        "ten": "PP-5 thưởng đa dạng họ (>=2 họ ×1.15)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai": "BỎ_KHÔNG_ÁP_DỤNG",
+        "luat_nao_chay": "KHONG_CHAY (ENABLE_FAMILY_BONUS=False tắt cứng tại web/backend/main.py:10323)",
+        "nhanh_nao": "CODE_TAT_CUNG_TRONG_MAIN_PY",
+        "doi_dau_ra_nao": "0_DOI_SO",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "web/backend/main.py 'ENABLE_FAMILY_BONUS' dòng [10323, 10326, 10330, 10781] (tắt cứng False). 6/6 ô live: enabled=False, events=[].",
+        "ghi_chu": "Tắt cứng trong mã nguồn production."
+      },
+      {
+        "ma_muc": "FINAL-13__LEGACY_G8_DH1_RIDGE_DROP_SMART",
+        "ten": "Các thử nghiệm cũ đã loại: DH-1.0 / hit_level='G8' MB, bỏ smart-ensemble (D2), ML Ridge 8-feat, FU-493 bản thử",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai": "BỎ_KHÔNG_ÁP_DỤNG",
+        "luat_nao_chay": "KHONG_CHAY (các thử nghiệm cũ DH-1.0/G8, D2 bỏ smart-ensemble, Ridge 8-feat đã loại; FU-493 pause caller chưa cài)",
+        "nhanh_nao": "KHONG_CO_NHANH_HOAT_DONG",
+        "doi_dau_ra_nao": "0_DOI_SO",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "ket_qua_ma_tran_thi_nghiem_444_o_20261229.json (D2_DROP_SMART_ENSEMBLE W2 -2/-4; ML_RIDGE_8FEAT_ASOF DEV -15 BT); SO_KE_THUA_FINAL_A_SANG_UNG_VIEN_B_20261229.md mục 1b; docs/phien_20261223/ban_va_final_san_sang/patch_fu493_pause_caller.diff (3.357 B, chỉ thử lab, chưa cài).",
+        "ghi_chu": "Không đưa vào FINAL A hay nhánh B chính."
+      },
+      {
+        "ma_muc": "FINAL-14__ML_T1_T4_PATCHES",
+        "ten": "Bộ 4 bản vá ML T1..T4 (full-day window, MB parity, as-of filter, LSTM 3-split/cross boost)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai": "ĐANG_THỬ_BẢN_SAO",
+        "luat_nao_chay": "KHONG_CHAY (bộ 4 bản vá ML T1..T4 đang ở dạng diff ngoài production, chờ duyệt riêng)",
+        "nhanh_nao": "BAN_VA_CHO_DUYET_NGOAI_WEB",
+        "doi_dau_ra_nao": "0_DOI_SO",
+        "tac_dong_6_o_live": 0,
+        "bang_chung_code_hoac_artifact": "docs/phien_20261223/ban_va_final_san_sang/: patch_ml_t1_full_day_window.diff, patch_ml_t2_mb_parity.diff, patch_ml_t3_asof_shadow_filter.diff, patch_ml_t4_lstm_3split_and_cross_boost.diff — đang ở dạng bản vá/bản thử ngoài production.",
+        "ghi_chu": "Chờ phê duyệt riêng; chưa sửa web/backend/."
+      }
+    ]
+  },
+  "security_scan": {
+    "root_hits": 0,
+    "ipv4_hits": 0,
+    "secret_hits": 0,
+    "email_hits": 0,
+    "forbidden_ready_phrase_hits": 0,
+    "sec_clean": true
+  }
+}

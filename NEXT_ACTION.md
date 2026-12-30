@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-27 21:18:10 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-31 01:14:34 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -18,7 +18,7 @@
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-545` | `DP2412` | ĐÃ DUYỆT `QD-107` & kiểm trước ĐẠT — chờ khung giờ an toàn `21:42–23:2 | **QUÁ HẠN** 24/12 | `READY_NOT_DEPLOYED` |
+| `FU-545` | `DP2412` | ĐÃ CÀI `25/12 22:02–22:05` (`PID 4045961 → 802410`) — chờ nghiệm thu p | **QUÁ HẠN** 24/12 | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-496` | `UI1012` | ĐÃ CHỐT `T1-a | **QUÁ HẠN** 24/12 | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-493` | `KS1312-2` | ĐÃ DỰNG & THỬ `RM-15` ĐẠT 5/5 NHÓM bản thử `Q1-B` 4 điều kiện + `Q2-a` | **QUÁ HẠN** 26/12 | `OWNER_DECISION_NEEDED` |
 | `FU-551` | `QD2612` | ĐÃ TẮT Watch | **QUÁ HẠN** 26/12 | `OWNER_DECISION_NEEDED` |
@@ -29,7 +29,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11400` — KIEM TOAN SHADOW LUAT7NGAY SDASH (2026-12-27)
+**Báo cáo mới nhất:** `V11403` — DOI SONG SONG SUA GOC FBT CHUAN HOA DOI CHUNG (2026-12-31)
 
 ---
 

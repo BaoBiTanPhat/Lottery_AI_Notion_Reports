@@ -1,0 +1,2917 @@
+{
+  "schema": "doi_a_nguon_nhan_fbt_dong_bo/1.0",
+  "generated_at_vn": "2026-12-31T01:10:16.794179+07:00",
+  "source_mode": "vietnix_sqlite_mode_ro_pragma_query_only_on_zero_writes",
+  "elapsed_seconds": 56.27,
+  "task1_source_and_rowid_scan": {
+    "window": [
+      "2026-01-01",
+      "2026-12-30"
+    ],
+    "db_overall": {
+      "n": 16185,
+      "min_id": 13,
+      "max_id": 16289,
+      "min_d": "2020-01-01",
+      "max_d": "2026-12-30"
+    },
+    "lottery_results_columns": [
+      "id",
+      "date",
+      "region",
+      "station",
+      "prizes_json",
+      "tail_db",
+      "tail_g8",
+      "created_at"
+    ],
+    "has_source_column": false,
+    "has_updated_at_column": false,
+    "note_no_source_tracking": "Bang lottery_results khong co cot luu nguon (source/provider) va khong co cot updated_at/lich su sua; khong the phan biet truc tiep ky 1 nguon vs da nguon hay UPDATE tai cho giu nguyen created_at (RM-02).",
+    "lottery_results_quarantine_by_status": {},
+    "rows_in_2026_window": 2388,
+    "bad_json_count": 0,
+    "empty_prizes_count": 0,
+    "short_or_nondigit_prizes_count": 0,
+    "short_or_nondigit_sample": [],
+    "missing_tail_db_or_g8_count": 1,
+    "prize_count_anomalies_count": 1,
+    "prize_count_anomalies_sample": [
+      {
+        "id": 31,
+        "date": "2026-01-01",
+        "region": "MB",
+        "station": "Hà Nội",
+        "missing_keys": [],
+        "extra_keys": [],
+        "bad_count_keys": [
+          {
+            "prize": "Giải Đặc Biệt",
+            "actual": 0,
+            "expected": 1
+          }
+        ]
+      }
+    ],
+    "expected_prize_counts_mode": {
+      "MB": {
+        "Giải Đặc Biệt": 1,
+        "Giải nhất": 1,
+        "Giải nhì": 2,
+        "Giải ba": 6,
+        "Giải tư": 4,
+        "Giải năm": 6,
+        "Giải sáu": 3,
+        "Giải bảy": 4
+      },
+      "MN": {
+        "Giải Đặc Biệt": 1,
+        "Giải nhất": 1,
+        "Giải nhì": 1,
+        "Giải ba": 2,
+        "Giải tư": 7,
+        "Giải năm": 1,
+        "Giải sáu": 3,
+        "Giải bảy": 1,
+        "Giải tám": 1
+      },
+      "MT": {
+        "Giải Đặc Biệt": 1,
+        "Giải nhất": 1,
+        "Giải nhì": 1,
+        "Giải ba": 2,
+        "Giải tư": 7,
+        "Giải năm": 1,
+        "Giải sáu": 3,
+        "Giải bảy": 1,
+        "Giải tám": 1
+      }
+    },
+    "expected_station_counts_by_region_weekday": {
+      "MB_wd0": 1,
+      "MB_wd1": 1,
+      "MB_wd2": 1,
+      "MB_wd3": 1,
+      "MB_wd4": 1,
+      "MB_wd5": 1,
+      "MB_wd6": 1,
+      "MN_wd0": 3,
+      "MN_wd1": 3,
+      "MN_wd2": 3,
+      "MN_wd3": 3,
+      "MN_wd4": 3,
+      "MN_wd5": 4,
+      "MN_wd6": 3,
+      "MT_wd0": 2,
+      "MT_wd1": 2,
+      "MT_wd2": 2,
+      "MT_wd3": 3,
+      "MT_wd4": 2,
+      "MT_wd5": 3,
+      "MT_wd6": 3
+    },
+    "station_count_anomalies_count": 0,
+    "station_count_anomalies": [],
+    "missing_region_days_2026": {
+      "MN": {
+        "count": 0,
+        "dates": []
+      },
+      "MT": {
+        "count": 0,
+        "dates": []
+      },
+      "MB": {
+        "count": 4,
+        "dates": [
+          "2026-02-16",
+          "2026-02-17",
+          "2026-02-18",
+          "2026-02-19"
+        ]
+      }
+    },
+    "duplicate_date_region_station_count": 0,
+    "late_created_at_date_ne_draw_date_count": 240,
+    "late_created_at_max_draw_date": "2026-02-28",
+    "late_created_at_after_2026_03_01_count": 0,
+    "late_created_at_sample": [
+      {
+        "id": 31,
+        "date": "2026-01-01",
+        "region": "MB",
+        "station": "Hà Nội",
+        "created_at": "2026-01-17T18:18:31.211160"
+      },
+      {
+        "id": 26,
+        "date": "2026-01-01",
+        "region": "MN",
+        "station": "An Giang",
+        "created_at": "2026-01-17T18:18:01.010790"
+      },
+      {
+        "id": 27,
+        "date": "2026-01-01",
+        "region": "MN",
+        "station": "Bình Thuận",
+        "created_at": "2026-01-17T18:18:02.356230"
+      },
+      {
+        "id": 25,
+        "date": "2026-01-01",
+        "region": "MN",
+        "station": "Tây Ninh",
+        "created_at": "2026-01-17T18:17:59.726631"
+      },
+      {
+        "id": 28,
+        "date": "2026-01-01",
+        "region": "MT",
+        "station": "Bình Định",
+        "created_at": "2026-01-17T18:18:14.725618"
+      },
+      {
+        "id": 30,
+        "date": "2026-01-01",
+        "region": "MT",
+        "station": "Quảng Bình",
+        "created_at": "2026-01-17T18:18:15.397455"
+      },
+      {
+        "id": 29,
+        "date": "2026-01-01",
+        "region": "MT",
+        "station": "Quảng Trị",
+        "created_at": "2026-01-17T18:18:15.076797"
+      },
+      {
+        "id": 11579,
+        "date": "2026-01-02",
+        "region": "MB",
+        "station": "Hải Phòng",
+        "created_at": "2026-02-09T21:07:36.986289"
+      },
+      {
+        "id": 21,
+        "date": "2026-01-02",
+        "region": "MN",
+        "station": "Bình Dương",
+        "created_at": "2026-01-17T18:01:30.448769"
+      },
+      {
+        "id": 22,
+        "date": "2026-01-02",
+        "region": "MN",
+        "station": "Trà Vinh",
+        "created_at": "2026-01-17T18:01:31.322849"
+      },
+      {
+        "id": 20,
+        "date": "2026-01-02",
+        "region": "MN",
+        "station": "Vĩnh Long",
+        "created_at": "2026-01-17T18:01:30.397046"
+      },
+      {
+        "id": 23,
+        "date": "2026-01-02",
+        "region": "MT",
+        "station": "Gia Lai",
+        "created_at": "2026-01-17T18:01:51.282961"
+      },
+      {
+        "id": 24,
+        "date": "2026-01-02",
+        "region": "MT",
+        "station": "Ninh Thuận",
+        "created_at": "2026-01-17T18:01:52.767148"
+      },
+      {
+        "id": 11580,
+        "date": "2026-01-03",
+        "region": "MB",
+        "station": "Nam Định",
+        "created_at": "2026-02-09T21:07:36.986352"
+      },
+      {
+        "id": 5511,
+        "date": "2026-01-03",
+        "region": "MN",
+        "station": "Bình Phước",
+        "created_at": "2026-02-09T21:07:35.681315"
+      },
+      {
+        "id": 5512,
+        "date": "2026-01-03",
+        "region": "MN",
+        "station": "Hậu Giang",
+        "created_at": "2026-02-09T21:07:35.681363"
+      },
+      {
+        "id": 5510,
+        "date": "2026-01-03",
+        "region": "MN",
+        "station": "Long An",
+        "created_at": "2026-02-09T21:07:35.681267"
+      },
+      {
+        "id": 5509,
+        "date": "2026-01-03",
+        "region": "MN",
+        "station": "TP. HCM",
+        "created_at": "2026-02-09T21:07:35.681217"
+      },
+      {
+        "id": 9729,
+        "date": "2026-01-03",
+        "region": "MT",
+        "station": "Quảng Ngãi",
+        "created_at": "2026-02-09T21:07:36.504243"
+      },
+      {
+        "id": 9728,
+        "date": "2026-01-03",
+        "region": "MT",
+        "station": "Đà Nẵng",
+        "created_at": "2026-02-09T21:07:36.504194"
+      }
+    ],
+    "rowid_id_gaps_2026_count": 17,
+    "rowid_id_gaps_after_14449_count": 0,
+    "rowid_id_gaps_2026": [
+      {
+        "from_id": 31,
+        "to_id": 54,
+        "missing_count": 22
+      },
+      {
+        "from_id": 61,
+        "to_id": 65,
+        "missing_count": 3
+      },
+      {
+        "from_id": 69,
+        "to_id": 76,
+        "missing_count": 6
+      },
+      {
+        "from_id": 93,
+        "to_id": 5509,
+        "missing_count": 5415
+      },
+      {
+        "from_id": 5546,
+        "to_id": 9728,
+        "missing_count": 4181
+      },
+      {
+        "from_id": 9756,
+        "to_id": 11579,
+        "missing_count": 1822
+      },
+      {
+        "from_id": 11591,
+        "to_id": 11593,
+        "missing_count": 1
+      },
+      {
+        "from_id": 11593,
+        "to_id": 11597,
+        "missing_count": 3
+      },
+      {
+        "from_id": 11728,
+        "to_id": 13417,
+        "missing_count": 1688
+      },
+      {
+        "from_id": 13417,
+        "to_id": 13421,
+        "missing_count": 3
+      },
+      {
+        "from_id": 13460,
+        "to_id": 13801,
+        "missing_count": 340
+      },
+      {
+        "from_id": 13803,
+        "to_id": 13864,
+        "missing_count": 60
+      },
+      {
+        "from_id": 13865,
+        "to_id": 14204,
+        "missing_count": 338
+      },
+      {
+        "from_id": 14370,
+        "to_id": 14372,
+        "missing_count": 1
+      },
+      {
+        "from_id": 14437,
+        "to_id": 14441,
+        "missing_count": 3
+      },
+      {
+        "from_id": 14443,
+        "to_id": 14446,
+        "missing_count": 2
+      },
+      {
+        "from_id": 14447,
+        "to_id": 14449,
+        "missing_count": 1
+      }
+    ],
+    "rowid_non_monotonic_date_transitions_count": 10,
+    "rowid_non_monotonic_transitions_sample": [
+      {
+        "prev_rowid": 19,
+        "prev_date": "2026-01-17",
+        "rowid": 20,
+        "date": "2026-01-02",
+        "region": "MN",
+        "station": "Vĩnh Long"
+      },
+      {
+        "prev_rowid": 24,
+        "prev_date": "2026-01-02",
+        "rowid": 25,
+        "date": "2026-01-01",
+        "region": "MN",
+        "station": "Tây Ninh"
+      },
+      {
+        "prev_rowid": 54,
+        "prev_date": "2026-01-17",
+        "rowid": 55,
+        "date": "2026-01-15",
+        "region": "MN",
+        "station": "Tây Ninh"
+      },
+      {
+        "prev_rowid": 93,
+        "prev_date": "2026-02-09",
+        "rowid": 5509,
+        "date": "2026-01-03",
+        "region": "MN",
+        "station": "TP. HCM"
+      },
+      {
+        "prev_rowid": 5546,
+        "prev_date": "2026-01-14",
+        "rowid": 9728,
+        "date": "2026-01-03",
+        "region": "MT",
+        "station": "Đà Nẵng"
+      },
+      {
+        "prev_rowid": 9756,
+        "prev_date": "2026-01-14",
+        "rowid": 11579,
+        "date": "2026-01-02",
+        "region": "MB",
+        "station": "Hải Phòng"
+      },
+      {
+        "prev_rowid": 11659,
+        "prev_date": "2026-02-08",
+        "rowid": 11660,
+        "date": "2026-01-20",
+        "region": "MT",
+        "station": "Đắk Lắk"
+      },
+      {
+        "prev_rowid": 11708,
+        "prev_date": "2026-02-08",
+        "rowid": 11709,
+        "date": "2026-01-20",
+        "region": "MB",
+        "station": "Quảng Ninh"
+      },
+      {
+        "prev_rowid": 11728,
+        "prev_date": "2026-02-08",
+        "rowid": 13417,
+        "date": "2026-01-19",
+        "region": "MB",
+        "station": "Hà Nội"
+      },
+      {
+        "prev_rowid": 14285,
+        "prev_date": "2026-03-01",
+        "rowid": 14286,
+        "date": "2026-02-28",
+        "region": "MN",
+        "station": "Long An"
+      }
+    ],
+    "rowid_non_contiguous_dates_count": 37,
+    "rowid_non_contiguous_dates": [
+      "2026-01-02",
+      "2026-01-03",
+      "2026-01-04",
+      "2026-01-05",
+      "2026-01-06",
+      "2026-01-07",
+      "2026-01-08",
+      "2026-01-09",
+      "2026-01-10",
+      "2026-01-11",
+      "2026-01-12",
+      "2026-01-13",
+      "2026-01-14",
+      "2026-01-16",
+      "2026-01-17",
+      "2026-01-19",
+      "2026-01-20",
+      "2026-01-21",
+      "2026-01-22",
+      "2026-01-23"
+    ],
+    "within_day_rowid_vs_reg_station_unordered_days": 364,
+    "within_day_unordered_sample": [
+      {
+        "date": "2026-01-01",
+        "by_rowid": [
+          [
+            "MN",
+            "Tây Ninh"
+          ],
+          [
+            "MN",
+            "An Giang"
+          ],
+          [
+            "MN",
+            "Bình Thuận"
+          ],
+          [
+            "MT",
+            "Bình Định"
+          ],
+          [
+            "MT",
+            "Quảng Trị"
+          ],
+          [
+            "MT",
+            "Quảng Bình"
+          ],
+          [
+            "MB",
+            "Hà Nội"
+          ]
+        ],
+        "by_reg_station": [
+          [
+            "MB",
+            "Hà Nội"
+          ],
+          [
+            "MN",
+            "An Giang"
+          ],
+          [
+            "MN",
+            "Bình Thuận"
+          ],
+          [
+            "MN",
+            "Tây Ninh"
+          ],
+          [
+            "MT",
+            "Bình Định"
+          ],
+          [
+            "MT",
+            "Quảng Bình"
+          ],
+          [
+            "MT",
+            "Quảng Trị"
+          ]
+        ]
+      },
+      {
+        "date": "2026-01-02",
+        "by_rowid": [
+          [
+            "MN",
+            "Vĩnh Long"
+          ],
+          [
+            "MN",
+            "Bình Dương"
+          ],
+          [
+            "MN",
+            "Trà Vinh"
+          ],
+          [
+            "MT",
+            "Gia Lai"
+          ],
+          [
+            "MT",
+            "Ninh Thuận"
+          ],
+          [
+            "MB",
+            "Hải Phòng"
+          ]
+        ],
+        "by_reg_station": [
+          [
+            "MB",
+            "Hải Phòng"
+          ],
+          [
+            "MN",
+            "Bình Dương"
+          ],
+          [
+            "MN",
+            "Trà Vinh"
+          ],
+          [
+            "MN",
+            "Vĩnh Long"
+          ],
+          [
+            "MT",
+            "Gia Lai"
+          ],
+          [
+            "MT",
+            "Ninh Thuận"
+          ]
+        ]
+      },
+      {
+        "date": "2026-01-03",
+        "by_rowid": [
+          [
+            "MN",
+            "TP. HCM"
+          ],
+          [
+            "MN",
+            "Long An"
+          ],
+          [
+            "MN",
+            "Bình Phước"
+          ],
+          [
+            "MN",
+            "Hậu Giang"
+          ],
+          [
+            "MT",
+            "Đà Nẵng"
+          ],
+          [
+            "MT",
+            "Quảng Ngãi"
+          ],
+          [
+            "MT",
+            "Đắk Nông"
+          ],
+          [
+            "MB",
+            "Nam Định"
+          ]
+        ],
+        "by_reg_station": [
+          [
+            "MB",
+            "Nam Định"
+          ],
+          [
+            "MN",
+            "Bình Phước"
+          ],
+          [
+            "MN",
+            "Hậu Giang"
+          ],
+          [
+            "MN",
+            "Long An"
+          ],
+          [
+            "MN",
+            "TP. HCM"
+          ],
+          [
+            "MT",
+            "Quảng Ngãi"
+          ],
+          [
+            "MT",
+            "Đà Nẵng"
+          ],
+          [
+            "MT",
+            "Đắk Nông"
+          ]
+        ]
+      },
+      {
+        "date": "2026-01-04",
+        "by_rowid": [
+          [
+            "MN",
+            "Tiền Giang"
+          ],
+          [
+            "MN",
+            "Kiên Giang"
+          ],
+          [
+            "MN",
+            "Đà Lạt"
+          ],
+          [
+            "MT",
+            "Kon Tum"
+          ],
+          [
+            "MT",
+            "Khánh Hòa"
+          ],
+          [
+            "MT",
+            "Thừa Thiên Huế"
+          ],
+          [
+            "MB",
+            "Thái Bình"
+          ]
+        ],
+        "by_reg_station": [
+          [
+            "MB",
+            "Thái Bình"
+          ],
+          [
+            "MN",
+            "Kiên Giang"
+          ],
+          [
+            "MN",
+            "Tiền Giang"
+          ],
+          [
+            "MN",
+            "Đà Lạt"
+          ],
+          [
+            "MT",
+            "Khánh Hòa"
+          ],
+          [
+            "MT",
+            "Kon Tum"
+          ],
+          [
+            "MT",
+            "Thừa Thiên Huế"
+          ]
+        ]
+      },
+      {
+        "date": "2026-01-05",
+        "by_rowid": [
+          [
+            "MN",
+            "TP. HCM"
+          ],
+          [
+            "MN",
+            "Đồng Tháp"
+          ],
+          [
+            "MN",
+            "Cà Mau"
+          ],
+          [
+            "MT",
+            "Phú Yên"
+          ],
+          [
+            "MT",
+            "Thừa Thiên Huế"
+          ],
+          [
+            "MB",
+            "Hà Nội"
+          ]
+        ],
+        "by_reg_station": [
+          [
+            "MB",
+            "Hà Nội"
+          ],
+          [
+            "MN",
+            "Cà Mau"
+          ],
+          [
+            "MN",
+            "TP. HCM"
+          ],
+          [
+            "MN",
+            "Đồng Tháp"
+          ],
+          [
+            "MT",
+            "Phú Yên"
+          ],
+          [
+            "MT",
+            "Thừa Thiên Huế"
+          ]
+        ]
+      },
+      {
+        "date": "2026-01-06",
+        "by_rowid": [
+          [
+            "MN",
+            "Bến Tre"
+          ],
+          [
+            "MN",
+            "Vũng Tàu"
+          ],
+          [
+            "MN",
+            "Bạc Liêu"
+          ],
+          [
+            "MT",
+            "Đắk Lắk"
+          ],
+          [
+            "MT",
+            "Quảng Nam"
+          ],
+          [
+            "MB",
+            "Quảng Ninh"
+          ]
+        ],
+        "by_reg_station": [
+          [
+            "MB",
+            "Quảng Ninh"
+          ],
+          [
+            "MN",
+            "Bạc Liêu"
+          ],
+          [
+            "MN",
+            "Bến Tre"
+          ],
+          [
+            "MN",
+            "Vũng Tàu"
+          ],
+          [
+            "MT",
+            "Quảng Nam"
+          ],
+          [
+            "MT",
+            "Đắk Lắk"
+          ]
+        ]
+      },
+      {
+        "date": "2026-01-07",
+        "by_rowid": [
+          [
+            "MN",
+            "Đồng Nai"
+          ],
+          [
+            "MN",
+            "Cần Thơ"
+          ],
+          [
+            "MN",
+            "Sóc Trăng"
+          ],
+          [
+            "MT",
+            "Đà Nẵng"
+          ],
+          [
+            "MT",
+            "Khánh Hòa"
+          ],
+          [
+            "MB",
+            "Bắc Ninh"
+          ]
+        ],
+        "by_reg_station": [
+          [
+            "MB",
+            "Bắc Ninh"
+          ],
+          [
+            "MN",
+            "Cần Thơ"
+          ],
+          [
+            "MN",
+            "Sóc Trăng"
+          ],
+          [
+            "MN",
+            "Đồng Nai"
+          ],
+          [
+            "MT",
+            "Khánh Hòa"
+          ],
+          [
+            "MT",
+            "Đà Nẵng"
+          ]
+        ]
+      },
+      {
+        "date": "2026-01-08",
+        "by_rowid": [
+          [
+            "MN",
+            "Tây Ninh"
+          ],
+          [
+            "MN",
+            "An Giang"
+          ],
+          [
+            "MN",
+            "Bình Thuận"
+          ],
+          [
+            "MT",
+            "Bình Định"
+          ],
+          [
+            "MT",
+            "Quảng Trị"
+          ],
+          [
+            "MT",
+            "Quảng Bình"
+          ],
+          [
+            "MB",
+            "Hà Nội"
+          ]
+        ],
+        "by_reg_station": [
+          [
+            "MB",
+            "Hà Nội"
+          ],
+          [
+            "MN",
+            "An Giang"
+          ],
+          [
+            "MN",
+            "Bình Thuận"
+          ],
+          [
+            "MN",
+            "Tây Ninh"
+          ],
+          [
+            "MT",
+            "Bình Định"
+          ],
+          [
+            "MT",
+            "Quảng Bình"
+          ],
+          [
+            "MT",
+            "Quảng Trị"
+          ]
+        ]
+      },
+      {
+        "date": "2026-01-09",
+        "by_rowid": [
+          [
+            "MN",
+            "Vĩnh Long"
+          ],
+          [
+            "MN",
+            "Bình Dương"
+          ],
+          [
+            "MN",
+            "Trà Vinh"
+          ],
+          [
+            "MT",
+            "Gia Lai"
+          ],
+          [
+            "MT",
+            "Ninh Thuận"
+          ],
+          [
+            "MB",
+            "Hải Phòng"
+          ]
+        ],
+        "by_reg_station": [
+          [
+            "MB",
+            "Hải Phòng"
+          ],
+          [
+            "MN",
+            "Bình Dương"
+          ],
+          [
+            "MN",
+            "Trà Vinh"
+          ],
+          [
+            "MN",
+            "Vĩnh Long"
+          ],
+          [
+            "MT",
+            "Gia Lai"
+          ],
+          [
+            "MT",
+            "Ninh Thuận"
+          ]
+        ]
+      },
+      {
+        "date": "2026-01-10",
+        "by_rowid": [
+          [
+            "MN",
+            "TP. HCM"
+          ],
+          [
+            "MN",
+            "Long An"
+          ],
+          [
+            "MN",
+            "Bình Phước"
+          ],
+          [
+            "MN",
+            "Hậu Giang"
+          ],
+          [
+            "MT",
+            "Đà Nẵng"
+          ],
+          [
+            "MT",
+            "Quảng Ngãi"
+          ],
+          [
+            "MT",
+            "Đắk Nông"
+          ],
+          [
+            "MB",
+            "Nam Định"
+          ]
+        ],
+        "by_reg_station": [
+          [
+            "MB",
+            "Nam Định"
+          ],
+          [
+            "MN",
+            "Bình Phước"
+          ],
+          [
+            "MN",
+            "Hậu Giang"
+          ],
+          [
+            "MN",
+            "Long An"
+          ],
+          [
+            "MN",
+            "TP. HCM"
+          ],
+          [
+            "MT",
+            "Quảng Ngãi"
+          ],
+          [
+            "MT",
+            "Đà Nẵng"
+          ],
+          [
+            "MT",
+            "Đắk Nông"
+          ]
+        ]
+      }
+    ],
+    "ml_t1_impact_note": "364/364 ngay trong 2026-01-01..2026-12-30 co thu tu rowid trong ngay khac (region ASC, station ASC); day la nguyen nhan khien truy van ORDER BY date DESC LIMIT cua ML-T1 nhay cam voi thu tu chen."
+  },
+  "task1_fu539_7_cells_trace": {
+    "naming_note": "6 o khac ban cong bo (Nhóm A) + 1 o mau thuan nguon Da Nang 02/09 G4 (Nhóm B — CHUA KET LUAN SAI, KHONG SUA).",
+    "total_cells_traced": 7,
+    "cells_group_a": 6,
+    "cells_group_b": 1,
+    "cells": [
+      {
+        "code": "DC-20261011-KH-DB",
+        "group": "A_KHAC_CONG_BO",
+        "verify_status": "DA_XAC_MINH",
+        "date": "2026-10-11",
+        "region": "MT",
+        "station": "Khánh Hòa",
+        "prize": "DB",
+        "expected_id": 15762,
+        "live_id_match": true,
+        "live_prize_value_match": true,
+        "live_created_at": "2026-10-11T17:30:00.777381+07:00",
+        "db_value": "718519",
+        "pub_value": "158572",
+        "alt_value": null,
+        "old_tail": "19",
+        "new_tail": "72",
+        "tail2_changes": true,
+        "old_tail_unique_same_day": false,
+        "new_tail_already_present_same_day": true,
+        "meta_training_csv": {
+          "in_date_window": true,
+          "old_tail_in_candidates": false,
+          "old_tail_stored_hit": null,
+          "new_tail_in_candidates": true,
+          "new_tail_stored_hit": 1,
+          "label_flips_if_corrected": []
+        },
+        "lstm_data_npz": {
+          "in_target_dates": true,
+          "y_old_stored": 1,
+          "y_new_stored": 1,
+          "y_flips_if_corrected": [],
+          "later_dates_potentially_using_in_x_seq": 35
+        },
+        "predictions": {
+          "total_rows": 12,
+          "models_predicting_old_tail": [],
+          "models_predicting_new_tail": [
+            "combo-no-token",
+            "random-forest",
+            "smart-ensemble",
+            "xgboost"
+          ],
+          "n_models_predicting_old_tail": 0,
+          "n_models_predicting_new_tail": 4
+        },
+        "model_daily_eval": {
+          "total_rows": 12,
+          "models_with_old_tail": [],
+          "models_with_new_tail": [
+            "combo-no-token",
+            "random-forest",
+            "smart-ensemble",
+            "xgboost"
+          ],
+          "bt_affected_if_corrected": [
+            {
+              "model": "combo-no-token",
+              "bt_number": "72",
+              "bt_hit_stored": 1
+            },
+            {
+              "model": "random-forest",
+              "bt_number": "72",
+              "bt_hit_stored": 1
+            }
+          ]
+        },
+        "tail_db_spill_note": "tail_db đổi 19→72 trên (2026-10-11, MT)"
+      },
+      {
+        "code": "DC-20261018-KG-G3",
+        "group": "A_KHAC_CONG_BO",
+        "verify_status": "CAN_TO_CONG_TY_GOC",
+        "date": "2026-10-18",
+        "region": "MN",
+        "station": "Kiên Giang",
+        "prize": "G3",
+        "expected_id": 15806,
+        "live_id_match": true,
+        "live_prize_value_match": true,
+        "live_created_at": "2026-10-18T16:35:36.041016+07:00",
+        "db_value": "33429",
+        "pub_value": "33439",
+        "alt_value": null,
+        "old_tail": "29",
+        "new_tail": "39",
+        "tail2_changes": true,
+        "old_tail_unique_same_day": true,
+        "new_tail_already_present_same_day": false,
+        "meta_training_csv": {
+          "in_date_window": true,
+          "old_tail_in_candidates": true,
+          "old_tail_stored_hit": 1,
+          "new_tail_in_candidates": true,
+          "new_tail_stored_hit": 0,
+          "label_flips_if_corrected": [
+            {
+              "tail": "29",
+              "from": 1,
+              "to": 0
+            },
+            {
+              "tail": "39",
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        "lstm_data_npz": {
+          "in_target_dates": true,
+          "y_old_stored": 1,
+          "y_new_stored": 0,
+          "y_flips_if_corrected": [
+            {
+              "tail": "29",
+              "from": 1,
+              "to": 0
+            },
+            {
+              "tail": "39",
+              "from": 0,
+              "to": 1
+            }
+          ],
+          "later_dates_potentially_using_in_x_seq": 35
+        },
+        "predictions": {
+          "total_rows": 12,
+          "models_predicting_old_tail": [],
+          "models_predicting_new_tail": [],
+          "n_models_predicting_old_tail": 0,
+          "n_models_predicting_new_tail": 0
+        },
+        "model_daily_eval": {
+          "total_rows": 12,
+          "models_with_old_tail": [],
+          "models_with_new_tail": [],
+          "bt_affected_if_corrected": []
+        },
+        "tail_db_spill_note": null
+      },
+      {
+        "code": "DC-20261023-VL-G4",
+        "group": "A_KHAC_CONG_BO",
+        "verify_status": "DA_XAC_MINH",
+        "date": "2026-10-23",
+        "region": "MN",
+        "station": "Vĩnh Long",
+        "prize": "G4",
+        "expected_id": 15837,
+        "live_id_match": true,
+        "live_prize_value_match": true,
+        "live_created_at": "2026-10-23T16:39:39.023294+07:00",
+        "db_value": "87992",
+        "pub_value": "87962",
+        "alt_value": null,
+        "old_tail": "92",
+        "new_tail": "62",
+        "tail2_changes": true,
+        "old_tail_unique_same_day": true,
+        "new_tail_already_present_same_day": true,
+        "meta_training_csv": {
+          "in_date_window": true,
+          "old_tail_in_candidates": false,
+          "old_tail_stored_hit": null,
+          "new_tail_in_candidates": false,
+          "new_tail_stored_hit": null,
+          "label_flips_if_corrected": []
+        },
+        "lstm_data_npz": {
+          "in_target_dates": true,
+          "y_old_stored": 1,
+          "y_new_stored": 1,
+          "y_flips_if_corrected": [
+            {
+              "tail": "92",
+              "from": 1,
+              "to": 0
+            }
+          ],
+          "later_dates_potentially_using_in_x_seq": 35
+        },
+        "predictions": {
+          "total_rows": 12,
+          "models_predicting_old_tail": [],
+          "models_predicting_new_tail": [],
+          "n_models_predicting_old_tail": 0,
+          "n_models_predicting_new_tail": 0
+        },
+        "model_daily_eval": {
+          "total_rows": 12,
+          "models_with_old_tail": [],
+          "models_with_new_tail": [],
+          "bt_affected_if_corrected": []
+        },
+        "tail_db_spill_note": null
+      },
+      {
+        "code": "DC-20261119-BD-DB",
+        "group": "A_KHAC_CONG_BO",
+        "verify_status": "DA_XAC_MINH",
+        "date": "2026-11-19",
+        "region": "MT",
+        "station": "Bình Định",
+        "prize": "DB",
+        "expected_id": 16017,
+        "live_id_match": true,
+        "live_prize_value_match": true,
+        "live_created_at": "2026-11-19T17:30:01.631243+07:00",
+        "db_value": "690583",
+        "pub_value": "690593",
+        "alt_value": null,
+        "old_tail": "83",
+        "new_tail": "93",
+        "tail2_changes": true,
+        "old_tail_unique_same_day": true,
+        "new_tail_already_present_same_day": true,
+        "meta_training_csv": {
+          "in_date_window": true,
+          "old_tail_in_candidates": true,
+          "old_tail_stored_hit": 1,
+          "new_tail_in_candidates": false,
+          "new_tail_stored_hit": null,
+          "label_flips_if_corrected": [
+            {
+              "tail": "83",
+              "from": 1,
+              "to": 0
+            }
+          ]
+        },
+        "lstm_data_npz": {
+          "in_target_dates": true,
+          "y_old_stored": 1,
+          "y_new_stored": 1,
+          "y_flips_if_corrected": [
+            {
+              "tail": "83",
+              "from": 1,
+              "to": 0
+            }
+          ],
+          "later_dates_potentially_using_in_x_seq": 35
+        },
+        "predictions": {
+          "total_rows": 11,
+          "models_predicting_old_tail": [],
+          "models_predicting_new_tail": [
+            "combo-no-token",
+            "lstm",
+            "smart-ensemble"
+          ],
+          "n_models_predicting_old_tail": 0,
+          "n_models_predicting_new_tail": 3
+        },
+        "model_daily_eval": {
+          "total_rows": 11,
+          "models_with_old_tail": [],
+          "models_with_new_tail": [
+            "combo-no-token",
+            "lstm",
+            "smart-ensemble"
+          ],
+          "bt_affected_if_corrected": [
+            {
+              "model": "lstm",
+              "bt_number": "93",
+              "bt_hit_stored": 1
+            },
+            {
+              "model": "smart-ensemble",
+              "bt_number": "93",
+              "bt_hit_stored": 1
+            }
+          ]
+        },
+        "tail_db_spill_note": "tail_db đổi 83→93 trên (2026-11-19, MT)"
+      },
+      {
+        "code": "DC-20261121-BP-G3",
+        "group": "A_KHAC_CONG_BO",
+        "verify_status": "DA_XAC_MINH",
+        "date": "2026-11-21",
+        "region": "MN",
+        "station": "Bình Phước",
+        "prize": "G3",
+        "expected_id": 16029,
+        "live_id_match": true,
+        "live_prize_value_match": true,
+        "live_created_at": "2026-11-21T16:40:40.626126+07:00",
+        "db_value": "09268",
+        "pub_value": "09269",
+        "alt_value": null,
+        "old_tail": "68",
+        "new_tail": "69",
+        "tail2_changes": true,
+        "old_tail_unique_same_day": false,
+        "new_tail_already_present_same_day": false,
+        "meta_training_csv": {
+          "in_date_window": true,
+          "old_tail_in_candidates": false,
+          "old_tail_stored_hit": null,
+          "new_tail_in_candidates": false,
+          "new_tail_stored_hit": null,
+          "label_flips_if_corrected": []
+        },
+        "lstm_data_npz": {
+          "in_target_dates": true,
+          "y_old_stored": 1,
+          "y_new_stored": 0,
+          "y_flips_if_corrected": [
+            {
+              "tail": "69",
+              "from": 0,
+              "to": 1
+            }
+          ],
+          "later_dates_potentially_using_in_x_seq": 35
+        },
+        "predictions": {
+          "total_rows": 10,
+          "models_predicting_old_tail": [],
+          "models_predicting_new_tail": [],
+          "n_models_predicting_old_tail": 0,
+          "n_models_predicting_new_tail": 0
+        },
+        "model_daily_eval": {
+          "total_rows": 10,
+          "models_with_old_tail": [],
+          "models_with_new_tail": [],
+          "bt_affected_if_corrected": []
+        },
+        "tail_db_spill_note": null
+      },
+      {
+        "code": "DC-20261217-BD-DB",
+        "group": "A_KHAC_CONG_BO",
+        "verify_status": "DA_XAC_MINH",
+        "date": "2026-12-17",
+        "region": "MT",
+        "station": "Bình Định",
+        "prize": "DB",
+        "expected_id": 16201,
+        "live_id_match": true,
+        "live_prize_value_match": true,
+        "live_created_at": "2026-12-17T17:30:01.288815+07:00",
+        "db_value": "443427",
+        "pub_value": "443472",
+        "alt_value": null,
+        "old_tail": "27",
+        "new_tail": "72",
+        "tail2_changes": true,
+        "old_tail_unique_same_day": true,
+        "new_tail_already_present_same_day": false,
+        "meta_training_csv": {
+          "in_date_window": true,
+          "old_tail_in_candidates": true,
+          "old_tail_stored_hit": 1,
+          "new_tail_in_candidates": false,
+          "new_tail_stored_hit": null,
+          "label_flips_if_corrected": [
+            {
+              "tail": "27",
+              "from": 1,
+              "to": 0
+            }
+          ]
+        },
+        "lstm_data_npz": {
+          "in_target_dates": true,
+          "y_old_stored": 1,
+          "y_new_stored": 0,
+          "y_flips_if_corrected": [
+            {
+              "tail": "27",
+              "from": 1,
+              "to": 0
+            },
+            {
+              "tail": "72",
+              "from": 0,
+              "to": 1
+            }
+          ],
+          "later_dates_potentially_using_in_x_seq": 9
+        },
+        "predictions": {
+          "total_rows": 11,
+          "models_predicting_old_tail": [],
+          "models_predicting_new_tail": [],
+          "n_models_predicting_old_tail": 0,
+          "n_models_predicting_new_tail": 0
+        },
+        "model_daily_eval": {
+          "total_rows": 11,
+          "models_with_old_tail": [],
+          "models_with_new_tail": [],
+          "bt_affected_if_corrected": []
+        },
+        "tail_db_spill_note": "tail_db đổi 27→72 trên (2026-12-17, MT)"
+      },
+      {
+        "code": "DC-20260902-DN-G4",
+        "group": "B_MAU_THUAN_NGUON",
+        "verify_status": "MAU_THUAN_NGUON",
+        "date": "2026-09-02",
+        "region": "MT",
+        "station": "Đà Nẵng",
+        "prize": "G4",
+        "expected_id": 15505,
+        "live_id_match": true,
+        "live_prize_value_match": true,
+        "live_created_at": "2026-09-02T17:30:00.709029+07:00",
+        "db_value": "28849",
+        "pub_value": null,
+        "alt_value": "29949",
+        "old_tail": "49",
+        "new_tail": "49",
+        "tail2_changes": false,
+        "old_tail_unique_same_day": false,
+        "new_tail_already_present_same_day": true,
+        "meta_training_csv": {
+          "in_date_window": true,
+          "old_tail_in_candidates": false,
+          "old_tail_stored_hit": null,
+          "new_tail_in_candidates": false,
+          "new_tail_stored_hit": null,
+          "label_flips_if_corrected": []
+        },
+        "lstm_data_npz": {
+          "in_target_dates": true,
+          "y_old_stored": 1,
+          "y_new_stored": 1,
+          "y_flips_if_corrected": [],
+          "later_dates_potentially_using_in_x_seq": 35
+        },
+        "predictions": {
+          "total_rows": 27,
+          "models_predicting_old_tail": [],
+          "models_predicting_new_tail": [],
+          "n_models_predicting_old_tail": 0,
+          "n_models_predicting_new_tail": 0
+        },
+        "model_daily_eval": {
+          "total_rows": 27,
+          "models_with_old_tail": [],
+          "models_with_new_tail": [],
+          "bt_affected_if_corrected": []
+        },
+        "tail_db_spill_note": null
+      }
+    ]
+  },
+  "task2_backend_lottery_results_audit": {
+    "statistical_analyzer_get_recent_results_sig": "(region: str, target_date: str, days: int = 30, exclude_non_play: bool = True) -> List[Dict]",
+    "lstm_data_builder_calls_get_recent_results": true,
+    "lstm_data_builder_inherits_exclude_non_play_default_true": true,
+    "meta_data_collector_get_actual_tails_filters_excluded": true,
+    "remaining_live_ml_gap": "web/backend/meta_data_collector.py:_get_cross_region_momentum (L261 SELECT prizes_json ... khong loc is_excluded_play_station)",
+    "live_ml_pipeline_files": [
+      {
+        "file": "station_identity.py",
+        "sha256_lf": "245822c600701287f4bc3a4e6270d948013520e1d9e032cc2c63275b6d78c11e",
+        "sha16_lf": "245822c600701287",
+        "mtime_vn": "2026-12-28T22:49:56.405767+07:00",
+        "uses_is_excluded_play_station": true,
+        "uses_filter_play_stations": true,
+        "direct_sql_from_lottery_results": false,
+        "hit_count": 6,
+        "hits": [
+          {
+            "line": 4,
+            "code": "It intentionally does not mutate historical `lottery_results`; callers should"
+          },
+          {
+            "line": 106,
+            "code": "# V11006 — 41 đài ĐANG SỐNG, đọc từ `lottery_results` ngày 06/08/2026."
+          },
+          {
+            "line": 395,
+            "code": "# Giữ nguyên Bến Tre trong `lottery_results` thô; chỉ loại khỏi phạm vi dự đoán, nhãn ML,"
+          },
+          {
+            "line": 423,
+            "code": "def is_excluded_play_station(region: Any, date_or_weekday: Any, station: Any) -> bool:"
+          },
+          {
+            "line": 440,
+            "code": "if is_excluded_play_station(region, date_or_weekday, canon):"
+          },
+          {
+            "line": 455,
+            "code": "if reg and dt and st and is_excluded_play_station(reg, dt, st):"
+          }
+        ]
+      },
+      {
+        "file": "statistical_analyzer.py",
+        "sha256_lf": "decc917f8d9f60b0921b39669cde8807e2a6d7db9db6a578a068518206a134a3",
+        "sha16_lf": "decc917f8d9f60b0",
+        "mtime_vn": "2026-12-28T22:49:56.405767+07:00",
+        "uses_is_excluded_play_station": true,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": true,
+        "hit_count": 7,
+        "hits": [
+          {
+            "line": 7,
+            "code": "DATA SOURCE: SQLite DB (lottery_results table) — SSOT"
+          },
+          {
+            "line": 55,
+            "code": "def get_recent_results(region: str, target_date: str, days: int = 30, exclude_non_play: bool = True) -> List[Dict]:"
+          },
+          {
+            "line": 75,
+            "code": "FROM lottery_results"
+          },
+          {
+            "line": 80,
+            "code": "from station_identity import is_excluded_play_station"
+          },
+          {
+            "line": 84,
+            "code": "if exclude_non_play and is_excluded_play_station(region, row_dict['date'], row_dict['station']):"
+          },
+          {
+            "line": 723,
+            "code": "DATA SOURCE: SQLite DB (lottery_results table)."
+          },
+          {
+            "line": 736,
+            "code": "results = get_recent_results(region, target_date, days)"
+          }
+        ]
+      },
+      {
+        "file": "meta_data_collector.py",
+        "sha256_lf": "38342e00e49a479f2184d2f4c69bea52ef447d5495fa528f4077eec256ba0744",
+        "sha16_lf": "38342e00e49a479f",
+        "mtime_vn": "2026-12-28T22:49:56.405767+07:00",
+        "uses_is_excluded_play_station": true,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": true,
+        "hit_count": 10,
+        "hits": [
+          {
+            "line": 28,
+            "code": "get_recent_results, extract_all_tails, extract_tails_by_date,"
+          },
+          {
+            "line": 85,
+            "code": "def get_actual_tails_for_date(region: str, date_str: str) -> set:"
+          },
+          {
+            "line": 92,
+            "code": "from station_identity import is_excluded_play_station"
+          },
+          {
+            "line": 94,
+            "code": "SELECT station, prizes_json FROM lottery_results"
+          },
+          {
+            "line": 100,
+            "code": "if is_excluded_play_station(region, date_str, row['station']):"
+          },
+          {
+            "line": 126,
+            "code": "SELECT DISTINCT date FROM lottery_results"
+          },
+          {
+            "line": 261,
+            "code": "SELECT prizes_json FROM lottery_results"
+          },
+          {
+            "line": 453,
+            "code": "Chỉ đọc kết quả có ngày < target_date (get_recent_results) — không rò kết quả ngày đích. `actual_tails` chỉ để gắn nhãn"
+          },
+          {
+            "line": 455,
+            "code": "results = get_recent_results(region, target_date, days=analysis_depth)"
+          },
+          {
+            "line": 592,
+            "code": "actual_tails = get_actual_tails_for_date(region, target_date)"
+          }
+        ]
+      },
+      {
+        "file": "meta_learner.py",
+        "sha256_lf": "af48f7b446d7b2a4a2eb23059308113d59699a632feba80189ec0a6d595155d4",
+        "sha16_lf": "af48f7b446d7b2a4",
+        "mtime_vn": "2026-06-01T00:05:05.211590+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": false,
+        "hit_count": 0,
+        "hits": []
+      },
+      {
+        "file": "ml_models.py",
+        "sha256_lf": "cf5d46a6c63acf404eaab78f49c530baa3b4c1cded16d34fdf07347c7d721dc5",
+        "sha16_lf": "cf5d46a6c63acf40",
+        "mtime_vn": "2026-06-01T00:05:05.215590+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": false,
+        "hit_count": 0,
+        "hits": []
+      },
+      {
+        "file": "meta_predict.py",
+        "sha256_lf": "bef7f4df0cf812f0d349140bcc4a73100deef43bcb22507ba967ded88ceeebbe",
+        "sha16_lf": "bef7f4df0cf812f0",
+        "mtime_vn": "2026-12-02T09:29:26.901727+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": false,
+        "hit_count": 0,
+        "hits": []
+      },
+      {
+        "file": "ml_predict.py",
+        "sha256_lf": "d982806c3ffb21e34dbca045bbe81525a7d07b79f1b4e012af2c9b520b9d8570",
+        "sha16_lf": "d982806c3ffb21e3",
+        "mtime_vn": "2026-06-01T00:05:05.215590+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": false,
+        "hit_count": 0,
+        "hits": []
+      },
+      {
+        "file": "lstm_data_builder.py",
+        "sha256_lf": "d27bf54e28a666c5ca84940d715d008557d7db7a3c62d7f0b9297cc59c27d654",
+        "sha16_lf": "d27bf54e28a666c5",
+        "mtime_vn": "2026-12-02T09:29:25.469724+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": false,
+        "hit_count": 5,
+        "hits": [
+          {
+            "line": 34,
+            "code": "def get_all_tails_by_date(region: str, truoc_ngay: str = None):"
+          },
+          {
+            "line": 42,
+            "code": "from statistical_analyzer import get_recent_results, extract_tails_by_date"
+          },
+          {
+            "line": 46,
+            "code": "results = get_recent_results(region, truoc_ngay or vn_now().strftime('%Y-%m-%d'), 2200)"
+          },
+          {
+            "line": 251,
+            "code": "tails_by_date = get_all_tails_by_date(region, truoc_ngay=truoc_ngay)"
+          },
+          {
+            "line": 287,
+            "code": "get_recent_results, extract_tails_by_date as extract_tbd"
+          }
+        ]
+      },
+      {
+        "file": "lstm_model.py",
+        "sha256_lf": "b41e29d23cf38010fa878b643d2a14e8ad7fecd25b6280a38f09afd52c69a364",
+        "sha16_lf": "b41e29d23cf38010",
+        "mtime_vn": "2026-08-01T23:58:09.402575+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": false,
+        "hit_count": 0,
+        "hits": []
+      },
+      {
+        "file": "lstm_predict.py",
+        "sha256_lf": "5851eabf98cd4639fe7853431ae8d85ccfde3d4bf45eec9523766f6afbae91da",
+        "sha16_lf": "5851eabf98cd4639",
+        "mtime_vn": "2026-12-02T09:29:25.925725+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": false,
+        "hit_count": 2,
+        "hits": [
+          {
+            "line": 149,
+            "code": "from lstm_data_builder import get_all_tails_by_date, tails_to_vector"
+          },
+          {
+            "line": 151,
+            "code": "tails_by_date = get_all_tails_by_date(region)"
+          }
+        ]
+      },
+      {
+        "file": "_retrain_all.py",
+        "sha256_lf": "af3fbb69751a3e6c1b1aa312d0206e82271d87ed7e03eab8eff712050ed677fd",
+        "sha16_lf": "af3fbb69751a3e6c",
+        "mtime_vn": "2026-08-01T23:58:09.258574+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": false,
+        "hit_count": 0,
+        "hits": []
+      },
+      {
+        "file": "_v10646_retrain_guard.py",
+        "sha256_lf": "aaa22a642f70d93bc997392d8ff618a1ae1325390fa8d5bedf6e4a1e60722163",
+        "sha16_lf": "aaa22a642f70d93b",
+        "mtime_vn": "2026-09-13T21:11:18.231364+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": false,
+        "hit_count": 0,
+        "hits": []
+      }
+    ],
+    "auxiliary_files": [
+      {
+        "file": "backtester.py",
+        "sha256_lf": "6a8a16549a4ddfdb158a3d8e064d3ff92ea89b0d5b629d55ad9e1cb2f99004e4",
+        "sha16_lf": "6a8a16549a4ddfdb",
+        "mtime_vn": "2026-08-08T20:09:51.039801+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": true,
+        "hit_count": 5,
+        "hits": [
+          {
+            "line": 38,
+            "code": "def get_actual_tails(date_str: str, region: str) -> List[str]:"
+          },
+          {
+            "line": 51,
+            "code": "FROM lottery_results"
+          },
+          {
+            "line": 104,
+            "code": "query = \"SELECT DISTINCT date FROM lottery_results WHERE region = ?\""
+          },
+          {
+            "line": 203,
+            "code": "actual_tails = get_actual_tails(test_date, region)"
+          },
+          {
+            "line": 459,
+            "code": "actual_tails = get_actual_tails(pred_date, pred_region)"
+          }
+        ]
+      },
+      {
+        "file": "ensemble_predict.py",
+        "sha256_lf": "aa27fed708bcbfc0c2795420bcfbf3af014bc51cfd3446a22f91648c86104662",
+        "sha16_lf": "aa27fed708bcbfc0",
+        "mtime_vn": "2026-06-01T00:05:05.207589+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": false,
+        "hit_count": 5,
+        "hits": [
+          {
+            "line": 31,
+            "code": "get_recent_results, extract_all_tails, extract_tails_by_date,"
+          },
+          {
+            "line": 138,
+            "code": "from lstm_data_builder import get_all_tails_by_date, tails_to_vector"
+          },
+          {
+            "line": 157,
+            "code": "tails_by_date = get_all_tails_by_date(region)"
+          },
+          {
+            "line": 437,
+            "code": "from backtester import get_available_dates, get_actual_tails"
+          },
+          {
+            "line": 518,
+            "code": "actual = get_actual_tails(d, region)"
+          }
+        ]
+      },
+      {
+        "file": "cross_region.py",
+        "sha256_lf": "7582203ed37677e8cf3a05f08fe00ed70446db5fdd9d483e54de3f21a0d07118",
+        "sha16_lf": "7582203ed37677e8",
+        "mtime_vn": "2026-12-04T18:51:33.397953+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": false,
+        "hit_count": 5,
+        "hits": [
+          {
+            "line": 25,
+            "code": "get_recent_results, extract_all_tails, extract_tails_by_date,"
+          },
+          {
+            "line": 28,
+            "code": "from backtester import get_actual_tails, get_available_dates"
+          },
+          {
+            "line": 47,
+            "code": "# We resolve raw aliases (e.g. legacy short spellings still living in lottery_results)"
+          },
+          {
+            "line": 146,
+            "code": "results = get_recent_results(reg, target_date, days=history_days)"
+          },
+          {
+            "line": 292,
+            "code": "actual = get_actual_tails(d, region)"
+          }
+        ]
+      },
+      {
+        "file": "combo_super.py",
+        "sha256_lf": "6d609660a47ac2184968510b42a3a809e0a1a2300d9053d31de2542290570711",
+        "sha16_lf": "6d609660a47ac218",
+        "mtime_vn": "2026-12-07T21:18:49.360912+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": false,
+        "hit_count": 15,
+        "hits": [
+          {
+            "line": 615,
+            "code": "get_recent_results, extract_all_tails, extract_tails_by_date,"
+          },
+          {
+            "line": 623,
+            "code": "results = get_recent_results(target_region, date_str, days=statistical_depth)"
+          },
+          {
+            "line": 804,
+            "code": "from database import get_connection, get_prediction, get_lottery_results"
+          },
+          {
+            "line": 812,
+            "code": "actual_results = get_lottery_results(date_str, target_region)"
+          },
+          {
+            "line": 895,
+            "code": "from database import get_lottery_results"
+          },
+          {
+            "line": 902,
+            "code": "mn_results = get_lottery_results(date_str, 'MN')"
+          },
+          {
+            "line": 912,
+            "code": "mb_results = get_lottery_results(prev_date, 'MB')"
+          },
+          {
+            "line": 920,
+            "code": "mt_results = get_lottery_results(date_str, 'MT')"
+          },
+          {
+            "line": 928,
+            "code": "mn_results = get_lottery_results(date_str, 'MN')"
+          },
+          {
+            "line": 939,
+            "code": "mb_results = get_lottery_results(prev_date, 'MB')"
+          },
+          {
+            "line": 948,
+            "code": "mt_results = get_lottery_results(prev_date, 'MT')"
+          },
+          {
+            "line": 957,
+            "code": "mn_results = get_lottery_results(prev_date, 'MN')"
+          },
+          {
+            "line": 1546,
+            "code": "# Nguồn KQ chỉ còn dùng cho phần lý giải (selected_source_prizes) + source_regions — chỉ đọc lottery_results"
+          },
+          {
+            "line": 1931,
+            "code": "from database import get_pattern_rules, get_lottery_results"
+          },
+          {
+            "line": 2006,
+            "code": "results = get_lottery_results(check_date.strftime('%Y-%m-%d'), sr)"
+          }
+        ]
+      },
+      {
+        "file": "post_filter.py",
+        "sha256_lf": "aa5483b50e6834ee57659ebbba13d9a0192ba36c68b7f899438fe49d19f3a23b",
+        "sha16_lf": "aa5483b50e6834ee",
+        "mtime_vn": "2026-08-21T19:58:48.288324+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": false,
+        "hit_count": 2,
+        "hits": [
+          {
+            "line": 50,
+            "code": "get_recent_results, extract_all_tails, extract_tails_by_date,"
+          },
+          {
+            "line": 65,
+            "code": "results = get_recent_results(target_region, date_str, days=statistical_depth)"
+          }
+        ]
+      },
+      {
+        "file": "feature_engineering.py",
+        "sha256_lf": "c28c6bf4b37848548223d514adc1140f4a6b1c0b224640618bbd4e06cda7c7f0",
+        "sha16_lf": "c28c6bf4b3784854",
+        "mtime_vn": "2026-12-03T18:46:28.959057+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": true,
+        "hit_count": 2,
+        "hits": [
+          {
+            "line": 46,
+            "code": "FROM lottery_results"
+          },
+          {
+            "line": 205,
+            "code": "FROM lottery_results"
+          }
+        ]
+      },
+      {
+        "file": "run_full_training.py",
+        "sha256_lf": "6092a4fe080cbd9f4f5e900185c376144d5e835f75932c5120d664619482f1ba",
+        "sha16_lf": "6092a4fe080cbd9f",
+        "mtime_vn": "2026-06-01T00:05:05.219589+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": true,
+        "hit_count": 4,
+        "hits": [
+          {
+            "line": 103,
+            "code": "SELECT DISTINCT date FROM lottery_results"
+          },
+          {
+            "line": 112,
+            "code": "from database import get_lottery_results, get_all_tails_from_results"
+          },
+          {
+            "line": 113,
+            "code": "results = get_lottery_results(date_str, region)"
+          },
+          {
+            "line": 117,
+            "code": "all_tails = get_all_tails_from_results(results)['all']"
+          }
+        ]
+      },
+      {
+        "file": "run_backfill_training.py",
+        "sha256_lf": "0feeee145081f103b0f9a061b8ebd38414644210e96c107dcf336665a314730d",
+        "sha16_lf": "0feeee145081f103",
+        "mtime_vn": "2026-06-01T00:05:05.219589+07:00",
+        "uses_is_excluded_play_station": false,
+        "uses_filter_play_stations": false,
+        "direct_sql_from_lottery_results": true,
+        "hit_count": 5,
+        "hits": [
+          {
+            "line": 29,
+            "code": "\"\"\"Get last N_DAYS distinct dates from lottery_results (before today).\"\"\""
+          },
+          {
+            "line": 35,
+            "code": "SELECT DISTINCT date FROM lottery_results"
+          },
+          {
+            "line": 45,
+            "code": "def get_all_tails(date_str, region):"
+          },
+          {
+            "line": 51,
+            "code": "SELECT prizes_json FROM lottery_results"
+          },
+          {
+            "line": 258,
+            "code": "actual_tails = get_all_tails(date_str, region)"
+          }
+        ]
+      }
+    ]
+  },
+  "task3_rm15_and_ram_rebuild": {
+    "leakage_classification_note": "Ban chat F-BT la SAI LECH DINH NGHIA NHAN MUC TIEU (label-definition mismatch: nhan huan luyen giu Ben Tre Thu Ba trong khi luat cham loai Ben Tre), KHONG PHAI ro ri nhan tuong lai (future label leakage).",
+    "excluded_play_stations_check": {
+      "MN_by_weekday": {
+        "0": [],
+        "1": [
+          "Bến Tre"
+        ],
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": [],
+        "6": []
+      },
+      "MT_MB_any_excluded": {
+        "MT": false,
+        "MB": false
+      }
+    },
+    "rm15_cross_region_momentum": {
+      "mt_2026_12_30_prev_only": {
+        "region": "MT",
+        "target_date": "2026-12-30",
+        "include_same_day": false,
+        "fetched_row_count": 70,
+        "fetched_date_range": [
+          "2026-12-13",
+          "2026-12-29"
+        ],
+        "bt_tuesday_rows_in_window_pre": 3,
+        "bt_tuesday_rows_in_window_post": 0,
+        "bt_tuesday_rows_in_window": [
+          {
+            "date": "2026-12-29",
+            "station": "Bến Tre",
+            "n_tails": 16
+          },
+          {
+            "date": "2026-12-22",
+            "station": "Bến Tre",
+            "n_tails": 16
+          },
+          {
+            "date": "2026-12-15",
+            "station": "Bến Tre",
+            "n_tails": 18
+          }
+        ],
+        "bt_20261229_only_tails": [
+          "13",
+          "21",
+          "24",
+          "31",
+          "42",
+          "47",
+          "50",
+          "51",
+          "54",
+          "69",
+          "72",
+          "81",
+          "98"
+        ],
+        "bt_20261229_only_count": 13,
+        "bt_only_in_entire_window_tails": [],
+        "bt_only_in_entire_window_count": 0,
+        "pre_has_bt_20261229_only_tails": [
+          "13",
+          "21",
+          "24",
+          "31",
+          "42",
+          "47",
+          "50",
+          "51",
+          "54",
+          "69",
+          "72",
+          "81",
+          "98"
+        ],
+        "pre_has_bt_20261229_only_count": 13,
+        "post_has_bt_20261229_only_tails": [
+          "13",
+          "21",
+          "24",
+          "31",
+          "42",
+          "47",
+          "50",
+          "51",
+          "54",
+          "69",
+          "72",
+          "81",
+          "98"
+        ],
+        "post_has_bt_20261229_only_count": 13,
+        "bt_20261229_only_raw_count_from_bt_rows_pre": {
+          "13": 1,
+          "21": 1,
+          "24": 1,
+          "31": 1,
+          "42": 1,
+          "47": 2,
+          "50": 2,
+          "51": 1,
+          "54": 1,
+          "69": 1,
+          "72": 1,
+          "81": 1,
+          "98": 1
+        },
+        "bt_20261229_only_raw_count_from_bt_rows_post": {
+          "13": 0,
+          "21": 0,
+          "24": 0,
+          "31": 0,
+          "42": 0,
+          "47": 0,
+          "50": 0,
+          "51": 0,
+          "54": 0,
+          "69": 0,
+          "72": 0,
+          "81": 0,
+          "98": 0
+        },
+        "pre_has_bt_only_window_count": 0,
+        "post_has_bt_only_window_count": 0,
+        "pre_key_count": 100,
+        "post_key_count": 100,
+        "max_abs_diff": 0.125,
+        "n_keys_changed": 42
+      },
+      "mt_2026_12_29_include_same_day": {
+        "region": "MT",
+        "target_date": "2026-12-29",
+        "include_same_day": true,
+        "fetched_row_count": 70,
+        "fetched_date_range": [
+          "2026-12-12",
+          "2026-12-29"
+        ],
+        "bt_tuesday_rows_in_window_pre": 3,
+        "bt_tuesday_rows_in_window_post": 0,
+        "bt_tuesday_rows_in_window": [
+          {
+            "date": "2026-12-29",
+            "station": "Bến Tre",
+            "n_tails": 16
+          },
+          {
+            "date": "2026-12-22",
+            "station": "Bến Tre",
+            "n_tails": 16
+          },
+          {
+            "date": "2026-12-15",
+            "station": "Bến Tre",
+            "n_tails": 18
+          }
+        ],
+        "bt_20261229_only_tails": [
+          "13",
+          "21",
+          "24",
+          "31",
+          "42",
+          "47",
+          "50",
+          "51",
+          "54",
+          "69",
+          "72",
+          "81",
+          "98"
+        ],
+        "bt_20261229_only_count": 13,
+        "bt_only_in_entire_window_tails": [],
+        "bt_only_in_entire_window_count": 0,
+        "pre_has_bt_20261229_only_tails": [
+          "13",
+          "21",
+          "24",
+          "31",
+          "42",
+          "47",
+          "50",
+          "51",
+          "54",
+          "69",
+          "72",
+          "81",
+          "98"
+        ],
+        "pre_has_bt_20261229_only_count": 13,
+        "post_has_bt_20261229_only_tails": [
+          "13",
+          "21",
+          "24",
+          "31",
+          "42",
+          "47",
+          "50",
+          "51",
+          "54",
+          "69",
+          "72",
+          "81",
+          "98"
+        ],
+        "post_has_bt_20261229_only_count": 13,
+        "bt_20261229_only_raw_count_from_bt_rows_pre": {
+          "13": 1,
+          "21": 1,
+          "24": 1,
+          "31": 1,
+          "42": 1,
+          "47": 2,
+          "50": 2,
+          "51": 1,
+          "54": 1,
+          "69": 1,
+          "72": 1,
+          "81": 1,
+          "98": 1
+        },
+        "bt_20261229_only_raw_count_from_bt_rows_post": {
+          "13": 0,
+          "21": 0,
+          "24": 0,
+          "31": 0,
+          "42": 0,
+          "47": 0,
+          "50": 0,
+          "51": 0,
+          "54": 0,
+          "69": 0,
+          "72": 0,
+          "81": 0,
+          "98": 0
+        },
+        "pre_has_bt_only_window_count": 0,
+        "post_has_bt_only_window_count": 0,
+        "pre_key_count": 100,
+        "post_key_count": 100,
+        "max_abs_diff": 0.125,
+        "n_keys_changed": 42
+      },
+      "mt_2026_12_29_prev_only": {
+        "region": "MT",
+        "target_date": "2026-12-29",
+        "include_same_day": false,
+        "fetched_row_count": 70,
+        "fetched_date_range": [
+          "2026-12-12",
+          "2026-12-28"
+        ],
+        "bt_tuesday_rows_in_window_pre": 2,
+        "bt_tuesday_rows_in_window_post": 0,
+        "bt_tuesday_rows_in_window": [
+          {
+            "date": "2026-12-22",
+            "station": "Bến Tre",
+            "n_tails": 16
+          },
+          {
+            "date": "2026-12-15",
+            "station": "Bến Tre",
+            "n_tails": 18
+          }
+        ],
+        "bt_20261229_only_tails": [
+          "13",
+          "21",
+          "24",
+          "31",
+          "42",
+          "47",
+          "50",
+          "51",
+          "54",
+          "69",
+          "72",
+          "81",
+          "98"
+        ],
+        "bt_20261229_only_count": 13,
+        "bt_only_in_entire_window_tails": [],
+        "bt_only_in_entire_window_count": 0,
+        "pre_has_bt_20261229_only_tails": [
+          "13",
+          "21",
+          "24",
+          "31",
+          "42",
+          "47",
+          "50",
+          "51",
+          "54",
+          "69",
+          "72",
+          "81",
+          "98"
+        ],
+        "pre_has_bt_20261229_only_count": 13,
+        "post_has_bt_20261229_only_tails": [
+          "13",
+          "21",
+          "24",
+          "31",
+          "42",
+          "47",
+          "50",
+          "51",
+          "54",
+          "69",
+          "72",
+          "81",
+          "98"
+        ],
+        "post_has_bt_20261229_only_count": 13,
+        "bt_20261229_only_raw_count_from_bt_rows_pre": {
+          "13": 0,
+          "21": 0,
+          "24": 0,
+          "31": 0,
+          "42": 0,
+          "47": 1,
+          "50": 1,
+          "51": 0,
+          "54": 0,
+          "69": 0,
+          "72": 0,
+          "81": 0,
+          "98": 0
+        },
+        "bt_20261229_only_raw_count_from_bt_rows_post": {
+          "13": 0,
+          "21": 0,
+          "24": 0,
+          "31": 0,
+          "42": 0,
+          "47": 0,
+          "50": 0,
+          "51": 0,
+          "54": 0,
+          "69": 0,
+          "72": 0,
+          "81": 0,
+          "98": 0
+        },
+        "pre_has_bt_only_window_count": 0,
+        "post_has_bt_only_window_count": 0,
+        "pre_key_count": 100,
+        "post_key_count": 100,
+        "max_abs_diff": 0.08,
+        "n_keys_changed": 31
+      },
+      "isolated_2026_12_29_single_day_rm15": {
+        "description": "Co lap duy nhat 3 dai MN ngay Thu Ba 2026-12-29 (Ben Tre, Vung Tau, Bac Lieu) trong SQLite in-memory.",
+        "bt_only_tails_count": 13,
+        "bt_only_tails": [
+          "13",
+          "21",
+          "24",
+          "31",
+          "42",
+          "47",
+          "50",
+          "51",
+          "54",
+          "69",
+          "72",
+          "81",
+          "98"
+        ],
+        "mt_2026_12_30_prev_only": {
+          "pre_bt_only_present": [
+            "13",
+            "21",
+            "24",
+            "31",
+            "42",
+            "47",
+            "50",
+            "51",
+            "54",
+            "69",
+            "72",
+            "81",
+            "98"
+          ],
+          "pre_bt_only_count": 13,
+          "post_bt_only_present": [],
+          "post_bt_only_count": 0
+        },
+        "mt_2026_12_29_include_same_day": {
+          "pre_bt_only_present": [
+            "13",
+            "21",
+            "24",
+            "31",
+            "42",
+            "47",
+            "50",
+            "51",
+            "54",
+            "69",
+            "72",
+            "81",
+            "98"
+          ],
+          "pre_bt_only_count": 13,
+          "post_bt_only_present": [],
+          "post_bt_only_count": 0
+        }
+      },
+      "bt_2026_12_29_only_13_tails_detail_on_mt_30": [
+        {
+          "tail": "13",
+          "pre_val": 0.25,
+          "post_val": 0.208,
+          "delta": -0.042
+        },
+        {
+          "tail": "21",
+          "pre_val": 0.583,
+          "post_val": 0.542,
+          "delta": -0.041
+        },
+        {
+          "tail": "24",
+          "pre_val": 0.5,
+          "post_val": 0.458,
+          "delta": -0.042
+        },
+        {
+          "tail": "31",
+          "pre_val": 0.417,
+          "post_val": 0.375,
+          "delta": -0.042
+        },
+        {
+          "tail": "42",
+          "pre_val": 0.583,
+          "post_val": 0.542,
+          "delta": -0.041
+        },
+        {
+          "tail": "47",
+          "pre_val": 0.458,
+          "post_val": 0.375,
+          "delta": -0.083
+        },
+        {
+          "tail": "50",
+          "pre_val": 0.583,
+          "post_val": 0.5,
+          "delta": -0.083
+        },
+        {
+          "tail": "51",
+          "pre_val": 0.5,
+          "post_val": 0.458,
+          "delta": -0.042
+        },
+        {
+          "tail": "54",
+          "pre_val": 0.542,
+          "post_val": 0.5,
+          "delta": -0.042
+        },
+        {
+          "tail": "69",
+          "pre_val": 0.542,
+          "post_val": 0.5,
+          "delta": -0.042
+        },
+        {
+          "tail": "72",
+          "pre_val": 0.542,
+          "post_val": 0.5,
+          "delta": -0.042
+        },
+        {
+          "tail": "81",
+          "pre_val": 0.667,
+          "post_val": 0.625,
+          "delta": -0.042
+        },
+        {
+          "tail": "98",
+          "pre_val": 0.75,
+          "post_val": 0.708,
+          "delta": -0.042
+        }
+      ],
+      "bt_2026_12_29_only_13_tails_detail_on_mt_29_same_day": [
+        {
+          "tail": "13",
+          "pre_val": 0.25,
+          "post_val": 0.208,
+          "delta": -0.042
+        },
+        {
+          "tail": "21",
+          "pre_val": 0.583,
+          "post_val": 0.542,
+          "delta": -0.041
+        },
+        {
+          "tail": "24",
+          "pre_val": 0.5,
+          "post_val": 0.458,
+          "delta": -0.042
+        },
+        {
+          "tail": "31",
+          "pre_val": 0.458,
+          "post_val": 0.417,
+          "delta": -0.041
+        },
+        {
+          "tail": "42",
+          "pre_val": 0.583,
+          "post_val": 0.542,
+          "delta": -0.041
+        },
+        {
+          "tail": "47",
+          "pre_val": 0.458,
+          "post_val": 0.375,
+          "delta": -0.083
+        },
+        {
+          "tail": "50",
+          "pre_val": 0.583,
+          "post_val": 0.5,
+          "delta": -0.083
+        },
+        {
+          "tail": "51",
+          "pre_val": 0.5,
+          "post_val": 0.458,
+          "delta": -0.042
+        },
+        {
+          "tail": "54",
+          "pre_val": 0.5,
+          "post_val": 0.458,
+          "delta": -0.042
+        },
+        {
+          "tail": "69",
+          "pre_val": 0.542,
+          "post_val": 0.5,
+          "delta": -0.042
+        },
+        {
+          "tail": "72",
+          "pre_val": 0.542,
+          "post_val": 0.5,
+          "delta": -0.042
+        },
+        {
+          "tail": "81",
+          "pre_val": 0.625,
+          "post_val": 0.583,
+          "delta": -0.042
+        },
+        {
+          "tail": "98",
+          "pre_val": 0.75,
+          "post_val": 0.708,
+          "delta": -0.042
+        }
+      ],
+      "non_tuesday_diff_2026_12_01_to_30": {
+        "MN": {
+          "n_non_tuesday_dates_checked": 25,
+          "n_dates_with_diff": 0,
+          "max_abs_diff": 0.0,
+          "note": "MN/MB khong lay MN lam adjacent nen luon max_diff == 0.0."
+        },
+        "MB": {
+          "n_non_tuesday_dates_checked": 25,
+          "n_dates_with_diff": 0,
+          "max_abs_diff": 0.0,
+          "note": "MN/MB khong lay MN lam adjacent nen luon max_diff == 0.0."
+        },
+        "MT": {
+          "n_non_tuesday_dates_checked": 25,
+          "n_dates_with_diff": 25,
+          "max_abs_diff": 0.143,
+          "note": "MT lay MN trong cua so LIMIT 70 (~17 ngay) nen ngay khong phai Thu Ba cua MT van chua 2-3 ngay Thu Ba MN trong cua so lookback."
+        }
+      }
+    },
+    "ram_rebuild_meta_training_mn_csv": {
+      "live_csv_pre_fbt": {
+        "mtime_vn": "2026-12-27T02:00:37.063169+07:00",
+        "date_range": [
+          "2026-03-02",
+          "2026-12-26"
+        ],
+        "total_rows": 12000,
+        "tuesday_dates": 43,
+        "tuesday_rows": 1720,
+        "tuesday_pos_total": 740,
+        "tuesday_pos_bentre_only": 211,
+        "tuesday_pos_bentre_only_pct": 28.51
+      },
+      "rebuilt_ram_post_fbt": {
+        "date_range": [
+          "2026-03-02",
+          "2026-12-26"
+        ],
+        "distinct_dates": 300,
+        "total_rows": 12000,
+        "tuesday_dates": 43,
+        "tuesday_rows": 1720,
+        "tuesday_pos_total": 533,
+        "tuesday_pos_bentre_only": 0,
+        "tuesday_pos_bentre_only_pct": 0.0
+      },
+      "diff_vs_live_csv": {
+        "rows_added_or_removed": 0,
+        "label_hit_changed_count": 165,
+        "feature_cols_changed_counts": {
+          "freq_count": 4841,
+          "freq_z_score": 9819,
+          "freq_deviation": 9885,
+          "zone_encoded": 1667,
+          "freq_x_gan": 4841,
+          "trend_x_zone": 1768,
+          "total_score": 5655,
+          "convergence_score": 5453,
+          "trend_score": 1530,
+          "trend_momentum": 1407,
+          "stat_rank": 8322,
+          "in_top10": 1016,
+          "rolling_freq_14d": 1891,
+          "lag_7_hits": 1086,
+          "rolling_freq_7d": 1086,
+          "trend_encoded": 451,
+          "in_top20": 1322,
+          "dow_rank": 204,
+          "gan_score_w": 540,
+          "gan_vs_avg": 3095,
+          "recency_score": 203,
+          "gan_days": 319,
+          "lag_1_hit": 152,
+          "lag_3_hits": 485,
+          "consecutive_hits": 257
+        }
+      }
+    },
+    "ram_rebuild_lstm_data_mn_npz": {
+      "live_npz_pre_fbt": {
+        "mtime_vn": "2026-12-27T02:02:08.423481+07:00",
+        "date_range": [
+          "2025-08-14",
+          "2026-12-26"
+        ],
+        "x_seq_shape": [
+          500,
+          30,
+          100
+        ],
+        "x_meta_shape": [
+          500,
+          28
+        ],
+        "y_shape": [
+          500,
+          100
+        ],
+        "tuesday_dates": 71,
+        "tuesday_pos_total": 2928,
+        "tuesday_pos_bentre_only": 791,
+        "tuesday_pos_bentre_only_pct": 27.02
+      },
+      "rebuilt_ram_post_fbt": {
+        "date_range": [
+          "2025-08-14",
+          "2026-12-26"
+        ],
+        "distinct_dates": 500,
+        "x_seq_shape": [
+          500,
+          30,
+          100
+        ],
+        "x_meta_shape": [
+          500,
+          28
+        ],
+        "y_shape": [
+          500,
+          100
+        ],
+        "tuesday_dates": 71,
+        "tuesday_pos_total": 2137,
+        "tuesday_pos_bentre_only": 0,
+        "tuesday_pos_bentre_only_pct": 0.0
+      }
+    },
+    "train_serve_feature_parity": {
+      "tree_meta_feature_cols_count": 28,
+      "cases": [
+        {
+          "region": "MN",
+          "date": "2026-12-22",
+          "train_count_with_neg": 40,
+          "serve_count_no_neg": 30,
+          "common_tail_count": 30,
+          "missing_serve_tails": 0,
+          "max_abs_diff_all_feature_cols": 0.0,
+          "n_feature_diffs": 0
+        },
+        {
+          "region": "MN",
+          "date": "2026-12-23",
+          "train_count_with_neg": 40,
+          "serve_count_no_neg": 30,
+          "common_tail_count": 30,
+          "missing_serve_tails": 0,
+          "max_abs_diff_all_feature_cols": 0.0,
+          "n_feature_diffs": 0
+        },
+        {
+          "region": "MN",
+          "date": "2026-12-29",
+          "train_count_with_neg": 40,
+          "serve_count_no_neg": 30,
+          "common_tail_count": 30,
+          "missing_serve_tails": 0,
+          "max_abs_diff_all_feature_cols": 0.0,
+          "n_feature_diffs": 0
+        },
+        {
+          "region": "MT",
+          "date": "2026-12-29",
+          "train_count_with_neg": 40,
+          "serve_count_no_neg": 30,
+          "common_tail_count": 30,
+          "missing_serve_tails": 0,
+          "max_abs_diff_all_feature_cols": 0.0,
+          "n_feature_diffs": 0
+        },
+        {
+          "region": "MT",
+          "date": "2026-12-30",
+          "train_count_with_neg": 40,
+          "serve_count_no_neg": 30,
+          "common_tail_count": 30,
+          "missing_serve_tails": 0,
+          "max_abs_diff_all_feature_cols": 0.0,
+          "n_feature_diffs": 0
+        },
+        {
+          "region": "MB",
+          "date": "2026-12-29",
+          "train_count_with_neg": 40,
+          "serve_count_no_neg": 30,
+          "common_tail_count": 30,
+          "missing_serve_tails": 0,
+          "max_abs_diff_all_feature_cols": 0.0,
+          "n_feature_diffs": 0
+        },
+        {
+          "region": "MB",
+          "date": "2026-12-30",
+          "train_count_with_neg": 40,
+          "serve_count_no_neg": 30,
+          "common_tail_count": 30,
+          "missing_serve_tails": 0,
+          "max_abs_diff_all_feature_cols": 0.0,
+          "n_feature_diffs": 0
+        }
+      ],
+      "all_zero_diff": true,
+      "lstm_meta_parity_ok": true,
+      "lstm_meta_max_abs_diff": 0.0
+    }
+  },
+  "rm01_local_manifest": {
+    "exists": true,
+    "sync_completed_at": "2026-12-23T19:05:03.618574+07:00",
+    "age_hours_vs_now": 174.07,
+    "rm01_local_manifest_stale_gt_6h": true,
+    "rm01_mitigation": "Manifest local cu >6 gio (RM-01), KHONG dung DB local. Da ket noi truc tiep SQLite mode=ro + PRAGMA query_only=ON tren vietnix (tuoi du lieu 0,0 gio, 0 ghi)."
+  },
+  "patch_build_and_local_git_test": {
+    "diff_path": "e:\\Lottery_AI_Test\\docs\\phien_20261223\\ban_va_final_san_sang\\patch_f_bt_bo_sung_dong_bo_ml_mn_20261231.diff",
+    "diff_size_bytes": 968,
+    "diff_sha256_lf": "f0f2529c24588cae31aba725cffa46b84acb66983ca7e03b3190c5570e32925c",
+    "diff_sha16_lf": "f0f2529c24588cae",
+    "target_file": "web/backend/meta_data_collector.py",
+    "pre_sha256_lf": "38342e00e49a479f2184d2f4c69bea52ef447d5495fa528f4077eec256ba0744",
+    "pre_sha16_lf": "38342e00e49a479f",
+    "post_sha256_lf": "e05d353790e996a28c5090c41a641cb73b388582c0e65b7d4099568bd3af7d7e",
+    "post_sha16_lf": "e05d353790e996a2",
+    "git_apply_check_rc": 0,
+    "git_apply_check_rc_loose": 0,
+    "git_apply_rc": 0,
+    "applied_sha_matches_post": true,
+    "py_compile_ok": true,
+    "git_apply_reverse_check_rc": 0,
+    "rollback_1step_sha256_lf": "38342e00e49a479f2184d2f4c69bea52ef447d5495fa528f4077eec256ba0744",
+    "rollback_1step_exact_match": true,
+    "temp_dir_deleted": true
+  },
+  "constraints_honored": {
+    "paid_api_cost_usd": 0.0,
+    "edits_to_web": 0,
+    "vps_writes": 0,
+    "srv2277540_touched": 0,
+    "git_commit_or_push": 0,
+    "touched_locked_b_wave1_or_live_b": 0
+  },
+  "sec_audit": {
+    "root_hits": 0,
+    "ipv4_hits": 0,
+    "email_hits": 0,
+    "sk_hits": 0,
+    "bearer_hits": 0,
+    "aiza_hits": 0,
+    "github_pat_hits": 0,
+    "san_sang_hits": 0,
+    "sec_clean": true
+  }
+}

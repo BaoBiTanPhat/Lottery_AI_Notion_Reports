@@ -1,0 +1,591 @@
+{
+  "schema": "v11403_doi_e_f_ban_va_sdash_van_hanh/1.0",
+  "generated_at_vn": "2026-12-31T01:09:44+07:00",
+  "paid_api_cost_usd": 0.0,
+  "local_web_clean": true,
+  "vietnix_writes": 0,
+  "srv2277540_touched": false,
+  "git_commit_or_push": false,
+  "push_vietnix_called": false,
+  "team_e_patch_order_compatibility": {
+    "vietnix_modified": false,
+    "local_web_modified": false,
+    "patches": {
+      "f_prompt_c": {
+        "file": "patch_f_prompt_c_khong_cong_dup_total.diff",
+        "bytes_lf": 8130,
+        "sha256_lf": "ae80790558da1fb8a11932e8cfb7818fbd1e9017450696cd83ce604891959e66",
+        "sha16_lf": "ae80790558da1fb8"
+      },
+      "branch_b_pause": {
+        "file": "patch_fu493_pause_caller.diff",
+        "bytes_lf": 3357,
+        "sha256_lf": "1c534b1900cc5895d51fa113e34e6c48d91f199e2fba5cafb2f82f4b229c1883",
+        "sha16_lf": "1c534b1900cc5895"
+      },
+      "team_a_f_bt_bo_sung": {
+        "file": "patch_f_bt_bo_sung_dong_bo_ml_mn_20261231.diff",
+        "exists": true,
+        "bytes_lf": 968,
+        "sha256_lf": "f0f2529c24588cae31aba725cffa46b84acb66983ca7e03b3190c5570e32925c",
+        "sha16_lf": "f0f2529c24588cae"
+      }
+    },
+    "live_vietnix_pre_sha256_lf": {
+      "web/backend/main.py": {
+        "bytes_lf": 1050495,
+        "sha256_lf": "8a9a9040d0f1bce445a3301c2fceb934c79d02130facfbf8440bcbdfa35b6455",
+        "sha16_lf": "8a9a9040d0f1bce4"
+      },
+      "web/backend/scheduler.py": {
+        "bytes_lf": 503926,
+        "sha256_lf": "328b06da5e78b203971acb37c97db8e96e4edff182fe16b84f3d9311a5224077",
+        "sha16_lf": "328b06da5e78b203"
+      },
+      "web/backend/_v10646_retrain_guard.py": {
+        "bytes_lf": 8714,
+        "sha256_lf": "aaa22a642f70d93bc997392d8ff618a1ae1325390fa8d5bedf6e4a1e60722163",
+        "sha16_lf": "aaa22a642f70d93b"
+      },
+      "web/backend/meta_data_collector.py": {
+        "bytes_lf": 25221,
+        "sha256_lf": "38342e00e49a479f2184d2f4c69bea52ef447d5495fa528f4077eec256ba0744",
+        "sha16_lf": "38342e00e49a479f"
+      }
+    },
+    "order_1": {
+      "order": "F-PROMPT-C_ONLY",
+      "git_apply_check_rc": 0,
+      "git_apply_rc": 0,
+      "hunks": [
+        {
+          "hunk": 1,
+          "line": 10222,
+          "offset": 130
+        },
+        {
+          "hunk": 2,
+          "line": 10486,
+          "offset": 130
+        }
+      ],
+      "py_compile_ok": true,
+      "post_sha256_lf": {
+        "web/backend/main.py": {
+          "bytes_lf": 1054614,
+          "sha256_lf": "169abe2393530dba627995fb4bc6826e59bdae59ce4052431a00409cb4506fdd",
+          "sha16_lf": "169abe2393530dba"
+        },
+        "web/backend/scheduler.py": {
+          "bytes_lf": 503926,
+          "sha256_lf": "328b06da5e78b203971acb37c97db8e96e4edff182fe16b84f3d9311a5224077",
+          "sha16_lf": "328b06da5e78b203"
+        },
+        "web/backend/_v10646_retrain_guard.py": {
+          "bytes_lf": 8714,
+          "sha256_lf": "aaa22a642f70d93bc997392d8ff618a1ae1325390fa8d5bedf6e4a1e60722163",
+          "sha16_lf": "aaa22a642f70d93b"
+        },
+        "web/backend/meta_data_collector.py": {
+          "bytes_lf": 25221,
+          "sha256_lf": "38342e00e49a479f2184d2f4c69bea52ef447d5495fa528f4077eec256ba0744",
+          "sha16_lf": "38342e00e49a479f"
+        }
+      },
+      "unit_tests": {
+        "dup_20_20_pre_bt": "20",
+        "dup_20_20_pre_score_20": 0.7994,
+        "dup_20_20_post_bt": "39",
+        "dup_20_20_post_lo2": [
+          "39",
+          "20"
+        ],
+        "dup_20_20_post_score_20": 0.4275,
+        "dup_20_20_removed_double": 0.3719,
+        "dup_20_20_reasons": [
+          "DUPLICATE_SECONDARY_DROPPED"
+        ],
+        "dup_20_20_fixed": true,
+        "mal_105_45_pre_bt": "45",
+        "mal_105_45_post_bt": "31",
+        "mal_105_45_post_has_45": false,
+        "mal_105_45_reasons": [
+          "MALFORMED_OUTPUT",
+          "MALFORMED_OUTPUT"
+        ],
+        "mal_105_45_fixed": true,
+        "clean_pre_lo2": [
+          "59",
+          "14"
+        ],
+        "clean_post_lo2": [
+          "59",
+          "14"
+        ],
+        "clean_max_score_diff": 0.0,
+        "clean_exact_zero_diff": true,
+        "all_unit_pass": true
+      },
+      "rollback_exact_pre_match": true,
+      "pass": true
+    },
+    "order_2": {
+      "order": "BRANCH_B_THEN_F-PROMPT-C",
+      "step1_branch_b": {
+        "git_apply_check_rc": 0,
+        "git_apply_rc": 0,
+        "hunks": [
+          {
+            "hunk": 1,
+            "line": 8361,
+            "offset": 72
+          },
+          {
+            "hunk": 1,
+            "line": 6339,
+            "offset": 14
+          }
+        ],
+        "py_compile_ok": true,
+        "sha256_lf_after_b": {
+          "web/backend/main.py": {
+            "bytes_lf": 1050856,
+            "sha256_lf": "f127fd443e29f968d7d2bb5cda0f4c32d953dadcf0f49b866f1a13bdd5cc76be",
+            "sha16_lf": "f127fd443e29f968"
+          },
+          "web/backend/scheduler.py": {
+            "bytes_lf": 504439,
+            "sha256_lf": "c092979472953781cb96e2eeaf90e78f665defcfa0339829e8251688abe1a0e7",
+            "sha16_lf": "c092979472953781"
+          },
+          "web/backend/_v10646_retrain_guard.py": {
+            "bytes_lf": 9204,
+            "sha256_lf": "56f446b5072ac90724ffc3ce370a5c313acb32c2bf8e9934a5f9e0ecbb8d1acf",
+            "sha16_lf": "56f446b5072ac907"
+          },
+          "web/backend/meta_data_collector.py": {
+            "bytes_lf": 25221,
+            "sha256_lf": "38342e00e49a479f2184d2f4c69bea52ef447d5495fa528f4077eec256ba0744",
+            "sha16_lf": "38342e00e49a479f"
+          }
+        }
+      },
+      "step2_f_prompt_c": {
+        "git_apply_check_rc": 0,
+        "git_apply_rc": 0,
+        "hunks": [
+          {
+            "hunk": 1,
+            "line": 10229,
+            "offset": 137
+          },
+          {
+            "hunk": 2,
+            "line": 10493,
+            "offset": 137
+          }
+        ],
+        "py_compile_ok": true,
+        "pause_guard_intact_in_main_py": true,
+        "sha256_lf_after_b_and_fpc": {
+          "web/backend/main.py": {
+            "bytes_lf": 1054975,
+            "sha256_lf": "d1f78d8999d66fe202481faadfd19bd1e4b2442a173050173e1b9f266b6fc6d1",
+            "sha16_lf": "d1f78d8999d66fe2"
+          },
+          "web/backend/scheduler.py": {
+            "bytes_lf": 504439,
+            "sha256_lf": "c092979472953781cb96e2eeaf90e78f665defcfa0339829e8251688abe1a0e7",
+            "sha16_lf": "c092979472953781"
+          },
+          "web/backend/_v10646_retrain_guard.py": {
+            "bytes_lf": 9204,
+            "sha256_lf": "56f446b5072ac90724ffc3ce370a5c313acb32c2bf8e9934a5f9e0ecbb8d1acf",
+            "sha16_lf": "56f446b5072ac907"
+          },
+          "web/backend/meta_data_collector.py": {
+            "bytes_lf": 25221,
+            "sha256_lf": "38342e00e49a479f2184d2f4c69bea52ef447d5495fa528f4077eec256ba0744",
+            "sha16_lf": "38342e00e49a479f"
+          }
+        },
+        "unit_tests": {
+          "dup_20_20_pre_bt": "20",
+          "dup_20_20_pre_score_20": 0.7994,
+          "dup_20_20_post_bt": "39",
+          "dup_20_20_post_lo2": [
+            "39",
+            "20"
+          ],
+          "dup_20_20_post_score_20": 0.4275,
+          "dup_20_20_removed_double": 0.3719,
+          "dup_20_20_reasons": [
+            "DUPLICATE_SECONDARY_DROPPED"
+          ],
+          "dup_20_20_fixed": true,
+          "mal_105_45_pre_bt": "45",
+          "mal_105_45_post_bt": "31",
+          "mal_105_45_post_has_45": false,
+          "mal_105_45_reasons": [
+            "MALFORMED_OUTPUT",
+            "MALFORMED_OUTPUT"
+          ],
+          "mal_105_45_fixed": true,
+          "clean_pre_lo2": [
+            "59",
+            "14"
+          ],
+          "clean_post_lo2": [
+            "59",
+            "14"
+          ],
+          "clean_max_score_diff": 0.0,
+          "clean_exact_zero_diff": true,
+          "all_unit_pass": true
+        }
+      },
+      "rollback_exact_pre_match": true,
+      "pass": true
+    },
+    "order_3": {
+      "order": "BRANCH_B_THEN_F_BT_BO_SUNG_THEN_F-PROMPT-C",
+      "status": "EXECUTED",
+      "check_rcs": [
+        0,
+        0,
+        0
+      ],
+      "apply_rcs": [
+        0,
+        0,
+        0
+      ],
+      "py_compile_ok": true,
+      "post_sha256_lf": {
+        "web/backend/main.py": {
+          "bytes_lf": 1054975,
+          "sha256_lf": "d1f78d8999d66fe202481faadfd19bd1e4b2442a173050173e1b9f266b6fc6d1",
+          "sha16_lf": "d1f78d8999d66fe2"
+        },
+        "web/backend/scheduler.py": {
+          "bytes_lf": 504439,
+          "sha256_lf": "c092979472953781cb96e2eeaf90e78f665defcfa0339829e8251688abe1a0e7",
+          "sha16_lf": "c092979472953781"
+        },
+        "web/backend/_v10646_retrain_guard.py": {
+          "bytes_lf": 9204,
+          "sha256_lf": "56f446b5072ac90724ffc3ce370a5c313acb32c2bf8e9934a5f9e0ecbb8d1acf",
+          "sha16_lf": "56f446b5072ac907"
+        },
+        "web/backend/meta_data_collector.py": {
+          "bytes_lf": 25416,
+          "sha256_lf": "e05d353790e996a28c5090c41a641cb73b388582c0e65b7d4099568bd3af7d7e",
+          "sha16_lf": "e05d353790e996a2"
+        }
+      },
+      "unit_tests": {
+        "dup_20_20_pre_bt": "20",
+        "dup_20_20_pre_score_20": 0.7994,
+        "dup_20_20_post_bt": "39",
+        "dup_20_20_post_lo2": [
+          "39",
+          "20"
+        ],
+        "dup_20_20_post_score_20": 0.4275,
+        "dup_20_20_removed_double": 0.3719,
+        "dup_20_20_reasons": [
+          "DUPLICATE_SECONDARY_DROPPED"
+        ],
+        "dup_20_20_fixed": true,
+        "mal_105_45_pre_bt": "45",
+        "mal_105_45_post_bt": "31",
+        "mal_105_45_post_has_45": false,
+        "mal_105_45_reasons": [
+          "MALFORMED_OUTPUT",
+          "MALFORMED_OUTPUT"
+        ],
+        "mal_105_45_fixed": true,
+        "clean_pre_lo2": [
+          "59",
+          "14"
+        ],
+        "clean_post_lo2": [
+          "59",
+          "14"
+        ],
+        "clean_max_score_diff": 0.0,
+        "clean_exact_zero_diff": true,
+        "all_unit_pass": true
+      },
+      "rollback_exact_pre_match": true,
+      "pass": true
+    },
+    "temp_dir_removed": true
+  },
+  "team_f_sdash_opgap_drift_backup": {
+    "sdash_v13": {
+      "builder_version": "S-DASH v1.3",
+      "feed_schema": "webapp_admin_shadow_feed/1.1",
+      "primary_wave_id": "B-WAVE1",
+      "b_wave1_cells": 6,
+      "sv2_archive_label": "SV2-WAVE1 (DỪNG_SỚM_3_15)",
+      "sv2_archive_cells": 9,
+      "sv2_pooling_forbidden": true,
+      "test_verdict": "ALL_TESTS_PASS",
+      "test_passed": "17/17",
+      "dry_run_verdict": "DRY_RUN_PASS",
+      "push_vietnix_called": false,
+      "file_hashes_lf": {
+        "dung_goi_du_lieu_s_dash.py": {
+          "bytes_lf": 79663,
+          "sha256_lf": "d84d32e55e8063efa78511c76b150a3d0edd66e9418567a49838f42e92f3796f",
+          "sha16_lf": "d84d32e55e8063ef"
+        },
+        "day_goi_s_dash_sau_xo.py": {
+          "bytes_lf": 15819,
+          "sha256_lf": "0a185e648b32c62aa61b95a8fb3a5effb38682c73e6a78589ec1c17096f09550",
+          "sha16_lf": "0a185e648b32c62a"
+        },
+        "kiem_thu_bang_s_dash.py": {
+          "bytes_lf": 30751,
+          "sha256_lf": "8d12fd14730411b29afd309c9874f949e1020b33ff44c40f0396127b7fbecca2",
+          "sha16_lf": "8d12fd14730411b2"
+        },
+        "goi_du_lieu_s_dash_20261227.json": {
+          "bytes_lf": 164065,
+          "sha256_lf": "1b9f43cc42551af6dd0e84604909b7e1dd1598c33d811a4eb17832952bfdbfb2",
+          "sha16_lf": "1b9f43cc42551af6"
+        },
+        "xem_truoc_admin_shadow.html": {
+          "bytes_lf": 119605,
+          "sha256_lf": "b7d9dffcc6f89a6e2dbf1628ce07b7559f592c9cdade5f1a8699ddaf4eaff01f",
+          "sha16_lf": "b7d9dffcc6f89a6e"
+        },
+        "_mau_shadow_dashboard_api.html": {
+          "bytes_lf": 18918,
+          "sha256_lf": "499aad7e5ab5d4366187054557024bd26a83ee07be23c428b370f7f28bde5253",
+          "sha16_lf": "499aad7e5ab5d436"
+        },
+        "patch_s_dash_admin_shadow.diff": {
+          "bytes_lf": 69517,
+          "sha256_lf": "e6329165dd5c766534eb13f93d5bb2ff752e15171174d69f84b6bdbc7701d749",
+          "sha16_lf": "e6329165dd5c7665"
+        }
+      }
+    },
+    "op_gap_01_live_6_cells": {
+      "gate_version": "1.1",
+      "generated_at_vn": "2026-12-31T01:04:21+07:00",
+      "locked_files_all_ok": true,
+      "rm15_all_4_pass": true,
+      "status_counts_45": {
+        "VALID_GATED_AB": 6,
+        "SEALED_WAITING_SCORE": 0,
+        "QUARANTINED_OP_GAP_01": 0,
+        "INVALID_NO_BACKFILL": 0,
+        "MISSING_SEAL_NO_BACKFILL": 0,
+        "CHUA_DEN_GIO_KHOA": 39
+      },
+      "cumulative_gated_wtl": {
+        "B0_A_TRACE": {
+          "bt_n": 6,
+          "bt_w": 0,
+          "bt_l": 0,
+          "bt_t": 6,
+          "st_n": 4,
+          "st_w": 0,
+          "st_l": 0,
+          "st_t": 4
+        },
+        "A_FIX": {
+          "bt_n": 6,
+          "bt_w": 0,
+          "bt_l": 0,
+          "bt_t": 6,
+          "st_n": 4,
+          "st_w": 0,
+          "st_l": 0,
+          "st_t": 4
+        },
+        "B1_D6_CAP40": {
+          "bt_n": 6,
+          "bt_w": 1,
+          "bt_l": 2,
+          "bt_t": 3,
+          "st_n": 4,
+          "st_w": 0,
+          "st_l": 0,
+          "st_t": 4
+        },
+        "B2_EQ_ELIG": {
+          "bt_n": 6,
+          "bt_w": 0,
+          "bt_l": 0,
+          "bt_t": 6,
+          "st_n": 4,
+          "st_w": 0,
+          "st_l": 0,
+          "st_t": 4
+        },
+        "B2_FIX": {
+          "bt_n": 6,
+          "bt_w": 0,
+          "bt_l": 0,
+          "bt_t": 6,
+          "st_n": 4,
+          "st_w": 0,
+          "st_l": 0,
+          "st_t": 4
+        },
+        "B3_CNT_S1": {
+          "bt_n": 6,
+          "bt_w": 0,
+          "bt_l": 0,
+          "bt_t": 6,
+          "st_n": 4,
+          "st_w": 0,
+          "st_l": 1,
+          "st_t": 3
+        }
+      },
+      "quarantined_cells": [],
+      "runner_log_01_telemetry_note": "2026-12-29 MB ('52') và 2026-12-30 MB ('10') ghi pp1_events_count=0 cạnh pp1_modified_numbers khác rỗng — giữ nguyên phiếu đã khóa, xử lý ở runner đợt sau."
+    },
+    "daemons_7_and_task_4825": {
+      "task-4496": {
+        "group": "B_WAVE1_DAEMON",
+        "role": "MN auto-seal 15:44",
+        "expected_cron": "44 15 * * *",
+        "expected_state": "ACTIVE_OR_CLEARED_UI",
+        "next_expected_run_vn": "2026-12-31T15:44:00+07:00",
+        "trigger_count_seen": 2,
+        "last_trigger_vn": "2026-12-30T15:44:00+07:00"
+      },
+      "task-4497": {
+        "group": "B_WAVE1_DAEMON",
+        "role": "MT/MB auto-seal 16:57,17:57",
+        "expected_cron": "57 16,17 * * *",
+        "expected_state": "ACTIVE_OR_CLEARED_UI",
+        "next_expected_run_vn": "2026-12-31T16:57:00+07:00",
+        "trigger_count_seen": 4,
+        "last_trigger_vn": "2026-12-30T17:57:00+07:00"
+      },
+      "task-4498": {
+        "group": "B_WAVE1_DAEMON",
+        "role": "MN/MT auto-score 16:46,17:46",
+        "expected_cron": "46 16,17 * * *",
+        "expected_state": "ACTIVE_OR_CLEARED_UI",
+        "next_expected_run_vn": "2026-12-31T16:46:00+07:00",
+        "trigger_count_seen": 4,
+        "last_trigger_vn": "2026-12-30T17:46:41+07:00"
+      },
+      "task-4499": {
+        "group": "B_WAVE1_DAEMON",
+        "role": "MB auto-score 18:52",
+        "expected_cron": "52 18 * * *",
+        "expected_state": "ACTIVE_OR_CLEARED_UI",
+        "next_expected_run_vn": "2026-12-31T18:52:00+07:00",
+        "trigger_count_seen": 2,
+        "last_trigger_vn": "2026-12-30T18:52:09+07:00"
+      },
+      "task-4690": {
+        "group": "PILOT_V21B_DAEMON",
+        "role": "Pilot MN 15:18",
+        "expected_cron": "18 15 * * *",
+        "expected_state": "ACTIVE",
+        "next_expected_run_vn": "2026-12-31T15:18:00+07:00",
+        "trigger_count_seen": 2,
+        "last_trigger_vn": "2026-12-30T15:18:31+07:00"
+      },
+      "task-4691": {
+        "group": "PILOT_V21B_DAEMON",
+        "role": "Pilot MT/MB 16:38,17:38",
+        "expected_cron": "38 16,17 * * *",
+        "expected_state": "ACTIVE",
+        "next_expected_run_vn": "2026-12-31T16:38:00+07:00",
+        "trigger_count_seen": 4,
+        "last_trigger_vn": "2026-12-30T17:38:28+07:00"
+      },
+      "task-4692": {
+        "group": "PILOT_V21B_DAEMON",
+        "role": "Pilot score 18:57",
+        "expected_cron": "57 18 * * *",
+        "expected_state": "ACTIVE",
+        "next_expected_run_vn": "2026-12-31T18:57:00+07:00",
+        "trigger_count_seen": 2,
+        "last_trigger_vn": "2026-12-30T18:57:28+07:00"
+      },
+      "task-4825": {
+        "group": "F_ML_A2_B_GATE",
+        "role": "Retrain 03/01 gate 31/12 19:20",
+        "expected_cron": "20 19 31 12 *",
+        "expected_state": "ACTIVE",
+        "next_expected_run_vn": "2026-12-31T19:20:00+07:00",
+        "trigger_count_seen": 0,
+        "last_trigger_vn": null
+      }
+    },
+    "public_index_drift": {
+      "latest_report_json": {
+        "latest_version": "V11400",
+        "generated_at_vn": "2026-12-27 21:18:10",
+        "total_dirs": 663,
+        "report_v11402_exists_on_disk": true,
+        "is_stale_vs_v11402": true
+      },
+      "next_action_md": {
+        "fu545_present": true,
+        "fu545_snippet": "| `FU-545` | `DP2412` | ĐÃ DUYỆT `QD-107` & kiểm trước ĐẠT — chờ khung giờ an toàn `21:42–23:2 | **QUÁ HẠN** 24/12 | `READY_NOT_DEPLOYED` |",
+        "fu545_drift_note": "NEXT_ACTION.md (sinh 27/12 21:18) còn ghi FU-545 là READY_NOT_DEPLOYED / hạn 24/12, trong khi Mục 7.A ghi đã cài tối 25/12 22:02–22:05 (chờ nghiệm thu 4 bước phiên thật).",
+        "fu547_present": true,
+        "fu547_snippet": "| `FU-547` | `SC3112` | Gia cố đăng nhập web — bốn việc: (a) dấu đăng nhập chưa có cờ Secure | **31/12** | `MEASURED_BUT_NOT_FIXED` |",
+        "fu547_drift_note": "NEXT_ACTION.md còn ghi FU-547 là MEASURED_BUT_NOT_FIXED, trong khi Mục 7.A (V11402) đã nâng lên ĐÃ_LẬP_PHƯƠNG_ÁN_TÁCH_4_MỤC (NOT_DEPLOYED, hạn 2026-12-31)."
+      },
+      "follow_up_tracker_alignment": {
+        "fu545_present": true,
+        "fu547_present": true,
+        "tracker_fu545_stale_heading": "FU-545 còn tiêu đề cũ READY_NOT_DEPLOYED (cần đồng bộ ở phiên nâng chỉ mục riêng, không tự sửa trong lượt này).",
+        "tracker_fu547_stale_heading": "FU-547 còn tiêu đề cũ 'chưa sửa' (cần đồng bộ ở phiên nâng chỉ mục riêng)."
+      },
+      "muc_7a_snapshot": {
+        "header_has_26_26_0_closed": true,
+        "report_v11402_mentions_26_26": true,
+        "total_codes": 26,
+        "closed_codes": 0
+      },
+      "note": "Chỉ ghi nhận sai lệch chỉ đọc — KHÔNG sửa LATEST_REPORT.json, NEXT_ACTION.md, FOLLOW_UP_TRACKER.md hay Mục 7.A."
+    },
+    "hermes_backup_status": {
+      "deadline_full_export_vn": "2027-01-12",
+      "source_host": "srv2277540.hstgr.cloud",
+      "backed_up_at_vn": "2026-12-25T14:11:06+07:00",
+      "backup_verified_readable": true,
+      "backup_size_bytes": 281959524,
+      "backup_sha16": "91a4a7436509b344",
+      "local_files": [
+        {
+          "name": "BACKUP_MANIFEST_AND_RESTORE.json",
+          "bytes": 2309
+        },
+        {
+          "name": "hermes_docs_archive_20261230.tar.gz",
+          "bytes": 15163122
+        },
+        {
+          "name": "hermes_srv2277540_backup_20261225.tar.gz",
+          "bytes": 281959524
+        }
+      ],
+      "status": "PARTIAL_BACKUP_OK_SV2_FULL_EXPORT_STILL_DUE_20270112",
+      "caveat": "Đã có gói backup Hermes 25/12 (268,90 MB, 3/3 DB quick_check=ok) và docs/hermes 30/12 (15,16 MB); chưa nghiệm thu khôi phục toàn hệ thống & cần chốt xuất trọn SV2-WAVE1 (3/15) ngoài VPS chậm nhất 12/01/2027."
+    }
+  },
+  "security_hygiene": {
+    "ipv4_hits": 0,
+    "home_prefix_hits": 0,
+    "email_hits": 0,
+    "key_hits": 0,
+    "forbidden_ready_phrase_hits": 0,
+    "clean": true
+  }
+}
