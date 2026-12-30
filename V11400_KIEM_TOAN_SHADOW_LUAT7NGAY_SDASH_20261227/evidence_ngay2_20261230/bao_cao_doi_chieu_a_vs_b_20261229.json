@@ -1,0 +1,1267 @@
+{
+  "schema": "b_wave1_top_comparison_vs_a/1.2.4",
+  "generated_at_vn": "2026-12-30T19:05:42+07:00",
+  "wave_plan_label": "kế hoạch 15 ngày (2026-12-29..2027-01-12, hiện đã chấm 6/45 ô)",
+  "audit_counts_45_cells": {
+    "HOP_LE_DA_CHAM": 6,
+    "DA_KHOA_CHO_XO": 0,
+    "CHUA_DEN_LICH": 39,
+    "CHUA_XAC_MINH_THIEU_BIEN_NHAN": 0,
+    "KHONG_HOP_LE_KHONG_CHAY_BU": 0,
+    "CACH_LY_DO_B0_LECH_A": 0
+  },
+  "failure_class_counts_45_cells": {
+    "LOI_VAN_HANH": 0,
+    "LOI_DU_LIEU": 0,
+    "DU_DOAN_TRUOT": 2,
+    "DU_DOAN_TRUNG": 4,
+    "CHUA_CHAM": 39
+  },
+  "failure_class_note": "DU_DOAN_TRUNG ở cấp ô nghĩa là BT trúng HOẶC ST chính thức (đủ khóa 2 số) trúng >=1; xem bt_failure_class riêng cho từng nhánh khi BT trượt nhưng ST trúng (vd 29/12 MT).",
+  "bt_failure_class_counts_scored_cells": {
+    "A_LIVE": {
+      "DU_DOAN_TRUNG": 3,
+      "DU_DOAN_TRUOT": 3
+    },
+    "B0_A_TRACE": {
+      "DU_DOAN_TRUNG": 3,
+      "DU_DOAN_TRUOT": 3
+    },
+    "A_FIX": {
+      "DU_DOAN_TRUNG": 3,
+      "DU_DOAN_TRUOT": 3
+    },
+    "B1_D6_CAP40": {
+      "DU_DOAN_TRUNG": 2,
+      "DU_DOAN_TRUOT": 4
+    },
+    "B2_EQ_ELIG": {
+      "DU_DOAN_TRUNG": 3,
+      "DU_DOAN_TRUOT": 3
+    },
+    "B2_FIX": {
+      "DU_DOAN_TRUNG": 3,
+      "DU_DOAN_TRUOT": 3
+    },
+    "B3_CNT_S1": {
+      "DU_DOAN_TRUNG": 3,
+      "DU_DOAN_TRUOT": 3
+    }
+  },
+  "cumulative_win_tie_loss_vs_a": {
+    "B0_A_TRACE": {
+      "bt_win_tie_loss": "0-6-0",
+      "bt_n_valid": 6,
+      "st_win_tie_loss_lock_covered": "0-4-0",
+      "st_n_valid_lock_covered": 4,
+      "st_exploratory_note": "ST chính thức chỉ tính miền đủ khóa 2 số (MT/MB); MN chỉ tính BT.",
+      "mechanism_counts": {
+        "GIU_NGUYEN_CAP": 6
+      },
+      "cells_added_raw_hit": 0,
+      "cells_lost_raw_hit": 0,
+      "cells_no_raw_hit_change": 6
+    },
+    "A_FIX": {
+      "bt_win_tie_loss": "0-6-0",
+      "bt_n_valid": 6,
+      "st_win_tie_loss_lock_covered": "0-4-0",
+      "st_n_valid_lock_covered": 4,
+      "st_exploratory_note": "ST chính thức chỉ tính miền đủ khóa 2 số (MT/MB); MN chỉ tính BT.",
+      "mechanism_counts": {
+        "GIU_NGUYEN_CAP": 6
+      },
+      "cells_added_raw_hit": 0,
+      "cells_lost_raw_hit": 0,
+      "cells_no_raw_hit_change": 6
+    },
+    "B1_D6_CAP40": {
+      "bt_win_tie_loss": "1-3-2",
+      "bt_n_valid": 6,
+      "st_win_tie_loss_lock_covered": "0-4-0",
+      "st_n_valid_lock_covered": 4,
+      "st_exploratory_note": "ST chính thức chỉ tính miền đủ khóa 2 số (MT/MB); MN chỉ tính BT.",
+      "mechanism_counts": {
+        "DOI_CA_2_SO": 1,
+        "CHI_DAO_THU_TU_1_2": 4,
+        "DOI_BT_GIU_1_SO_CU": 1
+      },
+      "cells_added_raw_hit": 0,
+      "cells_lost_raw_hit": 0,
+      "cells_no_raw_hit_change": 6
+    },
+    "B2_EQ_ELIG": {
+      "bt_win_tie_loss": "0-6-0",
+      "bt_n_valid": 6,
+      "st_win_tie_loss_lock_covered": "0-4-0",
+      "st_n_valid_lock_covered": 4,
+      "st_exploratory_note": "ST chính thức chỉ tính miền đủ khóa 2 số (MT/MB); MN chỉ tính BT.",
+      "mechanism_counts": {
+        "GIU_NGUYEN_CAP": 4,
+        "DOI_SO_2_GIU_BT": 2
+      },
+      "cells_added_raw_hit": 0,
+      "cells_lost_raw_hit": 0,
+      "cells_no_raw_hit_change": 6
+    },
+    "B2_FIX": {
+      "bt_win_tie_loss": "0-6-0",
+      "bt_n_valid": 6,
+      "st_win_tie_loss_lock_covered": "0-4-0",
+      "st_n_valid_lock_covered": 4,
+      "st_exploratory_note": "ST chính thức chỉ tính miền đủ khóa 2 số (MT/MB); MN chỉ tính BT.",
+      "mechanism_counts": {
+        "GIU_NGUYEN_CAP": 4,
+        "DOI_SO_2_GIU_BT": 2
+      },
+      "cells_added_raw_hit": 0,
+      "cells_lost_raw_hit": 0,
+      "cells_no_raw_hit_change": 6
+    },
+    "B3_CNT_S1": {
+      "bt_win_tie_loss": "0-6-0",
+      "bt_n_valid": 6,
+      "st_win_tie_loss_lock_covered": "0-3-1",
+      "st_n_valid_lock_covered": 4,
+      "st_exploratory_note": "ST chính thức chỉ tính miền đủ khóa 2 số (MT/MB); MN chỉ tính BT.",
+      "mechanism_counts": {
+        "CHI_DAO_THU_TU_1_2": 1,
+        "DOI_SO_2_GIU_BT": 3,
+        "DOI_BT_GIU_1_SO_CU": 1,
+        "GIU_NGUYEN_CAP": 1
+      },
+      "cells_added_raw_hit": 0,
+      "cells_lost_raw_hit": 1,
+      "cells_no_raw_hit_change": 5
+    }
+  },
+  "top_table_per_cell_vs_a": [
+    {
+      "day_number": 1,
+      "date": "2026-12-29",
+      "region": "MN",
+      "cell_audit_status": "HOP_LE_DA_CHAM",
+      "failure_class": "DU_DOAN_TRUOT",
+      "gates": {
+        "sealed_before_cutoff": true,
+        "results_table_empty": true,
+        "same_station_scope_excl_bentre_tue": true,
+        "b0_equals_a_live": true,
+        "lock_covers_bt": true,
+        "lock_covers_st": false
+      },
+      "a_live": {
+        "bundle_id": 1520,
+        "lo2": [
+          "81",
+          "10"
+        ],
+        "bt_hit": 0,
+        "st_hits": 0,
+        "bt_failure_class": "DU_DOAN_TRUOT"
+      },
+      "a_fix_triggered": false,
+      "branches_vs_a": {
+        "B0_A_TRACE": {
+          "lo2": [
+            "81",
+            "10"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "THAM_DO_KHONG_GOP_ST_CHINH",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "KHOP_100_A_LIVE"
+        },
+        "A_FIX": {
+          "lo2": [
+            "81",
+            "10"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "THAM_DO_KHONG_GOP_ST_CHINH",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        },
+        "B1_D6_CAP40": {
+          "lo2": [
+            "45",
+            "13"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "DOI_CA_2_SO",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "THAM_DO_KHONG_GOP_ST_CHINH",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "BT: 81->45 [combo-super(top2:0.0176), lstm(top1:0.0827), smart-ensemble(top1:0.0874)]; ST: 10->13 [lstm(top2:0.0661), smart-ensemble(top2:0.0700)]"
+        },
+        "B2_EQ_ELIG": {
+          "lo2": [
+            "81",
+            "10"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "THAM_DO_KHONG_GOP_ST_CHINH",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        },
+        "B2_FIX": {
+          "lo2": [
+            "81",
+            "10"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "THAM_DO_KHONG_GOP_ST_CHINH",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        },
+        "B3_CNT_S1": {
+          "lo2": [
+            "10",
+            "81"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "CHI_DAO_THU_TU_1_2",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "THAM_DO_KHONG_GOP_ST_CHINH",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "BT: 81->10 [xgboost(top1:0.0690), meta-learning(top1:0.0932), smart-ml(top2:0.0453)]; ST: 10->81 [random-forest(top1:0.0390), xgboost(top2:0.0552), meta-learning(top2:0.0746)]"
+        }
+      },
+      "hit_trace": {
+        "13": [],
+        "10": [],
+        "45": [],
+        "81": []
+      }
+    },
+    {
+      "day_number": 1,
+      "date": "2026-12-29",
+      "region": "MT",
+      "cell_audit_status": "HOP_LE_DA_CHAM",
+      "failure_class": "DU_DOAN_TRUNG",
+      "gates": {
+        "sealed_before_cutoff": true,
+        "results_table_empty": true,
+        "same_station_scope_excl_bentre_tue": true,
+        "b0_equals_a_live": true,
+        "lock_covers_bt": true,
+        "lock_covers_st": true
+      },
+      "a_live": {
+        "bundle_id": 1522,
+        "lo2": [
+          "24",
+          "18"
+        ],
+        "bt_hit": 0,
+        "st_hits": 1,
+        "bt_failure_class": "DU_DOAN_TRUOT"
+      },
+      "a_fix_triggered": false,
+      "branches_vs_a": {
+        "B0_A_TRACE": {
+          "lo2": [
+            "24",
+            "18"
+          ],
+          "bt_hit": 0,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "KHOP_100_A_LIVE"
+        },
+        "A_FIX": {
+          "lo2": [
+            "24",
+            "18"
+          ],
+          "bt_hit": 0,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        },
+        "B1_D6_CAP40": {
+          "lo2": [
+            "18",
+            "24"
+          ],
+          "bt_hit": 1,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "CHI_DAO_THU_TU_1_2",
+          "bt_outcome_vs_a": "THANG_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "BT: 24->18 [gpt-oss-120b(top1:0.0196), gemini-2.5-flash(top1:0.1053), claude-opus-4-6(top1:0.0191)]; ST: 18->24 [random-forest(top1:0.0654), xgboost(top2:0.0589), meta-learning(top1:0.0664)]"
+        },
+        "B2_EQ_ELIG": {
+          "lo2": [
+            "24",
+            "18"
+          ],
+          "bt_hit": 0,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        },
+        "B2_FIX": {
+          "lo2": [
+            "24",
+            "18"
+          ],
+          "bt_hit": 0,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        },
+        "B3_CNT_S1": {
+          "lo2": [
+            "24",
+            "82"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "DOI_SO_2_GIU_BT",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "THUA_A",
+          "raw_hit_delta_vs_a": -1,
+          "raw_hit_change_label": "MAT_HIT",
+          "diff_reason": "ST: 18->82 [lstm(top1:0.0681)]"
+        }
+      },
+      "hit_trace": {
+        "82": [],
+        "18": [
+          "Quảng Nam:Giải nhất(41618)"
+        ],
+        "24": []
+      }
+    },
+    {
+      "day_number": 1,
+      "date": "2026-12-29",
+      "region": "MB",
+      "cell_audit_status": "HOP_LE_DA_CHAM",
+      "failure_class": "DU_DOAN_TRUOT",
+      "gates": {
+        "sealed_before_cutoff": true,
+        "results_table_empty": true,
+        "same_station_scope_excl_bentre_tue": true,
+        "b0_equals_a_live": true,
+        "lock_covers_bt": true,
+        "lock_covers_st": true
+      },
+      "a_live": {
+        "bundle_id": 1524,
+        "lo2": [
+          "83",
+          "10"
+        ],
+        "bt_hit": 0,
+        "st_hits": 0,
+        "bt_failure_class": "DU_DOAN_TRUOT"
+      },
+      "a_fix_triggered": false,
+      "branches_vs_a": {
+        "B0_A_TRACE": {
+          "lo2": [
+            "83",
+            "10"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "KHOP_100_A_LIVE"
+        },
+        "A_FIX": {
+          "lo2": [
+            "83",
+            "10"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        },
+        "B1_D6_CAP40": {
+          "lo2": [
+            "52",
+            "83"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "DOI_BT_GIU_1_SO_CU",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "BT: 83->52 [gemini-2.5-flash(top2:0.0406), lstm(top1:0.0684)]; ST: 10->83 [combo-super(top2:0.0114), xgboost(top1:0.0891), meta-learning(top1:0.0558)]"
+        },
+        "B2_EQ_ELIG": {
+          "lo2": [
+            "83",
+            "33"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "DOI_SO_2_GIU_BT",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "ST: 10->33 [combo-super(top1:0.0139), xgboost(top2:0.0775), meta-learning(top2:0.0458)]"
+        },
+        "B2_FIX": {
+          "lo2": [
+            "83",
+            "33"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "DOI_SO_2_GIU_BT",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "ST: 10->33 [combo-super(top1:0.0139), xgboost(top2:0.0775), meta-learning(top2:0.0458)]"
+        },
+        "B3_CNT_S1": {
+          "lo2": [
+            "33",
+            "83"
+          ],
+          "bt_hit": 0,
+          "st_hits": 0,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "DOI_BT_GIU_1_SO_CU",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "BT: 83->33 [combo-super(top1:0.0139), xgboost(top2:0.0775), meta-learning(top2:0.0458)]; ST: 10->83 [combo-super(top2:0.0114), xgboost(top1:0.0891), meta-learning(top1:0.0558)]"
+        }
+      },
+      "hit_trace": {
+        "83": [],
+        "33": [],
+        "10": [],
+        "52": []
+      }
+    },
+    {
+      "day_number": 2,
+      "date": "2026-12-30",
+      "region": "MN",
+      "cell_audit_status": "HOP_LE_DA_CHAM",
+      "failure_class": "DU_DOAN_TRUNG",
+      "gates": {
+        "sealed_before_cutoff": true,
+        "results_table_empty": true,
+        "same_station_scope_excl_bentre_tue": true,
+        "b0_equals_a_live": true,
+        "lock_covers_bt": true,
+        "lock_covers_st": false
+      },
+      "a_live": {
+        "bundle_id": 1526,
+        "lo2": [
+          "75",
+          "45"
+        ],
+        "bt_hit": 1,
+        "st_hits": 2,
+        "bt_failure_class": "DU_DOAN_TRUNG"
+      },
+      "a_fix_triggered": false,
+      "branches_vs_a": {
+        "B0_A_TRACE": {
+          "lo2": [
+            "75",
+            "45"
+          ],
+          "bt_hit": 1,
+          "st_hits": 2,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "THAM_DO_KHONG_GOP_ST_CHINH",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "KHOP_100_A_LIVE"
+        },
+        "A_FIX": {
+          "lo2": [
+            "75",
+            "45"
+          ],
+          "bt_hit": 1,
+          "st_hits": 2,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "THAM_DO_KHONG_GOP_ST_CHINH",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        },
+        "B1_D6_CAP40": {
+          "lo2": [
+            "45",
+            "75"
+          ],
+          "bt_hit": 1,
+          "st_hits": 2,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "CHI_DAO_THU_TU_1_2",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "THAM_DO_KHONG_GOP_ST_CHINH",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "BT: 75->45 [combo-super(top2:0.0138), lstm(top1:0.0788), smart-ensemble(top1:0.0382)]; ST: 45->75 [random-forest(top1:0.0374), xgboost(top1:0.0653), meta-learning(top2:0.0791)]"
+        },
+        "B2_EQ_ELIG": {
+          "lo2": [
+            "75",
+            "45"
+          ],
+          "bt_hit": 1,
+          "st_hits": 2,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "THAM_DO_KHONG_GOP_ST_CHINH",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        },
+        "B2_FIX": {
+          "lo2": [
+            "75",
+            "45"
+          ],
+          "bt_hit": 1,
+          "st_hits": 2,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "THAM_DO_KHONG_GOP_ST_CHINH",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        },
+        "B3_CNT_S1": {
+          "lo2": [
+            "75",
+            "45"
+          ],
+          "bt_hit": 1,
+          "st_hits": 2,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "THAM_DO_KHONG_GOP_ST_CHINH",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        }
+      },
+      "hit_trace": {
+        "75": [
+          "Cần Thơ:Giải tư(23675)"
+        ],
+        "45": [
+          "Cần Thơ:Giải tư(79145)"
+        ]
+      }
+    },
+    {
+      "day_number": 2,
+      "date": "2026-12-30",
+      "region": "MT",
+      "cell_audit_status": "HOP_LE_DA_CHAM",
+      "failure_class": "DU_DOAN_TRUNG",
+      "gates": {
+        "sealed_before_cutoff": true,
+        "results_table_empty": true,
+        "same_station_scope_excl_bentre_tue": true,
+        "b0_equals_a_live": true,
+        "lock_covers_bt": true,
+        "lock_covers_st": true
+      },
+      "a_live": {
+        "bundle_id": 1528,
+        "lo2": [
+          "76",
+          "38"
+        ],
+        "bt_hit": 1,
+        "st_hits": 1,
+        "bt_failure_class": "DU_DOAN_TRUNG"
+      },
+      "a_fix_triggered": false,
+      "branches_vs_a": {
+        "B0_A_TRACE": {
+          "lo2": [
+            "76",
+            "38"
+          ],
+          "bt_hit": 1,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "KHOP_100_A_LIVE"
+        },
+        "A_FIX": {
+          "lo2": [
+            "76",
+            "38"
+          ],
+          "bt_hit": 1,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        },
+        "B1_D6_CAP40": {
+          "lo2": [
+            "38",
+            "76"
+          ],
+          "bt_hit": 0,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "CHI_DAO_THU_TU_1_2",
+          "bt_outcome_vs_a": "THUA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "BT: 76->38 [combo-super(top1:0.0156), gemini-2.5-flash(top1:0.1114)]; ST: 38->76 [random-forest(top1:0.0597), xgboost(top1:0.0690), meta-learning(top1:0.0679)]"
+        },
+        "B2_EQ_ELIG": {
+          "lo2": [
+            "76",
+            "82"
+          ],
+          "bt_hit": 1,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "DOI_SO_2_GIU_BT",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "ST: 38->82 [gpt-oss-120b(top1:0.0163), lstm(top1:0.0608), smart-ensemble(top2:0.0195)]"
+        },
+        "B2_FIX": {
+          "lo2": [
+            "76",
+            "82"
+          ],
+          "bt_hit": 1,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "DOI_SO_2_GIU_BT",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "ST: 38->82 [gpt-oss-120b(top1:0.0163), lstm(top1:0.0608), smart-ensemble(top2:0.0195)]"
+        },
+        "B3_CNT_S1": {
+          "lo2": [
+            "76",
+            "82"
+          ],
+          "bt_hit": 1,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "DOI_SO_2_GIU_BT",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "ST: 38->82 [gpt-oss-120b(top1:0.0163), lstm(top1:0.0608), smart-ensemble(top2:0.0195)]"
+        }
+      },
+      "hit_trace": {
+        "38": [],
+        "82": [],
+        "76": [
+          "Đà Nẵng:Giải tư(38176)"
+        ]
+      }
+    },
+    {
+      "day_number": 2,
+      "date": "2026-12-30",
+      "region": "MB",
+      "cell_audit_status": "HOP_LE_DA_CHAM",
+      "failure_class": "DU_DOAN_TRUNG",
+      "gates": {
+        "sealed_before_cutoff": true,
+        "results_table_empty": true,
+        "same_station_scope_excl_bentre_tue": true,
+        "b0_equals_a_live": true,
+        "lock_covers_bt": true,
+        "lock_covers_st": true
+      },
+      "a_live": {
+        "bundle_id": 1530,
+        "lo2": [
+          "44",
+          "91"
+        ],
+        "bt_hit": 1,
+        "st_hits": 1,
+        "bt_failure_class": "DU_DOAN_TRUNG"
+      },
+      "a_fix_triggered": false,
+      "branches_vs_a": {
+        "B0_A_TRACE": {
+          "lo2": [
+            "44",
+            "91"
+          ],
+          "bt_hit": 1,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "KHOP_100_A_LIVE"
+        },
+        "A_FIX": {
+          "lo2": [
+            "44",
+            "91"
+          ],
+          "bt_hit": 1,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        },
+        "B1_D6_CAP40": {
+          "lo2": [
+            "91",
+            "44"
+          ],
+          "bt_hit": 0,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUOT",
+          "change_mechanism_vs_a": "CHI_DAO_THU_TU_1_2",
+          "bt_outcome_vs_a": "THUA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "BT: 44->91 [gpt-oss-120b(top1:0.0479), gemini-2.5-flash(top1:0.0479), lstm(top1:0.0700)]; ST: 91->44 [combo-super(top1:0.0118), random-forest(top1:0.0700), xgboost(top1:0.0909)]"
+        },
+        "B2_EQ_ELIG": {
+          "lo2": [
+            "44",
+            "91"
+          ],
+          "bt_hit": 1,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        },
+        "B2_FIX": {
+          "lo2": [
+            "44",
+            "91"
+          ],
+          "bt_hit": 1,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "GIU_NGUYEN_CAP",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "TRUNG_A_LIVE"
+        },
+        "B3_CNT_S1": {
+          "lo2": [
+            "44",
+            "31"
+          ],
+          "bt_hit": 1,
+          "st_hits": 1,
+          "bt_failure_class": "DU_DOAN_TRUNG",
+          "change_mechanism_vs_a": "DOI_SO_2_GIU_BT",
+          "bt_outcome_vs_a": "HOA_A",
+          "st_official_outcome_vs_a": "HOA_A",
+          "raw_hit_delta_vs_a": 0,
+          "raw_hit_change_label": "KHONG_THEM_HIT",
+          "diff_reason": "ST: 91->31 [meta-learning(top1:0.0567)]"
+        }
+      },
+      "hit_trace": {
+        "31": [],
+        "44": [
+          "Bắc Ninh:Giải ba(93244)"
+        ],
+        "91": []
+      }
+    }
+  ],
+  "final_b_decision_trackers": {
+    "B1_bt_improvement_repeatability": {
+      "bt_win_tie_loss": "1-3-2",
+      "bt_wins_order_only_1_2": 1,
+      "raw_hit_added_cells": 0,
+      "raw_hit_lost_cells": 0,
+      "cap_40_triggered_cells": 6
+    },
+    "B3_st_hit_loss_risk": {
+      "st_win_tie_loss_lock_covered": "0-3-1",
+      "st_lost_cells": [
+        "2026-12-29 MT"
+      ]
+    },
+    "F_PROMPT_C_fix_impact": {
+      "historical_reference_note": "3/5.610 ca lịch sử cộng đúp cặp trùng (06/09 MB, 06/09 MT, 30/09 MB) — tách riêng khỏi kỳ thật.",
+      "live_trigger_count": 0,
+      "live_rank_changed_count": 0,
+      "live_beneficial_count": 0,
+      "live_harmful_count": 0,
+      "live_neutral_count": 0,
+      "live_b2_fix_changed_count": 0,
+      "triggered_cells": []
+    }
+  },
+  "matrix_45_audit": [
+    {
+      "day_number": 1,
+      "date": "2026-12-29",
+      "region": "MN",
+      "cell_audit_status": "HOP_LE_DA_CHAM",
+      "failure_class": "DU_DOAN_TRUOT",
+      "b_sealed_at_vn": "2026-12-29T15:44:14+07:00",
+      "a_live_bt_st": [
+        0,
+        0
+      ],
+      "lock_covers_st": false
+    },
+    {
+      "day_number": 1,
+      "date": "2026-12-29",
+      "region": "MT",
+      "cell_audit_status": "HOP_LE_DA_CHAM",
+      "failure_class": "DU_DOAN_TRUNG",
+      "b_sealed_at_vn": "2026-12-29T16:57:10+07:00",
+      "a_live_bt_st": [
+        0,
+        1
+      ],
+      "lock_covers_st": true
+    },
+    {
+      "day_number": 1,
+      "date": "2026-12-29",
+      "region": "MB",
+      "cell_audit_status": "HOP_LE_DA_CHAM",
+      "failure_class": "DU_DOAN_TRUOT",
+      "b_sealed_at_vn": "2026-12-29T17:57:10+07:00",
+      "a_live_bt_st": [
+        0,
+        0
+      ],
+      "lock_covers_st": true
+    },
+    {
+      "day_number": 2,
+      "date": "2026-12-30",
+      "region": "MN",
+      "cell_audit_status": "HOP_LE_DA_CHAM",
+      "failure_class": "DU_DOAN_TRUNG",
+      "b_sealed_at_vn": "2026-12-30T15:44:11+07:00",
+      "a_live_bt_st": [
+        1,
+        2
+      ],
+      "lock_covers_st": false
+    },
+    {
+      "day_number": 2,
+      "date": "2026-12-30",
+      "region": "MT",
+      "cell_audit_status": "HOP_LE_DA_CHAM",
+      "failure_class": "DU_DOAN_TRUNG",
+      "b_sealed_at_vn": "2026-12-30T16:57:06+07:00",
+      "a_live_bt_st": [
+        1,
+        1
+      ],
+      "lock_covers_st": true
+    },
+    {
+      "day_number": 2,
+      "date": "2026-12-30",
+      "region": "MB",
+      "cell_audit_status": "HOP_LE_DA_CHAM",
+      "failure_class": "DU_DOAN_TRUNG",
+      "b_sealed_at_vn": "2026-12-30T17:57:06+07:00",
+      "a_live_bt_st": [
+        1,
+        1
+      ],
+      "lock_covers_st": true
+    },
+    {
+      "day_number": 3,
+      "date": "2026-12-31",
+      "region": "MN",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 3,
+      "date": "2026-12-31",
+      "region": "MT",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 3,
+      "date": "2026-12-31",
+      "region": "MB",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 4,
+      "date": "2027-01-01",
+      "region": "MN",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 4,
+      "date": "2027-01-01",
+      "region": "MT",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 4,
+      "date": "2027-01-01",
+      "region": "MB",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 5,
+      "date": "2027-01-02",
+      "region": "MN",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 5,
+      "date": "2027-01-02",
+      "region": "MT",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 5,
+      "date": "2027-01-02",
+      "region": "MB",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 6,
+      "date": "2027-01-03",
+      "region": "MN",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 6,
+      "date": "2027-01-03",
+      "region": "MT",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 6,
+      "date": "2027-01-03",
+      "region": "MB",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 7,
+      "date": "2027-01-04",
+      "region": "MN",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 7,
+      "date": "2027-01-04",
+      "region": "MT",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 7,
+      "date": "2027-01-04",
+      "region": "MB",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 8,
+      "date": "2027-01-05",
+      "region": "MN",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 8,
+      "date": "2027-01-05",
+      "region": "MT",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 8,
+      "date": "2027-01-05",
+      "region": "MB",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 9,
+      "date": "2027-01-06",
+      "region": "MN",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 9,
+      "date": "2027-01-06",
+      "region": "MT",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 9,
+      "date": "2027-01-06",
+      "region": "MB",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 10,
+      "date": "2027-01-07",
+      "region": "MN",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 10,
+      "date": "2027-01-07",
+      "region": "MT",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 10,
+      "date": "2027-01-07",
+      "region": "MB",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 11,
+      "date": "2027-01-08",
+      "region": "MN",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 11,
+      "date": "2027-01-08",
+      "region": "MT",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 11,
+      "date": "2027-01-08",
+      "region": "MB",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 12,
+      "date": "2027-01-09",
+      "region": "MN",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 12,
+      "date": "2027-01-09",
+      "region": "MT",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 12,
+      "date": "2027-01-09",
+      "region": "MB",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 13,
+      "date": "2027-01-10",
+      "region": "MN",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 13,
+      "date": "2027-01-10",
+      "region": "MT",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 13,
+      "date": "2027-01-10",
+      "region": "MB",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 14,
+      "date": "2027-01-11",
+      "region": "MN",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 14,
+      "date": "2027-01-11",
+      "region": "MT",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 14,
+      "date": "2027-01-11",
+      "region": "MB",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 15,
+      "date": "2027-01-12",
+      "region": "MN",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 15,
+      "date": "2027-01-12",
+      "region": "MT",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    },
+    {
+      "day_number": 15,
+      "date": "2027-01-12",
+      "region": "MB",
+      "cell_audit_status": "CHUA_DEN_LICH",
+      "failure_class": "CHUA_CHAM"
+    }
+  ]
+}

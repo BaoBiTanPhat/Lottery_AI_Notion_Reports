@@ -1,0 +1,1235 @@
+{
+  "schema": "goi_doi_chieu_ngay2_va_2x2/1.0",
+  "generated_at_vn": "2026-12-30T19:10:16+07:00",
+  "target_date": "2026-12-30",
+  "vietnix_checked_at_vn": "2026-12-30T19:07:07+07:00",
+  "no_new_paid_api": true,
+  "zero_web_edits": true,
+  "zero_backfill_or_auto_score_called": true,
+  "locked_files_integrity": {
+    "chay_ung_vien_b_song_song.py": {
+      "ok": true,
+      "mode": "lf",
+      "sha16": "3fc5ff5cc3fd8237"
+    },
+    "ma_tran_2x2_cap40_fpc_20261229.py": {
+      "ok": true,
+      "mode": "lf",
+      "sha16": "1dbfa4507aa589d7"
+    },
+    "dang_ky_truoc_ma_tran_2x2_20261229.json": {
+      "ok": true,
+      "mode": "lf",
+      "sha16": "ae9b638c1b272613"
+    },
+    "ket_qua_ma_tran_2x2_cap40_fpc_20261229.json": {
+      "ok": true,
+      "mode": "raw",
+      "sha16": "a33a3ddf858a8db3"
+    }
+  },
+  "op_gap_01_day2_summary": {
+    "gate_version": "1.1",
+    "status_counts_45": {
+      "VALID_GATED_AB": 6,
+      "SEALED_WAITING_SCORE": 0,
+      "QUARANTINED_OP_GAP_01": 0,
+      "INVALID_NO_BACKFILL": 0,
+      "MISSING_SEAL_NO_BACKFILL": 0,
+      "CHUA_DEN_GIO_KHOA": 39
+    },
+    "cumulative_gated_wtl": {
+      "B0_A_TRACE": {
+        "bt_n": 6,
+        "bt_w": 0,
+        "bt_l": 0,
+        "bt_t": 6,
+        "st_n": 4,
+        "st_w": 0,
+        "st_l": 0,
+        "st_t": 4
+      },
+      "A_FIX": {
+        "bt_n": 6,
+        "bt_w": 0,
+        "bt_l": 0,
+        "bt_t": 6,
+        "st_n": 4,
+        "st_w": 0,
+        "st_l": 0,
+        "st_t": 4
+      },
+      "B1_D6_CAP40": {
+        "bt_n": 6,
+        "bt_w": 1,
+        "bt_l": 2,
+        "bt_t": 3,
+        "st_n": 4,
+        "st_w": 0,
+        "st_l": 0,
+        "st_t": 4
+      },
+      "B2_EQ_ELIG": {
+        "bt_n": 6,
+        "bt_w": 0,
+        "bt_l": 0,
+        "bt_t": 6,
+        "st_n": 4,
+        "st_w": 0,
+        "st_l": 0,
+        "st_t": 4
+      },
+      "B2_FIX": {
+        "bt_n": 6,
+        "bt_w": 0,
+        "bt_l": 0,
+        "bt_t": 6,
+        "st_n": 4,
+        "st_w": 0,
+        "st_l": 0,
+        "st_t": 4
+      },
+      "B3_CNT_S1": {
+        "bt_n": 6,
+        "bt_w": 0,
+        "bt_l": 0,
+        "bt_t": 6,
+        "st_n": 4,
+        "st_w": 0,
+        "st_l": 1,
+        "st_t": 3
+      }
+    },
+    "target_date_rows": [
+      {
+        "date": "2026-12-30",
+        "region": "MN",
+        "cutoff_vn": "2026-12-30T15:45:00+07:00",
+        "status": "VALID_GATED_AB",
+        "included_in_totals": true,
+        "op_gap_01_ok": true,
+        "sealed_at_vn": "2026-12-30T15:44:11+07:00",
+        "scored_at_vn": "2026-12-30T16:46:48+07:00",
+        "seal_sha_prefix": "240eecebcd407ea8",
+        "branches_lo2_exact_match": "7/7",
+        "lock_covers_bt": true,
+        "lock_covers_st": false,
+        "a_live": {
+          "lo2": [
+            "75",
+            "45"
+          ],
+          "bt_hit": 1,
+          "st_hits": 2
+        },
+        "branches": {
+          "B0_A_TRACE": {
+            "lo2": [
+              "75",
+              "45"
+            ],
+            "bt_hit": 1,
+            "st_hits": 2
+          },
+          "A_FIX": {
+            "lo2": [
+              "75",
+              "45"
+            ],
+            "bt_hit": 1,
+            "st_hits": 2
+          },
+          "B1_D6_CAP40": {
+            "lo2": [
+              "45",
+              "75"
+            ],
+            "bt_hit": 1,
+            "st_hits": 2
+          },
+          "B2_EQ_ELIG": {
+            "lo2": [
+              "75",
+              "45"
+            ],
+            "bt_hit": 1,
+            "st_hits": 2
+          },
+          "B2_FIX": {
+            "lo2": [
+              "75",
+              "45"
+            ],
+            "bt_hit": 1,
+            "st_hits": 2
+          },
+          "B3_CNT_S1": {
+            "lo2": [
+              "75",
+              "45"
+            ],
+            "bt_hit": 1,
+            "st_hits": 2
+          }
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "region": "MT",
+        "cutoff_vn": "2026-12-30T16:58:00+07:00",
+        "status": "VALID_GATED_AB",
+        "included_in_totals": true,
+        "op_gap_01_ok": true,
+        "sealed_at_vn": "2026-12-30T16:57:06+07:00",
+        "scored_at_vn": "2026-12-30T17:46:47+07:00",
+        "seal_sha_prefix": "678e56f652291393",
+        "branches_lo2_exact_match": "7/7",
+        "lock_covers_bt": true,
+        "lock_covers_st": true,
+        "a_live": {
+          "lo2": [
+            "76",
+            "38"
+          ],
+          "bt_hit": 1,
+          "st_hits": 1
+        },
+        "branches": {
+          "B0_A_TRACE": {
+            "lo2": [
+              "76",
+              "38"
+            ],
+            "bt_hit": 1,
+            "st_hits": 1
+          },
+          "A_FIX": {
+            "lo2": [
+              "76",
+              "38"
+            ],
+            "bt_hit": 1,
+            "st_hits": 1
+          },
+          "B1_D6_CAP40": {
+            "lo2": [
+              "38",
+              "76"
+            ],
+            "bt_hit": 0,
+            "st_hits": 1
+          },
+          "B2_EQ_ELIG": {
+            "lo2": [
+              "76",
+              "82"
+            ],
+            "bt_hit": 1,
+            "st_hits": 1
+          },
+          "B2_FIX": {
+            "lo2": [
+              "76",
+              "82"
+            ],
+            "bt_hit": 1,
+            "st_hits": 1
+          },
+          "B3_CNT_S1": {
+            "lo2": [
+              "76",
+              "82"
+            ],
+            "bt_hit": 1,
+            "st_hits": 1
+          }
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "region": "MB",
+        "cutoff_vn": "2026-12-30T17:58:00+07:00",
+        "status": "VALID_GATED_AB",
+        "included_in_totals": true,
+        "op_gap_01_ok": true,
+        "sealed_at_vn": "2026-12-30T17:57:06+07:00",
+        "scored_at_vn": "2026-12-30T18:52:21+07:00",
+        "seal_sha_prefix": "2261456fd992a87e",
+        "branches_lo2_exact_match": "7/7",
+        "lock_covers_bt": true,
+        "lock_covers_st": true,
+        "a_live": {
+          "lo2": [
+            "44",
+            "91"
+          ],
+          "bt_hit": 1,
+          "st_hits": 1
+        },
+        "branches": {
+          "B0_A_TRACE": {
+            "lo2": [
+              "44",
+              "91"
+            ],
+            "bt_hit": 1,
+            "st_hits": 1
+          },
+          "A_FIX": {
+            "lo2": [
+              "44",
+              "91"
+            ],
+            "bt_hit": 1,
+            "st_hits": 1
+          },
+          "B1_D6_CAP40": {
+            "lo2": [
+              "91",
+              "44"
+            ],
+            "bt_hit": 0,
+            "st_hits": 1
+          },
+          "B2_EQ_ELIG": {
+            "lo2": [
+              "44",
+              "91"
+            ],
+            "bt_hit": 1,
+            "st_hits": 1
+          },
+          "B2_FIX": {
+            "lo2": [
+              "44",
+              "91"
+            ],
+            "bt_hit": 1,
+            "st_hits": 1
+          },
+          "B3_CNT_S1": {
+            "lo2": [
+              "44",
+              "31"
+            ],
+            "bt_hit": 1,
+            "st_hits": 1
+          }
+        }
+      }
+    ],
+    "b_wave1_runner_report_counts_45": {
+      "HOP_LE_DA_CHAM": 6,
+      "DA_KHOA_CHO_XO": 0,
+      "CHUA_DEN_LICH": 39,
+      "CHUA_XAC_MINH_THIEU_BIEN_NHAN": 0,
+      "KHONG_HOP_LE_KHONG_CHAY_BU": 0,
+      "CACH_LY_DO_B0_LECH_A": 0
+    }
+  },
+  "day2_seal_telemetry": {
+    "MN": {
+      "runner_version": "1.2.4",
+      "sealed_at_vn": "2026-12-30T15:44:11+07:00",
+      "cutoff_vn": "2026-12-30T15:45:00+07:00",
+      "scored_at_vn": "2026-12-30T16:46:48+07:00",
+      "seal_sha16": "240eecebcd407ea8",
+      "a_live_bundle_id": 1526,
+      "lock_covers_bt": true,
+      "lock_covers_st": false,
+      "b0_equals_a_live": true,
+      "a_fix_triggered": false,
+      "a_fix_changed_vs_a": false,
+      "b1_cap_triggered": true,
+      "family_raw_share_pct": {
+        "AI_TOKEN": 10.3,
+        "ML_TREE_META": 67.6,
+        "ML_SEQ_COMBO": 22.1
+      },
+      "pp1_events_count": 0,
+      "pp1_modified_numbers": [],
+      "v10640_applied": false,
+      "output_eligible_row_count": 10,
+      "scoreable_model_count": 10,
+      "serving_28_manifest_sha16": "2da443c2887ca9aa",
+      "main_py_lf_sha16": "8a9a9040d0f1bce4",
+      "lottery_pid": "1016842",
+      "winning_tails_count": 43,
+      "hit_trace": {
+        "75": [
+          "Cần Thơ:Giải tư(23675)"
+        ],
+        "45": [
+          "Cần Thơ:Giải tư(79145)"
+        ]
+      }
+    },
+    "MT": {
+      "runner_version": "1.2.4",
+      "sealed_at_vn": "2026-12-30T16:57:06+07:00",
+      "cutoff_vn": "2026-12-30T16:58:00+07:00",
+      "scored_at_vn": "2026-12-30T17:46:47+07:00",
+      "seal_sha16": "678e56f652291393",
+      "a_live_bundle_id": 1528,
+      "lock_covers_bt": true,
+      "lock_covers_st": true,
+      "b0_equals_a_live": true,
+      "a_fix_triggered": false,
+      "a_fix_changed_vs_a": false,
+      "b1_cap_triggered": true,
+      "family_raw_share_pct": {
+        "AI_TOKEN": 22.6,
+        "ML_TREE_META": 60.9,
+        "ML_SEQ_COMBO": 16.5
+      },
+      "pp1_events_count": 0,
+      "pp1_modified_numbers": [],
+      "v10640_applied": false,
+      "output_eligible_row_count": 10,
+      "scoreable_model_count": 10,
+      "serving_28_manifest_sha16": "2da443c2887ca9aa",
+      "main_py_lf_sha16": "8a9a9040d0f1bce4",
+      "lottery_pid": "1016842",
+      "winning_tails_count": 31,
+      "hit_trace": {
+        "38": [],
+        "82": [],
+        "76": [
+          "Đà Nẵng:Giải tư(38176)"
+        ]
+      }
+    },
+    "MB": {
+      "runner_version": "1.2.4",
+      "sealed_at_vn": "2026-12-30T17:57:06+07:00",
+      "cutoff_vn": "2026-12-30T17:58:00+07:00",
+      "scored_at_vn": "2026-12-30T18:52:21+07:00",
+      "seal_sha16": "2261456fd992a87e",
+      "a_live_bundle_id": 1530,
+      "lock_covers_bt": true,
+      "lock_covers_st": true,
+      "b0_equals_a_live": true,
+      "a_fix_triggered": false,
+      "a_fix_changed_vs_a": false,
+      "b1_cap_triggered": true,
+      "family_raw_share_pct": {
+        "AI_TOKEN": 30.6,
+        "ML_TREE_META": 53.0,
+        "ML_SEQ_COMBO": 16.5
+      },
+      "pp1_events_count": 0,
+      "pp1_modified_numbers": [
+        "10"
+      ],
+      "v10640_applied": false,
+      "output_eligible_row_count": 10,
+      "scoreable_model_count": 10,
+      "serving_28_manifest_sha16": "2da443c2887ca9aa",
+      "main_py_lf_sha16": "8a9a9040d0f1bce4",
+      "lottery_pid": "1016842",
+      "winning_tails_count": 23,
+      "hit_trace": {
+        "31": [],
+        "44": [
+          "Bắc Ninh:Giải ba(93244)"
+        ],
+        "91": []
+      }
+    }
+  },
+  "runner_log_01_anomalies_3012": [
+    {
+      "date": "2026-12-30",
+      "region": "MB",
+      "pp1_events_count": 0,
+      "pp1_modified_numbers": [
+        "10"
+      ],
+      "impact_on_lo2_or_score": "NONE"
+    }
+  ],
+  "daemons_fired_on_20261230": {
+    "task-4496": [
+      "2026-12-30T15:44:00+07:00"
+    ],
+    "task-4497": [
+      "2026-12-30T16:57:00+07:00",
+      "2026-12-30T17:57:00+07:00"
+    ],
+    "task-4498": [
+      "2026-12-30T16:46:41+07:00",
+      "2026-12-30T17:46:41+07:00"
+    ],
+    "task-4499": [
+      "2026-12-30T18:52:09+07:00"
+    ],
+    "task-4690": [
+      "2026-12-30T15:18:31+07:00"
+    ],
+    "task-4691": [
+      "2026-12-30T16:38:28+07:00",
+      "2026-12-30T17:38:28+07:00"
+    ],
+    "task-4692": [
+      "2026-12-30T18:57:28+07:00"
+    ],
+    "task-5768": [
+      "2026-12-30T15:30:19+07:00"
+    ],
+    "task-5769": [
+      "2026-12-30T15:46:20+07:00"
+    ],
+    "task-5899": [
+      "2026-12-30T16:50:34+07:00"
+    ],
+    "task-5900": [
+      "2026-12-30T17:50:28+07:00"
+    ],
+    "task-5901": [
+      "2026-12-30T19:05:04+07:00"
+    ]
+  },
+  "vietnix_ro_postdraw_checks": {
+    "lottery_active": "active",
+    "lottery_pid": "1016842",
+    "f_bt_d_plus_1": {
+      "verdict": "D+1_FULL_DAY_PASS",
+      "classification": "SUA_TINH_DUNG",
+      "morning_deep_focus_lines": [
+        "Dec 30 05:15:00 lotteryai-aulb python3[1016842]:   📍 [V2.4] Deep Focus: Thứ Tư, target=MN, đài=[Cần Thơ, Sóc Trăng, Đồng Nai]",
+        "Dec 30 05:15:00 lotteryai-aulb python3[1016842]:   📍 [V2.4] Deep Focus: Thứ Tư, target=MN, đài=[Cần Thơ, Sóc Trăng, Đồng Nai]",
+        "Dec 30 05:15:00 lotteryai-aulb python3[1016842]: [Phase 17] Đã inject 3 kết quả ngày trước  📍 [V2.4] Deep Focus: Thứ Tư, target=MN, đài=[Cần Thơ, Sóc Trăng, Đồng Nai]"
+      ],
+      "bentre_20261230_rows": 0,
+      "lottery_results_20261230": [
+        {
+          "id": 16289,
+          "region": "MB",
+          "station": "Bắc Ninh",
+          "created_at": "2026-12-30T18:32:04.627698+07:00"
+        },
+        {
+          "id": 16284,
+          "region": "MN",
+          "station": "Đồng Nai",
+          "created_at": "2026-12-30T16:34:36.413581+07:00"
+        },
+        {
+          "id": 16285,
+          "region": "MN",
+          "station": "Cần Thơ",
+          "created_at": "2026-12-30T16:34:36.427598+07:00"
+        },
+        {
+          "id": 16286,
+          "region": "MN",
+          "station": "Sóc Trăng",
+          "created_at": "2026-12-30T16:34:36.440801+07:00"
+        },
+        {
+          "id": 16287,
+          "region": "MT",
+          "station": "Đà Nẵng",
+          "created_at": "2026-12-30T17:30:32.216435+07:00"
+        },
+        {
+          "id": 16288,
+          "region": "MT",
+          "station": "Khánh Hòa",
+          "created_at": "2026-12-30T17:30:32.231021+07:00"
+        }
+      ],
+      "final_bundles_20261230": [
+        {
+          "id": 1526,
+          "region": "MN",
+          "bach_thu": "75",
+          "status": "ACTIVE",
+          "bundle_version": 2,
+          "model_count": 10,
+          "is_fallback": 0,
+          "created_at": "2026-12-30 05:15:45",
+          "verified_at": "2026-12-30 16:34:36",
+          "bach_thu_status": "WIN"
+        },
+        {
+          "id": 1528,
+          "region": "MT",
+          "bach_thu": "76",
+          "status": "ACTIVE",
+          "bundle_version": 2,
+          "model_count": 10,
+          "is_fallback": 0,
+          "created_at": "2026-12-30 16:35:20",
+          "verified_at": "2026-12-30 17:30:32",
+          "bach_thu_status": "WIN"
+        },
+        {
+          "id": 1530,
+          "region": "MB",
+          "bach_thu": "44",
+          "status": "ACTIVE",
+          "bundle_version": 2,
+          "model_count": 10,
+          "is_fallback": 0,
+          "created_at": "2026-12-30 17:31:51",
+          "verified_at": "2026-12-30 18:32:04",
+          "bach_thu_status": "WIN"
+        }
+      ]
+    },
+    "f_lock_mn": {
+      "verdict": "MN_WED_2026_12_30_MANDATORY_LOCK_PASS",
+      "locks_20261230": [
+        {
+          "id": 495,
+          "date": "2026-12-30",
+          "region": "MN",
+          "songthu": "[\"75\"]",
+          "method_label": "MN_BT1_OFFICIAL_V1",
+          "locked_at": "2026-12-30T15:43:01+07:00"
+        },
+        {
+          "id": 496,
+          "date": "2026-12-30",
+          "region": "MT",
+          "songthu": "[\"76\", \"38\"]",
+          "method_label": "MT_ST_OFFICIAL_V1",
+          "locked_at": "2026-12-30T16:56:01+07:00"
+        },
+        {
+          "id": 497,
+          "date": "2026-12-30",
+          "region": "MB",
+          "songthu": "[\"44\", \"91\"]",
+          "method_label": "MB_ST_OFFICIAL_V1",
+          "locked_at": "2026-12-30T17:56:01+07:00"
+        }
+      ],
+      "saturday_policy_note": "02/01 & 09/01 = NGHỈ_THEO_CHÍNH_SÁCH_V10781_E5 (không lỗi, không bù, không đổi chính sách)."
+    },
+    "f_539a_d_plus_2": {
+      "verdict": "D+2_PASS_NO_NATURAL_MALFORMED_TRIGGERED_YET",
+      "lr_counts_by_region": {
+        "MB": 1,
+        "MN": 3,
+        "MT": 2
+      },
+      "quarantine": {
+        "table_exists": true,
+        "total": 0,
+        "since_20261227": 0,
+        "since_20261230": 0
+      },
+      "system_alerts_since_20261229_1700": 0,
+      "system_alerts_since_20261230": 0,
+      "latest_alert_date": "2026-12-13"
+    },
+    "f_key": {
+      "verdict": "PASS_2026_12_30_AWAITING_D7_2027_01_02",
+      "gpt_oss_calls_20261230": [
+        {
+          "id": 39982,
+          "region": "MN",
+          "status": "WIN",
+          "reasoning_tokens": 5511,
+          "hit_count": 1,
+          "created_at": "2026-12-30T05:15:45.195499+07:00",
+          "verified_at": "2026-12-30T16:34:36.612464+07:00"
+        },
+        {
+          "id": 40003,
+          "region": "MT",
+          "status": "LOSE",
+          "reasoning_tokens": 4118,
+          "hit_count": 0,
+          "created_at": "2026-12-30T16:35:19.811413+07:00",
+          "verified_at": "2026-12-30T17:30:32.423347+07:00"
+        },
+        {
+          "id": 40024,
+          "region": "MB",
+          "status": "LOSE",
+          "reasoning_tokens": 5219,
+          "hit_count": 0,
+          "created_at": "2026-12-30T17:31:50.349816+07:00",
+          "verified_at": "2026-12-30T18:32:04.835756+07:00"
+        }
+      ],
+      "journal_lines": 4009,
+      "or_err_count": 0,
+      "traceback_count": 0,
+      "openrouter_200_count": 3
+    },
+    "f_545": {
+      "verdict": "DEPLOYED_AWAITING_4STEP_OWNER_LOGIN",
+      "access_log_30_Dec_2026": {
+        "total_lines": 889,
+        "login_next_200": 8,
+        "admin_303": 0,
+        "post_login_200": 0,
+        "post_login_401": 0,
+        "files_checked": [
+          "access.log",
+          "access.log.1"
+        ]
+      },
+      "note": "0 địa chỉ IP trong báo cáo; chưa có lượt POST /api/login 200 trong ngày 30/12."
+    }
+  },
+  "pilot_v2_1b_separate": {
+    "note": "Luồng thí nghiệm Prompt ĐỘC LẬP — KHÔNG gộp vào B-WAVE1.",
+    "scored_at_vn": "2026-12-30T18:57:36+07:00",
+    "two_model_gate_72_36_unreachable_in_regime1": true,
+    "regime1_complete_total": 5,
+    "regime1_planned_total": 84,
+    "regime1_complete_by_model": {
+      "claude-opus-4-6": 5,
+      "gpt-oss-120b": 0
+    },
+    "regime1_score_goc": {
+      "valid_pairs": 5,
+      "has_secondary_count": 0,
+      "empty_secondary_count": 5,
+      "bt_hits": 2,
+      "bt_rate": 0.4,
+      "st_0_1_2": {
+        "0/2": 3,
+        "1/2": 2,
+        "2/2": 0
+      },
+      "st_ge1_rate": 0.4,
+      "secondary_hit_on_all_valid_pairs": 0.0,
+      "secondary_hit_when_present": 0.0,
+      "secondary_rescue_on_all_valid_pairs": 0.0,
+      "secondary_rescue_when_present": 0.0
+    },
+    "regime1_score_c1": {
+      "valid_pairs": 5,
+      "has_secondary_count": 5,
+      "empty_secondary_count": 0,
+      "bt_hits": 1,
+      "bt_rate": 0.2,
+      "st_0_1_2": {
+        "0/2": 3,
+        "1/2": 2,
+        "2/2": 0
+      },
+      "st_ge1_rate": 0.4,
+      "secondary_hit_on_all_valid_pairs": 0.2,
+      "secondary_hit_when_present": 0.2,
+      "secondary_rescue_on_all_valid_pairs": 0.2,
+      "secondary_rescue_when_present": 0.2
+    },
+    "regime0_separate_pairs": {
+      "note": "2 cặp đầu 2026-12-29:MN (Strength≥7, thiếu nhãn ưu tiên nguồn). Chỉ dùng so nội bộ 2 prompt; KHÔNG gộp vào kết luận chính bám FINAL live.",
+      "complete_by_model": {
+        "claude-opus-4-6": 1,
+        "gpt-oss-120b": 1
+      },
+      "score_goc": {
+        "valid_pairs": 2,
+        "has_secondary_count": 1,
+        "empty_secondary_count": 1,
+        "bt_hits": 0,
+        "bt_rate": 0.0,
+        "st_0_1_2": {
+          "0/2": 1,
+          "1/2": 1,
+          "2/2": 0
+        },
+        "st_ge1_rate": 0.5,
+        "secondary_hit_on_all_valid_pairs": 0.5,
+        "secondary_hit_when_present": 1.0,
+        "secondary_rescue_on_all_valid_pairs": 0.5,
+        "secondary_rescue_when_present": 1.0
+      },
+      "score_c1": {
+        "valid_pairs": 2,
+        "has_secondary_count": 2,
+        "empty_secondary_count": 0,
+        "bt_hits": 0,
+        "bt_rate": 0.0,
+        "st_0_1_2": {
+          "0/2": 1,
+          "1/2": 1,
+          "2/2": 0
+        },
+        "st_ge1_rate": 0.5,
+        "secondary_hit_on_all_valid_pairs": 0.5,
+        "secondary_hit_when_present": 0.5,
+        "secondary_rescue_on_all_valid_pairs": 0.5,
+        "secondary_rescue_when_present": 0.5
+      }
+    },
+    "day_pairs_seen_3012": [
+      {
+        "pair_id": "v21b:2026-12-30:MB:claude-opus-4-6",
+        "model": "claude-opus-4-6",
+        "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "pair_cost_usd_incl_fee": 0.21839972,
+        "winning_tails_count": 23
+      },
+      {
+        "pair_id": "v21b:2026-12-30:MN:claude-opus-4-6",
+        "model": "claude-opus-4-6",
+        "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "pair_cost_usd_incl_fee": 0.21509403,
+        "winning_tails_count": 43
+      },
+      {
+        "pair_id": "v21b:2026-12-30:MT:claude-opus-4-6",
+        "model": "claude-opus-4-6",
+        "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "pair_cost_usd_incl_fee": 0.21722471,
+        "winning_tails_count": 31
+      }
+    ],
+    "truncation_and_lateness": {
+      "claude-opus-4-6": {
+        "P_FINAL_GOC": {
+          "calls_total": 6,
+          "ok_count": 6,
+          "truncated_length_count": 0,
+          "parse_error_count": 0,
+          "http_error_count": 0,
+          "late_count": 0,
+          "truncation_rate": 0.0,
+          "late_rate": 0.0
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "calls_total": 6,
+          "ok_count": 6,
+          "truncated_length_count": 0,
+          "parse_error_count": 0,
+          "http_error_count": 0,
+          "late_count": 0,
+          "truncation_rate": 0.0,
+          "late_rate": 0.0
+        },
+        "c1_minus_goc_truncation_rate_diff": 0.0,
+        "asymmetric_truncation_warning": false
+      },
+      "gpt-oss-120b": {
+        "P_FINAL_GOC": {
+          "calls_total": 2,
+          "ok_count": 1,
+          "truncated_length_count": 1,
+          "parse_error_count": 0,
+          "http_error_count": 0,
+          "late_count": 0,
+          "truncation_rate": 0.5,
+          "late_rate": 0.0
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "calls_total": 2,
+          "ok_count": 2,
+          "truncated_length_count": 0,
+          "parse_error_count": 0,
+          "http_error_count": 0,
+          "late_count": 0,
+          "truncation_rate": 0.0,
+          "late_rate": 0.0
+        },
+        "c1_minus_goc_truncation_rate_diff": -0.5,
+        "asymmetric_truncation_warning": true
+      }
+    },
+    "budget": {
+      "spent_actual_usd": 1.915472,
+      "stop_threshold_usd": 22.5,
+      "hard_cap_usd": 25.0,
+      "paused_models": {
+        "gpt-oss-120b": "TRUNCATED_LENGTH_P_FINAL_GOC_AWAIT_DECISION"
+      },
+      "opened_half_pairs": 0,
+      "cost_unknown_halted": false
+    }
+  },
+  "replay_2x2_prereg_v1_1_separate": {
+    "label": "replay sau xổ theo quy tắc đã khóa (CHỈ áp cho ma trận 2×2 — KHÔNG áp cho 7 nhánh B-WAVE1)",
+    "prereg_schema": "dang_ky_truoc_ma_tran_2x2/1.1",
+    "prereg_lf_sha16": "ae9b638c1b272613",
+    "prospective_window": {
+      "start": "2026-12-30",
+      "end": "2027-01-12",
+      "max_days": 14,
+      "max_cells": 42,
+      "note": "Ô 2026-12-29 (3 ô) đã xem nên LOẠI khỏi mẫu tiến prereg này; kế hoạch B-WAVE1 vẫn chạy đủ 15 ngày (29/12–12/01)."
+    },
+    "max_bt_eligible_note": "Tối đa 40/42 ô BT (loại 2 thứ Bảy MN 02/01 & 09/01 do chính sách V10781 E5); sàn ST chính thức >= 20 không ảnh hưởng (MT/MB = 28 ô).",
+    "all_7of7_fingerprint_match": true,
+    "eligible_bt_cells_so_far": 3,
+    "eligible_bt_max": 40,
+    "eligible_st_official_cells_so_far": 2,
+    "eligible_st_official_max": 28,
+    "decision_label": "CHUA_DU_MAU",
+    "cap40_kept_separate_from_fpc": true,
+    "cells": [
+      {
+        "date": "2026-12-30",
+        "region": "MN",
+        "label": "replay sau xổ theo quy tắc đã khóa (CHỈ áp cho ma trận 2×2)",
+        "fingerprint_7of7_match": true,
+        "lo2_mismatches": {},
+        "top3_mismatches": {},
+        "flags_match": true,
+        "lock_bt_eligible": true,
+        "lock_st_official_eligible": false,
+        "lock_detail": {
+          "id": 495,
+          "method_label": "MN_BT1_OFFICIAL_V1",
+          "locked_at": "2026-12-30T15:43:01+07:00",
+          "songthu_len": 1,
+          "lock_st_head_eq_bt": true,
+          "lock_st_eq_a_live_bt": true,
+          "lock_st_eq_a_live_lo2": false
+        },
+        "a_identity_ok": true,
+        "fpc_events_count": 0,
+        "malformed_models": [],
+        "dup_pair_models": [],
+        "specialists_mn_no_lookahead": [
+          "claude-opus-4-6",
+          "claude-sonnet-4-6",
+          "combo-no-token",
+          "combo-super",
+          "gemini-2.5-flash",
+          "gpt-oss-120b",
+          "lstm",
+          "meta-learning",
+          "random-forest",
+          "smart-ensemble",
+          "smart-ml"
+        ],
+        "winning_tails_count": 43,
+        "variants": {
+          "A": {
+            "lo2": [
+              "75",
+              "45"
+            ],
+            "bt_hit": 1,
+            "st_hits": 2,
+            "st_ge1": 1,
+            "cap_triggered": false,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          },
+          "A_CAP40": {
+            "lo2": [
+              "45",
+              "75"
+            ],
+            "bt_hit": 1,
+            "st_hits": 2,
+            "st_ge1": 1,
+            "cap_triggered": true,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          },
+          "A_FPC": {
+            "lo2": [
+              "75",
+              "45"
+            ],
+            "bt_hit": 1,
+            "st_hits": 2,
+            "st_ge1": 1,
+            "cap_triggered": false,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          },
+          "A_CAP40_FPC": {
+            "lo2": [
+              "45",
+              "75"
+            ],
+            "bt_hit": 1,
+            "st_hits": 2,
+            "st_ge1": 1,
+            "cap_triggered": true,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          },
+          "B1_ORIG": {
+            "lo2": [
+              "45",
+              "75"
+            ],
+            "bt_hit": 1,
+            "st_hits": 2,
+            "st_ge1": 1,
+            "cap_triggered": true,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          }
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "region": "MT",
+        "label": "replay sau xổ theo quy tắc đã khóa (CHỈ áp cho ma trận 2×2)",
+        "fingerprint_7of7_match": true,
+        "lo2_mismatches": {},
+        "top3_mismatches": {},
+        "flags_match": true,
+        "lock_bt_eligible": true,
+        "lock_st_official_eligible": true,
+        "lock_detail": {
+          "id": 496,
+          "method_label": "MT_ST_OFFICIAL_V1",
+          "locked_at": "2026-12-30T16:56:01+07:00",
+          "songthu_len": 2,
+          "lock_st_head_eq_bt": true,
+          "lock_st_eq_a_live_bt": true,
+          "lock_st_eq_a_live_lo2": true
+        },
+        "a_identity_ok": true,
+        "fpc_events_count": 0,
+        "malformed_models": [],
+        "dup_pair_models": [],
+        "specialists_mn_no_lookahead": [],
+        "winning_tails_count": 31,
+        "variants": {
+          "A": {
+            "lo2": [
+              "76",
+              "38"
+            ],
+            "bt_hit": 1,
+            "st_hits": 1,
+            "st_ge1": 1,
+            "cap_triggered": false,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          },
+          "A_CAP40": {
+            "lo2": [
+              "38",
+              "76"
+            ],
+            "bt_hit": 0,
+            "st_hits": 1,
+            "st_ge1": 1,
+            "cap_triggered": true,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          },
+          "A_FPC": {
+            "lo2": [
+              "76",
+              "38"
+            ],
+            "bt_hit": 1,
+            "st_hits": 1,
+            "st_ge1": 1,
+            "cap_triggered": false,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          },
+          "A_CAP40_FPC": {
+            "lo2": [
+              "38",
+              "76"
+            ],
+            "bt_hit": 0,
+            "st_hits": 1,
+            "st_ge1": 1,
+            "cap_triggered": true,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          },
+          "B1_ORIG": {
+            "lo2": [
+              "38",
+              "76"
+            ],
+            "bt_hit": 0,
+            "st_hits": 1,
+            "st_ge1": 1,
+            "cap_triggered": true,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          }
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "region": "MB",
+        "label": "replay sau xổ theo quy tắc đã khóa (CHỈ áp cho ma trận 2×2)",
+        "fingerprint_7of7_match": true,
+        "lo2_mismatches": {},
+        "top3_mismatches": {},
+        "flags_match": true,
+        "lock_bt_eligible": true,
+        "lock_st_official_eligible": true,
+        "lock_detail": {
+          "id": 497,
+          "method_label": "MB_ST_OFFICIAL_V1",
+          "locked_at": "2026-12-30T17:56:01+07:00",
+          "songthu_len": 2,
+          "lock_st_head_eq_bt": true,
+          "lock_st_eq_a_live_bt": true,
+          "lock_st_eq_a_live_lo2": true
+        },
+        "a_identity_ok": true,
+        "fpc_events_count": 0,
+        "malformed_models": [],
+        "dup_pair_models": [],
+        "specialists_mn_no_lookahead": [],
+        "winning_tails_count": 23,
+        "variants": {
+          "A": {
+            "lo2": [
+              "44",
+              "91"
+            ],
+            "bt_hit": 1,
+            "st_hits": 1,
+            "st_ge1": 1,
+            "cap_triggered": false,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          },
+          "A_CAP40": {
+            "lo2": [
+              "91",
+              "44"
+            ],
+            "bt_hit": 0,
+            "st_hits": 1,
+            "st_ge1": 1,
+            "cap_triggered": true,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          },
+          "A_FPC": {
+            "lo2": [
+              "44",
+              "91"
+            ],
+            "bt_hit": 1,
+            "st_hits": 1,
+            "st_ge1": 1,
+            "cap_triggered": false,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          },
+          "A_CAP40_FPC": {
+            "lo2": [
+              "91",
+              "44"
+            ],
+            "bt_hit": 0,
+            "st_hits": 1,
+            "st_ge1": 1,
+            "cap_triggered": true,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          },
+          "B1_ORIG": {
+            "lo2": [
+              "91",
+              "44"
+            ],
+            "bt_hit": 0,
+            "st_hits": 1,
+            "st_ge1": 1,
+            "cap_triggered": true,
+            "dropped_fpc_components": 0,
+            "v10640_applied": false
+          }
+        }
+      }
+    ],
+    "aggregate_vs_a": {
+      "A": {
+        "bt_n": 3,
+        "bt_hits": 3,
+        "bt_wtl_vs_a": "0-3-0",
+        "bt_net_vs_a": 0,
+        "st_official_n": 2,
+        "st_official_ge1": 2,
+        "st_official_wtl_vs_a": "0-2-0",
+        "st_official_net_vs_a": 0
+      },
+      "A_CAP40": {
+        "bt_n": 3,
+        "bt_hits": 1,
+        "bt_wtl_vs_a": "0-1-2",
+        "bt_net_vs_a": -2,
+        "st_official_n": 2,
+        "st_official_ge1": 2,
+        "st_official_wtl_vs_a": "0-2-0",
+        "st_official_net_vs_a": 0
+      },
+      "A_FPC": {
+        "bt_n": 3,
+        "bt_hits": 3,
+        "bt_wtl_vs_a": "0-3-0",
+        "bt_net_vs_a": 0,
+        "st_official_n": 2,
+        "st_official_ge1": 2,
+        "st_official_wtl_vs_a": "0-2-0",
+        "st_official_net_vs_a": 0
+      },
+      "A_CAP40_FPC": {
+        "bt_n": 3,
+        "bt_hits": 1,
+        "bt_wtl_vs_a": "0-1-2",
+        "bt_net_vs_a": -2,
+        "st_official_n": 2,
+        "st_official_ge1": 2,
+        "st_official_wtl_vs_a": "0-2-0",
+        "st_official_net_vs_a": 0
+      },
+      "B1_ORIG": {
+        "bt_n": 3,
+        "bt_hits": 1,
+        "bt_wtl_vs_a": "0-1-2",
+        "bt_net_vs_a": -2,
+        "st_official_n": 2,
+        "st_official_ge1": 2,
+        "st_official_wtl_vs_a": "0-2-0",
+        "st_official_net_vs_a": 0
+      }
+    },
+    "regression_mb_20260930_hash3_dup": {
+      "target_case": "2026-09-30 MB (gpt-oss-120b trùng cặp ở #3 '64')",
+      "a_live": [
+        "91",
+        "89"
+      ],
+      "variants_lo2": {
+        "A": [
+          "91",
+          "89"
+        ],
+        "A_CAP40": [
+          "91",
+          "89"
+        ],
+        "A_FPC": [
+          "91",
+          "89"
+        ],
+        "A_CAP40_FPC": [
+          "89",
+          "91"
+        ]
+      },
+      "rm15_all_4_pass": true,
+      "other_known_rank_change_case": "2026-09-06 MT (1/2 ca đổi hạng của FPC trên A_LIVE cùng 2026-07-22 MB)"
+    }
+  }
+}

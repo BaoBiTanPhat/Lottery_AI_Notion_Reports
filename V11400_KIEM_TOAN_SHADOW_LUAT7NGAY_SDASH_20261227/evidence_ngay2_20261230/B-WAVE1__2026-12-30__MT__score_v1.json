@@ -1,0 +1,106 @@
+{
+  "schema": "candidate_b_wave1_score/1.2",
+  "spec_version": "B-WAVE1-LOCKED-v1.1",
+  "runner_version": "1.2.4",
+  "mode": "live",
+  "scored_at_vn": "2026-12-30T17:46:47+07:00",
+  "date": "2026-12-30",
+  "region": "MT",
+  "seal_receipt_sha256": "678e56f65229139382c0302ed9e3a2d0700ab1fb2c26d0aad6eb8edc6dec0f8c",
+  "final_runtime_anchor": {
+    "observed_at_vps": "2026-12-30T16:57:06+0700",
+    "lottery_active": "active",
+    "lottery_pid": "1016842",
+    "ntp_sync": "yes",
+    "serving_28_manifest_sha16": "2da443c2887ca9aa",
+    "serving_files_count": 28,
+    "main_py_lf_sha16": "8a9a9040d0f1bce4",
+    "gpt_analyzer_lf_sha16": "2563a60cad355d7a",
+    "station_identity_lf_sha16": "245822c600701287",
+    "git_head": "68f0ea6"
+  },
+  "b0_equals_a_live": true,
+  "comparison_quarantined_until_b0_explained": false,
+  "a_fix_triggered": false,
+  "winning_tails_count": 31,
+  "scores": {
+    "A_LIVE": {
+      "lo2": [
+        "76",
+        "38"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B0_A_TRACE": {
+      "lo2": [
+        "76",
+        "38"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "A_FIX": {
+      "lo2": [
+        "76",
+        "38"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B1_D6_CAP40": {
+      "lo2": [
+        "38",
+        "76"
+      ],
+      "bt_hit": 0,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B2_EQ_ELIG": {
+      "lo2": [
+        "76",
+        "82"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B2_FIX": {
+      "lo2": [
+        "76",
+        "82"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B3_CNT_S1": {
+      "lo2": [
+        "76",
+        "82"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    }
+  },
+  "diff_reasons": {
+    "B0": "KHOP_100_A_LIVE",
+    "A_FIX": "TRUNG_A_LIVE",
+    "B1": "BT: 76->38 [combo-super(top1:0.0156), gemini-2.5-flash(top1:0.1114)]; ST: 38->76 [random-forest(top1:0.0597), xgboost(top1:0.0690), meta-learning(top1:0.0679)]",
+    "B2": "ST: 38->82 [gpt-oss-120b(top1:0.0163), lstm(top1:0.0608), smart-ensemble(top2:0.0195)]",
+    "B2_FIX": "ST: 38->82 [gpt-oss-120b(top1:0.0163), lstm(top1:0.0608), smart-ensemble(top2:0.0195)]",
+    "B3": "ST: 38->82 [gpt-oss-120b(top1:0.0163), lstm(top1:0.0608), smart-ensemble(top2:0.0195)]"
+  },
+  "hit_trace": {
+    "38": [],
+    "82": [],
+    "76": [
+      "Đà Nẵng:Giải tư(38176)"
+    ]
+  }
+}

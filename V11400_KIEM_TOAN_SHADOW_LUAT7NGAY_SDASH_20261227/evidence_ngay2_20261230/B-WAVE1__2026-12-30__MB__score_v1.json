@@ -1,0 +1,106 @@
+{
+  "schema": "candidate_b_wave1_score/1.2",
+  "spec_version": "B-WAVE1-LOCKED-v1.1",
+  "runner_version": "1.2.4",
+  "mode": "live",
+  "scored_at_vn": "2026-12-30T18:52:21+07:00",
+  "date": "2026-12-30",
+  "region": "MB",
+  "seal_receipt_sha256": "2261456fd992a87e292c8e5602d19d659cd427cf27e53fc6eb6a94da0f335a7b",
+  "final_runtime_anchor": {
+    "observed_at_vps": "2026-12-30T17:57:06+0700",
+    "lottery_active": "active",
+    "lottery_pid": "1016842",
+    "ntp_sync": "yes",
+    "serving_28_manifest_sha16": "2da443c2887ca9aa",
+    "serving_files_count": 28,
+    "main_py_lf_sha16": "8a9a9040d0f1bce4",
+    "gpt_analyzer_lf_sha16": "2563a60cad355d7a",
+    "station_identity_lf_sha16": "245822c600701287",
+    "git_head": "68f0ea6"
+  },
+  "b0_equals_a_live": true,
+  "comparison_quarantined_until_b0_explained": false,
+  "a_fix_triggered": false,
+  "winning_tails_count": 23,
+  "scores": {
+    "A_LIVE": {
+      "lo2": [
+        "44",
+        "91"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B0_A_TRACE": {
+      "lo2": [
+        "44",
+        "91"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "A_FIX": {
+      "lo2": [
+        "44",
+        "91"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B1_D6_CAP40": {
+      "lo2": [
+        "91",
+        "44"
+      ],
+      "bt_hit": 0,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B2_EQ_ELIG": {
+      "lo2": [
+        "44",
+        "91"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B2_FIX": {
+      "lo2": [
+        "44",
+        "91"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B3_CNT_S1": {
+      "lo2": [
+        "44",
+        "31"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    }
+  },
+  "diff_reasons": {
+    "B0": "KHOP_100_A_LIVE",
+    "A_FIX": "TRUNG_A_LIVE",
+    "B1": "BT: 44->91 [gpt-oss-120b(top1:0.0479), gemini-2.5-flash(top1:0.0479), lstm(top1:0.0700)]; ST: 91->44 [combo-super(top1:0.0118), random-forest(top1:0.0700), xgboost(top1:0.0909)]",
+    "B2": "TRUNG_A_LIVE",
+    "B2_FIX": "TRUNG_A_LIVE",
+    "B3": "ST: 91->31 [meta-learning(top1:0.0567)]"
+  },
+  "hit_trace": {
+    "31": [],
+    "44": [
+      "Bắc Ninh:Giải ba(93244)"
+    ],
+    "91": []
+  }
+}

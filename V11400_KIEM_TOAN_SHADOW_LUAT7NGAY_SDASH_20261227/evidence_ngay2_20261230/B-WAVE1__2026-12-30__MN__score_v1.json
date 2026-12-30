@@ -1,0 +1,107 @@
+{
+  "schema": "candidate_b_wave1_score/1.2",
+  "spec_version": "B-WAVE1-LOCKED-v1.1",
+  "runner_version": "1.2.4",
+  "mode": "live",
+  "scored_at_vn": "2026-12-30T16:46:48+07:00",
+  "date": "2026-12-30",
+  "region": "MN",
+  "seal_receipt_sha256": "240eecebcd407ea8531eb63abb7fb584c1e56473d8a1ea3a0b4757016a5ef815",
+  "final_runtime_anchor": {
+    "observed_at_vps": "2026-12-30T15:44:10+0700",
+    "lottery_active": "active",
+    "lottery_pid": "1016842",
+    "ntp_sync": "yes",
+    "serving_28_manifest_sha16": "2da443c2887ca9aa",
+    "serving_files_count": 28,
+    "main_py_lf_sha16": "8a9a9040d0f1bce4",
+    "gpt_analyzer_lf_sha16": "2563a60cad355d7a",
+    "station_identity_lf_sha16": "245822c600701287",
+    "git_head": "68f0ea6"
+  },
+  "b0_equals_a_live": true,
+  "comparison_quarantined_until_b0_explained": false,
+  "a_fix_triggered": false,
+  "winning_tails_count": 43,
+  "scores": {
+    "A_LIVE": {
+      "lo2": [
+        "75",
+        "45"
+      ],
+      "bt_hit": 1,
+      "st_hits": 2,
+      "st_ge1": 1
+    },
+    "B0_A_TRACE": {
+      "lo2": [
+        "75",
+        "45"
+      ],
+      "bt_hit": 1,
+      "st_hits": 2,
+      "st_ge1": 1
+    },
+    "A_FIX": {
+      "lo2": [
+        "75",
+        "45"
+      ],
+      "bt_hit": 1,
+      "st_hits": 2,
+      "st_ge1": 1
+    },
+    "B1_D6_CAP40": {
+      "lo2": [
+        "45",
+        "75"
+      ],
+      "bt_hit": 1,
+      "st_hits": 2,
+      "st_ge1": 1
+    },
+    "B2_EQ_ELIG": {
+      "lo2": [
+        "75",
+        "45"
+      ],
+      "bt_hit": 1,
+      "st_hits": 2,
+      "st_ge1": 1
+    },
+    "B2_FIX": {
+      "lo2": [
+        "75",
+        "45"
+      ],
+      "bt_hit": 1,
+      "st_hits": 2,
+      "st_ge1": 1
+    },
+    "B3_CNT_S1": {
+      "lo2": [
+        "75",
+        "45"
+      ],
+      "bt_hit": 1,
+      "st_hits": 2,
+      "st_ge1": 1
+    }
+  },
+  "diff_reasons": {
+    "B0": "KHOP_100_A_LIVE",
+    "A_FIX": "TRUNG_A_LIVE",
+    "B1": "BT: 75->45 [combo-super(top2:0.0138), lstm(top1:0.0788), smart-ensemble(top1:0.0382)]; ST: 45->75 [random-forest(top1:0.0374), xgboost(top1:0.0653), meta-learning(top2:0.0791)]",
+    "B2": "TRUNG_A_LIVE",
+    "B2_FIX": "TRUNG_A_LIVE",
+    "B3": "TRUNG_A_LIVE"
+  },
+  "hit_trace": {
+    "75": [
+      "Cần Thơ:Giải tư(23675)"
+    ],
+    "45": [
+      "Cần Thơ:Giải tư(79145)"
+    ]
+  }
+}
