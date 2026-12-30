@@ -1627,3 +1627,10 @@ TanPhatAI cần làm: kiểm độc lập `4/4` ca lệch (`bang_66_dong` & `ket
 - **Điều đúng kèm phép đo tái lập:** giờ khóa chuẩn `MN` là **`15:45:00+07:00`**, tách biệt giờ xổ **`16:15:00+07:00`**. Đã cập nhật `bang_66_dong_model_mien_ngay_6_o_20261230.json` lên **`schema 1.1`** (`66/66` dòng đủ `timing_audit`: `created_at_vn`, `cutoff_vn`, `draw_vn`, `margin_before_cutoff_seconds`, `created_before_cutoff`, `created_before_draw`). Kiểm `RM-15`: giả lập `MN 15:50:00` bị chặn đúng (`created_before_cutoff=False`, `-300,0s`); toàn bộ `66/66` bản ghi thật `29–30/12` đều `created_before_cutoff=True` (bản ghi `MN` đều tạo lúc `05:00–05:15`).
 - **Quyết định bị ảnh hưởng:** **không** quyết định nào đổi trạng thái hợp lệ/muộn trên `29–30/12`, nhưng sửa dứt điểm trước khi dùng bảng cho các ngày sau.
 - **Báo cáo đầy đủ lượt mổ GỐC sinh số vs NGỌN `TOTAL`, bản sao `RUNNER-LOG-01 v2`, phiếu riêng `F-PROMPT-C`, `428` ô tách `GỐC/NGỌN` & nêu rõ `FU-551`:** xem [REPORT_V11401.md](../V11401_MO_XE_GOC_SINH_SO_VA_TACH_GOC_NGON_20261231/REPORT_V11401.md).
+
+---
+
+## 38. Phụ lục cập nhật `31/12 00:48 VN` — Trỏ sang `V11402` (`# CHỈ THỊ TỔNG LỰC` 6 tuyến GỐC→NGỌN)
+
+- **Báo cáo đầy đủ `V11402` (mở đầu bằng bảng thật `FINAL A vs Shadow` `6/45` ô, `9` mục `A55.3`, `4` dấu `§62`, `26/26` mã `Mục 7.A` `0` đóng + `FU-551` tường minh):** xem [REPORT_V11402.md](../V11402_CHI_THI_TONG_LUC_6_TUYEN_GOC_NGON_20261231/REPORT_V11402.md) (`evidence/` `5` JSON sạch, `0` `.py`, phản biện độc lập 2 lượt `PASS_WITH_NOTES`, `contradictions=[]`).
+- **Tóm tắt 4 điểm chính:** (1) `F-BT` là sai lệch định nghĩa nhãn mục tiêu (`211/740` CSV, `791/2.928` NPZ) + `train-serve skew` sau `28/12 22:49`; (2) `1A` (`TOP_N_LUC_HOC=30` vs `40..100`, `optuna=False`) & `1B` (`xgb TRUE_RAW -10,00pp` / bỏ *Bến Tre* T3 `-3,33pp`) chưa có căn cứ đổi production; (3) `F-PROMPT-C v1.1` khớp trực tiếp `main.py` sống `vietnix` (`8a9a9040… → 169abe23…`, `rc=0`, `0` xung đột, `NOT_DEPLOYED`); (4) Cổng Retrain `03/01` `HOLD_SWITCH_TO_B_PAUSE_ONLY_0301` (chờ `task-4825` `31/12 19:20 VN`), `lottery-scope15` `30/12 22:35` `30/30`.

@@ -1,0 +1,815 @@
+{
+  "schema": "tuyen4_5_cong_retrain_phieu_cai_van_hanh/1.0",
+  "version_ref": "V11402",
+  "generated_at_vn": "2026-12-31T00:17:45+07:00",
+  "constraints_verified": {
+    "paid_api_usd": 0.0,
+    "web_edits": 0,
+    "vietnix_writes_or_restarts": 0,
+    "srv2277540_writes_or_restarts": 0,
+    "git_commits": 0,
+    "git_pushes": 0,
+    "locked_bwave1_files_touched": 0,
+    "live_b_20261229_30_touched": 0,
+    "temp_dirs_deleted": true
+  },
+  "section_1_retrain_gate_20270103": {
+    "previous_check_ref": "ket_qua_kiem_cong_a2_b_retrain_20261229.json",
+    "previous_checked_at_vn": "2026-12-29T09:44:25+07:00",
+    "previous_decision": "HOLD_SWITCH_TO_B_PAUSE_ONLY_0301",
+    "live_check_at_vn": "2026-12-31T00:17:28+07:00",
+    "vietnix_ro": {
+      "live_serving_files_count": 28,
+      "live_manifest_sha256": "2da443c2887ca9aaf06155ef818d8615ff4360764582843b6ebe6f27a1f18184",
+      "live_manifest_sha16": "2da443c2887ca9aa",
+      "models_mtime_min_vn": "2026-12-27T02:00:38+07:00",
+      "models_mtime_max_vn": "2026-12-27T02:03:06+07:00",
+      "live_job_currently_paused_on_vps": false,
+      "checkpoints_total": 6,
+      "checkpoints": [
+        {
+          "name": "20261129_020000__pre_retrain",
+          "matched_file_count": 28,
+          "sha16": "187dfe1bea11d495",
+          "sha256": "187dfe1bea11d4958834bf02eb6ceeaa9999399740c79b5a492c6cea7456aa0d",
+          "matches_live_28": false
+        },
+        {
+          "name": "20261202_092931__pre_v11222_lstm",
+          "matched_file_count": 28,
+          "sha16": "0bd9a2327f43b033",
+          "sha256": "0bd9a2327f43b033559266ee0c3e690e494d54fadb64fe1a5b19eafd90b34f01",
+          "matches_live_28": false
+        },
+        {
+          "name": "20261206_020000__pre_retrain",
+          "matched_file_count": 28,
+          "sha16": "33c7b06b6b445f29",
+          "sha256": "33c7b06b6b445f29762f6188ac8da735204301e65cf7116702e0f85816a65de0",
+          "matches_live_28": false
+        },
+        {
+          "name": "20261213_020000__pre_retrain",
+          "matched_file_count": 28,
+          "sha16": "0813af7e0969ef40",
+          "sha256": "0813af7e0969ef40cdbd8f3118abac03ad34ffc46ba0e52f2b47d9d3aa4647c8",
+          "matches_live_28": false
+        },
+        {
+          "name": "20261220_020000__pre_retrain",
+          "matched_file_count": 28,
+          "sha16": "280b46d0f20a9c49",
+          "sha256": "280b46d0f20a9c4913d0ff7f19e03cd0a63431713f8216cee0d7407467c50a7d",
+          "matches_live_28": false
+        },
+        {
+          "name": "20261227_020000__pre_retrain",
+          "matched_file_count": 28,
+          "sha16": "87b9de72d1e4a38b",
+          "sha256": "87b9de72d1e4a38bee82835321ae5482ff5b8341de4ac82f06626c92c1df0665",
+          "matches_live_28": false
+        }
+      ],
+      "latest_pre_retrain_checkpoint": {
+        "name": "20261227_020000__pre_retrain",
+        "matched_file_count": 28,
+        "sha16": "87b9de72d1e4a38b",
+        "sha256": "87b9de72d1e4a38bee82835321ae5482ff5b8341de4ac82f06626c92c1df0665",
+        "matches_live_28": false
+      },
+      "checkpoint_matches_live_28": false,
+      "cron_rc": 0,
+      "cron_0630_active": true,
+      "cron_0630_commented": false,
+      "cron_0630_lines_sanitized": [
+        "30 6 * * * cd <APP_ROOT_HOME>/Lottery_AI_Test/web/backend && <APP_ROOT_HOME>/Lottery_AI_Test/venv/bin/python3 _v10646_retrain_guard.py >> <APP_ROOT_HOME>/Lottery_AI_Test/web/backend/logs/retrain_guard.log 2>&1"
+      ]
+    },
+    "on_duty": {
+      "schema": "on_duty_retrain_20270103/1.0",
+      "target_job": "Auto Retrain 2027-01-03 02:00:00 VN (vietnix)",
+      "owner_decision_ref": "2026-12-29T01:34:48+07:00 (A2 nếu đủ checkpoint + người trực hậu kiểm 02:20 + người quyết phục hồi trước 05:00; thiếu => hoãn riêng kỳ 03/01 theo B; CẤM tự phục hồi)",
+      "decision_deadline_vn": "2026-12-31T20:00:00+07:00",
+      "watcher_0220_confirmed": true,
+      "watcher_0220_holder": "Agent Code + lịch hậu kiểm tự động 02:20 (đặt khi giữ A2)",
+      "manual_restore_approver_pre_0500_confirmed": false,
+      "manual_restore_approver_note": "Cần xác nhận người có quyền quyết phục hồi trước lượt MN 05:00 chậm nhất 31/12 20:00 VN; nếu chưa xác nhận => tự động chọn phương án B (hoãn riêng kỳ 03/01).",
+      "auto_restore_allowed": false
+    },
+    "pause_caller_dry_run_on_live_copy": {
+      "diff_file": "patch_fu493_pause_caller.diff",
+      "diff_sha16": "1c534b1900cc5895",
+      "diff_sha256": "1c534b1900cc5895d51fa113e34e6c48d91f199e2fba5cafb2f82f4b229c1883",
+      "apply_check_rc": 0,
+      "apply_check_ok": true,
+      "hunk_offsets": [
+        {
+          "file": "web/backend/scheduler.py",
+          "hunk": 1,
+          "line": 8361,
+          "offset_lines": 72
+        },
+        {
+          "file": "web/backend/main.py",
+          "hunk": 1,
+          "line": 6339,
+          "offset_lines": 14
+        }
+      ],
+      "apply_ok": true,
+      "py_compile_ok": true,
+      "post_patch_sha256_lf": {
+        "web/backend/main.py": "f127fd443e29f968d7d2bb5cda0f4c32d953dadcf0f49b866f1a13bdd5cc76be",
+        "web/backend/scheduler.py": "c092979472953781cb96e2eeaf90e78f665defcfa0339829e8251688abe1a0e7",
+        "web/backend/_v10646_retrain_guard.py": "56f446b5072ac90724ffc3ce370a5c313acb32c2bf8e9934a5f9e0ecbb8d1acf"
+      },
+      "rollback_1step_exact_match": true
+    },
+    "gate_result": {
+      "decision": "HOLD_SWITCH_TO_B_PAUSE_ONLY_0301",
+      "allowed_to_run_retrain": false,
+      "auto_restore_allowed": false,
+      "pause_patch_apply_check_ok": true,
+      "missing_conditions": [
+        "CHECKPOINT_DOES_NOT_MATCH_LIVE_28_SERVING",
+        "MISSING_PRE_0500_MANUAL_RESTORE_APPROVER"
+      ],
+      "note": "Tai thoi diem kiem 2026-12-31, thieu 2/3 dieu kien A2 (checkpoint pre_retrain 27/12 khac bo 28 tep dang phuc vu va chua xac nhan nguoi quyet phuc hoi truoc 05:00). Van con lich task-4825 luc 2026-12-31 19:20 VN truoc han 20:00 VN de chot cuoi cung A2 hay trien khai B dem 31/12 22:48-23:27 VN."
+    },
+    "scheduled_final_check": "task-4825 (2026-12-31 19:20 VN, trước hạn 20:00 VN)"
+  },
+  "section_2_scope15_20261230_2235": {
+    "report": {
+      "exists": true,
+      "file_name": "20261230T223500.json",
+      "bytes": 48270,
+      "file_sha256": "3e90aa87ab7939043cd31b22d67cdd8b8a268711f8bb68cadc41933ed8dc3ccb",
+      "file_sha16": "3e90aa87ab793904",
+      "inner_sha256": "a44111da99c1776582b68825762cc96ad81c40b5af7dd889a5752cced7fc8d3f",
+      "at_vn": "2026-12-30T22:35:00.860606+07:00",
+      "counts": {
+        "FINAL_ONLY": 30,
+        "PAIRED": 30
+      },
+      "missing": [],
+      "missing_count": 0,
+      "official": 29,
+      "tuesday": 2,
+      "operational_pass": false,
+      "quality": "INCONCLUSIVE",
+      "tokens": {
+        "claude-opus-4-6": 31336,
+        "gemini-2.5-flash": 14710,
+        "gpt-oss-120b": 21165
+      }
+    },
+    "all_reports_20261230": [
+      {
+        "file_name": "20261230T193500.json",
+        "at_vn": "2026-12-30T19:35:00.869018+07:00",
+        "counts": {
+          "FINAL_ONLY": 30,
+          "PAIRED": 30
+        },
+        "missing_count": 0,
+        "sha16": "f6252118ad6a5aec"
+      },
+      {
+        "file_name": "20261230T211500.json",
+        "at_vn": "2026-12-30T21:15:00.766597+07:00",
+        "counts": {
+          "FINAL_ONLY": 30,
+          "PAIRED": 30
+        },
+        "missing_count": 0,
+        "sha16": "92b0ffd2c449e2b9"
+      },
+      {
+        "file_name": "20261230T223500.json",
+        "at_vn": "2026-12-30T22:35:00.860606+07:00",
+        "counts": {
+          "FINAL_ONLY": 30,
+          "PAIRED": 30
+        },
+        "missing_count": 0,
+        "sha16": "3e90aa87ab793904"
+      }
+    ],
+    "journal_2235_lines": [
+      "Dec 30 22:35:00 lotteryai-aulb systemd[1]: Starting Isolated 15-day comparison for eligible stations...",
+      "Dec 30 22:35:09 lotteryai-aulb python3[1164899]: scores 2026-12-30 {'FINAL_ONLY': 30, 'PAIRED': 30} missing 0",
+      "Dec 30 22:35:09 lotteryai-aulb systemd[1]: lottery-scope15.service: Deactivated successfully.",
+      "Dec 30 22:35:09 lotteryai-aulb systemd[1]: Finished Isolated 15-day comparison for eligible stations.",
+      "Dec 30 22:35:09 lotteryai-aulb systemd[1]: lottery-scope15.service: Consumed 2.476s CPU time."
+    ],
+    "journal_20261230_fail_error_lines": 0,
+    "timer_lines": [
+      "Thu 2026-12-31 08:10:00 +07 7h left            Wed 2026-12-30 22:35:00 +07 1h 42min ago lottery-scope15.timer          lottery-scope15.service"
+    ]
+  },
+  "section_3_f_prompt_c_vs_live_vietnix": {
+    "local_head_sha_lf": {
+      "web/backend/main.py": {
+        "bytes_raw": 1045478,
+        "bytes_lf": 1045478,
+        "sha256_lf": "cb99c943c6a0ade52d2c621e6542a89f3ccdadc63484635564f578dc4cdfb425",
+        "sha16_lf": "cb99c943c6a0ade5"
+      },
+      "web/backend/scheduler.py": {
+        "bytes_raw": 499789,
+        "bytes_lf": 499789,
+        "sha256_lf": "42624287ff805250d4c9ef94a2497738fc5471c5be58cf70f840a24a0a969d3d",
+        "sha16_lf": "42624287ff805250"
+      },
+      "web/backend/_v10646_retrain_guard.py": {
+        "bytes_raw": 8714,
+        "bytes_lf": 8714,
+        "sha256_lf": "aaa22a642f70d93bc997392d8ff618a1ae1325390fa8d5bedf6e4a1e60722163",
+        "sha16_lf": "aaa22a642f70d93b"
+      }
+    },
+    "vietnix_live_pre_sha_lf": {
+      "web/backend/main.py": {
+        "bytes_raw": 1050495,
+        "bytes_lf": 1050495,
+        "sha256_lf": "8a9a9040d0f1bce445a3301c2fceb934c79d02130facfbf8440bcbdfa35b6455",
+        "sha16_lf": "8a9a9040d0f1bce4"
+      },
+      "web/backend/scheduler.py": {
+        "bytes_raw": 503926,
+        "bytes_lf": 503926,
+        "sha256_lf": "328b06da5e78b203971acb37c97db8e96e4edff182fe16b84f3d9311a5224077",
+        "sha16_lf": "328b06da5e78b203"
+      },
+      "web/backend/_v10646_retrain_guard.py": {
+        "bytes_raw": 8714,
+        "bytes_lf": 8714,
+        "sha256_lf": "aaa22a642f70d93bc997392d8ff618a1ae1325390fa8d5bedf6e4a1e60722163",
+        "sha16_lf": "aaa22a642f70d93b"
+      }
+    },
+    "vietnix_matches_local_head": {
+      "web/backend/main.py": false,
+      "web/backend/scheduler.py": false,
+      "web/backend/_v10646_retrain_guard.py": true
+    },
+    "f_prompt_c_test": {
+      "diff_file": "patch_f_prompt_c_khong_cong_dup_total.diff",
+      "diff_sha16": "ae80790558da1fb8",
+      "diff_sha256": "ae80790558da1fb8a11932e8cfb7818fbd1e9017450696cd83ce604891959e66",
+      "apply_check_rc": 0,
+      "apply_check_ok": true,
+      "hunk_offsets": [
+        {
+          "file": "web/backend/main.py",
+          "hunk": 1,
+          "line": 10222,
+          "offset_lines": 130
+        },
+        {
+          "file": "web/backend/main.py",
+          "hunk": 2,
+          "line": 10486,
+          "offset_lines": 130
+        }
+      ],
+      "conflict_detected": false,
+      "rebased_diff_needed": false,
+      "apply_ok": true,
+      "py_compile_ok": true,
+      "pre_patch_main_sha256_lf": "8a9a9040d0f1bce445a3301c2fceb934c79d02130facfbf8440bcbdfa35b6455",
+      "pre_patch_main_sha16_lf": "8a9a9040d0f1bce4",
+      "post_patch_main_sha256_lf": "169abe2393530dba627995fb4bc6826e59bdae59ce4052431a00409cb4506fdd",
+      "post_patch_main_sha16_lf": "169abe2393530dba",
+      "unit_checks": {
+        "dup_20_20_old_score_20": 0.7994,
+        "dup_20_20_new_score_20": 0.4275,
+        "dup_20_20_double_count_removed": 0.3719,
+        "dup_20_20_old_bach_thu": "20",
+        "dup_20_20_new_bach_thu": "39",
+        "dup_20_20_new_lo2": [
+          "39",
+          "20"
+        ],
+        "dup_20_20_new_event_reasons": [
+          "DUPLICATE_SECONDARY_DROPPED"
+        ],
+        "dup_20_20_fixed": true,
+        "mal_105_45_old_bach_thu": "45",
+        "mal_105_45_new_bach_thu": "31",
+        "mal_105_45_old_has_45_in_scores": true,
+        "mal_105_45_new_has_45_in_scores": false,
+        "mal_105_45_old_reasons": [
+          "empty_or_invalid"
+        ],
+        "mal_105_45_new_reasons": [
+          "MALFORMED_OUTPUT",
+          "MALFORMED_OUTPUT"
+        ],
+        "mal_105_45_fixed": true,
+        "clean_old_lo2": [
+          "59",
+          "14"
+        ],
+        "clean_new_lo2": [
+          "59",
+          "14"
+        ],
+        "clean_scores_count": 4,
+        "clean_max_score_diff": 0.0,
+        "clean_exact_zero_diff": true
+      },
+      "rollback_1step_exact_match": true
+    },
+    "checklist_doc_updated": "PHIEU_CAI_RIENG_F_PROMPT_C_KHONG_CONG_DUP_20261231.md (v1.1)"
+  },
+  "section_4_fu493_core_post_0301": {
+    "summary": {
+      "package_id": "FU-493-CORE",
+      "executed_at_vn": "2026-12-30T23:18:37+07:00",
+      "diff_sha256": "acdd534bd2d04a424dad793d44dadc76c042c04e3f867891b3c348cdd0d840a6",
+      "manifest_verified_before_run": "16/16",
+      "verdict": "PROVEN_ON_POSIX",
+      "execution_status_label": "TESTED_SANDBOX_LINUX",
+      "tier_verdict": "LINUX_LAB_PROVEN_ISOLATED_VM — CHƯA_CÀI_WEBAPP",
+      "p1_exact_same_pairs": 21,
+      "p1_total_pairs": 21,
+      "p1_artifacts_identical": "27/27",
+      "all_pass": true,
+      "t12_serving_default_median_ms": 42.13,
+      "t12_deep_dry_load_median_ms": 2967.42,
+      "t12_speedup_ratio": 70.4,
+      "cleanup_verified": true,
+      "vietnix_ssh_calls_during_lab": 0,
+      "local_web_edits_during_lab": 0,
+      "paid_api_calls_during_lab": 0,
+      "posix_harness_findings": [
+        "ung_vien_builder.py:1526 calls Path(args.python).resolve() which dereferences Linux venv/bin/python3 symlink and breaks pyvenv.cfg site-packages detection (observed ModuleNotFoundError: numpy on initial run). Preserved symlink in-memory in runner wrapper without altering package files.",
+        "chay_kiem_chung_ung_vien_fu493_core.py:1626 calls Path(sys.executable).resolve() (same Linux venv symlink issue). Preserved symlink in-memory in runner wrapper without altering package files.",
+        "Verified 0 occurrences of python/executable .resolve() inside fu493_core_candidate.diff (16 production candidate files unaffected)."
+      ],
+      "deploy_status": "CHƯA_ĐƯỢC_DUYỆT / CHƯA_CÀI"
+    },
+    "checklist_doc_created": "PHIEU_CAI_RIENG_FU493_CORE_SAU_0301_20261231.md"
+  },
+  "section_5_fu547_4_items": {
+    "issue_id": "FU-547",
+    "due": "2026-12-31",
+    "tracker_source": "docs/FOLLOW_UP_TRACKER.md:265-284",
+    "proposal_doc_created": "PHIEU_PHUONG_AN_TACH_4_MUC_FU547_20261231.md"
+  },
+  "section_6_owner_mapping_and_26_codes_7a": {
+    "total_codes_7a": 26,
+    "closed_count": 0,
+    "fu551_explicitly_visible_in_f_qt": true,
+    "s_dash_marked_not_eligible_until_bwave1_dry_run": true,
+    "overdue_preserved_items": [
+      {
+        "code": "F-493",
+        "due_original": "2026-12-19"
+      },
+      {
+        "code": "F-545",
+        "due_original": "2026-12-23"
+      },
+      {
+        "code": "F-546/547",
+        "due_original": "2026-12-31 (FU-547); FU-546 chờ duyệt cài đêm riêng (quá hạn kiểm tra gốc)"
+      },
+      {
+        "code": "F-496",
+        "due_original": "2026-12-24 / 2026-12-28"
+      },
+      {
+        "code": "F-QT",
+        "due_original": "FU-551: 2026-12-26; QD-056 D2 & H0018/20/21: 2026-12-29"
+      }
+    ],
+    "owner_requests": [
+      {
+        "req_id": "T4-01",
+        "topic": "Kiểm RO cổng Retrain 03/01 (A2 vs B)",
+        "mapped_codes": [
+          "F-ML",
+          "F-493",
+          "S-DEV"
+        ],
+        "deliverable": "ket_qua_tuyen4_5_cong_retrain_phieu_cai_van_hanh_20261231.json",
+        "status": "HOLD_SWITCH_TO_B_PAUSE_ONLY_0301 (chờ task-4825 31/12 19:20 VN)"
+      },
+      {
+        "req_id": "T4-02",
+        "topic": "Đối chiếu F-PROMPT-C với main.py sống trên vietnix & cập nhật phiếu v1.1",
+        "mapped_codes": [
+          "F-PROMPT"
+        ],
+        "deliverable": "PHIEU_CAI_RIENG_F_PROMPT_C_KHONG_CONG_DUP_20261231.md (v1.1)",
+        "status": "BẢN NHÁP v1.1 — CHƯA ĐƯỢC DUYỆT / CHƯA CÀI"
+      },
+      {
+        "req_id": "T4-03",
+        "topic": "Phiếu cài riêng FU-493-CORE sau 03/01 (dựa trên PROVEN_ON_POSIX srv2277540)",
+        "mapped_codes": [
+          "F-493",
+          "F-ML"
+        ],
+        "deliverable": "PHIEU_CAI_RIENG_FU493_CORE_SAU_0301_20261231.md",
+        "status": "CHƯA ĐƯỢC DUYỆT / CHƯA CÀI"
+      },
+      {
+        "req_id": "T5-01",
+        "topic": "Phiếu phương án tách 4 mục FU-547 (hạn 2026-12-31)",
+        "mapped_codes": [
+          "F-546/547"
+        ],
+        "deliverable": "PHIEU_PHUONG_AN_TACH_4_MUC_FU547_20261231.md",
+        "status": "TRÌNH OWNER DUYỆT TỪNG MỤC (a)-(d)"
+      },
+      {
+        "req_id": "T5-02",
+        "topic": "Kiểm RO lottery-scope15 2026-12-30 22:35 & vận hành hằng ngày",
+        "mapped_codes": [
+          "F-LOCK-MN",
+          "F-539a",
+          "F-BT",
+          "F-KEY",
+          "S-DEV",
+          "S-DASH",
+          "S-HT",
+          "S-HIST",
+          "S-EVAL1"
+        ],
+        "deliverable": "ket_qua_tuyen4_5_cong_retrain_phieu_cai_van_hanh_20261231.json",
+        "status": "ĐÃ ĐỐI SOÁT RO 30/12 22:35"
+      },
+      {
+        "req_id": "T5-03",
+        "topic": "Bảo toàn đủ 26/26 mã Mục 7.A (0 đóng, giữ hạn gốc quá hạn, tách rõ FU-551 & cổng S-DASH)",
+        "mapped_codes": [
+          "F-KEY",
+          "F-493",
+          "F-539a",
+          "F-539b",
+          "F-539c",
+          "F-BT",
+          "F-LOCK-MN",
+          "F-PROMPT",
+          "F-ML",
+          "F-TOTAL",
+          "F-545",
+          "F-546/547",
+          "F-496",
+          "F-GON",
+          "F-QT",
+          "S-HT",
+          "S-KEY",
+          "S-PROMPT",
+          "S-ML",
+          "S-LIVE",
+          "S-DEV",
+          "S-TOTALVAR",
+          "S-DASH",
+          "S-HIST",
+          "S-EVAL1",
+          "S1-REF"
+        ],
+        "deliverable": "ket_qua_tuyen4_5_cong_retrain_phieu_cai_van_hanh_20261231.json",
+        "status": "26/26 mã mở, 0 đóng"
+      }
+    ],
+    "codes_7a": [
+      {
+        "code": "F-KEY",
+        "group": "FINAL",
+        "index_line": 193,
+        "closed": false,
+        "status_summary_7a": "**`NGHIỆM_THU_BAN_ĐẦU / THEO_DÕI_7_NGÀY`** *(đã đạt `D0`, `D+1`, **`D+3=29/12`**, `30/12` trọn ngày — **chưa đóng hẳn**, chờ `D+7=02/01/2027`)*",
+        "owner_and_next_7a": "**Agent Code** · kiểm **`D+7=02/01/2027`**",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "D+7=2027-01-02",
+        "owner_request_ref": "Khóa OpenRouter WebApp gọi thật sau xoay khóa 25/12"
+      },
+      {
+        "code": "F-493",
+        "group": "FINAL",
+        "index_line": 194,
+        "closed": false,
+        "status_summary_7a": "**Kỳ học `27/12`: `ĐẠT`** · **`FU-493-CORE` Linux lab: `LINUX_LAB_PROVEN_ISOLATED_VM — CHƯA_CÀI_WEBAPP` (`PROVEN_ON_POSIX`, giữ hạn gốc `2026-12-19`, chưa triển khai)**; Bản hoãn (B) `ĐÃ_TEST_BẢN_SAO` (`7/7`, chưa cài)",
+        "owner_and_next_7a": "**Agent Code + Owner** (duyệt lập phiếu riêng sau `03/01`) · **`QUÁ_HẠN 2026-12-19`** *(nhắc tại `V11401`)*",
+        "due_original": "2026-12-19",
+        "overdue": true,
+        "milestone": "Sau retrain 2027-01-03; đã PROVEN_ON_POSIX trên srv2277540",
+        "owner_request_ref": "FU-493 / FU-493-CORE an toàn retrain & phiếu cài riêng sau 03/01"
+      },
+      {
+        "code": "F-539a",
+        "group": "FINAL",
+        "index_line": 195,
+        "closed": false,
+        "status_summary_7a": "**`NGHIỆM_THU_BAN_ĐẦU / THEO_DÕI_7_NGÀY`** *(đạt **`D0=28/12`, `D+1=29/12` & `D+2=30/12`** — **chưa đóng hẳn**, chờ `D+3=31/12` & `D+7=04/01/2027`)*",
+        "owner_and_next_7a": "**Agent Code** · kiểm **`D+3=31/12`**, **`D+7=04/01/2027`**",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "D+3=2026-12-31, D+7=2027-01-04",
+        "owner_request_ref": "QD-109 cổng chặn ghi sai mới vào lottery_results"
+      },
+      {
+        "code": "F-539b",
+        "group": "FINAL",
+        "index_line": 196,
+        "closed": false,
+        "status_summary_7a": "`ĐÃ_PHÁT_HIỆN` — giữ nguyên DB gốc, chưa sửa",
+        "owner_and_next_7a": "**Agent Code (tự tra) · Owner duyệt từng ô** · sau **`04/01/2027`**",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "Sau 2027-01-04",
+        "owner_request_ref": "QD-107 hướng A2 đính chính lịch sử từng ô có bản công bố chính thức"
+      },
+      {
+        "code": "F-539c",
+        "group": "FINAL",
+        "index_line": 197,
+        "closed": false,
+        "status_summary_7a": "`ĐÃ_PHÁT_HIỆN` — giữ nguyên DB gốc",
+        "owner_and_next_7a": "**Agent Code (tự tra) + Owner duyệt** · sau **`04/01/2027`**",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "Sau 2027-01-04; E2 Tết MB trước 2027-02-04",
+        "owner_request_ref": "Ô thiếu/mâu thuẫn lịch sử & 235 dòng 2020-2021"
+      },
+      {
+        "code": "F-BT",
+        "group": "FINAL",
+        "index_line": 198,
+        "closed": false,
+        "status_summary_7a": "**`NGHIỆM_THU_BAN_ĐẦU / THEO_DÕI_7_NGÀY`** *(đạt **`D0=29/12` & trọn ngày `D+1=30/12`** — **chưa đóng hẳn**, chờ `D+3=01/01` & `D+7=05/01/2027`)*",
+        "owner_and_next_7a": "**Agent Code** · kiểm **`D+3=01/01`**, **`D+7=05/01/2027`**",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "D+3=2027-01-01, D+7=2027-01-05",
+        "owner_request_ref": "QD-108 loại đài Bến Tre MN Thứ Ba xuyên 7 tầng"
+      },
+      {
+        "code": "F-LOCK-MN",
+        "group": "FINAL",
+        "index_line": 199,
+        "closed": false,
+        "status_summary_7a": "`ĐÃ_PHÁT_HIỆN — CO_CHU_DICH (giữ nguyên V10781 E5; 30/12 ĐẠT)`",
+        "owner_and_next_7a": "**Agent Code** · **`31/12`**, **`02/01` & `09/01`**",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "Kiểm 2026-12-31; 02/01 & 09/01 nghỉ theo V10781 E5",
+        "owner_request_ref": "Truy gốc khóa MN Thứ Bảy (CO_CHU_DICH_V10781_E5)"
+      },
+      {
+        "code": "F-PROMPT",
+        "group": "FINAL",
+        "index_line": 200,
+        "closed": false,
+        "status_summary_7a": "**`ĐANG_CHẠY_V2_1B_OPUS` (schema `1.4`: `5/82`, `N/A`) · `F-PROMPT-C`: `ĐÃ_SỬA_BẢN_SAO + CÓ_PHIẾU_CÀI_6_MỤC` (chưa cài)**",
+        "owner_and_next_7a": "**Owner + Agent Code** · **`31/12 15:18`**",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "Phiếu F-PROMPT-C v1.1 đối chiếu vietnix live (chưa duyệt cài)",
+        "owner_request_ref": "Tách 3 bản vá A/B/C; phiếu cài riêng F-PROMPT-C khử cộng đúp TOTAL"
+      },
+      {
+        "code": "F-ML",
+        "group": "FINAL",
+        "index_line": 201,
+        "closed": false,
+        "status_summary_7a": "**`CỔNG_A2_B_ĐÃ_DỰNG` (`live_job_currently_paused_on_vps=false`) · `ML-T1..T4`: `ĐÃ_SỬA_BẢN_SAO` (chưa cài)**",
+        "owner_and_next_7a": "**Owner + Agent Code** · **`task-4825` `31/12 19:20 VN`**",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "task-4825 2026-12-31 19:20 VN (hạn 20:00 VN)",
+        "owner_request_ref": "Cổng A2/B cho kỳ Auto Retrain 2027-01-03 02:00 VN & ML-T1..T4"
+      },
+      {
+        "code": "F-TOTAL",
+        "group": "FINAL",
+        "index_line": 202,
+        "closed": false,
+        "status_summary_7a": "**`ĐANG_ĐO_LIVE` (`6/45` ô `VALID_GATED_AB`; `B1 1–3–2`) · `cutoff v1.1` & `RUNNER-LOG-01 v2`: `ĐÃ_SỬA_BẢN_SAO`**",
+        "owner_and_next_7a": "**Agent Code** · **`31/12`** → **`12–14/01/2027`**",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "B-WAVE1 tới 2027-01-12; đọc 13-14/01/2027",
+        "owner_request_ref": "Thí nghiệm B-WAVE1, RUNNER-LOG-01 v2, tách GỐC/NGỌN"
+      },
+      {
+        "code": "F-545",
+        "group": "FINAL",
+        "index_line": 203,
+        "closed": false,
+        "status_summary_7a": "**`ĐÃ_TRIỂN_KHAI`** (`ĐÃ_CÀI` `25/12 22:02–22:05`) — chưa `NGHIỆM_THU_BAN_ĐẦU` (`0` chuỗi `4` bước hoàn chỉnh; ghi riêng khỏi `F-496`)",
+        "owner_and_next_7a": "**Owner + Agent Code** · soát tiếp **`31/12`**",
+        "due_original": "2026-12-23",
+        "overdue": true,
+        "milestone": "Đã cài 25/12 22:02; chờ 1 phiên đủ 4 bước (hạn khung cũ 23/12)",
+        "owner_request_ref": "FU-545 hết phiên 14 ngày chuyển về /login?next=..."
+      },
+      {
+        "code": "F-546/547",
+        "group": "FINAL",
+        "index_line": 204,
+        "closed": false,
+        "status_summary_7a": "**`FU-546`: `ĐÃ_SỬA_BẢN_SAO`** (`12/12` `RM-15`, chưa cài) · **`FU-547`: `ĐÃ_PHÁT_HIỆN`** (hạn **`2026-12-31`**)",
+        "owner_and_next_7a": "**Owner** (`FU-546`) · **Agent Code** (`FU-547` hạn **`2026-12-31`**)",
+        "due_original": "2026-12-31 (FU-547); FU-546 chờ duyệt cài đêm riêng (quá hạn kiểm tra gốc)",
+        "overdue": true,
+        "milestone": "FU-546: 12/12 RM-15 chưa cài; FU-547: đã lập phiếu tách 4 mục (a)-(d) hạn 2026-12-31",
+        "owner_request_ref": "FU-546 chặn dò mật khẩu /api/login & FU-547 gia cố 4 mục (a)-(d)"
+      },
+      {
+        "code": "F-496",
+        "group": "FINAL",
+        "index_line": 205,
+        "closed": false,
+        "status_summary_7a": "**`QUÁ_HẠN / CHƯA_XÁC_MINH`** (`DEPLOYED_PENDING_LIVE_VERIFY` — hạn gốc **`2026-12-24 / 2026-12-28`**)",
+        "owner_and_next_7a": "**Owner + Agent Code** · **`QUÁ_HẠN 24/12 & 28/12`**",
+        "due_original": "2026-12-24 / 2026-12-28",
+        "overdue": true,
+        "milestone": "Đã xuất phiếu kỳ vọng 30/12; chờ Owner mở kiểm 7 trang thật",
+        "owner_request_ref": "FU-496 nghiệm thu 7 khung giao diện + 804px"
+      },
+      {
+        "code": "F-GON",
+        "group": "FINAL",
+        "index_line": 206,
+        "closed": false,
+        "status_summary_7a": "`ĐÃ_PHÁT_HIỆN` — **chỉ kiểm kê `RM-20`, `0` xóa**",
+        "owner_and_next_7a": "**Agent Code + Owner** · sau **`08/01/2027`**",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "Sau 2027-01-08",
+        "owner_request_ref": "Kiểm kê RM-20 tinh gọn kho/DB (0 xóa)"
+      },
+      {
+        "code": "F-QT",
+        "group": "FINAL",
+        "index_line": 207,
+        "closed": false,
+        "status_summary_7a": "**Công khai `V11400/V11401`: `ĐÃ_ĐĂNG`** · **Kho mã: `0` push** · **`FU-551`: `QUÁ_HẠN 2026-12-26` (chờ quyền push kho mã & `12` báo cáo cũ)** · **`6` ngoại lệ (`QD-056 D2` & `H0018/20/21` `QUÁ_HẠN 2026-12-29`)**",
+        "owner_and_next_7a": "**Owner Anh Tân** (quyết quyền) + **Agent Code** (kiểm an toàn trước khi đẩy) · **`FU-551`: `QUÁ_HẠN 2026-12-26`** · **`QD-056/H0018..21`: `QUÁ_HẠN 2026-12-29`**",
+        "due_original": "FU-551: 2026-12-26; QD-056 D2 & H0018/20/21: 2026-12-29",
+        "overdue": true,
+        "explicit_sub_items": [
+          {
+            "id": "FU-551",
+            "label": "QD2612 — Tách 3 quyền Git & báo cáo (commit nội bộ / push kho riêng / đăng 12 báo cáo cũ + FU-550)",
+            "due_original": "2026-12-26",
+            "overdue": true,
+            "closed": false,
+            "note": "Hiển thị tường minh trong F-QT: Watch đã Disabled; kho riêng vẫn 0 push sau 7ea8315 (20/12); 12 báo cáo cũ V11386-V11388, V11390, V11392-V11399 & FU-550 chờ quyền riêng."
+          }
+        ],
+        "milestone": "Chờ Owner duyệt tách riêng FU-551, QD-056 D2, H0018/20/21, DX-TRUY-NGUON-20261231",
+        "owner_request_ref": "Quản trị 4 mặt §63, FU-551, FU-550, QD-104, DX-TRUY-NGUON-20261231"
+      },
+      {
+        "code": "S-HT",
+        "group": "SV2_AND_S1",
+        "index_line": 213,
+        "closed": false,
+        "status_summary_7a": "**Đã diễn tập DB + sao lưu RO `docs/hermes`. Chưa nghiệm thu khôi phục dịch vụ VPS.** · Hạn VPS: **`15/01/2027`**",
+        "owner_and_next_7a": "**Agent Code** (`<= 12/01/2027`) · **Owner** (hPanel)",
+        "due_original": "2027-01-15",
+        "overdue": false,
+        "milestone": "Xuất lịch sử v2.2 <= 2027-01-12",
+        "owner_request_ref": "VPS Hermes srv2277540 sao lưu/diễn tập khôi phục"
+      },
+      {
+        "code": "S-KEY",
+        "group": "SV2_AND_S1",
+        "index_line": 214,
+        "closed": false,
+        "status_summary_7a": "**`CHƯA_ĐỦ_D3_D7_DO_V2_2_DỪNG_Ở_3_15`**",
+        "owner_and_next_7a": "**Agent Code** · chờ quyết sổ `v2.2`",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "Chờ Owner quyết đóng sổ v2.2",
+        "owner_request_ref": "Khóa OpenRouter New của v2.2 (dừng 3/15)"
+      },
+      {
+        "code": "S-PROMPT",
+        "group": "SV2_AND_S1",
+        "index_line": 215,
+        "closed": false,
+        "status_summary_7a": "**`LƯU_TRỮ_LỊCH_SỬ_V2_2`**",
+        "owner_and_next_7a": "**Agent Code** · đã lưu trữ",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "Lưu trữ lịch sử v2.2",
+        "owner_request_ref": "SH_P1 vs SH_P0 trên v2.2"
+      },
+      {
+        "code": "S-ML",
+        "group": "SV2_AND_S1",
+        "index_line": 216,
+        "closed": false,
+        "status_summary_7a": "**`LƯU_TRỮ_LỊCH_SỬ_V2_2`**",
+        "owner_and_next_7a": "**Agent Code** · đã lưu trữ",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "Lưu trữ lịch sử v2.2",
+        "owner_request_ref": "Ridge + SH_COMBO_SUPER trên v2.2"
+      },
+      {
+        "code": "S-LIVE",
+        "group": "SV2_AND_S1",
+        "index_line": 217,
+        "closed": false,
+        "status_summary_7a": "**`DỪNG_SỚM_KHÔNG_CHỌN_LAM_ỨNG_VIÊN`**",
+        "owner_and_next_7a": "**Agent Code** · chuyển sang `B-WAVE1`",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "Xuất gói S-HIST <= 2027-01-12",
+        "owner_request_ref": "Đợt đo 15 ngày v2.2 dừng sớm 3/15"
+      },
+      {
+        "code": "S-DEV",
+        "group": "SV2_AND_S1",
+        "index_line": 218,
+        "closed": false,
+        "status_summary_7a": "**`7/7` daemon nổ đúng lịch `30/12`; `task-4825` chờ `31/12 19:20`**",
+        "owner_and_next_7a": "**Owner + Agent Code** · **`31/12 15:18..19:20 VN`**",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "Giữ máy dev bật lịch 31/12 15:18..19:20 VN (task-4825)",
+        "owner_request_ref": "Điều phối 7 daemon + task-4825"
+      },
+      {
+        "code": "S-TOTALVAR",
+        "group": "SV2_AND_S1",
+        "index_line": 219,
+        "closed": false,
+        "status_summary_7a": "**`ĐÃ_SỬA_BẢN_SAO`**",
+        "owner_and_next_7a": "**Agent Code** · sau `12/01/2027`",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "Sau 2027-01-12",
+        "owner_request_ref": "Biến thể trần họ & MB đổi số phụ ngoài lõi"
+      },
+      {
+        "code": "S-DASH",
+        "group": "SV2_AND_S1",
+        "index_line": 220,
+        "closed": false,
+        "status_summary_7a": "**`ĐÃ_SỬA_BẢN_SAO` (`v1.2`, `25/25`) · CHƯA CÀI, CHƯA BÀN GIAO**",
+        "owner_and_next_7a": "**Agent Code** · chưa đặt lịch mới",
+        "due_original": null,
+        "overdue": false,
+        "eligible_to_install": false,
+        "eligibility_note": "CHƯA ĐỦ ĐIỀU KIỆN trình lịch/cài cho đến khi dry-run xác nhận đọc đúng B-WAVE1 xong (day_goi_s_dash_sau_xo.py còn trỏ v2.2).",
+        "milestone": "Chờ dry-run B-WAVE1",
+        "owner_request_ref": "Menu /admin/shadow & /admin/shadow/compare"
+      },
+      {
+        "code": "S-HIST",
+        "group": "SV2_AND_S1",
+        "index_line": 221,
+        "closed": false,
+        "status_summary_7a": "**`TÁCH_2_GÓI`**",
+        "owner_and_next_7a": "**Agent Code** · **`<= 12/01/2027`**",
+        "due_original": "2027-01-12",
+        "overdue": false,
+        "milestone": "Xuất gói v2.2 <= 2027-01-12; B-WAVE1 sau 2027-01-12 18:52",
+        "owner_request_ref": "Bảo toàn 2 gói lịch sử tách biệt v2.2 & B-WAVE1"
+      },
+      {
+        "code": "S-EVAL1",
+        "group": "SV2_AND_S1",
+        "index_line": 222,
+        "closed": false,
+        "status_summary_7a": "**`ĐANG_THU_THẬP`**",
+        "owner_and_next_7a": "**Agent Code** · **`12–14/01/2027`**",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "Đọc B-WAVE1 2027-01-13..14 (tách Pilot 12-13/01)",
+        "owner_request_ref": "Đánh giá tái lập & cỡ mẫu"
+      },
+      {
+        "code": "S1-REF",
+        "group": "SV2_AND_S1",
+        "index_line": 223,
+        "closed": false,
+        "status_summary_7a": "`BLOCKED` (`<APP_ROOT_HOME> 0550` trên `vietnix`) · `25/12` `KHONG_CHAY`",
+        "owner_and_next_7a": "—",
+        "due_original": null,
+        "overdue": false,
+        "milestone": "Giữ BLOCKED; không nới quyền thư mục gốc",
+        "owner_request_ref": "Nhánh tham chiếu S1-REF-CNT"
+      }
+    ]
+  },
+  "security_audit": {
+    "ipv4_hits": 0,
+    "home_prefix_hits": 0,
+    "email_hits": 0,
+    "key_hits": 0,
+    "forbidden_ready_phrase_hits": 0,
+    "sec_clean": true
+  }
+}

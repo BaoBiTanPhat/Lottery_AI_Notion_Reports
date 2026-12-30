@@ -1,0 +1,127 @@
+{
+  "schema": "phan_bien_doc_lap_v11402/1.0",
+  "version_ref": "V11402",
+  "review_rounds": 2,
+  "verdict": "PASS_WITH_NOTES",
+  "contradictions": [],
+  "files_reviewed": {
+    "track_jsons": [
+      "ket_qua_tuyen1_goc_ml_top30_ngu_canh_fbt_20261231.json",
+      "ket_qua_tuyen2_goc_ai_va_log_truy_nguon_20261231.json",
+      "ket_qua_tuyen3_ngon_total_phieu_ca_lech_ke_thua_20261231.json",
+      "ket_qua_tuyen4_5_cong_retrain_phieu_cai_van_hanh_20261231.json"
+    ],
+    "proposal_docs": [
+      "PHIEU_CAI_RIENG_F_PROMPT_C_KHONG_CONG_DUP_20261231.md (v1.1)",
+      "PHIEU_DE_XUAT_GHI_NHAN_TRUY_NGUON_GOC_20261231.md (v1.1)",
+      "PHIEU_CAI_RIENG_FU493_CORE_SAU_0301_20261231.md",
+      "PHIEU_PHUONG_AN_TACH_4_MUC_FU547_20261231.md"
+    ]
+  },
+  "pass1_vs_pass2_checks": {
+    "live_6_of_45_table_7_branches": {
+      "match": true,
+      "detail": "Khớp tuyệt đối cả 6 ô đã chấm (29–30/12; 31/12 chưa tới 15:44 VN): A_LIVE/B0_A_TRACE/A_FIX/B2_EQ_ELIG/B2_FIX BT 3/6, ST>=1 4/6 (bundle) & 3/4 (MT+MB khóa); B1_D6_CAP40 BT 2/6, ST>=1 4/6 & 3/4; B3_CNT_S1 BT 3/6, ST>=1 3/6 & 2/4."
+    },
+    "mn_cutoff_vn_15_45": {
+      "match": true,
+      "detail": "22/22 dòng MN có cutoff_vn=15:45:00+07:00 và draw_vn=16:15:00+07:00."
+    },
+    "candidate_pool_size_58_vs_61": {
+      "match": true,
+      "detail": "Tuyến 3 đã tách đúng cả hai định nghĩa: U_10_full_eligible (61 số, TB 10.17, HG BT=1.9341) và ranked_top10/score_breakdown (58 số, TB 9.67, HG BT=1.9250; chênh 3 số top2 của combo-super: 53, 37, 74)."
+    },
+    "denominators_bt_6_st_4": {
+      "match": true,
+      "detail": "BT khóa 6/6 ô; ST chỉ khóa 4/6 ô (MT+MB), 2 ô MN dùng MN_BT1_OFFICIAL_V1 (id=492, 495)."
+    },
+    "pilot_regime1_split_and_087_sensitivity": {
+      "match": true,
+      "detail": "DIEM_AI_TU_DU_DOAN (Opus n=5 REGIME_1): P_FINAL_GOC 2/5 BT vs P_C1 1/5 BT (0/5 vs 5/5 số phụ, cả hai 2/5 ST>=1). DIEM_TOTAL_REPLAY_THAY_1_VE_AI: 3/5 BT, 4/5 ST>=1, 0/5 đổi ở 0.75; khớp cờ nhạy ở 0.87 khi 30/12 MT đổi lo2 từ ['76','38'] sang ['76','82'] (1/5 cặp đổi, BT/ST>=1 không đổi)."
+    }
+  },
+  "track_reviews": {
+    "tuyen_1_goc_ml": {
+      "status": "PASS_WITH_NOTES",
+      "verified_claims": [
+        "F-BT là sai lệch định nghĩa nhãn mục tiêu (label-definition mismatch), không phải rò rỉ nhãn tương lai.",
+        "meta_training_MN.csv: 211/740 (28.51%) nhãn dương Thứ Ba chỉ do Bến Tre (43 Thứ Ba, 1.758% tổng 12.000 dòng, 0 lệch vs DB thô).",
+        "lstm_data_MN.npz: 791/2.928 (27.02%) nhãn dương Thứ Ba chỉ do Bến Tre (71 Thứ Ba, 0 lệch vs DB thô).",
+        "Train-serve skew xác nhận: statistical_analyzer.py, meta_data_collector.py, station_identity.py có mtime 2026-12-28 22:49:56 VN (sau retrain 2026-12-27 02:00); lstm_data_builder.py, meta_learner.py, ml_models.py chưa gọi is_excluded_play_station.",
+        "1A có cả score_only và train_and_score_matched (N30 khớp nhau: xgb 69/180, rf 64/180, meta 57/180).",
+        "1B xgb TRUE_RAW trên 60 ô MT (01/11–30/12): BT 24/60 vs 27/60 (-5.0pp, z=-1.0), ST>=1 31/60 vs 37/60 (-10.0pp, z=-2.187); khi loại Bến Tre Thứ Ba co lại còn ST>=1 35/60 vs 37/60 (-3.33pp, z=-1.0), BT 26/60 vs 27/60 (-1.67pp, z=-0.375)."
+      ],
+      "notes": [
+        "1A dùng optuna_tuned_params_used=False; kết quả không đơn điệu theo top_n và toàn bộ |z|<1.5 (vd xgb N30=69, N50=55, N100=65; rf N30=64, N50=68, N100=60; meta N30=57, N50=54, N100=67) — chưa có căn cứ đổi TOP_N_LUC_HOC=30.",
+        "1B là inference-only flip trên model huấn luyện với include_same_day_cross=False (train-serve skew) và con số -10.0pp chịu nhiễu Bến Tre Thứ Ba; phải báo song song TRUE_RAW và TRUE_EXCL_MN_BENTRE_TUE.",
+        "F-BT paired retrain trên 9 Thứ Ba chưa tăng ST>=1 đồng nhất (rf 6->3/4, meta 4->4/5, xgb 6->5/6); tuyệt đối không suy rộng từ n=1 Thứ Ba (29/12 MN) hay LSTM n=4 ngày."
+      ]
+    },
+    "tuyen_2_goc_ai_va_sidecar": {
+      "status": "PASS_WITH_NOTES",
+      "verified_claims": [
+        "VIF tự đo lại trên thước 3 AI lõi (531 ô 17/06–28/12, 181 ngày, 1.593 lượt): 1.2976 (cluster theo ô), 1.4066 (cluster theo ngày); bản bỏ MN T7 (506 ô): 1.318 — tuân thủ RM-21 (không mượn 2.92).",
+        "Tách riêng rõ DIEM_AI_TU_DU_DOAN và DIEM_TOTAL_REPLAY_THAY_1_VE_AI; parity_checks.all_checks_pass=true.",
+        "RM-15 sidecar (provenance_sidecar_ung_vien.py, SHA LF 9961a2b9...): 4/4 PASS (redaction, fail-open, retention/cap, round-trip & dedup khi payload sạch)."
+      ],
+      "notes": [
+        "Quyền POSIX 0700/0600 của sidecar chưa được kiểm trên Linux (môi trường test là Windows nt: 0o777/0o666).",
+        "Mới test đơn vị mô-đun độc lập, chưa test tích hợp 5 điểm móc vào web/backend/."
+      ]
+    },
+    "tuyen_3_ngon_total_va_ke_thua": {
+      "status": "PASS_WITH_NOTES",
+      "verified_claims": [
+        "20/20 phiếu đủ 6/6 trường bắt buộc (3 thua FINAL A + 4 lệch điểm + 11 lệch cặp 0 điểm + 2 RUNNER-LOG-01).",
+        "Bảng kế thừa đủ 22 mục (10 GIỮ_ĐANG_CHẠY, 7 ĐANG_THỬ_BẢN_SAO, 5 BỎ_KHÔNG_ÁP_DỤNG); phân biệt rõ bản vá trên vietnix chưa đồng bộ về máy dev.",
+        "B3_CNT_S1 tái lập trực tiếp từ snapshot trên 428 ô (cửa sổ chọn, bỏ 22 MN T7): BT 154/428 (35.98%, +12 vs A, help/harm 59/47, z_naive=+1.4973), ST>=1 251/428 (58.64%, +14 vs A, help/harm 61/47, z_naive=+1.8922)."
+      ],
+      "notes": [
+        "B2_FIX hiện có giá trị null (n=None, bt_hits=None, st_ge1_hits=None) trong selector_tradeoff_table — cần ghi chú rõ lý do để tránh hiểu nhầm là bỏ sót.",
+        "Mọi số 428 ô chỉ thuộc CỬA_SỔ_CHỌN (PRJ-SELECTION-WINDOW-001) và dùng z_naive chưa hiệu chỉnh VIF cụm ngày (RM-18, RM-21)."
+      ]
+    },
+    "tuyen_4_5_va_4_phieu": {
+      "status": "PASS_WITH_NOTES",
+      "verified_claims": [
+        "F-PROMPT-C v1.1 đối chiếu trực tiếp vietnix main.py sống 8a9a9040d0f1bce4 (khác HEAD local cb99c943... do F-539a + F-BT) -> 169abe2393530dba, 0 xung đột (2 hunk offset +130), py_compile=True, unit checks PASS, rollback 1 bước exact match.",
+        "Cổng retrain 03/01/2027: HOLD_SWITCH_TO_B_PAUSE_ONLY_0301 (thiếu 2/3 điều kiện A2: checkpoint 27/12 lệch bộ 28 tệp sống 2da443c2... và chưa xác nhận người quyết phục hồi trước 05:00; giữ lịch task-4825 31/12 19:20 VN trước hạn 20:00 VN).",
+        "lottery-scope15 20261230T223500.json: FINAL_ONLY=30, PAIRED=30, missing=0, operational_pass=false, quality=INCONCLUSIVE.",
+        "FU-493-CORE giữ đúng tầng LINUX_LAB_PROVEN_ISOLATED_VM — CHƯA_CÀI_WEBAPP (PROVEN_ON_POSIX), yêu cầu rebase bắt buộc trước khi cài sau 03/01.",
+        "FU-547 tách rõ 4 phiếu (d)->(c)->(b)->(a), không gộp FU-546/FU-545, chỉ lưu kho riêng.",
+        "Mục 7.A giữ nguyên 26/26 mã (0 đóng), FU-551 QUÁ_HẠN 2026-12-26 tường minh trong F-QT, S-DASH eligible_to_install=false."
+      ],
+      "notes": [
+        "Nếu đêm 31/12 áp patch_fu493_pause_caller.diff (nhánh B), bắt buộc kiểm lại git apply --check và cập nhật SHA pre/post cho F-PROMPT-C cũng như rebase FU-493-CORE.",
+        "Giữ đúng tầng RM-12: F-PROMPT-C v1.1, DX-TRUY-NGUON v1.1, FU-493-CORE và FU-547 đều ở tầng NOT_DEPLOYED."
+      ]
+    }
+  },
+  "notes": [
+    "RM-01: manifest local cũ >173 giờ (>6h); Tuyến 1 đã ghi nhận rõ và đọc RO trực tiếp trên vietnix, Tuyến 2 chỉ đọc snapshot/receipt đã khóa mốc.",
+    "RM-04/RM-03: live n=6 BT (n=4 ST khóa), Pilot REGIME_1 n=5, F-BT LSTM n=4, 1B post-train n=4 đều chưa đủ mẫu để kết luận thắng/thua.",
+    "RM-12: không nâng tầng bất kỳ bản vá/mô-đun ứng viên nào từ bản sao/lab sang DEPLOYED.",
+    "PRJ-SELECTION-WINDOW-001: 428 ô W1+W2 chỉ dùng chẩn đoán cơ chế, không phải xác nhận ngoài mẫu."
+  ],
+  "required_disclosures_for_v11402": [
+    "Công bố rõ manifest local cũ ~173h (RM-01) và nguồn thay thế vietnix RO / snapshot khóa mốc.",
+    "Gọi đúng bản chất F-BT là 'sai lệch định nghĩa nhãn mục tiêu (label-definition mismatch)', cấm gọi là 'rò rỉ tương lai'.",
+    "Với 1B (MN->MT cùng ngày), trình bày song song TRUE_RAW (-10.0pp ST>=1, z=-2.187) và TRUE_EXCL_MN_BENTRE_TUE (-3.33pp, z=-1.0), kèm lưu ý train-serve skew.",
+    "Với 1A, nêu rõ optuna=False và kết quả không đơn điệu theo top_n (chưa có căn cứ tăng TOP_N_LUC_HOC=30).",
+    "Với Pilot REGIME_1, giữ tách DIEM_AI_TU_DU_DOAN (2/5 vs 1/5 BT) và DIEM_TOTAL_REPLAY_THAY_1_VE_AI (3/5 BT, 4/5 ST>=1, 0/5 đổi ở 0.75 nhưng 1/5 đổi ở 0.87 tại 30/12 MT).",
+    "Ghi chú rõ lý do B2_FIX là null trong selector_tradeoff_table của Tuyến 3 và gắn nhãn CỬA_SỔ_CHỌN + z_naive cho B3 (154/428, 251/428).",
+    "Nêu rõ DX-TRUY-NGUON v1.1 chưa kiểm POSIX 0700/0600 và chưa test tích hợp web/backend/.",
+    "Ghi nhận rõ S-DASH chưa đủ điều kiện trình lịch/cài (eligible_to_install=false), giữ đủ 26/26 mã (0 đóng) và FU-551 (QUÁ_HẠN 2026-12-26) tường minh.",
+    "Cảnh báo phụ thuộc thứ tự vá: nếu áp patch_fu493_pause_caller.diff (nhánh B) trước, phải cập nhật lại SHA pre/post của F-PROMPT-C và rebase FU-493-CORE."
+  ],
+  "security_hygiene_check": {
+    "files_scanned": 8,
+    "ipv4_hits": 0,
+    "sys_root_path_hits": 0,
+    "email_hits": 0,
+    "secret_key_hits": 0,
+    "forbidden_phrase_hits": 0,
+    "future_leak_mislabel_hits": 0,
+    "clean": true
+  }
+}

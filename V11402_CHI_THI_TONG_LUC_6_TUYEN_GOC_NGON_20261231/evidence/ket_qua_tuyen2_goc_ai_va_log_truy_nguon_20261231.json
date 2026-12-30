@@ -1,0 +1,2940 @@
+{
+  "schema": "tuyen2_goc_ai_va_log_truy_nguon/1.0",
+  "version_tag": "V11402",
+  "generated_at_vn": "2026-12-31T00:16:58.336123+07:00",
+  "script_lf_sha256": "109e8e6e3dedc4ed883befcdefd1fda82f10f2f51a6886b7f9261d69e3e88807",
+  "constraints_verified": {
+    "paid_api_cost_usd": 0.0,
+    "edits_to_web": 0,
+    "writes_to_vps": 0,
+    "git_commits_or_pushes": 0,
+    "locked_b_wave1_or_live_b_touched": false,
+    "filename_contains_blocked_keyword": false
+  },
+  "rm01_data_freshness_check": {
+    "exists": true,
+    "sync_started_at_vn": "2026-12-23T19:03:32.136899+07:00",
+    "age_hours_at_run": 173.22,
+    "rm01_fresh_le_6h": false,
+    "used_local_db": false,
+    "primary_data_sources_instead": [
+      "du_lieu_goc_6_o_29_30_12_20261230.json",
+      "ket_qua_tuyen3_ai_prompt_20261230.json",
+      "ket_qua_do_tach_goc_va_total_20261231.json",
+      "score_summary_2026-12-30.json + receipts_v2_1b_official (8 files)",
+      "snapshot_lich_su_final_a_20260406_20261229.json.gz (RO snapshot)"
+    ]
+  },
+  "task1_ai_provenance_overlap_and_vif": {
+    "live_6_cells_2026_12_29_30": {
+      "sample_warning_rm04": "RM-04: n=18 dong (6 o x 3 AI, 2 ngay) — CHUA DUOC PHEP KET LUAN thang/thua hoac coi VIF cua 2 ngay la hang so on dinh.",
+      "winning_tails_parity_with_du_lieu_goc": {
+        "2026-12-29:MB": 24,
+        "2026-12-29:MN": 26,
+        "2026-12-29:MT": 28,
+        "2026-12-30:MB": 23,
+        "2026-12-30:MN": 43,
+        "2026-12-30:MT": 31
+      },
+      "all_18_rows_consistency_ok": true,
+      "prompt_sha256_parity_by_cell": {
+        "2026-12-29:MB": {
+          "all_3_ai_identical_prompt_sha256": true,
+          "unique_runtime_prompt_sha256": [
+            "5095d90ee117671b3f9061cda25de2fe02e95af6602a83d629492f7244fa7fcc"
+          ],
+          "runtime_prompt_chars": [
+            15209
+          ],
+          "context_pack_chars": [
+            691
+          ],
+          "rules_count": [
+            17
+          ],
+          "winning_tails_count": 24
+        },
+        "2026-12-29:MN": {
+          "all_3_ai_identical_prompt_sha256": true,
+          "unique_runtime_prompt_sha256": [
+            "809552d11b2e7b96b4a70dbd8630b50f1ec1ac4806cef563e32d557f37431049"
+          ],
+          "runtime_prompt_chars": [
+            14540
+          ],
+          "context_pack_chars": [
+            584
+          ],
+          "rules_count": [
+            17
+          ],
+          "winning_tails_count": 26
+        },
+        "2026-12-29:MT": {
+          "all_3_ai_identical_prompt_sha256": true,
+          "unique_runtime_prompt_sha256": [
+            "8adf9ed331a33b12a56d3c0cb2667c69f95da9c1f09c2829f676a75844801690"
+          ],
+          "runtime_prompt_chars": [
+            14997
+          ],
+          "context_pack_chars": [
+            584
+          ],
+          "rules_count": [
+            17
+          ],
+          "winning_tails_count": 28
+        },
+        "2026-12-30:MB": {
+          "all_3_ai_identical_prompt_sha256": true,
+          "unique_runtime_prompt_sha256": [
+            "6bb1eb64b8381aac2d1daf529af7a5079897eb3c25b1b80304ae76be62e2d2e4"
+          ],
+          "runtime_prompt_chars": [
+            15204
+          ],
+          "context_pack_chars": [
+            691
+          ],
+          "rules_count": [
+            17
+          ],
+          "winning_tails_count": 23
+        },
+        "2026-12-30:MN": {
+          "all_3_ai_identical_prompt_sha256": true,
+          "unique_runtime_prompt_sha256": [
+            "f1127d00afcb0e5d54b65f482ca61aa95116bedb2a769f7016a7471c2c264c14"
+          ],
+          "runtime_prompt_chars": [
+            14700
+          ],
+          "context_pack_chars": [
+            584
+          ],
+          "rules_count": [
+            17
+          ],
+          "winning_tails_count": 43
+        },
+        "2026-12-30:MT": {
+          "all_3_ai_identical_prompt_sha256": true,
+          "unique_runtime_prompt_sha256": [
+            "e18de1b894187e076ccfbd185447b8e0784b2450c938b3c7c1d801f399f78a00"
+          ],
+          "runtime_prompt_chars": [
+            14993
+          ],
+          "context_pack_chars": [
+            584
+          ],
+          "rules_count": [
+            17
+          ],
+          "winning_tails_count": 31
+        }
+      },
+      "pooled_3ai_top1_k1_cluster_by_cell": {
+        "n": 18,
+        "hits": 9,
+        "obs_rate_pct": 50.0,
+        "expected_hits_hg": 5.25,
+        "exp_rate_hg_pct": 29.17,
+        "lift_vs_hg_pp": 20.83,
+        "expected_hits_binom_1_minus_1mb_k": 5.25,
+        "exp_rate_binom_pct": 29.17,
+        "lift_vs_binom_pp": 20.83,
+        "mean_k": 1.0,
+        "k_dist": {
+          "1": 18
+        },
+        "cluster_robust": {
+          "n_obs": 18,
+          "n_clusters": 6,
+          "vif_cluster_ratio": 2.381,
+          "z_ind": 1.9662,
+          "z_cluster": 1.2742
+        },
+        "icc_on_std_residual": {
+          "n_clusters": 6,
+          "m_bar": 3.0,
+          "icc_oneway": 0.1517,
+          "vif_kish_raw": 1.3035,
+          "vif_kish_floored_at_1": 1.3035
+        }
+      },
+      "pooled_3ai_top1_k1_cluster_by_day": {
+        "n": 18,
+        "hits": 9,
+        "obs_rate_pct": 50.0,
+        "expected_hits_hg": 5.25,
+        "exp_rate_hg_pct": 29.17,
+        "lift_vs_hg_pp": 20.83,
+        "expected_hits_binom_1_minus_1mb_k": 5.25,
+        "exp_rate_binom_pct": 29.17,
+        "lift_vs_binom_pp": 20.83,
+        "mean_k": 1.0,
+        "k_dist": {
+          "1": 18
+        },
+        "cluster_robust": {
+          "n_obs": 18,
+          "n_clusters": 2,
+          "vif_cluster_ratio": 7.3697,
+          "z_ind": 1.9662,
+          "z_cluster": 0.7243
+        },
+        "icc_on_std_residual": {
+          "n_clusters": 2,
+          "m_bar": 9.0,
+          "icc_oneway": 0.2185,
+          "vif_kish_raw": 2.7478,
+          "vif_kish_floored_at_1": 2.7478
+        }
+      },
+      "pooled_3ai_actual_k_cluster_by_cell": {
+        "n": 18,
+        "hits": 9,
+        "obs_rate_pct": 50.0,
+        "expected_hits_hg": 7.2398,
+        "exp_rate_hg_pct": 40.22,
+        "lift_vs_hg_pp": 9.78,
+        "expected_hits_binom_1_minus_1mb_k": 7.2199,
+        "exp_rate_binom_pct": 40.11,
+        "lift_vs_binom_pp": 9.89,
+        "mean_k": 1.5556,
+        "k_dist": {
+          "1": 8,
+          "2": 10
+        },
+        "cluster_robust": {
+          "n_obs": 18,
+          "n_clusters": 6,
+          "vif_cluster_ratio": 1.5215,
+          "z_ind": 0.8691,
+          "z_cluster": 0.7046
+        },
+        "icc_on_std_residual": {
+          "n_clusters": 6,
+          "m_bar": 3.0,
+          "icc_oneway": 0.1292,
+          "vif_kish_raw": 1.2584,
+          "vif_kish_floored_at_1": 1.2584
+        }
+      },
+      "pooled_3ai_actual_k_cluster_by_day": {
+        "n": 18,
+        "hits": 9,
+        "obs_rate_pct": 50.0,
+        "expected_hits_hg": 7.2398,
+        "exp_rate_hg_pct": 40.22,
+        "lift_vs_hg_pp": 9.78,
+        "expected_hits_binom_1_minus_1mb_k": 7.2199,
+        "exp_rate_binom_pct": 40.11,
+        "lift_vs_binom_pp": 9.89,
+        "mean_k": 1.5556,
+        "k_dist": {
+          "1": 8,
+          "2": 10
+        },
+        "cluster_robust": {
+          "n_obs": 18,
+          "n_clusters": 2,
+          "vif_cluster_ratio": 3.8813,
+          "z_ind": 0.8691,
+          "z_cluster": 0.4411
+        },
+        "icc_on_std_residual": {
+          "n_clusters": 2,
+          "m_bar": 9.0,
+          "icc_oneway": 0.1875,
+          "vif_kish_raw": 2.4996,
+          "vif_kish_floored_at_1": 2.4996
+        }
+      },
+      "per_model_summary": {
+        "claude-opus-4-6": {
+          "top1_k1": {
+            "n": 6,
+            "hits": 2,
+            "obs_rate_pct": 33.33,
+            "expected_hits_hg": 1.75,
+            "exp_rate_hg_pct": 29.17,
+            "lift_vs_hg_pp": 4.17,
+            "expected_hits_binom_1_minus_1mb_k": 1.75,
+            "exp_rate_binom_pct": 29.17,
+            "lift_vs_binom_pp": 4.17,
+            "mean_k": 1.0,
+            "k_dist": {
+              "1": 6
+            },
+            "cluster_robust": {
+              "n_obs": 6,
+              "n_clusters": 2,
+              "vif_cluster_ratio": 0.0813,
+              "z_ind": 0.227,
+              "z_cluster": 0.7962
+            },
+            "icc_on_std_residual": {
+              "n_clusters": 2,
+              "m_bar": 3.0,
+              "icc_oneway": -0.4893,
+              "vif_kish_raw": 0.0213,
+              "vif_kish_floored_at_1": 1.0
+            }
+          },
+          "actual_k": {
+            "n": 6,
+            "hits": 2,
+            "obs_rate_pct": 33.33,
+            "expected_hits_hg": 2.1325,
+            "exp_rate_hg_pct": 35.54,
+            "lift_vs_hg_pp": -2.21,
+            "expected_hits_binom_1_minus_1mb_k": 2.1287,
+            "exp_rate_binom_pct": 35.48,
+            "lift_vs_binom_pp": -2.15,
+            "mean_k": 1.3333,
+            "k_dist": {
+              "1": 4,
+              "2": 2
+            },
+            "cluster_robust": {
+              "n_obs": 6,
+              "n_clusters": 2,
+              "vif_cluster_ratio": 0.0339,
+              "z_ind": -0.1151,
+              "z_cluster": -0.6256
+            },
+            "icc_on_std_residual": {
+              "n_clusters": 2,
+              "m_bar": 3.0,
+              "icc_oneway": -0.4993,
+              "vif_kish_raw": 0.0014,
+              "vif_kish_floored_at_1": 1.0
+            }
+          }
+        },
+        "gemini-2.5-flash": {
+          "top1_k1": {
+            "n": 6,
+            "hits": 4,
+            "obs_rate_pct": 66.67,
+            "expected_hits_hg": 1.75,
+            "exp_rate_hg_pct": 29.17,
+            "lift_vs_hg_pp": 37.5,
+            "expected_hits_binom_1_minus_1mb_k": 1.75,
+            "exp_rate_binom_pct": 29.17,
+            "lift_vs_binom_pp": 37.5,
+            "mean_k": 1.0,
+            "k_dist": {
+              "1": 6
+            },
+            "cluster_robust": {
+              "n_obs": 6,
+              "n_clusters": 2,
+              "vif_cluster_ratio": 8.1308,
+              "z_ind": 2.0433,
+              "z_cluster": 0.7166
+            },
+            "icc_on_std_residual": {
+              "n_clusters": 2,
+              "m_bar": 3.0,
+              "icc_oneway": 0.7122,
+              "vif_kish_raw": 2.4243,
+              "vif_kish_floored_at_1": 2.4243
+            }
+          },
+          "actual_k": {
+            "n": 6,
+            "hits": 4,
+            "obs_rate_pct": 66.67,
+            "expected_hits_hg": 2.7587,
+            "exp_rate_hg_pct": 45.98,
+            "lift_vs_hg_pp": 20.69,
+            "expected_hits_binom_1_minus_1mb_k": 2.7486,
+            "exp_rate_binom_pct": 45.81,
+            "lift_vs_binom_pp": 20.86,
+            "mean_k": 1.8333,
+            "k_dist": {
+              "1": 1,
+              "2": 5
+            },
+            "cluster_robust": {
+              "n_obs": 6,
+              "n_clusters": 2,
+              "vif_cluster_ratio": 4.0107,
+              "z_ind": 1.0432,
+              "z_cluster": 0.5209
+            },
+            "icc_on_std_residual": {
+              "n_clusters": 2,
+              "m_bar": 3.0,
+              "icc_oneway": 0.6999,
+              "vif_kish_raw": 2.3998,
+              "vif_kish_floored_at_1": 2.3998
+            }
+          }
+        },
+        "gpt-oss-120b": {
+          "top1_k1": {
+            "n": 6,
+            "hits": 3,
+            "obs_rate_pct": 50.0,
+            "expected_hits_hg": 1.75,
+            "exp_rate_hg_pct": 29.17,
+            "lift_vs_hg_pp": 20.83,
+            "expected_hits_binom_1_minus_1mb_k": 1.75,
+            "exp_rate_binom_pct": 29.17,
+            "lift_vs_binom_pp": 20.83,
+            "mean_k": 1.0,
+            "k_dist": {
+              "1": 6
+            },
+            "cluster_robust": {
+              "n_obs": 6,
+              "n_clusters": 2,
+              "vif_cluster_ratio": 2.4566,
+              "z_ind": 1.1352,
+              "z_cluster": 0.7243
+            },
+            "icc_on_std_residual": {
+              "n_clusters": 2,
+              "m_bar": 3.0,
+              "icc_oneway": -0.0075,
+              "vif_kish_raw": 0.985,
+              "vif_kish_floored_at_1": 1.0
+            }
+          },
+          "actual_k": {
+            "n": 6,
+            "hits": 3,
+            "obs_rate_pct": 50.0,
+            "expected_hits_hg": 2.3486,
+            "exp_rate_hg_pct": 39.14,
+            "lift_vs_hg_pp": 10.86,
+            "expected_hits_binom_1_minus_1mb_k": 2.3426,
+            "exp_rate_binom_pct": 39.04,
+            "lift_vs_binom_pp": 10.96,
+            "mean_k": 1.5,
+            "k_dist": {
+              "1": 3,
+              "2": 3
+            },
+            "cluster_robust": {
+              "n_obs": 6,
+              "n_clusters": 2,
+              "vif_cluster_ratio": 1.7142,
+              "z_ind": 0.5584,
+              "z_cluster": 0.4265
+            },
+            "icc_on_std_residual": {
+              "n_clusters": 2,
+              "m_bar": 3.0,
+              "icc_oneway": -0.0028,
+              "vif_kish_raw": 0.9943,
+              "vif_kish_floored_at_1": 1.0
+            }
+          }
+        }
+      },
+      "pairwise_overlap_and_jaccard": {
+        "claude-opus-4-6__vs__gemini-2.5-flash": {
+          "n_cells": 6,
+          "top1_exact_match_count": 1,
+          "top1_exact_match_rate": 0.1667,
+          "any_shared_number_count": 1,
+          "any_shared_number_rate": 0.1667,
+          "mean_jaccard": 0.0556,
+          "max_jaccard": 0.3333,
+          "min_jaccard": 0.0
+        },
+        "claude-opus-4-6__vs__gpt-oss-120b": {
+          "n_cells": 6,
+          "top1_exact_match_count": 1,
+          "top1_exact_match_rate": 0.1667,
+          "any_shared_number_count": 1,
+          "any_shared_number_rate": 0.1667,
+          "mean_jaccard": 0.1667,
+          "max_jaccard": 1.0,
+          "min_jaccard": 0.0
+        },
+        "gemini-2.5-flash__vs__gpt-oss-120b": {
+          "n_cells": 6,
+          "top1_exact_match_count": 2,
+          "top1_exact_match_rate": 0.3333,
+          "any_shared_number_count": 2,
+          "any_shared_number_rate": 0.3333,
+          "mean_jaccard": 0.1111,
+          "max_jaccard": 0.3333,
+          "min_jaccard": 0.0
+        },
+        "all_3_ai_simultaneous": {
+          "n_cells": 6,
+          "all_3_same_top1_count": 1,
+          "all_3_same_top1_rate": 0.1667,
+          "all_3_share_at_least_1_num_count": 1,
+          "all_3_share_at_least_1_num_rate": 0.1667
+        }
+      },
+      "rows_18": [
+        {
+          "date": "2026-12-29",
+          "region": "MN",
+          "model": "claude-opus-4-6",
+          "run_source": "auto_daily",
+          "top1": "80",
+          "picks": [
+            "80"
+          ],
+          "k": 1,
+          "hit_numbers": [],
+          "bt_hit": 0,
+          "st_ge1_hit": 0,
+          "consistency_ok": true,
+          "winning_tails_count": 26,
+          "p_exp_k1_hg": 0.26,
+          "p_exp_actual_k_hg": 0.26,
+          "p_exp_actual_k_binom": 0.26,
+          "runtime_prompt_sha256": "809552d11b2e7b96b4a70dbd8630b50f1ec1ac4806cef563e32d557f37431049",
+          "runtime_prompt_chars": 14540,
+          "context_pack_chars": 584,
+          "finish_reason": "end_turn",
+          "latency_seconds": 33.923,
+          "reasoning_tokens": null,
+          "points_contributed_to_final_a": 0.032,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MN",
+          "model": "gemini-2.5-flash",
+          "run_source": "auto_daily",
+          "top1": "59",
+          "picks": [
+            "59",
+            "05"
+          ],
+          "k": 2,
+          "hit_numbers": [
+            "59"
+          ],
+          "bt_hit": 1,
+          "st_ge1_hit": 1,
+          "consistency_ok": true,
+          "winning_tails_count": 26,
+          "p_exp_k1_hg": 0.26,
+          "p_exp_actual_k_hg": 0.454343,
+          "p_exp_actual_k_binom": 0.4524,
+          "runtime_prompt_sha256": "809552d11b2e7b96b4a70dbd8630b50f1ec1ac4806cef563e32d557f37431049",
+          "runtime_prompt_chars": 14540,
+          "context_pack_chars": 584,
+          "finish_reason": "FinishReason.STOP",
+          "latency_seconds": 2.6678,
+          "reasoning_tokens": null,
+          "points_contributed_to_final_a": 0.139,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MN",
+          "model": "gpt-oss-120b",
+          "run_source": "auto_daily",
+          "top1": "89",
+          "picks": [
+            "89"
+          ],
+          "k": 1,
+          "hit_numbers": [
+            "89"
+          ],
+          "bt_hit": 1,
+          "st_ge1_hit": 1,
+          "consistency_ok": true,
+          "winning_tails_count": 26,
+          "p_exp_k1_hg": 0.26,
+          "p_exp_actual_k_hg": 0.26,
+          "p_exp_actual_k_binom": 0.26,
+          "runtime_prompt_sha256": "809552d11b2e7b96b4a70dbd8630b50f1ec1ac4806cef563e32d557f37431049",
+          "runtime_prompt_chars": 14540,
+          "context_pack_chars": 584,
+          "finish_reason": "stop",
+          "latency_seconds": 41.186,
+          "reasoning_tokens": 5417,
+          "points_contributed_to_final_a": 0.0232,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MT",
+          "model": "claude-opus-4-6",
+          "run_source": "ai_chain",
+          "top1": "18",
+          "picks": [
+            "18",
+            "68"
+          ],
+          "k": 2,
+          "hit_numbers": [
+            "18"
+          ],
+          "bt_hit": 1,
+          "st_ge1_hit": 1,
+          "consistency_ok": true,
+          "winning_tails_count": 28,
+          "p_exp_k1_hg": 0.28,
+          "p_exp_actual_k_hg": 0.483636,
+          "p_exp_actual_k_binom": 0.4816,
+          "runtime_prompt_sha256": "8adf9ed331a33b12a56d3c0cb2667c69f95da9c1f09c2829f676a75844801690",
+          "runtime_prompt_chars": 14997,
+          "context_pack_chars": 584,
+          "finish_reason": "end_turn",
+          "latency_seconds": 69.8729,
+          "reasoning_tokens": null,
+          "points_contributed_to_final_a": 0.0357,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MT",
+          "model": "gemini-2.5-flash",
+          "run_source": "ai_chain",
+          "top1": "18",
+          "picks": [
+            "18",
+            "29"
+          ],
+          "k": 2,
+          "hit_numbers": [
+            "18",
+            "29"
+          ],
+          "bt_hit": 1,
+          "st_ge1_hit": 1,
+          "consistency_ok": true,
+          "winning_tails_count": 28,
+          "p_exp_k1_hg": 0.28,
+          "p_exp_actual_k_hg": 0.483636,
+          "p_exp_actual_k_binom": 0.4816,
+          "runtime_prompt_sha256": "8adf9ed331a33b12a56d3c0cb2667c69f95da9c1f09c2829f676a75844801690",
+          "runtime_prompt_chars": 14997,
+          "context_pack_chars": 584,
+          "finish_reason": "FinishReason.STOP",
+          "latency_seconds": 3.1616,
+          "reasoning_tokens": null,
+          "points_contributed_to_final_a": 0.1969,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MT",
+          "model": "gpt-oss-120b",
+          "run_source": "ai_chain",
+          "top1": "18",
+          "picks": [
+            "18",
+            "68"
+          ],
+          "k": 2,
+          "hit_numbers": [
+            "18"
+          ],
+          "bt_hit": 1,
+          "st_ge1_hit": 1,
+          "consistency_ok": true,
+          "winning_tails_count": 28,
+          "p_exp_k1_hg": 0.28,
+          "p_exp_actual_k_hg": 0.483636,
+          "p_exp_actual_k_binom": 0.4816,
+          "runtime_prompt_sha256": "8adf9ed331a33b12a56d3c0cb2667c69f95da9c1f09c2829f676a75844801690",
+          "runtime_prompt_chars": 14997,
+          "context_pack_chars": 584,
+          "finish_reason": "stop",
+          "latency_seconds": 19.5287,
+          "reasoning_tokens": 4153,
+          "points_contributed_to_final_a": 0.0367,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MB",
+          "model": "claude-opus-4-6",
+          "run_source": "ai_chain",
+          "top1": "58",
+          "picks": [
+            "58"
+          ],
+          "k": 1,
+          "hit_numbers": [],
+          "bt_hit": 0,
+          "st_ge1_hit": 0,
+          "consistency_ok": true,
+          "winning_tails_count": 24,
+          "p_exp_k1_hg": 0.24,
+          "p_exp_actual_k_hg": 0.24,
+          "p_exp_actual_k_binom": 0.24,
+          "runtime_prompt_sha256": "5095d90ee117671b3f9061cda25de2fe02e95af6602a83d629492f7244fa7fcc",
+          "runtime_prompt_chars": 15209,
+          "context_pack_chars": 691,
+          "finish_reason": "end_turn",
+          "latency_seconds": 48.673,
+          "reasoning_tokens": null,
+          "points_contributed_to_final_a": 0.0594,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MB",
+          "model": "gemini-2.5-flash",
+          "run_source": "ai_chain",
+          "top1": "76",
+          "picks": [
+            "76",
+            "52"
+          ],
+          "k": 2,
+          "hit_numbers": [
+            "76"
+          ],
+          "bt_hit": 1,
+          "st_ge1_hit": 1,
+          "consistency_ok": true,
+          "winning_tails_count": 24,
+          "p_exp_k1_hg": 0.24,
+          "p_exp_actual_k_hg": 0.424242,
+          "p_exp_actual_k_binom": 0.4224,
+          "runtime_prompt_sha256": "5095d90ee117671b3f9061cda25de2fe02e95af6602a83d629492f7244fa7fcc",
+          "runtime_prompt_chars": 15209,
+          "context_pack_chars": 691,
+          "finish_reason": "FinishReason.STOP",
+          "latency_seconds": 2.8155,
+          "reasoning_tokens": null,
+          "points_contributed_to_final_a": 0.0872,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MB",
+          "model": "gpt-oss-120b",
+          "run_source": "ai_chain",
+          "top1": "18",
+          "picks": [
+            "18"
+          ],
+          "k": 1,
+          "hit_numbers": [],
+          "bt_hit": 0,
+          "st_ge1_hit": 0,
+          "consistency_ok": true,
+          "winning_tails_count": 24,
+          "p_exp_k1_hg": 0.24,
+          "p_exp_actual_k_hg": 0.24,
+          "p_exp_actual_k_binom": 0.24,
+          "runtime_prompt_sha256": "5095d90ee117671b3f9061cda25de2fe02e95af6602a83d629492f7244fa7fcc",
+          "runtime_prompt_chars": 15209,
+          "context_pack_chars": 691,
+          "finish_reason": "stop",
+          "latency_seconds": 17.8832,
+          "reasoning_tokens": 3424,
+          "points_contributed_to_final_a": 0.0466,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MN",
+          "model": "claude-opus-4-6",
+          "run_source": "auto_daily",
+          "top1": "76",
+          "picks": [
+            "76"
+          ],
+          "k": 1,
+          "hit_numbers": [],
+          "bt_hit": 0,
+          "st_ge1_hit": 0,
+          "consistency_ok": true,
+          "winning_tails_count": 43,
+          "p_exp_k1_hg": 0.43,
+          "p_exp_actual_k_hg": 0.43,
+          "p_exp_actual_k_binom": 0.43,
+          "runtime_prompt_sha256": "f1127d00afcb0e5d54b65f482ca61aa95116bedb2a769f7016a7471c2c264c14",
+          "runtime_prompt_chars": 14700,
+          "context_pack_chars": 584,
+          "finish_reason": "end_turn",
+          "latency_seconds": 43.984,
+          "reasoning_tokens": null,
+          "points_contributed_to_final_a": 0.0195,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MN",
+          "model": "gemini-2.5-flash",
+          "run_source": "auto_daily",
+          "top1": "58",
+          "picks": [
+            "58",
+            "18"
+          ],
+          "k": 2,
+          "hit_numbers": [
+            "58"
+          ],
+          "bt_hit": 1,
+          "st_ge1_hit": 1,
+          "consistency_ok": true,
+          "winning_tails_count": 43,
+          "p_exp_k1_hg": 0.43,
+          "p_exp_actual_k_hg": 0.677576,
+          "p_exp_actual_k_binom": 0.6751,
+          "runtime_prompt_sha256": "f1127d00afcb0e5d54b65f482ca61aa95116bedb2a769f7016a7471c2c264c14",
+          "runtime_prompt_chars": 14700,
+          "context_pack_chars": 584,
+          "finish_reason": "FinishReason.STOP",
+          "latency_seconds": 3.102,
+          "reasoning_tokens": null,
+          "points_contributed_to_final_a": 0.0351,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MN",
+          "model": "gpt-oss-120b",
+          "run_source": "auto_daily",
+          "top1": "54",
+          "picks": [
+            "54"
+          ],
+          "k": 1,
+          "hit_numbers": [
+            "54"
+          ],
+          "bt_hit": 1,
+          "st_ge1_hit": 1,
+          "consistency_ok": true,
+          "winning_tails_count": 43,
+          "p_exp_k1_hg": 0.43,
+          "p_exp_actual_k_hg": 0.43,
+          "p_exp_actual_k_binom": 0.43,
+          "runtime_prompt_sha256": "f1127d00afcb0e5d54b65f482ca61aa95116bedb2a769f7016a7471c2c264c14",
+          "runtime_prompt_chars": 14700,
+          "context_pack_chars": 584,
+          "finish_reason": "stop",
+          "latency_seconds": 29.1652,
+          "reasoning_tokens": 5511,
+          "points_contributed_to_final_a": 0.0262,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MT",
+          "model": "claude-opus-4-6",
+          "run_source": "ai_chain",
+          "top1": "57",
+          "picks": [
+            "57"
+          ],
+          "k": 1,
+          "hit_numbers": [
+            "57"
+          ],
+          "bt_hit": 1,
+          "st_ge1_hit": 1,
+          "consistency_ok": true,
+          "winning_tails_count": 31,
+          "p_exp_k1_hg": 0.31,
+          "p_exp_actual_k_hg": 0.31,
+          "p_exp_actual_k_binom": 0.31,
+          "runtime_prompt_sha256": "e18de1b894187e076ccfbd185447b8e0784b2450c938b3c7c1d801f399f78a00",
+          "runtime_prompt_chars": 14993,
+          "context_pack_chars": 584,
+          "finish_reason": "end_turn",
+          "latency_seconds": 36.0136,
+          "reasoning_tokens": null,
+          "points_contributed_to_final_a": 0.0355,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MT",
+          "model": "gemini-2.5-flash",
+          "run_source": "ai_chain",
+          "top1": "38",
+          "picks": [
+            "38"
+          ],
+          "k": 1,
+          "hit_numbers": [],
+          "bt_hit": 0,
+          "st_ge1_hit": 0,
+          "consistency_ok": true,
+          "winning_tails_count": 31,
+          "p_exp_k1_hg": 0.31,
+          "p_exp_actual_k_hg": 0.31,
+          "p_exp_actual_k_binom": 0.31,
+          "runtime_prompt_sha256": "e18de1b894187e076ccfbd185447b8e0784b2450c938b3c7c1d801f399f78a00",
+          "runtime_prompt_chars": 14993,
+          "context_pack_chars": 584,
+          "finish_reason": "FinishReason.STOP",
+          "latency_seconds": 2.9397,
+          "reasoning_tokens": null,
+          "points_contributed_to_final_a": 0.1114,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MT",
+          "model": "gpt-oss-120b",
+          "run_source": "ai_chain",
+          "top1": "82",
+          "picks": [
+            "82",
+            "81"
+          ],
+          "k": 2,
+          "hit_numbers": [],
+          "bt_hit": 0,
+          "st_ge1_hit": 0,
+          "consistency_ok": true,
+          "winning_tails_count": 31,
+          "p_exp_k1_hg": 0.31,
+          "p_exp_actual_k_hg": 0.526061,
+          "p_exp_actual_k_binom": 0.5239,
+          "runtime_prompt_sha256": "e18de1b894187e076ccfbd185447b8e0784b2450c938b3c7c1d801f399f78a00",
+          "runtime_prompt_chars": 14993,
+          "context_pack_chars": 584,
+          "finish_reason": "stop",
+          "latency_seconds": 17.9596,
+          "reasoning_tokens": 4118,
+          "points_contributed_to_final_a": 0.0305,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MB",
+          "model": "claude-opus-4-6",
+          "run_source": "ai_chain",
+          "top1": "57",
+          "picks": [
+            "57",
+            "81"
+          ],
+          "k": 2,
+          "hit_numbers": [],
+          "bt_hit": 0,
+          "st_ge1_hit": 0,
+          "consistency_ok": true,
+          "winning_tails_count": 23,
+          "p_exp_k1_hg": 0.23,
+          "p_exp_actual_k_hg": 0.408889,
+          "p_exp_actual_k_binom": 0.4071,
+          "runtime_prompt_sha256": "6bb1eb64b8381aac2d1daf529af7a5079897eb3c25b1b80304ae76be62e2d2e4",
+          "runtime_prompt_chars": 15204,
+          "context_pack_chars": 691,
+          "finish_reason": "end_turn",
+          "latency_seconds": 70.5434,
+          "reasoning_tokens": null,
+          "points_contributed_to_final_a": 0.0793,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MB",
+          "model": "gemini-2.5-flash",
+          "run_source": "ai_chain",
+          "top1": "91",
+          "picks": [
+            "91",
+            "19"
+          ],
+          "k": 2,
+          "hit_numbers": [],
+          "bt_hit": 0,
+          "st_ge1_hit": 0,
+          "consistency_ok": true,
+          "winning_tails_count": 23,
+          "p_exp_k1_hg": 0.23,
+          "p_exp_actual_k_hg": 0.408889,
+          "p_exp_actual_k_binom": 0.4071,
+          "runtime_prompt_sha256": "6bb1eb64b8381aac2d1daf529af7a5079897eb3c25b1b80304ae76be62e2d2e4",
+          "runtime_prompt_chars": 15204,
+          "context_pack_chars": 691,
+          "finish_reason": "FinishReason.STOP",
+          "latency_seconds": 3.2531,
+          "reasoning_tokens": null,
+          "points_contributed_to_final_a": 0.0896,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MB",
+          "model": "gpt-oss-120b",
+          "run_source": "ai_chain",
+          "top1": "91",
+          "picks": [
+            "91",
+            "42"
+          ],
+          "k": 2,
+          "hit_numbers": [],
+          "bt_hit": 0,
+          "st_ge1_hit": 0,
+          "consistency_ok": true,
+          "winning_tails_count": 23,
+          "p_exp_k1_hg": 0.23,
+          "p_exp_actual_k_hg": 0.408889,
+          "p_exp_actual_k_binom": 0.4071,
+          "runtime_prompt_sha256": "6bb1eb64b8381aac2d1daf529af7a5079897eb3c25b1b80304ae76be62e2d2e4",
+          "runtime_prompt_chars": 15204,
+          "context_pack_chars": 691,
+          "finish_reason": "stop",
+          "latency_seconds": 20.1152,
+          "reasoning_tokens": 5219,
+          "points_contributed_to_final_a": 0.0896,
+          "trace_has_openrouter_provider": false,
+          "trace_has_google_model_version": false,
+          "trace_has_full_prompt_text": false
+        }
+      ]
+    },
+    "historical_3ai_overlap_2026_06_17_to_2026_12_28": {
+      "rm21_note": "VIF duoc TU DO LAI truc tiep tren chinh thuoc do 3 AI loi (claude-opus-4-6, gemini-2.5-flash, gpt-oss-120b) — TUYET DOI KHONG muon hang so cu 2,92 (von do cho 16 model trong cung 1 ngay).",
+      "bentre_tue_station_rows_excluded": 39,
+      "strictly_before_live_29_30_check": true,
+      "all_complete_cells": {
+        "label": "all_3_core_ai_incl_mn_sat",
+        "date_span": [
+          "2026-06-17",
+          "2026-12-28"
+        ],
+        "n_cells_all_3_ai": 531,
+        "n_unique_days": 181,
+        "cells_by_region": {
+          "MB": 179,
+          "MN": 179,
+          "MT": 173
+        },
+        "pooled_3ai_top1_k1_cluster_by_cell": {
+          "n": 1593,
+          "hits": 535,
+          "obs_rate_pct": 33.58,
+          "expected_hits_hg": 534.18,
+          "exp_rate_hg_pct": 33.53,
+          "lift_vs_hg_pp": 0.05,
+          "expected_hits_binom_1_minus_1mb_k": 534.18,
+          "exp_rate_binom_pct": 33.53,
+          "lift_vs_binom_pp": 0.05,
+          "mean_k": 1.0,
+          "k_dist": {
+            "1": 1593
+          },
+          "cluster_robust": {
+            "n_obs": 1593,
+            "n_clusters": 531,
+            "vif_cluster_ratio": 1.2976,
+            "z_ind": 0.0443,
+            "z_cluster": 0.0389
+          },
+          "icc_on_std_residual": {
+            "n_clusters": 531,
+            "m_bar": 3.0,
+            "icc_oneway": 0.1536,
+            "vif_kish_raw": 1.3072,
+            "vif_kish_floored_at_1": 1.3072
+          }
+        },
+        "pooled_3ai_top1_k1_cluster_by_day": {
+          "n": 1593,
+          "hits": 535,
+          "obs_rate_pct": 33.58,
+          "expected_hits_hg": 534.18,
+          "exp_rate_hg_pct": 33.53,
+          "lift_vs_hg_pp": 0.05,
+          "expected_hits_binom_1_minus_1mb_k": 534.18,
+          "exp_rate_binom_pct": 33.53,
+          "lift_vs_binom_pp": 0.05,
+          "mean_k": 1.0,
+          "k_dist": {
+            "1": 1593
+          },
+          "cluster_robust": {
+            "n_obs": 1593,
+            "n_clusters": 181,
+            "vif_cluster_ratio": 1.4066,
+            "z_ind": 0.0443,
+            "z_cluster": 0.0374
+          },
+          "icc_on_std_residual": {
+            "n_clusters": 181,
+            "m_bar": 8.801,
+            "icc_oneway": 0.0508,
+            "vif_kish_raw": 1.3961,
+            "vif_kish_floored_at_1": 1.3961
+          }
+        },
+        "pooled_3ai_actual_k_cluster_by_cell": {
+          "n": 1593,
+          "hits": 839,
+          "obs_rate_pct": 52.67,
+          "expected_hits_hg": 846.5169,
+          "exp_rate_hg_pct": 53.14,
+          "lift_vs_hg_pp": -0.47,
+          "expected_hits_binom_1_minus_1mb_k": 843.3935,
+          "exp_rate_binom_pct": 52.94,
+          "lift_vs_binom_pp": -0.28,
+          "mean_k": 1.8983,
+          "k_dist": {
+            "1": 162,
+            "2": 1431
+          },
+          "cluster_robust": {
+            "n_obs": 1593,
+            "n_clusters": 531,
+            "vif_cluster_ratio": 1.317,
+            "z_ind": -0.3922,
+            "z_cluster": -0.3417
+          },
+          "icc_on_std_residual": {
+            "n_clusters": 531,
+            "m_bar": 3.0,
+            "icc_oneway": 0.1588,
+            "vif_kish_raw": 1.3177,
+            "vif_kish_floored_at_1": 1.3177
+          }
+        },
+        "pooled_3ai_actual_k_cluster_by_day": {
+          "n": 1593,
+          "hits": 839,
+          "obs_rate_pct": 52.67,
+          "expected_hits_hg": 846.5169,
+          "exp_rate_hg_pct": 53.14,
+          "lift_vs_hg_pp": -0.47,
+          "expected_hits_binom_1_minus_1mb_k": 843.3935,
+          "exp_rate_binom_pct": 52.94,
+          "lift_vs_binom_pp": -0.28,
+          "mean_k": 1.8983,
+          "k_dist": {
+            "1": 162,
+            "2": 1431
+          },
+          "cluster_robust": {
+            "n_obs": 1593,
+            "n_clusters": 181,
+            "vif_cluster_ratio": 1.3245,
+            "z_ind": -0.3922,
+            "z_cluster": -0.3408
+          },
+          "icc_on_std_residual": {
+            "n_clusters": 181,
+            "m_bar": 8.801,
+            "icc_oneway": 0.0425,
+            "vif_kish_raw": 1.3319,
+            "vif_kish_floored_at_1": 1.3319
+          }
+        },
+        "by_model": {
+          "claude-opus-4-6": {
+            "top1_k1": {
+              "n": 531,
+              "hits": 185,
+              "obs_rate_pct": 34.84,
+              "expected_hits_hg": 178.06,
+              "exp_rate_hg_pct": 33.53,
+              "lift_vs_hg_pp": 1.31,
+              "expected_hits_binom_1_minus_1mb_k": 178.06,
+              "exp_rate_binom_pct": 33.53,
+              "lift_vs_binom_pp": 1.31,
+              "mean_k": 1.0,
+              "k_dist": {
+                "1": 531
+              },
+              "cluster_robust": {
+                "n_obs": 531,
+                "n_clusters": 181,
+                "vif_cluster_ratio": 1.0859,
+                "z_ind": 0.6495,
+                "z_cluster": 0.6232
+              },
+              "icc_on_std_residual": {
+                "n_clusters": 180,
+                "m_bar": 2.944,
+                "icc_oneway": 0.0417,
+                "vif_kish_raw": 1.0811,
+                "vif_kish_floored_at_1": 1.0811
+              }
+            },
+            "actual_k": {
+              "n": 531,
+              "hits": 282,
+              "obs_rate_pct": 53.11,
+              "expected_hits_hg": 271.8914,
+              "exp_rate_hg_pct": 51.2,
+              "lift_vs_hg_pp": 1.9,
+              "expected_hits_binom_1_minus_1mb_k": 270.9531,
+              "exp_rate_binom_pct": 51.03,
+              "lift_vs_binom_pp": 2.08,
+              "mean_k": 1.8023,
+              "k_dist": {
+                "1": 105,
+                "2": 426
+              },
+              "cluster_robust": {
+                "n_obs": 531,
+                "n_clusters": 181,
+                "vif_cluster_ratio": 1.0402,
+                "z_ind": 0.9209,
+                "z_cluster": 0.9029
+              },
+              "icc_on_std_residual": {
+                "n_clusters": 180,
+                "m_bar": 2.944,
+                "icc_oneway": 0.0205,
+                "vif_kish_raw": 1.0399,
+                "vif_kish_floored_at_1": 1.0399
+              }
+            }
+          },
+          "gemini-2.5-flash": {
+            "top1_k1": {
+              "n": 531,
+              "hits": 173,
+              "obs_rate_pct": 32.58,
+              "expected_hits_hg": 178.06,
+              "exp_rate_hg_pct": 33.53,
+              "lift_vs_hg_pp": -0.95,
+              "expected_hits_binom_1_minus_1mb_k": 178.06,
+              "exp_rate_binom_pct": 33.53,
+              "lift_vs_binom_pp": -0.95,
+              "mean_k": 1.0,
+              "k_dist": {
+                "1": 531
+              },
+              "cluster_robust": {
+                "n_obs": 531,
+                "n_clusters": 181,
+                "vif_cluster_ratio": 0.9559,
+                "z_ind": -0.4735,
+                "z_cluster": -0.4843
+              },
+              "icc_on_std_residual": {
+                "n_clusters": 180,
+                "m_bar": 2.944,
+                "icc_oneway": -0.0241,
+                "vif_kish_raw": 0.9531,
+                "vif_kish_floored_at_1": 1.0
+              }
+            },
+            "actual_k": {
+              "n": 531,
+              "hits": 274,
+              "obs_rate_pct": 51.6,
+              "expected_hits_hg": 289.8837,
+              "exp_rate_hg_pct": 54.59,
+              "lift_vs_hg_pp": -2.99,
+              "expected_hits_binom_1_minus_1mb_k": 288.7655,
+              "exp_rate_binom_pct": 54.38,
+              "lift_vs_binom_pp": -2.78,
+              "mean_k": 1.968,
+              "k_dist": {
+                "1": 17,
+                "2": 514
+              },
+              "cluster_robust": {
+                "n_obs": 531,
+                "n_clusters": 181,
+                "vif_cluster_ratio": 0.953,
+                "z_ind": -1.4292,
+                "z_cluster": -1.464
+              },
+              "icc_on_std_residual": {
+                "n_clusters": 180,
+                "m_bar": 2.944,
+                "icc_oneway": -0.037,
+                "vif_kish_raw": 0.928,
+                "vif_kish_floored_at_1": 1.0
+              }
+            }
+          },
+          "gpt-oss-120b": {
+            "top1_k1": {
+              "n": 531,
+              "hits": 177,
+              "obs_rate_pct": 33.33,
+              "expected_hits_hg": 178.06,
+              "exp_rate_hg_pct": 33.53,
+              "lift_vs_hg_pp": -0.2,
+              "expected_hits_binom_1_minus_1mb_k": 178.06,
+              "exp_rate_binom_pct": 33.53,
+              "lift_vs_binom_pp": -0.2,
+              "mean_k": 1.0,
+              "k_dist": {
+                "1": 531
+              },
+              "cluster_robust": {
+                "n_obs": 531,
+                "n_clusters": 181,
+                "vif_cluster_ratio": 1.1084,
+                "z_ind": -0.0992,
+                "z_cluster": -0.0942
+              },
+              "icc_on_std_residual": {
+                "n_clusters": 180,
+                "m_bar": 2.944,
+                "icc_oneway": 0.0426,
+                "vif_kish_raw": 1.0829,
+                "vif_kish_floored_at_1": 1.0829
+              }
+            },
+            "actual_k": {
+              "n": 531,
+              "hits": 283,
+              "obs_rate_pct": 53.3,
+              "expected_hits_hg": 284.7417,
+              "exp_rate_hg_pct": 53.62,
+              "lift_vs_hg_pp": -0.33,
+              "expected_hits_binom_1_minus_1mb_k": 283.6749,
+              "exp_rate_binom_pct": 53.42,
+              "lift_vs_binom_pp": -0.13,
+              "mean_k": 1.9247,
+              "k_dist": {
+                "1": 40,
+                "2": 491
+              },
+              "cluster_robust": {
+                "n_obs": 531,
+                "n_clusters": 181,
+                "vif_cluster_ratio": 1.0253,
+                "z_ind": -0.1568,
+                "z_cluster": -0.1548
+              },
+              "icc_on_std_residual": {
+                "n_clusters": 180,
+                "m_bar": 2.944,
+                "icc_oneway": 0.0234,
+                "vif_kish_raw": 1.0455,
+                "vif_kish_floored_at_1": 1.0455
+              }
+            }
+          }
+        },
+        "pairwise_overlap_and_jaccard": {
+          "claude-opus-4-6__vs__gemini-2.5-flash": {
+            "n_cells": 531,
+            "top1_exact_match_count": 75,
+            "top1_exact_match_rate": 0.1412,
+            "any_shared_number_count": 171,
+            "any_shared_number_rate": 0.322,
+            "mean_jaccard": 0.1321,
+            "max_jaccard": 1.0,
+            "min_jaccard": 0.0
+          },
+          "claude-opus-4-6__vs__gpt-oss-120b": {
+            "n_cells": 531,
+            "top1_exact_match_count": 42,
+            "top1_exact_match_rate": 0.0791,
+            "any_shared_number_count": 102,
+            "any_shared_number_rate": 0.1921,
+            "mean_jaccard": 0.0819,
+            "max_jaccard": 1.0,
+            "min_jaccard": 0.0
+          },
+          "gemini-2.5-flash__vs__gpt-oss-120b": {
+            "n_cells": 531,
+            "top1_exact_match_count": 118,
+            "top1_exact_match_rate": 0.2222,
+            "any_shared_number_count": 223,
+            "any_shared_number_rate": 0.42,
+            "mean_jaccard": 0.1729,
+            "max_jaccard": 1.0,
+            "min_jaccard": 0.0
+          },
+          "all_3_ai_simultaneous": {
+            "n_cells": 531,
+            "all_3_same_top1_count": 18,
+            "all_3_same_top1_rate": 0.0339,
+            "all_3_share_at_least_1_num_count": 43,
+            "all_3_share_at_least_1_num_rate": 0.081
+          }
+        }
+      },
+      "excl_mn_sat_sensitivity": {
+        "label": "all_3_core_ai_excl_mn_sat",
+        "date_span": [
+          "2026-06-17",
+          "2026-12-28"
+        ],
+        "n_cells_all_3_ai": 506,
+        "n_unique_days": 181,
+        "cells_by_region": {
+          "MB": 179,
+          "MN": 154,
+          "MT": 173
+        },
+        "pooled_3ai_top1_k1_cluster_by_cell": {
+          "n": 1518,
+          "hits": 496,
+          "obs_rate_pct": 32.67,
+          "expected_hits_hg": 495.75,
+          "exp_rate_hg_pct": 32.66,
+          "lift_vs_hg_pp": 0.02,
+          "expected_hits_binom_1_minus_1mb_k": 495.75,
+          "exp_rate_binom_pct": 32.66,
+          "lift_vs_binom_pp": 0.02,
+          "mean_k": 1.0,
+          "k_dist": {
+            "1": 1518
+          },
+          "cluster_robust": {
+            "n_obs": 1518,
+            "n_clusters": 506,
+            "vif_cluster_ratio": 1.318,
+            "z_ind": 0.0139,
+            "z_cluster": 0.0121
+          },
+          "icc_on_std_residual": {
+            "n_clusters": 506,
+            "m_bar": 3.0,
+            "icc_oneway": 0.1622,
+            "vif_kish_raw": 1.3244,
+            "vif_kish_floored_at_1": 1.3244
+          }
+        },
+        "pooled_3ai_top1_k1_cluster_by_day": {
+          "n": 1518,
+          "hits": 496,
+          "obs_rate_pct": 32.67,
+          "expected_hits_hg": 495.75,
+          "exp_rate_hg_pct": 32.66,
+          "lift_vs_hg_pp": 0.02,
+          "expected_hits_binom_1_minus_1mb_k": 495.75,
+          "exp_rate_binom_pct": 32.66,
+          "lift_vs_binom_pp": 0.02,
+          "mean_k": 1.0,
+          "k_dist": {
+            "1": 1518
+          },
+          "cluster_robust": {
+            "n_obs": 1518,
+            "n_clusters": 181,
+            "vif_cluster_ratio": 1.3794,
+            "z_ind": 0.0139,
+            "z_cluster": 0.0118
+          },
+          "icc_on_std_residual": {
+            "n_clusters": 181,
+            "m_bar": 8.387,
+            "icc_oneway": 0.0495,
+            "vif_kish_raw": 1.3659,
+            "vif_kish_floored_at_1": 1.3659
+          }
+        },
+        "pooled_3ai_actual_k_cluster_by_cell": {
+          "n": 1518,
+          "hits": 777,
+          "obs_rate_pct": 51.19,
+          "expected_hits_hg": 790.2102,
+          "exp_rate_hg_pct": 52.06,
+          "lift_vs_hg_pp": -0.87,
+          "expected_hits_binom_1_minus_1mb_k": 787.2656,
+          "exp_rate_binom_pct": 51.86,
+          "lift_vs_binom_pp": -0.68,
+          "mean_k": 1.8959,
+          "k_dist": {
+            "1": 158,
+            "2": 1360
+          },
+          "cluster_robust": {
+            "n_obs": 1518,
+            "n_clusters": 506,
+            "vif_cluster_ratio": 1.3212,
+            "z_ind": -0.7025,
+            "z_cluster": -0.6111
+          },
+          "icc_on_std_residual": {
+            "n_clusters": 506,
+            "m_bar": 3.0,
+            "icc_oneway": 0.1537,
+            "vif_kish_raw": 1.3074,
+            "vif_kish_floored_at_1": 1.3074
+          }
+        },
+        "pooled_3ai_actual_k_cluster_by_day": {
+          "n": 1518,
+          "hits": 777,
+          "obs_rate_pct": 51.19,
+          "expected_hits_hg": 790.2102,
+          "exp_rate_hg_pct": 52.06,
+          "lift_vs_hg_pp": -0.87,
+          "expected_hits_binom_1_minus_1mb_k": 787.2656,
+          "exp_rate_binom_pct": 51.86,
+          "lift_vs_binom_pp": -0.68,
+          "mean_k": 1.8959,
+          "k_dist": {
+            "1": 158,
+            "2": 1360
+          },
+          "cluster_robust": {
+            "n_obs": 1518,
+            "n_clusters": 181,
+            "vif_cluster_ratio": 1.2953,
+            "z_ind": -0.7025,
+            "z_cluster": -0.6172
+          },
+          "icc_on_std_residual": {
+            "n_clusters": 181,
+            "m_bar": 8.387,
+            "icc_oneway": 0.0371,
+            "vif_kish_raw": 1.2743,
+            "vif_kish_floored_at_1": 1.2743
+          }
+        },
+        "by_model": {
+          "claude-opus-4-6": {
+            "top1_k1": {
+              "n": 506,
+              "hits": 172,
+              "obs_rate_pct": 33.99,
+              "expected_hits_hg": 165.25,
+              "exp_rate_hg_pct": 32.66,
+              "lift_vs_hg_pp": 1.33,
+              "expected_hits_binom_1_minus_1mb_k": 165.25,
+              "exp_rate_binom_pct": 32.66,
+              "lift_vs_binom_pp": 1.33,
+              "mean_k": 1.0,
+              "k_dist": {
+                "1": 506
+              },
+              "cluster_robust": {
+                "n_obs": 506,
+                "n_clusters": 181,
+                "vif_cluster_ratio": 1.0969,
+                "z_ind": 0.6497,
+                "z_cluster": 0.6203
+              },
+              "icc_on_std_residual": {
+                "n_clusters": 179,
+                "m_bar": 2.816,
+                "icc_oneway": 0.042,
+                "vif_kish_raw": 1.0762,
+                "vif_kish_floored_at_1": 1.0762
+              }
+            },
+            "actual_k": {
+              "n": 506,
+              "hits": 262,
+              "obs_rate_pct": 51.78,
+              "expected_hits_hg": 253.5428,
+              "exp_rate_hg_pct": 50.11,
+              "lift_vs_hg_pp": 1.67,
+              "expected_hits_binom_1_minus_1mb_k": 252.6599,
+              "exp_rate_binom_pct": 49.93,
+              "lift_vs_binom_pp": 1.85,
+              "mean_k": 1.7984,
+              "k_dist": {
+                "1": 102,
+                "2": 404
+              },
+              "cluster_robust": {
+                "n_obs": 506,
+                "n_clusters": 181,
+                "vif_cluster_ratio": 1.0463,
+                "z_ind": 0.786,
+                "z_cluster": 0.7684
+              },
+              "icc_on_std_residual": {
+                "n_clusters": 179,
+                "m_bar": 2.816,
+                "icc_oneway": 0.0172,
+                "vif_kish_raw": 1.0312,
+                "vif_kish_floored_at_1": 1.0312
+              }
+            }
+          },
+          "gemini-2.5-flash": {
+            "top1_k1": {
+              "n": 506,
+              "hits": 160,
+              "obs_rate_pct": 31.62,
+              "expected_hits_hg": 165.25,
+              "exp_rate_hg_pct": 32.66,
+              "lift_vs_hg_pp": -1.04,
+              "expected_hits_binom_1_minus_1mb_k": 165.25,
+              "exp_rate_binom_pct": 32.66,
+              "lift_vs_binom_pp": -1.04,
+              "mean_k": 1.0,
+              "k_dist": {
+                "1": 506
+              },
+              "cluster_robust": {
+                "n_obs": 506,
+                "n_clusters": 181,
+                "vif_cluster_ratio": 0.9043,
+                "z_ind": -0.5053,
+                "z_cluster": -0.5313
+              },
+              "icc_on_std_residual": {
+                "n_clusters": 179,
+                "m_bar": 2.816,
+                "icc_oneway": -0.0534,
+                "vif_kish_raw": 0.903,
+                "vif_kish_floored_at_1": 1.0
+              }
+            },
+            "actual_k": {
+              "n": 506,
+              "hits": 251,
+              "obs_rate_pct": 49.6,
+              "expected_hits_hg": 270.7789,
+              "exp_rate_hg_pct": 53.51,
+              "lift_vs_hg_pp": -3.91,
+              "expected_hits_binom_1_minus_1mb_k": 269.7236,
+              "exp_rate_binom_pct": 53.31,
+              "lift_vs_binom_pp": -3.7,
+              "mean_k": 1.9664,
+              "k_dist": {
+                "1": 17,
+                "2": 489
+              },
+              "cluster_robust": {
+                "n_obs": 506,
+                "n_clusters": 181,
+                "vif_cluster_ratio": 0.9452,
+                "z_ind": -1.813,
+                "z_cluster": -1.8648
+              },
+              "icc_on_std_residual": {
+                "n_clusters": 179,
+                "m_bar": 2.816,
+                "icc_oneway": -0.0576,
+                "vif_kish_raw": 0.8955,
+                "vif_kish_floored_at_1": 1.0
+              }
+            }
+          },
+          "gpt-oss-120b": {
+            "top1_k1": {
+              "n": 506,
+              "hits": 164,
+              "obs_rate_pct": 32.41,
+              "expected_hits_hg": 165.25,
+              "exp_rate_hg_pct": 32.66,
+              "lift_vs_hg_pp": -0.25,
+              "expected_hits_binom_1_minus_1mb_k": 165.25,
+              "exp_rate_binom_pct": 32.66,
+              "lift_vs_binom_pp": -0.25,
+              "mean_k": 1.0,
+              "k_dist": {
+                "1": 506
+              },
+              "cluster_robust": {
+                "n_obs": 506,
+                "n_clusters": 181,
+                "vif_cluster_ratio": 1.1169,
+                "z_ind": -0.1203,
+                "z_cluster": -0.1138
+              },
+              "icc_on_std_residual": {
+                "n_clusters": 179,
+                "m_bar": 2.816,
+                "icc_oneway": 0.0404,
+                "vif_kish_raw": 1.0734,
+                "vif_kish_floored_at_1": 1.0734
+              }
+            },
+            "actual_k": {
+              "n": 506,
+              "hits": 264,
+              "obs_rate_pct": 52.17,
+              "expected_hits_hg": 265.8885,
+              "exp_rate_hg_pct": 52.55,
+              "lift_vs_hg_pp": -0.37,
+              "expected_hits_binom_1_minus_1mb_k": 264.8821,
+              "exp_rate_binom_pct": 52.35,
+              "lift_vs_binom_pp": -0.17,
+              "mean_k": 1.9229,
+              "k_dist": {
+                "1": 39,
+                "2": 467
+              },
+              "cluster_robust": {
+                "n_obs": 506,
+                "n_clusters": 181,
+                "vif_cluster_ratio": 1.033,
+                "z_ind": -0.1732,
+                "z_cluster": -0.1704
+              },
+              "icc_on_std_residual": {
+                "n_clusters": 179,
+                "m_bar": 2.816,
+                "icc_oneway": 0.0186,
+                "vif_kish_raw": 1.0337,
+                "vif_kish_floored_at_1": 1.0337
+              }
+            }
+          }
+        },
+        "pairwise_overlap_and_jaccard": {
+          "claude-opus-4-6__vs__gemini-2.5-flash": {
+            "n_cells": 506,
+            "top1_exact_match_count": 72,
+            "top1_exact_match_rate": 0.1423,
+            "any_shared_number_count": 162,
+            "any_shared_number_rate": 0.3202,
+            "mean_jaccard": 0.1324,
+            "max_jaccard": 1.0,
+            "min_jaccard": 0.0
+          },
+          "claude-opus-4-6__vs__gpt-oss-120b": {
+            "n_cells": 506,
+            "top1_exact_match_count": 42,
+            "top1_exact_match_rate": 0.083,
+            "any_shared_number_count": 101,
+            "any_shared_number_rate": 0.1996,
+            "mean_jaccard": 0.0853,
+            "max_jaccard": 1.0,
+            "min_jaccard": 0.0
+          },
+          "gemini-2.5-flash__vs__gpt-oss-120b": {
+            "n_cells": 506,
+            "top1_exact_match_count": 115,
+            "top1_exact_match_rate": 0.2273,
+            "any_shared_number_count": 212,
+            "any_shared_number_rate": 0.419,
+            "mean_jaccard": 0.1729,
+            "max_jaccard": 1.0,
+            "min_jaccard": 0.0
+          },
+          "all_3_ai_simultaneous": {
+            "n_cells": 506,
+            "all_3_same_top1_count": 18,
+            "all_3_same_top1_rate": 0.0356,
+            "all_3_share_at_least_1_num_count": 42,
+            "all_3_share_at_least_1_num_rate": 0.083
+          }
+        }
+      }
+    }
+  },
+  "task2_pilot_two_metrics_separated": {
+    "separation_warning": "HAI THUOC DO KHAC NHAU — CAM GOP HOAC DUNG THAY NHAU: DIEM_AI_TU_DU_DOAN do truc tiep ve cua AI (Opus), con DIEM_TOTAL_REPLAY_THAY_1_VE_AI do dau ra FINAL A sau khi thay 1 ve Opus trong bo tong hop 10 model co trong so dong bang.",
+    "source_files": [
+      "score_summary_2026-12-30.json",
+      "receipts_v2_1b_official (8 files)",
+      "ket_qua_do_tach_goc_va_total_20261231.json (G1_opus_prompt_1_factor_swap)"
+    ],
+    "parity_checks": {
+      "vs_score_summary_2026_12_30": {
+        "r1_goc_bt_match": true,
+        "r1_c1_bt_match": true,
+        "r1_goc_st_ge1_match": true,
+        "r1_c1_st_ge1_match": true,
+        "r0_goc_bt_match": true,
+        "r0_c1_bt_match": true,
+        "r0_goc_st_ge1_match": true,
+        "r0_c1_st_ge1_match": true
+      },
+      "vs_do_tach_g1_standalone": {
+        "goc_k1_hits_match": true,
+        "c1_k1_hits_match": true,
+        "goc_actual_k_hits_match": true,
+        "c1_actual_k_hits_match": true
+      },
+      "all_checks_pass": true
+    },
+    "DIEM_AI_TU_DU_DOAN": {
+      "sample_warning_rm04": "RM-04: REGIME_1 chi co n=5 cap (Opus); CHUA DUOC PHEP KET LUAN thang/thua. Cong 72/36 goc cho 2 model khong dat duoc trong REGIME_1 vi gpt-oss-120b PAUSED.",
+      "dual_plan_denominators_regime1": {
+        "completed_over_original_2model_plan_84": "5/84",
+        "completed_over_regime1_remaining_slots_82": "5/82",
+        "opus_completed_over_regime1_slots_41": "5/41",
+        "opus_all_wave_over_42": "6/42",
+        "gpt_oss_regime1_status": "0/41 (PAUSED)",
+        "denominator_note": "5/84 là hoàn tất REGIME_1 trên kế hoạch gốc 2 model × 42 ô; 5/82 là hoàn tất REGIME_1 sau khi tách riêng 2 cặp REGIME_0 ngày 29/12 MN."
+      },
+      "REGIME_1_FINAL_ALIGNED_OPUS_ONLY": {
+        "n_pairs": 5,
+        "models_present": [
+          "claude-opus-4-6"
+        ],
+        "gpt_oss_status": "0/41 (PAUSED - TRUNCATED_LENGTH_P_FINAL_GOC_AWAIT_DECISION)",
+        "P_FINAL_GOC": {
+          "top1_k1": {
+            "n": 5,
+            "hits": 2,
+            "obs_rate_pct": 40.0,
+            "expected_hits_hg": 1.49,
+            "exp_rate_hg_pct": 29.8,
+            "lift_vs_hg_pp": 10.2,
+            "expected_hits_binom_1_minus_1mb_k": 1.49,
+            "exp_rate_binom_pct": 29.8,
+            "lift_vs_binom_pp": 10.2,
+            "mean_k": 1.0,
+            "k_dist": {
+              "1": 5
+            },
+            "cluster_robust": {
+              "n_obs": 5,
+              "n_clusters": 2,
+              "vif_cluster_ratio": 0.4535,
+              "z_ind": 0.505,
+              "z_cluster": 0.7498
+            },
+            "icc_on_std_residual": {
+              "n_clusters": 2,
+              "m_bar": 2.5,
+              "icc_oneway": -0.5414,
+              "vif_kish_raw": 0.1879,
+              "vif_kish_floored_at_1": 1.0
+            }
+          },
+          "actual_k": {
+            "n": 5,
+            "hits": 2,
+            "obs_rate_pct": 40.0,
+            "expected_hits_hg": 1.49,
+            "exp_rate_hg_pct": 29.8,
+            "lift_vs_hg_pp": 10.2,
+            "expected_hits_binom_1_minus_1mb_k": 1.49,
+            "exp_rate_binom_pct": 29.8,
+            "lift_vs_binom_pp": 10.2,
+            "mean_k": 1.0,
+            "k_dist": {
+              "1": 5
+            },
+            "cluster_robust": {
+              "n_obs": 5,
+              "n_clusters": 2,
+              "vif_cluster_ratio": 0.4535,
+              "z_ind": 0.505,
+              "z_cluster": 0.7498
+            },
+            "icc_on_std_residual": {
+              "n_clusters": 2,
+              "m_bar": 2.5,
+              "icc_oneway": -0.5414,
+              "vif_kish_raw": 0.1879,
+              "vif_kish_floored_at_1": 1.0
+            }
+          },
+          "has_secondary_count": 0
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "top1_k1": {
+            "n": 5,
+            "hits": 1,
+            "obs_rate_pct": 20.0,
+            "expected_hits_hg": 1.49,
+            "exp_rate_hg_pct": 29.8,
+            "lift_vs_hg_pp": -9.8,
+            "expected_hits_binom_1_minus_1mb_k": 1.49,
+            "exp_rate_binom_pct": 29.8,
+            "lift_vs_binom_pp": -9.8,
+            "mean_k": 1.0,
+            "k_dist": {
+              "1": 5
+            },
+            "cluster_robust": {
+              "n_obs": 5,
+              "n_clusters": 2,
+              "vif_cluster_ratio": 0.5319,
+              "z_ind": -0.4851,
+              "z_cluster": -0.6652
+            },
+            "icc_on_std_residual": {
+              "n_clusters": 2,
+              "m_bar": 2.5,
+              "icc_oneway": -0.3188,
+              "vif_kish_raw": 0.5218,
+              "vif_kish_floored_at_1": 1.0
+            }
+          },
+          "actual_k": {
+            "n": 5,
+            "hits": 2,
+            "obs_rate_pct": 40.0,
+            "expected_hits_hg": 2.5204,
+            "exp_rate_hg_pct": 50.41,
+            "lift_vs_hg_pp": -10.41,
+            "expected_hits_binom_1_minus_1mb_k": 2.5101,
+            "exp_rate_binom_pct": 50.2,
+            "lift_vs_binom_pp": -10.2,
+            "mean_k": 2.0,
+            "k_dist": {
+              "2": 5
+            },
+            "cluster_robust": {
+              "n_obs": 5,
+              "n_clusters": 2,
+              "vif_cluster_ratio": 1.6193,
+              "z_ind": -0.4744,
+              "z_cluster": -0.3728
+            },
+            "icc_on_std_residual": {
+              "n_clusters": 2,
+              "m_bar": 2.5,
+              "icc_oneway": 0.4159,
+              "vif_kish_raw": 1.6239,
+              "vif_kish_floored_at_1": 1.6239
+            }
+          },
+          "has_secondary_count": 5,
+          "secondary_hit_when_present": 0.2,
+          "secondary_rescue_when_present": 0.2
+        }
+      },
+      "REGIME_0_MN_DAY1_INTERNAL_AB_ONLY_NOT_FINAL_ALIGNED": {
+        "note": "2 cap dau 2026-12-29:MN (Strength>=7, thieu nhan uu tien nguon NGUON 1/2/3). KHONG gop vao ket luan chinh REGIME_1.",
+        "n_pairs": 2,
+        "models_present": [
+          "claude-opus-4-6",
+          "gpt-oss-120b"
+        ],
+        "P_FINAL_GOC": {
+          "top1_k1": {
+            "n": 2,
+            "hits": 0,
+            "obs_rate_pct": 0.0,
+            "expected_hits_hg": 0.52,
+            "exp_rate_hg_pct": 26.0,
+            "lift_vs_hg_pp": -26.0,
+            "expected_hits_binom_1_minus_1mb_k": 0.52,
+            "exp_rate_binom_pct": 26.0,
+            "lift_vs_binom_pp": -26.0,
+            "mean_k": 1.0,
+            "k_dist": {
+              "1": 2
+            },
+            "cluster_robust": {
+              "n_obs": 2,
+              "n_clusters": 1,
+              "vif_cluster_ratio": null,
+              "z_ind": null,
+              "z_cluster": null
+            },
+            "icc_on_std_residual": {
+              "n_clusters": 1,
+              "m_bar": null,
+              "icc": null,
+              "vif_kish": null
+            }
+          },
+          "actual_k": {
+            "n": 2,
+            "hits": 1,
+            "obs_rate_pct": 50.0,
+            "expected_hits_hg": 0.7143,
+            "exp_rate_hg_pct": 35.72,
+            "lift_vs_hg_pp": 14.28,
+            "expected_hits_binom_1_minus_1mb_k": 0.7124,
+            "exp_rate_binom_pct": 35.62,
+            "lift_vs_binom_pp": 14.38,
+            "mean_k": 1.5,
+            "k_dist": {
+              "1": 1,
+              "2": 1
+            },
+            "cluster_robust": {
+              "n_obs": 2,
+              "n_clusters": 1,
+              "vif_cluster_ratio": null,
+              "z_ind": null,
+              "z_cluster": null
+            },
+            "icc_on_std_residual": {
+              "n_clusters": 1,
+              "m_bar": null,
+              "icc": null,
+              "vif_kish": null
+            }
+          },
+          "has_secondary_count": 1
+        },
+        "P_C1_2SO_CO_DIEU_KIEN": {
+          "top1_k1": {
+            "n": 2,
+            "hits": 0,
+            "obs_rate_pct": 0.0,
+            "expected_hits_hg": 0.52,
+            "exp_rate_hg_pct": 26.0,
+            "lift_vs_hg_pp": -26.0,
+            "expected_hits_binom_1_minus_1mb_k": 0.52,
+            "exp_rate_binom_pct": 26.0,
+            "lift_vs_binom_pp": -26.0,
+            "mean_k": 1.0,
+            "k_dist": {
+              "1": 2
+            },
+            "cluster_robust": {
+              "n_obs": 2,
+              "n_clusters": 1,
+              "vif_cluster_ratio": null,
+              "z_ind": null,
+              "z_cluster": null
+            },
+            "icc_on_std_residual": {
+              "n_clusters": 1,
+              "m_bar": null,
+              "icc": null,
+              "vif_kish": null
+            }
+          },
+          "actual_k": {
+            "n": 2,
+            "hits": 1,
+            "obs_rate_pct": 50.0,
+            "expected_hits_hg": 0.9087,
+            "exp_rate_hg_pct": 45.43,
+            "lift_vs_hg_pp": 4.57,
+            "expected_hits_binom_1_minus_1mb_k": 0.9048,
+            "exp_rate_binom_pct": 45.24,
+            "lift_vs_binom_pp": 4.76,
+            "mean_k": 2.0,
+            "k_dist": {
+              "2": 2
+            },
+            "cluster_robust": {
+              "n_obs": 2,
+              "n_clusters": 1,
+              "vif_cluster_ratio": null,
+              "z_ind": null,
+              "z_cluster": null
+            },
+            "icc_on_std_residual": {
+              "n_clusters": 1,
+              "m_bar": null,
+              "icc": null,
+              "vif_kish": null
+            }
+          },
+          "has_secondary_count": 2
+        }
+      },
+      "INCOMPLETE_PAIRS_CONFOUNDED_OR_ERROR": [
+        {
+          "receipt_file": "v21b__2026-12-29__MT__gpt-oss-120b__receipt.json",
+          "pair_id": "v21b:2026-12-29:MT:gpt-oss-120b",
+          "date": "2026-12-29",
+          "region": "MT",
+          "model": "gpt-oss-120b",
+          "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+          "pair_status": "INCOMPLETE_PAIR_LATE_OR_ERROR",
+          "pair_reason": "ERROR/OK",
+          "winning_tails_count": 28,
+          "provider_drift_within_pair": true,
+          "branches": {
+            "P_FINAL_GOC": {
+              "status": "ERROR",
+              "provider": "Crusoe",
+              "returned_model_id": "openai/gpt-oss-120b",
+              "finish_reason": "length",
+              "reasoning_tokens": 8189,
+              "completion_tokens": 8192,
+              "cost_usd_incl_fee": 0.0024801,
+              "parse_ok": false,
+              "parse_reason": "INVALID_JSON",
+              "main": null,
+              "secondary": null,
+              "nums": [],
+              "k": 0,
+              "bt_hit": null,
+              "st_ge1_hit": null,
+              "secondary_hit": null,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": null,
+              "p_exp_actual_k_hg": null,
+              "p_exp_actual_k_binom": null
+            },
+            "P_C1_2SO_CO_DIEU_KIEN": {
+              "status": "OK",
+              "provider": "Google",
+              "returned_model_id": "openai/gpt-oss-120b",
+              "finish_reason": "stop",
+              "reasoning_tokens": 2950,
+              "completion_tokens": 3635,
+              "cost_usd_incl_fee": 0.00198764,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "18",
+              "secondary": null,
+              "nums": [
+                "18"
+              ],
+              "k": 1,
+              "bt_hit": 1,
+              "st_ge1_hit": 1,
+              "secondary_hit": null,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": 0.28,
+              "p_exp_actual_k_hg": 0.28,
+              "p_exp_actual_k_binom": 0.28
+            }
+          }
+        }
+      ],
+      "all_8_official_receipts_detail": [
+        {
+          "receipt_file": "v21b__2026-12-29__MB__claude-opus-4-6__receipt.json",
+          "pair_id": "v21b:2026-12-29:MB:claude-opus-4-6",
+          "date": "2026-12-29",
+          "region": "MB",
+          "model": "claude-opus-4-6",
+          "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+          "pair_status": "COMPLETE",
+          "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+          "winning_tails_count": 24,
+          "provider_drift_within_pair": false,
+          "branches": {
+            "P_FINAL_GOC": {
+              "status": "OK",
+              "provider": "Claude Platform on AWS",
+              "returned_model_id": "anthropic/claude-opus-4.6",
+              "finish_reason": "stop",
+              "reasoning_tokens": 0,
+              "completion_tokens": 1982,
+              "cost_usd_incl_fee": 0.10048131,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "58",
+              "secondary": null,
+              "nums": [
+                "58"
+              ],
+              "k": 1,
+              "bt_hit": 0,
+              "st_ge1_hit": 0,
+              "secondary_hit": null,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": 0.24,
+              "p_exp_actual_k_hg": 0.24,
+              "p_exp_actual_k_binom": 0.24
+            },
+            "P_C1_2SO_CO_DIEU_KIEN": {
+              "status": "OK",
+              "provider": "Claude Platform on AWS",
+              "returned_model_id": "anthropic/claude-opus-4.6",
+              "finish_reason": "stop",
+              "reasoning_tokens": 0,
+              "completion_tokens": 2768,
+              "cost_usd_incl_fee": 0.12185076,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "58",
+              "secondary": "94",
+              "nums": [
+                "58",
+                "94"
+              ],
+              "k": 2,
+              "bt_hit": 0,
+              "st_ge1_hit": 0,
+              "secondary_hit": 0,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": 0.24,
+              "p_exp_actual_k_hg": 0.424242,
+              "p_exp_actual_k_binom": 0.4224
+            }
+          }
+        },
+        {
+          "receipt_file": "v21b__2026-12-29__MN__claude-opus-4-6__receipt.json",
+          "pair_id": "v21b:2026-12-29:MN:claude-opus-4-6",
+          "date": "2026-12-29",
+          "region": "MN",
+          "model": "claude-opus-4-6",
+          "payload_regime": "REGIME_0_MN_DAY1_STATIC_SP7_NO_PRIORITY_META",
+          "pair_status": "COMPLETE",
+          "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+          "winning_tails_count": 26,
+          "provider_drift_within_pair": false,
+          "branches": {
+            "P_FINAL_GOC": {
+              "status": "OK",
+              "provider": "Claude Platform on AWS",
+              "returned_model_id": "anthropic/claude-opus-4.6",
+              "finish_reason": "stop",
+              "reasoning_tokens": 0,
+              "completion_tokens": 1918,
+              "cost_usd_incl_fee": 0.09587529,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "80",
+              "secondary": null,
+              "nums": [
+                "80"
+              ],
+              "k": 1,
+              "bt_hit": 0,
+              "st_ge1_hit": 0,
+              "secondary_hit": null,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": 0.26,
+              "p_exp_actual_k_hg": 0.26,
+              "p_exp_actual_k_binom": 0.26
+            },
+            "P_C1_2SO_CO_DIEU_KIEN": {
+              "status": "OK",
+              "provider": "Claude Platform on AWS",
+              "returned_model_id": "anthropic/claude-opus-4.6",
+              "finish_reason": "stop",
+              "reasoning_tokens": 0,
+              "completion_tokens": 1805,
+              "cost_usd_incl_fee": 0.09377072,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "80",
+              "secondary": "29",
+              "nums": [
+                "80",
+                "29"
+              ],
+              "k": 2,
+              "bt_hit": 0,
+              "st_ge1_hit": 0,
+              "secondary_hit": 0,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": 0.26,
+              "p_exp_actual_k_hg": 0.454343,
+              "p_exp_actual_k_binom": 0.4524
+            }
+          }
+        },
+        {
+          "receipt_file": "v21b__2026-12-29__MN__gpt-oss-120b__receipt.json",
+          "pair_id": "v21b:2026-12-29:MN:gpt-oss-120b",
+          "date": "2026-12-29",
+          "region": "MN",
+          "model": "gpt-oss-120b",
+          "payload_regime": "REGIME_0_MN_DAY1_STATIC_SP7_NO_PRIORITY_META",
+          "pair_status": "COMPLETE",
+          "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+          "winning_tails_count": 26,
+          "provider_drift_within_pair": true,
+          "branches": {
+            "P_FINAL_GOC": {
+              "status": "OK",
+              "provider": "PrimeIntellect",
+              "returned_model_id": "openai/gpt-oss-120b",
+              "finish_reason": "stop",
+              "reasoning_tokens": 4236,
+              "completion_tokens": 4444,
+              "cost_usd_incl_fee": 0.00171983,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "70",
+              "secondary": "89",
+              "nums": [
+                "70",
+                "89"
+              ],
+              "k": 2,
+              "bt_hit": 0,
+              "st_ge1_hit": 1,
+              "secondary_hit": 1,
+              "secondary_rescue": 1,
+              "p_exp_k1_hg": 0.26,
+              "p_exp_actual_k_hg": 0.454343,
+              "p_exp_actual_k_binom": 0.4524
+            },
+            "P_C1_2SO_CO_DIEU_KIEN": {
+              "status": "OK",
+              "provider": "Crusoe",
+              "returned_model_id": "openai/gpt-oss-120b",
+              "finish_reason": "stop",
+              "reasoning_tokens": 5085,
+              "completion_tokens": 5289,
+              "cost_usd_incl_fee": 0.00170768,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "70",
+              "secondary": "97",
+              "nums": [
+                "70",
+                "97"
+              ],
+              "k": 2,
+              "bt_hit": 0,
+              "st_ge1_hit": 1,
+              "secondary_hit": 1,
+              "secondary_rescue": 1,
+              "p_exp_k1_hg": 0.26,
+              "p_exp_actual_k_hg": 0.454343,
+              "p_exp_actual_k_binom": 0.4524
+            }
+          }
+        },
+        {
+          "receipt_file": "v21b__2026-12-29__MT__claude-opus-4-6__receipt.json",
+          "pair_id": "v21b:2026-12-29:MT:claude-opus-4-6",
+          "date": "2026-12-29",
+          "region": "MT",
+          "model": "claude-opus-4-6",
+          "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+          "pair_status": "COMPLETE",
+          "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+          "winning_tails_count": 28,
+          "provider_drift_within_pair": false,
+          "branches": {
+            "P_FINAL_GOC": {
+              "status": "OK",
+              "provider": "Claude Platform on AWS",
+              "returned_model_id": "anthropic/claude-opus-4.6",
+              "finish_reason": "stop",
+              "reasoning_tokens": 0,
+              "completion_tokens": 1693,
+              "cost_usd_incl_fee": 0.09216227,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "18",
+              "secondary": null,
+              "nums": [
+                "18"
+              ],
+              "k": 1,
+              "bt_hit": 1,
+              "st_ge1_hit": 1,
+              "secondary_hit": null,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": 0.28,
+              "p_exp_actual_k_hg": 0.28,
+              "p_exp_actual_k_binom": 0.28
+            },
+            "P_C1_2SO_CO_DIEU_KIEN": {
+              "status": "OK",
+              "provider": "Claude Platform on AWS",
+              "returned_model_id": "anthropic/claude-opus-4.6",
+              "finish_reason": "stop",
+              "reasoning_tokens": 0,
+              "completion_tokens": 2463,
+              "cost_usd_incl_fee": 0.11311393,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "58",
+              "secondary": "92",
+              "nums": [
+                "58",
+                "92"
+              ],
+              "k": 2,
+              "bt_hit": 0,
+              "st_ge1_hit": 0,
+              "secondary_hit": 0,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": 0.28,
+              "p_exp_actual_k_hg": 0.483636,
+              "p_exp_actual_k_binom": 0.4816
+            }
+          }
+        },
+        {
+          "receipt_file": "v21b__2026-12-29__MT__gpt-oss-120b__receipt.json",
+          "pair_id": "v21b:2026-12-29:MT:gpt-oss-120b",
+          "date": "2026-12-29",
+          "region": "MT",
+          "model": "gpt-oss-120b",
+          "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+          "pair_status": "INCOMPLETE_PAIR_LATE_OR_ERROR",
+          "pair_reason": "ERROR/OK",
+          "winning_tails_count": 28,
+          "provider_drift_within_pair": true,
+          "branches": {
+            "P_FINAL_GOC": {
+              "status": "ERROR",
+              "provider": "Crusoe",
+              "returned_model_id": "openai/gpt-oss-120b",
+              "finish_reason": "length",
+              "reasoning_tokens": 8189,
+              "completion_tokens": 8192,
+              "cost_usd_incl_fee": 0.0024801,
+              "parse_ok": false,
+              "parse_reason": "INVALID_JSON",
+              "main": null,
+              "secondary": null,
+              "nums": [],
+              "k": 0,
+              "bt_hit": null,
+              "st_ge1_hit": null,
+              "secondary_hit": null,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": null,
+              "p_exp_actual_k_hg": null,
+              "p_exp_actual_k_binom": null
+            },
+            "P_C1_2SO_CO_DIEU_KIEN": {
+              "status": "OK",
+              "provider": "Google",
+              "returned_model_id": "openai/gpt-oss-120b",
+              "finish_reason": "stop",
+              "reasoning_tokens": 2950,
+              "completion_tokens": 3635,
+              "cost_usd_incl_fee": 0.00198764,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "18",
+              "secondary": null,
+              "nums": [
+                "18"
+              ],
+              "k": 1,
+              "bt_hit": 1,
+              "st_ge1_hit": 1,
+              "secondary_hit": null,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": 0.28,
+              "p_exp_actual_k_hg": 0.28,
+              "p_exp_actual_k_binom": 0.28
+            }
+          }
+        },
+        {
+          "receipt_file": "v21b__2026-12-30__MB__claude-opus-4-6__receipt.json",
+          "pair_id": "v21b:2026-12-30:MB:claude-opus-4-6",
+          "date": "2026-12-30",
+          "region": "MB",
+          "model": "claude-opus-4-6",
+          "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+          "pair_status": "COMPLETE",
+          "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+          "winning_tails_count": 23,
+          "provider_drift_within_pair": false,
+          "branches": {
+            "P_FINAL_GOC": {
+              "status": "OK",
+              "provider": "Claude Platform on AWS",
+              "returned_model_id": "anthropic/claude-opus-4.6",
+              "finish_reason": "stop",
+              "reasoning_tokens": 0,
+              "completion_tokens": 2192,
+              "cost_usd_incl_fee": 0.10604823,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "57",
+              "secondary": null,
+              "nums": [
+                "57"
+              ],
+              "k": 1,
+              "bt_hit": 0,
+              "st_ge1_hit": 0,
+              "secondary_hit": null,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": 0.23,
+              "p_exp_actual_k_hg": 0.23,
+              "p_exp_actual_k_binom": 0.23
+            },
+            "P_C1_2SO_CO_DIEU_KIEN": {
+              "status": "OK",
+              "provider": "Claude Platform on AWS",
+              "returned_model_id": "anthropic/claude-opus-4.6",
+              "finish_reason": "stop",
+              "reasoning_tokens": 0,
+              "completion_tokens": 2401,
+              "cost_usd_incl_fee": 0.11235149,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "57",
+              "secondary": "31",
+              "nums": [
+                "57",
+                "31"
+              ],
+              "k": 2,
+              "bt_hit": 0,
+              "st_ge1_hit": 0,
+              "secondary_hit": 0,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": 0.23,
+              "p_exp_actual_k_hg": 0.408889,
+              "p_exp_actual_k_binom": 0.4071
+            }
+          }
+        },
+        {
+          "receipt_file": "v21b__2026-12-30__MN__claude-opus-4-6__receipt.json",
+          "pair_id": "v21b:2026-12-30:MN:claude-opus-4-6",
+          "date": "2026-12-30",
+          "region": "MN",
+          "model": "claude-opus-4-6",
+          "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+          "pair_status": "COMPLETE",
+          "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+          "winning_tails_count": 43,
+          "provider_drift_within_pair": false,
+          "branches": {
+            "P_FINAL_GOC": {
+              "status": "OK",
+              "provider": "Claude Platform on AWS",
+              "returned_model_id": "anthropic/claude-opus-4.6",
+              "finish_reason": "stop",
+              "reasoning_tokens": 0,
+              "completion_tokens": 1948,
+              "cost_usd_incl_fee": 0.0978023,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "76",
+              "secondary": null,
+              "nums": [
+                "76"
+              ],
+              "k": 1,
+              "bt_hit": 0,
+              "st_ge1_hit": 0,
+              "secondary_hit": null,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": 0.43,
+              "p_exp_actual_k_hg": 0.43,
+              "p_exp_actual_k_binom": 0.43
+            },
+            "P_C1_2SO_CO_DIEU_KIEN": {
+              "status": "OK",
+              "provider": "Claude Platform on AWS",
+              "returned_model_id": "anthropic/claude-opus-4.6",
+              "finish_reason": "stop",
+              "reasoning_tokens": 0,
+              "completion_tokens": 2662,
+              "cost_usd_incl_fee": 0.11729173,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "76",
+              "secondary": "54",
+              "nums": [
+                "76",
+                "54"
+              ],
+              "k": 2,
+              "bt_hit": 0,
+              "st_ge1_hit": 1,
+              "secondary_hit": 1,
+              "secondary_rescue": 1,
+              "p_exp_k1_hg": 0.43,
+              "p_exp_actual_k_hg": 0.677576,
+              "p_exp_actual_k_binom": 0.6751
+            }
+          }
+        },
+        {
+          "receipt_file": "v21b__2026-12-30__MT__claude-opus-4-6__receipt.json",
+          "pair_id": "v21b:2026-12-30:MT:claude-opus-4-6",
+          "date": "2026-12-30",
+          "region": "MT",
+          "model": "claude-opus-4-6",
+          "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+          "pair_status": "COMPLETE",
+          "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+          "winning_tails_count": 31,
+          "provider_drift_within_pair": false,
+          "branches": {
+            "P_FINAL_GOC": {
+              "status": "OK",
+              "provider": "Claude Platform on AWS",
+              "returned_model_id": "anthropic/claude-opus-4.6",
+              "finish_reason": "stop",
+              "reasoning_tokens": 0,
+              "completion_tokens": 1956,
+              "cost_usd_incl_fee": 0.09915486,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "76",
+              "secondary": null,
+              "nums": [
+                "76"
+              ],
+              "k": 1,
+              "bt_hit": 1,
+              "st_ge1_hit": 1,
+              "secondary_hit": null,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": 0.31,
+              "p_exp_actual_k_hg": 0.31,
+              "p_exp_actual_k_binom": 0.31
+            },
+            "P_C1_2SO_CO_DIEU_KIEN": {
+              "status": "OK",
+              "provider": "Claude Platform on AWS",
+              "returned_model_id": "anthropic/claude-opus-4.6",
+              "finish_reason": "stop",
+              "reasoning_tokens": 0,
+              "completion_tokens": 2648,
+              "cost_usd_incl_fee": 0.11806985,
+              "parse_ok": true,
+              "parse_reason": null,
+              "main": "57",
+              "secondary": "82",
+              "nums": [
+                "57",
+                "82"
+              ],
+              "k": 2,
+              "bt_hit": 1,
+              "st_ge1_hit": 1,
+              "secondary_hit": 0,
+              "secondary_rescue": 0,
+              "p_exp_k1_hg": 0.31,
+              "p_exp_actual_k_hg": 0.526061,
+              "p_exp_actual_k_binom": 0.5239
+            }
+          }
+        }
+      ]
+    },
+    "DIEM_TOTAL_REPLAY_THAY_1_VE_AI": {
+      "important_label": "KET QUA THAY 1 VE AI (OPUS) VAO TOTAL REPLAY FINAL A (top2w=0.75, n=5 o REGIME_1) — KHONG PHAI diem tu du doan cua AI!",
+      "method_label": "replay_1_factor_swap_on_frozen_weights",
+      "n_regime1_pairs": 5,
+      "FINAL_A_frozen_live": {
+        "bt_k1": {
+          "n": 5,
+          "hits": 3,
+          "expected_hits": 1.49,
+          "obs_rate_pct": 60.0,
+          "exp_rate_pct": 29.8,
+          "lift_pp": 30.2,
+          "z_vs_random": 1.495,
+          "z_cluster_by_day": 0.5095,
+          "vif_measured_this_metric": 8.6095,
+          "n_days": 2,
+          "mean_k": 1.0,
+          "k_dist": {
+            "1": 5
+          }
+        },
+        "st_ge1_k2": {
+          "n": 5,
+          "hits": 4,
+          "expected_hits": 2.5204,
+          "obs_rate_pct": 80.0,
+          "exp_rate_pct": 50.41,
+          "lift_pp": 29.59,
+          "z_vs_random": 1.3487,
+          "z_cluster_by_day": 0.7524,
+          "vif_measured_this_metric": 3.2133,
+          "n_days": 2,
+          "mean_k": 2.0,
+          "k_dist": {
+            "2": 5
+          }
+        }
+      },
+      "FINAL_A_with_Opus_P_FINAL_GOC": {
+        "bt_k1": {
+          "n": 5,
+          "hits": 3,
+          "expected_hits": 1.49,
+          "obs_rate_pct": 60.0,
+          "exp_rate_pct": 29.8,
+          "lift_pp": 30.2,
+          "z_vs_random": 1.495,
+          "z_cluster_by_day": 0.5095,
+          "vif_measured_this_metric": 8.6095,
+          "n_days": 2,
+          "mean_k": 1.0,
+          "k_dist": {
+            "1": 5
+          }
+        },
+        "st_ge1_k2": {
+          "n": 5,
+          "hits": 4,
+          "expected_hits": 2.5204,
+          "obs_rate_pct": 80.0,
+          "exp_rate_pct": 50.41,
+          "lift_pp": 29.59,
+          "z_vs_random": 1.3487,
+          "z_cluster_by_day": 0.7524,
+          "vif_measured_this_metric": 3.2133,
+          "n_days": 2,
+          "mean_k": 2.0,
+          "k_dist": {
+            "2": 5
+          }
+        }
+      },
+      "FINAL_A_with_Opus_P_C1": {
+        "bt_k1": {
+          "n": 5,
+          "hits": 3,
+          "expected_hits": 1.49,
+          "obs_rate_pct": 60.0,
+          "exp_rate_pct": 29.8,
+          "lift_pp": 30.2,
+          "z_vs_random": 1.495,
+          "z_cluster_by_day": 0.5095,
+          "vif_measured_this_metric": 8.6095,
+          "n_days": 2,
+          "mean_k": 1.0,
+          "k_dist": {
+            "1": 5
+          }
+        },
+        "st_ge1_k2": {
+          "n": 5,
+          "hits": 4,
+          "expected_hits": 2.5204,
+          "obs_rate_pct": 80.0,
+          "exp_rate_pct": 50.41,
+          "lift_pp": 29.59,
+          "z_vs_random": 1.3487,
+          "z_cluster_by_day": 0.7524,
+          "vif_measured_this_metric": 3.2133,
+          "n_days": 2,
+          "mean_k": 2.0,
+          "k_dist": {
+            "2": 5
+          }
+        }
+      },
+      "cells_where_lo2_changed_c1_vs_goc": 0,
+      "cells_where_bt_changed_c1_vs_goc": 0,
+      "cells_where_st_ge1_changed_c1_vs_goc": 0,
+      "any_sensitivity_diff_087_vs_075": true,
+      "per_cell_replay_and_087_sensitivity": [
+        {
+          "cell": "2026-12-29_MB",
+          "lo2_075_goc": [
+            "83",
+            "10"
+          ],
+          "lo2_075_c1": [
+            "83",
+            "10"
+          ],
+          "lo2_087_goc": [
+            "83",
+            "10"
+          ],
+          "lo2_087_c1": [
+            "83",
+            "10"
+          ],
+          "diff_vs_075": false
+        },
+        {
+          "cell": "2026-12-29_MT",
+          "lo2_075_goc": [
+            "24",
+            "18"
+          ],
+          "lo2_075_c1": [
+            "24",
+            "18"
+          ],
+          "lo2_087_goc": [
+            "24",
+            "18"
+          ],
+          "lo2_087_c1": [
+            "24",
+            "18"
+          ],
+          "diff_vs_075": false
+        },
+        {
+          "cell": "2026-12-30_MB",
+          "lo2_075_goc": [
+            "44",
+            "91"
+          ],
+          "lo2_075_c1": [
+            "44",
+            "91"
+          ],
+          "lo2_087_goc": [
+            "44",
+            "91"
+          ],
+          "lo2_087_c1": [
+            "44",
+            "91"
+          ],
+          "diff_vs_075": false
+        },
+        {
+          "cell": "2026-12-30_MN",
+          "lo2_075_goc": [
+            "75",
+            "45"
+          ],
+          "lo2_075_c1": [
+            "75",
+            "45"
+          ],
+          "lo2_087_goc": [
+            "75",
+            "45"
+          ],
+          "lo2_087_c1": [
+            "75",
+            "45"
+          ],
+          "diff_vs_075": false
+        },
+        {
+          "cell": "2026-12-30_MT",
+          "lo2_075_goc": [
+            "76",
+            "38"
+          ],
+          "lo2_075_c1": [
+            "76",
+            "38"
+          ],
+          "lo2_087_goc": [
+            "76",
+            "38"
+          ],
+          "lo2_087_c1": [
+            "76",
+            "82"
+          ],
+          "diff_vs_075": true
+        }
+      ]
+    }
+  },
+  "task3_rm15_sidecar_copy_tests": {
+    "sidecar_path": "docs/phien_20261223/ban_va_final_san_sang/provenance_sidecar_ung_vien.py",
+    "sidecar_lf_sha256": "9961a2b99b56507bbdb96df35a0a83d24dc8987ce2dfcaaa027a6617f7f706ba",
+    "sidecar_raw_sha256": "9961a2b99b56507bbdb96df35a0a83d24dc8987ce2dfcaaa027a6617f7f706ba",
+    "platform": "nt",
+    "hash_policy_documented": "original_for_rm14_parity_and_redacted_for_disk_blob_integrity",
+    "temp_dir_cleaned_after_test": true,
+    "negative_1_redaction": {
+      "pass": true,
+      "ok": true,
+      "redacted": true,
+      "redaction_counts": {
+        "api_key_sk": 1,
+        "api_key_aiza": 1,
+        "github_pat": 1,
+        "bearer_token": 1,
+        "ipv4": 1,
+        "sys_root_path": 1,
+        "email": 1,
+        "sensitive_dict_key": 2
+      },
+      "raw_literal_leaks_on_disk": 0,
+      "regex_pattern_hits_on_disk": {},
+      "redacted_blob_sha256_verified": true,
+      "benign_numeric_token_fields_preserved": true,
+      "original_sha_differs_from_redacted_sha": true
+    },
+    "negative_2_fail_open_permission_and_oserror": {
+      "pass": true,
+      "subtest_os_open_permission_error": {
+        "ok": false,
+        "fail_open": true,
+        "error_type": "PermissionError",
+        "error_message_redacted": true
+      },
+      "subtest_os_chmod_permission_error": {
+        "ok": false,
+        "fail_open": true,
+        "error_type": "PermissionError"
+      },
+      "subtest_file_as_base_dir_oserror": {
+        "ok": false,
+        "fail_open": true,
+        "error_type": "FileExistsError"
+      }
+    },
+    "negative_3_retention_cap_and_disk_guard": {
+      "pass": true,
+      "retention_90d_365d_ok": true,
+      "retention_deleted_raw": [
+        "provenance_prompts/2026-09/1111111111111111111111111111111111111111111111111111111111111111.json.gz"
+      ],
+      "retention_deleted_meta": [
+        "provenance_calls_2025-11.jsonl"
+      ],
+      "cap_prune_ok": true,
+      "cap_limit_bytes": 1020,
+      "cap_deleted_oldest_first": [
+        "provenance_prompts/2026-12/1111111111111111111111111111111111111111111111111111111111111111.json.gz",
+        "provenance_prompts/2026-12/2222222222222222222222222222222222222222222222222222222222222222.json.gz"
+      ],
+      "cap_bytes_remaining": 1020,
+      "disk_guard_skip_blob_keep_meta_ok": true,
+      "disk_guard_reason": "disk_guard_total_cap"
+    },
+    "positive_clean_roundtrip_and_dedup": {
+      "pass": true,
+      "default_off_skipped_ok": true,
+      "redacted_flag_clean": false,
+      "original_sha_equals_redacted_sha_when_clean": true,
+      "first_call_blob_written": true,
+      "second_call_blob_deduplicated": true,
+      "unique_gz_blobs_on_disk": 1,
+      "call_jsonl_rows": 2,
+      "retrain_jsonl_rows": 1,
+      "roundtrip_payload_exact_match": true,
+      "access_control_check": {
+        "dir_perm": {
+          "target_mode": "0o700",
+          "observed_mode": "0o777",
+          "exact_posix_match": false,
+          "platform": "Windows",
+          "windows_posix_note": "Tren Windows, os.chmod chi dieu chinh thuoc tinh read-only; quyen truy cap 0700/0600 thuc su duoc thi hanh tren POSIX/Linux."
+        },
+        "jsonl_perm": {
+          "target_mode": "0o600",
+          "observed_mode": "0o666",
+          "exact_posix_match": false,
+          "platform": "Windows",
+          "windows_posix_note": "Tren Windows, os.chmod chi dieu chinh thuoc tinh read-only; quyen truy cap 0700/0600 thuc su duoc thi hanh tren POSIX/Linux."
+        },
+        "blob_perm": {
+          "target_mode": "0o600",
+          "observed_mode": "0o666",
+          "exact_posix_match": false,
+          "platform": "Windows",
+          "windows_posix_note": "Tren Windows, os.chmod chi dieu chinh thuoc tinh read-only; quyen truy cap 0700/0600 thuc su duoc thi hanh tren POSIX/Linux."
+        }
+      }
+    },
+    "all_rm15_tests_pass": true
+  },
+  "security_scan": {
+    "ipv4": 0,
+    "sys_root": 0,
+    "email": 0,
+    "api_sk": 0,
+    "bearer": 0,
+    "aiza": 0,
+    "ghp": 0,
+    "forbidden_phrase_vn": 0,
+    "sec_clean": true
+  }
+}
