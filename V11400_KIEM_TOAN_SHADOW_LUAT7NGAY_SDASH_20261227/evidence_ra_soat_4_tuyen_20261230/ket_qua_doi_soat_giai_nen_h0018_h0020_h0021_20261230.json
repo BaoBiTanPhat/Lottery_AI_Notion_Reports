@@ -1,0 +1,296 @@
+{
+  "schema": "doi_soat_giai_nen_h0018_h0020_h0021/1.0",
+  "generated_at_vn": "2026-12-30T13:46:06+07:00",
+  "mode": "LOCAL_OFF_VPS_EXTRACT_AND_FULL_TEXT_RECONCILE",
+  "ssh_calls_made": 0,
+  "remote_writes": 0,
+  "archive": {
+    "path_local": "E:\\Lottery_AI_Test_Backups\\hermes_vps_backup_20261225\\hermes_docs_archive_20261230.tar.gz",
+    "bytes": 15163122,
+    "sha256": "edc3f95ba953d252d754e8c441e4205e0eaf963a90636ac9c41bb8b85827897a",
+    "matches_track4_recorded": true
+  },
+  "extraction_drill": {
+    "total_members": 2511,
+    "regular_files_extracted": 2396,
+    "readable_files_verified": 2396,
+    "total_bytes_read_back": 63205186,
+    "dirs_count": 115,
+    "symlinks_skipped": 0,
+    "traversal_blocked": 0,
+    "extract_errors": [],
+    "read_check_errors": [],
+    "ok": true,
+    "temp_dir_cleaned_up": true
+  },
+  "six_source_files_sha_verification": {
+    "all_6_match_vps_recorded": true,
+    "files": {
+      "H0020": {
+        "rel_path": "hermes/H0020_XU_LY_PHAN_TICH_SKIP_MB_20261216.md",
+        "exists": true,
+        "bytes_actual": 2968,
+        "bytes_expected_vps": 2968,
+        "bytes_match": true,
+        "sha256_actual": "7c1a373a21ac464942378ed596d0b9b5ecd885832aeda75d5df3819cc0665e33",
+        "sha256_expected_vps": "7c1a373a21ac464942378ed596d0b9b5ecd885832aeda75d5df3819cc0665e33",
+        "sha_match": true
+      },
+      "H0018_kiem_chung_ml": {
+        "rel_path": "hermes/DU_DOAN_HERMES/bao_cao/kiem_chung_ml_20261216.md",
+        "exists": true,
+        "bytes_actual": 7573,
+        "bytes_expected_vps": 7573,
+        "bytes_match": true,
+        "sha256_actual": "a6aa9b1f8823aa5d035153593a3d6c30d248b9ebaa652176fed9f46a8eef8d97",
+        "sha256_expected_vps": "a6aa9b1f8823aa5d035153593a3d6c30d248b9ebaa652176fed9f46a8eef8d97",
+        "sha_match": true
+      },
+      "H0021_skip_impact": {
+        "rel_path": "hermes/DU_DOAN_HERMES/bao_cao/skip_impact_20261216.md",
+        "exists": true,
+        "bytes_actual": 5227,
+        "bytes_expected_vps": 5227,
+        "bytes_match": true,
+        "sha256_actual": "9b2d49d9458ae32b6ac1268900a4e4dc71f3a15b7c1fbd9f4cafa68a1391d2b3",
+        "sha256_expected_vps": "9b2d49d9458ae32b6ac1268900a4e4dc71f3a15b7c1fbd9f4cafa68a1391d2b3",
+        "sha_match": true
+      },
+      "H0021_pit_mb": {
+        "rel_path": "hermes/DU_DOAN_HERMES/bao_cao/pit_mb_20261216.md",
+        "exists": true,
+        "bytes_actual": 6850,
+        "bytes_expected_vps": 6850,
+        "bytes_match": true,
+        "sha256_actual": "8bef97ea6dd8f168f55e5c4334241226e1cf3edb9210ecab64168784447f93c7",
+        "sha256_expected_vps": "8bef97ea6dd8f168f55e5c4334241226e1cf3edb9210ecab64168784447f93c7",
+        "sha_match": true
+      },
+      "NHAT_KY_HERMES": {
+        "rel_path": "hermes/NHAT_KY_HERMES.md",
+        "exists": true,
+        "bytes_actual": 298262,
+        "bytes_expected_vps": 298262,
+        "bytes_match": true,
+        "sha256_actual": "c4a86a3169026f5eba78f6d67bc35b0ab541debd0cf3b535b448e7feae4931bd",
+        "sha256_expected_vps": "c4a86a3169026f5eba78f6d67bc35b0ab541debd0cf3b535b448e7feae4931bd",
+        "sha_match": true
+      },
+      "CHANGELOG_HERMES": {
+        "rel_path": "hermes/CHANGELOG_HERMES.md",
+        "exists": true,
+        "bytes_actual": 74983,
+        "bytes_expected_vps": 74983,
+        "bytes_match": true,
+        "sha256_actual": "ba860dc368ba83f37cf8fd422e78a9b30799278304f99266455ed98a3bdf7d2a",
+        "sha256_expected_vps": "ba860dc368ba83f37cf8fd422e78a9b30799278304f99266455ed98a3bdf7d2a",
+        "sha_match": true
+      }
+    }
+  },
+  "claim_reconciliation_vs_7a": {
+    "H0018": {
+      "source_file": "hermes/DU_DOAN_HERMES/bao_cao/kiem_chung_ml_20261216.md",
+      "log_refs": [
+        "NHAT_KY_HERMES.md:1482",
+        "CHANGELOG_HERMES.md:440"
+      ],
+      "raw_markers_verified": {
+        "found_count": 7,
+        "expected_count": 7,
+        "all_found": true,
+        "missing": []
+      },
+      "log_markers_verified": {
+        "nhat_ky": {
+          "found_count": 2,
+          "expected_count": 2,
+          "all_found": true,
+          "missing": []
+        },
+        "changelog": {
+          "found_count": 2,
+          "expected_count": 2,
+          "all_found": true,
+          "missing": []
+        }
+      },
+      "points_mapped_to_7a": [
+        {
+          "point": "Chia 80/20 theo dòng; LSTM dùng tập test làm val_loss + chuẩn hóa meta toàn bộ 500 ngày trước chia (AUC ~0,47–0,51)",
+          "mapped_7a": "F-ML (ML-T1 & ML-T4, diff bản sao, chưa cài live)",
+          "in_7a": true
+        },
+        {
+          "point": "0/720 dòng ML tạo sau cutoff (60 ngày); MB 236/240 rerun_post_mt",
+          "mapped_7a": "F-ML (ML-T2 đồng nhất học/chạy MB sáng vs sau MT)",
+          "in_7a": true
+        },
+        {
+          "point": "Hiệu chuẩn 60 ngày (MN 41,7% / MT 36,2% / MB 21,2%, strength phẳng)",
+          "mapped_7a": "F-TOTAL / F-ML (kiểm soát tỷ trọng cụm ML 47,8–68,3%)",
+          "in_7a": true
+        },
+        {
+          "point": "Tái lập yếu (thiếu seed LGBM/LSTM/numpy/mixup/random.sample; checkpoint 28 tệp chưa kèm CSV/NPZ)",
+          "mapped_7a": "F-ML & F-493 (cổng A2/B task-4825, FU-493-CORE)",
+          "in_7a": true
+        },
+        {
+          "point": "Lookahead get_model_win_rates/bt_rates dùng vn_now() thiếu date_str",
+          "mapped_7a": "F-ML (ML-T3 as_of_date + lọc shadow_auto_eval)",
+          "in_7a": true
+        }
+      ],
+      "unmapped_findings": 0
+    },
+    "H0020": {
+      "source_file": "hermes/H0020_XU_LY_PHAN_TICH_SKIP_MB_20261216.md",
+      "log_refs": [
+        "NHAT_KY_HERMES.md:1466",
+        "CHANGELOG_HERMES.md:431"
+      ],
+      "raw_markers_verified": {
+        "found_count": 8,
+        "expected_count": 8,
+        "all_found": true,
+        "missing": []
+      },
+      "log_markers_verified": {
+        "nhat_ky": {
+          "found_count": 2,
+          "expected_count": 2,
+          "all_found": true,
+          "missing": []
+        },
+        "changelog": {
+          "found_count": 2,
+          "expected_count": 2,
+          "all_found": true,
+          "missing": []
+        }
+      },
+      "points_mapped_to_7a": [
+        {
+          "point": "SKIP-có-số 283/293 (96,6%) 30d & 615/2.056 (29,9%) 60d đã phổ biến trước PB-22.1, vào bầu weight 0,4–0,7",
+          "mapped_7a": "Nối sang mô phỏng H0021; giữ nguyên hành vi SKIP ở FINAL A / B-WAVE1",
+          "in_7a": true
+        },
+        {
+          "point": "Rút lại phát biểu «MB 17:30 đổi 80,1% so 05:00»",
+          "mapped_7a": "Nối sang xác minh trực tiếp 35/35 log ở H0021",
+          "in_7a": true
+        },
+        {
+          "point": "Đánh giá 4 model thử nghiệm Hermes (Gemini/Kimi/GPT-5-mini, DeepSeek 10/16)",
+          "mapped_7a": "Pha legacy Hermes (S-PROMPT/S-LIVE đã lưu trữ; WebApp không thêm model nâng hit theo QD-084/QD-085 G1)",
+          "in_7a": true
+        }
+      ],
+      "unmapped_findings": 0
+    },
+    "H0021": {
+      "source_files": [
+        "hermes/DU_DOAN_HERMES/bao_cao/skip_impact_20261216.md",
+        "hermes/DU_DOAN_HERMES/bao_cao/pit_mb_20261216.md"
+      ],
+      "log_refs": [
+        "NHAT_KY_HERMES.md:1459",
+        "CHANGELOG_HERMES.md:425"
+      ],
+      "raw_markers_verified": {
+        "skip_impact": {
+          "found_count": 8,
+          "expected_count": 8,
+          "all_found": true,
+          "missing": []
+        },
+        "pit_mb": {
+          "found_count": 7,
+          "expected_count": 7,
+          "all_found": true,
+          "missing": []
+        }
+      },
+      "log_markers_verified": {
+        "nhat_ky": {
+          "found_count": 3,
+          "expected_count": 3,
+          "all_found": true,
+          "missing": []
+        },
+        "changelog": {
+          "found_count": 3,
+          "expected_count": 3,
+          "all_found": true,
+          "missing": []
+        }
+      },
+      "points_mapped_to_7a": [
+        {
+          "point": "Mô phỏng 60d (178 bundle): bỏ SKIP đổi 24/178 BT, 56/178 lo2, làm BT giảm 64→60 (-4 hit, p≈0,45, lo2 WIN 22→18)",
+          "mapped_7a": "Củng cố giữ nguyên hành vi SKIP hiện tại trên FINAL A / B-WAVE1",
+          "in_7a": true
+        },
+        {
+          "point": "35/35 dòng log 10–14/12 chứng minh pre_result_numbers MB là số sau MN (~16:41), do UNIQUE + INSERT OR REPLACE ghi đè",
+          "mapped_7a": "Khóa bất biến trước cutoff ở Shadow (PROP-HERMES-AUDIT-LOCK L6) & tồn đọng audit L6 trên FINAL sau 04/01/2027 (7.A mục C.2)",
+          "in_7a": true
+        },
+        {
+          "point": "Đo vn_now() vs as-of (25d×3m): lệch rate 100% ngày (top-2 ML đổi 56/68/84% ở 30d); bundle lịch sử có snapshot model_wr/bt",
+          "mapped_7a": "Khớp việc B-WAVE1/2×2 dùng snapshot đã đóng băng & ML-T3 thêm as_of_date",
+          "in_7a": true
+        }
+      ],
+      "unmapped_findings": 0
+    }
+  },
+  "closure_status": "CHƯA_ĐÓNG_CHỜ_OWNER_NGHIỆM_THU (giữ hạn gốc 2026-12-29)",
+  "f493_linux_lab_options": {
+    "code": "F-493",
+    "original_due": "2026-12-19",
+    "status": "QUÁ_HẠN_CHƯA_CÓ_BIÊN_NHẬN_CHẠY_LINUX",
+    "note": "SHA khớp chỉ chứng minh tệp chưa đổi, KHÔNG thay thế biên nhận chạy thật trong Linux cách ly. Cấm thử trên VPS live.",
+    "local_probes": {
+      "where_wsl": {
+        "rc": 0,
+        "out": "C:\\Windows\\System32\\wsl.exe"
+      },
+      "wsl_list_verbose": {
+        "rc": 1,
+        "out": "Copyright (c) Microsoft Corporation. All rights reserved.\n\n\n\n\n\nUsage: wsl.exe [Argument]\n\n\n\n\n\nArguments:\n\n\n\n\n\n    --install <Options>\n\n\n        Install Windows Subsystem for Linux "
+      },
+      "wsl_status": {
+        "rc": 50,
+        "out": ""
+      },
+      "where_docker": {
+        "rc": 1,
+        "out": "INFO: Could not find files for the given pattern(s)."
+      },
+      "where_vboxmanage": {
+        "rc": 1,
+        "out": "INFO: Could not find files for the given pattern(s)."
+      },
+      "where_multipass": {
+        "rc": 1,
+        "out": "INFO: Could not find files for the given pattern(s)."
+      }
+    },
+    "isolated_linux_options": [
+      {
+        "option": "L1",
+        "name": "Cài WSL2 Ubuntu trên máy dev Windows",
+        "detail": "wsl.exe đã có sẵn tại C:\\Windows\\System32\\wsl.exe nhưng chưa có distro/kernel (wsl -l -v rc=1, wsl --status rc=50). Cần Owner cho phép cài WSL2 + Ubuntu rồi chạy bộ kiểm FU-493-CORE cách ly.",
+        "touches_live_vps": false
+      },
+      {
+        "option": "L2",
+        "name": "VM hoặc container Linux rời ngoài vietnix live",
+        "detail": "Dựng máy ảo/container Ubuntu riêng (Python + PyTorch thật), chép ứng viên FU-493-CORE + dữ liệu thử cách ly, xuất biên nhận chạy thật rồi hủy.",
+        "touches_live_vps": false
+      }
+    ]
+  }
+}
