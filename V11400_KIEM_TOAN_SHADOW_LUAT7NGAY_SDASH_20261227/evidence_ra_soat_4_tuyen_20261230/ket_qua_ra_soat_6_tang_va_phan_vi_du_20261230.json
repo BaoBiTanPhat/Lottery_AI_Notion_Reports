@@ -1,0 +1,2080 @@
+{
+  "schema": "ra_soat_6_tang_va_phan_vi_du/1.0",
+  "generated_at_vn": "2026-12-30T13:23:30+07:00",
+  "baseline": "FINAL A (68f0ea6 + FU-545 + F-539a + F-BT)",
+  "layers_l1_to_l6_audit": [
+    {
+      "layer_id": "L1_DATA_AND_DRAW_RULES",
+      "name": "Dữ liệu xổ số gốc, danh tính đài & quy tắc chơi",
+      "enabled_live": true,
+      "classification": "SUA_TINH_DUNG",
+      "status_3012": "DA_TRIEN_KHAI_DANG_THEO_DOI_7_NGAY (F-539a D0=28/12, F-BT D0=29/12)",
+      "audit_note_3012": "F-BT D0=29/12 (2/2 nửa đạt) + D+1 sáng 30/12 giữ đủ 3 đài Thứ Tư (Cần Thơ, Sóc Trăng, Đồng Nai). F-539a D0=28/12, quarantine=0. Đều là SUA_TINH_DUNG, KHÔNG tính nâng năng lực dự đoán."
+    },
+    {
+      "layer_id": "L2_BASE_MODELS_AND_PROMPT",
+      "name": "4 model ML nền + 3 model AI đang gọi + derived (smart-ml, smart-ensemble, combo-no-token, combo-super)",
+      "enabled_live": true,
+      "classification": "NEN_DUNG_CO_SO",
+      "status_3012": "DANG_CHAY_LIVE (Retrain kế tiếp 03/01/2027 đang giữ cổng A2/B mốc 31/12 19:20 VN)",
+      "audit_note_3012": ""
+    },
+    {
+      "layer_id": "L3_PRE_TOTAL_GATE_AND_SANITIZATION",
+      "name": "Lọc đủ điều kiện output-eligible & chống cộng đúp cặp trùng (F-PROMPT-C)",
+      "enabled_live": false,
+      "classification": "SUA_TINH_DUNG",
+      "status_3012": "CHUA_CAI_LIVE_DANG_DO_QUA_A_FIX",
+      "audit_note_3012": "F-PROMPT-C tách riêng khỏi cap40; W2=0 kích hoạt; 788/788 sạch 0 đổi. Chưa cài live."
+    },
+    {
+      "layer_id": "L4_SCORING_AND_PP1_DAMPENER",
+      "name": "Cộng điểm có trọng số vị trí/verdict/lane + PP-1 convergence dampener (×0,85, tắt MT từ V10749)",
+      "enabled_live": true,
+      "classification": "CO_CHE_DANG_CHAY_CHINH",
+      "status_3012": "PP1_NGUNG_KICH_HOAT_TU_20260919_CHI_DOC",
+      "audit_note_3012": "A+cap40 TÁCH RIÊNG khỏi FPC. Trên lát chuẩn tiền S2_261: +2 BT (p=0,7744, MT +0, MB +0; loại 189/450 ô gồm MN 22/150=14,67%, MT 108/150=72,0%, MB 59/150=39,33%), ST chính thức 48/95 -> 49/95 => tín hiệu YẾU, đáng đo tiếp, CHƯA đáng cài."
+    },
+    {
+      "layer_id": "L5_POST_RANKING_OVERRIDES",
+      "name": "Các lớp ghi đè sau xếp hạng (V10883 connector, V10640, V10767, V10789, V10790)",
+      "enabled_live": "CHỈ V10640 MN=True; toàn bộ các lớp khác=False",
+      "classification": "LOP_GHI_DE_SAU_XEP_HANG",
+      "status_3012": "GIU_V10640_MN_THEO_QD081_6C_DEN_20270226",
+      "audit_note_3012": "V10640 MN 19 lần đổi (W1 +4, W2 -1; BT +3, STexp -1) — giữ nguyên theo QD-081 6c tới 2027-02-26 (RM-04)."
+    },
+    {
+      "layer_id": "L6_LOCK_AND_EVALUATION",
+      "name": "Khóa hàng ngày money_board_daily_lock & đối chiếu chấm sau xổ",
+      "enabled_live": true,
+      "classification": "HA_TANG_DO_LUONG_CHUNG_TU",
+      "status_3012": "DANG_CHAY_LIVE_KHO_BANG_CHUNG_CHUAN",
+      "audit_note_3012": "Chấp nhận riêng đề xuất PROP-HERMES-AUDIT-LOCK (khóa bất biến write-once, SHA-256, tách generator/scorer) — KHÔNG ghép luật chọn số Hermes."
+    }
+  ],
+  "cap40_vs_fpc_separation": {
+    "must_keep_separate": true,
+    "sensitivity_ref_file": "ket_qua_do_nhay_2x2_bo_mn_thu_bay_20261229.json",
+    "slices_summary": {
+      "FULL_450_TRUY_VET": {
+        "n": 450,
+        "interaction_cap40_x_fpc": {
+          "n": 450,
+          "fpc_triggered_cells": 3,
+          "fpc_changed_on_a_base": 1,
+          "fpc_changed_on_cap40_base": 2,
+          "delta_bt_fpc_on_a": 0,
+          "delta_bt_fpc_on_cap40": -1,
+          "delta_st_official_fpc_on_a": 0,
+          "delta_st_official_fpc_on_cap40": 0,
+          "changed_on_a_cases": [
+            {
+              "date": "2026-09-06",
+              "region": "MT",
+              "A": [
+                "39",
+                "20"
+              ],
+              "A_FPC": [
+                "39",
+                "66"
+              ],
+              "dBT": 0,
+              "dSTexp": 0
+            }
+          ],
+          "changed_on_cap40_cases": [
+            {
+              "date": "2026-09-06",
+              "region": "MT",
+              "A_CAP40": [
+                "39",
+                "20"
+              ],
+              "A_CAP40_FPC": [
+                "39",
+                "66"
+              ],
+              "dBT": 0,
+              "dSTexp": 0
+            },
+            {
+              "date": "2026-09-30",
+              "region": "MB",
+              "A_CAP40": [
+                "91",
+                "89"
+              ],
+              "A_CAP40_FPC": [
+                "89",
+                "91"
+              ],
+              "dBT": -1,
+              "dSTexp": 0
+            }
+          ]
+        }
+      },
+      "S1_BO_22_MN_T7": {
+        "n": 428,
+        "interaction_cap40_x_fpc": {
+          "n": 428,
+          "fpc_triggered_cells": 3,
+          "fpc_changed_on_a_base": 1,
+          "fpc_changed_on_cap40_base": 2,
+          "delta_bt_fpc_on_a": 0,
+          "delta_bt_fpc_on_cap40": -1,
+          "delta_st_official_fpc_on_a": 0,
+          "delta_st_official_fpc_on_cap40": 0,
+          "changed_on_a_cases": [
+            {
+              "date": "2026-09-06",
+              "region": "MT",
+              "A": [
+                "39",
+                "20"
+              ],
+              "A_FPC": [
+                "39",
+                "66"
+              ],
+              "dBT": 0,
+              "dSTexp": 0
+            }
+          ],
+          "changed_on_cap40_cases": [
+            {
+              "date": "2026-09-06",
+              "region": "MT",
+              "A_CAP40": [
+                "39",
+                "20"
+              ],
+              "A_CAP40_FPC": [
+                "39",
+                "66"
+              ],
+              "dBT": 0,
+              "dSTexp": 0
+            },
+            {
+              "date": "2026-09-30",
+              "region": "MB",
+              "A_CAP40": [
+                "91",
+                "89"
+              ],
+              "A_CAP40_FPC": [
+                "89",
+                "91"
+              ],
+              "dBT": -1,
+              "dSTexp": 0
+            }
+          ]
+        }
+      },
+      "S2_CHUAN_TIEN_CO_KHOA_HOP_LE": {
+        "n": 261,
+        "interaction_cap40_x_fpc": {
+          "n": 261,
+          "fpc_triggered_cells": 1,
+          "fpc_changed_on_a_base": 0,
+          "fpc_changed_on_cap40_base": 0,
+          "delta_bt_fpc_on_a": 0,
+          "delta_bt_fpc_on_cap40": 0,
+          "delta_st_official_fpc_on_a": 0,
+          "delta_st_official_fpc_on_cap40": 0,
+          "changed_on_a_cases": [],
+          "changed_on_cap40_cases": []
+        }
+      }
+    },
+    "s1_drop_summary": {
+      "dropped_count": 22,
+      "kept_count": 428,
+      "matches_truy_goc_json_22": true,
+      "dropped_dates": [
+        "2026-08-01",
+        "2026-08-08",
+        "2026-08-15",
+        "2026-08-22",
+        "2026-08-29",
+        "2026-09-05",
+        "2026-09-12",
+        "2026-09-19",
+        "2026-09-26",
+        "2026-10-03",
+        "2026-10-10",
+        "2026-10-17",
+        "2026-10-24",
+        "2026-10-31",
+        "2026-11-07",
+        "2026-11-14",
+        "2026-11-21",
+        "2026-11-28",
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19",
+        "2026-12-26"
+      ]
+    },
+    "s2_drop_summary": {
+      "dropped_total": 189,
+      "kept_count": 261,
+      "dropped_by_region_weekday": {
+        "MB_CN": 9,
+        "MB_T2": 8,
+        "MB_T3": 7,
+        "MB_T4": 9,
+        "MB_T5": 10,
+        "MB_T6": 8,
+        "MB_T7": 8,
+        "MN_T7": 22,
+        "MT_CN": 15,
+        "MT_T2": 16,
+        "MT_T3": 16,
+        "MT_T4": 15,
+        "MT_T5": 15,
+        "MT_T6": 15,
+        "MT_T7": 16
+      },
+      "dropped_by_reason": {
+        "LOCK_AFTER_CUTOFF": 12,
+        "LOCK_BT_MISMATCH": 141,
+        "NO_LOCK_ROW": 36
+      },
+      "dropped_non_mn_sat_count": 167,
+      "dropped_non_mn_sat_cases": [
+        {
+          "date": "2026-08-02",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-03",
+          "region": "MB",
+          "weekday": "T2",
+          "reason": "NO_LOCK_ROW"
+        },
+        {
+          "date": "2026-08-03",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-04",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "NO_LOCK_ROW"
+        },
+        {
+          "date": "2026-08-05",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-06",
+          "region": "MB",
+          "weekday": "T5",
+          "reason": "NO_LOCK_ROW"
+        },
+        {
+          "date": "2026-08-06",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-07",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-08",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "NO_LOCK_ROW"
+        },
+        {
+          "date": "2026-08-09",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "NO_LOCK_ROW"
+        },
+        {
+          "date": "2026-08-10",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "NO_LOCK_ROW"
+        },
+        {
+          "date": "2026-08-11",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "LOCK_AFTER_CUTOFF"
+        },
+        {
+          "date": "2026-08-12",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_AFTER_CUTOFF"
+        },
+        {
+          "date": "2026-08-13",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-14",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-15",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-16",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "NO_LOCK_ROW"
+        },
+        {
+          "date": "2026-08-17",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-18",
+          "region": "MB",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-18",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "NO_LOCK_ROW"
+        },
+        {
+          "date": "2026-08-19",
+          "region": "MB",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-19",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-20",
+          "region": "MB",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-20",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-21",
+          "region": "MB",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-21",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "NO_LOCK_ROW"
+        },
+        {
+          "date": "2026-08-22",
+          "region": "MB",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-22",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-23",
+          "region": "MB",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-23",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-24",
+          "region": "MB",
+          "weekday": "T2",
+          "reason": "LOCK_AFTER_CUTOFF"
+        },
+        {
+          "date": "2026-08-25",
+          "region": "MB",
+          "weekday": "T3",
+          "reason": "LOCK_AFTER_CUTOFF"
+        },
+        {
+          "date": "2026-08-25",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-26",
+          "region": "MB",
+          "weekday": "T4",
+          "reason": "LOCK_AFTER_CUTOFF"
+        },
+        {
+          "date": "2026-08-27",
+          "region": "MB",
+          "weekday": "T5",
+          "reason": "LOCK_AFTER_CUTOFF"
+        },
+        {
+          "date": "2026-08-28",
+          "region": "MB",
+          "weekday": "T6",
+          "reason": "LOCK_AFTER_CUTOFF"
+        },
+        {
+          "date": "2026-08-28",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "NO_LOCK_ROW"
+        },
+        {
+          "date": "2026-08-29",
+          "region": "MB",
+          "weekday": "T7",
+          "reason": "LOCK_AFTER_CUTOFF"
+        },
+        {
+          "date": "2026-08-29",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-30",
+          "region": "MB",
+          "weekday": "CN",
+          "reason": "LOCK_AFTER_CUTOFF"
+        },
+        {
+          "date": "2026-08-30",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-08-31",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-01",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-02",
+          "region": "MB",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-02",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-03",
+          "region": "MB",
+          "weekday": "T5",
+          "reason": "NO_LOCK_ROW"
+        },
+        {
+          "date": "2026-09-03",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-04",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-05",
+          "region": "MB",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-05",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_AFTER_CUTOFF"
+        },
+        {
+          "date": "2026-09-06",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-07",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_AFTER_CUTOFF"
+        },
+        {
+          "date": "2026-09-08",
+          "region": "MB",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-08",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "LOCK_AFTER_CUTOFF"
+        },
+        {
+          "date": "2026-09-09",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-10",
+          "region": "MB",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-10",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-11",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-12",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-14",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-15",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "NO_LOCK_ROW"
+        },
+        {
+          "date": "2026-09-16",
+          "region": "MB",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-17",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-18",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-19",
+          "region": "MB",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-19",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-20",
+          "region": "MB",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-20",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-21",
+          "region": "MB",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-21",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-22",
+          "region": "MB",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-23",
+          "region": "MB",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-23",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-24",
+          "region": "MB",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-24",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-25",
+          "region": "MB",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-25",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-26",
+          "region": "MB",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-26",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-27",
+          "region": "MB",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-28",
+          "region": "MB",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-29",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-30",
+          "region": "MB",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-09-30",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-01",
+          "region": "MB",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-02",
+          "region": "MB",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-03",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-04",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-05",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-06",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-07",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-08",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-09",
+          "region": "MB",
+          "weekday": "T6",
+          "reason": "NO_LOCK_ROW"
+        },
+        {
+          "date": "2026-10-09",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-10",
+          "region": "MB",
+          "weekday": "T7",
+          "reason": "NO_LOCK_ROW"
+        },
+        {
+          "date": "2026-10-10",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-11",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-12",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-13",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-14",
+          "region": "MB",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-14",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-15",
+          "region": "MB",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-15",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-17",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-18",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-19",
+          "region": "MB",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-19",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-20",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-21",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-22",
+          "region": "MB",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-22",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-23",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-24",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-25",
+          "region": "MB",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-25",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-26",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-27",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-28",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-29",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-30",
+          "region": "MB",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-10-30",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-01",
+          "region": "MB",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-01",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-02",
+          "region": "MB",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-02",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-03",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-04",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-05",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-06",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-07",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-08",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-09",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-11",
+          "region": "MB",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-11",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-12",
+          "region": "MB",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-12",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-13",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-14",
+          "region": "MB",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-14",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-15",
+          "region": "MB",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-16",
+          "region": "MB",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-16",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-17",
+          "region": "MB",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-17",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-18",
+          "region": "MB",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-18",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-19",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-20",
+          "region": "MB",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-20",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-21",
+          "region": "MB",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-21",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-22",
+          "region": "MB",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-22",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-23",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-24",
+          "region": "MB",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-24",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-25",
+          "region": "MT",
+          "weekday": "T4",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-26",
+          "region": "MT",
+          "weekday": "T5",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-27",
+          "region": "MB",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-27",
+          "region": "MT",
+          "weekday": "T6",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-28",
+          "region": "MT",
+          "weekday": "T7",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-29",
+          "region": "MB",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-29",
+          "region": "MT",
+          "weekday": "CN",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-30",
+          "region": "MB",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-11-30",
+          "region": "MT",
+          "weekday": "T2",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-12-01",
+          "region": "MB",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        },
+        {
+          "date": "2026-12-01",
+          "region": "MT",
+          "weekday": "T3",
+          "reason": "LOCK_BT_MISMATCH"
+        }
+      ]
+    },
+    "m2x2_ref_window": false,
+    "verdict": "TIN_HIEU_YEU_DANG_DO_TIEP_CHUA_DANG_CAI (S2_261 +2/+2, p=0,7744; loại MN 22/150=14,67%, MT 108/150=72,0%, MB 59/150=39,33%)"
+  },
+  "regression_dup_rank3_mb_20260930": {
+    "target_case": "2026-09-30 MB (#3 dup gpt-oss-120b '64')",
+    "fpc_events_count": 1,
+    "variants_lo2": {
+      "A": [
+        "91",
+        "89"
+      ],
+      "A_CAP40": [
+        "91",
+        "89"
+      ],
+      "A_FPC": [
+        "91",
+        "89"
+      ],
+      "A_CAP40_FPC": [
+        "89",
+        "91"
+      ]
+    },
+    "ml_share_no_fpc": 0.454793,
+    "ml_share_with_fpc": 0.485183,
+    "asserts_4_of_4": {
+      "A_flip_91_89_to_89_91": true,
+      "B_cap_off_no_swap": true,
+      "C_synthetic_dup3": true,
+      "D_negative_per_num_cap": true,
+      "all_4_pass": true
+    }
+  },
+  "recompute_444_parity_check": {
+    "all_exact_match": true,
+    "total_cells": 444,
+    "dev_cells": 276,
+    "ho_cells": 168,
+    "parity": {
+      "H1_MAJ_AI_OVERRIDE": {
+        "exact_match_444_json": true,
+        "dev_bt_delta": -1,
+        "dev_st_delta": 4,
+        "ho_bt_delta": -1,
+        "ho_st_delta": 0,
+        "ho_decision_ref": "GIU_HANH_VI_A_CHUA_DU_BANG_CHUNG"
+      },
+      "H2_F14_MARGIN_TIEBREAK": {
+        "exact_match_444_json": true,
+        "dev_bt_delta": 2,
+        "dev_st_delta": 0,
+        "ho_bt_delta": 0,
+        "ho_st_delta": 0,
+        "ho_decision_ref": "GIU_HANH_VI_A_CHUA_DU_BANG_CHUNG"
+      },
+      "H3_E3_BAYES60D_WEIGHT": {
+        "exact_match_444_json": true,
+        "dev_bt_delta": 5,
+        "dev_st_delta": -1,
+        "ho_bt_delta": -4,
+        "ho_st_delta": 6,
+        "ho_decision_ref": "GIU_HANH_VI_A_CHUA_DU_BANG_CHUNG"
+      },
+      "H4_RULE_H_V11387": {
+        "exact_match_444_json": true,
+        "dev_bt_delta": -6,
+        "dev_st_delta": -7,
+        "ho_bt_delta": -2,
+        "ho_st_delta": 5,
+        "ho_decision_ref": "GIU_HANH_VI_A_CHUA_DU_BANG_CHUNG"
+      },
+      "P1_P120_WEEKDAY_TOP8_BOOST": {
+        "exact_match_444_json": true,
+        "dev_bt_delta": -3,
+        "dev_st_delta": -1,
+        "ho_bt_delta": -1,
+        "ho_st_delta": 0,
+        "ho_decision_ref": "GIU_HANH_VI_A_CHUA_DU_BANG_CHUNG"
+      },
+      "P2_ANTI_REPEAT_2_LOSS": {
+        "exact_match_444_json": true,
+        "dev_bt_delta": -1,
+        "dev_st_delta": 0,
+        "ho_bt_delta": 0,
+        "ho_st_delta": 0,
+        "ho_decision_ref": "GIU_HANH_VI_A_CHUA_DU_BANG_CHUNG"
+      },
+      "P3_NO_VARIANT_PAIR_GUARD": {
+        "exact_match_444_json": true,
+        "dev_bt_delta": 0,
+        "dev_st_delta": -3,
+        "ho_bt_delta": 0,
+        "ho_st_delta": 1,
+        "ho_decision_ref": "GIU_HANH_VI_A_CHUA_DU_BANG_CHUNG"
+      },
+      "ML_RIDGE_8FEAT_ASOF": {
+        "exact_match_444_json": true,
+        "dev_bt_delta": -15,
+        "dev_st_delta": 0,
+        "ho_bt_delta": 5,
+        "ho_st_delta": 7,
+        "ho_decision_ref": "GIU_HANH_VI_A_CHUA_DU_BANG_CHUNG"
+      },
+      "D2_DROP_SMART_ENSEMBLE": {
+        "exact_match_444_json": true,
+        "dev_bt_delta": 0,
+        "dev_st_delta": 4,
+        "ho_bt_delta": -2,
+        "ho_st_delta": -4,
+        "ho_decision_ref": "LOAI_THUA_CA_BT_VA_ST_TREN_HOLDOUT"
+      }
+    },
+    "locked_params": {
+      "d6_soft_tree_cap": 0.4,
+      "h2_f14_margin": 0.01,
+      "p1_only_close": true,
+      "p1_boost": 0.15,
+      "selected_h_best": "H3_E3_BAYES60D_WEIGHT",
+      "selected_p_best": "P2_ANTI_REPEAT_2_LOSS",
+      "selected_d_best": "D6_V2_SOFT_FAM_CAP"
+    }
+  },
+  "accepted_non_selection_proposal": {
+    "proposal_id": "PROP-HERMES-AUDIT-LOCK",
+    "layer": "L6_LOCK_AND_EVALUATION",
+    "verdict": "CHAP_NHAN_DA_AP_DUNG_O_SHADOW_WRITE_ONCE",
+    "note": "Kế thừa riêng cơ chế bất biến / SHA-256 / tách quyền từ Hermes — KHÔNG liên quan luật chọn số H1..H4."
+  },
+  "rule_counterexamples_and_verdicts": {
+    "H1_MAJ_AI_OVERRIDE": {
+      "source_group": "VPS_HERMES",
+      "rule_summary": "Đa số AI >=2 ghi đè #1",
+      "total_changed_cells_444": 193,
+      "total_degraded_cells_444": 59,
+      "degraded_both_count": 1,
+      "degraded_bt_only_count": 42,
+      "degraded_st_only_count": 16,
+      "counterexamples": [
+        {
+          "date": "2026-08-07",
+          "region": "MN",
+          "window": "DEV",
+          "a_live_lo2": [
+            "13",
+            "60"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "60",
+            "93"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "13"
+          ],
+          "winning_tails_count": 43,
+          "miss_type": "BOTH_BT_AND_ST_DEGRADED",
+          "failure_mechanism": "Đồng thuận AI không đồng nghĩa độc lập; nhiều model dễ cùng sai theo mỏ neo dữ liệu."
+        },
+        {
+          "date": "2026-11-03",
+          "region": "MN",
+          "window": "UNTOUCHED_HOLDOUT",
+          "a_live_lo2": [
+            "92",
+            "94"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "95",
+            "92"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": true,
+          "winning_tails_a_and_v": [
+            "92",
+            "94"
+          ],
+          "winning_tails_count": 28,
+          "miss_type": "BT_DEGRADED",
+          "failure_mechanism": "Đồng thuận AI không đồng nghĩa độc lập; nhiều model dễ cùng sai theo mỏ neo dữ liệu."
+        },
+        {
+          "date": "2026-11-06",
+          "region": "MT",
+          "window": "UNTOUCHED_HOLDOUT",
+          "a_live_lo2": [
+            "89",
+            "19"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "53",
+            "89"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": true,
+          "winning_tails_a_and_v": [
+            "89"
+          ],
+          "winning_tails_count": 30,
+          "miss_type": "BT_DEGRADED",
+          "failure_mechanism": "Đồng thuận AI không đồng nghĩa độc lập; nhiều model dễ cùng sai theo mỏ neo dữ liệu."
+        }
+      ],
+      "counterexamples_note": "Đã trích đủ 3/59 ô phản ví dụ thật.",
+      "verdict": "KHONG_XET_GHEP"
+    },
+    "H2_F14_MARGIN_TIEBREAK": {
+      "source_group": "VPS_HERMES",
+      "rule_summary": "Phá hòa bằng tần suất F14 khi chênh #1-#2 nhỏ",
+      "total_changed_cells_444": 29,
+      "total_degraded_cells_444": 6,
+      "degraded_both_count": 0,
+      "degraded_bt_only_count": 6,
+      "degraded_st_only_count": 0,
+      "counterexamples": [
+        {
+          "date": "2026-11-30",
+          "region": "MB",
+          "window": "UNTOUCHED_HOLDOUT",
+          "a_live_lo2": [
+            "93",
+            "12"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "12",
+            "93"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": true,
+          "winning_tails_a_and_v": [
+            "93"
+          ],
+          "winning_tails_count": 26,
+          "miss_type": "BT_DEGRADED",
+          "failure_mechanism": "Tần suất 14 ngày gần nhất không có tín hiệu ngoài mẫu; đảo hạng khi biên sát."
+        },
+        {
+          "date": "2026-08-25",
+          "region": "MN",
+          "window": "DEV",
+          "a_live_lo2": [
+            "84",
+            "91"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "91",
+            "84"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": true,
+          "winning_tails_a_and_v": [
+            "84"
+          ],
+          "winning_tails_count": 29,
+          "miss_type": "BT_DEGRADED",
+          "failure_mechanism": "Tần suất 14 ngày gần nhất không có tín hiệu ngoài mẫu; đảo hạng khi biên sát."
+        },
+        {
+          "date": "2026-09-06",
+          "region": "MN",
+          "window": "DEV",
+          "a_live_lo2": [
+            "73",
+            "04"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "04",
+            "73"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": true,
+          "winning_tails_a_and_v": [
+            "73"
+          ],
+          "winning_tails_count": 40,
+          "miss_type": "BT_DEGRADED",
+          "failure_mechanism": "Tần suất 14 ngày gần nhất không có tín hiệu ngoài mẫu; đảo hạng khi biên sát."
+        }
+      ],
+      "counterexamples_note": "Đã trích đủ 3/6 ô phản ví dụ thật.",
+      "verdict": "KHONG_XET_GHEP"
+    },
+    "H3_E3_BAYES60D_WEIGHT": {
+      "source_group": "VPS_HERMES",
+      "rule_summary": "Tái trọng số Bayes 60 ngày theo lịch sử BT",
+      "total_changed_cells_444": 150,
+      "total_degraded_cells_444": 27,
+      "degraded_both_count": 3,
+      "degraded_bt_only_count": 13,
+      "degraded_st_only_count": 11,
+      "counterexamples": [
+        {
+          "date": "2026-08-07",
+          "region": "MN",
+          "window": "DEV",
+          "a_live_lo2": [
+            "13",
+            "60"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "60",
+            "93"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "13"
+          ],
+          "winning_tails_count": 43,
+          "miss_type": "BOTH_BT_AND_ST_DEGRADED",
+          "failure_mechanism": "Lịch sử 60 ngày biến động mạnh theo cụm ngắn hạn, quá khớp quá khứ và đổi BT lấy ST."
+        },
+        {
+          "date": "2026-09-25",
+          "region": "MN",
+          "window": "DEV",
+          "a_live_lo2": [
+            "43",
+            "32"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "75",
+            "32"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "43"
+          ],
+          "winning_tails_count": 42,
+          "miss_type": "BOTH_BT_AND_ST_DEGRADED",
+          "failure_mechanism": "Lịch sử 60 ngày biến động mạnh theo cụm ngắn hạn, quá khớp quá khứ và đổi BT lấy ST."
+        },
+        {
+          "date": "2026-10-19",
+          "region": "MT",
+          "window": "DEV",
+          "a_live_lo2": [
+            "15",
+            "65"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "65",
+            "67"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "15"
+          ],
+          "winning_tails_count": 33,
+          "miss_type": "BOTH_BT_AND_ST_DEGRADED",
+          "failure_mechanism": "Lịch sử 60 ngày biến động mạnh theo cụm ngắn hạn, quá khớp quá khứ và đổi BT lấy ST."
+        }
+      ],
+      "counterexamples_note": "Đã trích đủ 3/27 ô phản ví dụ thật.",
+      "verdict": "KHONG_XET_GHEP"
+    },
+    "H4_RULE_H_V11387": {
+      "source_group": "VPS_HERMES",
+      "rule_summary": "Rule H (V11387) — đa số AI hoặc giao F14∩P120",
+      "total_changed_cells_444": 444,
+      "total_degraded_cells_444": 115,
+      "degraded_both_count": 49,
+      "degraded_bt_only_count": 29,
+      "degraded_st_only_count": 37,
+      "counterexamples": [
+        {
+          "date": "2026-11-01",
+          "region": "MN",
+          "window": "UNTOUCHED_HOLDOUT",
+          "a_live_lo2": [
+            "65",
+            "53"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "17",
+            "10"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "65"
+          ],
+          "winning_tails_count": 45,
+          "miss_type": "BOTH_BT_AND_ST_DEGRADED",
+          "failure_mechanism": "Thay hoàn toàn cấu trúc điểm FINAL A bằng luật lọc tần suất, mất tín hiệu tổ hợp ML/AI."
+        },
+        {
+          "date": "2026-11-03",
+          "region": "MN",
+          "window": "UNTOUCHED_HOLDOUT",
+          "a_live_lo2": [
+            "92",
+            "94"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "95",
+            "65"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "92",
+            "94"
+          ],
+          "winning_tails_count": 28,
+          "miss_type": "BOTH_BT_AND_ST_DEGRADED",
+          "failure_mechanism": "Thay hoàn toàn cấu trúc điểm FINAL A bằng luật lọc tần suất, mất tín hiệu tổ hợp ML/AI."
+        },
+        {
+          "date": "2026-11-09",
+          "region": "MB",
+          "window": "UNTOUCHED_HOLDOUT",
+          "a_live_lo2": [
+            "59",
+            "95"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "34",
+            "17"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "59"
+          ],
+          "winning_tails_count": 23,
+          "miss_type": "BOTH_BT_AND_ST_DEGRADED",
+          "failure_mechanism": "Thay hoàn toàn cấu trúc điểm FINAL A bằng luật lọc tần suất, mất tín hiệu tổ hợp ML/AI."
+        }
+      ],
+      "counterexamples_note": "Đã trích đủ 3/115 ô phản ví dụ thật.",
+      "verdict": "KHONG_XET_GHEP"
+    },
+    "P1_P120_WEEKDAY_TOP8_BOOST": {
+      "source_group": "NGUON_PHUC",
+      "rule_summary": "Thưởng điểm số nằm trong top-8 cùng thứ 120 kỳ (P120)",
+      "total_changed_cells_444": 40,
+      "total_degraded_cells_444": 12,
+      "degraded_both_count": 1,
+      "degraded_bt_only_count": 8,
+      "degraded_st_only_count": 3,
+      "counterexamples": [
+        {
+          "date": "2026-08-07",
+          "region": "MN",
+          "window": "DEV",
+          "a_live_lo2": [
+            "13",
+            "60"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "60",
+            "93"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "13"
+          ],
+          "winning_tails_count": 43,
+          "miss_type": "BOTH_BT_AND_ST_DEGRADED",
+          "failure_mechanism": "Tần suất cùng thứ dài hạn nhiễu ngẫu nhiên, bơm giả ưu thế cho số cũ."
+        },
+        {
+          "date": "2026-11-10",
+          "region": "MB",
+          "window": "UNTOUCHED_HOLDOUT",
+          "a_live_lo2": [
+            "83",
+            "09"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "09",
+            "83"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": true,
+          "winning_tails_a_and_v": [
+            "83"
+          ],
+          "winning_tails_count": 21,
+          "miss_type": "BT_DEGRADED",
+          "failure_mechanism": "Tần suất cùng thứ dài hạn nhiễu ngẫu nhiên, bơm giả ưu thế cho số cũ."
+        },
+        {
+          "date": "2026-11-17",
+          "region": "MB",
+          "window": "UNTOUCHED_HOLDOUT",
+          "a_live_lo2": [
+            "73",
+            "09"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "09",
+            "73"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": true,
+          "winning_tails_a_and_v": [
+            "73"
+          ],
+          "winning_tails_count": 25,
+          "miss_type": "BT_DEGRADED",
+          "failure_mechanism": "Tần suất cùng thứ dài hạn nhiễu ngẫu nhiên, bơm giả ưu thế cho số cũ."
+        }
+      ],
+      "counterexamples_note": "Đã trích đủ 3/12 ô phản ví dụ thật.",
+      "verdict": "KHONG_XET_GHEP"
+    },
+    "P2_ANTI_REPEAT_2_LOSS": {
+      "source_group": "NGUON_PHUC",
+      "rule_summary": "Cấm lặp BT sau 2 kỳ cùng thứ thua liên tiếp",
+      "total_changed_cells_444": 1,
+      "total_degraded_cells_444": 1,
+      "degraded_both_count": 0,
+      "degraded_bt_only_count": 1,
+      "degraded_st_only_count": 0,
+      "counterexamples": [
+        {
+          "date": "2026-09-06",
+          "region": "MN",
+          "window": "DEV",
+          "a_live_lo2": [
+            "73",
+            "04"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "04",
+            "78"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": true,
+          "winning_tails_a_and_v": [
+            "73",
+            "78"
+          ],
+          "winning_tails_count": 40,
+          "miss_type": "BT_DEGRADED",
+          "failure_mechanism": "Tác động cực hiếm; đánh vào hiện tượng ngụy biện con bạc (gambler's fallacy) thay vì thông tin thật."
+        }
+      ],
+      "counterexamples_note": "Luật chỉ có tổng 1 ô suy giảm trên toàn bộ 444 ô (trích toàn bộ).",
+      "verdict": "KHONG_XET_GHEP"
+    },
+    "P3_NO_VARIANT_PAIR_GUARD": {
+      "source_group": "NGUON_PHUC",
+      "rule_summary": "Thay số #2 nếu là đảo hoặc ±1 của #1",
+      "total_changed_cells_444": 23,
+      "total_degraded_cells_444": 4,
+      "degraded_both_count": 0,
+      "degraded_bt_only_count": 0,
+      "degraded_st_only_count": 4,
+      "counterexamples": [
+        {
+          "date": "2026-08-29",
+          "region": "MT",
+          "window": "DEV",
+          "a_live_lo2": [
+            "02",
+            "20"
+          ],
+          "a_bt_hit": false,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "02",
+            "26"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "20"
+          ],
+          "winning_tails_count": 42,
+          "miss_type": "ST_DEGRADED",
+          "failure_mechanism": "Loại bỏ biến thể đôi khi loại đúng số về thật ở giải phụ."
+        },
+        {
+          "date": "2026-09-09",
+          "region": "MT",
+          "window": "DEV",
+          "a_live_lo2": [
+            "49",
+            "39"
+          ],
+          "a_bt_hit": false,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "49",
+            "05"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "39"
+          ],
+          "winning_tails_count": 32,
+          "miss_type": "ST_DEGRADED",
+          "failure_mechanism": "Loại bỏ biến thể đôi khi loại đúng số về thật ở giải phụ."
+        },
+        {
+          "date": "2026-09-26",
+          "region": "MB",
+          "window": "DEV",
+          "a_live_lo2": [
+            "78",
+            "68"
+          ],
+          "a_bt_hit": false,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "78",
+            "64"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "68"
+          ],
+          "winning_tails_count": 24,
+          "miss_type": "ST_DEGRADED",
+          "failure_mechanism": "Loại bỏ biến thể đôi khi loại đúng số về thật ở giải phụ."
+        }
+      ],
+      "counterexamples_note": "Đã trích đủ 3/4 ô phản ví dụ thật.",
+      "verdict": "KHONG_XET_GHEP"
+    },
+    "ML_RIDGE_8FEAT_ASOF": {
+      "source_group": "ML_SHADOW_V2",
+      "rule_summary": "Ridge 8 đặc trưng ASOF thay 4 ML nền",
+      "total_changed_cells_444": 444,
+      "total_degraded_cells_444": 134,
+      "degraded_both_count": 59,
+      "degraded_bt_only_count": 42,
+      "degraded_st_only_count": 33,
+      "counterexamples": [
+        {
+          "date": "2026-11-02",
+          "region": "MT",
+          "window": "UNTOUCHED_HOLDOUT",
+          "a_live_lo2": [
+            "02",
+            "75"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "81",
+            "54"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "02",
+            "75"
+          ],
+          "winning_tails_count": 33,
+          "miss_type": "BOTH_BT_AND_ST_DEGRADED",
+          "failure_mechanism": "Mô hình tuyến tính trên tần suất trễ không vượt nền khi bỏ toàn bộ thông tin AI và cây/meta."
+        },
+        {
+          "date": "2026-11-06",
+          "region": "MT",
+          "window": "UNTOUCHED_HOLDOUT",
+          "a_live_lo2": [
+            "89",
+            "19"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "78",
+            "06"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "89"
+          ],
+          "winning_tails_count": 30,
+          "miss_type": "BOTH_BT_AND_ST_DEGRADED",
+          "failure_mechanism": "Mô hình tuyến tính trên tần suất trễ không vượt nền khi bỏ toàn bộ thông tin AI và cây/meta."
+        },
+        {
+          "date": "2026-11-10",
+          "region": "MB",
+          "window": "UNTOUCHED_HOLDOUT",
+          "a_live_lo2": [
+            "83",
+            "09"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "09",
+            "62"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "83"
+          ],
+          "winning_tails_count": 21,
+          "miss_type": "BOTH_BT_AND_ST_DEGRADED",
+          "failure_mechanism": "Mô hình tuyến tính trên tần suất trễ không vượt nền khi bỏ toàn bộ thông tin AI và cây/meta."
+        }
+      ],
+      "counterexamples_note": "Đã trích đủ 3/134 ô phản ví dụ thật.",
+      "verdict": "KHONG_XET_GHEP"
+    },
+    "D2_DROP_SMART_ENSEMBLE": {
+      "source_group": "TOTAL_ABLATION",
+      "rule_summary": "Loại bỏ smart-ensemble khỏi TOTAL",
+      "total_changed_cells_444": 156,
+      "total_degraded_cells_444": 32,
+      "degraded_both_count": 5,
+      "degraded_bt_only_count": 15,
+      "degraded_st_only_count": 12,
+      "counterexamples": [
+        {
+          "date": "2026-11-15",
+          "region": "MT",
+          "window": "UNTOUCHED_HOLDOUT",
+          "a_live_lo2": [
+            "61",
+            "71"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "71",
+            "18"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "61"
+          ],
+          "winning_tails_count": 37,
+          "miss_type": "BOTH_BT_AND_ST_DEGRADED",
+          "failure_mechanism": "Cắt thành phần tổng hợp làm mất cân bằng giữa các họ model ở nhiều kỳ."
+        },
+        {
+          "date": "2026-11-17",
+          "region": "MB",
+          "window": "UNTOUCHED_HOLDOUT",
+          "a_live_lo2": [
+            "73",
+            "09"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "09",
+            "61"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "73"
+          ],
+          "winning_tails_count": 25,
+          "miss_type": "BOTH_BT_AND_ST_DEGRADED",
+          "failure_mechanism": "Cắt thành phần tổng hợp làm mất cân bằng giữa các họ model ở nhiều kỳ."
+        },
+        {
+          "date": "2026-11-30",
+          "region": "MB",
+          "window": "UNTOUCHED_HOLDOUT",
+          "a_live_lo2": [
+            "93",
+            "12"
+          ],
+          "a_bt_hit": true,
+          "a_st_ge1_hit": true,
+          "variant_lo2": [
+            "12",
+            "16"
+          ],
+          "variant_bt_hit": false,
+          "variant_st_ge1_hit": false,
+          "winning_tails_a_and_v": [
+            "93"
+          ],
+          "winning_tails_count": 26,
+          "miss_type": "BOTH_BT_AND_ST_DEGRADED",
+          "failure_mechanism": "Cắt thành phần tổng hợp làm mất cân bằng giữa các họ model ở nhiều kỳ."
+        }
+      ],
+      "counterexamples_note": "Đã trích đủ 3/32 ô phản ví dụ thật.",
+      "verdict": "KHONG_XET_GHEP"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "phan_bien_doc_lap_4_tuyen/1.0",
+  "critic_conversation_id": "e65deea0-e67c-4910-bd00-e4c21b17b312",
+  "critic_role": "Independent Raw-Receipt & 4-Track Critic",
+  "audited_at_utc": "2026-12-30T06:22:55Z",
+  "mode": "READ_ONLY",
+  "overall_verdict": "PASS_WITH_FIXES_ALL_RESOLVED",
+  "summary_counts": {
+    "HIGH": 0,
+    "MEDIUM": 1,
+    "LOW": 4,
+    "PASS": 6
+  },
+  "checks_summary": {
+    "A_raw_2026_12_29_receipts": "PASS_WITH_LOW_NOTE (6/6 receipts verified; canonical seal_receipt_sha256 & 7/7 lo2 exact match; MN/MT/MB all sealed before cutoff & B0==A_LIVE)",
+    "B_track1_ops_json": "PASS_WITH_MEDIUM_FIX (OP-GAP-01 confirmed, 4/4 locked SHAs match, 3/3 RM-15 pass, trigger timestamps verified real, 0 bogus triggers; F-001 fixed)",
+    "C_track2_6layers_and_counterexamples": "PASS_WITH_LOW_NOTE (cap40 separate from FPC, S2_261 exact match, MB 2026-09-30 4/4 RM-15 pass, 9/9 parity exact match, 25/25 counterexamples genuinely degraded, all KHONG_XET_GHEP)",
+    "D_track4_overdue_and_fu496_sheet": "PASS_WITH_LOW_NOTE (4 original due dates kept, 0 2026-12-30 numbers, QD-056 D2 math ok, Hermes tar 2396 files / 15163122 bytes verified on disk, 0 remote writes, S-DASH & GPT-OSS separate)",
+    "E_five_staged_task_prompts": "PASS (old task-5696..5698 cancelled; task-5769 forbids 4-daemon recreate; task-5770..5772 enforce OP-GAP-01 & cutoffs; task-5772 opens ## 35)",
+    "F_security_and_leakage": "PASS (0 server-root-path, 0 IPv4, 0 secrets, 0 2026-12-30 predicted 2-digit numbers, 0 premature closure, 0 conflation B-WAVE1 vs 2x2)"
+  },
+  "findings_and_resolutions": [
+    {
+      "id": "F-001",
+      "severity": "MEDIUM",
+      "area": "Track 1 kiem_chuoi_van_hanh_va_khop_phieu_20261230.py",
+      "issue": "Naive substring check flagged task-4496 and task-4499 cancelled_seen_in_transcript=true (RM-09 class false positive; transcript has ZERO kill calls on task-4496..4499).",
+      "resolution": "FIXED — tightened regex to exact manage_task kill confirmation `Task \".../task-XXXX\" cancelled.` and re-ran Track 1 JSON."
+    },
+    {
+      "id": "F-002",
+      "severity": "LOW",
+      "area": "Immutable 29/12 MB__seal.json telemetry",
+      "issue": "pp1_events_count=0 alongside pp1_modified_numbers=[\"52\"] (no impact on B0==A_LIVE or scores).",
+      "resolution": "DOCUMENTED — locked receipt untouched; added telemetry_caveat in Track 1 JSON."
+    },
+    {
+      "id": "F-003",
+      "severity": "LOW",
+      "area": "Track 1 MN S2_TIEN_TRINH_LOCK_LOG.note",
+      "issue": "MN__seal.json already records runner_version='1.2.2' before run_log append began between 15:44 and 16:46.",
+      "resolution": "FIXED — clarified exact wording in Track 1 script and re-ran JSON."
+    },
+    {
+      "id": "F-004",
+      "severity": "LOW",
+      "area": "Track 2 S2_261 drop-rate denominators",
+      "issue": "72% MT and 39% MB lacked explicit denominators (108/150 MT, 59/150 MB, 22/150 MN).",
+      "resolution": "FIXED — added explicit denominators in Track 2 script and re-ran JSON."
+    },
+    {
+      "id": "F-005",
+      "severity": "LOW",
+      "area": "PHIEU_KY_VONG_FU496_20261230.md MN 1520 label",
+      "issue": "Clarify 'trúng thô: 81' came from Bến Tre (excluded by F-BT when scoring MN Tuesday).",
+      "resolution": "FIXED — updated MN 1520 cell wording in PHIEU_KY_VONG_FU496_20261230.md."
+    }
+  ]
+}

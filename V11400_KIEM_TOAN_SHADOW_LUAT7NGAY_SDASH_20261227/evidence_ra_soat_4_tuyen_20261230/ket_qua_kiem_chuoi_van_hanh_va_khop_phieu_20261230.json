@@ -1,0 +1,564 @@
+{
+  "schema": "kiem_chuoi_van_hanh_va_khop_phieu/1.0",
+  "generated_at_vn": "2026-12-30T13:23:15+07:00",
+  "mode": "READ_ONLY_AUDIT_AND_SANDBOX_RM15",
+  "no_paid_api": true,
+  "zero_2026_12_30_predicted_numbers": true,
+  "locked_files_integrity": {
+    "all_ok": true,
+    "files": {
+      "chay_ung_vien_b_song_song.py": {
+        "ok": true,
+        "lf_sha256": "3fc5ff5cc3fd8237f7887739d26c250026ef5e02168f31bb9b266057269cebeb",
+        "raw_sha256": "3fc5ff5cc3fd8237f7887739d26c250026ef5e02168f31bb9b266057269cebeb"
+      },
+      "ma_tran_2x2_cap40_fpc_20261229.py": {
+        "ok": true,
+        "lf_sha256": "1dbfa4507aa589d7e8dc0e2de700d79a6c3ce65c2f55f191ca8f05f637c458be",
+        "raw_sha256": "1dbfa4507aa589d7e8dc0e2de700d79a6c3ce65c2f55f191ca8f05f637c458be"
+      },
+      "dang_ky_truoc_ma_tran_2x2_20261229.json": {
+        "ok": true,
+        "lf_sha256": "ae9b638c1b272613b640eb1ed1410a574fb6d9b022cc2b570dbb0916c943a453",
+        "raw_sha256": "ae9b638c1b272613b640eb1ed1410a574fb6d9b022cc2b570dbb0916c943a453"
+      },
+      "ket_qua_ma_tran_2x2_cap40_fpc_20261229.json": {
+        "ok": true,
+        "lf_sha256": "28e65057aa93f55309e0b78f7cd5d1b4ed6a54eac60b0b5110e74c1d79083ba5",
+        "raw_sha256": "a33a3ddf858a8db3e501623ff85d38cdb2a0612091257039383c650c1c2ee734"
+      }
+    }
+  },
+  "schedule_fix_3012": {
+    "cancelled_old_tasks": [
+      "task-5696",
+      "task-5697",
+      "task-5698"
+    ],
+    "reason": "task-5697 cũ định tạo lại cả cụm 4 daemon ở mốc 15:46 (khi MT/MB và các lượt chấm chưa tới giờ — nguy cơ trùng khóa/chấm).",
+    "new_staged_tasks": [
+      "task-5768",
+      "task-5769",
+      "task-5770",
+      "task-5771",
+      "task-5772"
+    ]
+  },
+  "tasks_config_and_triggers": {
+    "task-4496": {
+      "group": "B_WAVE1_DAEMON",
+      "role": "MN auto-seal 15:44",
+      "expected_cron": "44 15 * * *",
+      "expected_state": "ACTIVE_OR_CLEARED_UI",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": "2026-12-30T15:44:00+07:00",
+      "cancelled_seen_in_transcript": false,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [
+        {
+          "raw_ts": "2026-12-29T08:44:00Z",
+          "vn_ts": "2026-12-29T15:44:00+07:00"
+        }
+      ],
+      "ui_cleared_note": "UI có thể ẩn daemon dưới nhãn CLEARED (mơ hồ — từng thấy ở task-4136 dù vẫn chạy 22:48). KHÔNG suy là đã xóa; xác minh theo từng miền tại mốc 15:46/16:50/17:50/19:05."
+    },
+    "task-4497": {
+      "group": "B_WAVE1_DAEMON",
+      "role": "MT/MB auto-seal 16:57,17:57",
+      "expected_cron": "57 16,17 * * *",
+      "expected_state": "ACTIVE_OR_CLEARED_UI",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": "2026-12-30T16:57:00+07:00",
+      "cancelled_seen_in_transcript": false,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [
+        {
+          "raw_ts": "2026-12-29T09:57:00Z",
+          "vn_ts": "2026-12-29T16:57:00+07:00"
+        },
+        {
+          "raw_ts": "2026-12-29T10:57:00Z",
+          "vn_ts": "2026-12-29T17:57:00+07:00"
+        }
+      ],
+      "ui_cleared_note": "UI có thể ẩn daemon dưới nhãn CLEARED (mơ hồ — từng thấy ở task-4136 dù vẫn chạy 22:48). KHÔNG suy là đã xóa; xác minh theo từng miền tại mốc 15:46/16:50/17:50/19:05."
+    },
+    "task-4498": {
+      "group": "B_WAVE1_DAEMON",
+      "role": "MN/MT auto-score 16:46,17:46",
+      "expected_cron": "46 16,17 * * *",
+      "expected_state": "ACTIVE_OR_CLEARED_UI",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": "2026-12-30T16:46:00+07:00",
+      "cancelled_seen_in_transcript": false,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [
+        {
+          "raw_ts": "2026-12-29T09:46:41Z",
+          "vn_ts": "2026-12-29T16:46:41+07:00"
+        },
+        {
+          "raw_ts": "2026-12-29T10:46:41Z",
+          "vn_ts": "2026-12-29T17:46:41+07:00"
+        }
+      ],
+      "ui_cleared_note": "UI có thể ẩn daemon dưới nhãn CLEARED (mơ hồ — từng thấy ở task-4136 dù vẫn chạy 22:48). KHÔNG suy là đã xóa; xác minh theo từng miền tại mốc 15:46/16:50/17:50/19:05."
+    },
+    "task-4499": {
+      "group": "B_WAVE1_DAEMON",
+      "role": "MB auto-score 18:52",
+      "expected_cron": "52 18 * * *",
+      "expected_state": "ACTIVE_OR_CLEARED_UI",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": "2026-12-30T18:52:00+07:00",
+      "cancelled_seen_in_transcript": false,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [
+        {
+          "raw_ts": "2026-12-29T11:52:09Z",
+          "vn_ts": "2026-12-29T18:52:09+07:00"
+        }
+      ],
+      "ui_cleared_note": "UI có thể ẩn daemon dưới nhãn CLEARED (mơ hồ — từng thấy ở task-4136 dù vẫn chạy 22:48). KHÔNG suy là đã xóa; xác minh theo từng miền tại mốc 15:46/16:50/17:50/19:05."
+    },
+    "task-4690": {
+      "group": "PILOT_V21B_DAEMON",
+      "role": "Pilot MN 15:18",
+      "expected_cron": "18 15 * * *",
+      "expected_state": "ACTIVE",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": "2026-12-30T15:18:00+07:00",
+      "cancelled_seen_in_transcript": false,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [
+        {
+          "raw_ts": "2026-12-29T08:18:31Z",
+          "vn_ts": "2026-12-29T15:18:31+07:00"
+        }
+      ],
+      "ui_cleared_note": null
+    },
+    "task-4691": {
+      "group": "PILOT_V21B_DAEMON",
+      "role": "Pilot MT/MB 16:38,17:38",
+      "expected_cron": "38 16,17 * * *",
+      "expected_state": "ACTIVE",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": "2026-12-30T16:38:00+07:00",
+      "cancelled_seen_in_transcript": false,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [
+        {
+          "raw_ts": "2026-12-29T09:38:28Z",
+          "vn_ts": "2026-12-29T16:38:28+07:00"
+        },
+        {
+          "raw_ts": "2026-12-29T10:38:28Z",
+          "vn_ts": "2026-12-29T17:38:28+07:00"
+        }
+      ],
+      "ui_cleared_note": null
+    },
+    "task-4692": {
+      "group": "PILOT_V21B_DAEMON",
+      "role": "Pilot score 18:57",
+      "expected_cron": "57 18 * * *",
+      "expected_state": "ACTIVE",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": "2026-12-30T18:57:00+07:00",
+      "cancelled_seen_in_transcript": false,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [
+        {
+          "raw_ts": "2026-12-29T11:57:28Z",
+          "vn_ts": "2026-12-29T18:57:28+07:00"
+        }
+      ],
+      "ui_cleared_note": null
+    },
+    "task-4825": {
+      "group": "F_ML_A2_B_GATE",
+      "role": "Retrain 03/01 gate 31/12 19:20",
+      "expected_cron": "20 19 31 12 *",
+      "expected_state": "ACTIVE",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": "2026-12-31T19:20:00+07:00",
+      "cancelled_seen_in_transcript": false,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [],
+      "ui_cleared_note": null
+    },
+    "task-5696": {
+      "group": "OLD_REPLACED",
+      "role": "Old 15:30 check (cancelled)",
+      "expected_cron": "30 15 30 12 *",
+      "expected_state": "CANCELLED_REPLACED",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": null,
+      "cancelled_seen_in_transcript": true,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [],
+      "ui_cleared_note": null
+    },
+    "task-5697": {
+      "group": "OLD_REPLACED",
+      "role": "Old 15:46 recreate-4 check (cancelled)",
+      "expected_cron": "46 15 30 12 *",
+      "expected_state": "CANCELLED_REPLACED",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": null,
+      "cancelled_seen_in_transcript": true,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [],
+      "ui_cleared_note": null
+    },
+    "task-5698": {
+      "group": "OLD_REPLACED",
+      "role": "Old 19:05 check (cancelled)",
+      "expected_cron": "5 19 30 12 *",
+      "expected_state": "CANCELLED_REPLACED",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": null,
+      "cancelled_seen_in_transcript": true,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [],
+      "ui_cleared_note": null
+    },
+    "task-5768": {
+      "group": "NEW_3012_STAGED",
+      "role": "Moc A 15:30 config check",
+      "expected_cron": "30 15 30 12 *",
+      "expected_state": "ACTIVE",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": "2026-12-30T15:30:00+07:00",
+      "cancelled_seen_in_transcript": false,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [],
+      "ui_cleared_note": null
+    },
+    "task-5769": {
+      "group": "NEW_3012_STAGED",
+      "role": "Moc B 15:46 MN-only NO recreate-4",
+      "expected_cron": "46 15 30 12 *",
+      "expected_state": "ACTIVE",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": "2026-12-30T15:46:00+07:00",
+      "cancelled_seen_in_transcript": false,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [],
+      "ui_cleared_note": null
+    },
+    "task-5770": {
+      "group": "NEW_3012_STAGED",
+      "role": "Moc C 16:50 MN score + MT pre-cutoff",
+      "expected_cron": "50 16 30 12 *",
+      "expected_state": "ACTIVE",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": "2026-12-30T16:50:00+07:00",
+      "cancelled_seen_in_transcript": false,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [],
+      "ui_cleared_note": null
+    },
+    "task-5771": {
+      "group": "NEW_3012_STAGED",
+      "role": "Moc D 17:50 MT post-cutoff + MB pre-cutoff",
+      "expected_cron": "50 17 30 12 *",
+      "expected_state": "ACTIVE",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": "2026-12-30T17:50:00+07:00",
+      "cancelled_seen_in_transcript": false,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [],
+      "ui_cleared_note": null
+    },
+    "task-5772": {
+      "group": "NEW_3012_STAGED",
+      "role": "Moc E 19:05 ##35 real results audit",
+      "expected_cron": "5 19 30 12 *",
+      "expected_state": "ACTIVE",
+      "timezone": "Asia/Ho_Chi_Minh (+07:00)",
+      "next_expected_run_vn": "2026-12-30T19:05:00+07:00",
+      "cancelled_seen_in_transcript": false,
+      "creation_seen": true,
+      "task_log_bytes": 0,
+      "trigger_events_29_30": [],
+      "ui_cleared_note": null
+    }
+  },
+  "task_log_zero_byte_limitation": "Tệp .system_generated/tasks/task-*.log trên Antigravity đều 0 byte — không dùng làm bằng chứng chạy lịch; bằng chứng thật là transcript.jsonl + live_b/ + b_wave1_run_log.jsonl.",
+  "run_log_2912_count": 5,
+  "trace_s1_to_s6_2026_12_29": {
+    "MN": {
+      "S1_LICH": {
+        "seal_task": "task-4496",
+        "score_task": "task-4498",
+        "seal_task_triggers": [
+          {
+            "raw_ts": "2026-12-29T08:44:00Z",
+            "vn_ts": "2026-12-29T15:44:00+07:00"
+          }
+        ],
+        "score_task_triggers": [
+          {
+            "raw_ts": "2026-12-29T09:46:41Z",
+            "vn_ts": "2026-12-29T16:46:41+07:00"
+          },
+          {
+            "raw_ts": "2026-12-29T10:46:41Z",
+            "vn_ts": "2026-12-29T17:46:41+07:00"
+          }
+        ]
+      },
+      "S2_TIEN_TRINH_LOCK_LOG": {
+        "run_log_seal_found": false,
+        "run_log_score_found": true,
+        "note": "MN seal 15:44:14 ghi runner_version='1.2.2', nhưng dòng ghi thêm vào b_wave1_run_log.jsonl chỉ xuất hiện từ lượt MN score 16:46:53 (bản vá append log được thêm giữa 15:44 và 16:46) — không phải mất lượt."
+      },
+      "S3_KHOA_A": {
+        "a_live_bundle_id": 1520,
+        "a_locked_at": "2026-12-29T15:43:01+07:00",
+        "lock_covers_bt": true,
+        "lock_covers_st": false
+      },
+      "S4_SEAL": {
+        "ok": true,
+        "sealed_at_vn": "2026-12-29T15:44:14+07:00",
+        "cutoff_vn": "2026-12-29T15:45:00+07:00",
+        "runner_version": "1.2.2",
+        "b0_equals_a_live": true,
+        "a_fix_triggered": false,
+        "telemetry_caveat": null
+      },
+      "S5_SCORE": {
+        "ok": true,
+        "scored_at_vn": "2026-12-29T16:46:54+07:00",
+        "score_sha_matches_seal": true,
+        "branches_lo2_exact_match": "7/7",
+        "errors": []
+      },
+      "S6_BAO_CAO": {
+        "included_in_wave_2912": true,
+        "external_gate_pass": true
+      }
+    },
+    "MT": {
+      "S1_LICH": {
+        "seal_task": "task-4497",
+        "score_task": "task-4498",
+        "seal_task_triggers": [
+          {
+            "raw_ts": "2026-12-29T09:57:00Z",
+            "vn_ts": "2026-12-29T16:57:00+07:00"
+          },
+          {
+            "raw_ts": "2026-12-29T10:57:00Z",
+            "vn_ts": "2026-12-29T17:57:00+07:00"
+          }
+        ],
+        "score_task_triggers": [
+          {
+            "raw_ts": "2026-12-29T09:46:41Z",
+            "vn_ts": "2026-12-29T16:46:41+07:00"
+          },
+          {
+            "raw_ts": "2026-12-29T10:46:41Z",
+            "vn_ts": "2026-12-29T17:46:41+07:00"
+          }
+        ]
+      },
+      "S2_TIEN_TRINH_LOCK_LOG": {
+        "run_log_seal_found": true,
+        "run_log_score_found": true,
+        "note": "Có dòng b_wave1_run_log.jsonl đầy đủ."
+      },
+      "S3_KHOA_A": {
+        "a_live_bundle_id": 1522,
+        "a_locked_at": "2026-12-29T16:56:01+07:00",
+        "lock_covers_bt": true,
+        "lock_covers_st": true
+      },
+      "S4_SEAL": {
+        "ok": true,
+        "sealed_at_vn": "2026-12-29T16:57:10+07:00",
+        "cutoff_vn": "2026-12-29T16:58:00+07:00",
+        "runner_version": "1.2.2",
+        "b0_equals_a_live": true,
+        "a_fix_triggered": false,
+        "telemetry_caveat": null
+      },
+      "S5_SCORE": {
+        "ok": true,
+        "scored_at_vn": "2026-12-29T17:46:47+07:00",
+        "score_sha_matches_seal": true,
+        "branches_lo2_exact_match": "7/7",
+        "errors": []
+      },
+      "S6_BAO_CAO": {
+        "included_in_wave_2912": true,
+        "external_gate_pass": true
+      }
+    },
+    "MB": {
+      "S1_LICH": {
+        "seal_task": "task-4497",
+        "score_task": "task-4499",
+        "seal_task_triggers": [
+          {
+            "raw_ts": "2026-12-29T09:57:00Z",
+            "vn_ts": "2026-12-29T16:57:00+07:00"
+          },
+          {
+            "raw_ts": "2026-12-29T10:57:00Z",
+            "vn_ts": "2026-12-29T17:57:00+07:00"
+          }
+        ],
+        "score_task_triggers": [
+          {
+            "raw_ts": "2026-12-29T11:52:09Z",
+            "vn_ts": "2026-12-29T18:52:09+07:00"
+          }
+        ]
+      },
+      "S2_TIEN_TRINH_LOCK_LOG": {
+        "run_log_seal_found": true,
+        "run_log_score_found": true,
+        "note": "Có dòng b_wave1_run_log.jsonl đầy đủ."
+      },
+      "S3_KHOA_A": {
+        "a_live_bundle_id": 1524,
+        "a_locked_at": "2026-12-29T17:56:02+07:00",
+        "lock_covers_bt": true,
+        "lock_covers_st": true
+      },
+      "S4_SEAL": {
+        "ok": true,
+        "sealed_at_vn": "2026-12-29T17:57:10+07:00",
+        "cutoff_vn": "2026-12-29T17:58:00+07:00",
+        "runner_version": "1.2.2",
+        "b0_equals_a_live": true,
+        "a_fix_triggered": false,
+        "telemetry_caveat": "F-002 (LOW): MB__seal.json (bất biến, không sửa) ghi pp1_events_count=0 cùng pp1_modified_numbers=['52'] — không ảnh hưởng B0==A_LIVE hay điểm số; ghi nhận để dọn nhãn sau đợt đo."
+      },
+      "S5_SCORE": {
+        "ok": true,
+        "scored_at_vn": "2026-12-29T18:52:20+07:00",
+        "score_sha_matches_seal": true,
+        "branches_lo2_exact_match": "7/7",
+        "errors": []
+      },
+      "S6_BAO_CAO": {
+        "included_in_wave_2912": true,
+        "external_gate_pass": true
+      }
+    }
+  },
+  "status_2026_12_30_pre_cutoff": {
+    "vietnix_ro": {
+      "observed_at_vps": "2026-12-30T13:23:16+07:00",
+      "mn_bundles_3012": [
+        {
+          "id": 1526,
+          "date": "2026-12-30",
+          "region": "MN",
+          "status": "ACTIVE",
+          "model_count": 10,
+          "created_at": "2026-12-30 05:15:45",
+          "verified_at": null,
+          "has_bt": 1,
+          "has_lo2": 1
+        }
+      ],
+      "lottery_results_3012_count": 0,
+      "daily_locks_3012": [],
+      "predictions_3012_count": 25,
+      "lock_status": "CHUA_DEN_GIO_KHOA",
+      "predicted_2digit_numbers_emitted": false,
+      "ok": true
+    },
+    "live_b_2026_12_30_files": [],
+    "seal_status": "CHUA_DEN_GIO_KHOA"
+  },
+  "op_gap_01": {
+    "gap_id": "OP-GAP-01",
+    "file": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/chay_ung_vien_b_song_song.py (v1.2.4, LOCKED — không sửa)",
+    "runner_lf_sha256": "3fc5ff5cc3fd8237f7887739d26c250026ef5e02168f31bb9b266057269cebeb",
+    "severity": "MEDIUM",
+    "description": "build_wave_comparison_report() (L949) và run_daily_report() (L1317) đọc __score_v1.json nhưng KHÔNG kiểm chứng score['seal_receipt_sha256'] == seal['seal_receipt_sha256'] và KHÔNG đối chiếu 7/7 scores[bk]['lo2'] == seal['branches'][bk].",
+    "checks_seal_sha_in_report_functions": false,
+    "checks_lo2_match_in_report_functions": false,
+    "evidence_lines": [
+      {
+        "line": 782,
+        "text": "core[\"seal_receipt_sha256\"] = sha256_text(json.dumps(core, ensure_ascii=False, sort_keys=True))"
+      },
+      {
+        "line": 826,
+        "text": "\"seal_receipt_sha256\": seal[\"seal_receipt_sha256\"],"
+      },
+      {
+        "line": 949,
+        "text": "def build_wave_comparison_report("
+      },
+      {
+        "line": 1070,
+        "text": "sc = json.loads(scp.read_text(encoding=\"utf-8\"))"
+      },
+      {
+        "line": 1317,
+        "text": "def run_daily_report(date_str: str) -> Dict[str, Any]:"
+      },
+      {
+        "line": 1341,
+        "text": "sc = json.loads(scp.read_text(encoding=\"utf-8\")) if scp.exists() else None"
+      }
+    ],
+    "mitigation": "Không sửa runner v1.2.4 đang khóa; bắt buộc chạy cổng kiểm ngoài kiem_chuoi_van_hanh_va_khop_phieu_20261230.py tại mọi mốc sau chấm (16:50 / 17:50 / 19:05)."
+  },
+  "rm15_edge_tests": {
+    "E1_CHAY_TRUNG": {
+      "pass": true,
+      "lock_holder_acquired": true,
+      "overlap_second_acquire_rejected": true,
+      "post_release_acquire_ok": true,
+      "write_once_o_excl_blocked_dup": true,
+      "overlap_status_code": "OVERLAP_SKIPPED_LOCK_HELD"
+    },
+    "E2_TRE_CUTOFF": {
+      "pass": true,
+      "clean_control_ok": true,
+      "injected_late_rejected": true,
+      "errors_detected": [
+        "LATE_AFTER_CUTOFF"
+      ]
+    },
+    "E3_PHIEU_CHAM_KHONG_KHOP_PHIEU_KHOA": {
+      "pass": true,
+      "clean_control_ok": true,
+      "tampered_sha_rejected": true,
+      "tampered_sha_errors": [
+        "SCORE_SEAL_SHA_MISMATCH"
+      ],
+      "tampered_lo2_rejected": true,
+      "tampered_lo2_errors": [
+        "SCORE_LO2_MISMATCH"
+      ]
+    },
+    "all_3_pass": true
+  }
+}

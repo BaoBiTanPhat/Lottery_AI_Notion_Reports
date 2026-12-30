@@ -1,0 +1,348 @@
+{
+  "schema": "kiem_4_nhom_qua_han_va_fbt/1.0",
+  "generated_at_vn": "2026-12-30T13:19:52+07:00",
+  "mode": "READ_ONLY_BOTH_VPS_ZERO_TMP_WRITE",
+  "zero_2026_12_30_predicted_numbers": true,
+  "overdue_group_1_f493_linux": {
+    "code": "F-493",
+    "original_due": "2026-12-19",
+    "status": "QUA_HAN_THIEU_MOI_TRUONG_LINUX_LAB",
+    "wsl_status_rc": 50,
+    "wsl_status_msg": "",
+    "docker_version_rc": -1,
+    "docker_version_msg": "FileNotFoundError: [WinError 2] The system cannot find the file specified",
+    "manifest_lf_sha16": "8333fd352fadf42a",
+    "manifest_expected_sha16": "8333fd352fadf42a",
+    "manifest_sha_ok": true,
+    "diff_lf_sha16": "acdd534bd2d04a42",
+    "diff_expected_sha16": "acdd534bd2d04a42",
+    "diff_sha_ok": true,
+    "next_step": "Cần môi trường Linux cách ly (Ubuntu/VM/container ngoài VPS live) có Python+PyTorch để kiểm FU-493-CORE.",
+    "owner_assignee": "Owner cấp môi trường Linux lab / Agent Code thực thi"
+  },
+  "overdue_group_2_f496": {
+    "code": "F-496",
+    "original_due": "2026-12-24 / 2026-12-28",
+    "new_sheet_path": "docs/phien_20261223/fu539_fu496_ho_so/PHIEU_KY_VONG_FU496_20261230.md",
+    "fu496_30d_20261130_20261229": {
+      "MN": {
+        "bt_win": 11,
+        "bt_total": 30,
+        "lo2_win": 6,
+        "lo2_win_lose_total": 19,
+        "lo2_partial": 11
+      },
+      "MT": {
+        "bt_win": 11,
+        "bt_total": 30,
+        "lo2_win": 3,
+        "lo2_win_lose_total": 15,
+        "lo2_partial": 15
+      },
+      "MB": {
+        "bt_win": 6,
+        "bt_total": 30,
+        "lo2_win": 0,
+        "lo2_win_lose_total": 17,
+        "lo2_partial": 13
+      }
+    },
+    "fu496_28_bundle_ids": {
+      "MN": 1514,
+      "MT": 1516,
+      "MB": 1518
+    },
+    "fu496_29_bundle_ids": {
+      "MN": 1520,
+      "MT": 1522,
+      "MB": 1524
+    },
+    "settings_html_line_2740": "grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));",
+    "anon_http_monitoring": {
+      "status_code": 303,
+      "location": "/login?next=/monitoring"
+    },
+    "remaining": "Chờ Owner mở xác nhận 7 trang thật theo phiếu mới 30/12 (0 tự đóng)."
+  },
+  "overdue_group_3_qd056_d2": {
+    "code": "QD-056 D2 (RM-01)",
+    "original_due": "2026-12-29",
+    "local_manifest_sync_at": "2026-12-23T19:05:03.618574+07:00",
+    "local_manifest_why_stale": "web/_sync_live_forensic_inputs.py chép DB 1,13 GB ra /tmp trên vietnix nên bị cấm chạy trong đợt chỉ đọc.",
+    "direct_vietnix_ro_measurement": {
+      "source": "vietnix_sqlite_mode_ro_direct_zero_tmp_write",
+      "observed_at_vn": "2026-12-30T13:19:53+07:00",
+      "data_age_hours_rm01": 0.0,
+      "n_ngay": 2479,
+      "window": [
+        "2020-01-03",
+        "2026-12-29"
+      ],
+      "d1_volume": {
+        "k_d1": 70.5,
+        "k_d12": 91.1,
+        "delta_k": 20.6,
+        "pct_increase": 29.2,
+        "new_from_d2": 20.6
+      },
+      "d2_coverage_advantage": {
+        "phu1_pct": 70.5,
+        "phu12_pct": 91.2,
+        "nen1_pct": 70.5,
+        "nen12_pct": 91.1,
+        "loi1_pp": 0.018,
+        "loi12_pp": 0.037,
+        "delta_loi_pp": 0.019
+      },
+      "d2b_paired_vif_2_92": {
+        "d1": {
+          "mean_pp": 0.018,
+          "sd_pp": 5.22,
+          "ci95_half_pp": 0.351,
+          "ci95_low": -0.333,
+          "ci95_high": 0.369,
+          "z": 0.1
+        },
+        "d12": {
+          "mean_pp": 0.037,
+          "sd_pp": 3.34,
+          "ci95_half_pp": 0.225,
+          "ci95_low": -0.188,
+          "ci95_high": 0.262,
+          "z": 0.32
+        }
+      },
+      "d2c_recent_from_2026_02_01": {
+        "n_ngay": 327,
+        "from": "2026-02-01",
+        "to": "2026-12-29",
+        "d1_cov_pct": 72.2,
+        "d1_base_pct": 71.9,
+        "d1_adv_pp": 0.278,
+        "d12_cov_pct": 92.3,
+        "d12_base_pct": 92.2,
+        "d12_adv_pp": 0.104
+      },
+      "d2d_narrow_g8_db": {
+        "n_ngay": 2479,
+        "k_d1": 11.9,
+        "k_d12": 22.4,
+        "d1": {
+          "mean_pp": 0.064,
+          "sd_pp": 3.86,
+          "ci95_half_pp": 0.259,
+          "ci95_low": -0.196,
+          "ci95_high": 0.323,
+          "z": 0.48
+        },
+        "d12": {
+          "mean_pp": 0.141,
+          "sd_pp": 4.82,
+          "ci95_half_pp": 0.324,
+          "ci95_low": -0.183,
+          "ci95_high": 0.465,
+          "z": 0.85
+        }
+      },
+      "d3_rescued_tails_upper_bound": {
+        "mean_per_day": 8.85,
+        "days_with_ge1": 2479,
+        "total_days": 2479
+      },
+      "d4_actual_shadow_table": {
+        "n_ngay": 133,
+        "tong_uv": 3991,
+        "nen_tb_pct": 43.2,
+        "chi_d2_share_pct": 1.9,
+        "chi_d2_per_day": 0.56,
+        "groups": {
+          "chi_D1": {
+            "win": 163,
+            "n": 358,
+            "rate_pct": 45.5,
+            "diff_pp": 2.3,
+            "z": 0.52
+          },
+          "ca_hai": {
+            "win": 1559,
+            "n": 3558,
+            "rate_pct": 43.8,
+            "diff_pp": 0.6,
+            "z": 0.43
+          },
+          "chi_D2": {
+            "win": 34,
+            "n": 75,
+            "rate_pct": 45.3,
+            "diff_pp": 2.1,
+            "z": 0.22
+          }
+        }
+      },
+      "verdict": "KHÔNG_KHẢ_THI"
+    },
+    "status_note": "Đã đo lại trực tiếp vietnix mode=ro (age 0.0h < 6h, 0 ghi /tmp); giữ mở QD-056 D2 chờ Owner chốt đóng/cập nhật manifest dev."
+  },
+  "overdue_group_4_hermes_h0018_h0020_h0021": {
+    "code": "H0018/H0020/H0021",
+    "original_due": "2026-12-29",
+    "remote_writes_on_vps_hermes": 0,
+    "meta_from_vps_hermes": {
+      "total_files_docs_hermes": 2396,
+      "standalone_search": {
+        "H0018_standalone": [],
+        "H0020_standalone": [
+          "H0020_XU_LY_PHAN_TICH_SKIP_MB_20261216.md"
+        ],
+        "H0021_standalone": []
+      },
+      "files": {
+        "H0020": {
+          "path": "H0020_XU_LY_PHAN_TICH_SKIP_MB_20261216.md",
+          "exists": true,
+          "bytes": 2968,
+          "sha256": "7c1a373a21ac464942378ed596d0b9b5ecd885832aeda75d5df3819cc0665e33"
+        },
+        "H0018_kiem_chung_ml": {
+          "path": "DU_DOAN_HERMES/bao_cao/kiem_chung_ml_20261216.md",
+          "exists": true,
+          "bytes": 7573,
+          "sha256": "a6aa9b1f8823aa5d035153593a3d6c30d248b9ebaa652176fed9f46a8eef8d97"
+        },
+        "H0021_skip_impact": {
+          "path": "DU_DOAN_HERMES/bao_cao/skip_impact_20261216.md",
+          "exists": true,
+          "bytes": 5227,
+          "sha256": "9b2d49d9458ae32b6ac1268900a4e4dc71f3a15b7c1fbd9f4cafa68a1391d2b3"
+        },
+        "H0021_pit_mb": {
+          "path": "DU_DOAN_HERMES/bao_cao/pit_mb_20261216.md",
+          "exists": true,
+          "bytes": 6850,
+          "sha256": "8bef97ea6dd8f168f55e5c4334241226e1cf3edb9210ecab64168784447f93c7"
+        },
+        "NHAT_KY_HERMES": {
+          "path": "NHAT_KY_HERMES.md",
+          "exists": true,
+          "bytes": 298262,
+          "sha256": "c4a86a3169026f5eba78f6d67bc35b0ab541debd0cf3b535b448e7feae4931bd"
+        },
+        "CHANGELOG_HERMES": {
+          "path": "CHANGELOG_HERMES.md",
+          "exists": true,
+          "bytes": 74983,
+          "sha256": "ba860dc368ba83f37cf8fd422e78a9b30799278304f99266455ed98a3bdf7d2a"
+        }
+      },
+      "inventory_proof": {
+        "BAN_DO_HIEU_BIET_L65": "  3. **Thiếu hồ sơ bắt buộc**: chưa có `H0001_BAN_DO_KIEN_TRUC.md`; trùng H0012; thiếu file H0005–H0007/H0009–H0014/H0017–H0019/H0021/H0025–H0026.",
+        "TONG_HOP_DOT1_L29": "- **Thiếu hồ sơ**: chưa có `docs/hermes/H0001_BAN_DO_KIEN_TRUC.md`; thiếu file H0005–H0007, H0009–H0014, H0017–H0019, H0021, H0025–H0026; thiếu trích dẫn OWNER_SAID cho một số quyết định."
+      },
+      "refs": {
+        "H0018_nhat_ky": [
+          {
+            "line": 653,
+            "text": "## H0111 (17/12/2026 14:15 → 14:25) — ĐỐI CHIẾU PHÂN TÍCH CŨ H0018–H0043 VỚI HIỆN TRẠNG HERMES PLATFORM"
+          },
+          {
+            "line": 655,
+            "text": "- Owner gửi bản phân tích (do agent khác đọc báo cáo H0018–H0043, chưa mở file/runtime) hỏi «có gì cần kiểm tra xử lý không»."
+          },
+          {
+            "line": 657,
+            "text": "- **Phân tích cũ thuộc pha legacy (trước H0086/H0100):** R5-T1-OSS, combo-super min 5 kỳ, PB-22.2-GOC, LSTM/ML H0018, watcher/watchdog H0023–28, FINAL/SHADOW H0039–43 — không phải luồng hiện tại (`MAJ3_BASE` + `GPTOSS_BA"
+          },
+          {
+            "line": 1303,
+            "text": "- Xung đột chính: lô2 D-18 vs webapp; 3 càng sinh substring vs chấm đuôi + cấm prefix+BT cho Hermes; xiên cơ học top1+2/3 + gate 0,40; LSTM V11222 vs H0018; prompt SP-5.0 vs 5.1; MINED_RULES_MODE soft; 4 tầng ghi đè; ros"
+          },
+          {
+            "line": 1482,
+            "text": "## H0018 (16/12/2026 12:25 → 12:30) — 5 PHÉP KIỂM CHỨNG ML trên bản sao (kết quả)"
+          }
+        ],
+        "H0018_changelog": [
+          {
+            "line": 174,
+            "text": "## 2026-12-17 14:15–14:25 · H0111 · ĐỐI CHIẾU PHÂN TÍCH CŨ H0018–H0043 VỚI HIỆN TRẠNG"
+          },
+          {
+            "line": 440,
+            "text": "## 2026-12-16 12:25–12:30 · H0018 · 5 PHÉP KIỂM CHỨNG ML (kết quả)"
+          }
+        ],
+        "H0020_nhat_ky": [
+          {
+            "line": 1462,
+            "text": "- **MB `pre_result_numbers` — VERIFIED:** `predictions` chỉ 1 dòng/khoá (INSERT OR REPLACE), `pre` = `main_numbers` của lượt ghi liền trước **sau mốc 17:30** ⇒ là số **sau MN (~16:41)**, không phải 05:00. Bằng chứng: `sc"
+          },
+          {
+            "line": 1466,
+            "text": "## H0020 (16/12/2026 12:42 → 12:50) — XỬ LÝ 2 PHÂN TÍCH: SKIP đo ngay · RÚT LẠI «MB 17:30 đổi 80,1% so 05:00» · giữ Gemini làm ứng viên"
+          },
+          {
+            "line": 1469,
+            "text": "- **RÚT LẠI:** «MB 17:30 đổi top-2 189/236 = 80,1% so 05:00» — `pre_result_numbers` có thể là trạng thái sau MN, chưa chứng minh là 05:00; chỉ được nói «pre≠main ở 189/236 dòng (từ một mốc nào đó trước 17:30)». Ghi rõ tr"
+          }
+        ],
+        "H0021_nhat_ky": [
+          {
+            "line": 1459,
+            "text": "## H0021 (16/12/2026 12:39 → 12:47) — XONG mô phỏng SKIP A/B (60 ngày) · XÁC MINH `pre_result_numbers` MB = sau MN · đo thử point-in-time"
+          }
+        ],
+        "H0021_changelog": [
+          {
+            "line": 425,
+            "text": "## 2026-12-16 12:39–12:47 · H0021 · XONG MÔ PHỎNG SKIP A/B · MB pre = SAU MN (verified) · PIT rates"
+          }
+        ]
+      }
+    },
+    "off_vps_backup": {
+      "archive_path_local": "E:\\Lottery_AI_Test_Backups\\hermes_vps_backup_20261225\\hermes_docs_archive_20261230.tar.gz",
+      "bytes": 15163122,
+      "sha256": "edc3f95ba953d252d754e8c441e4205e0eaf963a90636ac9c41bb8b85827897a",
+      "tar_member_count": 2511,
+      "tar_regular_file_count": 2396,
+      "verified_readable": true,
+      "contains_h0020_standalone": true,
+      "contains_h0018_kiem_chung_ml": true,
+      "contains_h0021_skip_impact": true,
+      "contains_h0021_pit_mb": true,
+      "vps_hermes_expiry_note": "Sao lưu trước hạn VPS Hermes 15/01/2027."
+    },
+    "reconcile_vs_7a": {
+      "H0018": "Chưa từng có tệp rời H0018_*.md (xác nhận từ kiểm kê 16/12); hồ sơ gốc là kiem_chung_ml_20261216.md + NHAT_KY/CHANGELOG (cảnh báo ML không vượt nền — đã phản ánh đầy đủ ở 7.A F-ML / Tuyến 2).",
+      "H0020": "Có tệp rời H0020_XU_LY_PHAN_TICH_SKIP_MB_20261216.md (2.968B) đã sao lưu và băm SHA-256.",
+      "H0021": "Chưa từng có tệp rời H0021_*.md (xác nhận từ kiểm kê 16/12); hồ sơ gốc là skip_impact_20261216.md + pit_mb_20261216.md + NHAT_KY/CHANGELOG (PIT MB & tác động SKIP — đã phản ánh trong kiểm toán F-BT/PIT).",
+      "dropped_technical_issues_vs_7a": 0
+    }
+  },
+  "morning_checks_3012_no_2digit_numbers": {
+    "mn_bundle_3012_id": 1526,
+    "mn_bundle_3012_created_at": "2026-12-30 05:15:45",
+    "mn_bundle_3012_model_count": 10,
+    "fbt_d1_deep_focus_lines": [
+      "Dec 30 05:15:00 lotteryai-aulb python3[1016842]:   📍 [V2.4] Deep Focus: Thứ Tư, target=MN, đài=[Cần Thơ, Sóc Trăng, Đồng Nai]",
+      "Dec 30 05:15:00 lotteryai-aulb python3[1016842]:   📍 [V2.4] Deep Focus: Thứ Tư, target=MN, đài=[Cần Thơ, Sóc Trăng, Đồng Nai]",
+      "Dec 30 05:15:00 lotteryai-aulb python3[1016842]: [Phase 17] Đã inject 3 kết quả ngày trước  📍 [V2.4] Deep Focus: Thứ Tư, target=MN, đài=[Cần Thơ, Sóc Trăng, Đồng Nai]"
+    ],
+    "fbt_d1_morning_3_wed_stations_ok": true,
+    "f539a_quarantine_count": 0,
+    "system_alerts_since_2912_1700z": 0,
+    "fkey_or_or_traceback_err_count": 0,
+    "f545_access_log_30dec": {
+      "total_lines": 566,
+      "login_next_200": 8,
+      "admin_303_to_login": 5,
+      "post_api_login_200": 0,
+      "post_api_login_401": 0
+    },
+    "predicted_2digit_numbers_emitted": false
+  },
+  "separate_unapproved_items": {
+    "S_DASH": "CHƯA bàn giao URL; chờ dry-run đọc đúng B-WAVE1 và khớp phiếu chấm + khung cài riêng.",
+    "GPT_OSS_CANARY": "CHƯA duyệt chạy trả phí Google/16K (giữ cấu hình cũ dừng)."
+  }
+}
