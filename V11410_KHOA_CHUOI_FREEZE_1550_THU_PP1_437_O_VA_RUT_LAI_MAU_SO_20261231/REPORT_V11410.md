@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Trả lời `6` câu hỏi hằng ngày
+## 1. Tóm tắt — Trả lời `6` câu hỏi hằng ngày
 
 1. **Tìm ra gì?**
    - Phát hiện **`3` lỗi âm thầm** trước ô live đầu tiên `2027-01-01 MN` của `Hermes v3.1`: (a) lịch gộp `freeze-and-score` lúc `16:48` (sau xổ `16:15`) sẽ tự gắn `CAPTURED_AT_OR_AFTER_DRAW`; (b) `van_hanh_hermes_v31_mot_o_live.py` đọc sai tên khóa `st_evidence_tier`/`lock_proof` thay vì `evidence_tier_bt`/`evidence_tier_st` của `shadow_v2_exporter.py` v2.2; (c) `score_paired_hermes_v31_vs_final_a` thiếu tách `bt_official_eligible` và có thể ghi `rescued_vs_a`/`lost_vs_a` từ `st_all` dù `ST` thiếu khóa 2 số. *(Vá thêm lỗi chuyển đổi `res_raw['stations'] -> rows`.)*
@@ -35,7 +35,26 @@
 
 ---
 
-## 2. Đội 1 — Vá chuỗi `freeze 15:50 → score 16:48` & mẫu số `BT/ST` cho `Hermes v3.1`
+## 2. Owner yêu cầu gì (nguyên văn)
+
+- **`2026-12-31T23:45:00+07:00` (đã ghi nguyên văn `4.386` ký tự vào `docs/SO_TUONG_TAC_OWNER.md`):**
+  1. Giữ đúng `1` kỳ `MN 2027-01-01` đã lên lịch (`0` lịch lặp), nộp đủ biên nhận `Hermes` tự sinh và khóa trước `15:45`, bản `Final A` cùng kỳ, bảng `BT/ST` theo mẫu số hợp lệ (không ép `ST` thiếu khóa vào mẫu) và chi phí thực tế.
+  2. **Hermes hết hạn 15/01/2027 — anh Tân xử lý gia hạn.** *(Rút mọi đề xuất chuyển máy khỏi danh sách ưu tiên.)*
+  3. Đính chính câu *«0/153 lượt chiều chạy trước nguồn»* trong `REPORT_V11409.md` (`5cb3e72`) theo `PRJ-RETRACTION-001` → báo `0 / N_obs` kèm giải thích phần thiếu log.
+  4. Thử nghiệm cơ chế đếm `PP-1` trên cả ca có thể cứu lẫn ca `Final A` đang thắng có thể bị mất.
+  5. Lô prompt `\$3,00` không chặn kỳ Hermes (đổi Gemini phải gắn nhãn `THỬ_PROMPT_TRÊN_MODEL_THAY_THẾ`).
+  6. `Retrain 03/01` xử lý riêng (guard hiện chưa đọc cờ, đặt cờ thôi không chặn được job).
+
+---
+
+## 3. Đào bới / phát hiện & Bằng chứng đo thật
+
+### 3.1. Ba lớp nguồn `§62` (`A60`)
+- **`OWNER_SAID`:** chỉ thị `2026-12-31T23:45:00+07:00` (mục 2).
+- **`CODE_DID`:** chỉ cập nhật `1` tệp code trên `srv2277540` (`7d2c84ff…`, `gen_out=0`, `crontab=0`, `0` lịch lặp, `/opt/shadow-v2/` nguyên vẹn `9` biên nhận), tách lịch `windows_dev` thành `10` tác vụ (`task-7251/7352/7353` + `7` daemon, hủy `task-7252`); `0` sửa `web/`; `0` ghi `vietnix`; `4/4` khóa `B-WAVE1` nguyên vẹn; `0` `git push` kho mã nội bộ.
+- **`DOC_SAID`:** hoàn tất bản rút lại `PRJ-RETRACTION-001` (`4/4` phần) cho mẫu số liên miền `REPORT_V11409.md` (`5cb3e72`, `L12/L95–L96/L231`), giữ `26/26` mã `Mục 7.A` (`0` đóng).
+
+### 3.2. Đội 1 — Vá chuỗi `freeze 15:50 → score 16:48` & mẫu số `BT/ST` cho `Hermes v3.1`
 
 - **Đồng bộ trên `srv2277540.hstgr.cloud` (`2026-12-31T23:54:25+07:00`):** chỉ cập nhật `/opt/final-shadow-v3/code/bo_chay_hermes_v31_ml_that_va_ngan_sach.py` (`old=47d3c008…` → `new=7d2c84ff59a1f024fb9548da017556d1a4c3742f90047db6b3566904b4f01856`, `sha256_exact_match=true`, `mode=0644`, `venv_py_compile_rc=0`, `sys_py_compile_rc=0`, `gen_user_import_ok=true`, **`gen_out_count=0`**, **`crontab_count=0`**, **`repeating_timers_active_count=0`**, `/opt/shadow-v2/` nguyên vẹn `2.614` tệp / `9` biên nhận).
 - **`van_hanh_hermes_v31_mot_o_live.py` (`58baeffc…`):** tách rõ `freeze` (giữa cutoff và draw) khỏi `score` (tái dùng bản đã freeze, vá chuyển đổi `res_raw['stations'] -> rows`), giữ `freeze-and-score` tương thích ngược.
@@ -52,7 +71,13 @@
 
 ---
 
-## 3. Đội 2 — Giải phẫu `PP-1` & ma trận `6` cơ chế đếm (`cứu vs mất` trên `437` ô)
+## 4. Hướng xử lý và vì sao & Đã làm gì
+
+- **Đội 1 (`freeze 15:50 → score 16:48`):** tách riêng đóng băng `Final A` trước giờ xổ `16:15` để tránh `CAPTURED_AT_OR_AFTER_DRAW`, sửa tên khóa `evidence_tier_bt`/`evidence_tier_st` khớp `shadow_v2_exporter.py` v2.2 và khóa cứng `st_ge1_official=null` / `rescued_st_official_vs_a=null` khi thiếu khóa `2` số.
+- **Đội 2 (Giải phẫu `PP-1` `437` ô):** không tự ý sửa `Final A` trước khi thử đủ `cứu vs mất` trên `3` cửa sổ rời nhau (`W_126`, `W_302`, `W_9`) và kiểm phụ `MT_ON`.
+- **Đội 3 (`PRJ-RETRACTION-001` & `RO` `Retrain 03/01`):** báo đúng mẫu số `0 / N_obs` theo từng bước + truy gốc `6` ngày `MT`; rebase bản vá `3` tệp trên đúng mã live `vietnix` trong thư mục tạm Windows (giữ `NOT_DEPLOYED`, `0` ghi đĩa `vietnix`).
+
+### 4.1. Đội 2 — Giải phẫu `PP-1` & ma trận `6` cơ chế đếm (`cứu vs mất` trên `437` ô)
 
 - **Kiểm chứng nền:** `V0` khớp `Final A` live `0/437` lệch; replay sự kiện `0` ô lệch; khôi phục đủ **`1.211` dòng** ngoài Top-10 (`354` ô).
 - **Tái hiện `2026-12-31 MN` (`bundle id=1532`, cặp live `['13','23']`, `0` AI bầu `'13'`):** `'13' = 0,3494 → 0,2970 (×0,85)` vẫn `#1`; `V5 (×0,75^3)` hạ `'13'` xuống `0,1474` (`#3`, `['23','96']` vẫn `0/2`); kể cả `×0,00` vẫn `['23','96']` (`0/2`). Chỉ `1/5` voter (`smart-ml`, `id=40046`) gắn `[CONV-DOWNGRADE]`.
@@ -80,9 +105,9 @@
 
 ---
 
-## 4. Đội 3 — Bản rút lại `PRJ-RETRACTION-001` (`4/4` phần) cho mẫu số liên miền & Kiểm `RO` `patch_fu493_pause_caller.diff`
+### 4.2. Đội 3 — Bản rút lại `PRJ-RETRACTION-001` (`4/4` phần) cho mẫu số liên miền & Kiểm `RO` `patch_fu493_pause_caller.diff`
 
-### 4.1. Bản rút lại `PRJ-RETRACTION-001` (`4/4` phần)
+### 4.2.1. Bản rút lại `PRJ-RETRACTION-001` (`4/4` phần)
 1. **Chỗ gốc:** `REPORT_V11409.md`, commit `5cb3e72`, ngày `2026-12-31`: dòng **`L12`** (Mục 1), **`L95`–`L96`** (Mục 3.4), **`L231`** (Mục 9 `F-ML`).
 2. **Nguyên văn câu sai:** `L12` *«`MT`/`MB` buổi chiều chạy trước nguồn `0/153` ngày»*; `L95` ghi `0/153` cho `rerun_post_mn` (`0` tồn tại), `ai_chain` (`150` ngày), `fallback` (`2` ngày), `t10_chot` (`150/153`), `MB auto_daily` (`0` tồn tại) và cụm tổng hợp *«`0/153` lượt chiều / `final_bundles` / `t10_chot`…»*; `L96` & `L231` lặp lại `0/153`.
 3. **Điều đúng kèm phép đo tái lập (`2026-08-01..2026-12-31`, `153` ngày, `vietnix` RO, chuẩn `§55`):**
@@ -108,7 +133,7 @@
    *(\*) `shadow_auto_eval` phát hiện thêm trong `predictions` (`01/08..13/09`). Nguyên nhân `6` ngày `MT`: `10/08` & `02/11` `FALLBACK_CLEAR` (`+73,92s`/`+86,75s`, tạo bundle `id=681/1180`); `28/08` `fallback` đặt `attempt_marker=1` rồi bị `B-STRICT` chặn, làm `ai_chain` sau đó bị `[AI_ONCE_DAILY_BLOCK]` chặn tiếp (`bundle id=786`); `11–13/08` lỡ tick `16:55` `t10_chot` (`12/08` `database is locked`, giữ `notes='auto_ai_chain'`, `id=687/692/697`).*
 4. **Quyết định dựa trên câu sai:** **không quyết định bật miền `D`, đổi lịch hay deploy `vietnix` nào bị đổi.** Giữ nguyên **chưa có lý do bật thêm dữ liệu miền `D` (`V10766` tiếp tục tắt)**.
 
-### 4.2. Kiểm `RO` `patch_fu493_pause_caller.diff` trên `vietnix`
+### 4.2.2. Kiểm `RO` `patch_fu493_pause_caller.diff` trên `vietnix`
 - `hold_flag` hiện tại: **`False` ở cả `4/4` đường dẫn** (`data/models/.retrain_pause_owner_hold` và `3` đường phụ).
 - **`3/3` tệp live trên `vietnix` có `0` tham chiếu** tới `.retrain_pause_owner_hold` / `PAUSED_BY_OWNER_HOLD` → **đặt cờ một mình KHÔNG chặn được job** nếu chưa áp bản vá `3` tệp + restart `lottery.service`.
 - **`git apply --check -v` (tempdir Windows, đã xóa sạch, `0` ghi `vietnix`):**
@@ -118,14 +143,30 @@
 
 ---
 
-## 5. Phản biện mù độc lập (Đội 4)
+## 5. Cổng kiểm & Phản biện mù độc lập (Đội 4)
 
+- **Cổng kỹ thuật:** `RM-15 Ca A/B/C PASS`, hồi quy `kiem_thu_hermes_v31_toan_dien.py PASS`, `git apply --check -v` bản rebase `0` offset / `0` fuzz / `3/3 py_compile & ast PASS`, quét bảo mật `0` cảnh báo (`0` `.py`/`.diff`).
 - **Pass 1 (`PASS_WITH_NOTES`):** phát hiện `1` lỗi gõ hạng (`#4 → #3` cho `rank_of_13` của `V5` trên `2026-12-31 MN id=1532`) và `1` ghi chú chặt chẽ (`ST 1→0 → ST_all 1→0` trên `2026-11-30 MB id=1350`); `C1/C3/C4/C5/C6/C7` đều `PASS`. **Đã sửa cả hai ngay trước Pass 2.**
 - **Pass 2:** **đã xác nhận `PASS` (`7/7`, `hard_data_contradictions=[]`)** — kết quả lưu tại [ket_qua_doi4_phan_bien_doc_lap_v11410_20261231.json](evidence/ket_qua_doi4_phan_bien_doc_lap_v11410_20261231.json).
 
 ---
 
-## 6. Theo dõi tiếp — Bảng lũy kế `26/26` mã (`Mục 7.A` · `0` đóng)
+## 6. Vướng vấp
+
+- Lô `\$3,00` `B0/B2/B4` dừng ở tiền kiểm `BLOCKED_PREFLIGHT` (`0/81`, `\$0,0000`, `401` key cục bộ cũ + `404` `google/gemini-2.5-flash`) — **không chặn kỳ Hermes**; nếu đổi Gemini phải gắn nhãn `THỬ_PROMPT_TRÊN_MODEL_THAY_THẾ`.
+- `Retrain 03/01`: `hold_flag=False` cả `4/4` đường và `3/3` tệp live chưa đọc cờ (`0` tham chiếu).
+- `12` báo cáo cũ thiếu `V11386–V11399` (`FU-551`).
+
+---
+
+## 7. Gỡ về
+
+- **`Vietnix Final A`:** `0` sửa `web/`, `0` ghi đĩa, `0` restart.
+- **`srv2277540`:** `/opt/shadow-v2/` và `9` biên nhận `SV2-WAVE1` nguyên vẹn `100%`; `0` lịch lặp; hủy `3` lịch `one-shot` (`task-7251/7352/7353`) là dừng sạch `Hermes v3.1`.
+
+---
+
+## 8. Theo dõi tiếp — Bảng lũy kế `26/26` mã (`Mục 7.A` · `0` đóng)
 
 ### A. `FINAL` (`vietnix` — `15` mã)
 - **`F-KEY`** — `NGHIỆM_THU_BAN_ĐẦU / THEO_DÕI_7_NGÀY` (`D0=26/12..31/12` ĐẠT; chờ `D+7=02/01/2027`).

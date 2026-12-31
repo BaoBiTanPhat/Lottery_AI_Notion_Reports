@@ -2,19 +2,17 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-31 23:32:56 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2027-01-01 00:01:59 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
-| `FU-550` | `TK3112` | ĐÃ THÊM `RL-128` vào `docs/SO_RUT_LAI.json` (`QD-107`) — còn ghi chú 2 | **31/12** | `OWNER_DECISION_NEEDED` |
-| `FU-547` | `SC3112` | Gia cố đăng nhập web — bốn việc: (a) dấu đăng nhập chưa có cờ Secure | **31/12** | `MEASURED_BUT_NOT_FIXED` |
 | `FU-501` | `TK0201` | G6 01/01 — ĐÃ CÀI 15/12 01:39 (cổng nguồn rỗng | **02/01** | `DEPLOYED_PENDING_LIVE_VERIFY` |
 
 ## ⚠ QUÁ HẠN — còn treo
 
-**4 mục** quá hạn còn treo trong cửa sổ; in 4 mục cũ nhất.
+**6 mục** quá hạn còn treo trong cửa sổ; in 6 mục cũ nhất.
 
 | mã | mã đọc | việc | hạn | trạng thái |
 |---|---|---|---|---|
@@ -22,6 +20,8 @@
 | `FU-496` | `UI1012` | ĐÃ CHỐT `T1-a | **QUÁ HẠN** 24/12 | `DEPLOYED_PENDING_LIVE_VERIFY` |
 | `FU-493` | `KS1312-2` | ĐÃ DỰNG & THỬ `RM-15` ĐẠT 5/5 NHÓM bản thử `Q1-B` 4 điều kiện + `Q2-a` | **QUÁ HẠN** 26/12 | `OWNER_DECISION_NEEDED` |
 | `FU-551` | `QD2612` | ĐÃ TẮT Watch | **QUÁ HẠN** 26/12 | `OWNER_DECISION_NEEDED` |
+| `FU-550` | `TK3112` | ĐÃ THÊM `RL-128` vào `docs/SO_RUT_LAI.json` (`QD-107`) — còn ghi chú 2 | **QUÁ HẠN** 31/12 | `OWNER_DECISION_NEEDED` |
+| `FU-547` | `SC3112` | Gia cố đăng nhập web — bốn việc: (a) dấu đăng nhập chưa có cờ Secure | **QUÁ HẠN** 31/12 | `MEASURED_BUT_NOT_FIXED` |
 
 > 🔒 **1 mục vận hành / an toàn máy chủ** trong cửa sổ — chỉ ghi ở kho riêng, không in ở kho công khai.
 
@@ -29,7 +29,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11409` — TRIEN KHAI CO DIEU KIEN HERMES V31 LO 3USD VA TACH 2X2 ARM1 (2026-12-31)
+**Báo cáo mới nhất:** `V11410` — KHOA CHUOI FREEZE 1550 THU PP1 437 O VA RUT LAI MAU SO (2026-12-31)
 
 ---
 
