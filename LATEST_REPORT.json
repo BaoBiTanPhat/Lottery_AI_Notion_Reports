@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-31 21:45:03",
- "tong_thu_muc": 670,
- "latest_version": "V11407",
+ "_sinh_luc_vn": "2026-12-31 23:00:47",
+ "tong_thu_muc": 671,
+ "latest_version": "V11408",
  "latest": {
-  "version": "V11407",
+  "version": "V11408",
   "ngay": "2026-12-31",
-  "chu_de": "DIEU PHOI 6 TUYEN FINAL B VA GOI HERMES",
-  "thu_muc": "V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231",
+  "chu_de": "TONG LUC 2 VPS VIETNIX HERMES VA GOC PROMPT ML",
+  "thu_muc": "V11408_TONG_LUC_2_VPS_VIETNIX_HERMES_VA_GOC_PROMPT_ML_20261231",
   "bao_cao": [
-   "V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231/REPORT_V11407.md"
+   "V11408_TONG_LUC_2_VPS_VIETNIX_HERMES_VA_GOC_PROMPT_ML_20261231/REPORT_V11408.md"
   ],
   "ngu_canh": [
-   "V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231/CONVERSATION_CONTEXT_V11407_20261231.md"
+   "V11408_TONG_LUC_2_VPS_VIETNIX_HERMES_VA_GOC_PROMPT_ML_20261231/CONVERSATION_CONTEXT_V11408_20261231.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11408",
+   "ngay": "2026-12-31",
+   "chu_de": "TONG LUC 2 VPS VIETNIX HERMES VA GOC PROMPT ML",
+   "thu_muc": "V11408_TONG_LUC_2_VPS_VIETNIX_HERMES_VA_GOC_PROMPT_ML_20261231",
+   "bao_cao": [
+    "V11408_TONG_LUC_2_VPS_VIETNIX_HERMES_VA_GOC_PROMPT_ML_20261231/REPORT_V11408.md"
+   ],
+   "ngu_canh": [
+    "V11408_TONG_LUC_2_VPS_VIETNIX_HERMES_VA_GOC_PROMPT_ML_20261231/CONVERSATION_CONTEXT_V11408_20261231.md"
+   ]
+  },
   {
    "version": "V11407",
    "ngay": "2026-12-31",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11382_AUDIT_HERMES_NGUON_MOT_NGUON_PROMPT_20261219/CONVERSATION_CONTEXT_V11382_20261219.md"
-   ]
-  },
-  {
-   "version": "V11381",
-   "ngay": "2026-12-17",
-   "chu_de": "QD106 TOTAL ML CHUYEN BO",
-   "thu_muc": "V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217",
-   "bao_cao": [
-    "V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217/REPORT_V11381.md"
-   ],
-   "ngu_canh": [
-    "V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217/CONVERSATION_CONTEXT_V11381_20261217.md"
    ]
   }
  ]

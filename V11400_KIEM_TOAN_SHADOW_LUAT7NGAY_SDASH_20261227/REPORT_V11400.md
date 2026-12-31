@@ -1669,3 +1669,10 @@ TanPhatAI cần làm: kiểm độc lập `4/4` ca lệch (`bang_66_dong` & `ket
 
 - **Báo cáo đầy đủ `V11407`:** xem [REPORT_V11407.md](../V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231/REPORT_V11407.md) (`evidence/` `6` JSON sạch, `0` `.py`/`.diff`, phản biện mù độc lập `2` lượt).
 - **Tóm tắt:** Chốt sớm gói Hermes ngoài VPS (`3/3` DB `ok`, chạy lại `9/9` ô `63/63` nhánh `rc=0`) và `Final B` sandbox (`18/18 PASS`, `437/437` khớp) + sidecar `FINAL-SC-V1` (`selftest 12/12`, `rehearsal 9/9`, `live_sc_v1=0`); tách `F-BT v2-A`/`v2-B` khỏi `ML-T1`; xác định `pick_count==1` gốc do `PB-22.0` (`Opus 15,4%→77,8%`) và `ML_TREE_META` đè `37/126` & `4/9` ô; kiểm trực tiếp `13/13` task `21:25 VN` (`7/7` daemon + `task-4825` `RUNNING`); lộ trình hậu `15/01/2027` (`0` phụ thuộc `srv2277540`). Phương án B hoãn `Retrain 03/01` vẫn `paused=false`, chờ `P1`/`P2`.
+
+---
+
+## 44. Phụ lục cập nhật `31/12 22:55 VN` — Trỏ sang `V11408` (Chỉnh đúng trọng tâm `2` VPS: `Vietnix Final A` ↔ `Hermes Final Shadow v3.0`, `9` model/key, Prompt thật/`Nguồn Phúc` `5` năm & Walk-forward ML/Liên miền)
+
+- **Báo cáo đầy đủ `V11408`:** xem [REPORT_V11408.md](../V11408_TONG_LUC_2_VPS_VIETNIX_HERMES_VA_GOC_PROMPT_ML_20261231/REPORT_V11408.md) (`evidence/` `6` JSON sạch, `0` `.py`/`.diff`, phản biện mù độc lập `2` lượt).
+- **Tóm tắt:** Nhận thẳng `SV2-WAVE1` (`9` model `81/90`) dừng `29/12 00:36 VN`, hiện `0` biên nhận sau `28/12` trên `srv2277540`; key `/etc/shadow-v2/openrouter.env` nạp `OK` dưới `shadowv2-gen` (`0o400`, `sk-or-v1=true`, `len=73`, `0` lộ ký tự). Dựng `Hermes v3.0` (`16/16 PASS`) + phiếu bật live (`\$1,50/ngày`, `\$15/đợt`). `ARM_1` (`v2-A` + clean `MN` retrain) thắng sạch (`+0,0311 AUC` walk-forward `MN`, `+5 BT TOTAL MN`); `5`-năm `5.197` ô bác bỏ `PHUC_W90_KY` (`+0,09pp`, `z=+0,14`) & `RM-10` `XS70` là bot bóng đá; `B0 6/6/7` lỗi vs `B1..B4 0/0/0`; `A2_CAP50_FULL` duy nhất `dBT>0` trên `W_126`/`W_302` & `≥0` cả `3` cửa sổ; sổ kiểm `39` dòng (`15` `CHƯA_KIỂM`, `RM-15 6/6`).

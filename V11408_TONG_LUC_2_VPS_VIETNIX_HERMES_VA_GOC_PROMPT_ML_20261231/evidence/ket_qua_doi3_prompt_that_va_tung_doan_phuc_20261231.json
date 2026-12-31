@@ -1,0 +1,3022 @@
+{
+  "schema": "doi3_mo_prompt_that_va_bang_tung_doan_phuc/1.0",
+  "version": "V11408",
+  "team": "DOI_3_MO_PROMPT_THAT_VA_PHUC",
+  "generated_at_vn": "2026-12-31T22:40:25+07:00",
+  "safety_attestation": {
+    "paid_api_cost_usd": 0.0,
+    "http_calls_made": 0,
+    "web_modified": false,
+    "vps_writes_or_restarts": false,
+    "locked_b_wave1_touched": false,
+    "live_b_modified": false,
+    "pilot_runs_modified": false,
+    "git_commit_or_push": false
+  },
+  "source_lf_sha16": {
+    "gpt_analyzer.py": "86abf4e39358e95b",
+    "shadow_v2_generator.py": "eb1092c512e961e5",
+    "chay_pilot_c_prompt_v2_1.py": "db01cb24bb1e578d"
+  },
+  "task1_real_prompt_dissection": {
+    "sample_date": "2026-12-29",
+    "token_estimation_formula": "max(ceil(chars / 3.2), ceil(utf8_bytes / 4.0))",
+    "mn_20261229_runtime_fingerprint_parity": {
+      "expected_trace_sha256": "809552d11b2e7b96b4a70dbd8630b50f1ec1ac4806cef563e32d557f37431049",
+      "rebuilt_local_sha256": "324a585f994acc0dbbaad2cd1103692e47f6de40157f15e525bc63f5e7ae7050",
+      "local_sha256_exact_match": false,
+      "expected_trace_chars": 14540,
+      "rebuilt_local_chars": 14496,
+      "char_delta_vps_minus_local": 44,
+      "delta_root_cause": "Bản web/backend/gpt_analyzer.py cục bộ chưa áp 2 nhãn F-BT trên vietnix: '(không tính: Bến Tre)' (23 ch) ở header ĐÀI XỔ HÔM NAY và ' · không tính: Bến Tre' (21 ch) ở dòng ĐIỀU KIỆN — tổng 44 ch.",
+      "with_fbt_labels_simulated_sha256": "809552d11b2e7b96b4a70dbd8630b50f1ec1ac4806cef563e32d557f37431049",
+      "with_fbt_labels_simulated_chars": 14540,
+      "with_fbt_labels_exact_match": true
+    },
+    "per_region_summary": {
+      "MN": {
+        "date": "2026-12-29",
+        "sys_base_chars": 5866,
+        "sys_base_est_tokens": 1838,
+        "user_body_chars": 3499,
+        "user_body_est_tokens": 1094,
+        "ctx_pack_chars": 584,
+        "ctx_pack_est_tokens": 196,
+        "rulebook_chars": 4533,
+        "rulebook_est_tokens": 1417,
+        "joined_pre_provider_chars": 14496,
+        "joined_pre_provider_est_tokens": 4530,
+        "joined_pre_provider_sha256": "324a585f994acc0dbbaad2cd1103692e47f6de40157f15e525bc63f5e7ae7050",
+        "phase_first_contract_active": false,
+        "phase_first_contract_models_count": 0,
+        "phase_first_contract_chars_if_on": 1343,
+        "ky_luat_hinh_thuc_chars": 252,
+        "ky_luat_hinh_thuc_in_ctx_pack": true
+      },
+      "MT": {
+        "date": "2026-12-29",
+        "sys_base_chars": 5866,
+        "sys_base_est_tokens": 1838,
+        "user_body_chars": 3859,
+        "user_body_est_tokens": 1206,
+        "ctx_pack_chars": 584,
+        "ctx_pack_est_tokens": 196,
+        "rulebook_chars": 4533,
+        "rulebook_est_tokens": 1417,
+        "joined_pre_provider_chars": 14856,
+        "joined_pre_provider_est_tokens": 4643,
+        "joined_pre_provider_sha256": "05f8f47c974303043a97039ffba297005d427223e26743b650fa59e68c1d9f81",
+        "phase_first_contract_active": false,
+        "phase_first_contract_models_count": 0,
+        "phase_first_contract_chars_if_on": 1343,
+        "ky_luat_hinh_thuc_chars": 252,
+        "ky_luat_hinh_thuc_in_ctx_pack": true
+      },
+      "MB": {
+        "date": "2026-12-29",
+        "sys_base_chars": 5866,
+        "sys_base_est_tokens": 1838,
+        "user_body_chars": 3964,
+        "user_body_est_tokens": 1239,
+        "ctx_pack_chars": 691,
+        "ctx_pack_est_tokens": 230,
+        "rulebook_chars": 4533,
+        "rulebook_est_tokens": 1417,
+        "joined_pre_provider_chars": 15068,
+        "joined_pre_provider_est_tokens": 4709,
+        "joined_pre_provider_sha256": "4fa0cbd9e4eef8cde4d7064aea6858ccab0998372b407e43eefeb9e684b15fb9",
+        "phase_first_contract_active": false,
+        "phase_first_contract_models_count": 0,
+        "phase_first_contract_chars_if_on": 1343,
+        "ky_luat_hinh_thuc_chars": 252,
+        "ky_luat_hinh_thuc_in_ctx_pack": true
+      }
+    },
+    "matrix_3_regions_x_3_models": [
+      {
+        "region": "MN",
+        "model": "claude-opus-4-6",
+        "provider_lane": "Anthropic Direct",
+        "max_tokens": 16384,
+        "system_chars": 5958,
+        "user_chars": 8618,
+        "total_chars": 14576,
+        "est_prompt_tokens": 4560,
+        "effective_sha256": "a013fdbe46937cf53d27faf9924ac9a8113087a4aa28e67786ddbb65351e2396",
+        "provider_suffix_note": "system += suffix (L3443)"
+      },
+      {
+        "region": "MN",
+        "model": "gemini-2.5-flash",
+        "provider_lane": "Google GenAI Direct",
+        "max_tokens": 65536,
+        "system_chars": 5958,
+        "user_chars": 8618,
+        "total_chars": 14576,
+        "est_prompt_tokens": 4560,
+        "effective_sha256": "a013fdbe46937cf53d27faf9924ac9a8113087a4aa28e67786ddbb65351e2396",
+        "provider_suffix_note": "system_instruction += suffix + response_mime_type=application/json (L3548-3549)"
+      },
+      {
+        "region": "MN",
+        "model": "gpt-oss-120b",
+        "provider_lane": "OpenRouter HTTP",
+        "max_tokens": 24576,
+        "system_chars": 5866,
+        "user_chars": 8690,
+        "total_chars": 14556,
+        "est_prompt_tokens": 4554,
+        "effective_sha256": "e542209b46263e5ef9357b218e838d47b4087d7e8dae085668ceb7a8a23ea877",
+        "provider_suffix_note": "user += suffix (L4031), json_object mode fallback"
+      },
+      {
+        "region": "MT",
+        "model": "claude-opus-4-6",
+        "provider_lane": "Anthropic Direct",
+        "max_tokens": 16384,
+        "system_chars": 5958,
+        "user_chars": 8978,
+        "total_chars": 14936,
+        "est_prompt_tokens": 4672,
+        "effective_sha256": "1f2e770f05a887475b0e1886e60947bb333acf5135d6670b1c2b810c4004a69e",
+        "provider_suffix_note": "system += suffix (L3443)"
+      },
+      {
+        "region": "MT",
+        "model": "gemini-2.5-flash",
+        "provider_lane": "Google GenAI Direct",
+        "max_tokens": 65536,
+        "system_chars": 5958,
+        "user_chars": 8978,
+        "total_chars": 14936,
+        "est_prompt_tokens": 4672,
+        "effective_sha256": "1f2e770f05a887475b0e1886e60947bb333acf5135d6670b1c2b810c4004a69e",
+        "provider_suffix_note": "system_instruction += suffix + response_mime_type=application/json (L3548-3549)"
+      },
+      {
+        "region": "MT",
+        "model": "gpt-oss-120b",
+        "provider_lane": "OpenRouter HTTP",
+        "max_tokens": 24576,
+        "system_chars": 5866,
+        "user_chars": 9050,
+        "total_chars": 14916,
+        "est_prompt_tokens": 4667,
+        "effective_sha256": "b64c0c97eb96e89a03bdc593ebd75871722eeb5a17d10f7da7515e935ff954ef",
+        "provider_suffix_note": "user += suffix (L4031), json_object mode fallback"
+      },
+      {
+        "region": "MB",
+        "model": "claude-opus-4-6",
+        "provider_lane": "Anthropic Direct",
+        "max_tokens": 16384,
+        "system_chars": 5958,
+        "user_chars": 9190,
+        "total_chars": 15148,
+        "est_prompt_tokens": 4738,
+        "effective_sha256": "ab0a8baab2b91f791472a629cc7bc0446e6e77baa9d87d4cad3ca43d7c580715",
+        "provider_suffix_note": "system += suffix (L3443)"
+      },
+      {
+        "region": "MB",
+        "model": "gemini-2.5-flash",
+        "provider_lane": "Google GenAI Direct",
+        "max_tokens": 65536,
+        "system_chars": 5958,
+        "user_chars": 9190,
+        "total_chars": 15148,
+        "est_prompt_tokens": 4738,
+        "effective_sha256": "ab0a8baab2b91f791472a629cc7bc0446e6e77baa9d87d4cad3ca43d7c580715",
+        "provider_suffix_note": "system_instruction += suffix + response_mime_type=application/json (L3548-3549)"
+      },
+      {
+        "region": "MB",
+        "model": "gpt-oss-120b",
+        "provider_lane": "OpenRouter HTTP",
+        "max_tokens": 24576,
+        "system_chars": 5866,
+        "user_chars": 9262,
+        "total_chars": 15128,
+        "est_prompt_tokens": 4733,
+        "effective_sha256": "210f96acb6b9764bfde431f86a3ea45be6eea3b2a3da9e9ddba51c4c3424c457",
+        "provider_suffix_note": "user += suffix (L4031), json_object mode fallback"
+      }
+    ],
+    "blocks_table_mn_20261229": [
+      {
+        "block_name": "SYSTEM_PROMPT_THUAN (SP-5.0 + rules skip=6, confirm=8)",
+        "source_ref": "web/backend/gpt_analyzer.py:688-808, 2009-2099",
+        "chars_mn_2912": 5866,
+        "est_tokens_mn_2912": 1838,
+        "role": "LUẬT_CHỌN_SỐ",
+        "flags": [
+          "MÂU_THUẪN",
+          "TRÙNG",
+          "DƯ_TOKEN"
+        ],
+        "detail": "Vừa ghi nguyên tắc 'TỐI ĐA 2 số', vừa ép 'CHỐT HẠ 1 SỐ' (Strength ≥ 8 sau rules 6/8); ví dụ 1 gợi cặp đảo gương 64↔46 trái _KY_LUAT_HINH_THUC; chứa mẫu JSON + ví dụ dài ~36% prompt; ghi 'CHỐT HẠ' ngược lệnh cấm ở Rulebook §14 & CTX-20.0."
+      },
+      {
+        "block_name": "Khối NGÀY/MIỀN/ĐÀI + ĐIỀU KIỆN trung lập",
+        "source_ref": "web/backend/gpt_analyzer.py:2492-2501, 951-980",
+        "chars_mn_2912": 1088,
+        "est_tokens_mn_2912": 349,
+        "role": "DỮ_LIỆU_NGỮ_CẢNH",
+        "flags": [
+          "SẠCH"
+        ],
+        "detail": "Ghi đúng miền, thứ, đài đủ điều kiện (đã loại Bến Tre thứ Ba MN), hạn chốt, giờ xổ, nền b và trạng thái bằng chứng 2020–2026."
+      },
+      {
+        "block_name": "DỮ LIỆU NGUỒN (đủ số đã xổ → đuôi)",
+        "source_ref": "web/backend/gpt_analyzer.py:2502-2578, 934-949",
+        "chars_mn_2912": 1077,
+        "est_tokens_mn_2912": 337,
+        "role": "DỮ_LIỆU_NGỮ_CẢNH",
+        "flags": [
+          "SẠCH"
+        ],
+        "detail": "Ghi trung thực từng đài/giải nguồn (MN: D-1; MT: MN D + D-1; MB: MN/MT D + D-1) kèm '→ đuôi'. Không chứa rổ số/thành tích."
+      },
+      {
+        "block_name": "KẾT QUẢ NGÀY TRƯỚC (Phase 17) + LỊCH SỬ ĐÀI (V2.4 Phase 3)",
+        "source_ref": "web/backend/gpt_analyzer.py:2820-2840, 2991-3048",
+        "chars_mn_2912": 456,
+        "est_tokens_mn_2912": 143,
+        "role": "DỮ_LIỆU_NGỮ_CẢNH",
+        "flags": [
+          "TRÙNG",
+          "DƯ_TOKEN"
+        ],
+        "detail": "ĐB ngày trước của đài nguồn bị lặp lại với khối DỮ LIỆU NGUỒN (V11392 đo 46 dòng ĐB trùng); 3 kỳ lịch sử đài lấy theo ngày gần nhất CHƯA lọc đúng thứ (V11392: 26/147 dòng lệch thứ tại 11/21 miền-ngày)."
+      },
+      {
+        "block_name": "YÊU CẦU (6 mục cuối create_analysis_prompt)",
+        "source_ref": "web/backend/gpt_analyzer.py:3076-3103",
+        "chars_mn_2912": 841,
+        "est_tokens_mn_2912": 274,
+        "role": "KỶ_LUẬT_ĐỊNH_DẠNG",
+        "flags": [
+          "MÂU_THUẪN",
+          "TRÙNG"
+        ],
+        "detail": "Mục 6 vẫn đòi 'Đưa ra CHỐT HẠ rõ ràng' trong khi CTX-20.0 & Rulebook §14 cấm từ 'chốt hạ'; lặp lại ràng buộc miền."
+      },
+      {
+        "block_name": "CTX-20.0 (nguyên tắc trình bày + _KY_LUAT_HINH_THUC)",
+        "source_ref": "web/backend/gpt_analyzer.py:640-645, 982-998",
+        "chars_mn_2912": 584,
+        "est_tokens_mn_2912": 196,
+        "role": "KỶ_LUẬT_ĐỊNH_DẠNG",
+        "flags": [
+          "MÂU_THUẪN",
+          "TRÙNG"
+        ],
+        "detail": "Chứa lệnh cấm 'chốt hạ' (đối nghịch System/Yêu cầu) và câu 'Không có evidence độc lập → chỉ chốt 1 số chính.' tạo lực hút về 1 số; cấm biến thể đảo/±1 (đối nghịch ví dụ 64↔46 trong System)."
+      },
+      {
+        "block_name": "REASONING_RULEBOOK_THUAN (RR-18.0, 14 mục)",
+        "source_ref": "web/backend/gpt_analyzer.py:810-901",
+        "chars_mn_2912": 4533,
+        "est_tokens_mn_2912": 1417,
+        "role": "LUẬT_CHỌN_SỐ",
+        "flags": [
+          "MÂU_THUẪN",
+          "TRÙNG",
+          "DƯ_TOKEN"
+        ],
+        "detail": "Lặp lại nhiều ý từ System (§2 độ rộng, §3 hội tụ, §9 giải nguồn); §12 đòi 'confidence = CAO khi 1 số mạnh' mâu thuẫn trực tiếp §1/§4 cấm MB bắt đầu từ HIGH; §13 ghi 'BẮT BUỘC' rồi mở ngoặc 'parser bỏ qua nếu thiếu' và liệt kê khóa không có trong mẫu JSON System; §14 cấm 'chốt hạ' và áp trần 52%/60% không khớp nhãn chữ."
+      },
+      {
+        "block_name": "PHASE_FIRST_JSON_CONTRACT (đang TẮT toàn bộ)",
+        "source_ref": "web/backend/gpt_analyzer.py:1236-1270",
+        "chars_mn_2912": 0,
+        "est_tokens_mn_2912": 0,
+        "role": "KỶ_LUẬT_ĐỊNH_DẠNG",
+        "flags": [
+          "BỊ_GHI_ĐÈ"
+        ],
+        "detail": "Hiện PHASE_FIRST_CONTRACT_MODELS = set() (0 model active). Nếu bật sẽ thêm 1343 ký tự (~420 tok) và xung đột cấu trúc khóa phụ với mẫu JSON System."
+      },
+      {
+        "block_name": "Hậu tố gọi hãng (Anthropic / Google / OpenRouter)",
+        "source_ref": "web/backend/gpt_analyzer.py:3443, 3548-3549, 4031",
+        "chars_mn_2912": 92,
+        "est_tokens_mn_2912": 29,
+        "role": "KỶ_LUẬT_ĐỊNH_DẠNG",
+        "flags": [
+          "TRÙNG",
+          "BỊ_GHI_ĐÈ"
+        ],
+        "detail": "Nối SAU điểm băm runtime_prompt_sha256 (Q12 C3(a)): Anthropic/Google nối vào system, OpenRouter nối vào user; không nằm trong vân tay trace!"
+      }
+    ],
+    "cross_compare_shadow_v2_and_pilot": {
+      "FINAL_PB22_MN_2912_dynamic": {
+        "total_chars": 14496,
+        "est_tokens": 4530,
+        "note": "Bao gồm SP-5.0(rules 6/8) + dữ liệu nguồn + lịch sử + CTX-20.0 + RR-18.0 (chưa cộng hậu tố hãng ~90 ký tự)."
+      },
+      "SH_P0_CONTROL": {
+        "source_ref": "docs/phien_20261223/shadow_v2_doc_lap/shadow_v2_generator.py:381-421",
+        "total_chars": 1185,
+        "est_tokens": 371,
+        "ratio_vs_pb22": 0.082,
+        "discipline": "Chọn 2 số khác nhau từ bảng 12 ứng viên f7/f30/gan/mom/cross7, JSON phẳng duy nhất."
+      },
+      "SH_P1_PHUC_DISCIPLINE": {
+        "source_ref": "docs/phien_20261223/shadow_v2_doc_lap/shadow_v2_generator.py:397-421",
+        "total_chars": 1329,
+        "est_tokens": 416,
+        "ratio_vs_pb22": 0.092,
+        "discipline": "Bổ sung kỷ luật học Phúc: cấm đảo/±1, bắt buộc đủ 2 số từ đúng 12 ứng viên."
+      },
+      "PILOT_P_FINAL_GOC_MN_DAY1": {
+        "source_ref": "docs/phien_20261223/sandbox_pilot_c_prompt/chay_pilot_c_prompt_v2_1.py:117-120, 203-289",
+        "system_chars": 5952,
+        "user_chars": 9016,
+        "total_chars": 14968,
+        "est_tokens": 4678,
+        "clause_chars": 139,
+        "note": "REGIME_0 trên ngày 1 MN (AST SP-5.0 ngưỡng 7, thiếu priority_meta); từ MT 29/12 chuyển sang REGIME_1 động."
+      },
+      "PILOT_P_C1_MN_DAY1": {
+        "source_ref": "docs/phien_20261223/sandbox_pilot_c_prompt/chay_pilot_c_prompt_v2_1.py:121-126, 203-289",
+        "system_chars": 5952,
+        "user_chars": 9340,
+        "total_chars": 15292,
+        "est_tokens": 4779,
+        "clause_chars": 463,
+        "note": "Khác P_FINAL_GOC đúng 1 điều khoản số phụ; chưa có khóa vật lý #1 trước khi xét #2."
+      }
+    },
+    "raw_texts_by_region_in_memory_only_lengths": {
+      "MN": {
+        "sys_base": 5866,
+        "user_body": 3499,
+        "ctx_pack": 584,
+        "rulebook": 4533,
+        "full_user_pre_provider": 8618,
+        "joined_pre_provider": 14496
+      },
+      "MT": {
+        "sys_base": 5866,
+        "user_body": 3859,
+        "ctx_pack": 584,
+        "rulebook": 4533,
+        "full_user_pre_provider": 8978,
+        "joined_pre_provider": 14856
+      },
+      "MB": {
+        "sys_base": 5866,
+        "user_body": 3964,
+        "ctx_pack": 691,
+        "rulebook": 4533,
+        "full_user_pre_provider": 9190,
+        "joined_pre_provider": 15068
+      }
+    }
+  },
+  "task1_ai_failure_4_cause_classification": {
+    "snapshot_counts_core3_20260406_20261229": {
+      "gemini-2.5-flash|PRE_PB22_0406_1203": {
+        "0_num": 1,
+        "1_num": 0,
+        "2_dup": 3,
+        "2_ok": 720,
+        "gt2": 0
+      },
+      "gpt-oss-120b|PRE_PB22_0406_1203": {
+        "0_num": 13,
+        "1_num": 31,
+        "2_dup": 1,
+        "2_ok": 635,
+        "gt2": 0
+      },
+      "claude-opus-4-6|PRE_PB22_0406_1203": {
+        "0_num": 1,
+        "1_num": 51,
+        "2_dup": 2,
+        "2_ok": 414,
+        "gt2": 0
+      },
+      "claude-opus-4-6|POST_PB22_1204_1229": {
+        "0_num": 0,
+        "1_num": 57,
+        "2_dup": 0,
+        "2_ok": 21,
+        "gt2": 0
+      },
+      "gemini-2.5-flash|POST_PB22_1204_1229": {
+        "0_num": 0,
+        "1_num": 14,
+        "2_dup": 0,
+        "2_ok": 64,
+        "gt2": 0
+      },
+      "gpt-oss-120b|POST_PB22_1204_1229": {
+        "0_num": 1,
+        "1_num": 20,
+        "2_dup": 0,
+        "2_ok": 57,
+        "gt2": 0
+      }
+    },
+    "post_pb22_180_raw_secondary_breakdown": {
+      "claude-opus-4-6|1_num|sec_null": 46,
+      "claude-opus-4-6|2_ok|distinct": 14,
+      "gemini-2.5-flash|1_num|sec_empty_str": 10,
+      "gemini-2.5-flash|1_num|sec_null": 3,
+      "gemini-2.5-flash|2_ok|distinct": 47,
+      "gpt-oss-120b|0_num|empty_or_err": 1,
+      "gpt-oss-120b|1_num|key_missing": 1,
+      "gpt-oss-120b|1_num|sec_null": 15,
+      "gpt-oss-120b|2_ok|distinct": 43
+    },
+    "dup_rows_core3_20260406_20261229": [
+      {
+        "id": 21681,
+        "date": "2026-07-07",
+        "region": "MB",
+        "model": "claude-opus-4-6",
+        "numbers": [
+          "42",
+          "42"
+        ]
+      },
+      {
+        "id": 24104,
+        "date": "2026-07-26",
+        "region": "MN",
+        "model": "gemini-2.5-flash",
+        "numbers": [
+          "43",
+          "43"
+        ]
+      },
+      {
+        "id": 24369,
+        "date": "2026-07-28",
+        "region": "MN",
+        "model": "gemini-2.5-flash",
+        "numbers": [
+          "96",
+          "96"
+        ]
+      },
+      {
+        "id": 24631,
+        "date": "2026-07-30",
+        "region": "MN",
+        "model": "gemini-2.5-flash",
+        "numbers": [
+          "98",
+          "98"
+        ]
+      },
+      {
+        "id": 29679,
+        "date": "2026-09-06",
+        "region": "MT",
+        "model": "claude-opus-4-6",
+        "numbers": [
+          "20",
+          "20"
+        ]
+      },
+      {
+        "id": 32157,
+        "date": "2026-09-30",
+        "region": "MB",
+        "model": "gpt-oss-120b",
+        "numbers": [
+          "64",
+          "64"
+        ]
+      }
+    ],
+    "dup_rows_all_models_20260406_20261229_count": 19,
+    "empty_rows_core3_20260406_20261229_count": 16,
+    "empty_rows_core3_sample": [
+      {
+        "id": 13477,
+        "date": "2026-05-14",
+        "region": "MN",
+        "model": "gpt-oss-120b",
+        "status": "LOSE"
+      },
+      {
+        "id": 13631,
+        "date": "2026-05-15",
+        "region": "MN",
+        "model": "gpt-oss-120b",
+        "status": "LOSE"
+      },
+      {
+        "id": 19924,
+        "date": "2026-06-25",
+        "region": "MT",
+        "model": "gpt-oss-120b",
+        "status": "LOSE"
+      },
+      {
+        "id": 26779,
+        "date": "2026-08-15",
+        "region": "MT",
+        "model": "gpt-oss-120b",
+        "status": "LOSE"
+      },
+      {
+        "id": 28982,
+        "date": "2026-09-01",
+        "region": "MN",
+        "model": "gpt-oss-120b",
+        "status": "LOSE"
+      },
+      {
+        "id": 30082,
+        "date": "2026-09-09",
+        "region": "MT",
+        "model": "gpt-oss-120b",
+        "status": "LOSE"
+      },
+      {
+        "id": 32310,
+        "date": "2026-10-02",
+        "region": "MT",
+        "model": "gemini-2.5-flash",
+        "status": "LOSE"
+      },
+      {
+        "id": 32950,
+        "date": "2026-10-09",
+        "region": "MB",
+        "model": "gpt-oss-120b",
+        "status": "LOSE"
+      }
+    ],
+    "four_cause_matrix": [
+      {
+        "failure_mode": "Trả 1 số (thiếu số phụ)",
+        "observed_evidence": "Snapshot 04–29/12: opus 57/78 (73,1%), gpt-oss 20/78 (25,6%), gemini 14/78 (17,9%). Kiểm JSON thô 180 lượt 04–23/12: 64/75 trả sec=null, 10/75 trả sec='', 1/75 thiếu khóa, 0/75 parser làm rơi!",
+        "primary_cause": "PROMPT",
+        "secondary_cause": "PROVIDER (xu hướng tuân thủ cẩn trọng khác nhau giữa Opus vs Gemini)",
+        "ruled_out_causes": "PARSER = 0/75; CAT_TOKEN = 0/75",
+        "fix_status": "Đề xuất F-PROMPT-A (chưa cài) / bậc B1–B2"
+      },
+      {
+        "failure_mode": "Đổi số #1 khi đổi điều khoản số phụ (Pilot Opus REGIME_1)",
+        "observed_evidence": "4/8 cặp đổi #1 (v21b:2026-12-29:MT:claude-opus-4-6, v21b:2026-12-30:MT:claude-opus-4-6, v21b:2026-12-31:MT:claude-opus-4-6, v21b:2026-12-31:MB:claude-opus-4-6): cả 4/4 đều rút từ near_miss_shortlist của GOC; BT đổi 5/8 → 3/8 (mất 2, giữ 2), ST≥1 giữ 5/8 → 5/8 (cứu 2 ca). Ghi nhận cùng AWS provider 8/8.",
+        "primary_cause": "PROMPT",
+        "secondary_cause": "PROVIDER (nhiễu lấy mẫu temperature=0.2; strength 4.5–5.5 pha MIXED)",
+        "ruled_out_causes": "PARSER = 0; CAT_TOKEN = 0",
+        "fix_status": "Cần bậc B2 (khóa vật lý #1 trước khi xét #2, cấm đổi #1 ở bước 2)"
+      },
+      {
+        "failure_mode": "Cặp trùng ['XX','XX']",
+        "observed_evidence": "6 dòng ở 3 AI lõi (19 dòng mọi model) giai đoạn 06/04–29/12; 100% ở PRE_PB22 (0 dòng POST_PB22). Mã main.py cũ cộng đúp top1+top2 cho cùng 1 số (0,1969 thay vì 0,1053 trên ca thử).",
+        "primary_cause": "PARSER",
+        "secondary_cause": "PROMPT (không có điều khoản khử trùng rõ trong hệ cũ)",
+        "ruled_out_causes": "CAT_TOKEN = 0",
+        "fix_status": "Bản vá F-PROMPT-C (chưa cài) khử trùng ở đầu vào TOTAL"
+      },
+      {
+        "failure_mode": "Trễ / Rỗng / JSON cụt giữa chừng",
+        "observed_evidence": "16 dòng 0-số ở 3 AI lõi (gpt-oss: 13 PRE + 1 POST; opus: 1 PRE; gemini: 1 PRE). Lịch sử glm-5.2/deepseek cho thấy reasoning tokens đốt trần 24.576 gây finish=length (char 0 / cắt giữa JSON).",
+        "primary_cause": "CAT_TOKEN",
+        "secondary_cause": "PROVIDER (timeout/429/402/503) & PARSER (V11158 đã vá thừa dấu '{' đầu cho glm-5.2)",
+        "ruled_out_causes": "PROMPT (không yêu cầu bỏ trống)",
+        "fix_status": "Đã nâng trần max_tokens (gpt-oss 24.576, gemini 65.536) + V11158; theo dõi reasoning_tokens & timeout"
+      }
+    ]
+  },
+  "task2_phuc_8_group_audit_table": [
+    {
+      "group_id": "PHUC-01",
+      "name": "Loại đài Bến Tre thứ Ba MN",
+      "source_ref": "BAO_CAO_B1_PHUC.md / V11394 / V11395 / F-BT",
+      "extra_info": "Đảm bảo tập đài dự đoán và chấm điểm khớp đúng thị trường thực tế (không tính đài không nhận cược).",
+      "trigger": "Mọi kỳ region == MN và weekday == Thứ Ba.",
+      "data_used": "Lịch đài chuẩn theo miền × thứ (không dùng kết quả tương lai).",
+      "overlap_final_a": "Đã tích hợp ở F-BT (chấm/header) & B-WAVE1; vẫn cần bảo toàn ở mọi prompt mới.",
+      "category": "KỶ_LUẬT_PHIẾU",
+      "counterexample_or_oos": "Trước F-BT, lịch sử MN thứ Ba dính đuôi Bến Tre làm phồng tập mẫu nền và chèn đài thừa vào prompt.",
+      "verdict": "GIỮ"
+    },
+    {
+      "group_id": "PHUC-02",
+      "name": "Khuôn JSON phẳng 2 số khác nhau, cấm bịa ngoài dữ kiện",
+      "source_ref": "PROMPT_NGUON_PHUC.md:L16-L31",
+      "extra_info": "Hợp đồng trả phiếu máy đọc gọn, tách reason riêng từng số, cấm bịa số ngoài bảng dữ kiện.",
+      "trigger": "Mọi lượt gọi AI sinh cặp dự đoán.",
+      "data_used": "Schema JSON đầu ra & danh sách ứng viên trong prompt.",
+      "overlap_final_a": "Khác PB-22.0 hiện hành (PB-22.0 dùng JSON lồng 4 tầng + câu ép 1 số + ví dụ đảo 64↔46).",
+      "category": "KỶ_LUẬT_PHIẾU",
+      "counterexample_or_oos": "Giúp tránh lỗi cặp trùng/thiếu khóa; riêng yêu cầu 'ép đủ 2 số' cần kết hợp cấm bịa (nếu không có căn cứ độc lập thì để null, không bịa). Bản gốc Phúc dòng 592 ép chọn từ bảng max-100 nên AI vẫn có thể bịa lý do nếu dữ kiện phẳng.",
+      "verdict": "TÁCH"
+    },
+    {
+      "group_id": "PHUC-03",
+      "name": "Confidence thang 0–10 với bắt buộc c1 > c2 (cấm bằng điểm)",
+      "source_ref": "PROMPT_NGUON_PHUC.md:L28-L32",
+      "extra_info": "Buộc AI phân biệt rõ thứ bậc niềm tin giữa #1 (bạch thủ) và #2 (phụ), chấm trung thực 0.5–3 khi yếu.",
+      "trigger": "Khi AI xuất cả 2 số.",
+      "data_used": "Đánh giá chủ quan của AI trên bằng chứng trong prompt.",
+      "overlap_final_a": "Một phần (PB-22.0 có strength 0–10 chung cả lượt, KHÔNG có điểm riêng từng số c1/c2).",
+      "category": "KỶ_LUẬT_PHIẾU",
+      "counterexample_or_oos": "Khắc phục mơ hồ giữa số chính và phụ; tuy nhiên c1 > c2 là thang thứ tự nội bộ, KHÔNG phải xác suất trúng hiệu chuẩn (calibration). Không dùng c1 làm trọng số tiền thật nếu chưa kiểm chứng ngoài mẫu.",
+      "verdict": "TÁCH"
+    },
+    {
+      "group_id": "PHUC-04",
+      "name": "Cảnh báo 'max 100 số in-sample' & chống lặp kỳ cùng thứ trước",
+      "source_ref": "PROMPT_NGUON_PHUC.md:L9-L15 · BAO_CAO_B1_PHUC.md §3 & §6.1",
+      "extra_info": "Nhắc AI rằng chọn max trong 100 số sẽ hồi quy về nền; chặn máy móc nếu 2 kỳ cùng thứ trước cùng số đều trượt.",
+      "trigger": "Luôn ghi cảnh báo trong system; chặn lặp kích hoạt khi đủ ≥2 kỳ cùng thứ trước cùng số đều LOSE.",
+      "data_used": "Lịch sử predictions_main cùng thứ (trong mã Phúc).",
+      "overlap_final_a": "FINAL A có cảnh báo chưa kiểm chứng ở khối ĐIỀU KIỆN nhưng không có luật chống lặp số trượt 2 kỳ.",
+      "category": "TRỘN_HỖN_HỢP (Cảnh báo thống kê = KỶ_LUẬT_PHIẾU; Chống lặp/win-stay-lose-shift = SOI_CẦU)",
+      "counterexample_or_oos": "B1 §3 đo 0/84 lượt kích hoạt chống lặp vì AI tự làm 'thắng giữ, thua đổi' (0/42 chọn lại sau thua, 17/21 sau thắng). V11212 đã bác giả thuyết lô rơi/bạc nhớ ⇒ thắng-giữ-thua-đổi không có lợi thế ngoài mẫu. Phần cảnh báo hồi quy nên GIỮ; luật chống lặp/đổi số theo kết quả cũ nên BỎ.",
+      "verdict": "TÁCH"
+    },
+    {
+      "group_id": "PHUC-05",
+      "name": "Yêu cầu 2 tổ hợp tín hiệu độc lập cho 2 số",
+      "source_ref": "PROMPT_NGUON_PHUC.md:L33-L34",
+      "extra_info": "Ngăn việc cả 2 số cùng bám 1 chỉ báo duy nhất (tránh cùng sai một lượt).",
+      "trigger": "Khi AI chọn số thứ 2.",
+      "data_used": "Tập dữ kiện đầu vào trong prompt.",
+      "overlap_final_a": "Trùng tinh thần _KY_LUAT_HINH_THUC của FINAL A (cấm biến thể đảo/±1, đòi evidence độc lập).",
+      "category": "KỶ_LUẬT_PHIẾU",
+      "counterexample_or_oos": "Thực tế Pilot Opus REGIME_1 (n=8): khi cho phép #2 có điều kiện mà thiếu khóa vật lý #1, AI đổi #1 ở 4/8 cặp. Chỉ GIỮ khi gắn kèm bước khóa cứng #1 trước khi xét #2.",
+      "verdict": "GIỮ"
+    },
+    {
+      "group_id": "PHUC-06",
+      "name": "Cô lập không đưa dữ liệu miền nguồn (chỉ tự học miền đích)",
+      "source_ref": "PROMPT_NGUON_PHUC.md:L10-L13 · BAO_CAO_B1_PHUC.md §5.2",
+      "extra_info": "Loại bỏ hoàn toàn dữ liệu miền nguồn (D/D-1 của miền khác) để không bị neo vào số vừa xổ nơi khác.",
+      "trigger": "Mọi lượt dự đoán.",
+      "data_used": "Chỉ lịch sử của chính miền đích.",
+      "overlap_final_a": "NGƯỢC hẳn FINAL A (FINAL A bơm MN D cho MT, MN/MT D cho MB, và D-1 cả 3 miền).",
+      "category": "SOI_CẦU",
+      "counterexample_or_oos": "Đo trên W_120 (B1 §6.1): trong cửa sổ 53,2/41,9/32,0% (+8,6đ trên nền) nhưng ngoài mẫu 84 kỳ tụt còn 27/84 = 32,1% (−1,7đ so nền 33,8%). Kiểm nguồn xổ 2020–2026 không thấy lợi thế liên miền nhưng cô lập miền đích thuần túy cũng không thắng nền ⇒ nếu muốn so cô lập miền nguồn với cross-region phải thử trong sandbox riêng.",
+      "verdict": "CẦN_THỬ"
+    },
+    {
+      "group_id": "PHUC-07",
+      "name": "Bảng 90 kỳ cùng thứ + lift / Bonferroni Xiên 2 (ghép số #2 theo #1)",
+      "source_ref": "PROMPT_NGUON_PHUC.md:L46-L70 · BAO_CAO_B1_PHUC.md §4",
+      "extra_info": "Cung cấp tỷ lệ cùng về cùng 1 đài, tỷ lệ nền, lift và p-value Bonferroni cho các ứng viên số #2 ghép với #1.",
+      "trigger": "Sau khi số #1 (BT) đã được chốt.",
+      "data_used": "90 kỳ cùng thứ gần nhất cấp đài-ngày (strict < T).",
+      "overlap_final_a": "KHÔNG có trong prompt FINAL A (FINAL A dùng Pair Correlation cũ đã gỡ ở PB-22.0; xiên trong web tính riêng).",
+      "category": "SOI_CẦU",
+      "counterexample_or_oos": "B1 §4.2 lộ lỗi DOC≠CODE 81/84 (bản 11/10 không dùng số #2 của AI mà ghi đè bằng cung_dai_90). Kiểm định ngoài mẫu mới của Đội 3 trên W_302 / W_126 / W_9 (mục 3 bên dưới) đo trực tiếp cả BT, ST≥1 và Xiên 2 cùng đài so với nền hypergeometric (RM-18).",
+      "verdict": "BỎ (ghi nhận kết quả thực nghiệm tại Nhiệm vụ 3)"
+    },
+    {
+      "group_id": "PHUC-08",
+      "name": "Top-8 XS70 / P120 / P2 / P3 + Lô 3 số + tom_tat ≤ 25 từ + cầu cược ee88",
+      "source_ref": "GIAI_THICH_XS70.md · XS70_code_trich.py · PROMPT_NGUON_PHUC.md:L37-L38, L75-L100",
+      "extra_info": "Gộp nhiều mảnh khác nguồn gốc: XS70 + ee88/1xbet, bảng P120/P2/P3, luật Lô 3 số 90 kỳ, tóm tắt ≤25 từ lời thường.",
+      "trigger": "Khác nhau hoàn toàn theo từng mảnh con.",
+      "data_used": "XS70/ee88 dùng match_odds_history bóng đá live (KHÔNG phải xổ số!); P120/Lô 3 dùng 90–120 kỳ cùng thứ.",
+      "overlap_final_a": "XS70/ee88 hoàn toàn NGOÀI MIỀN xổ số; Lô 3 số không thuộc phạm vi BT/ST; tom_tat ≤25 từ là lớp UX hiển thị.",
+      "category": "NGOÀI_MIỀN / SOI_CẦU / UX_TRÌNH_BÀY",
+      "counterexample_or_oos": "PHÁT HIỆN RM-10: GIAI_THICH_XS70.md và XS70_code_trich.py là bot cá cược bóng đá 'Xỉu Muộn 70' phút 68–70 O/U + đặt lệnh EE88/1xBet — tuyệt đối KHÔNG đưa vào hệ xổ số (BỎ). P120 bị lỗi đếm nháy thành kỳ (B1 §6.2: 141 chỗ/78 hồ sơ AI đọc nhầm) + đếm đôi 25 dòng đài trùng (20/84 bảng) (BỎ). Lô 3 số khác sản phẩm (TÁCH riêng nếu sau này cần). tom_tat ≤25 từ không thuật ngữ chỉ là lớp giao diện người đọc (TÁCH sang frontend, cấm bắt AI cắt chữ làm mất căn cứ kỹ thuật).",
+      "verdict": "BỎ (riêng tom_tat ≤25 từ & Lô 3 số: TÁCH khỏi lõi BT/ST)"
+    }
+  ],
+  "task3_phuc_oos_backtest_w302_w126_w9": {
+    "anti_leakage_attestation": "100% strictly d < T, Bến Tre thứ Ba MN bị loại cả trong lịch sử lẫn khi chấm, chuẩn hoá alias đài.",
+    "baseline_formulas_rm18": {
+      "BT": "u / 100",
+      "ST_ge1": "1 - ((100 - u) * (99 - u)) / 9900 (hypergeometric không hoàn lại)",
+      "XIEN2_CUNG_DAI": "tỷ lệ cặp trong C(100,2)=4950 cặp phân biệt có >=1 đài trong play(T) chứa cả 2 số"
+    },
+    "rm21_note": "Các cột z_vs_base_unadj chưa nhân VIF theo cụm ngày vì chưa đo VIF riêng cho từng thước; không mượn VIF=2.92.",
+    "in_sample_vs_oos_collapse_w90_ky": {
+      "in_sample_total_station_days": 39330,
+      "in_sample_bt_hits": 17843,
+      "in_sample_bt_rate_pct": 45.37,
+      "in_sample_base_pct": 32.38,
+      "in_sample_edge_pp": 12.99,
+      "in_sample_note": "Cửa sổ 90 kỳ chồng lấn giữa các ngày liên tiếp — chỉ mô tả hiện tượng chọn max-100 in-sample.",
+      "oos_437_bt_rate_pct": 38.44,
+      "oos_437_base_pct": 32.6,
+      "oos_437_edge_pp": 5.84,
+      "oos_5yr_total_bt_rate_pct": 32.36,
+      "oos_5yr_total_base_pct": 32.27,
+      "oos_5yr_total_edge_pp": 0.09,
+      "oos_5yr_total_z": 0.14
+    },
+    "five_year_independent_audit_2022_2026": {
+      "total_2022_2026": {
+        "n_cells": 5197,
+        "base_bt_pct": 32.27,
+        "w90_ky_bt_pct": 32.36,
+        "w90_ky_bt_delta_pp": 0.09,
+        "w90_ky_bt_z": 0.14,
+        "w90_nhay_bt_pct": 30.92,
+        "w90_nhay_bt_delta_pp": -1.35,
+        "w90_nhay_bt_z": -2.11,
+        "base_st_pct": 53.71,
+        "w90_ky_st_pct": 53.86,
+        "w90_ky_st_delta_pp": 0.15,
+        "w90_ky_st_z": 0.22,
+        "base_xien2_pct": 6.18,
+        "w90_ky_top2_xien2_pct": 5.96,
+        "w90_ky_top2_xien2_z": -0.64,
+        "w90_ky_cungdai_xien2_pct": 6.06,
+        "w90_ky_cungdai_xien2_delta_pp": -0.12,
+        "w90_ky_cungdai_xien2_z": -0.35
+      },
+      "pre_w302_2022_to_2026_07_31": {
+        "n_cells": 4760,
+        "base_bt_pct": 32.24,
+        "w90_ky_bt_pct": 31.81,
+        "w90_ky_bt_delta_pp": -0.44,
+        "w90_ky_bt_z": -0.65,
+        "w90_nhay_bt_pct": 30.61,
+        "w90_nhay_bt_delta_pp": -1.63,
+        "w90_nhay_bt_z": -2.45,
+        "base_st_pct": 53.67,
+        "w90_ky_st_pct": 53.49,
+        "w90_ky_st_delta_pp": -0.18,
+        "w90_ky_st_z": -0.26,
+        "base_xien2_pct": 6.17,
+        "w90_ky_top2_xien2_pct": 5.92,
+        "w90_ky_top2_xien2_z": -0.71,
+        "w90_ky_cungdai_xien2_pct": 5.92,
+        "w90_ky_cungdai_xien2_delta_pp": -0.25,
+        "w90_ky_cungdai_xien2_z": -0.71
+      },
+      "by_year": {
+        "2022": {
+          "n_cells": 1038,
+          "base_bt_pct": 32.13,
+          "w90_ky_bt_pct": 31.31,
+          "w90_ky_bt_delta_pp": -0.82,
+          "w90_ky_bt_z": -0.58,
+          "w90_nhay_bt_pct": 30.44,
+          "w90_nhay_bt_delta_pp": -1.69,
+          "w90_nhay_bt_z": -1.18,
+          "base_st_pct": 53.53,
+          "w90_ky_st_pct": 53.85,
+          "w90_ky_st_delta_pp": 0.32,
+          "w90_ky_st_z": 0.21,
+          "base_xien2_pct": 6.15,
+          "w90_ky_top2_xien2_pct": 6.65,
+          "w90_ky_top2_xien2_z": 0.67,
+          "w90_ky_cungdai_xien2_pct": 5.39,
+          "w90_ky_cungdai_xien2_delta_pp": -0.75,
+          "w90_ky_cungdai_xien2_z": -1.01
+        },
+        "2023": {
+          "n_cells": 1039,
+          "base_bt_pct": 32.17,
+          "w90_ky_bt_pct": 32.53,
+          "w90_ky_bt_delta_pp": 0.36,
+          "w90_ky_bt_z": 0.25,
+          "w90_nhay_bt_pct": 32.24,
+          "w90_nhay_bt_delta_pp": 0.07,
+          "w90_nhay_bt_z": 0.05,
+          "base_st_pct": 53.58,
+          "w90_ky_st_pct": 54.38,
+          "w90_ky_st_delta_pp": 0.8,
+          "w90_ky_st_z": 0.53,
+          "base_xien2_pct": 6.16,
+          "w90_ky_top2_xien2_pct": 5.58,
+          "w90_ky_top2_xien2_z": -0.78,
+          "w90_ky_cungdai_xien2_pct": 6.16,
+          "w90_ky_cungdai_xien2_delta_pp": -0.0,
+          "w90_ky_cungdai_xien2_z": -0.0
+        },
+        "2024": {
+          "n_cells": 1042,
+          "base_bt_pct": 32.17,
+          "w90_ky_bt_pct": 31.38,
+          "w90_ky_bt_delta_pp": -0.79,
+          "w90_ky_bt_z": -0.55,
+          "w90_nhay_bt_pct": 29.27,
+          "w90_nhay_bt_delta_pp": -2.9,
+          "w90_nhay_bt_z": -2.03,
+          "base_st_pct": 53.57,
+          "w90_ky_st_pct": 53.07,
+          "w90_ky_st_delta_pp": -0.5,
+          "w90_ky_st_z": -0.33,
+          "base_xien2_pct": 6.14,
+          "w90_ky_top2_xien2_pct": 5.37,
+          "w90_ky_top2_xien2_z": -1.03,
+          "w90_ky_cungdai_xien2_pct": 7.2,
+          "w90_ky_cungdai_xien2_delta_pp": 1.06,
+          "w90_ky_cungdai_xien2_z": 1.42
+        },
+        "2025": {
+          "n_cells": 1039,
+          "base_bt_pct": 32.24,
+          "w90_ky_bt_pct": 30.99,
+          "w90_ky_bt_delta_pp": -1.25,
+          "w90_ky_bt_z": -0.87,
+          "w90_nhay_bt_pct": 30.61,
+          "w90_nhay_bt_delta_pp": -1.63,
+          "w90_nhay_bt_z": -1.14,
+          "base_st_pct": 53.69,
+          "w90_ky_st_pct": 54.19,
+          "w90_ky_st_delta_pp": 0.5,
+          "w90_ky_st_z": 0.33,
+          "base_xien2_pct": 6.17,
+          "w90_ky_top2_xien2_pct": 6.45,
+          "w90_ky_top2_xien2_z": 0.37,
+          "w90_ky_cungdai_xien2_pct": 5.0,
+          "w90_ky_cungdai_xien2_delta_pp": -1.17,
+          "w90_ky_cungdai_xien2_z": -1.57
+        },
+        "2026": {
+          "n_cells": 1039,
+          "base_bt_pct": 32.64,
+          "w90_ky_bt_pct": 35.61,
+          "w90_ky_bt_delta_pp": 2.97,
+          "w90_ky_bt_z": 2.07,
+          "w90_nhay_bt_pct": 32.05,
+          "w90_nhay_bt_delta_pp": -0.59,
+          "w90_nhay_bt_z": -0.41,
+          "base_st_pct": 54.18,
+          "w90_ky_st_pct": 53.8,
+          "w90_ky_st_delta_pp": -0.38,
+          "w90_ky_st_z": -0.25,
+          "base_xien2_pct": 6.27,
+          "w90_ky_top2_xien2_pct": 5.77,
+          "w90_ky_top2_xien2_z": -0.66,
+          "w90_ky_cungdai_xien2_pct": 6.54,
+          "w90_ky_cungdai_xien2_delta_pp": 0.27,
+          "w90_ky_cungdai_xien2_z": 0.36
+        }
+      },
+      "by_region": {
+        "MB": {
+          "n_cells": 1806,
+          "base_bt_pct": 23.8,
+          "w90_ky_bt_pct": 24.7,
+          "w90_ky_bt_delta_pp": 0.89,
+          "w90_ky_bt_z": 0.89,
+          "w90_nhay_bt_pct": 23.42,
+          "w90_nhay_bt_delta_pp": -0.38,
+          "w90_nhay_bt_z": -0.38,
+          "base_st_pct": 42.1,
+          "w90_ky_st_pct": 42.08,
+          "w90_ky_st_delta_pp": -0.02,
+          "w90_ky_st_z": -0.01,
+          "base_xien2_pct": 5.51,
+          "w90_ky_top2_xien2_pct": 5.76,
+          "w90_ky_top2_xien2_z": 0.47,
+          "w90_ky_cungdai_xien2_pct": 6.48,
+          "w90_ky_cungdai_xien2_delta_pp": 0.97,
+          "w90_ky_cungdai_xien2_z": 1.81
+        },
+        "MN": {
+          "n_cells": 1565,
+          "base_bt_pct": 39.97,
+          "w90_ky_bt_pct": 41.34,
+          "w90_ky_bt_delta_pp": 1.37,
+          "w90_ky_bt_z": 1.11,
+          "w90_nhay_bt_pct": 37.96,
+          "w90_nhay_bt_delta_pp": -2.01,
+          "w90_nhay_bt_z": -1.63,
+          "base_st_pct": 63.96,
+          "w90_ky_st_pct": 65.18,
+          "w90_ky_st_delta_pp": 1.22,
+          "w90_ky_st_z": 1.01,
+          "base_xien2_pct": 7.24,
+          "w90_ky_top2_xien2_pct": 7.48,
+          "w90_ky_top2_xien2_z": 0.36,
+          "w90_ky_cungdai_xien2_pct": 7.54,
+          "w90_ky_cungdai_xien2_delta_pp": 0.3,
+          "w90_ky_cungdai_xien2_z": 0.46
+        },
+        "MT": {
+          "n_cells": 1826,
+          "base_bt_pct": 34.05,
+          "w90_ky_bt_pct": 32.26,
+          "w90_ky_bt_delta_pp": -1.8,
+          "w90_ky_bt_z": -1.63,
+          "w90_nhay_bt_pct": 32.31,
+          "w90_nhay_bt_delta_pp": -1.74,
+          "w90_nhay_bt_z": -1.58,
+          "base_st_pct": 56.41,
+          "w90_ky_st_pct": 55.81,
+          "w90_ky_st_delta_pp": -0.61,
+          "w90_ky_st_z": -0.53,
+          "base_xien2_pct": 5.94,
+          "w90_ky_top2_xien2_pct": 4.87,
+          "w90_ky_top2_xien2_z": -1.92,
+          "w90_ky_cungdai_xien2_pct": 4.38,
+          "w90_ky_cungdai_xien2_delta_pp": -1.56,
+          "w90_ky_cungdai_xien2_z": -2.82
+        }
+      },
+      "conclusion": "PHÁT HIỆN RM-03/RM-18 CỰC RÕ: +11.09pp trên W_126 (n=126) kéo REF_437 lên +5.84pp (z=+2.64) CHỈ LÀ DAO ĐỘNG NGẪU NHIÊN NĂM 2026! Trên 4.760 ô độc lập trước W_302 (2022–07/2026) và toàn bộ 5.197 ô 5 năm, lợi thế của W90_ky, W90_nhay và cung_dai_90 đều rữa về 0 (hoặc âm nhẹ với nháy)."
+    },
+    "bonferroni_xien2_sig_05_summary": {
+      "total_sig_05_out_of_437": 7,
+      "pct_sig_05": 1.6,
+      "sig_05_xien2_hits": 1,
+      "sample_sig_cases": [
+        {
+          "date": "2026-09-09",
+          "region": "MB",
+          "window": "W_302",
+          "pair": [
+            "95",
+            "04"
+          ],
+          "p_bonf": 0.04071,
+          "lift": 2.4725,
+          "xien2_hit": 1
+        },
+        {
+          "date": "2026-09-27",
+          "region": "MT",
+          "window": "W_302",
+          "pair": [
+            "76",
+            "77"
+          ],
+          "p_bonf": 0.03632,
+          "lift": 2.756,
+          "xien2_hit": 0
+        },
+        {
+          "date": "2026-11-14",
+          "region": "MT",
+          "window": "W_302",
+          "pair": [
+            "27",
+            "84"
+          ],
+          "p_bonf": 0.00612,
+          "lift": 2.3758,
+          "xien2_hit": 0
+        },
+        {
+          "date": "2026-11-16",
+          "region": "MN",
+          "window": "W_126",
+          "pair": [
+            "87",
+            "90"
+          ],
+          "p_bonf": 0.02501,
+          "lift": 2.0357,
+          "xien2_hit": 0
+        },
+        {
+          "date": "2026-12-01",
+          "region": "MN",
+          "window": "W_126",
+          "pair": [
+            "46",
+            "76"
+          ],
+          "p_bonf": 0.01623,
+          "lift": 2.8696,
+          "xien2_hit": 0
+        },
+        {
+          "date": "2026-12-02",
+          "region": "MN",
+          "window": "W_126",
+          "pair": [
+            "94",
+            "39"
+          ],
+          "p_bonf": 0.03984,
+          "lift": 2.364,
+          "xien2_hit": 0
+        },
+        {
+          "date": "2026-12-22",
+          "region": "MN",
+          "window": "W_126",
+          "pair": [
+            "76",
+            "46"
+          ],
+          "p_bonf": 0.04245,
+          "lift": 2.64,
+          "xien2_hit": 0
+        }
+      ]
+    },
+    "windows": {
+      "W_302": {
+        "label": "W_302",
+        "n_cells": 302,
+        "rm04_note": "Đủ cỡ mẫu gộp 3 miền cho dò biến động lớn; z chưa hiệu chỉnh cụm ngày (RM-21).",
+        "base_bt_mean_pct": 32.67,
+        "base_st_mean_pct": 54.22,
+        "base_xien2_mean_pct": 6.28,
+        "bonferroni_sig_05_count_for_final_a_bt": 3,
+        "methods": {
+          "FINAL_A": {
+            "bt_hits": 103,
+            "bt_rate_pct": 34.11,
+            "bt_wilson_95": [
+              28.99,
+              39.62
+            ],
+            "bt_delta_vs_base_pp": 1.44,
+            "bt_z_vs_base_unadj": 0.541,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 171,
+            "st_ge1_rate_pct": 56.62,
+            "st_delta_vs_base_pp": 2.4,
+            "st_z_vs_base_unadj": 0.858,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 22,
+            "xien2_rate_pct": 7.28,
+            "xien2_delta_vs_base_pp": 1.0,
+            "xien2_z_vs_base_unadj": 0.718,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            }
+          },
+          "PHUC_W90_KY_TOP2": {
+            "bt_hits": 110,
+            "bt_rate_pct": 36.42,
+            "bt_wilson_95": [
+              31.2,
+              41.99
+            ],
+            "bt_delta_vs_base_pp": 3.75,
+            "bt_z_vs_base_unadj": 1.413,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 73,
+              "only_final_a": 66,
+              "p_exact": 0.611
+            },
+            "st_ge1_hits": 174,
+            "st_ge1_rate_pct": 57.62,
+            "st_delta_vs_base_pp": 3.39,
+            "st_z_vs_base_unadj": 1.213,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 69,
+              "only_final_a": 66,
+              "p_exact": 0.8634
+            },
+            "xien2_hits": 15,
+            "xien2_rate_pct": 4.97,
+            "xien2_delta_vs_base_pp": -1.32,
+            "xien2_z_vs_base_unadj": -0.944,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 12,
+              "only_final_a": 19,
+              "p_exact": 0.281
+            }
+          },
+          "PHUC_W90_NHAY_TOP2": {
+            "bt_hits": 98,
+            "bt_rate_pct": 32.45,
+            "bt_wilson_95": [
+              27.42,
+              37.92
+            ],
+            "bt_delta_vs_base_pp": -0.22,
+            "bt_z_vs_base_unadj": -0.082,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 68,
+              "only_final_a": 73,
+              "p_exact": 0.7364
+            },
+            "st_ge1_hits": 165,
+            "st_ge1_rate_pct": 54.64,
+            "st_delta_vs_base_pp": 0.41,
+            "st_z_vs_base_unadj": 0.148,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 71,
+              "only_final_a": 77,
+              "p_exact": 0.6812
+            },
+            "xien2_hits": 16,
+            "xien2_rate_pct": 5.3,
+            "xien2_delta_vs_base_pp": -0.98,
+            "xien2_z_vs_base_unadj": -0.706,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 14,
+              "only_final_a": 20,
+              "p_exact": 0.3915
+            }
+          },
+          "PHUC_W90_KY_PLUS_CUNGDAI": {
+            "bt_hits": 110,
+            "bt_rate_pct": 36.42,
+            "bt_wilson_95": [
+              31.2,
+              41.99
+            ],
+            "bt_delta_vs_base_pp": 3.75,
+            "bt_z_vs_base_unadj": 1.413,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 73,
+              "only_final_a": 66,
+              "p_exact": 0.611
+            },
+            "st_ge1_hits": 176,
+            "st_ge1_rate_pct": 58.28,
+            "st_delta_vs_base_pp": 4.06,
+            "st_z_vs_base_unadj": 1.449,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 69,
+              "only_final_a": 64,
+              "p_exact": 0.7289
+            },
+            "xien2_hits": 20,
+            "xien2_rate_pct": 6.62,
+            "xien2_delta_vs_base_pp": 0.34,
+            "xien2_z_vs_base_unadj": 0.244,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 17,
+              "only_final_a": 19,
+              "p_exact": 0.8679
+            }
+          },
+          "PHUC_W90_KY_PLUS_LIFTBONF": {
+            "bt_hits": 110,
+            "bt_rate_pct": 36.42,
+            "bt_wilson_95": [
+              31.2,
+              41.99
+            ],
+            "bt_delta_vs_base_pp": 3.75,
+            "bt_z_vs_base_unadj": 1.413,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 73,
+              "only_final_a": 66,
+              "p_exact": 0.611
+            },
+            "st_ge1_hits": 169,
+            "st_ge1_rate_pct": 55.96,
+            "st_delta_vs_base_pp": 1.74,
+            "st_z_vs_base_unadj": 0.621,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 69,
+              "only_final_a": 71,
+              "p_exact": 0.9327
+            },
+            "xien2_hits": 17,
+            "xien2_rate_pct": 5.63,
+            "xien2_delta_vs_base_pp": -0.65,
+            "xien2_z_vs_base_unadj": -0.469,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 17,
+              "only_final_a": 22,
+              "p_exact": 0.5224
+            }
+          },
+          "FINAL_A_BT_PLUS_CUNGDAI": {
+            "bt_hits": 103,
+            "bt_rate_pct": 34.11,
+            "bt_wilson_95": [
+              28.99,
+              39.62
+            ],
+            "bt_delta_vs_base_pp": 1.44,
+            "bt_z_vs_base_unadj": 0.541,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 167,
+            "st_ge1_rate_pct": 55.3,
+            "st_delta_vs_base_pp": 1.08,
+            "st_z_vs_base_unadj": 0.384,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 39,
+              "only_final_a": 43,
+              "p_exact": 0.7407
+            },
+            "xien2_hits": 13,
+            "xien2_rate_pct": 4.3,
+            "xien2_delta_vs_base_pp": -1.98,
+            "xien2_z_vs_base_unadj": -1.419,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 11,
+              "only_final_a": 20,
+              "p_exact": 0.1496
+            }
+          },
+          "FINAL_A_BT_PLUS_LIFTBONF": {
+            "bt_hits": 103,
+            "bt_rate_pct": 34.11,
+            "bt_wilson_95": [
+              28.99,
+              39.62
+            ],
+            "bt_delta_vs_base_pp": 1.44,
+            "bt_z_vs_base_unadj": 0.541,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 167,
+            "st_ge1_rate_pct": 55.3,
+            "st_delta_vs_base_pp": 1.08,
+            "st_z_vs_base_unadj": 0.384,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 37,
+              "only_final_a": 41,
+              "p_exact": 0.7343
+            },
+            "xien2_hits": 23,
+            "xien2_rate_pct": 7.62,
+            "xien2_delta_vs_base_pp": 1.33,
+            "xien2_z_vs_base_unadj": 0.956,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 18,
+              "only_final_a": 17,
+              "p_exact": 1.0
+            }
+          }
+        }
+      },
+      "W_126": {
+        "label": "W_126",
+        "n_cells": 126,
+        "rm04_note": "CHƯA_ĐƯỢC_PHÉP_KẾT_LUẬN (n nhỏ; chỉ quan sát)",
+        "base_bt_mean_pct": 32.56,
+        "base_st_mean_pct": 54.13,
+        "base_xien2_mean_pct": 6.3,
+        "bonferroni_sig_05_count_for_final_a_bt": 4,
+        "methods": {
+          "FINAL_A": {
+            "bt_hits": 39,
+            "bt_rate_pct": 30.95,
+            "bt_wilson_95": [
+              23.54,
+              39.49
+            ],
+            "bt_delta_vs_base_pp": -1.61,
+            "bt_z_vs_base_unadj": -0.391,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 66,
+            "st_ge1_rate_pct": 52.38,
+            "st_delta_vs_base_pp": -1.75,
+            "st_z_vs_base_unadj": -0.403,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 9,
+            "xien2_rate_pct": 7.14,
+            "xien2_delta_vs_base_pp": 0.84,
+            "xien2_z_vs_base_unadj": 0.389,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            }
+          },
+          "PHUC_W90_KY_TOP2": {
+            "bt_hits": 55,
+            "bt_rate_pct": 43.65,
+            "bt_wilson_95": [
+              35.31,
+              52.37
+            ],
+            "bt_delta_vs_base_pp": 11.09,
+            "bt_z_vs_base_unadj": 2.693,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 37,
+              "only_final_a": 21,
+              "p_exact": 0.0479
+            },
+            "st_ge1_hits": 73,
+            "st_ge1_rate_pct": 57.94,
+            "st_delta_vs_base_pp": 3.81,
+            "st_z_vs_base_unadj": 0.877,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 32,
+              "only_final_a": 25,
+              "p_exact": 0.427
+            },
+            "xien2_hits": 13,
+            "xien2_rate_pct": 10.32,
+            "xien2_delta_vs_base_pp": 4.02,
+            "xien2_z_vs_base_unadj": 1.857,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 12,
+              "only_final_a": 8,
+              "p_exact": 0.5034
+            }
+          },
+          "PHUC_W90_NHAY_TOP2": {
+            "bt_hits": 49,
+            "bt_rate_pct": 38.89,
+            "bt_wilson_95": [
+              30.83,
+              47.61
+            ],
+            "bt_delta_vs_base_pp": 6.33,
+            "bt_z_vs_base_unadj": 1.537,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 32,
+              "only_final_a": 22,
+              "p_exact": 0.2203
+            },
+            "st_ge1_hits": 74,
+            "st_ge1_rate_pct": 58.73,
+            "st_delta_vs_base_pp": 4.6,
+            "st_z_vs_base_unadj": 1.06,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 30,
+              "only_final_a": 22,
+              "p_exact": 0.3317
+            },
+            "xien2_hits": 12,
+            "xien2_rate_pct": 9.52,
+            "xien2_delta_vs_base_pp": 3.22,
+            "xien2_z_vs_base_unadj": 1.49,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 11,
+              "only_final_a": 8,
+              "p_exact": 0.6476
+            }
+          },
+          "PHUC_W90_KY_PLUS_CUNGDAI": {
+            "bt_hits": 55,
+            "bt_rate_pct": 43.65,
+            "bt_wilson_95": [
+              35.31,
+              52.37
+            ],
+            "bt_delta_vs_base_pp": 11.09,
+            "bt_z_vs_base_unadj": 2.693,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 37,
+              "only_final_a": 21,
+              "p_exact": 0.0479
+            },
+            "st_ge1_hits": 75,
+            "st_ge1_rate_pct": 59.52,
+            "st_delta_vs_base_pp": 5.39,
+            "st_z_vs_base_unadj": 1.243,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 33,
+              "only_final_a": 24,
+              "p_exact": 0.2892
+            },
+            "xien2_hits": 12,
+            "xien2_rate_pct": 9.52,
+            "xien2_delta_vs_base_pp": 3.22,
+            "xien2_z_vs_base_unadj": 1.49,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 11,
+              "only_final_a": 8,
+              "p_exact": 0.6476
+            }
+          },
+          "PHUC_W90_KY_PLUS_LIFTBONF": {
+            "bt_hits": 55,
+            "bt_rate_pct": 43.65,
+            "bt_wilson_95": [
+              35.31,
+              52.37
+            ],
+            "bt_delta_vs_base_pp": 11.09,
+            "bt_z_vs_base_unadj": 2.693,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 37,
+              "only_final_a": 21,
+              "p_exact": 0.0479
+            },
+            "st_ge1_hits": 79,
+            "st_ge1_rate_pct": 62.7,
+            "st_delta_vs_base_pp": 8.57,
+            "st_z_vs_base_unadj": 1.974,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 37,
+              "only_final_a": 24,
+              "p_exact": 0.1237
+            },
+            "xien2_hits": 13,
+            "xien2_rate_pct": 10.32,
+            "xien2_delta_vs_base_pp": 4.02,
+            "xien2_z_vs_base_unadj": 1.857,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 10,
+              "only_final_a": 6,
+              "p_exact": 0.4545
+            }
+          },
+          "FINAL_A_BT_PLUS_CUNGDAI": {
+            "bt_hits": 39,
+            "bt_rate_pct": 30.95,
+            "bt_wilson_95": [
+              23.54,
+              39.49
+            ],
+            "bt_delta_vs_base_pp": -1.61,
+            "bt_z_vs_base_unadj": -0.391,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 72,
+            "st_ge1_rate_pct": 57.14,
+            "st_delta_vs_base_pp": 3.01,
+            "st_z_vs_base_unadj": 0.694,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 19,
+              "only_final_a": 13,
+              "p_exact": 0.3771
+            },
+            "xien2_hits": 11,
+            "xien2_rate_pct": 8.73,
+            "xien2_delta_vs_base_pp": 2.43,
+            "xien2_z_vs_base_unadj": 1.123,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 8,
+              "only_final_a": 6,
+              "p_exact": 0.7905
+            }
+          },
+          "FINAL_A_BT_PLUS_LIFTBONF": {
+            "bt_hits": 39,
+            "bt_rate_pct": 30.95,
+            "bt_wilson_95": [
+              23.54,
+              39.49
+            ],
+            "bt_delta_vs_base_pp": -1.61,
+            "bt_z_vs_base_unadj": -0.391,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 67,
+            "st_ge1_rate_pct": 53.17,
+            "st_delta_vs_base_pp": -0.95,
+            "st_z_vs_base_unadj": -0.22,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 16,
+              "only_final_a": 15,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 6,
+            "xien2_rate_pct": 4.76,
+            "xien2_delta_vs_base_pp": -1.54,
+            "xien2_z_vs_base_unadj": -0.712,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 6,
+              "only_final_a": 9,
+              "p_exact": 0.6072
+            }
+          }
+        }
+      },
+      "W_9": {
+        "label": "W_9",
+        "n_cells": 9,
+        "rm04_note": "CHƯA_ĐƯỢC_PHÉP_KẾT_LUẬN (n nhỏ; chỉ quan sát)",
+        "base_bt_mean_pct": 31.0,
+        "base_st_mean_pct": 52.0,
+        "base_xien2_mean_pct": 5.81,
+        "bonferroni_sig_05_count_for_final_a_bt": 0,
+        "methods": {
+          "FINAL_A": {
+            "bt_hits": 5,
+            "bt_rate_pct": 55.56,
+            "bt_wilson_95": [
+              26.67,
+              81.12
+            ],
+            "bt_delta_vs_base_pp": 24.56,
+            "bt_z_vs_base_unadj": 1.616,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 6,
+            "st_ge1_rate_pct": 66.67,
+            "st_delta_vs_base_pp": 14.67,
+            "st_z_vs_base_unadj": 0.901,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 1,
+            "xien2_rate_pct": 11.11,
+            "xien2_delta_vs_base_pp": 5.3,
+            "xien2_z_vs_base_unadj": 0.681,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            }
+          },
+          "PHUC_W90_KY_TOP2": {
+            "bt_hits": 3,
+            "bt_rate_pct": 33.33,
+            "bt_wilson_95": [
+              12.06,
+              64.58
+            ],
+            "bt_delta_vs_base_pp": 2.33,
+            "bt_z_vs_base_unadj": 0.154,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 1,
+              "only_final_a": 3,
+              "p_exact": 0.625
+            },
+            "st_ge1_hits": 6,
+            "st_ge1_rate_pct": 66.67,
+            "st_delta_vs_base_pp": 14.67,
+            "st_z_vs_base_unadj": 0.901,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 3,
+              "only_final_a": 3,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 0,
+            "xien2_rate_pct": 0.0,
+            "xien2_delta_vs_base_pp": -5.81,
+            "xien2_z_vs_base_unadj": -0.746,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 1,
+              "p_exact": 1.0
+            }
+          },
+          "PHUC_W90_NHAY_TOP2": {
+            "bt_hits": 3,
+            "bt_rate_pct": 33.33,
+            "bt_wilson_95": [
+              12.06,
+              64.58
+            ],
+            "bt_delta_vs_base_pp": 2.33,
+            "bt_z_vs_base_unadj": 0.154,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 2,
+              "p_exact": 0.5
+            },
+            "st_ge1_hits": 5,
+            "st_ge1_rate_pct": 55.56,
+            "st_delta_vs_base_pp": 3.56,
+            "st_z_vs_base_unadj": 0.218,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 2,
+              "only_final_a": 3,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 0,
+            "xien2_rate_pct": 0.0,
+            "xien2_delta_vs_base_pp": -5.81,
+            "xien2_z_vs_base_unadj": -0.746,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 1,
+              "p_exact": 1.0
+            }
+          },
+          "PHUC_W90_KY_PLUS_CUNGDAI": {
+            "bt_hits": 3,
+            "bt_rate_pct": 33.33,
+            "bt_wilson_95": [
+              12.06,
+              64.58
+            ],
+            "bt_delta_vs_base_pp": 2.33,
+            "bt_z_vs_base_unadj": 0.154,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 1,
+              "only_final_a": 3,
+              "p_exact": 0.625
+            },
+            "st_ge1_hits": 6,
+            "st_ge1_rate_pct": 66.67,
+            "st_delta_vs_base_pp": 14.67,
+            "st_z_vs_base_unadj": 0.901,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 3,
+              "only_final_a": 3,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 1,
+            "xien2_rate_pct": 11.11,
+            "xien2_delta_vs_base_pp": 5.3,
+            "xien2_z_vs_base_unadj": 0.681,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 1,
+              "only_final_a": 1,
+              "p_exact": 1.0
+            }
+          },
+          "PHUC_W90_KY_PLUS_LIFTBONF": {
+            "bt_hits": 3,
+            "bt_rate_pct": 33.33,
+            "bt_wilson_95": [
+              12.06,
+              64.58
+            ],
+            "bt_delta_vs_base_pp": 2.33,
+            "bt_z_vs_base_unadj": 0.154,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 1,
+              "only_final_a": 3,
+              "p_exact": 0.625
+            },
+            "st_ge1_hits": 3,
+            "st_ge1_rate_pct": 33.33,
+            "st_delta_vs_base_pp": -18.67,
+            "st_z_vs_base_unadj": -1.146,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 1,
+              "only_final_a": 4,
+              "p_exact": 0.375
+            },
+            "xien2_hits": 0,
+            "xien2_rate_pct": 0.0,
+            "xien2_delta_vs_base_pp": -5.81,
+            "xien2_z_vs_base_unadj": -0.746,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 1,
+              "p_exact": 1.0
+            }
+          },
+          "FINAL_A_BT_PLUS_CUNGDAI": {
+            "bt_hits": 5,
+            "bt_rate_pct": 55.56,
+            "bt_wilson_95": [
+              26.67,
+              81.12
+            ],
+            "bt_delta_vs_base_pp": 24.56,
+            "bt_z_vs_base_unadj": 1.616,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 6,
+            "st_ge1_rate_pct": 66.67,
+            "st_delta_vs_base_pp": 14.67,
+            "st_z_vs_base_unadj": 0.901,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 1,
+              "only_final_a": 1,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 0,
+            "xien2_rate_pct": 0.0,
+            "xien2_delta_vs_base_pp": -5.81,
+            "xien2_z_vs_base_unadj": -0.746,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 1,
+              "p_exact": 1.0
+            }
+          },
+          "FINAL_A_BT_PLUS_LIFTBONF": {
+            "bt_hits": 5,
+            "bt_rate_pct": 55.56,
+            "bt_wilson_95": [
+              26.67,
+              81.12
+            ],
+            "bt_delta_vs_base_pp": 24.56,
+            "bt_z_vs_base_unadj": 1.616,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 6,
+            "st_ge1_rate_pct": 66.67,
+            "st_delta_vs_base_pp": 14.67,
+            "st_z_vs_base_unadj": 0.901,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 1,
+              "only_final_a": 1,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 0,
+            "xien2_rate_pct": 0.0,
+            "xien2_delta_vs_base_pp": -5.81,
+            "xien2_z_vs_base_unadj": -0.746,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 1,
+              "p_exact": 1.0
+            }
+          }
+        }
+      },
+      "REF_437_Gop_De_Kiem_Suc_Manh": {
+        "label": "REF_437",
+        "n_cells": 437,
+        "rm04_note": "Đủ cỡ mẫu gộp 3 miền cho dò biến động lớn; z chưa hiệu chỉnh cụm ngày (RM-21).",
+        "base_bt_mean_pct": 32.6,
+        "base_st_mean_pct": 54.15,
+        "base_xien2_mean_pct": 6.28,
+        "bonferroni_sig_05_count_for_final_a_bt": 7,
+        "methods": {
+          "FINAL_A": {
+            "bt_hits": 147,
+            "bt_rate_pct": 33.64,
+            "bt_wilson_95": [
+              29.37,
+              38.19
+            ],
+            "bt_delta_vs_base_pp": 1.03,
+            "bt_z_vs_base_unadj": 0.468,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 243,
+            "st_ge1_rate_pct": 55.61,
+            "st_delta_vs_base_pp": 1.46,
+            "st_z_vs_base_unadj": 0.626,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 32,
+            "xien2_rate_pct": 7.32,
+            "xien2_delta_vs_base_pp": 1.04,
+            "xien2_z_vs_base_unadj": 0.901,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            }
+          },
+          "PHUC_W90_KY_TOP2": {
+            "bt_hits": 168,
+            "bt_rate_pct": 38.44,
+            "bt_wilson_95": [
+              34.0,
+              43.09
+            ],
+            "bt_delta_vs_base_pp": 5.84,
+            "bt_z_vs_base_unadj": 2.643,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 111,
+              "only_final_a": 90,
+              "p_exact": 0.1582
+            },
+            "st_ge1_hits": 253,
+            "st_ge1_rate_pct": 57.89,
+            "st_delta_vs_base_pp": 3.75,
+            "st_z_vs_base_unadj": 1.609,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 104,
+              "only_final_a": 94,
+              "p_exact": 0.5225
+            },
+            "xien2_hits": 28,
+            "xien2_rate_pct": 6.41,
+            "xien2_delta_vs_base_pp": 0.13,
+            "xien2_z_vs_base_unadj": 0.111,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 24,
+              "only_final_a": 28,
+              "p_exact": 0.6778
+            }
+          },
+          "PHUC_W90_NHAY_TOP2": {
+            "bt_hits": 150,
+            "bt_rate_pct": 34.32,
+            "bt_wilson_95": [
+              30.03,
+              38.9
+            ],
+            "bt_delta_vs_base_pp": 1.72,
+            "bt_z_vs_base_unadj": 0.779,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 100,
+              "only_final_a": 97,
+              "p_exact": 0.8867
+            },
+            "st_ge1_hits": 244,
+            "st_ge1_rate_pct": 55.84,
+            "st_delta_vs_base_pp": 1.69,
+            "st_z_vs_base_unadj": 0.724,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 103,
+              "only_final_a": 102,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 28,
+            "xien2_rate_pct": 6.41,
+            "xien2_delta_vs_base_pp": 0.13,
+            "xien2_z_vs_base_unadj": 0.111,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 25,
+              "only_final_a": 29,
+              "p_exact": 0.6835
+            }
+          },
+          "PHUC_W90_KY_PLUS_CUNGDAI": {
+            "bt_hits": 168,
+            "bt_rate_pct": 38.44,
+            "bt_wilson_95": [
+              34.0,
+              43.09
+            ],
+            "bt_delta_vs_base_pp": 5.84,
+            "bt_z_vs_base_unadj": 2.643,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 111,
+              "only_final_a": 90,
+              "p_exact": 0.1582
+            },
+            "st_ge1_hits": 257,
+            "st_ge1_rate_pct": 58.81,
+            "st_delta_vs_base_pp": 4.66,
+            "st_z_vs_base_unadj": 2.002,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 105,
+              "only_final_a": 91,
+              "p_exact": 0.3531
+            },
+            "xien2_hits": 33,
+            "xien2_rate_pct": 7.55,
+            "xien2_delta_vs_base_pp": 1.27,
+            "xien2_z_vs_base_unadj": 1.098,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 29,
+              "only_final_a": 28,
+              "p_exact": 1.0
+            }
+          },
+          "PHUC_W90_KY_PLUS_LIFTBONF": {
+            "bt_hits": 168,
+            "bt_rate_pct": 38.44,
+            "bt_wilson_95": [
+              34.0,
+              43.09
+            ],
+            "bt_delta_vs_base_pp": 5.84,
+            "bt_z_vs_base_unadj": 2.643,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 111,
+              "only_final_a": 90,
+              "p_exact": 0.1582
+            },
+            "st_ge1_hits": 251,
+            "st_ge1_rate_pct": 57.44,
+            "st_delta_vs_base_pp": 3.29,
+            "st_z_vs_base_unadj": 1.412,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 107,
+              "only_final_a": 99,
+              "p_exact": 0.6259
+            },
+            "xien2_hits": 30,
+            "xien2_rate_pct": 6.86,
+            "xien2_delta_vs_base_pp": 0.59,
+            "xien2_z_vs_base_unadj": 0.506,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 27,
+              "only_final_a": 29,
+              "p_exact": 0.8939
+            }
+          },
+          "FINAL_A_BT_PLUS_CUNGDAI": {
+            "bt_hits": 147,
+            "bt_rate_pct": 33.64,
+            "bt_wilson_95": [
+              29.37,
+              38.19
+            ],
+            "bt_delta_vs_base_pp": 1.03,
+            "bt_z_vs_base_unadj": 0.468,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 245,
+            "st_ge1_rate_pct": 56.06,
+            "st_delta_vs_base_pp": 1.91,
+            "st_z_vs_base_unadj": 0.822,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 59,
+              "only_final_a": 57,
+              "p_exact": 0.9261
+            },
+            "xien2_hits": 24,
+            "xien2_rate_pct": 5.49,
+            "xien2_delta_vs_base_pp": -0.79,
+            "xien2_z_vs_base_unadj": -0.679,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 19,
+              "only_final_a": 27,
+              "p_exact": 0.302
+            }
+          },
+          "FINAL_A_BT_PLUS_LIFTBONF": {
+            "bt_hits": 147,
+            "bt_rate_pct": 33.64,
+            "bt_wilson_95": [
+              29.37,
+              38.19
+            ],
+            "bt_delta_vs_base_pp": 1.03,
+            "bt_z_vs_base_unadj": 0.468,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 240,
+            "st_ge1_rate_pct": 54.92,
+            "st_delta_vs_base_pp": 0.77,
+            "st_z_vs_base_unadj": 0.331,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 54,
+              "only_final_a": 57,
+              "p_exact": 0.8496
+            },
+            "xien2_hits": 29,
+            "xien2_rate_pct": 6.64,
+            "xien2_delta_vs_base_pp": 0.36,
+            "xien2_z_vs_base_unadj": 0.309,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 24,
+              "only_final_a": 27,
+              "p_exact": 0.7798
+            }
+          }
+        }
+      }
+    },
+    "by_region_437": {
+      "MN": {
+        "label": "ALL_437_MN",
+        "n_cells": 131,
+        "rm04_note": "CHƯA_ĐƯỢC_PHÉP_KẾT_LUẬN (n nhỏ; chỉ quan sát)",
+        "base_bt_mean_pct": 39.64,
+        "base_st_mean_pct": 63.56,
+        "base_xien2_mean_pct": 7.17,
+        "bonferroni_sig_05_count_for_final_a_bt": 4,
+        "methods": {
+          "FINAL_A": {
+            "bt_hits": 51,
+            "bt_rate_pct": 38.93,
+            "bt_wilson_95": [
+              31.01,
+              47.48
+            ],
+            "bt_delta_vs_base_pp": -0.71,
+            "bt_z_vs_base_unadj": -0.167,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 86,
+            "st_ge1_rate_pct": 65.65,
+            "st_delta_vs_base_pp": 2.09,
+            "st_z_vs_base_unadj": 0.5,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 12,
+            "xien2_rate_pct": 9.16,
+            "xien2_delta_vs_base_pp": 1.99,
+            "xien2_z_vs_base_unadj": 0.884,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            }
+          },
+          "PHUC_W90_KY_TOP2": {
+            "bt_hits": 56,
+            "bt_rate_pct": 42.75,
+            "bt_wilson_95": [
+              34.6,
+              51.31
+            ],
+            "bt_delta_vs_base_pp": 3.11,
+            "bt_z_vs_base_unadj": 0.731,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 35,
+              "only_final_a": 30,
+              "p_exact": 0.6201
+            },
+            "st_ge1_hits": 86,
+            "st_ge1_rate_pct": 65.65,
+            "st_delta_vs_base_pp": 2.09,
+            "st_z_vs_base_unadj": 0.5,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 28,
+              "only_final_a": 28,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 5,
+            "xien2_rate_pct": 3.82,
+            "xien2_delta_vs_base_pp": -3.35,
+            "xien2_z_vs_base_unadj": -1.489,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 5,
+              "only_final_a": 12,
+              "p_exact": 0.1435
+            }
+          },
+          "PHUC_W90_NHAY_TOP2": {
+            "bt_hits": 52,
+            "bt_rate_pct": 39.69,
+            "bt_wilson_95": [
+              31.72,
+              48.25
+            ],
+            "bt_delta_vs_base_pp": 0.05,
+            "bt_z_vs_base_unadj": 0.013,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 30,
+              "only_final_a": 29,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 79,
+            "st_ge1_rate_pct": 60.31,
+            "st_delta_vs_base_pp": -3.26,
+            "st_z_vs_base_unadj": -0.782,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 25,
+              "only_final_a": 32,
+              "p_exact": 0.427
+            },
+            "xien2_hits": 9,
+            "xien2_rate_pct": 6.87,
+            "xien2_delta_vs_base_pp": -0.3,
+            "xien2_z_vs_base_unadj": -0.133,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 8,
+              "only_final_a": 11,
+              "p_exact": 0.6476
+            }
+          },
+          "PHUC_W90_KY_PLUS_CUNGDAI": {
+            "bt_hits": 56,
+            "bt_rate_pct": 42.75,
+            "bt_wilson_95": [
+              34.6,
+              51.31
+            ],
+            "bt_delta_vs_base_pp": 3.11,
+            "bt_z_vs_base_unadj": 0.731,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 35,
+              "only_final_a": 30,
+              "p_exact": 0.6201
+            },
+            "st_ge1_hits": 85,
+            "st_ge1_rate_pct": 64.89,
+            "st_delta_vs_base_pp": 1.32,
+            "st_z_vs_base_unadj": 0.317,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 27,
+              "only_final_a": 28,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 14,
+            "xien2_rate_pct": 10.69,
+            "xien2_delta_vs_base_pp": 3.52,
+            "xien2_z_vs_base_unadj": 1.561,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 13,
+              "only_final_a": 11,
+              "p_exact": 0.8388
+            }
+          },
+          "PHUC_W90_KY_PLUS_LIFTBONF": {
+            "bt_hits": 56,
+            "bt_rate_pct": 42.75,
+            "bt_wilson_95": [
+              34.6,
+              51.31
+            ],
+            "bt_delta_vs_base_pp": 3.11,
+            "bt_z_vs_base_unadj": 0.731,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 35,
+              "only_final_a": 30,
+              "p_exact": 0.6201
+            },
+            "st_ge1_hits": 82,
+            "st_ge1_rate_pct": 62.6,
+            "st_delta_vs_base_pp": -0.97,
+            "st_z_vs_base_unadj": -0.232,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 28,
+              "only_final_a": 32,
+              "p_exact": 0.6989
+            },
+            "xien2_hits": 11,
+            "xien2_rate_pct": 8.4,
+            "xien2_delta_vs_base_pp": 1.23,
+            "xien2_z_vs_base_unadj": 0.545,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 9,
+              "only_final_a": 10,
+              "p_exact": 1.0
+            }
+          },
+          "FINAL_A_BT_PLUS_CUNGDAI": {
+            "bt_hits": 51,
+            "bt_rate_pct": 38.93,
+            "bt_wilson_95": [
+              31.01,
+              47.48
+            ],
+            "bt_delta_vs_base_pp": -0.71,
+            "bt_z_vs_base_unadj": -0.167,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 86,
+            "st_ge1_rate_pct": 65.65,
+            "st_delta_vs_base_pp": 2.09,
+            "st_z_vs_base_unadj": 0.5,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 17,
+              "only_final_a": 17,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 10,
+            "xien2_rate_pct": 7.63,
+            "xien2_delta_vs_base_pp": 0.46,
+            "xien2_z_vs_base_unadj": 0.206,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 7,
+              "only_final_a": 9,
+              "p_exact": 0.8036
+            }
+          },
+          "FINAL_A_BT_PLUS_LIFTBONF": {
+            "bt_hits": 51,
+            "bt_rate_pct": 38.93,
+            "bt_wilson_95": [
+              31.01,
+              47.48
+            ],
+            "bt_delta_vs_base_pp": -0.71,
+            "bt_z_vs_base_unadj": -0.167,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 85,
+            "st_ge1_rate_pct": 64.89,
+            "st_delta_vs_base_pp": 1.32,
+            "st_z_vs_base_unadj": 0.317,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 14,
+              "only_final_a": 15,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 10,
+            "xien2_rate_pct": 7.63,
+            "xien2_delta_vs_base_pp": 0.46,
+            "xien2_z_vs_base_unadj": 0.206,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 9,
+              "only_final_a": 11,
+              "p_exact": 0.8238
+            }
+          }
+        }
+      },
+      "MT": {
+        "label": "ALL_437_MT",
+        "n_cells": 153,
+        "rm04_note": "CHƯA_ĐƯỢC_PHÉP_KẾT_LUẬN (n nhỏ; chỉ quan sát)",
+        "base_bt_mean_pct": 35.34,
+        "base_st_mean_pct": 58.08,
+        "base_xien2_mean_pct": 6.27,
+        "bonferroni_sig_05_count_for_final_a_bt": 2,
+        "methods": {
+          "FINAL_A": {
+            "bt_hits": 52,
+            "bt_rate_pct": 33.99,
+            "bt_wilson_95": [
+              26.96,
+              41.8
+            ],
+            "bt_delta_vs_base_pp": -1.35,
+            "bt_z_vs_base_unadj": -0.353,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 90,
+            "st_ge1_rate_pct": 58.82,
+            "st_delta_vs_base_pp": 0.75,
+            "st_z_vs_base_unadj": 0.19,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 11,
+            "xien2_rate_pct": 7.19,
+            "xien2_delta_vs_base_pp": 0.92,
+            "xien2_z_vs_base_unadj": 0.469,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            }
+          },
+          "PHUC_W90_KY_TOP2": {
+            "bt_hits": 62,
+            "bt_rate_pct": 40.52,
+            "bt_wilson_95": [
+              33.07,
+              48.44
+            ],
+            "bt_delta_vs_base_pp": 5.18,
+            "bt_z_vs_base_unadj": 1.351,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 40,
+              "only_final_a": 30,
+              "p_exact": 0.282
+            },
+            "st_ge1_hits": 98,
+            "st_ge1_rate_pct": 64.05,
+            "st_delta_vs_base_pp": 5.98,
+            "st_z_vs_base_unadj": 1.516,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 41,
+              "only_final_a": 33,
+              "p_exact": 0.416
+            },
+            "xien2_hits": 9,
+            "xien2_rate_pct": 5.88,
+            "xien2_delta_vs_base_pp": -0.39,
+            "xien2_z_vs_base_unadj": -0.198,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 7,
+              "only_final_a": 9,
+              "p_exact": 0.8036
+            }
+          },
+          "PHUC_W90_NHAY_TOP2": {
+            "bt_hits": 54,
+            "bt_rate_pct": 35.29,
+            "bt_wilson_95": [
+              28.17,
+              43.14
+            ],
+            "bt_delta_vs_base_pp": -0.05,
+            "bt_z_vs_base_unadj": -0.012,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 39,
+              "only_final_a": 37,
+              "p_exact": 0.9088
+            },
+            "st_ge1_hits": 88,
+            "st_ge1_rate_pct": 57.52,
+            "st_delta_vs_base_pp": -0.56,
+            "st_z_vs_base_unadj": -0.142,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 39,
+              "only_final_a": 41,
+              "p_exact": 0.9111
+            },
+            "xien2_hits": 8,
+            "xien2_rate_pct": 5.23,
+            "xien2_delta_vs_base_pp": -1.04,
+            "xien2_z_vs_base_unadj": -0.532,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 7,
+              "only_final_a": 10,
+              "p_exact": 0.6291
+            }
+          },
+          "PHUC_W90_KY_PLUS_CUNGDAI": {
+            "bt_hits": 62,
+            "bt_rate_pct": 40.52,
+            "bt_wilson_95": [
+              33.07,
+              48.44
+            ],
+            "bt_delta_vs_base_pp": 5.18,
+            "bt_z_vs_base_unadj": 1.351,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 40,
+              "only_final_a": 30,
+              "p_exact": 0.282
+            },
+            "st_ge1_hits": 94,
+            "st_ge1_rate_pct": 61.44,
+            "st_delta_vs_base_pp": 3.36,
+            "st_z_vs_base_unadj": 0.853,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 40,
+              "only_final_a": 36,
+              "p_exact": 0.731
+            },
+            "xien2_hits": 5,
+            "xien2_rate_pct": 3.27,
+            "xien2_delta_vs_base_pp": -3.0,
+            "xien2_z_vs_base_unadj": -1.534,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 5,
+              "only_final_a": 11,
+              "p_exact": 0.2101
+            }
+          },
+          "PHUC_W90_KY_PLUS_LIFTBONF": {
+            "bt_hits": 62,
+            "bt_rate_pct": 40.52,
+            "bt_wilson_95": [
+              33.07,
+              48.44
+            ],
+            "bt_delta_vs_base_pp": 5.18,
+            "bt_z_vs_base_unadj": 1.351,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 40,
+              "only_final_a": 30,
+              "p_exact": 0.282
+            },
+            "st_ge1_hits": 92,
+            "st_ge1_rate_pct": 60.13,
+            "st_delta_vs_base_pp": 2.05,
+            "st_z_vs_base_unadj": 0.521,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 34,
+              "only_final_a": 32,
+              "p_exact": 0.9022
+            },
+            "xien2_hits": 8,
+            "xien2_rate_pct": 5.23,
+            "xien2_delta_vs_base_pp": -1.04,
+            "xien2_z_vs_base_unadj": -0.532,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 8,
+              "only_final_a": 11,
+              "p_exact": 0.6476
+            }
+          },
+          "FINAL_A_BT_PLUS_CUNGDAI": {
+            "bt_hits": 52,
+            "bt_rate_pct": 33.99,
+            "bt_wilson_95": [
+              26.96,
+              41.8
+            ],
+            "bt_delta_vs_base_pp": -1.35,
+            "bt_z_vs_base_unadj": -0.353,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 93,
+            "st_ge1_rate_pct": 60.78,
+            "st_delta_vs_base_pp": 2.71,
+            "st_z_vs_base_unadj": 0.687,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 26,
+              "only_final_a": 23,
+              "p_exact": 0.7754
+            },
+            "xien2_hits": 5,
+            "xien2_rate_pct": 3.27,
+            "xien2_delta_vs_base_pp": -3.0,
+            "xien2_z_vs_base_unadj": -1.534,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 5,
+              "only_final_a": 11,
+              "p_exact": 0.2101
+            }
+          },
+          "FINAL_A_BT_PLUS_LIFTBONF": {
+            "bt_hits": 52,
+            "bt_rate_pct": 33.99,
+            "bt_wilson_95": [
+              26.96,
+              41.8
+            ],
+            "bt_delta_vs_base_pp": -1.35,
+            "bt_z_vs_base_unadj": -0.353,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 89,
+            "st_ge1_rate_pct": 58.17,
+            "st_delta_vs_base_pp": 0.09,
+            "st_z_vs_base_unadj": 0.024,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 23,
+              "only_final_a": 24,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 6,
+            "xien2_rate_pct": 3.92,
+            "xien2_delta_vs_base_pp": -2.35,
+            "xien2_z_vs_base_unadj": -1.2,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 5,
+              "only_final_a": 10,
+              "p_exact": 0.3018
+            }
+          }
+        }
+      },
+      "MB": {
+        "label": "ALL_437_MB",
+        "n_cells": 153,
+        "rm04_note": "CHƯA_ĐƯỢC_PHÉP_KẾT_LUẬN (n nhỏ; chỉ quan sát)",
+        "base_bt_mean_pct": 23.84,
+        "base_st_mean_pct": 42.16,
+        "base_xien2_mean_pct": 5.52,
+        "bonferroni_sig_05_count_for_final_a_bt": 1,
+        "methods": {
+          "FINAL_A": {
+            "bt_hits": 44,
+            "bt_rate_pct": 28.76,
+            "bt_wilson_95": [
+              22.18,
+              36.38
+            ],
+            "bt_delta_vs_base_pp": 4.92,
+            "bt_z_vs_base_unadj": 1.428,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 67,
+            "st_ge1_rate_pct": 43.79,
+            "st_delta_vs_base_pp": 1.63,
+            "st_z_vs_base_unadj": 0.408,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 9,
+            "xien2_rate_pct": 5.88,
+            "xien2_delta_vs_base_pp": 0.36,
+            "xien2_z_vs_base_unadj": 0.195,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            }
+          },
+          "PHUC_W90_KY_TOP2": {
+            "bt_hits": 50,
+            "bt_rate_pct": 32.68,
+            "bt_wilson_95": [
+              25.75,
+              40.46
+            ],
+            "bt_delta_vs_base_pp": 8.84,
+            "bt_z_vs_base_unadj": 2.567,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 36,
+              "only_final_a": 30,
+              "p_exact": 0.5386
+            },
+            "st_ge1_hits": 69,
+            "st_ge1_rate_pct": 45.1,
+            "st_delta_vs_base_pp": 2.93,
+            "st_z_vs_base_unadj": 0.736,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 35,
+              "only_final_a": 33,
+              "p_exact": 0.9036
+            },
+            "xien2_hits": 14,
+            "xien2_rate_pct": 9.15,
+            "xien2_delta_vs_base_pp": 3.63,
+            "xien2_z_vs_base_unadj": 1.965,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 12,
+              "only_final_a": 7,
+              "p_exact": 0.3593
+            }
+          },
+          "PHUC_W90_NHAY_TOP2": {
+            "bt_hits": 44,
+            "bt_rate_pct": 28.76,
+            "bt_wilson_95": [
+              22.18,
+              36.38
+            ],
+            "bt_delta_vs_base_pp": 4.92,
+            "bt_z_vs_base_unadj": 1.428,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 31,
+              "only_final_a": 31,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 77,
+            "st_ge1_rate_pct": 50.33,
+            "st_delta_vs_base_pp": 8.16,
+            "st_z_vs_base_unadj": 2.047,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 39,
+              "only_final_a": 29,
+              "p_exact": 0.275
+            },
+            "xien2_hits": 11,
+            "xien2_rate_pct": 7.19,
+            "xien2_delta_vs_base_pp": 1.67,
+            "xien2_z_vs_base_unadj": 0.903,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 10,
+              "only_final_a": 8,
+              "p_exact": 0.8145
+            }
+          },
+          "PHUC_W90_KY_PLUS_CUNGDAI": {
+            "bt_hits": 50,
+            "bt_rate_pct": 32.68,
+            "bt_wilson_95": [
+              25.75,
+              40.46
+            ],
+            "bt_delta_vs_base_pp": 8.84,
+            "bt_z_vs_base_unadj": 2.567,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 36,
+              "only_final_a": 30,
+              "p_exact": 0.5386
+            },
+            "st_ge1_hits": 78,
+            "st_ge1_rate_pct": 50.98,
+            "st_delta_vs_base_pp": 8.82,
+            "st_z_vs_base_unadj": 2.211,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 38,
+              "only_final_a": 27,
+              "p_exact": 0.2145
+            },
+            "xien2_hits": 14,
+            "xien2_rate_pct": 9.15,
+            "xien2_delta_vs_base_pp": 3.63,
+            "xien2_z_vs_base_unadj": 1.965,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 11,
+              "only_final_a": 6,
+              "p_exact": 0.3323
+            }
+          },
+          "PHUC_W90_KY_PLUS_LIFTBONF": {
+            "bt_hits": 50,
+            "bt_rate_pct": 32.68,
+            "bt_wilson_95": [
+              25.75,
+              40.46
+            ],
+            "bt_delta_vs_base_pp": 8.84,
+            "bt_z_vs_base_unadj": 2.567,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 36,
+              "only_final_a": 30,
+              "p_exact": 0.5386
+            },
+            "st_ge1_hits": 77,
+            "st_ge1_rate_pct": 50.33,
+            "st_delta_vs_base_pp": 8.16,
+            "st_z_vs_base_unadj": 2.047,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 45,
+              "only_final_a": 35,
+              "p_exact": 0.3143
+            },
+            "xien2_hits": 11,
+            "xien2_rate_pct": 7.19,
+            "xien2_delta_vs_base_pp": 1.67,
+            "xien2_z_vs_base_unadj": 0.903,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 10,
+              "only_final_a": 8,
+              "p_exact": 0.8145
+            }
+          },
+          "FINAL_A_BT_PLUS_CUNGDAI": {
+            "bt_hits": 44,
+            "bt_rate_pct": 28.76,
+            "bt_wilson_95": [
+              22.18,
+              36.38
+            ],
+            "bt_delta_vs_base_pp": 4.92,
+            "bt_z_vs_base_unadj": 1.428,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 66,
+            "st_ge1_rate_pct": 43.14,
+            "st_delta_vs_base_pp": 0.97,
+            "st_z_vs_base_unadj": 0.244,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 16,
+              "only_final_a": 17,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 9,
+            "xien2_rate_pct": 5.88,
+            "xien2_delta_vs_base_pp": 0.36,
+            "xien2_z_vs_base_unadj": 0.195,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 7,
+              "only_final_a": 7,
+              "p_exact": 1.0
+            }
+          },
+          "FINAL_A_BT_PLUS_LIFTBONF": {
+            "bt_hits": 44,
+            "bt_rate_pct": 28.76,
+            "bt_wilson_95": [
+              22.18,
+              36.38
+            ],
+            "bt_delta_vs_base_pp": 4.92,
+            "bt_z_vs_base_unadj": 1.428,
+            "bt_mcnemar_vs_final_a": {
+              "only_method": 0,
+              "only_final_a": 0,
+              "p_exact": 1.0
+            },
+            "st_ge1_hits": 66,
+            "st_ge1_rate_pct": 43.14,
+            "st_delta_vs_base_pp": 0.97,
+            "st_z_vs_base_unadj": 0.244,
+            "st_mcnemar_vs_final_a": {
+              "only_method": 17,
+              "only_final_a": 18,
+              "p_exact": 1.0
+            },
+            "xien2_hits": 13,
+            "xien2_rate_pct": 8.5,
+            "xien2_delta_vs_base_pp": 2.97,
+            "xien2_z_vs_base_unadj": 1.611,
+            "xien2_mcnemar_vs_final_a": {
+              "only_method": 10,
+              "only_final_a": 6,
+              "p_exact": 0.4545
+            }
+          }
+        }
+      }
+    }
+  },
+  "task4_prompt_ladder_b0_to_b4": {
+    "rm15_gate_proven_blocks_b0": true,
+    "b1_to_b4_zero_issues_all_regions": true,
+    "b4_vs_b0_mn_token_reduction_pct": 77.5,
+    "coherence_matrix_by_region": {
+      "MN": [
+        {
+          "variant": "B0_FINAL_PB22",
+          "region": "MN",
+          "system_chars": 5866,
+          "user_chars": 8618,
+          "total_chars": 14484,
+          "est_tokens": 4532,
+          "issues_count": 6,
+          "passed": false,
+          "issues": [
+            {
+              "code": "CONFLICT_CHOT_HA",
+              "detail": "Vừa yêu cầu 'CHỐT HẠ' vừa cấm từ 'chốt hạ'."
+            },
+            {
+              "code": "CONFLICT_MIRROR_EXAMPLE_64_46",
+              "detail": "Mẫu JSON gợi cặp đảo 64/46 trái lệnh cấm biến thể đảo."
+            },
+            {
+              "code": "CONFLICT_FORCE_SINGLE_PICK",
+              "detail": "Chứa câu ép 1 số cứng ('CHỐT HẠ 1 SỐ' / '1 SỐ DUY NHẤT' / '→ CHỐT 1 SỐ:')."
+            },
+            {
+              "code": "SCHEMA_KEY_MISSING",
+              "detail": "Mẫu JSON System thiếu khóa 'main_number_justification'."
+            },
+            {
+              "code": "SCHEMA_KEY_MISSING",
+              "detail": "Mẫu JSON System thiếu khóa 'near_miss_shortlist'."
+            },
+            {
+              "code": "SCHEMA_KEY_MISSING",
+              "detail": "Mẫu JSON System thiếu khóa 'secondary_pick_rationale'."
+            }
+          ],
+          "sha256": "324a585f994acc0dbbaad2cd1103692e47f6de40157f15e525bc63f5e7ae7050"
+        },
+        {
+          "variant": "B1_CONSISTENT",
+          "region": "MN",
+          "system_chars": 2199,
+          "user_chars": 2851,
+          "total_chars": 5050,
+          "est_tokens": 1579,
+          "issues_count": 0,
+          "passed": true,
+          "issues": [],
+          "sha256": "5e53b5d37d21a818f3f8ee75addcf6f513c672228c8efb40274210ea96e51f2d"
+        },
+        {
+          "variant": "B2_LOCK_MAIN_FIRST_PAIR",
+          "region": "MN",
+          "system_chars": 3029,
+          "user_chars": 2851,
+          "total_chars": 5880,
+          "est_tokens": 1838,
+          "issues_count": 0,
+          "passed": true,
+          "issues": [],
+          "sha256": "19ef4e06015a113eabb6961ad6197878733aad94e22640aa60ff6570ce8bacac"
+        },
+        {
+          "variant": "B3_CLEAN_CONTEXT_WEEKDAY",
+          "region": "MN",
+          "system_chars": 3029,
+          "user_chars": 2773,
+          "total_chars": 5802,
+          "est_tokens": 1814,
+          "issues_count": 0,
+          "passed": true,
+          "issues": [],
+          "sha256": "cba5d37b11ea3b5e404457a4055274fc555b8554444a358a3b6fd5796ca63c3a"
+        },
+        {
+          "variant": "B4_COMPACT_CANDIDATE_AB",
+          "region": "MN",
+          "system_chars": 911,
+          "user_chars": 2350,
+          "total_chars": 3261,
+          "est_tokens": 1020,
+          "issues_count": 0,
+          "passed": true,
+          "issues": [],
+          "sha256": "df5436eec5b6d4d00a646cd28b9cd3c34e778bb5d0ee386ecf48b543f9b0b412"
+        }
+      ],
+      "MT": [
+        {
+          "variant": "B0_FINAL_PB22",
+          "region": "MT",
+          "system_chars": 5866,
+          "user_chars": 8978,
+          "total_chars": 14844,
+          "est_tokens": 4644,
+          "issues_count": 6,
+          "passed": false,
+          "issues": [
+            {
+              "code": "CONFLICT_CHOT_HA",
+              "detail": "Vừa yêu cầu 'CHỐT HẠ' vừa cấm từ 'chốt hạ'."
+            },
+            {
+              "code": "CONFLICT_MIRROR_EXAMPLE_64_46",
+              "detail": "Mẫu JSON gợi cặp đảo 64/46 trái lệnh cấm biến thể đảo."
+            },
+            {
+              "code": "CONFLICT_FORCE_SINGLE_PICK",
+              "detail": "Chứa câu ép 1 số cứng ('CHỐT HẠ 1 SỐ' / '1 SỐ DUY NHẤT' / '→ CHỐT 1 SỐ:')."
+            },
+            {
+              "code": "SCHEMA_KEY_MISSING",
+              "detail": "Mẫu JSON System thiếu khóa 'main_number_justification'."
+            },
+            {
+              "code": "SCHEMA_KEY_MISSING",
+              "detail": "Mẫu JSON System thiếu khóa 'near_miss_shortlist'."
+            },
+            {
+              "code": "SCHEMA_KEY_MISSING",
+              "detail": "Mẫu JSON System thiếu khóa 'secondary_pick_rationale'."
+            }
+          ],
+          "sha256": "05f8f47c974303043a97039ffba297005d427223e26743b650fa59e68c1d9f81"
+        },
+        {
+          "variant": "B1_CONSISTENT",
+          "region": "MT",
+          "system_chars": 2199,
+          "user_chars": 3207,
+          "total_chars": 5406,
+          "est_tokens": 1691,
+          "issues_count": 0,
+          "passed": true,
+          "issues": [],
+          "sha256": "410e1f3cfdaf76911c6daa957dc084229ce01cb345548ad6e5dcfa944b45140a"
+        },
+        {
+          "variant": "B2_LOCK_MAIN_FIRST_PAIR",
+          "region": "MT",
+          "system_chars": 3029,
+          "user_chars": 3207,
+          "total_chars": 6236,
+          "est_tokens": 1950,
+          "issues_count": 0,
+          "passed": true,
+          "issues": [],
+          "sha256": "0d9c4e50284efdb547c2560b3f58825ef4ed650af33761138ceeb68d29077f28"
+        },
+        {
+          "variant": "B3_CLEAN_CONTEXT_WEEKDAY",
+          "region": "MT",
+          "system_chars": 3029,
+          "user_chars": 3147,
+          "total_chars": 6176,
+          "est_tokens": 1931,
+          "issues_count": 0,
+          "passed": true,
+          "issues": [],
+          "sha256": "d8f41d47748dd5387d8605ffe30f2b5276ce4dea79ae12d7b15d48968dcf6884"
+        },
+        {
+          "variant": "B4_COMPACT_CANDIDATE_AB",
+          "region": "MT",
+          "system_chars": 911,
+          "user_chars": 2724,
+          "total_chars": 3635,
+          "est_tokens": 1137,
+          "issues_count": 0,
+          "passed": true,
+          "issues": [],
+          "sha256": "4245270962a63b2ce66e5c37d61ef1925726f738ed873eb6e02d2a2c91563a88"
+        }
+      ],
+      "MB": [
+        {
+          "variant": "B0_FINAL_PB22",
+          "region": "MB",
+          "system_chars": 5866,
+          "user_chars": 9190,
+          "total_chars": 15056,
+          "est_tokens": 4710,
+          "issues_count": 7,
+          "passed": false,
+          "issues": [
+            {
+              "code": "CONFLICT_CHOT_HA",
+              "detail": "Vừa yêu cầu 'CHỐT HẠ' vừa cấm từ 'chốt hạ'."
+            },
+            {
+              "code": "CONFLICT_MIRROR_EXAMPLE_64_46",
+              "detail": "Mẫu JSON gợi cặp đảo 64/46 trái lệnh cấm biến thể đảo."
+            },
+            {
+              "code": "CONFLICT_MB_CONFIDENCE_CAO",
+              "detail": "MB vừa cấm nhãn CAO/HIGH vừa mở/đòi nhãn CAO."
+            },
+            {
+              "code": "CONFLICT_FORCE_SINGLE_PICK",
+              "detail": "Chứa câu ép 1 số cứng ('CHỐT HẠ 1 SỐ' / '1 SỐ DUY NHẤT' / '→ CHỐT 1 SỐ:')."
+            },
+            {
+              "code": "SCHEMA_KEY_MISSING",
+              "detail": "Mẫu JSON System thiếu khóa 'main_number_justification'."
+            },
+            {
+              "code": "SCHEMA_KEY_MISSING",
+              "detail": "Mẫu JSON System thiếu khóa 'near_miss_shortlist'."
+            },
+            {
+              "code": "SCHEMA_KEY_MISSING",
+              "detail": "Mẫu JSON System thiếu khóa 'secondary_pick_rationale'."
+            }
+          ],
+          "sha256": "4fa0cbd9e4eef8cde4d7064aea6858ccab0998372b407e43eefeb9e684b15fb9"
+        },
+        {
+          "variant": "B1_CONSISTENT",
+          "region": "MB",
+          "system_chars": 2197,
+          "user_chars": 3332,
+          "total_chars": 5529,
+          "est_tokens": 1729,
+          "issues_count": 0,
+          "passed": true,
+          "issues": [],
+          "sha256": "a4a391b4aa85e5cf7f5b9382e2fe67fe0bd147501b3c942f2c2a7801c7fd9bb8"
+        },
+        {
+          "variant": "B2_LOCK_MAIN_FIRST_PAIR",
+          "region": "MB",
+          "system_chars": 3027,
+          "user_chars": 3332,
+          "total_chars": 6359,
+          "est_tokens": 1988,
+          "issues_count": 0,
+          "passed": true,
+          "issues": [],
+          "sha256": "79b004f8db11e93f9883ba4ef5ebd9edb5b11e9c429be43b7e553b5ea749643b"
+        },
+        {
+          "variant": "B3_CLEAN_CONTEXT_WEEKDAY",
+          "region": "MB",
+          "system_chars": 3027,
+          "user_chars": 3409,
+          "total_chars": 6436,
+          "est_tokens": 2012,
+          "issues_count": 0,
+          "passed": true,
+          "issues": [],
+          "sha256": "82c7176d489b83f0eae3fcf46cffb729d95adbe195dab2edeb9078b954c686d8"
+        },
+        {
+          "variant": "B4_COMPACT_CANDIDATE_AB",
+          "region": "MB",
+          "system_chars": 910,
+          "user_chars": 2986,
+          "total_chars": 3896,
+          "est_tokens": 1219,
+          "issues_count": 0,
+          "passed": true,
+          "issues": [],
+          "sha256": "38515b607b35f789b0bcd9746f583d08ef63dec23f148a25c8059a788a8bdf7e"
+        }
+      ]
+    },
+    "e2e_repro_failure_case": {
+      "repro_case_id": "E2E_PROMPT_COHERENCE_20261229_MN",
+      "b0_coherence_issues_found": 6,
+      "b0_issue_codes": [
+        "CONFLICT_CHOT_HA",
+        "CONFLICT_MIRROR_EXAMPLE_64_46",
+        "CONFLICT_FORCE_SINGLE_PICK",
+        "SCHEMA_KEY_MISSING",
+        "SCHEMA_KEY_MISSING",
+        "SCHEMA_KEY_MISSING"
+      ],
+      "b0_parser_output_numbers": [
+        "81",
+        null
+      ],
+      "b0_secondary_dropped_by_parser": false,
+      "b2_coherence_issues_found": 0,
+      "b2_parser_output_numbers": [
+        "81",
+        "10"
+      ],
+      "b2_main_gt_sec_confidence": true,
+      "b2_variant_violation": false,
+      "companion_live_evidence_opus_20261231_mb": {
+        "pair_id": "v21b:2026-12-31:MB:claude-opus-4-6",
+        "goc_main": "39 (BT HIT)",
+        "c1_main": "51 (BT MISS)",
+        "c1_sec": "39 (giáng #1 của GOC xuống #2)",
+        "root_cause": "C1 chưa có khóa vật lý #1 trước khi xét #2 (đã được xử lý ở B2)."
+      }
+    }
+  },
+  "safety_scan": {
+    "sec_clean": true,
+    "ipv4_count": 0,
+    "email_count": 0,
+    "key_count": 0,
+    "root_path_count": 0,
+    "forbidden_words": {}
+  }
+}

@@ -1,0 +1,956 @@
+{
+  "schema": "doi1_hermes_9model_runner_v3_va_13_task/1.0",
+  "version_ref": "V11408",
+  "team": "Doi 1 Hermes 9-Model Key RunnerV3 & 13 Tasks",
+  "generated_at_vn": "2026-12-31T22:37:24+07:00",
+  "safety_boundaries": {
+    "paid_api_cost_usd": 0.0,
+    "web_modified": 0,
+    "vietnix_writes_deploys_restarts": 0,
+    "srv2277540_writes_deploys_restarts": 0,
+    "srv2277540_access_mode": "READ_ONLY_100PCT",
+    "secret_key_chars_emitted": 0,
+    "b_wave1_live_b_pilot_touched": 0,
+    "git_commit_or_push": 0,
+    "governance_ledgers_modified": 0,
+    "script_name_policy_clean": true
+  },
+  "hermes_vps_ro_audit": {
+    "python_sys_version": "3.12.3",
+    "server_time_vn": "2026-12-31T22:37:24+07:00",
+    "disk_summary": "/dev/sda1            96G   16G       81G  16% /",
+    "users": {
+      "shadowv2-gen": {
+        "exists": true,
+        "uid": 997,
+        "gid": 987,
+        "shell": "/usr/sbin/nologin"
+      },
+      "shadowv2-scorer": {
+        "exists": true,
+        "uid": 995,
+        "gid": 986,
+        "shell": "/usr/sbin/nologin"
+      }
+    },
+    "paths_meta": {
+      "/opt/shadow-v2": {
+        "exists": true,
+        "type": "dir",
+        "mode": "0o755",
+        "uid": 0,
+        "gid": 0,
+        "file_count": 2614
+      },
+      "/opt/shadow-v2/code": {
+        "exists": true,
+        "type": "dir",
+        "mode": "0o755",
+        "uid": 0,
+        "gid": 0,
+        "file_count": 7
+      },
+      "/opt/shadow-v2/venv": {
+        "exists": true,
+        "type": "dir",
+        "mode": "0o755",
+        "uid": 0,
+        "gid": 0,
+        "file_count": 2607
+      },
+      "/etc/shadow-v2": {
+        "exists": true,
+        "type": "dir",
+        "mode": "0o750",
+        "uid": 0,
+        "gid": 987,
+        "file_count": 1
+      },
+      "/var/lib/shadow-v2": {
+        "exists": true,
+        "type": "dir",
+        "mode": "0o755",
+        "uid": 0,
+        "gid": 0,
+        "file_count": 84
+      },
+      "/usr/local/sbin/shadowv2-set-key": {
+        "exists": true,
+        "type": "file",
+        "mode": "0o700",
+        "uid": 0,
+        "gid": 0,
+        "size_bytes": 1446
+      },
+      "/opt/final-shadow-v3": {
+        "exists": false
+      }
+    },
+    "opt_code_files": [
+      "bang_ket_qua_shadow.html",
+      "danh_sach_model_shadow_v2_khoa_ngay1.json",
+      "ma_tran_mien_thu_dai_v1.json",
+      "shadow_v2_common.py",
+      "shadow_v2_exporter.py",
+      "shadow_v2_generator.py",
+      "shadow_v2_scorer.py"
+    ],
+    "venvs_and_pythons_under_opt_var": [
+      "/opt/shadow-v2/venv/bin/python3",
+      "/opt/shadow-v2/venv/pyvenv.cfg"
+    ],
+    "packages_sys_python3": {
+      "numpy": false,
+      "scipy": false,
+      "sklearn": false,
+      "lightgbm": false,
+      "xgboost": false,
+      "torch": false,
+      "pandas": false,
+      "httpx": false
+    },
+    "packages_venvs": {
+      "/opt/shadow-v2/venv/bin/python3": {
+        "numpy": true,
+        "scipy": false,
+        "sklearn": false,
+        "lightgbm": false,
+        "xgboost": false,
+        "torch": false,
+        "pandas": false,
+        "httpx": true
+      }
+    },
+    "python3_venv_module_available": true,
+    "systemd_active_timers_matching": [],
+    "systemd_unit_files_matching": [
+      "cloud-final.service                          enabled         enabled",
+      "finalrd.service                              enabled         enabled",
+      "hermes-gateway.service                       disabled        enabled",
+      "lottery-giam-sat.service                     static          -",
+      "lottery.service                              disabled        enabled",
+      "final.target                                 static          -",
+      "lottery-giam-sat.timer                       disabled        enabled"
+    ],
+    "crontabs": {
+      "shadowv2-gen": {
+        "active_line_count": 0,
+        "shadow_matching_count": 0
+      },
+      "shadowv2-scorer": {
+        "active_line_count": 0,
+        "shadow_matching_count": 0
+      },
+      "adm_root_slot": {
+        "active_line_count": 0,
+        "shadow_matching_count": 0
+      }
+    },
+    "cron_d_entries": [
+      ".placeholder",
+      "e2scrub_all",
+      "sysstat"
+    ],
+    "gen_receipts_count": 9,
+    "scorer_mirror_receipts_count": 9,
+    "post_2026_12_28_entries": []
+  },
+  "openrouter_key_audit_zero_secret": {
+    "file_exists": true,
+    "owner_uid_gid": "997:987",
+    "octal_mode": "0o400",
+    "size_bytes": 146,
+    "readable_by_shadowv2_gen": true,
+    "endpoint_matches_openrouter": true,
+    "key_non_empty": true,
+    "key_starts_with_sk_or_v1": true,
+    "key_char_length": 73,
+    "parse_error": null
+  },
+  "hermes_9_model_table": {
+    "unique_receipts_count": 9,
+    "p0_9model_ontime_sum": "72/81",
+    "opus_p1_second_prompt_note": {
+      "is_tenth_model": false,
+      "base_model_id": "anthropic/claude-opus-4.6",
+      "prompt_variant": "SH_P1_PHUC_DISCIPLINE",
+      "role": "Lượt prompt thứ 2 trên cùng Opus 4.6 (KHÔNG phải model thứ 10, KHÔNG góp điểm TOTAL gốc)",
+      "so_luot_dung_han": "9/9",
+      "lan_goi_thanh_cong_cuoi": {
+        "at_vn": "2026-12-28T17:47:20+07:00",
+        "date": "2026-12-28",
+        "region": "MB",
+        "provider": "Claude Platform on AWS",
+        "latency_ms": 7453.5
+      }
+    },
+    "grand_total_p0_plus_p1_ontime": "81/90",
+    "models_9": [
+      {
+        "id_cau_hinh": "anthropic/claude-opus-4.6",
+        "short_id": "claude-opus-4.6",
+        "vai_tro": "core_4_contributes_TOTAL",
+        "gop_diem_total": true,
+        "bat_trong_roster_khoa": true,
+        "dang_bat_live_hien_tai": false,
+        "user_dich_vu": "shadowv2-gen (uid=997) / systemd+cron hien TAT (0 lich active)",
+        "so_luot_dung_han": "9/9",
+        "chi_tiet_trang_thai": {
+          "OK_LIVE_AI": 9
+        },
+        "lan_goi_thanh_cong_cuoi": {
+          "at_vn": "2026-12-28T17:47:20+07:00",
+          "date": "2026-12-28",
+          "region": "MB",
+          "provider": "Claude Platform on AWS",
+          "latency_ms": 6354.8
+        },
+        "co_bien_nhan_sau_28_12": "Không",
+        "nguyen_nhan_dung_sau_28_12": "DUNG_SOM_KHONG_CHON_LAM_UNG_VIEN (lệnh Owner 2026-12-29T00:33:31+07:00, dừng 2026-12-29T00:36:00+07:00, hoàn thành 3/15 ngày / 9/45 ô); crontab và systemd timer trên srv2277540 đều 0 lịch active."
+      },
+      {
+        "id_cau_hinh": "google/gemini-3.5-flash",
+        "short_id": "gemini-3.5-flash",
+        "vai_tro": "core_4_contributes_TOTAL",
+        "gop_diem_total": true,
+        "bat_trong_roster_khoa": true,
+        "dang_bat_live_hien_tai": false,
+        "user_dich_vu": "shadowv2-gen (uid=997) / systemd+cron hien TAT (0 lich active)",
+        "so_luot_dung_han": "9/9",
+        "chi_tiet_trang_thai": {
+          "OK_LIVE_AI": 9
+        },
+        "lan_goi_thanh_cong_cuoi": {
+          "at_vn": "2026-12-28T17:47:20+07:00",
+          "date": "2026-12-28",
+          "region": "MB",
+          "provider": "Google",
+          "latency_ms": 5794.4
+        },
+        "co_bien_nhan_sau_28_12": "Không",
+        "nguyen_nhan_dung_sau_28_12": "DUNG_SOM_KHONG_CHON_LAM_UNG_VIEN (lệnh Owner 2026-12-29T00:33:31+07:00, dừng 2026-12-29T00:36:00+07:00, hoàn thành 3/15 ngày / 9/45 ô); crontab và systemd timer trên srv2277540 đều 0 lịch active."
+      },
+      {
+        "id_cau_hinh": "openai/gpt-5-mini",
+        "short_id": "gpt-5-mini",
+        "vai_tro": "core_4_contributes_TOTAL",
+        "gop_diem_total": true,
+        "bat_trong_roster_khoa": true,
+        "dang_bat_live_hien_tai": false,
+        "user_dich_vu": "shadowv2-gen (uid=997) / systemd+cron hien TAT (0 lich active)",
+        "so_luot_dung_han": "9/9",
+        "chi_tiet_trang_thai": {
+          "OK_LIVE_AI": 9
+        },
+        "lan_goi_thanh_cong_cuoi": {
+          "at_vn": "2026-12-28T17:47:20+07:00",
+          "date": "2026-12-28",
+          "region": "MB",
+          "provider": "Azure",
+          "latency_ms": 7618.8
+        },
+        "co_bien_nhan_sau_28_12": "Không",
+        "nguyen_nhan_dung_sau_28_12": "DUNG_SOM_KHONG_CHON_LAM_UNG_VIEN (lệnh Owner 2026-12-29T00:33:31+07:00, dừng 2026-12-29T00:36:00+07:00, hoàn thành 3/15 ngày / 9/45 ô); crontab và systemd timer trên srv2277540 đều 0 lịch active."
+      },
+      {
+        "id_cau_hinh": "moonshotai/kimi-k2.5",
+        "short_id": "kimi-k2.5",
+        "vai_tro": "core_4_contributes_TOTAL",
+        "gop_diem_total": true,
+        "bat_trong_roster_khoa": true,
+        "dang_bat_live_hien_tai": false,
+        "user_dich_vu": "shadowv2-gen (uid=997) / systemd+cron hien TAT (0 lich active)",
+        "so_luot_dung_han": "9/9",
+        "chi_tiet_trang_thai": {
+          "OK_LIVE_AI": 9
+        },
+        "lan_goi_thanh_cong_cuoi": {
+          "at_vn": "2026-12-28T17:47:20+07:00",
+          "date": "2026-12-28",
+          "region": "MB",
+          "provider": "Amazon Bedrock",
+          "latency_ms": 3318.4
+        },
+        "co_bien_nhan_sau_28_12": "Không",
+        "nguyen_nhan_dung_sau_28_12": "DUNG_SOM_KHONG_CHON_LAM_UNG_VIEN (lệnh Owner 2026-12-29T00:33:31+07:00, dừng 2026-12-29T00:36:00+07:00, hoàn thành 3/15 ngày / 9/45 ô); crontab và systemd timer trên srv2277540 đều 0 lịch active."
+      },
+      {
+        "id_cau_hinh": "openai/gpt-oss-120b",
+        "short_id": "gpt-oss-120b",
+        "vai_tro": "benchmark_5_non_blocking_no_TOTAL",
+        "gop_diem_total": false,
+        "bat_trong_roster_khoa": true,
+        "dang_bat_live_hien_tai": false,
+        "user_dich_vu": "shadowv2-gen (uid=997) / systemd+cron hien TAT (0 lich active)",
+        "so_luot_dung_han": "9/9",
+        "chi_tiet_trang_thai": {
+          "OK_LIVE_AI": 9
+        },
+        "lan_goi_thanh_cong_cuoi": {
+          "at_vn": "2026-12-28T17:47:35+07:00",
+          "date": "2026-12-28",
+          "region": "MB",
+          "provider": "Crusoe",
+          "latency_ms": 2930.3
+        },
+        "co_bien_nhan_sau_28_12": "Không",
+        "nguyen_nhan_dung_sau_28_12": "DUNG_SOM_KHONG_CHON_LAM_UNG_VIEN (lệnh Owner 2026-12-29T00:33:31+07:00, dừng 2026-12-29T00:36:00+07:00, hoàn thành 3/15 ngày / 9/45 ô); crontab và systemd timer trên srv2277540 đều 0 lịch active."
+      },
+      {
+        "id_cau_hinh": "deepseek/deepseek-v4-pro",
+        "short_id": "deepseek-v4-pro",
+        "vai_tro": "benchmark_5_non_blocking_no_TOTAL",
+        "gop_diem_total": false,
+        "bat_trong_roster_khoa": true,
+        "dang_bat_live_hien_tai": false,
+        "user_dich_vu": "shadowv2-gen (uid=997) / systemd+cron hien TAT (0 lich active)",
+        "so_luot_dung_han": "1/9",
+        "chi_tiet_trang_thai": {
+          "OK_LIVE_AI": 1,
+          "LATE_AFTER_DEADLINE": 8
+        },
+        "lan_goi_thanh_cong_cuoi": {
+          "at_vn": "2026-12-26T17:47:22+07:00",
+          "date": "2026-12-26",
+          "region": "MB",
+          "provider": "Alibaba",
+          "latency_ms": 10472.0
+        },
+        "co_bien_nhan_sau_28_12": "Không",
+        "nguyen_nhan_dung_sau_28_12": "DUNG_SOM_KHONG_CHON_LAM_UNG_VIEN (lệnh Owner 2026-12-29T00:33:31+07:00, dừng 2026-12-29T00:36:00+07:00, hoàn thành 3/15 ngày / 9/45 ô); crontab và systemd timer trên srv2277540 đều 0 lịch active."
+      },
+      {
+        "id_cau_hinh": "anthropic/claude-sonnet-5",
+        "short_id": "claude-sonnet-5",
+        "vai_tro": "benchmark_5_non_blocking_no_TOTAL",
+        "gop_diem_total": false,
+        "bat_trong_roster_khoa": true,
+        "dang_bat_live_hien_tai": false,
+        "user_dich_vu": "shadowv2-gen (uid=997) / systemd+cron hien TAT (0 lich active)",
+        "so_luot_dung_han": "9/9",
+        "chi_tiet_trang_thai": {
+          "OK_LIVE_AI": 9
+        },
+        "lan_goi_thanh_cong_cuoi": {
+          "at_vn": "2026-12-28T17:47:35+07:00",
+          "date": "2026-12-28",
+          "region": "MB",
+          "provider": "Claude Platform on AWS",
+          "latency_ms": 3233.7
+        },
+        "co_bien_nhan_sau_28_12": "Không",
+        "nguyen_nhan_dung_sau_28_12": "DUNG_SOM_KHONG_CHON_LAM_UNG_VIEN (lệnh Owner 2026-12-29T00:33:31+07:00, dừng 2026-12-29T00:36:00+07:00, hoàn thành 3/15 ngày / 9/45 ô); crontab và systemd timer trên srv2277540 đều 0 lịch active."
+      },
+      {
+        "id_cau_hinh": "deepseek/deepseek-v4.1-flash",
+        "short_id": "deepseek-v4.1-flash",
+        "vai_tro": "benchmark_5_non_blocking_no_TOTAL",
+        "gop_diem_total": false,
+        "bat_trong_roster_khoa": true,
+        "dang_bat_live_hien_tai": false,
+        "user_dich_vu": "shadowv2-gen (uid=997) / systemd+cron hien TAT (0 lich active)",
+        "so_luot_dung_han": "8/9",
+        "chi_tiet_trang_thai": {
+          "OK_LIVE_AI": 8,
+          "LATE_AFTER_DEADLINE": 1
+        },
+        "lan_goi_thanh_cong_cuoi": {
+          "at_vn": "2026-12-28T17:47:35+07:00",
+          "date": "2026-12-28",
+          "region": "MB",
+          "provider": "CoreWeave",
+          "latency_ms": 17571.8
+        },
+        "co_bien_nhan_sau_28_12": "Không",
+        "nguyen_nhan_dung_sau_28_12": "DUNG_SOM_KHONG_CHON_LAM_UNG_VIEN (lệnh Owner 2026-12-29T00:33:31+07:00, dừng 2026-12-29T00:36:00+07:00, hoàn thành 3/15 ngày / 9/45 ô); crontab và systemd timer trên srv2277540 đều 0 lịch active."
+      },
+      {
+        "id_cau_hinh": "google/gemini-3-flash-preview",
+        "short_id": "gemini-3-flash-preview",
+        "vai_tro": "benchmark_5_non_blocking_no_TOTAL",
+        "gop_diem_total": false,
+        "bat_trong_roster_khoa": true,
+        "dang_bat_live_hien_tai": false,
+        "user_dich_vu": "shadowv2-gen (uid=997) / systemd+cron hien TAT (0 lich active)",
+        "so_luot_dung_han": "9/9",
+        "chi_tiet_trang_thai": {
+          "OK_LIVE_AI": 9
+        },
+        "lan_goi_thanh_cong_cuoi": {
+          "at_vn": "2026-12-28T17:47:35+07:00",
+          "date": "2026-12-28",
+          "region": "MB",
+          "provider": "Google",
+          "latency_ms": 2849.5
+        },
+        "co_bien_nhan_sau_28_12": "Không",
+        "nguyen_nhan_dung_sau_28_12": "DUNG_SOM_KHONG_CHON_LAM_UNG_VIEN (lệnh Owner 2026-12-29T00:33:31+07:00, dừng 2026-12-29T00:36:00+07:00, hoàn thành 3/15 ngày / 9/45 ô); crontab và systemd timer trên srv2277540 đều 0 lịch active."
+      }
+    ],
+    "core_4_count": 4,
+    "benchmark_5_count": 5,
+    "has_post_2026_12_28_receipts": false,
+    "exact_stop_reason_after_2026_12_28": "DUNG_SOM_KHONG_CHON_LAM_UNG_VIEN (lệnh Owner 2026-12-29T00:33:31+07:00, dừng 2026-12-29T00:36:00+07:00, hoàn thành 3/15 ngày / 9/45 ô); crontab và systemd timer trên srv2277540 đều 0 lịch active."
+  },
+  "windows_13_tasks_exception_ledger": {
+    "total_tasks": 13,
+    "tasks_running_prediction_on_hermes": 0,
+    "groups_count": {
+      "B-WAVE1": 4,
+      "Pilot AI": 3,
+      "Cổng Retrain": 1,
+      "Lịch cũ 30/12": 5
+    },
+    "tasks_with_valid_receipt_20261231": 8,
+    "live_sc_v1_status": {
+      "dir_exists": false,
+      "cell_count": 0,
+      "note": "0 ô vì chưa tới lịch mở đầu 2027-01-01 15:43 VN."
+    },
+    "ledger_13": [
+      {
+        "task_id": "task-4690",
+        "vai_tro": "PILOT_EXTRACT_SEAL_MN",
+        "may_thuc_thi_that": "windows_dev (KHÔNG chạy sinh dự đoán trên Hermes srv2277540)",
+        "nhom_nhiem_vu": "Pilot AI",
+        "cron_expr": "18 15 * * *",
+        "trang_thai_bien_nhan_thuc": "CO_BIEN_NHAN_SHA256_HOP_LE",
+        "ket_luan_cuoi_ngay": "THIẾU_EXIT_CODE_TRONG_LOG",
+        "lan_kich_hoat_cuoi_vn": "2026-12-31T15:20:12.157333+07:00",
+        "buoc_loi_hoac_canh_bao": "LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION",
+        "bien_nhan_sha16_lf": [
+          {
+            "region": "MN",
+            "receipt_name": "v21b__2026-12-31__MN__claude-opus-4-6__receipt.json",
+            "sha16_lf_or_raw": "e0d0c27af3117ddf",
+            "sha256_valid": true
+          }
+        ],
+        "nguoi_xu_ly": "Phiên điều phối chính (Pilot C-PROMPT)"
+      },
+      {
+        "task_id": "task-4496",
+        "vai_tro": "B_WAVE1_SEAL_MN",
+        "may_thuc_thi_that": "windows_dev (KHÔNG chạy sinh dự đoán trên Hermes srv2277540)",
+        "nhom_nhiem_vu": "B-WAVE1",
+        "cron_expr": "44 15 * * *",
+        "trang_thai_bien_nhan_thuc": "CO_BIEN_NHAN_SHA256_HOP_LE",
+        "ket_luan_cuoi_ngay": "XONG_HỢP_LỆ",
+        "lan_kich_hoat_cuoi_vn": "2026-12-31T15:44:06+07:00",
+        "buoc_loi_hoac_canh_bao": null,
+        "bien_nhan_sha16_lf": [
+          {
+            "region": "MN",
+            "receipt_name": "B-WAVE1__2026-12-31__MN__seal.json",
+            "sha16_lf_or_raw": "549311df9fdc08f6",
+            "sha256_valid": true
+          }
+        ],
+        "nguoi_xu_ly": "Phiên điều phối chính (B-WAVE1)"
+      },
+      {
+        "task_id": "task-4691",
+        "vai_tro": "PILOT_EXTRACT_SEAL_MT_MB",
+        "may_thuc_thi_that": "windows_dev (KHÔNG chạy sinh dự đoán trên Hermes srv2277540)",
+        "nhom_nhiem_vu": "Pilot AI",
+        "cron_expr": "38 16,17 * * *",
+        "trang_thai_bien_nhan_thuc": "CO_BIEN_NHAN_SHA256_HOP_LE",
+        "ket_luan_cuoi_ngay": "THIẾU_EXIT_CODE_TRONG_LOG",
+        "lan_kich_hoat_cuoi_vn": "2026-12-31T17:40:11.259642+07:00",
+        "buoc_loi_hoac_canh_bao": "LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION",
+        "bien_nhan_sha16_lf": [
+          {
+            "region": "MT",
+            "receipt_name": "v21b__2026-12-31__MT__claude-opus-4-6__receipt.json",
+            "sha16_lf_or_raw": "e2120d418ecc35c8",
+            "sha256_valid": true
+          },
+          {
+            "region": "MB",
+            "receipt_name": "v21b__2026-12-31__MB__claude-opus-4-6__receipt.json",
+            "sha16_lf_or_raw": "4cfece7f9e1882fb",
+            "sha256_valid": true
+          }
+        ],
+        "nguoi_xu_ly": "Phiên điều phối chính (Pilot C-PROMPT)"
+      },
+      {
+        "task_id": "task-4498",
+        "vai_tro": "B_WAVE1_SCORE_MN_MT",
+        "may_thuc_thi_that": "windows_dev (KHÔNG chạy sinh dự đoán trên Hermes srv2277540)",
+        "nhom_nhiem_vu": "B-WAVE1",
+        "cron_expr": "46 16,17 * * *",
+        "trang_thai_bien_nhan_thuc": "CO_BIEN_NHAN_SHA256_HOP_LE",
+        "ket_luan_cuoi_ngay": "XONG_HỢP_LỆ",
+        "lan_kich_hoat_cuoi_vn": "2026-12-31T17:46:47+07:00",
+        "buoc_loi_hoac_canh_bao": null,
+        "bien_nhan_sha16_lf": [
+          {
+            "region": "MN",
+            "receipt_name": "B-WAVE1__2026-12-31__MN__score_v1.json",
+            "sha16_lf_or_raw": "5300c51dbcfa6718",
+            "sha256_valid": true
+          },
+          {
+            "region": "MT",
+            "receipt_name": "B-WAVE1__2026-12-31__MT__score_v1.json",
+            "sha16_lf_or_raw": "b67ee60ac126ce1f",
+            "sha256_valid": true
+          }
+        ],
+        "nguoi_xu_ly": "Phiên điều phối chính (B-WAVE1)"
+      },
+      {
+        "task_id": "task-4497",
+        "vai_tro": "B_WAVE1_SEAL_MT_MB",
+        "may_thuc_thi_that": "windows_dev (KHÔNG chạy sinh dự đoán trên Hermes srv2277540)",
+        "nhom_nhiem_vu": "B-WAVE1",
+        "cron_expr": "57 16,17 * * *",
+        "trang_thai_bien_nhan_thuc": "CO_BIEN_NHAN_SHA256_HOP_LE",
+        "ket_luan_cuoi_ngay": "XONG_HỢP_LỆ",
+        "lan_kich_hoat_cuoi_vn": "2026-12-31T17:57:07+07:00",
+        "buoc_loi_hoac_canh_bao": null,
+        "bien_nhan_sha16_lf": [
+          {
+            "region": "MT",
+            "receipt_name": "B-WAVE1__2026-12-31__MT__seal.json",
+            "sha16_lf_or_raw": "8d3185dfd405d20a",
+            "sha256_valid": true
+          },
+          {
+            "region": "MB",
+            "receipt_name": "B-WAVE1__2026-12-31__MB__seal.json",
+            "sha16_lf_or_raw": "23fdebc609311d95",
+            "sha256_valid": true
+          }
+        ],
+        "nguoi_xu_ly": "Phiên điều phối chính (B-WAVE1)"
+      },
+      {
+        "task_id": "task-4499",
+        "vai_tro": "B_WAVE1_SCORE_MB",
+        "may_thuc_thi_that": "windows_dev (KHÔNG chạy sinh dự đoán trên Hermes srv2277540)",
+        "nhom_nhiem_vu": "B-WAVE1",
+        "cron_expr": "52 18 * * *",
+        "trang_thai_bien_nhan_thuc": "CO_BIEN_NHAN_SHA256_HOP_LE",
+        "ket_luan_cuoi_ngay": "XONG_HỢP_LỆ",
+        "lan_kich_hoat_cuoi_vn": "2026-12-31T18:52:17+07:00",
+        "buoc_loi_hoac_canh_bao": "Lệnh gộp shell bước 3 (DAILY SUMMARY Python f-string) từng exit 1; bước 1 auto-score & bước 2 OP-GAP-01 exit 0; biên nhận MB hợp lệ",
+        "bien_nhan_sha16_lf": [
+          {
+            "region": "MB",
+            "receipt_name": "B-WAVE1__2026-12-31__MB__score_v1.json",
+            "sha16_lf_or_raw": "547d5e7d83d83b52",
+            "sha256_valid": true
+          }
+        ],
+        "nguoi_xu_ly": "Phiên điều phối chính (B-WAVE1)"
+      },
+      {
+        "task_id": "task-4692",
+        "vai_tro": "PILOT_SCORE_DAY",
+        "may_thuc_thi_that": "windows_dev (KHÔNG chạy sinh dự đoán trên Hermes srv2277540)",
+        "nhom_nhiem_vu": "Pilot AI",
+        "cron_expr": "57 18 * * *",
+        "trang_thai_bien_nhan_thuc": "CO_BIEN_NHAN_SHA256_HOP_LE",
+        "ket_luan_cuoi_ngay": "THIẾU_EXIT_CODE_TRONG_LOG",
+        "lan_kich_hoat_cuoi_vn": "2026-12-31T18:57:37+07:00",
+        "buoc_loi_hoac_canh_bao": "LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION",
+        "bien_nhan_sha16_lf": [
+          {
+            "region": "ALL",
+            "receipt_name": "score_summary_2026-12-31.json",
+            "sha16_lf_or_raw": "e261942b933d348c",
+            "sha256_valid": true
+          }
+        ],
+        "nguoi_xu_ly": "Phiên điều phối chính (Pilot C-PROMPT)"
+      },
+      {
+        "task_id": "task-5768",
+        "vai_tro": "MOC_A_PRECHECK_MN_20261230",
+        "may_thuc_thi_that": "windows_dev (KHÔNG chạy sinh dự đoán trên Hermes srv2277540)",
+        "nhom_nhiem_vu": "Lịch cũ 30/12",
+        "cron_expr": "30 15 30 12 *",
+        "trang_thai_bien_nhan_thuc": "KHONG_CO_BIEN_NHAN_NGAY_20261231",
+        "ket_luan_cuoi_ngay": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+        "lan_kich_hoat_cuoi_vn": null,
+        "buoc_loi_hoac_canh_bao": "EXPIRED_ONE_SHOT_STILL_LISTED",
+        "bien_nhan_sha16_lf": [],
+        "nguoi_xu_ly": "Phiên điều phối chính (giám sát)"
+      },
+      {
+        "task_id": "task-5769",
+        "vai_tro": "MOC_B_WATCH_MN_POST_CUTOFF_20261230",
+        "may_thuc_thi_that": "windows_dev (KHÔNG chạy sinh dự đoán trên Hermes srv2277540)",
+        "nhom_nhiem_vu": "Lịch cũ 30/12",
+        "cron_expr": "46 15 30 12 *",
+        "trang_thai_bien_nhan_thuc": "KHONG_CO_BIEN_NHAN_NGAY_20261231",
+        "ket_luan_cuoi_ngay": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+        "lan_kich_hoat_cuoi_vn": null,
+        "buoc_loi_hoac_canh_bao": "EXPIRED_ONE_SHOT_STILL_LISTED",
+        "bien_nhan_sha16_lf": [],
+        "nguoi_xu_ly": "Phiên điều phối chính (giám sát)"
+      },
+      {
+        "task_id": "task-5899",
+        "vai_tro": "MOC_C_OPGAP_MN_PRE_MT_20261230",
+        "may_thuc_thi_that": "windows_dev (KHÔNG chạy sinh dự đoán trên Hermes srv2277540)",
+        "nhom_nhiem_vu": "Lịch cũ 30/12",
+        "cron_expr": "50 16 30 12 *",
+        "trang_thai_bien_nhan_thuc": "KHONG_CO_BIEN_NHAN_NGAY_20261231",
+        "ket_luan_cuoi_ngay": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+        "lan_kich_hoat_cuoi_vn": null,
+        "buoc_loi_hoac_canh_bao": "EXPIRED_ONE_SHOT_STILL_LISTED",
+        "bien_nhan_sha16_lf": [],
+        "nguoi_xu_ly": "Phiên điều phối chính (giám sát)"
+      },
+      {
+        "task_id": "task-5900",
+        "vai_tro": "MOC_D_OPGAP_MT_PRE_MB_20261230",
+        "may_thuc_thi_that": "windows_dev (KHÔNG chạy sinh dự đoán trên Hermes srv2277540)",
+        "nhom_nhiem_vu": "Lịch cũ 30/12",
+        "cron_expr": "50 17 30 12 *",
+        "trang_thai_bien_nhan_thuc": "KHONG_CO_BIEN_NHAN_NGAY_20261231",
+        "ket_luan_cuoi_ngay": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+        "lan_kich_hoat_cuoi_vn": null,
+        "buoc_loi_hoac_canh_bao": "EXPIRED_ONE_SHOT_STILL_LISTED",
+        "bien_nhan_sha16_lf": [],
+        "nguoi_xu_ly": "Phiên điều phối chính (giám sát)"
+      },
+      {
+        "task_id": "task-5901",
+        "vai_tro": "MOC_E_DAILY_REPORT_20261230",
+        "may_thuc_thi_that": "windows_dev (KHÔNG chạy sinh dự đoán trên Hermes srv2277540)",
+        "nhom_nhiem_vu": "Lịch cũ 30/12",
+        "cron_expr": "5 19 30 12 *",
+        "trang_thai_bien_nhan_thuc": "KHONG_CO_BIEN_NHAN_NGAY_20261231",
+        "ket_luan_cuoi_ngay": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+        "lan_kich_hoat_cuoi_vn": null,
+        "buoc_loi_hoac_canh_bao": "EXPIRED_ONE_SHOT_STILL_LISTED",
+        "bien_nhan_sha16_lf": [],
+        "nguoi_xu_ly": "Phiên điều phối chính (báo cáo)"
+      },
+      {
+        "task_id": "task-4825",
+        "vai_tro": "DEADLINE_RETRAIN_20270103_GATE",
+        "may_thuc_thi_that": "windows_dev (KHÔNG chạy sinh dự đoán trên Hermes srv2277540)",
+        "nhom_nhiem_vu": "Cổng Retrain",
+        "cron_expr": "20 19 31 12 *",
+        "trang_thai_bien_nhan_thuc": "CO_BIEN_NHAN_SHA256_HOP_LE",
+        "ket_luan_cuoi_ngay": "XONG_HỢP_LỆ",
+        "lan_kich_hoat_cuoi_vn": "2026-12-31T21:01:19+07:00",
+        "buoc_loi_hoac_canh_bao": null,
+        "bien_nhan_sha16_lf": [
+          {
+            "region": "ALL",
+            "receipt_name": "ket_qua_kiem_cong_a2_b_retrain_20261229.json",
+            "sha16_lf_or_raw": "c53fbd0a02fa4ba1",
+            "sha256_valid": true
+          }
+        ],
+        "nguoi_xu_ly": "Phiên điều phối chính (F-ML) & Owner"
+      }
+    ]
+  },
+  "backup_kiem_chung_lan2": {
+    "destination_dir": "E:\\ban_giao_hermes\\goi_kiem_chung_lan2_20261231",
+    "copied_file_count": 71,
+    "copy_sha256_mismatches_count": 0,
+    "orig_manifest_cross_checked": "70/70",
+    "manifest_path": "E:\\ban_giao_hermes\\goi_kiem_chung_lan2_20261231\\MANIFEST_KIEM_CHUNG_LAN2_SHA256.json",
+    "manifest_sha16_lf": "f4700f253e5064b0",
+    "compact_zip_path": "E:\\ban_giao_hermes\\goi_kiem_chung_lan2_20261231\\goi_kiem_chung_lan2_compact_20261231.zip",
+    "compact_zip_size_bytes": 209771,
+    "compact_zip_sha256_16": "0be5bf3eea3022af",
+    "compact_zip_entries": 66,
+    "compact_zip_testzip_ok": true,
+    "compact_zip_text_scan_issues": [
+      {
+        "file": "runner_v2_2/van_hanh_shadow_v2_relay.py",
+        "clean": false,
+        "ipv4_count": 0,
+        "email_count": 0,
+        "root_path_count": 2,
+        "sk_prefix_count": 1,
+        "ready_phrase_count": 0
+      }
+    ],
+    "purpose_note": "Dự phòng kiểm chứng offline trước hạn 15/01/2027 (người thứ hai chép 1 tệp zip chạy lại trước 12/01); KHÔNG thay thế chạy live trên Hermes."
+  },
+  "hermes_v3_runner_tests": {
+    "runner_script": "bo_chay_hermes_v3_ke_thua_final_a.py",
+    "test_script": "kiem_thu_bo_chay_hermes_v3.py",
+    "exit_code": 0,
+    "passed": 16,
+    "total": 16,
+    "all_passed": true,
+    "tests": [
+      {
+        "id": "T01",
+        "description": "Cách ly as_of < cutoff & cấm phiếu Final A làm đầu vào",
+        "status": "PASS",
+        "detail": {
+          "clean": true,
+          "fut": "BLOCKED_FUTURE_DATA_LEAK",
+          "same": "BLOCKED_DISALLOWED_SAME_DAY_LEAK",
+          "final_a": "BLOCKED_FINAL_A_TICKET_FORBIDDEN_AS_INPUT"
+        }
+      },
+      {
+        "id": "T02",
+        "description": "F-BT loại Bến Tre MN T3 (CROSS_PRELIMIT_V2) & 0 rò sang MT (MN_ONLY_NO_CROSS_LEAK)",
+        "status": "PASS",
+        "detail": {
+          "dropped_bt_cross": 5,
+          "mt_iso_kept_bt": true
+        }
+      },
+      {
+        "id": "T03",
+        "description": "ML-T1 cửa sổ ngày trọn vẹn bất biến thứ tự đầu vào",
+        "status": "PASS",
+        "detail": {
+          "count": 58
+        }
+      },
+      {
+        "id": "T04",
+        "description": "ML-T3 loại tương lai và loại shadow_auto_eval/test",
+        "status": "PASS",
+        "detail": {
+          "rows": [
+            {
+              "date": "2026-12-20",
+              "run_source": "live_final"
+            }
+          ],
+          "kept_count": 1,
+          "dropped_future": 2,
+          "dropped_shadow_or_test": 2
+        }
+      },
+      {
+        "id": "T05",
+        "description": "4 họ ML báo BLOCKED_MISSING_ML_RUNTIME_PKG khi thiếu thư viện",
+        "status": "PASS",
+        "detail": {
+          "blocked": 4,
+          "stat_pair": [
+            "59",
+            "46"
+          ]
+        }
+      },
+      {
+        "id": "T06",
+        "description": "3 phiếu dẫn xuất smart-ml / smart-ensemble / combo-super",
+        "status": "PASS",
+        "detail": {
+          "no_ml_smart_ml": "BLOCKED_MISSING_ML_TICKET",
+          "with_ml_cs": [
+            "34",
+            "12"
+          ]
+        }
+      },
+      {
+        "id": "T07",
+        "description": "F-PROMPT-B chuẩn hóa 0->00, từ chối chuỗi rác, 0 bịa số phụ",
+        "status": "PASS",
+        "detail": {
+          "zero": {
+            "status": "PAIR_OK",
+            "pair": [
+              "00",
+              "05"
+            ],
+            "main_number": "00",
+            "secondary_number": "05"
+          },
+          "bad": "MALFORMED_PRIMARY",
+          "miss": "MISSING_SECONDARY"
+        }
+      },
+      {
+        "id": "T08",
+        "description": "F-PROMPT-C khử cộng đúp & loại phiếu malformed trước TOTAL",
+        "status": "PASS",
+        "detail": {
+          "clean_cnt": 2,
+          "events": [
+            {
+              "source": "m1",
+              "event": "DEDUP_DUPLICATE_SECONDARY",
+              "kept": "68"
+            },
+            {
+              "source": "m2",
+              "event": "DROPPED_MALFORMED"
+            }
+          ]
+        }
+      },
+      {
+        "id": "T09",
+        "description": "Hợp đồng Opus P_C2 khóa #1, chặn đảo/±1/thiếu dẫn chứng",
+        "status": "PASS",
+        "detail": {
+          "drift": [
+            "TOP1_DRIFT_VIOLATION"
+          ],
+          "rev": [
+            "VARIANT_REVERSE_FORBIDDEN"
+          ],
+          "pm1": [
+            "VARIANT_PM1_FORBIDDEN"
+          ],
+          "noev": [
+            "MISSING_QUANTITATIVE_EVIDENCE"
+          ]
+        }
+      },
+      {
+        "id": "T10",
+        "description": "deepseek-v4-pro chậm non-blocking (daemon), 4 cốt lõi niêm phong đúng hạn",
+        "status": "PASS",
+        "detail": {
+          "rc": 0,
+          "core_ok": 4,
+          "ds_status": "LATE_AFTER_DEADLINE"
+        }
+      },
+      {
+        "id": "T11",
+        "description": "TOTAL nền sạch tách riêng khỏi cột đối chứng PHUC_2FAM và SLOT2_CAP40",
+        "status": "PASS",
+        "detail": {
+          "base": [
+            "46",
+            "59"
+          ],
+          "phuc": [
+            "46",
+            "59"
+          ],
+          "cap40": [
+            "46",
+            "59"
+          ]
+        }
+      },
+      {
+        "id": "T13",
+        "description": "Write-once O_CREAT | O_EXCL từ chối ghi đè và giữ nguyên bytes",
+        "status": "PASS",
+        "detail": {
+          "rc2": 21
+        }
+      },
+      {
+        "id": "T14",
+        "description": "Chấm ghép cặp cùng luật 41 đài, loại Bến Tre MN T3, chặn khi thiếu KQ",
+        "status": "PASS",
+        "detail": {
+          "schema": "hermes_v3_vs_final_a_paired_score/1.0",
+          "date": "2026-12-29",
+          "region": "MN",
+          "rule_stations_total": 41,
+          "excluded_bentre_tue_rows": 1,
+          "unknown_stations": [],
+          "winning_tails_count": 2,
+          "final_a_vietnix": {
+            "lo2": [
+              "99",
+              "11"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1
+          },
+          "hermes_v3_total_base": {
+            "lo2": [
+              "46",
+              "59"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0
+          },
+          "hermes_v3_phuc_2fam": {
+            "lo2": [
+              "46",
+              "59"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0
+          },
+          "hermes_v3_slot2_cap40": {
+            "lo2": [
+              "46",
+              "59"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0
+          }
+        }
+      },
+      {
+        "id": "T12",
+        "description": "Đồng hồ thật vượt cutoff -> EXIT_LATE=10, không khóa bù, không ghi tệp",
+        "status": "PASS",
+        "detail": {
+          "rc_late": 10,
+          "status": "LATE_SEALED_AFTER_CUTOFF"
+        }
+      },
+      {
+        "id": "T15",
+        "description": "Bộ nạp key chặn endpoint sai & chặn thiếu key (0 in ký tự khóa)",
+        "status": "PASS",
+        "detail": {
+          "ep_blocked": true,
+          "key_blocked": true
+        }
+      },
+      {
+        "id": "T16",
+        "description": "Cấu hình khóa 9 model (4 cốt lõi + 5 đối chứng), 41 đài, Final A không vào Shadow",
+        "status": "PASS",
+        "detail": {
+          "stations": 41,
+          "core": 4,
+          "bench": 5
+        }
+      }
+    ]
+  },
+  "deliverables_sha16_lf": {
+    "doi1_kiem_hermes_9model_key_va_13_task.py": {
+      "size_bytes": 32393,
+      "sha16_lf": "490726cc345e196a"
+    },
+    "bo_chay_hermes_v3_ke_thua_final_a.py": {
+      "size_bytes": 49201,
+      "sha16_lf": "e717e767bf542608"
+    },
+    "kiem_thu_bo_chay_hermes_v3.py": {
+      "size_bytes": 15634,
+      "sha16_lf": "89f8e220e090ab1b"
+    },
+    "PHIEU_BAT_LIVE_HERMES_V3_DOI_CHUNG_20270101.md": {
+      "size_bytes": 4917,
+      "sha16_lf": "f2dbeb427325a091"
+    }
+  },
+  "self_security_scan": {
+    "clean": true,
+    "ipv4_count": 0,
+    "email_count": 0,
+    "root_path_count": 0,
+    "sk_prefix_count": 0,
+    "ready_phrase_count": 0
+  }
+}
