@@ -1,0 +1,52 @@
+{
+  "version": "V11409",
+  "decision_ref": "QD-110",
+  "generated_at_vn": "2026-12-31T23:32:00+07:00",
+  "critic_role": "Doi 5 Blind Critic V11409 (read-only research subagent)",
+  "critic_conversation_id": "9c16c7c7-e4da-4f20-9150-08be70c51449",
+  "final_verdict": "PASS",
+  "hard_data_contradictions": [],
+  "pass_1": {
+    "pass_number": 1,
+    "timestamp_utc": "2026-12-31T16:31:04Z",
+    "verdict": "PASS_WITH_NOTES",
+    "hard_data_contradictions": [],
+    "criteria": {
+      "C1": "PASS",
+      "C2": "PASS_WITH_NOTES",
+      "C3": "PASS_WITH_NOTES",
+      "C4": "PASS — 0 .py/.diff, 0 IPv4, 0 duong_dan_quan_tri_goc, 0 email, 0 secret_prefix, 0 cum_tu_cam",
+      "C5": "PASS_WITH_NOTES",
+      "C6": "PASS",
+      "C7": "PASS",
+      "C8": "PASS_WITH_NOTES"
+    },
+    "notes_resolved": [
+      "Sửa số dòng tham chiếu Bản rút lại #1 Phần 4: V11408 L164->L160, L211->L209 ở cả REPORT_V11409.md lẫn PHU_LUC_DINH_CHINH.",
+      "Bổ sung khối pp1_13_voter_marker_audit_sanitized (5 voter khớp 0.0469/0.0612/0.0792/0.0482/0.1139, 1/5 marker) vào JSON Đội 2 bản WORK và evidence/.",
+      "Thêm token FU-496 có gạch nối vào dòng F-496 của Mục 7.A.",
+      "Chuẩn hóa dấu thập phân $0,082472 nhất quán trong văn xuôi REPORT_V11409.md."
+    ]
+  },
+  "pass_2": {
+    "pass_number": 2,
+    "timestamp_utc": "2026-12-31T16:31:50Z",
+    "verdict": "PASS",
+    "hard_data_contradictions": [],
+    "criteria": {
+      "C1": "PASS",
+      "C2": "PASS",
+      "C3": "PASS",
+      "C4": "PASS",
+      "C5": "PASS",
+      "C6": "PASS",
+      "C7": "PASS",
+      "C8": "PASS"
+    },
+    "remaining_notes_resolved_post_pass_2": [
+      "Đã ghi ket_qua_doi5_phan_bien_doc_lap_v11409_20261231.json vào WORK và evidence/ (đủ 6 JSON sạch).",
+      "Đã thay dòng giữ chỗ §6 REPORT_V11409.md bằng kết quả Pass 1 PASS_WITH_NOTES -> Pass 2 PASS."
+    ],
+    "re_verify_summary": "Pass 2 đạt PASS: C1..C8 đều PASS, 0 mâu thuẫn dữ liệu cứng, 0 hit bảo mật C4."
+  }
+}

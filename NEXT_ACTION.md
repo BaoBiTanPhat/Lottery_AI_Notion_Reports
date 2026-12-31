@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-31 23:00:47 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-31 23:32:15 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -29,7 +29,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11408` — TONG LUC 2 VPS VIETNIX HERMES VA GOC PROMPT ML (2026-12-31)
+**Báo cáo mới nhất:** `V11409` — TRIEN KHAI CO DIEU KIEN HERMES V31 LO 3USD VA TACH 2X2 ARM1 (2026-12-31)
 
 ---
 

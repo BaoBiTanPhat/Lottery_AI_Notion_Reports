@@ -1,0 +1,81 @@
+{
+  "schema": "v11409_scheduled_tasks_snapshot/1.0",
+  "captured_at_vn": "2026-12-31T23:26:10+07:00",
+  "host": "windows_dev",
+  "srv2277540_repeating_timers_active": 0,
+  "srv2277540_crontab_active": {
+    "root": 0,
+    "shadowv2-gen": 0,
+    "shadowv2-scorer": 0
+  },
+  "total_tasks": 9,
+  "hermes_v31_one_shot_count": 2,
+  "windows_daemon_count": 7,
+  "duplicates_count": 0,
+  "old_20261230_tasks_count": 0,
+  "tasks": [
+    {
+      "task_id": "task-7251",
+      "role": "HERMES_V31_FIRST_LIVE_CELL_SEAL",
+      "cron": "36 15 1 1 *",
+      "mode": "ONE_SHOT (MaxIterations=1, ExactTiming=true, IsDaemon=false)",
+      "target": "srv2277540 via relay seal --date 2027-01-01 --region MN"
+    },
+    {
+      "task_id": "task-7252",
+      "role": "HERMES_V31_FIRST_LIVE_CELL_SCORE",
+      "cron": "48 16 1 1 *",
+      "mode": "ONE_SHOT (MaxIterations=1, ExactTiming=false, IsDaemon=false)",
+      "target": "srv2277540 via relay freeze-and-score --date 2027-01-01 --region MN"
+    },
+    {
+      "task_id": "task-7253",
+      "role": "B_WAVE1_SEAL_MN",
+      "cron": "44 15 * * *",
+      "mode": "DAEMON (ExactTiming=true, IsDaemon=true)",
+      "target": "windows_dev"
+    },
+    {
+      "task_id": "task-7254",
+      "role": "B_WAVE1_SEAL_MT_MB",
+      "cron": "57 16,17 * * *",
+      "mode": "DAEMON (ExactTiming=true, IsDaemon=true)",
+      "target": "windows_dev"
+    },
+    {
+      "task_id": "task-7255",
+      "role": "B_WAVE1_SCORE_MN_MT",
+      "cron": "46 16,17 * * *",
+      "mode": "DAEMON (ExactTiming=false, IsDaemon=true)",
+      "target": "windows_dev"
+    },
+    {
+      "task_id": "task-7256",
+      "role": "B_WAVE1_SCORE_MB",
+      "cron": "52 18 * * *",
+      "mode": "DAEMON (ExactTiming=false, IsDaemon=true)",
+      "target": "windows_dev"
+    },
+    {
+      "task_id": "task-7257",
+      "role": "PILOT_EXTRACT_SEAL_MN",
+      "cron": "18 15 * * *",
+      "mode": "DAEMON (ExactTiming=false, IsDaemon=true)",
+      "target": "windows_dev"
+    },
+    {
+      "task_id": "task-7258",
+      "role": "PILOT_EXTRACT_SEAL_MT_MB",
+      "cron": "38 16,17 * * *",
+      "mode": "DAEMON (ExactTiming=false, IsDaemon=true)",
+      "target": "windows_dev"
+    },
+    {
+      "task_id": "task-7259",
+      "role": "PILOT_SCORE_DAY",
+      "cron": "57 18 * * *",
+      "mode": "DAEMON (ExactTiming=false, IsDaemon=true)",
+      "target": "windows_dev"
+    }
+  ]
+}

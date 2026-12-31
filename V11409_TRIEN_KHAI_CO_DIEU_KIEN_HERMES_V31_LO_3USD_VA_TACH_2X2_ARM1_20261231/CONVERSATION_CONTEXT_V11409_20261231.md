@@ -1,0 +1,6 @@
+# CONVERSATION_CONTEXT — V11409 (`2026-12-31`)
+
+- **Phiên:** `V11409` · **Quyết định Owner:** `QD-110` (`QD3112`, `2026-12-31 23:07:49+07:00`).
+- **Tóm tắt:** Triển khai có điều kiện `Hermes v3.1` trên `srv2277540` (`/opt/final-shadow-v3/venv` khớp `9/9` thư viện `vietnix`, `28/28` artifact SHA-256, `12/12` ML parity `0,0`/`6,0e-8`, `RM-15` đua `10` luồng ngân sách `0` cent vượt trần, Preflight E2E thật `10/10 HTTP 200` `\$0.082472`, `gen_out=0`, `0` repeating timer/crontab). Đã đặt `2` lịch `ONE-SHOT` cho ô live đầu tiên `2027-01-01 MN` (`task-7251`, `task-7252`) và khôi phục `7` daemon `windows_dev`. Lô `\$3,00` `B0/B2/B4`: `BLOCKED_PREFLIGHT` (`0/81`, `\$0,0000`, `401` key cục bộ cũ + `404` `gemini-2.5-flash`). Đính chính `3/3` điểm `V11408` theo `PRJ-RETRACTION-001` (`2×2 ARM_1`, giờ đọc thật liên miền, `3` nhánh `MN 31/12`). Cổng `"Hơn Final A"` `RM-15 6/6 PASS`, `CAP50_FULL` `OFF` mặc định, `26/26` mã (`0` đóng).
+- **Chưa xong / Vướng vấp:** chờ biên nhận ô live đầu tiên `2027-01-01 MN` (`15:36/16:48 VN`); chờ Owner nạp key sandbox + chọn slug Gemini thay thế cho lô `\$3,00`; `Retrain 03/01` vẫn `hold_flag=false` (và `_v10646_retrain_guard.py` chưa đọc cờ); `FU-551` (`12` báo cáo cũ + push kho riêng).
+- **Tệp trong `evidence/`:** `5` JSON hiện tại + `ket_qua_doi5_phan_bien_doc_lap_v11409_20261231.json` = `6` JSON sạch sau phản biện mù Đội 5.

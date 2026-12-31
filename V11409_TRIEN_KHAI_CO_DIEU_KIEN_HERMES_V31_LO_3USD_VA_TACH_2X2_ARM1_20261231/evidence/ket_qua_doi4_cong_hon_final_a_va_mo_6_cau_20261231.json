@@ -1,0 +1,3426 @@
+{
+  "schema": "doi4_cong_hon_final_a_va_mo_6_cau/1.0",
+  "version_ref": "V11409",
+  "owner_qd_ref": "QD-110",
+  "team": "DOI_4_CONG_HON_FINAL_A_SO_UNG_VIEN_VA_MO_6_CAU",
+  "generated_at_vn": "2026-12-31T23:21:58+07:00",
+  "safety_boundaries": {
+    "paid_api_cost_usd": 0.0,
+    "web_edits": 0,
+    "vietnix_or_srv2277540_writes": 0,
+    "b_wave1_locked_4_files_touched": 0,
+    "live_b_modified": 0,
+    "sandbox_pilot_c_runs_touched": 0,
+    "git_commit_or_push": 0,
+    "governance_ledgers_edited": 0,
+    "script_name_policy_clean": true
+  },
+  "preregistered_gate_spec": {
+    "gate_id": "GATE_SUPERIORITY_VS_FINAL_A_V1",
+    "registered_at_vn": "2026-12-31T23:20:00+07:00",
+    "version_ref": "V11409",
+    "owner_qd_ref": "QD-110",
+    "stations_total_required": 41,
+    "exclude_bentre_tue_mn_required": true,
+    "exclude_mn_sat_policy": "V10781_E5",
+    "require_pre_cutoff_2num_lock_for_st_official": true,
+    "allow_st_compensation_when_bt_negative": false,
+    "allow_raw_hits_only_promotion": false,
+    "allow_post_hoc_config_mutation": false,
+    "alpha_mcnemar_exact": 0.05,
+    "alpha_mcnemar_cluster_adj": 0.05,
+    "min_live_cells_early_gate": 90,
+    "min_live_days_early_gate": 30,
+    "power_80_days_3regions_rm21_note": "Theo chuẩn cổng power 80% RM-21 (thước bạch thủ 1 số/miền-ngày, +5pp): cần ~240 ngày gộp 3 miền (~720 ô) nếu VIF~1.0; TUYỆT ĐỐI không mượn VIF=2.92 của thước 16 model cùng đoán 1 ngày — bắt buộc đo lại VIF trực tiếp cho chính thước ghép đang kiểm định.",
+    "primary_allow_rule": "dBT > 0 (hoặc dBT == 0 và dST_official > 0 nếu cờ allow_st_only_when_bt_zero được đăng ký trước), 0 hồi quy BT, mẫu số ghép 41 đài sạch, 0 biến đổi SHA sau đăng ký, n_live_cells >= min_live_cells, p_mcnemar_exact < 0.05 VÀ p_mcnemar_cluster_adj < 0.05."
+  },
+  "rm15_6_scenarios": {
+    "passed": 6,
+    "total": 6,
+    "all_passed": true,
+    "cases": [
+      {
+        "expected_code": "DENY_BT_REGRESSION_NO_ST_COMPENSATION",
+        "expected_decision": "DENY",
+        "actual_code": "DENY_BT_REGRESSION_NO_ST_COMPENSATION",
+        "actual_decision": "DENY",
+        "passed": true,
+        "reason": "Hồi quy BT (dBT=-2, W-L=0-2); từ chối bù trừ ngầm bằng ST chính thức (dST_official=+4).",
+        "metrics": {
+          "n_cells": 100,
+          "n_days": 35,
+          "st_off_n": 100,
+          "dBT": -2,
+          "bt_win_loss": "0-2",
+          "p_mcnemar_bt_exact": 0.5,
+          "p_mcnemar_bt_cluster_adj": 0.157299,
+          "vif_bt_rm21": {
+            "metric_key": "d_bt",
+            "n_obs": 100,
+            "n_days": 35,
+            "discordant_b_plus_c": 2,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Đo trực tiếp trên chính thước 'd_bt' (100 ô / 35 ngày); KHÔNG mượn VIF=2.92."
+          },
+          "dST_official": 4,
+          "st_off_win_loss": "6-2",
+          "p_mcnemar_st_off_exact": 0.289062,
+          "p_mcnemar_st_off_cluster_adj": 0.157299,
+          "vif_st_off_rm21": {
+            "metric_key": "d_st_off",
+            "n_obs": 100,
+            "n_days": 35,
+            "discordant_b_plus_c": 8,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Đo trực tiếp trên chính thước 'd_st_off' (100 ô / 35 ngày); KHÔNG mượn VIF=2.92."
+          },
+          "dST_all": 4,
+          "dRAW": 4,
+          "min_live_cells_required": 90
+        }
+      },
+      {
+        "expected_code": "DENY_RAW_HITS_ONLY",
+        "expected_decision": "DENY",
+        "actual_code": "DENY_RAW_HITS_ONLY",
+        "actual_decision": "DENY",
+        "passed": true,
+        "reason": "Chỉ tăng RAW (dRAW=+5) nhưng dBT=+0 <= 0 và dST_official=+0 <= 0.",
+        "metrics": {
+          "n_cells": 100,
+          "n_days": 35,
+          "st_off_n": 100,
+          "dBT": 0,
+          "bt_win_loss": "0-0",
+          "p_mcnemar_bt_exact": 1.0,
+          "p_mcnemar_bt_cluster_adj": 1.0,
+          "vif_bt_rm21": {
+            "metric_key": "d_bt",
+            "n_obs": 100,
+            "n_days": 35,
+            "discordant_b_plus_c": 0,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Không có cặp lệch (b+c=0); VIF=1.0 mặc định, không mượn 2.92."
+          },
+          "dST_official": 0,
+          "st_off_win_loss": "0-0",
+          "p_mcnemar_st_off_exact": 1.0,
+          "p_mcnemar_st_off_cluster_adj": 1.0,
+          "vif_st_off_rm21": {
+            "metric_key": "d_st_off",
+            "n_obs": 100,
+            "n_days": 35,
+            "discordant_b_plus_c": 0,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Không có cặp lệch (b+c=0); VIF=1.0 mặc định, không mượn 2.92."
+          },
+          "dST_all": 0,
+          "dRAW": 5,
+          "min_live_cells_required": 90
+        }
+      },
+      {
+        "expected_code": "DENY_INVALID_PAIRED_DENOMINATOR",
+        "expected_decision": "DENY",
+        "actual_code": "DENY_INVALID_PAIRED_DENOMINATOR",
+        "actual_decision": "DENY",
+        "passed": true,
+        "reason": "Mẫu số ghép không hợp lệ: st_counted_without_pre_cutoff_2num_lock=['2027-01-01_MN']",
+        "metrics": null
+      },
+      {
+        "expected_code": "DENY_POST_HOC_MUTATION",
+        "expected_decision": "DENY",
+        "actual_code": "DENY_POST_HOC_MUTATION",
+        "actual_decision": "DENY",
+        "passed": true,
+        "reason": "Cấu hình đổi SHA sau đăng ký (a1b2c3d4e5f60718 -> ffffffff00001111) khi chưa mở mã ứng viên mới.",
+        "metrics": null
+      },
+      {
+        "expected_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+        "expected_decision": "HOLD",
+        "actual_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+        "actual_decision": "HOLD",
+        "passed": true,
+        "reason": "Chưa đủ bằng chứng live có ý nghĩa cho BT: n=8/90, p_exact=0.500000, p_cluster=0.157299 (alpha=0.05, VIF_emp=1.0). RM-04/RM-21: chưa được phép kết luận.",
+        "metrics": {
+          "n_cells": 8,
+          "n_days": 3,
+          "st_off_n": 8,
+          "dBT": 2,
+          "bt_win_loss": "2-0",
+          "p_mcnemar_bt_exact": 0.5,
+          "p_mcnemar_bt_cluster_adj": 0.157299,
+          "vif_bt_rm21": {
+            "metric_key": "d_bt",
+            "n_obs": 8,
+            "n_days": 3,
+            "discordant_b_plus_c": 2,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Đo trực tiếp trên chính thước 'd_bt' (8 ô / 3 ngày); KHÔNG mượn VIF=2.92."
+          },
+          "dST_official": 2,
+          "st_off_win_loss": "2-0",
+          "p_mcnemar_st_off_exact": 0.5,
+          "p_mcnemar_st_off_cluster_adj": 0.157299,
+          "vif_st_off_rm21": {
+            "metric_key": "d_st_off",
+            "n_obs": 8,
+            "n_days": 3,
+            "discordant_b_plus_c": 2,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Đo trực tiếp trên chính thước 'd_st_off' (8 ô / 3 ngày); KHÔNG mượn VIF=2.92."
+          },
+          "dST_all": 2,
+          "dRAW": 2,
+          "min_live_cells_required": 90
+        }
+      },
+      {
+        "expected_code": "ALLOW_SUPERIOR_CANDIDATE",
+        "expected_decision": "ALLOW",
+        "actual_code": "ALLOW_SUPERIOR_CANDIDATE",
+        "actual_decision": "ALLOW",
+        "passed": true,
+        "reason": "Đạt toàn bộ tiêu chí đăng ký trước cho BT: dBT=+10, dST_official=+10, n=100>=90, p_exact=0.001953<0.05, p_cluster=0.001565<0.05 (VIF_emp=1.0, 0 mượn 2.92), 0 đổi SHA.",
+        "metrics": {
+          "n_cells": 100,
+          "n_days": 35,
+          "st_off_n": 100,
+          "dBT": 10,
+          "bt_win_loss": "10-0",
+          "p_mcnemar_bt_exact": 0.001953,
+          "p_mcnemar_bt_cluster_adj": 0.001565,
+          "vif_bt_rm21": {
+            "metric_key": "d_bt",
+            "n_obs": 100,
+            "n_days": 35,
+            "discordant_b_plus_c": 10,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Đo trực tiếp trên chính thước 'd_bt' (100 ô / 35 ngày); KHÔNG mượn VIF=2.92."
+          },
+          "dST_official": 10,
+          "st_off_win_loss": "10-0",
+          "p_mcnemar_st_off_exact": 0.001953,
+          "p_mcnemar_st_off_cluster_adj": 0.001565,
+          "vif_st_off_rm21": {
+            "metric_key": "d_st_off",
+            "n_obs": 100,
+            "n_days": 35,
+            "discordant_b_plus_c": 10,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Đo trực tiếp trên chính thước 'd_st_off' (100 ô / 35 ngày); KHÔNG mượn VIF=2.92."
+          },
+          "dST_all": 10,
+          "dRAW": 10,
+          "min_live_cells_required": 90
+        }
+      }
+    ]
+  },
+  "cap50_full_default_off_verification": {
+    "cap50_full_default_off_verified": true,
+    "final_b_config": {
+      "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\dieu_phoi_6_tuyen_final_b_hermes_20261231\\cau_hinh_final_b_ban_sao_v1.json",
+      "sha16_lf": "5f077ba76eb69b77",
+      "default_profile": "FINAL_B_CLEAN_BASE",
+      "layer2_flags_on": [],
+      "has_cap50_key_in_file": false,
+      "any_profile_cap50_on": [],
+      "cap50_full_status": "OFF_DEFAULT"
+    },
+    "hermes_v3_runner_baseline": {
+      "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\tong_luc_vietnix_hermes_final_b_20261231\\bo_chay_hermes_v3_ke_thua_final_a.py",
+      "sha16_lf": "e717e767bf542608",
+      "cap50_hits_count": 0,
+      "cap40_side_column_note": "Chỉ giữ CAP40_THRESHOLD=0.40 cho cột phụ SLOT2_CAP40; 0 bật CAP50_FULL.",
+      "cap50_full_status": "OFF_DEFAULT"
+    },
+    "fs_v31_primary_scan_in_work": {
+      "status": "FOUND_AND_VERIFIED_OFF",
+      "files": [
+        {
+          "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\trien_khai_hermes_v3_va_mo_goc_20261231\\bo_chay_hermes_v31_ml_that_va_ngan_sach.py",
+          "sha16_lf": "47d3c0088c18c594",
+          "cap50_full_enabled": false,
+          "cap50_false_assertions": 1,
+          "cap50_true_assertions": 0,
+          "verified_line_match": "\"cap50_full_enabled_by_default\": False"
+        },
+        {
+          "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\trien_khai_hermes_v3_va_mo_goc_20261231\\kiem_thu_hermes_v31_toan_dien.py",
+          "sha16_lf": "583b95d6869e2034",
+          "cap50_full_enabled": false,
+          "cap50_false_assertions": 0,
+          "cap50_true_assertions": 0,
+          "verified_line_match": "NOT_EXPLICIT"
+        }
+      ],
+      "note": "Quét động thư mục WORK; tại thời điểm chạy nếu tệp cấu hình FS_V31_PRIMARY chưa tồn tại trên đĩa thì giữ xác minh OFF trên bo_chay_hermes_v3_ke_thua_final_a.py và cau_hinh_final_b_ban_sao_v1.json (tuyệt đối không tự tạo giả FS_V31_PRIMARY)."
+    }
+  },
+  "separate_candidate_registry": {
+    "total_variants_swept_in_v11408_rm18": 20,
+    "sweep_breakdown": {
+      "mech_a": 9,
+      "mech_b": 8,
+      "mech_c": 3
+    },
+    "candidates": [
+      {
+        "candidate_id": "CAND_CAP50_FULL",
+        "track": "SANDBOX_OR_PROSPECTIVE_SEPARATE_COLUMN",
+        "default_state_hermes_live": "OFF",
+        "default_state_final_b_sandbox": "OFF",
+        "source_variant": "A2_CAP50_FULL",
+        "rule_summary": "Áp trần mềm họ ML_TREE_META <= 50% cho toàn bộ cặp số (#1 và #2), trên nền A_FIX.",
+        "selection_bias_rm18": "Hậu kiểm: được chọn sau khi quét 20 biến thể (9 cơ chế A + 8 cơ chế B + 3 cơ chế C) trên W_126/W_302; chưa có chạy tiến cứu độc lập.",
+        "w9_live_gain_cells": "0/9",
+        "windows": {
+          "W_302": {
+            "bt": "107/302",
+            "dBT": 4,
+            "p_bt": 0.2891,
+            "st_off": "35/65",
+            "dST_off": 0,
+            "p_st_off": 1.0,
+            "st_all": "176/302",
+            "dST_all": 5,
+            "p_st_all": 0.2266,
+            "raw": "212/604",
+            "dRAW": 8,
+            "changed_bt": 13,
+            "changed_pair": 45
+          },
+          "W_126": {
+            "bt": "40/126",
+            "dBT": 1,
+            "p_bt": 1.0,
+            "st_off": "34/56",
+            "dST_off": 4,
+            "p_st_off": 0.125,
+            "st_all": "69/126",
+            "dST_all": 3,
+            "p_st_all": 0.5078,
+            "raw": "82/252",
+            "dRAW": 4,
+            "changed_bt": 6,
+            "changed_pair": 28
+          },
+          "W_9_live": {
+            "bt": "5/9",
+            "dBT": 0,
+            "p_bt": 1.0,
+            "st_off": "5/6",
+            "dST_off": 0,
+            "p_st_off": 1.0,
+            "st_all": "6/9",
+            "dST_all": 0,
+            "p_st_all": 1.0,
+            "raw": "7/18",
+            "dRAW": 0,
+            "changed_bt": 1,
+            "changed_pair": 2
+          }
+        },
+        "registered_at_vn": "2026-12-31T23:20:00+07:00",
+        "promotion_status": "OFF_CANDIDATE_ONLY_NOT_IN_PRIMARY"
+      },
+      {
+        "candidate_id": "CAND_CAP50_SLOT2",
+        "track": "SANDBOX_OR_PROSPECTIVE_SEPARATE_COLUMN",
+        "default_state_hermes_live": "OFF",
+        "default_state_final_b_sandbox": "OFF",
+        "source_variant": "A2_CAP50_SLOT2",
+        "rule_summary": "Giữ nguyên #1 của A_FIX; chỉ áp trần mềm ML_TREE_META <= 50% khi chọn #2.",
+        "selection_bias_rm18": "Hậu kiểm: thuộc nhóm 20 biến thể quét đơn biến; cố tình tránh hồi quy BT ở #1 nên dBT luôn 0.",
+        "w9_live_gain_cells": "0/9",
+        "windows": {
+          "W_302": {
+            "bt": "103/302",
+            "dBT": 0,
+            "p_bt": 1.0,
+            "st_off": "35/65",
+            "dST_off": 0,
+            "p_st_off": 1.0,
+            "st_all": "176/302",
+            "dST_all": 5,
+            "p_st_all": 0.2266,
+            "raw": "212/604",
+            "dRAW": 8,
+            "changed_bt": 0,
+            "changed_pair": 38
+          },
+          "W_126": {
+            "bt": "39/126",
+            "dBT": 0,
+            "p_bt": 1.0,
+            "st_off": "34/56",
+            "dST_off": 4,
+            "p_st_off": 0.125,
+            "st_all": "69/126",
+            "dST_all": 3,
+            "p_st_all": 0.5078,
+            "raw": "82/252",
+            "dRAW": 4,
+            "changed_bt": 0,
+            "changed_pair": 25
+          },
+          "W_9_live": {
+            "bt": "5/9",
+            "dBT": 0,
+            "p_bt": 1.0,
+            "st_off": "5/6",
+            "dST_off": 0,
+            "p_st_off": 1.0,
+            "st_all": "6/9",
+            "dST_all": 0,
+            "p_st_all": 1.0,
+            "raw": "7/18",
+            "dRAW": 0,
+            "changed_bt": 0,
+            "changed_pair": 2
+          }
+        },
+        "registered_at_vn": "2026-12-31T23:20:00+07:00",
+        "promotion_status": "OFF_CANDIDATE_ONLY_NOT_IN_PRIMARY"
+      },
+      {
+        "candidate_id": "CAND_PHUC_2FAM",
+        "track": "SEPARATE_PROSPECTIVE_SIDECAR_SC_V1",
+        "default_state_hermes_live": "OFF",
+        "default_state_final_b_sandbox": "OFF",
+        "source_variant": "A_FPC_PLUS_PHUC_2FAM (SC-V1)",
+        "rule_summary": "Giữ nguyên #1 của A_FIX; slot #2 chọn số điểm cao nhất có đồng thuận 2 họ độc lập (AI + ML).",
+        "selection_bias_rm18": "Đảo chiều giữa hai cửa sổ: W_126 tăng (+3 ST_off, +3 ST_all, +4 RAW), nhưng W_302 giảm (-1 ST_off, -10 ST_all, -11 RAW); live_sc_v1=0.",
+        "w9_live_gain_cells": "1/9 (chỉ RAW +1 tại 31/12 MB; BT=0, ST_off=0)",
+        "windows": {
+          "W_302": {
+            "bt": "103/302",
+            "dBT": 0,
+            "p_bt": 1.0,
+            "st_off": "34/65",
+            "dST_off": -1,
+            "p_st_off": 1.0,
+            "st_all": "161/302",
+            "dST_all": -10,
+            "p_st_all": 0.0987,
+            "raw": "193/604",
+            "dRAW": -11,
+            "changed_bt": 0,
+            "changed_pair": 118
+          },
+          "W_126": {
+            "bt": "39/126",
+            "dBT": 0,
+            "p_bt": 1.0,
+            "st_off": "33/56",
+            "dST_off": 3,
+            "p_st_off": 0.4531,
+            "st_all": "69/126",
+            "dST_all": 3,
+            "p_st_all": 0.6072,
+            "raw": "82/252",
+            "dRAW": 4,
+            "changed_bt": 0,
+            "changed_pair": 48
+          },
+          "W_9_live": {
+            "bt": "5/9",
+            "dBT": 0,
+            "p_bt": 1.0,
+            "st_off": "5/6",
+            "dST_off": 0,
+            "p_st_off": 1.0,
+            "st_all": "6/9",
+            "dST_all": 0,
+            "p_st_all": 1.0,
+            "raw": "8/18",
+            "dRAW": 1,
+            "changed_bt": 0,
+            "changed_pair": 6
+          }
+        },
+        "registered_at_vn": "2026-12-31T23:20:00+07:00",
+        "promotion_status": "OFF_CANDIDATE_ONLY_NOT_IN_PRIMARY"
+      }
+    ]
+  },
+  "ledger_39_rows_reconciliation": {
+    "source_version": "V11408",
+    "source_sha16_lf": "7e69fed3d7f26725",
+    "total_rows": 39,
+    "layers_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "required_12_cols_count": 12,
+    "missing_cols_hits": [],
+    "chua_kiem_count": 15,
+    "chua_kiem_ids": [
+      "L1-02",
+      "L1-03",
+      "L1-06",
+      "L2-01",
+      "L2-03",
+      "L3-03",
+      "L4-03",
+      "L5-02",
+      "L6-04",
+      "L6-06",
+      "L7-04",
+      "L8-04",
+      "L8-06",
+      "L8-07",
+      "L8-08"
+    ],
+    "status_distribution": {
+      "NGHIỆM_THU_BAN_ĐẦU": 2,
+      "CHƯA_KIỂM": 15,
+      "ĐÃ_KIỂM_BẢN_SAO": 7,
+      "ĐÃ_PHÁT_HIỆN": 1,
+      "ĐÃ_KIỂM_LAB_LINUX": 1,
+      "ĐÃ_ĐO_CHỈ_ĐỌC": 4,
+      "ĐÃ_ĐO_GIỮ_TOP30": 1,
+      "ĐÃ_ĐO_PARITY": 2,
+      "CHỈ_ĐO_RIÊNG": 2,
+      "ĐANG_THU_THẬP": 2,
+      "LƯU_TRỮ_LỊCH_SỬ": 1,
+      "ĐÃ_SỬA_BẢN_SAO": 1
+    },
+    "v11409_delta_note": "Giữ nguyên tuyệt đối 15/39 dòng CHƯA_KIỂM (0 đóng bừa khi thiếu chạy thật). Bổ sung khóa cổng RM-15 (6/6) & sổ ứng viên tách biệt (CAP50_FULL OFF mặc định) cho L8-02/L8-03/L8-04/L6-06 mà không nâng khống bất kỳ dòng nào.",
+    "rm15_ref_v11408_deny_passed": "6/6"
+  },
+  "live_9_cells_dissection": {
+    "parity_mismatches_vs_goi3_and_live_b": 0,
+    "branch_totals_w9": {
+      "FINAL_A": {
+        "bt": "5/9",
+        "d_bt": 0,
+        "st_off": "5/6",
+        "d_st_off": 0,
+        "st_all": "6/9",
+        "d_st_all": 0,
+        "raw": "7/18",
+        "d_raw": 0,
+        "changed_bt": 0,
+        "changed_pair": 0
+      },
+      "B1_D6_CAP40": {
+        "bt": "4/9",
+        "d_bt": -1,
+        "st_off": "5/6",
+        "d_st_off": 0,
+        "st_all": "6/9",
+        "d_st_all": 0,
+        "raw": "8/18",
+        "d_raw": 1,
+        "changed_bt": 7,
+        "changed_pair": 8
+      },
+      "B2_EQ_ELIG": {
+        "bt": "5/9",
+        "d_bt": 0,
+        "st_off": "5/6",
+        "d_st_off": 0,
+        "st_all": "6/9",
+        "d_st_all": 0,
+        "raw": "7/18",
+        "d_raw": 0,
+        "changed_bt": 0,
+        "changed_pair": 3
+      },
+      "B3_CNT_S1": {
+        "bt": "5/9",
+        "d_bt": 0,
+        "st_off": "4/6",
+        "d_st_off": -1,
+        "st_all": "5/9",
+        "d_st_all": -1,
+        "raw": "6/18",
+        "d_raw": -1,
+        "changed_bt": 2,
+        "changed_pair": 7
+      },
+      "CAND_CAP50_FULL": {
+        "bt": "5/9",
+        "d_bt": 0,
+        "st_off": "5/6",
+        "d_st_off": 0,
+        "st_all": "6/9",
+        "d_st_all": 0,
+        "raw": "7/18",
+        "d_raw": 0,
+        "changed_bt": 1,
+        "changed_pair": 2
+      },
+      "CAND_CAP50_SLOT2": {
+        "bt": "5/9",
+        "d_bt": 0,
+        "st_off": "5/6",
+        "d_st_off": 0,
+        "st_all": "6/9",
+        "d_st_all": 0,
+        "raw": "7/18",
+        "d_raw": 0,
+        "changed_bt": 0,
+        "changed_pair": 2
+      },
+      "CAND_PHUC_2FAM": {
+        "bt": "5/9",
+        "d_bt": 0,
+        "st_off": "5/6",
+        "d_st_off": 0,
+        "st_all": "6/9",
+        "d_st_all": 0,
+        "raw": "8/18",
+        "d_raw": 1,
+        "changed_bt": 0,
+        "changed_pair": 6
+      }
+    },
+    "live_w9_gate_evaluations": {
+      "B1_D6_CAP40": {
+        "candidate_id": "B1_D6_CAP40_ON_W9_LIVE",
+        "decision": "DENY",
+        "verdict_code": "DENY_BT_REGRESSION_NO_ST_COMPENSATION",
+        "reason": "Hồi quy BT (dBT=-1, W-L=1-2); từ chối bù trừ ngầm bằng ST chính thức (dST_official=+0).",
+        "metrics": {
+          "n_cells": 9,
+          "n_days": 3,
+          "st_off_n": 6,
+          "dBT": -1,
+          "bt_win_loss": "1-2",
+          "p_mcnemar_bt_exact": 1.0,
+          "p_mcnemar_bt_cluster_adj": 0.654724,
+          "vif_bt_rm21": {
+            "metric_key": "d_bt",
+            "n_obs": 9,
+            "n_days": 3,
+            "discordant_b_plus_c": 3,
+            "vif_empirical_raw": 1.6667,
+            "vif_applied_for_test": 1.6667,
+            "rm21_note": "Đo trực tiếp trên chính thước 'd_bt' (9 ô / 3 ngày); KHÔNG mượn VIF=2.92."
+          },
+          "dST_official": 0,
+          "st_off_win_loss": "0-0",
+          "p_mcnemar_st_off_exact": 1.0,
+          "p_mcnemar_st_off_cluster_adj": 1.0,
+          "vif_st_off_rm21": {
+            "metric_key": "d_st_off",
+            "n_obs": 6,
+            "n_days": 3,
+            "discordant_b_plus_c": 0,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Không có cặp lệch (b+c=0); VIF=1.0 mặc định, không mượn 2.92."
+          },
+          "dST_all": 0,
+          "dRAW": 1,
+          "min_live_cells_required": 90
+        }
+      },
+      "B2_EQ_ELIG": {
+        "candidate_id": "B2_EQ_ELIG_ON_W9_LIVE",
+        "decision": "HOLD",
+        "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+        "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=9/90). RM-04: chưa được phép kết luận.",
+        "metrics": {
+          "n_cells": 9,
+          "n_days": 3,
+          "st_off_n": 6,
+          "dBT": 0,
+          "bt_win_loss": "0-0",
+          "p_mcnemar_bt_exact": 1.0,
+          "p_mcnemar_bt_cluster_adj": 1.0,
+          "vif_bt_rm21": {
+            "metric_key": "d_bt",
+            "n_obs": 9,
+            "n_days": 3,
+            "discordant_b_plus_c": 0,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Không có cặp lệch (b+c=0); VIF=1.0 mặc định, không mượn 2.92."
+          },
+          "dST_official": 0,
+          "st_off_win_loss": "0-0",
+          "p_mcnemar_st_off_exact": 1.0,
+          "p_mcnemar_st_off_cluster_adj": 1.0,
+          "vif_st_off_rm21": {
+            "metric_key": "d_st_off",
+            "n_obs": 6,
+            "n_days": 3,
+            "discordant_b_plus_c": 0,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Không có cặp lệch (b+c=0); VIF=1.0 mặc định, không mượn 2.92."
+          },
+          "dST_all": 0,
+          "dRAW": 0,
+          "min_live_cells_required": 90
+        }
+      },
+      "B3_CNT_S1": {
+        "candidate_id": "B3_CNT_S1_ON_W9_LIVE",
+        "decision": "HOLD",
+        "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+        "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=-1, allow_st_when_bt0=False, n=9/90). RM-04: chưa được phép kết luận.",
+        "metrics": {
+          "n_cells": 9,
+          "n_days": 3,
+          "st_off_n": 6,
+          "dBT": 0,
+          "bt_win_loss": "0-0",
+          "p_mcnemar_bt_exact": 1.0,
+          "p_mcnemar_bt_cluster_adj": 1.0,
+          "vif_bt_rm21": {
+            "metric_key": "d_bt",
+            "n_obs": 9,
+            "n_days": 3,
+            "discordant_b_plus_c": 0,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Không có cặp lệch (b+c=0); VIF=1.0 mặc định, không mượn 2.92."
+          },
+          "dST_official": -1,
+          "st_off_win_loss": "0-1",
+          "p_mcnemar_st_off_exact": 1.0,
+          "p_mcnemar_st_off_cluster_adj": 0.317311,
+          "vif_st_off_rm21": {
+            "metric_key": "d_st_off",
+            "n_obs": 6,
+            "n_days": 3,
+            "discordant_b_plus_c": 1,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Đo trực tiếp trên chính thước 'd_st_off' (6 ô / 3 ngày); KHÔNG mượn VIF=2.92."
+          },
+          "dST_all": -1,
+          "dRAW": -1,
+          "min_live_cells_required": 90
+        }
+      },
+      "CAND_CAP50_FULL": {
+        "candidate_id": "CAND_CAP50_FULL_ON_W9_LIVE",
+        "decision": "HOLD",
+        "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+        "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=9/90). RM-04: chưa được phép kết luận.",
+        "metrics": {
+          "n_cells": 9,
+          "n_days": 3,
+          "st_off_n": 6,
+          "dBT": 0,
+          "bt_win_loss": "0-0",
+          "p_mcnemar_bt_exact": 1.0,
+          "p_mcnemar_bt_cluster_adj": 1.0,
+          "vif_bt_rm21": {
+            "metric_key": "d_bt",
+            "n_obs": 9,
+            "n_days": 3,
+            "discordant_b_plus_c": 0,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Không có cặp lệch (b+c=0); VIF=1.0 mặc định, không mượn 2.92."
+          },
+          "dST_official": 0,
+          "st_off_win_loss": "0-0",
+          "p_mcnemar_st_off_exact": 1.0,
+          "p_mcnemar_st_off_cluster_adj": 1.0,
+          "vif_st_off_rm21": {
+            "metric_key": "d_st_off",
+            "n_obs": 6,
+            "n_days": 3,
+            "discordant_b_plus_c": 0,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Không có cặp lệch (b+c=0); VIF=1.0 mặc định, không mượn 2.92."
+          },
+          "dST_all": 0,
+          "dRAW": 0,
+          "min_live_cells_required": 90
+        }
+      },
+      "CAND_CAP50_SLOT2": {
+        "candidate_id": "CAND_CAP50_SLOT2_ON_W9_LIVE",
+        "decision": "HOLD",
+        "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+        "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=9/90). RM-04: chưa được phép kết luận.",
+        "metrics": {
+          "n_cells": 9,
+          "n_days": 3,
+          "st_off_n": 6,
+          "dBT": 0,
+          "bt_win_loss": "0-0",
+          "p_mcnemar_bt_exact": 1.0,
+          "p_mcnemar_bt_cluster_adj": 1.0,
+          "vif_bt_rm21": {
+            "metric_key": "d_bt",
+            "n_obs": 9,
+            "n_days": 3,
+            "discordant_b_plus_c": 0,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Không có cặp lệch (b+c=0); VIF=1.0 mặc định, không mượn 2.92."
+          },
+          "dST_official": 0,
+          "st_off_win_loss": "0-0",
+          "p_mcnemar_st_off_exact": 1.0,
+          "p_mcnemar_st_off_cluster_adj": 1.0,
+          "vif_st_off_rm21": {
+            "metric_key": "d_st_off",
+            "n_obs": 6,
+            "n_days": 3,
+            "discordant_b_plus_c": 0,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Không có cặp lệch (b+c=0); VIF=1.0 mặc định, không mượn 2.92."
+          },
+          "dST_all": 0,
+          "dRAW": 0,
+          "min_live_cells_required": 90
+        }
+      },
+      "CAND_PHUC_2FAM": {
+        "candidate_id": "CAND_PHUC_2FAM_ON_W9_LIVE",
+        "decision": "DENY",
+        "verdict_code": "DENY_RAW_HITS_ONLY",
+        "reason": "Chỉ tăng RAW (dRAW=+1) nhưng dBT=+0 <= 0 và dST_official=+0 <= 0.",
+        "metrics": {
+          "n_cells": 9,
+          "n_days": 3,
+          "st_off_n": 6,
+          "dBT": 0,
+          "bt_win_loss": "0-0",
+          "p_mcnemar_bt_exact": 1.0,
+          "p_mcnemar_bt_cluster_adj": 1.0,
+          "vif_bt_rm21": {
+            "metric_key": "d_bt",
+            "n_obs": 9,
+            "n_days": 3,
+            "discordant_b_plus_c": 0,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Không có cặp lệch (b+c=0); VIF=1.0 mặc định, không mượn 2.92."
+          },
+          "dST_official": 0,
+          "st_off_win_loss": "0-0",
+          "p_mcnemar_st_off_exact": 1.0,
+          "p_mcnemar_st_off_cluster_adj": 1.0,
+          "vif_st_off_rm21": {
+            "metric_key": "d_st_off",
+            "n_obs": 6,
+            "n_days": 3,
+            "discordant_b_plus_c": 0,
+            "vif_empirical_raw": 1.0,
+            "vif_applied_for_test": 1.0,
+            "rm21_note": "Không có cặp lệch (b+c=0); VIF=1.0 mặc định, không mượn 2.92."
+          },
+          "dST_all": 0,
+          "dRAW": 1,
+          "min_live_cells_required": 90
+        }
+      }
+    },
+    "cells": [
+      {
+        "cell_id": "2026-12-29_MN",
+        "date": "2026-12-29",
+        "region": "MN",
+        "bundle_id": 1520,
+        "stations_valid_count": 2,
+        "stations_valid": [
+          "Bạc Liêu",
+          "Vũng Tàu"
+        ],
+        "stations_excluded_fbt": [
+          "Bến Tre"
+        ],
+        "bt_only_tails_excluded_count": 13,
+        "winning_tails_count": 26,
+        "st_lock_covered": false,
+        "lock_detail": "KHONG_KHOP_KHOA ([\"81\"], 2026-12-29T15:43:01+07:00)",
+        "v10640_applied": false,
+        "family_raw_share_pct": {
+          "AI_TOKEN": 19.4,
+          "ML_TREE_META": 61.8,
+          "ML_SEQ_COMBO": 18.8
+        },
+        "cap50_triggered": true,
+        "cap50_info": {
+          "triggered": true,
+          "cap_threshold": 0.5,
+          "tree_share_pct": 61.83,
+          "ai_share_pct": 19.38,
+          "seq_combo_share_pct": 18.8,
+          "sc_tree": 0.8087,
+          "sc_rem": 1.3099
+        },
+        "ai_single_num_count": 2,
+        "ai_votes": {
+          "claude-opus-4-6": {
+            "nums": [
+              "80"
+            ],
+            "one_number_only": true,
+            "top1_hit": false,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gemini-2.5-flash": {
+            "nums": [
+              "59",
+              "05"
+            ],
+            "one_number_only": false,
+            "top1_hit": true,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gpt-oss-120b": {
+            "nums": [
+              "89"
+            ],
+            "one_number_only": true,
+            "top1_hit": true,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          }
+        },
+        "ai_hit_top1_nums": [
+          "59",
+          "89"
+        ],
+        "branches": {
+          "FINAL_A": {
+            "lo2": [
+              "81",
+              "10"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B1_D6_CAP40": {
+            "lo2": [
+              "45",
+              "13"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "B2_EQ_ELIG": {
+            "lo2": [
+              "81",
+              "10"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B3_CNT_S1": {
+            "lo2": [
+              "10",
+              "81"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "CAND_CAP50_FULL": {
+            "lo2": [
+              "45",
+              "81"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "CAND_CAP50_SLOT2": {
+            "lo2": [
+              "81",
+              "45"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "CAND_PHUC_2FAM": {
+            "lo2": [
+              "81",
+              "10"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          }
+        },
+        "rescued_events": [],
+        "lost_events": [],
+        "neutral_changes": [
+          {
+            "branch": "B1_D6_CAP40",
+            "a_lo2": [
+              "81",
+              "10"
+            ],
+            "b_lo2": [
+              "45",
+              "13"
+            ]
+          },
+          {
+            "branch": "B3_CNT_S1",
+            "a_lo2": [
+              "81",
+              "10"
+            ],
+            "b_lo2": [
+              "10",
+              "81"
+            ]
+          },
+          {
+            "branch": "CAND_CAP50_FULL",
+            "a_lo2": [
+              "81",
+              "10"
+            ],
+            "b_lo2": [
+              "45",
+              "81"
+            ]
+          },
+          {
+            "branch": "CAND_CAP50_SLOT2",
+            "a_lo2": [
+              "81",
+              "10"
+            ],
+            "b_lo2": [
+              "81",
+              "45"
+            ]
+          }
+        ],
+        "root_cause_trace": {
+          "81": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.2254,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "random-forest(top1:0.0390)",
+              "xgboost(top2:0.0552)",
+              "meta-learning(top2:0.0746)",
+              "smart-ml(top1:0.0566)"
+            ]
+          },
+          "10": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.2076,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "xgboost(top1:0.0690)",
+              "meta-learning(top1:0.0932)",
+              "smart-ml(top2:0.0453)"
+            ]
+          },
+          "45": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.0874,
+              "ML_SEQ_COMBO": 0.1003
+            },
+            "voters": [
+              "combo-super(top2:0.0176)",
+              "lstm(top1:0.0827)",
+              "smart-ensemble(top1:0.0874)"
+            ]
+          },
+          "13": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.07,
+              "ML_SEQ_COMBO": 0.0661
+            },
+            "voters": [
+              "lstm(top2:0.0661)",
+              "smart-ensemble(top2:0.0700)"
+            ]
+          },
+          "59": {
+            "hit": true,
+            "prizes": [
+              "Vũng Tàu:Giải bảy(459)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0772,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "gemini-2.5-flash(top1:0.0772)"
+            ]
+          },
+          "89": {
+            "hit": true,
+            "prizes": [
+              "Bạc Liêu:Giải ba(98689)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0232,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "gpt-oss-120b(top1:0.0232)"
+            ]
+          }
+        },
+        "score_file_sha16": "e51fee39efe9a63e"
+      },
+      {
+        "cell_id": "2026-12-29_MT",
+        "date": "2026-12-29",
+        "region": "MT",
+        "bundle_id": 1522,
+        "stations_valid_count": 2,
+        "stations_valid": [
+          "Quảng Nam",
+          "Đắk Lắk"
+        ],
+        "stations_excluded_fbt": [],
+        "bt_only_tails_excluded_count": 0,
+        "winning_tails_count": 28,
+        "st_lock_covered": true,
+        "lock_detail": "KHOA_2_SO (24, 18) luc 2026-12-29T16:56:01+07:00",
+        "v10640_applied": false,
+        "family_raw_share_pct": {
+          "AI_TOKEN": 29.5,
+          "ML_TREE_META": 54.9,
+          "ML_SEQ_COMBO": 15.6
+        },
+        "cap50_triggered": true,
+        "cap50_info": {
+          "triggered": true,
+          "cap_threshold": 0.5,
+          "tree_share_pct": 54.95,
+          "ai_share_pct": 29.49,
+          "seq_combo_share_pct": 15.56,
+          "sc_tree": 0.91,
+          "sc_rem": 1.1098
+        },
+        "ai_single_num_count": 0,
+        "ai_votes": {
+          "claude-opus-4-6": {
+            "nums": [
+              "18",
+              "68"
+            ],
+            "one_number_only": false,
+            "top1_hit": true,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gemini-2.5-flash": {
+            "nums": [
+              "18",
+              "29"
+            ],
+            "one_number_only": false,
+            "top1_hit": true,
+            "top2_hit": true,
+            "finish_reason": "n/a"
+          },
+          "gpt-oss-120b": {
+            "nums": [
+              "18",
+              "68"
+            ],
+            "one_number_only": false,
+            "top1_hit": true,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          }
+        },
+        "ai_hit_top1_nums": [
+          "18"
+        ],
+        "branches": {
+          "FINAL_A": {
+            "lo2": [
+              "24",
+              "18"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B1_D6_CAP40": {
+            "lo2": [
+              "18",
+              "24"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 1,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "B2_EQ_ELIG": {
+            "lo2": [
+              "24",
+              "18"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B3_CNT_S1": {
+            "lo2": [
+              "24",
+              "82"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": -1,
+            "d_raw": -1,
+            "changed_vs_a": true
+          },
+          "CAND_CAP50_FULL": {
+            "lo2": [
+              "24",
+              "18"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_CAP50_SLOT2": {
+            "lo2": [
+              "24",
+              "18"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_PHUC_2FAM": {
+            "lo2": [
+              "24",
+              "29"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          }
+        },
+        "rescued_events": [
+          {
+            "branch": "B1_D6_CAP40",
+            "a_lo2": [
+              "24",
+              "18"
+            ],
+            "b_lo2": [
+              "18",
+              "24"
+            ],
+            "d_bt": 1,
+            "d_st": 0,
+            "d_raw": 0,
+            "gained_num": [
+              "18"
+            ],
+            "prizes": {
+              "18": [
+                "Quảng Nam:Giải nhất(41618)"
+              ]
+            }
+          }
+        ],
+        "lost_events": [
+          {
+            "branch": "B3_CNT_S1",
+            "a_lo2": [
+              "24",
+              "18"
+            ],
+            "b_lo2": [
+              "24",
+              "82"
+            ],
+            "d_bt": 0,
+            "d_st": -1,
+            "d_raw": -1,
+            "lost_num": [
+              "18"
+            ],
+            "prizes": {
+              "18": [
+                "Quảng Nam:Giải nhất(41618)"
+              ]
+            }
+          }
+        ],
+        "neutral_changes": [
+          {
+            "branch": "CAND_PHUC_2FAM",
+            "a_lo2": [
+              "24",
+              "18"
+            ],
+            "b_lo2": [
+              "24",
+              "29"
+            ]
+          }
+        ],
+        "root_cause_trace": {
+          "24": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.229,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "random-forest(top1:0.0654)",
+              "xgboost(top2:0.0589)",
+              "meta-learning(top1:0.0664)",
+              "smart-ml(top1:0.0383)"
+            ]
+          },
+          "18": {
+            "hit": true,
+            "prizes": [
+              "Quảng Nam:Giải nhất(41618)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.144,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "gpt-oss-120b(top1:0.0196)",
+              "gemini-2.5-flash(top1:0.1053)",
+              "claude-opus-4-6(top1:0.0191)"
+            ]
+          },
+          "29": {
+            "hit": true,
+            "prizes": [
+              "Quảng Nam:Giải tư(11529)",
+              "Đắk Lắk:Giải sáu(3329)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0915,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0148
+            },
+            "voters": [
+              "combo-super(top1:0.0148)",
+              "gemini-2.5-flash(top2:0.0915)"
+            ]
+          },
+          "82": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0681
+            },
+            "voters": [
+              "lstm(top1:0.0681)"
+            ]
+          }
+        },
+        "score_file_sha16": "dbc7be3681b53f52"
+      },
+      {
+        "cell_id": "2026-12-29_MB",
+        "date": "2026-12-29",
+        "region": "MB",
+        "bundle_id": 1524,
+        "stations_valid_count": 1,
+        "stations_valid": [
+          "Quảng Ninh"
+        ],
+        "stations_excluded_fbt": [],
+        "bt_only_tails_excluded_count": 0,
+        "winning_tails_count": 24,
+        "st_lock_covered": true,
+        "lock_detail": "KHOA_2_SO (83, 10) luc 2026-12-29T17:56:02+07:00",
+        "v10640_applied": false,
+        "family_raw_share_pct": {
+          "AI_TOKEN": 19.2,
+          "ML_TREE_META": 65.9,
+          "ML_SEQ_COMBO": 14.9
+        },
+        "cap50_triggered": true,
+        "cap50_info": {
+          "triggered": true,
+          "cap_threshold": 0.5,
+          "tree_share_pct": 65.87,
+          "ai_share_pct": 19.23,
+          "seq_combo_share_pct": 14.9,
+          "sc_tree": 0.7591,
+          "sc_rem": 1.465
+        },
+        "ai_single_num_count": 2,
+        "ai_votes": {
+          "claude-opus-4-6": {
+            "nums": [
+              "58"
+            ],
+            "one_number_only": true,
+            "top1_hit": false,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gemini-2.5-flash": {
+            "nums": [
+              "76",
+              "52"
+            ],
+            "one_number_only": false,
+            "top1_hit": true,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gpt-oss-120b": {
+            "nums": [
+              "18"
+            ],
+            "one_number_only": true,
+            "top1_hit": false,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          }
+        },
+        "ai_hit_top1_nums": [
+          "76"
+        ],
+        "branches": {
+          "FINAL_A": {
+            "lo2": [
+              "83",
+              "10"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B1_D6_CAP40": {
+            "lo2": [
+              "52",
+              "83"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "B2_EQ_ELIG": {
+            "lo2": [
+              "83",
+              "33"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "B3_CNT_S1": {
+            "lo2": [
+              "33",
+              "83"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "CAND_CAP50_FULL": {
+            "lo2": [
+              "83",
+              "33"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "CAND_CAP50_SLOT2": {
+            "lo2": [
+              "83",
+              "33"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "CAND_PHUC_2FAM": {
+            "lo2": [
+              "83",
+              "58"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          }
+        },
+        "rescued_events": [],
+        "lost_events": [],
+        "neutral_changes": [
+          {
+            "branch": "B1_D6_CAP40",
+            "a_lo2": [
+              "83",
+              "10"
+            ],
+            "b_lo2": [
+              "52",
+              "83"
+            ]
+          },
+          {
+            "branch": "B2_EQ_ELIG",
+            "a_lo2": [
+              "83",
+              "10"
+            ],
+            "b_lo2": [
+              "83",
+              "33"
+            ]
+          },
+          {
+            "branch": "B3_CNT_S1",
+            "a_lo2": [
+              "83",
+              "10"
+            ],
+            "b_lo2": [
+              "33",
+              "83"
+            ]
+          },
+          {
+            "branch": "CAND_CAP50_FULL",
+            "a_lo2": [
+              "83",
+              "10"
+            ],
+            "b_lo2": [
+              "83",
+              "33"
+            ]
+          },
+          {
+            "branch": "CAND_CAP50_SLOT2",
+            "a_lo2": [
+              "83",
+              "10"
+            ],
+            "b_lo2": [
+              "83",
+              "33"
+            ]
+          },
+          {
+            "branch": "CAND_PHUC_2FAM",
+            "a_lo2": [
+              "83",
+              "10"
+            ],
+            "b_lo2": [
+              "83",
+              "58"
+            ]
+          }
+        ],
+        "root_cause_trace": {
+          "83": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.2084,
+              "ML_SEQ_COMBO": 0.0114
+            },
+            "voters": [
+              "combo-super(top2:0.0114)",
+              "xgboost(top1:0.0891)",
+              "meta-learning(top1:0.0558)",
+              "smart-ml(top2:0.0635)"
+            ]
+          },
+          "10": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.2043,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "random-forest(top1:0.0722)",
+              "smart-ml(top1:0.0774)",
+              "smart-ensemble(top2:0.0546)"
+            ]
+          },
+          "52": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0406,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0683
+            },
+            "voters": [
+              "gemini-2.5-flash(top2:0.0406)",
+              "lstm(top1:0.0683)"
+            ]
+          },
+          "33": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.1899,
+              "ML_SEQ_COMBO": 0.0139
+            },
+            "voters": [
+              "combo-super(top1:0.0139)",
+              "xgboost(top2:0.0775)",
+              "meta-learning(top2:0.0458)",
+              "smart-ensemble(top1:0.0666)"
+            ]
+          },
+          "58": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0594,
+              "ML_TREE_META": 0.0592,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "claude-opus-4-6(top1:0.0594)",
+              "random-forest(top2:0.0592)"
+            ]
+          },
+          "76": {
+            "hit": true,
+            "prizes": [
+              "Quảng Ninh:Giải bảy(76)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0466,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "gemini-2.5-flash(top1:0.0466)"
+            ]
+          }
+        },
+        "score_file_sha16": "5256553190c06e0c"
+      },
+      {
+        "cell_id": "2026-12-30_MN",
+        "date": "2026-12-30",
+        "region": "MN",
+        "bundle_id": 1526,
+        "stations_valid_count": 3,
+        "stations_valid": [
+          "Cần Thơ",
+          "Sóc Trăng",
+          "Đồng Nai"
+        ],
+        "stations_excluded_fbt": [],
+        "bt_only_tails_excluded_count": 0,
+        "winning_tails_count": 43,
+        "st_lock_covered": false,
+        "lock_detail": "KHONG_KHOP_KHOA ([\"75\"], 2026-12-30T15:43:01+07:00)",
+        "v10640_applied": false,
+        "family_raw_share_pct": {
+          "AI_TOKEN": 10.3,
+          "ML_TREE_META": 67.6,
+          "ML_SEQ_COMBO": 22.1
+        },
+        "cap50_triggered": true,
+        "cap50_info": {
+          "triggered": true,
+          "cap_threshold": 0.5,
+          "tree_share_pct": 67.58,
+          "ai_share_pct": 10.33,
+          "seq_combo_share_pct": 22.09,
+          "sc_tree": 0.7399,
+          "sc_rem": 1.5422
+        },
+        "ai_single_num_count": 2,
+        "ai_votes": {
+          "claude-opus-4-6": {
+            "nums": [
+              "76"
+            ],
+            "one_number_only": true,
+            "top1_hit": false,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gemini-2.5-flash": {
+            "nums": [
+              "58",
+              "18"
+            ],
+            "one_number_only": false,
+            "top1_hit": true,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gpt-oss-120b": {
+            "nums": [
+              "54"
+            ],
+            "one_number_only": true,
+            "top1_hit": true,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          }
+        },
+        "ai_hit_top1_nums": [
+          "58",
+          "54"
+        ],
+        "branches": {
+          "FINAL_A": {
+            "lo2": [
+              "75",
+              "45"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 2,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B1_D6_CAP40": {
+            "lo2": [
+              "45",
+              "75"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 2,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "B2_EQ_ELIG": {
+            "lo2": [
+              "75",
+              "45"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 2,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B3_CNT_S1": {
+            "lo2": [
+              "75",
+              "45"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 2,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_CAP50_FULL": {
+            "lo2": [
+              "75",
+              "45"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 2,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_CAP50_SLOT2": {
+            "lo2": [
+              "75",
+              "45"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 2,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_PHUC_2FAM": {
+            "lo2": [
+              "75",
+              "54"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 2,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          }
+        },
+        "rescued_events": [],
+        "lost_events": [],
+        "neutral_changes": [
+          {
+            "branch": "B1_D6_CAP40",
+            "a_lo2": [
+              "75",
+              "45"
+            ],
+            "b_lo2": [
+              "45",
+              "75"
+            ]
+          },
+          {
+            "branch": "CAND_PHUC_2FAM",
+            "a_lo2": [
+              "75",
+              "45"
+            ],
+            "b_lo2": [
+              "75",
+              "54"
+            ]
+          }
+        ],
+        "root_cause_trace": {
+          "75": {
+            "hit": true,
+            "prizes": [
+              "Cần Thơ:Giải tư(23675)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.2367,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "random-forest(top1:0.0374)",
+              "xgboost(top1:0.0653)",
+              "meta-learning(top2:0.0791)",
+              "smart-ml(top1:0.0549)"
+            ]
+          },
+          "45": {
+            "hit": true,
+            "prizes": [
+              "Cần Thơ:Giải tư(79145)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.0382,
+              "ML_SEQ_COMBO": 0.0926
+            },
+            "voters": [
+              "combo-super(top2:0.0138)",
+              "lstm(top1:0.0788)",
+              "smart-ensemble(top1:0.0382)"
+            ]
+          },
+          "54": {
+            "hit": true,
+            "prizes": [
+              "Sóc Trăng:Giải tư(42154)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0262,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0172
+            },
+            "voters": [
+              "combo-super(top1:0.0172)",
+              "gpt-oss-120b(top1:0.0262)"
+            ]
+          },
+          "58": {
+            "hit": true,
+            "prizes": [
+              "Cần Thơ:Giải tư(23358)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0195,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "gemini-2.5-flash(top1:0.0195)"
+            ]
+          }
+        },
+        "score_file_sha16": "c83ec01c23a8dd4d"
+      },
+      {
+        "cell_id": "2026-12-30_MT",
+        "date": "2026-12-30",
+        "region": "MT",
+        "bundle_id": 1528,
+        "stations_valid_count": 2,
+        "stations_valid": [
+          "Khánh Hòa",
+          "Đà Nẵng"
+        ],
+        "stations_excluded_fbt": [],
+        "bt_only_tails_excluded_count": 0,
+        "winning_tails_count": 31,
+        "st_lock_covered": true,
+        "lock_detail": "KHOA_2_SO (76, 38) luc 2026-12-30T16:56:01+07:00",
+        "v10640_applied": false,
+        "family_raw_share_pct": {
+          "AI_TOKEN": 22.6,
+          "ML_TREE_META": 60.9,
+          "ML_SEQ_COMBO": 16.5
+        },
+        "cap50_triggered": true,
+        "cap50_info": {
+          "triggered": true,
+          "cap_threshold": 0.5,
+          "tree_share_pct": 60.92,
+          "ai_share_pct": 22.6,
+          "seq_combo_share_pct": 16.48,
+          "sc_tree": 0.8207,
+          "sc_rem": 1.2794
+        },
+        "ai_single_num_count": 2,
+        "ai_votes": {
+          "claude-opus-4-6": {
+            "nums": [
+              "57"
+            ],
+            "one_number_only": true,
+            "top1_hit": true,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gemini-2.5-flash": {
+            "nums": [
+              "38"
+            ],
+            "one_number_only": true,
+            "top1_hit": false,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gpt-oss-120b": {
+            "nums": [
+              "82",
+              "81"
+            ],
+            "one_number_only": false,
+            "top1_hit": false,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          }
+        },
+        "ai_hit_top1_nums": [
+          "57"
+        ],
+        "branches": {
+          "FINAL_A": {
+            "lo2": [
+              "76",
+              "38"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B1_D6_CAP40": {
+            "lo2": [
+              "38",
+              "76"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": -1,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "B2_EQ_ELIG": {
+            "lo2": [
+              "76",
+              "82"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "B3_CNT_S1": {
+            "lo2": [
+              "76",
+              "82"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "CAND_CAP50_FULL": {
+            "lo2": [
+              "76",
+              "38"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_CAP50_SLOT2": {
+            "lo2": [
+              "76",
+              "38"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_PHUC_2FAM": {
+            "lo2": [
+              "76",
+              "38"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          }
+        },
+        "rescued_events": [],
+        "lost_events": [
+          {
+            "branch": "B1_D6_CAP40",
+            "a_lo2": [
+              "76",
+              "38"
+            ],
+            "b_lo2": [
+              "38",
+              "76"
+            ],
+            "d_bt": -1,
+            "d_st": 0,
+            "d_raw": 0,
+            "lost_num": [
+              "76"
+            ],
+            "prizes": {
+              "76": [
+                "Đà Nẵng:Giải tư(38176)"
+              ]
+            }
+          }
+        ],
+        "neutral_changes": [
+          {
+            "branch": "B2_EQ_ELIG",
+            "a_lo2": [
+              "76",
+              "38"
+            ],
+            "b_lo2": [
+              "76",
+              "82"
+            ]
+          },
+          {
+            "branch": "B3_CNT_S1",
+            "a_lo2": [
+              "76",
+              "38"
+            ],
+            "b_lo2": [
+              "76",
+              "82"
+            ]
+          }
+        ],
+        "root_cause_trace": {
+          "76": {
+            "hit": true,
+            "prizes": [
+              "Đà Nẵng:Giải tư(38176)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.2333,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "random-forest(top1:0.0597)",
+              "xgboost(top1:0.0690)",
+              "meta-learning(top1:0.0679)",
+              "smart-ml(top1:0.0367)"
+            ]
+          },
+          "38": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.1114,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0156
+            },
+            "voters": [
+              "combo-super(top1:0.0156)",
+              "gemini-2.5-flash(top1:0.1114)"
+            ]
+          },
+          "82": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0163,
+              "ML_TREE_META": 0.0195,
+              "ML_SEQ_COMBO": 0.0608
+            },
+            "voters": [
+              "gpt-oss-120b(top1:0.0163)",
+              "lstm(top1:0.0608)",
+              "smart-ensemble(top2:0.0195)"
+            ]
+          },
+          "57": {
+            "hit": true,
+            "prizes": [
+              "Khánh Hòa:Giải ba(00057)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0355,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "claude-opus-4-6(top1:0.0355)"
+            ]
+          }
+        },
+        "score_file_sha16": "a3de05b8c9ad542d"
+      },
+      {
+        "cell_id": "2026-12-30_MB",
+        "date": "2026-12-30",
+        "region": "MB",
+        "bundle_id": 1530,
+        "stations_valid_count": 1,
+        "stations_valid": [
+          "Bắc Ninh"
+        ],
+        "stations_excluded_fbt": [],
+        "bt_only_tails_excluded_count": 0,
+        "winning_tails_count": 23,
+        "st_lock_covered": true,
+        "lock_detail": "KHOA_2_SO (44, 91) luc 2026-12-30T17:56:01+07:00",
+        "v10640_applied": false,
+        "family_raw_share_pct": {
+          "AI_TOKEN": 30.6,
+          "ML_TREE_META": 53.0,
+          "ML_SEQ_COMBO": 16.5
+        },
+        "cap50_triggered": true,
+        "cap50_info": {
+          "triggered": true,
+          "cap_threshold": 0.5,
+          "tree_share_pct": 52.96,
+          "ai_share_pct": 30.58,
+          "seq_combo_share_pct": 16.47,
+          "sc_tree": 0.9442,
+          "sc_rem": 1.0629
+        },
+        "ai_single_num_count": 0,
+        "ai_votes": {
+          "claude-opus-4-6": {
+            "nums": [
+              "57",
+              "81"
+            ],
+            "one_number_only": false,
+            "top1_hit": false,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gemini-2.5-flash": {
+            "nums": [
+              "91",
+              "19"
+            ],
+            "one_number_only": false,
+            "top1_hit": false,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gpt-oss-120b": {
+            "nums": [
+              "91",
+              "42"
+            ],
+            "one_number_only": false,
+            "top1_hit": false,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          }
+        },
+        "ai_hit_top1_nums": [],
+        "branches": {
+          "FINAL_A": {
+            "lo2": [
+              "44",
+              "91"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B1_D6_CAP40": {
+            "lo2": [
+              "91",
+              "44"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": -1,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "B2_EQ_ELIG": {
+            "lo2": [
+              "44",
+              "91"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B3_CNT_S1": {
+            "lo2": [
+              "44",
+              "31"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "CAND_CAP50_FULL": {
+            "lo2": [
+              "44",
+              "91"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_CAP50_SLOT2": {
+            "lo2": [
+              "44",
+              "91"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_PHUC_2FAM": {
+            "lo2": [
+              "44",
+              "91"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          }
+        },
+        "rescued_events": [],
+        "lost_events": [
+          {
+            "branch": "B1_D6_CAP40",
+            "a_lo2": [
+              "44",
+              "91"
+            ],
+            "b_lo2": [
+              "91",
+              "44"
+            ],
+            "d_bt": -1,
+            "d_st": 0,
+            "d_raw": 0,
+            "lost_num": [
+              "44"
+            ],
+            "prizes": {
+              "44": [
+                "Bắc Ninh:Giải ba(93244)"
+              ]
+            }
+          }
+        ],
+        "neutral_changes": [
+          {
+            "branch": "B3_CNT_S1",
+            "a_lo2": [
+              "44",
+              "91"
+            ],
+            "b_lo2": [
+              "44",
+              "31"
+            ]
+          }
+        ],
+        "root_cause_trace": {
+          "44": {
+            "hit": true,
+            "prizes": [
+              "Bắc Ninh:Giải ba(93244)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.2319,
+              "ML_SEQ_COMBO": 0.0118
+            },
+            "voters": [
+              "combo-super(top1:0.0118)",
+              "random-forest(top1:0.0700)",
+              "xgboost(top1:0.0909)",
+              "meta-learning(top2:0.0465)",
+              "smart-ml(top1:0.0182)",
+              "smart-ensemble(top2:0.0062)"
+            ]
+          },
+          "91": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0957,
+              "ML_TREE_META": 0.0076,
+              "ML_SEQ_COMBO": 0.07
+            },
+            "voters": [
+              "gpt-oss-120b(top1:0.0479)",
+              "gemini-2.5-flash(top1:0.0479)",
+              "lstm(top1:0.0700)",
+              "smart-ensemble(top1:0.0076)"
+            ]
+          },
+          "31": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.0567,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "meta-learning(top1:0.0567)"
+            ]
+          }
+        },
+        "score_file_sha16": "cd9d8cbc4560b805"
+      },
+      {
+        "cell_id": "2026-12-31_MN",
+        "date": "2026-12-31",
+        "region": "MN",
+        "bundle_id": 1532,
+        "stations_valid_count": 3,
+        "stations_valid": [
+          "An Giang",
+          "Bình Thuận",
+          "Tây Ninh"
+        ],
+        "stations_excluded_fbt": [],
+        "bt_only_tails_excluded_count": 0,
+        "winning_tails_count": 39,
+        "st_lock_covered": false,
+        "lock_detail": "KHONG_KHOP_KHOA ([\"13\"], 2026-12-31T15:43:01+07:00)",
+        "v10640_applied": false,
+        "family_raw_share_pct": {
+          "AI_TOKEN": 12.0,
+          "ML_TREE_META": 68.1,
+          "ML_SEQ_COMBO": 19.9
+        },
+        "cap50_triggered": true,
+        "cap50_info": {
+          "triggered": true,
+          "cap_threshold": 0.5,
+          "tree_share_pct": 68.13,
+          "ai_share_pct": 12.0,
+          "seq_combo_share_pct": 19.87,
+          "sc_tree": 0.7339,
+          "sc_rem": 1.5687
+        },
+        "ai_single_num_count": 2,
+        "ai_votes": {
+          "claude-opus-4-6": {
+            "nums": [
+              "91"
+            ],
+            "one_number_only": true,
+            "top1_hit": true,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gemini-2.5-flash": {
+            "nums": [
+              "38",
+              "03"
+            ],
+            "one_number_only": false,
+            "top1_hit": true,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gpt-oss-120b": {
+            "nums": [
+              "78"
+            ],
+            "one_number_only": true,
+            "top1_hit": false,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          }
+        },
+        "ai_hit_top1_nums": [
+          "91",
+          "38"
+        ],
+        "branches": {
+          "FINAL_A": {
+            "lo2": [
+              "13",
+              "23"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B1_D6_CAP40": {
+            "lo2": [
+              "23",
+              "13"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "B2_EQ_ELIG": {
+            "lo2": [
+              "13",
+              "78"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "B3_CNT_S1": {
+            "lo2": [
+              "13",
+              "96"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "CAND_CAP50_FULL": {
+            "lo2": [
+              "13",
+              "23"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_CAP50_SLOT2": {
+            "lo2": [
+              "13",
+              "23"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_PHUC_2FAM": {
+            "lo2": [
+              "13",
+              "78"
+            ],
+            "bt_hit": 0,
+            "st_ge1": 0,
+            "raw_hits": 0,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          }
+        },
+        "rescued_events": [],
+        "lost_events": [],
+        "neutral_changes": [
+          {
+            "branch": "B1_D6_CAP40",
+            "a_lo2": [
+              "13",
+              "23"
+            ],
+            "b_lo2": [
+              "23",
+              "13"
+            ]
+          },
+          {
+            "branch": "B2_EQ_ELIG",
+            "a_lo2": [
+              "13",
+              "23"
+            ],
+            "b_lo2": [
+              "13",
+              "78"
+            ]
+          },
+          {
+            "branch": "B3_CNT_S1",
+            "a_lo2": [
+              "13",
+              "23"
+            ],
+            "b_lo2": [
+              "13",
+              "96"
+            ]
+          },
+          {
+            "branch": "CAND_PHUC_2FAM",
+            "a_lo2": [
+              "13",
+              "23"
+            ],
+            "b_lo2": [
+              "13",
+              "78"
+            ]
+          }
+        ],
+        "root_cause_trace": {
+          "13": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.3494,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "random-forest(top1:0.0469)",
+              "xgboost(top2:0.0612)",
+              "meta-learning(top2:0.0792)",
+              "smart-ml(top1:0.0482)",
+              "smart-ensemble(top1:0.1139)"
+            ]
+          },
+          "23": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.0911,
+              "ML_SEQ_COMBO": 0.092
+            },
+            "voters": [
+              "lstm(top1:0.0920)",
+              "smart-ensemble(top2:0.0911)"
+            ]
+          },
+          "78": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0202,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0202
+            },
+            "voters": [
+              "combo-super(top1:0.0202)",
+              "gpt-oss-120b(top1:0.0202)"
+            ]
+          },
+          "96": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.1755,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "xgboost(top1:0.0765)",
+              "meta-learning(top1:0.0990)"
+            ]
+          },
+          "91": {
+            "hit": true,
+            "prizes": [
+              "An Giang:Giải tư(50091)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0431,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "claude-opus-4-6(top1:0.0431)"
+            ]
+          },
+          "38": {
+            "hit": true,
+            "prizes": [
+              "Bình Thuận:Giải Đặc Biệt(136438)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0326,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "gemini-2.5-flash(top1:0.0326)"
+            ]
+          }
+        },
+        "score_file_sha16": "5300c51dbcfa6718"
+      },
+      {
+        "cell_id": "2026-12-31_MT",
+        "date": "2026-12-31",
+        "region": "MT",
+        "bundle_id": 1534,
+        "stations_valid_count": 3,
+        "stations_valid": [
+          "Bình Định",
+          "Quảng Bình",
+          "Quảng Trị"
+        ],
+        "stations_excluded_fbt": [],
+        "bt_only_tails_excluded_count": 0,
+        "winning_tails_count": 42,
+        "st_lock_covered": true,
+        "lock_detail": "KHOA_2_SO (45, 07) luc 2026-12-31T16:56:01+07:00",
+        "v10640_applied": false,
+        "family_raw_share_pct": {
+          "AI_TOKEN": 28.0,
+          "ML_TREE_META": 58.6,
+          "ML_SEQ_COMBO": 13.4
+        },
+        "cap50_triggered": true,
+        "cap50_info": {
+          "triggered": true,
+          "cap_threshold": 0.5,
+          "tree_share_pct": 58.61,
+          "ai_share_pct": 28.01,
+          "seq_combo_share_pct": 13.37,
+          "sc_tree": 0.853,
+          "sc_rem": 1.2082
+        },
+        "ai_single_num_count": 1,
+        "ai_votes": {
+          "claude-opus-4-6": {
+            "nums": [
+              "91"
+            ],
+            "one_number_only": true,
+            "top1_hit": true,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gemini-2.5-flash": {
+            "nums": [
+              "74",
+              "47"
+            ],
+            "one_number_only": false,
+            "top1_hit": false,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gpt-oss-120b": {
+            "nums": [
+              "42",
+              "46"
+            ],
+            "one_number_only": false,
+            "top1_hit": true,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          }
+        },
+        "ai_hit_top1_nums": [
+          "91",
+          "42"
+        ],
+        "branches": {
+          "FINAL_A": {
+            "lo2": [
+              "45",
+              "07"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B1_D6_CAP40": {
+            "lo2": [
+              "45",
+              "07"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B2_EQ_ELIG": {
+            "lo2": [
+              "45",
+              "07"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B3_CNT_S1": {
+            "lo2": [
+              "45",
+              "07"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_CAP50_FULL": {
+            "lo2": [
+              "45",
+              "07"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_CAP50_SLOT2": {
+            "lo2": [
+              "45",
+              "07"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_PHUC_2FAM": {
+            "lo2": [
+              "45",
+              "74"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          }
+        },
+        "rescued_events": [],
+        "lost_events": [],
+        "neutral_changes": [
+          {
+            "branch": "CAND_PHUC_2FAM",
+            "a_lo2": [
+              "45",
+              "07"
+            ],
+            "b_lo2": [
+              "45",
+              "74"
+            ]
+          }
+        ],
+        "root_cause_trace": {
+          "45": {
+            "hit": true,
+            "prizes": [
+              "Quảng Bình:Giải sáu(0945)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.3206,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "random-forest(top1:0.0809)",
+              "xgboost(top2:0.0788)",
+              "meta-learning(top1:0.0918)",
+              "smart-ml(top2:0.0378)",
+              "smart-ensemble(top1:0.0312)"
+            ]
+          },
+          "07": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.3115,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "random-forest(top2:0.0704)",
+              "xgboost(top1:0.0905)",
+              "meta-learning(top2:0.0799)",
+              "smart-ml(top1:0.0435)",
+              "smart-ensemble(top2:0.0272)"
+            ]
+          },
+          "74": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.1194,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0148
+            },
+            "voters": [
+              "combo-super(top2:0.0148)",
+              "gemini-2.5-flash(top1:0.1194)"
+            ]
+          },
+          "91": {
+            "hit": true,
+            "prizes": [
+              "Quảng Trị:Giải tư(80091)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0403,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "claude-opus-4-6(top1:0.0403)"
+            ]
+          },
+          "42": {
+            "hit": true,
+            "prizes": [
+              "Quảng Trị:Giải tư(80442)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0206,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "gpt-oss-120b(top1:0.0206)"
+            ]
+          }
+        },
+        "score_file_sha16": "b67ee60ac126ce1f"
+      },
+      {
+        "cell_id": "2026-12-31_MB",
+        "date": "2026-12-31",
+        "region": "MB",
+        "bundle_id": 1536,
+        "stations_valid_count": 1,
+        "stations_valid": [
+          "Hà Nội"
+        ],
+        "stations_excluded_fbt": [],
+        "bt_only_tails_excluded_count": 0,
+        "winning_tails_count": 23,
+        "st_lock_covered": true,
+        "lock_detail": "KHOA_2_SO (80, 82) luc 2026-12-31T17:56:01+07:00",
+        "v10640_applied": false,
+        "family_raw_share_pct": {
+          "AI_TOKEN": 19.0,
+          "ML_TREE_META": 66.7,
+          "ML_SEQ_COMBO": 14.3
+        },
+        "cap50_triggered": true,
+        "cap50_info": {
+          "triggered": true,
+          "cap_threshold": 0.5,
+          "tree_share_pct": 66.73,
+          "ai_share_pct": 18.99,
+          "seq_combo_share_pct": 14.28,
+          "sc_tree": 0.7493,
+          "sc_rem": 1.503
+        },
+        "ai_single_num_count": 2,
+        "ai_votes": {
+          "claude-opus-4-6": {
+            "nums": [
+              "38"
+            ],
+            "one_number_only": true,
+            "top1_hit": false,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          },
+          "gemini-2.5-flash": {
+            "nums": [
+              "28",
+              "44"
+            ],
+            "one_number_only": false,
+            "top1_hit": false,
+            "top2_hit": true,
+            "finish_reason": "n/a"
+          },
+          "gpt-oss-120b": {
+            "nums": [
+              "90"
+            ],
+            "one_number_only": true,
+            "top1_hit": true,
+            "top2_hit": false,
+            "finish_reason": "n/a"
+          }
+        },
+        "ai_hit_top1_nums": [
+          "90"
+        ],
+        "branches": {
+          "FINAL_A": {
+            "lo2": [
+              "80",
+              "82"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B1_D6_CAP40": {
+            "lo2": [
+              "80",
+              "44"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 2,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 1,
+            "changed_vs_a": true
+          },
+          "B2_EQ_ELIG": {
+            "lo2": [
+              "80",
+              "82"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "B3_CNT_S1": {
+            "lo2": [
+              "80",
+              "86"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": true
+          },
+          "CAND_CAP50_FULL": {
+            "lo2": [
+              "80",
+              "82"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_CAP50_SLOT2": {
+            "lo2": [
+              "80",
+              "82"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 1,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 0,
+            "changed_vs_a": false
+          },
+          "CAND_PHUC_2FAM": {
+            "lo2": [
+              "80",
+              "44"
+            ],
+            "bt_hit": 1,
+            "st_ge1": 1,
+            "raw_hits": 2,
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 1,
+            "changed_vs_a": true
+          }
+        },
+        "rescued_events": [
+          {
+            "branch": "B1_D6_CAP40",
+            "a_lo2": [
+              "80",
+              "82"
+            ],
+            "b_lo2": [
+              "80",
+              "44"
+            ],
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 1,
+            "gained_num": [
+              "44"
+            ],
+            "prizes": {
+              "44": [
+                "Hà Nội:Giải tư(2044)"
+              ],
+              "80": [
+                "Hà Nội:Giải nhất(85380)"
+              ]
+            }
+          },
+          {
+            "branch": "CAND_PHUC_2FAM",
+            "a_lo2": [
+              "80",
+              "82"
+            ],
+            "b_lo2": [
+              "80",
+              "44"
+            ],
+            "d_bt": 0,
+            "d_st": 0,
+            "d_raw": 1,
+            "gained_num": [
+              "44"
+            ],
+            "prizes": {
+              "44": [
+                "Hà Nội:Giải tư(2044)"
+              ],
+              "80": [
+                "Hà Nội:Giải nhất(85380)"
+              ]
+            }
+          }
+        ],
+        "lost_events": [],
+        "neutral_changes": [
+          {
+            "branch": "B3_CNT_S1",
+            "a_lo2": [
+              "80",
+              "82"
+            ],
+            "b_lo2": [
+              "80",
+              "86"
+            ]
+          }
+        ],
+        "root_cause_trace": {
+          "80": {
+            "hit": true,
+            "prizes": [
+              "Hà Nội:Giải nhất(85380)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.3544,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "random-forest(top2:0.0691)",
+              "xgboost(top1:0.0990)",
+              "meta-learning(top1:0.0549)",
+              "smart-ml(top1:0.0765)",
+              "smart-ensemble(top1:0.0549)"
+            ]
+          },
+          "82": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.1938,
+              "ML_SEQ_COMBO": 0.0115
+            },
+            "voters": [
+              "combo-super(top1:0.0115)",
+              "xgboost(top2:0.0861)",
+              "smart-ml(top2:0.0627)",
+              "smart-ensemble(top2:0.0450)"
+            ]
+          },
+          "44": {
+            "hit": true,
+            "prizes": [
+              "Hà Nội:Giải tư(2044)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0402,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0554
+            },
+            "voters": [
+              "gemini-2.5-flash(top2:0.0402)",
+              "lstm(top2:0.0554)"
+            ]
+          },
+          "86": {
+            "hit": false,
+            "prizes": [],
+            "family_scores": {
+              "AI_TOKEN": 0.0,
+              "ML_TREE_META": 0.0794,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "random-forest(top1:0.0794)"
+            ]
+          },
+          "90": {
+            "hit": true,
+            "prizes": [
+              "Hà Nội:Giải bảy(90)"
+            ],
+            "family_scores": {
+              "AI_TOKEN": 0.0462,
+              "ML_TREE_META": 0.0,
+              "ML_SEQ_COMBO": 0.0
+            },
+            "voters": [
+              "gpt-oss-120b(top1:0.0462)"
+            ]
+          }
+        },
+        "score_file_sha16": "547d5e7d83d83b52"
+      }
+    ]
+  },
+  "daily_6_questions": {
+    "by_date": {
+      "2026-12-29": {
+        "1_hom_nay_tim_ra_gi": "Tìm ra 2 điểm gốc: (a) Ở MN T3, F-BT loại sạch 13 đuôi chỉ trúng Bến Tre (trong đó có #1='81' của Final A); (b) Ở MT, cả 3/3 AI (Opus, Gemini, gpt-oss) đều đặt '18' ở top1 (trúng Quảng Nam G1 41618) nhưng 4 model ML_TREE_META (54,9%) đẩy '24' (trượt) lên #1, chênh điểm 0,2290 vs 0,1440. Đồng thời 4/9 phiếu AI ngày 29/12 chỉ trả 1 số (MN 2/3, MT 0/3, MB 2/3) — bắt nguồn từ luật PB-22.0.",
+        "2_da_thu_gi": "Đã chấm đối chứng 6 nhánh trên cùng 3 ô khóa trước xổ: B1_D6_CAP40 (live B-WAVE1), B2_EQ_ELIG, B3_CNT_S1 (mốc 0-AI), cùng 3 bản ứng viên tách riêng CAND_CAP50_FULL, CAND_CAP50_SLOT2 và CAND_PHUC_2FAM (ngoài luồng live).",
+        "3_cuu_duoc_ca_nao": "B1_D6_CAP40 cứu ĐÚNG 1 ca BT: 29/12 MT đổi ['24','18'] -> ['18','24'] (dBT=+1, trúng Quảng Nam Giải nhất 41618), do trần 40% hạ nhóm ML_TREE_META từ 54,9% xuống 40% và nâng đồng thuận 3/3 AI lên #1. B2, B3, CAND_CAP50_FULL, CAND_CAP50_SLOT2, CAND_PHUC_2FAM: 0 ca cứu.",
+        "4_lam_mat_ca_nao": "B3_CNT_S1 (mốc 0-AI) làm mất ĐÚNG 1 ca ST chính thức tại 29/12 MT: đổi ['24','18'] -> ['24','82'] (dST=-1, dRAW=-1, mất '18' của 3 AI vì lọc bỏ token AI và nhận lstm('82')). B1_D6_CAP40, B2_EQ_ELIG, CAND_CAP50_FULL, CAND_CAP50_SLOT2, CAND_PHUC_2FAM: 0 ca mất ngày 29/12.",
+        "5_giu_bo_ban_nao": "GIỮ Final A nguyên trạng làm chuẩn; GIỮ F-BT (loại đúng Bến Tre T3); GIỮ B1_D6_CAP40 ở tầng đối chứng B-WAVE1 (chưa nâng lên Final A). KHÔNG dùng B3_CNT_S1 làm nhánh dự đoán (chỉ giữ làm thước đo chi phí 0-AI). GIỮ CAND_CAP50_FULL/SLOT2/PHUC_2FAM ở OFF mặc định (chưa đổi điểm ngày 29/12).",
+        "6_ngay_mai_dao_tiep_o_dau": "Ngày 30/12 kiểm tiếp xem B1_D6_CAP40 có lặp lại việc lật #1 bằng AI khi ML_TREE_META >50% hay không — cụ thể đo rủi ro làm mất BT ở các ô ML đúng #1 (giả thuyết phản ví dụ cho CAP40)."
+      },
+      "2026-12-30": {
+        "1_hom_nay_tim_ra_gi": "Phản ví dụ trực tiếp của trần cứng 40% đã nổ ở CẢ MT lẫn MB: khi nhóm ML_TREE_META (>55%) đúng #1 và đẩy được cả '76' (MT, Đà Nẵng G4 38176) lẫn '44' (MB, Bắc Ninh G3 93244), việc ép trần 40% đã lật ngược #1 và #2 làm mất liền 2 ca BT. Ở MN, cả 7/7 nhánh cùng chốt trúng cặp '75'/'45' (Cần Thơ 2/2). Tỷ lệ phiếu AI 1-số ngày 30/12: 4/9.",
+        "2_da_thu_gi": "Đã chấm đối chứng đủ 6 nhánh trên 3 ô khóa trước xổ 30/12 (MN, MT, MB; khóa 2 số ST chính thức ở MT & MB, MN không khóa 2 số).",
+        "3_cuu_duoc_ca_nao": "0/6 nhánh cứu thêm được ca nào so với Final A ngày 30/12 (MN đã 2/2; MT và MB Final A đã trúng BT). Số ca cứu ròng ngày 30/12: 0.",
+        "4_lam_mat_ca_nao": "B1_D6_CAP40 làm mất ĐÚNG 2 ca BT trong 1 ngày: (a) 30/12 MT đổi ['76','38'] -> ['38','76'] (dBT=-1, mất BT '76' Đà Nẵng G4 38176); (b) 30/12 MB đổi ['44','91'] -> ['91','44'] (dBT=-1, mất BT '44' Bắc Ninh G3 93244). B2, B3, CAND_CAP50_FULL, CAND_CAP50_SLOT2, CAND_PHUC_2FAM: 0 ca mất ngày 30/12.",
+        "5_giu_bo_ban_nao": "LOẠI NGAY ý định nâng B1_D6_CAP40 lên thay Final A (bị cổng máy từ chối với mã DENY_BT_REGRESSION_NO_ST_COMPENSATION trên W_9 vì dBT=-1). GIỮ Final A làm chuẩn sống; GIỮ CAND_CAP50_FULL OFF mặc định (ngày 30/12 giữ nguyên 0 ca mất vì không lật #1 ở MT/MB).",
+        "6_ngay_mai_dao_tiep_o_dau": "Ngày 31/12 mổ tiếp khe hở slot #2 (khi #1 đã trúng hoặc cùng trượt) và đo xem biến thể chỉ chỉnh #2 (SLOT2_CAP40, CAP50_SLOT2, PHUC_2FAM) có cứu được số thứ 2 hay chỉ tạo nhiễu RAW."
+      },
+      "2026-12-31": {
+        "1_hom_nay_tim_ra_gi": "Cả 2 phát hiện gốc ngày 31/12 (5/9 phiếu AI chỉ trả 1 số): (a) Tại MN (39 đuôi trúng), cả 7/7 nhánh đều trượt 0/2 ('13','23','78','96') — gốc nằm ở phễu Top-30 chặn 28/39 đuôi trúng chứ không phải ở TOTAL; (b) Tại MB (Hà Nội), '80' (#1, G1 85380) giữ nguyên ở cả 7 nhánh; #2='82' (trượt) đổi sang '44' (trúng G4 2044, dRAW=+1) ở B1_D6_CAP40, CAND_PHUC_2FAM; riêng CAND_CAP50_FULL giữ ['80', '82'] và CAND_CAP50_SLOT2 giữ ['80', '82'] (đều dRAW=0). Tại MT, cả 7/7 nhánh đồng nhất ['45','07'] (trúng BT '45' Quảng Bình G6 0945).",
+        "2_da_thu_gi": "Chấm đối chứng 6 nhánh trên 3 ô ngày 31/12; tái kiểm độc lập 3 ứng viên tách biệt (CAP50_FULL, CAP50_SLOT2, PHUC_2FAM); chạy cổng máy 'Hơn Final A' RM-15 (6/6) và xác minh CAP50_FULL đang OFF mặc định ở cấu hình.",
+        "3_cuu_duoc_ca_nao": "Chỉ cứu ở tầng RAW (từ 1/2 lên 2/2, dBT=0, dST=0, dRAW=+1) tại 31/12 MB — đổi ['80','82'] -> ['80','44'] (trúng thêm Hà Nội Giải tư 2044) ở các nhánh: B1_D6_CAP40, CAND_PHUC_2FAM. Riêng CAND_CAP50_FULL chọn ['80', '82'] (dRAW=+0), CAND_CAP50_SLOT2 chọn ['80', '82'] (dRAW=+0), CAND_PHUC_2FAM chọn ['80', '44'] (dRAW=+1).",
+        "4_lam_mat_ca_nao": "0 ca mất BT và 0 ca mất ST ngày 31/12 trên mọi nhánh (MN cả 7 nhánh cùng 0/2; MT cả 7 nhánh cùng trúng BT '45'; MB cả 7 nhánh cùng giữ BT '80').",
+        "5_giu_bo_ban_nao": "GIỮ Final A làm chuẩn sống; GIỮ CAP50_FULL OFF mặc định (chỉ 0/9 tăng điểm hoặc tăng thuần RAW tùy ô, hậu kiểm từ 20 biến thể RM-18); TỪ CHỐI nâng CAND_PHUC_2FAM từ W_9 (mã DENY_RAW_HITS_ONLY vì dBT=0, dST_off=0) và giữ cảnh báo đảo chiều W_302 (-10 ST_all).",
+        "6_ngay_mai_dao_tiep_o_dau": "Ngày 01/01/2027 (sau 15:43:15 VN): (1) mở thu thập tiến cứu SC-V1 (PHUC_2FAM) ngoài B-WAVE1 bằng ghi một lần O_CREAT|O_EXCL; (2) giải phẫu nguyên nhân 28/39 đuôi MN rơi trước phễu Top-30 bằng dữ liệu lịch sử (không chi API); (3) khóa rõ biên nhận cấu hình FS_V31_PRIMARY với CAP50_FULL=OFF nếu bật Hermes v3.0."
+      }
+    },
+    "summary_3_days": {
+      "1_hom_nay_tim_ra_gi": "Trên 9 ô live (29–31/12): Final A đạt BT=5/9, ST_off=5/6, ST_all=6/9, RAW=7/18. Hai gốc lớn nhất: (1) PB-22.0 đẩy 13/27 phiếu AI chỉ trả 1 số (29/12: 4/9, 30/12: 4/9, 31/12: 5/9); (2) họ ML_TREE_META chiếm >53% điểm nên đè AI đúng #1 ở 29/12 MT, NHƯNG lại đúng BT ở 30/12 MT & MB nên trần cứng 40% gây hồi quy ròng BT (-1).",
+      "2_da_thu_gi": "Đã kiểm 6 nhánh đối chứng (B1_D6_CAP40, B2_EQ_ELIG, B3_CNT_S1, CAND_CAP50_FULL, CAND_CAP50_SLOT2, CAND_PHUC_2FAM) trên 9/9 ô khóa trước xổ + dựng cổng máy 'Hơn Final A' RM-15 (6/6) + khóa sổ ứng viên tách biệt (CAP50_FULL OFF mặc định).",
+      "3_cuu_duoc_ca_nao": "Cứu BT: đúng 1 ca — B1_D6_CAP40 tại 29/12 MT (24->18, G1 41618). Cứu RAW (không đổi BT/ST): đúng 1 ca — B1_D6_CAP40 & CAND_PHUC_2FAM tại 31/12 MB (82->44, G4 2044). CAND_CAP50_FULL và CAND_CAP50_SLOT2: 0/9 ca cứu.",
+      "4_lam_mat_ca_nao": "Mất BT: 2 ca — B1_D6_CAP40 tại 30/12 MT (76->38) và 30/12 MB (44->91). Mất ST chính thức: 1 ca — B3_CNT_S1 (mốc 0-AI) tại 29/12 MT (18->82). CAND_CAP50_FULL, CAND_CAP50_SLOT2, CAND_PHUC_2FAM, B2_EQ_ELIG: 0 ca mất trên 9 ô.",
+      "5_giu_bo_ban_nao": "GIỮ Final A (chuẩn sống), GIỮ F-BT (loại Bến Tre T3). KHÔNG nâng B1_D6_CAP40 (DENY_BT_REGRESSION_NO_ST_COMPENSATION trên W_9), KHÔNG nâng CAND_PHUC_2FAM (DENY_RAW_HITS_ONLY trên W_9 & đảo chiều -10 ST_all trên W_302), GIỮ CAND_CAP50_FULL / CAND_CAP50_SLOT2 ở OFF mặc định (0/9 tăng điểm trên W_9, hậu kiểm từ 20 biến thể RM-18).",
+      "6_ngay_mai_dao_tiep_o_dau": "01/01/2027 (0 USD API): (1) mở thu thập tiến cứu SC-V1 ngoài B-WAVE1; (2) khóa cứng đăng ký cấu hình FS_V31_PRIMARY với CAP50_FULL=OFF; (3) ưu tiên mổ tầng gốc ML (F-BT v2-A/v2-B, ML-T1, phễu Top-30 MN) thay vì tiếp tục quét tham số TOTAL trên mẫu cũ."
+    }
+  },
+  "output_artifacts": {
+    "script_py": "doi4_cong_hon_final_a_va_mo_6_cau_hang_ngay.py",
+    "gate_md": "CONG_DANG_KY_TRUOC_HON_FINAL_A_VA_SO_UNG_VIEN_20261231.md",
+    "daily_md": "BAO_CAO_MO_6_CAU_HANG_NGAY_20261231.md",
+    "json": "ket_qua_doi4_cong_hon_final_a_va_mo_6_cau_20261231.json",
+    "gate_md_sha16_lf": "b02078565d7c9a23",
+    "daily_md_sha16_lf": "7d50e9239fd02c68"
+  },
+  "security_scan": {
+    "CONG_DANG_KY_TRUOC_HON_FINAL_A_VA_SO_UNG_VIEN_20261231.md": {
+      "ipv4_hits": 0,
+      "root_hits": 0,
+      "email_hits": 0,
+      "sk_hits": 0,
+      "forbidden_san_sang_hits": 0,
+      "sec_clean": true
+    },
+    "BAO_CAO_MO_6_CAU_HANG_NGAY_20261231.md": {
+      "ipv4_hits": 0,
+      "root_hits": 0,
+      "email_hits": 0,
+      "sk_hits": 0,
+      "forbidden_san_sang_hits": 0,
+      "sec_clean": true
+    },
+    "ket_qua_doi4_cong_hon_final_a_va_mo_6_cau_20261231.json": {
+      "ipv4_hits": 0,
+      "root_hits": 0,
+      "email_hits": 0,
+      "sk_hits": 0,
+      "forbidden_san_sang_hits": 0,
+      "sec_clean": true
+    }
+  },
+  "sec_clean": true
+}
