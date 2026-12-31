@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-31 23:32:56 (giờ VN) · **672 thư mục báo cáo**
+**Sinh lúc:** 2027-01-01 00:01:17 (giờ VN) · **673 thư mục báo cáo**
 
-**Mới nhất: `V11409`** — TRIEN KHAI CO DIEU KIEN HERMES V31 LO 3USD VA TACH 2X2 ARM1 · 2026-12-31
+**Mới nhất: `V11410`** — KHOA CHUOI FREEZE 1550 THU PP1 437 O VA RUT LAI MAU SO · 2026-12-31
 
-- [REPORT_V11409.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11409_TRIEN_KHAI_CO_DIEU_KIEN_HERMES_V31_LO_3USD_VA_TACH_2X2_ARM1_20261231/REPORT_V11409.md)
-- [CONVERSATION_CONTEXT_V11409_20261231.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11409_TRIEN_KHAI_CO_DIEU_KIEN_HERMES_V31_LO_3USD_VA_TACH_2X2_ARM1_20261231/CONVERSATION_CONTEXT_V11409_20261231.md)
+- [REPORT_V11410.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11410_KHOA_CHUOI_FREEZE_1550_THU_PP1_437_O_VA_RUT_LAI_MAU_SO_20261231/REPORT_V11410.md)
+- [CONVERSATION_CONTEXT_V11410_20261231.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11410_KHOA_CHUOI_FREEZE_1550_THU_PP1_437_O_VA_RUT_LAI_MAU_SO_20261231/CONVERSATION_CONTEXT_V11410_20261231.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11410` | 2026-12-31 | KHOA CHUOI FREEZE 1550 THU PP1 437 O VA RUT LAI MAU SO | [REPORT_V11410.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11410_KHOA_CHUOI_FREEZE_1550_THU_PP1_437_O_VA_RUT_LAI_MAU_SO_20261231/REPORT_V11410.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11410_KHOA_CHUOI_FREEZE_1550_THU_PP1_437_O_VA_RUT_LAI_MAU_SO_20261231/CONVERSATION_CONTEXT_V11410_20261231.md) | ✓ |
 | `V11409` | 2026-12-31 | TRIEN KHAI CO DIEU KIEN HERMES V31 LO 3USD VA TACH 2X2 ARM | [REPORT_V11409.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11409_TRIEN_KHAI_CO_DIEU_KIEN_HERMES_V31_LO_3USD_VA_TACH_2X2_ARM1_20261231/REPORT_V11409.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11409_TRIEN_KHAI_CO_DIEU_KIEN_HERMES_V31_LO_3USD_VA_TACH_2X2_ARM1_20261231/CONVERSATION_CONTEXT_V11409_20261231.md) | ✓ |
 | `V11408` | 2026-12-31 | TONG LUC 2 VPS VIETNIX HERMES VA GOC PROMPT ML | [REPORT_V11408.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11408_TONG_LUC_2_VPS_VIETNIX_HERMES_VA_GOC_PROMPT_ML_20261231/REPORT_V11408.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11408_TONG_LUC_2_VPS_VIETNIX_HERMES_VA_GOC_PROMPT_ML_20261231/CONVERSATION_CONTEXT_V11408_20261231.md) | ✓ |
 | `V11407` | 2026-12-31 | DIEU PHOI 6 TUYEN FINAL B VA GOI HERMES | [REPORT_V11407.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231/REPORT_V11407.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231/CONVERSATION_CONTEXT_V11407_20261231.md) | ✓ |

@@ -1,0 +1,189 @@
+{
+  "schema": "doi1_v11410_ket_qua_freeze_1550_mau_so_st_v31/1.0",
+  "version_tag": "V11410",
+  "team": "DOI_1",
+  "recorded_at_vn": "2026-12-31T23:54:40+07:00",
+  "runner_version": "3.1.0-hermes-v31-conditional-live",
+  "paired_score_schema": "hermes_v31_vs_final_a_paired_score/1.1",
+  "paid_api_cost_usd": 0.0,
+  "openrouter_preflight_recalled": false,
+  "vietnix_writes": 0,
+  "web_dir_modified": false,
+  "wave1_locked_files_modified": false,
+  "status": "PASS",
+  "files_changed": [
+    {
+      "path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_hermes_v3_va_mo_goc_20261231/bo_chay_hermes_v31_ml_that_va_ngan_sach.py",
+      "sha256": "7d2c84ff59a1f024fb9548da017556d1a4c3742f90047db6b3566904b4f01856",
+      "summary": "Tach bach check_final_a_bt_official_eligibility va check_final_a_st_official_eligibility doc dung evidence_tier_bt/evidence_tier_st (+ alias cu bt_evidence_tier/st_evidence_tier va downgrade_reasons). Khi st_official_eligible=False tra st_ge1_official=None, rescued_st_official_vs_a=None, lost_st_official_vs_a=None, rescued_vs_a=None, lost_vs_a=None. Tach rieng rescued_bt_vs_a/lost_bt_vs_a. Trich tu dong hermes_sealed_at_vn, hermes_sealed_before_cutoff, hermes_receipt_sha256, final_a_captured_at_vn, final_a_benchmark_sha256, cell_actual_cost_usd, budget_snapshot."
+    },
+    {
+      "path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_hermes_v3_va_mo_goc_20261231/van_hanh_hermes_v31_mot_o_live.py",
+      "sha256": "58baeffce3746214ee8a47ea1f8b4779d323ff67df9188459911afb6f93f3492",
+      "summary": "Them lenh freeze (dong bang Final A giua cutoff va draw, write-once 0400 duoi shadowv2-scorer, khong ghi de ban cu) va score (uu tien dung lai final_v31.json da freeze luc 15:50; neu chua co moi chup trung thuc theo gio hien tai de tu gan CAPTURED_AT_OR_AFTER_DRAW; truyen day du khoa v2.2 va chuyen doi res_raw.stations sang rows). Giu freeze-and-score tuong thich nguoc."
+    },
+    {
+      "path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_hermes_v3_va_mo_goc_20261231/kiem_thu_hermes_v31_toan_dien.py",
+      "summary": "Mo rong kiem tra bt_official_eligible, st_official_eligible, rescued_bt_vs_a/lost_bt_vs_a, rescued_st_official_vs_a/lost_st_official_vs_a, legacy rescued_vs_a/lost_vs_a va ca MN 1 khoa BT theo schema shadow_v2_exporter v2.2."
+    },
+    {
+      "path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/sua_chot_freeze_pp1_va_rut_lai_20261231/doi1_tach_freeze_1550_va_sua_mau_so_st_v31.py",
+      "summary": "Kich ban kiem thu RM-15 (ten sach _v11208) cho du 3 ca MN 15:50 (1 khoa BT), MN 16:48 (chup tre sau xo), MT 17:02 (2 khoa BT+ST), kem kiem trich tu dong va tuong thich alias."
+    }
+  ],
+  "key_definitions_contract": {
+    "bt_hit_official": "Trung BT (#1) tren mau chinh thuc; None neu bt_official_eligible=False.",
+    "st_ge1_official": "Trung >=1/2 so ST tren mau chinh thuc; None neu st_official_eligible=False.",
+    "st_ge1_all_bundle": "Mo ta tren toan bo bundle (ke ca thieu khoa 2 so), khong tron vao mau chinh thuc.",
+    "rescued_bt_vs_a": "Hermes trung BT va Final A truot BT khi bt_official_eligible=True; nguoc lai None.",
+    "lost_bt_vs_a": "Hermes truot BT va Final A trung BT khi bt_official_eligible=True; nguoc lai None.",
+    "rescued_st_official_vs_a": "Hermes trung ST va Final A truot ST khi st_official_eligible=True; nguoc lai None.",
+    "lost_st_official_vs_a": "Hermes truot ST va Final A trung ST khi st_official_eligible=True; nguoc lai None.",
+    "rescued_vs_a": "Khoa tuong thich nguoc = rescued_st_official_vs_a (None neu st_official_eligible=False).",
+    "lost_vs_a": "Khoa tuong thich nguoc = lost_st_official_vs_a (None neu st_official_eligible=False).",
+    "rescued_st_all_bundle_vs_a": "Mo ta cuu ST tren all_bundle (khong dung cho ket luan chinh thuc).",
+    "lost_st_all_bundle_vs_a": "Mo ta mat ST tren all_bundle (khong dung cho ket luan chinh thuc).",
+    "cell_actual_cost_usd": "Tong cost_usd thuc te cua cac loi goi AI (core_4 + benchmark_5 + opus_pc2) trong bien nhan cua o."
+  },
+  "rm15_verification_3_cases": {
+    "status": "PASS",
+    "exit_code": 0,
+    "case_A_mn_1550_1lock_bt_only": {
+      "pass": true,
+      "evidence_tier_bt": "CHUNG_CU_TAI_CUTOFF",
+      "evidence_tier_st": "THAM_DO_TRUOC_XO",
+      "bt_official_eligible": true,
+      "st_official_eligible": false,
+      "st_official_status": "KHONG_TINH_DO_THIEU_KHOA_2_SO_TRUOC_CUTOFF",
+      "st_official_ineligible_reasons": [
+        "LOCK_ONLY_COVERS_BT_NOT_ST"
+      ],
+      "primary_st_ge1_official": null,
+      "primary_rescued_st_official_vs_a": null,
+      "primary_lost_st_official_vs_a": null,
+      "primary_rescued_vs_a_legacy": null,
+      "primary_lost_vs_a_legacy": null,
+      "primary_rescued_bt_vs_a": 1,
+      "primary_lost_bt_vs_a": 0,
+      "cell_actual_cost_usd": 0.082472
+    },
+    "case_B_mn_1648_late_after_draw": {
+      "pass": true,
+      "evidence_tier_bt": "KHONG_DU_CHUNG_CU_DOI_CHUNG",
+      "evidence_tier_st": "KHONG_DU_CHUNG_CU_DOI_CHUNG",
+      "bt_official_eligible": false,
+      "st_official_eligible": false,
+      "st_official_status": "KHONG_TINH_DO_CHUP_TRE_SAU_GIO_XO",
+      "bt_official_ineligible_reasons": [
+        "CAPTURED_AT_OR_AFTER_DRAW"
+      ],
+      "st_official_ineligible_reasons": [
+        "CAPTURED_AT_OR_AFTER_DRAW"
+      ],
+      "primary_rescued_bt_vs_a": null,
+      "primary_rescued_st_official_vs_a": null,
+      "primary_rescued_vs_a_legacy": null
+    },
+    "case_C_mt_1702_2lock_both_eligible": {
+      "pass": true,
+      "evidence_tier_bt": "CHUNG_CU_TAI_CUTOFF",
+      "evidence_tier_st": "CHUNG_CU_TAI_CUTOFF",
+      "bt_official_eligible": true,
+      "st_official_eligible": true,
+      "st_official_status": "DU_DIEU_KIEN_CHINH_THUC",
+      "primary_rescued_bt_vs_a": 0,
+      "primary_lost_bt_vs_a": 0,
+      "primary_rescued_st_official_vs_a": 0,
+      "primary_lost_st_official_vs_a": 1,
+      "primary_rescued_vs_a_legacy": 0,
+      "primary_lost_vs_a_legacy": 1
+    },
+    "legacy_alias_compat_check": {
+      "pass": true,
+      "bt_ok": true,
+      "st_ok": false,
+      "st_reasons": [
+        "LOCK_ONLY_COVERS_BT_NOT_ST"
+      ]
+    },
+    "auto_extracted_fields_verified": {
+      "pass": true,
+      "hermes_sealed_at_vn": "2026-12-31T15:39:12+07:00",
+      "hermes_sealed_before_cutoff": true,
+      "hermes_receipt_sha256_len": 64,
+      "final_a_captured_at_vn": "2026-12-31T15:50:00+07:00",
+      "final_a_benchmark_sha256_len": 64,
+      "cell_actual_cost_usd": 0.082472,
+      "budget_snapshot_present": true
+    },
+    "relay_cli_and_compile": {
+      "pass": true,
+      "subcommands_verified": [
+        "seal",
+        "freeze",
+        "score",
+        "freeze-and-score",
+        "status"
+      ]
+    }
+  },
+  "regression_suite_kiem_thu_hermes_v31_toan_dien": {
+    "status": "PASS",
+    "exit_code": 0,
+    "tested_at_vn": "2026-12-31T23:53:57+07:00",
+    "rm15_budget_race_and_retry": {
+      "daily_148_150_race": {
+        "allowed": 1,
+        "denied": 9,
+        "final_spent_day_usd": 1.495
+      },
+      "wave_1495_1500_race": {
+        "allowed": 1,
+        "denied": 9,
+        "final_spent_wave_usd": 14.98
+      },
+      "retry_5xx_once_ok": true,
+      "zero_retry_on_400_401_402_403_404": true,
+      "missing_usage_fail_closed_kept_reserve": true,
+      "benchmark_cut_before_core_on_daily_cap": true
+    },
+    "ml_t4_no_fallback": {
+      "missing_artifact_blocked_exit_20": true,
+      "no_stat_fallback_in_real_ml_mode": true
+    },
+    "seal_write_once_late_prompt_paired_score": {
+      "write_once_o_creat_o_excl": true,
+      "exit_late_10_enforced": true,
+      "f_bt_dropped_bentre_tue_gt_0": true,
+      "prompt_coherence_gate": true,
+      "f_prompt_b_c_and_opus_pc2": true,
+      "st_official_eligible_two_denominators": true
+    }
+  },
+  "srv2277540_deploy_verification": {
+    "host": "srv2277540.hstgr.cloud",
+    "deployed_at_vn": "2026-12-31T23:54:25+07:00",
+    "remote_path": "/opt/final-shadow-v3/code/bo_chay_hermes_v31_ml_that_va_ngan_sach.py",
+    "old_sha256": "47d3c0088c18c5949140b24bc0c3339f98dc2c79d73bd1b64f534abe56a691ce",
+    "new_sha256": "7d2c84ff59a1f024fb9548da017556d1a4c3742f90047db6b3566904b4f01856",
+    "local_sha256": "7d2c84ff59a1f024fb9548da017556d1a4c3742f90047db6b3566904b4f01856",
+    "sha256_exact_match": true,
+    "mode_oct": "0o644",
+    "venv_py_compile_rc": 0,
+    "sys_py_compile_rc": 0,
+    "gen_user_import_ok": true,
+    "gen_out_count": 0,
+    "crontab_count": 0,
+    "crontab_active": {
+      "root": 0,
+      "shadowv2-gen": 0,
+      "shadowv2-scorer": 0
+    },
+    "project_timers_active": [],
+    "repeating_timers_active_count": 0,
+    "opt_shadow_v2_exists": true,
+    "opt_shadow_v2_files_count": 2614,
+    "shadow_v2_receipts_intact": 9
+  },
+  "sec_clean": true
+}

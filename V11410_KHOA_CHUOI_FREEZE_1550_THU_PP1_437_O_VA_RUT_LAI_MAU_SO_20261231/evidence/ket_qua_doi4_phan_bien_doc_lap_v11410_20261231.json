@@ -1,0 +1,37 @@
+{
+  "schema": "doi4_phan_bien_doc_lap_v11410/1.0",
+  "version": "V11410",
+  "agent_role": "Doi 4 Blind Critic V11410 (research)",
+  "recorded_at_vn": "2026-12-31T23:59:59+07:00",
+  "pass_1": {
+    "verdict": "PASS_WITH_NOTES",
+    "hard_data_contradictions": [
+      "REPORT_V11410.md:58 ghi rank_of_13 của V5 là #4; đối soát doi2 JSON là rank_of_13=3 (đã sửa trước Pass 2)."
+    ],
+    "minor_notes": [
+      "REPORT_V11410.md:24 ca 2026-11-30 MB id=1350 ghi ST 1->0; đổi rõ thành ST_all 1->0 do st_official_eligible=false (đã sửa trước Pass 2)."
+    ]
+  },
+  "pass_2": {
+    "verdict": "PASS",
+    "hard_data_contradictions": [],
+    "criteria": {
+      "C1_doi1_va_lich_10_tac_vu": "PASS",
+      "C2_doi2_pp1_437_o": "PASS",
+      "C3_prj_retraction_001_4_phan": "PASS",
+      "C4_ro_patch_fu493_pause_caller": "PASS",
+      "C5_chi_thi_owner_2345": "PASS",
+      "C6_muc_7a_26_ma_va_a60": "PASS",
+      "C7_ve_sinh_bao_mat": "PASS"
+    },
+    "security_scan": {
+      "ipv4_hits": 0,
+      "email_hits": 0,
+      "sk_key_hits": 0,
+      "duong_dan_goc_he_thong_hits": 0,
+      "cum_tu_cam_hits": 0,
+      "py_or_diff_in_public_dir": 0
+    }
+  },
+  "sec_clean": true
+}

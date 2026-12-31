@@ -1,0 +1,97 @@
+{
+  "schema": "lich_10_tac_vu_v11410/1.0",
+  "captured_at_vn": "2026-12-31T23:55:30+07:00",
+  "total_tasks": 10,
+  "hermes_oneshot_count": 3,
+  "windows_daemon_count": 7,
+  "hermes_vps_repeating_timers": 0,
+  "hermes_vps_crontab_entries": 0,
+  "cancelled_replaced_task": {
+    "task_id": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-7252",
+    "old_cron": "48 16 1 1 *",
+    "old_cmd": "freeze-and-score --date 2027-01-01 --region MN",
+    "reason": "Tách freeze ra trước giờ xổ 16:15 (lúc 15:50 VN) để tránh CAPTURED_AT_OR_AFTER_DRAW khi chụp Final A."
+  },
+  "tasks": [
+    {
+      "task_id": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-7251",
+      "group": "HERMES_V31_ONESHOT",
+      "cron_vn": "36 15 1 1 *",
+      "exact_timing": true,
+      "max_iterations": 1,
+      "is_daemon": false,
+      "tag": "HERMES_V31_FIRST_LIVE_CELL_SEAL",
+      "cmd": "van_hanh_hermes_v31_mot_o_live.py seal --date 2027-01-01 --region MN"
+    },
+    {
+      "task_id": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-7352",
+      "group": "HERMES_V31_ONESHOT",
+      "cron_vn": "50 15 1 1 *",
+      "exact_timing": true,
+      "max_iterations": 1,
+      "is_daemon": false,
+      "tag": "HERMES_V31_FIRST_LIVE_CELL_FREEZE",
+      "cmd": "van_hanh_hermes_v31_mot_o_live.py freeze --date 2027-01-01 --region MN"
+    },
+    {
+      "task_id": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-7353",
+      "group": "HERMES_V31_ONESHOT",
+      "cron_vn": "48 16 1 1 *",
+      "exact_timing": false,
+      "max_iterations": 1,
+      "is_daemon": false,
+      "tag": "HERMES_V31_FIRST_LIVE_CELL_SCORE",
+      "cmd": "van_hanh_hermes_v31_mot_o_live.py score --date 2027-01-01 --region MN"
+    },
+    {
+      "task_id": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-7253",
+      "group": "WINDOWS_DAEMON",
+      "cron_vn": "44 15 * * *",
+      "is_daemon": true,
+      "tag": "B_WAVE1_SEAL_MN"
+    },
+    {
+      "task_id": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-7254",
+      "group": "WINDOWS_DAEMON",
+      "cron_vn": "57 16,17 * * *",
+      "is_daemon": true,
+      "tag": "B_WAVE1_SEAL_MT_MB"
+    },
+    {
+      "task_id": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-7255",
+      "group": "WINDOWS_DAEMON",
+      "cron_vn": "46 16,17 * * *",
+      "is_daemon": true,
+      "tag": "B_WAVE1_SCORE_MN_MT"
+    },
+    {
+      "task_id": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-7256",
+      "group": "WINDOWS_DAEMON",
+      "cron_vn": "52 18 * * *",
+      "is_daemon": true,
+      "tag": "B_WAVE1_SCORE_MB"
+    },
+    {
+      "task_id": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-7257",
+      "group": "WINDOWS_DAEMON",
+      "cron_vn": "18 15 * * *",
+      "is_daemon": true,
+      "tag": "PILOT_EXTRACT_SEAL_MN"
+    },
+    {
+      "task_id": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-7258",
+      "group": "WINDOWS_DAEMON",
+      "cron_vn": "38 16,17 * * *",
+      "is_daemon": true,
+      "tag": "PILOT_EXTRACT_SEAL_MT_MB"
+    },
+    {
+      "task_id": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-7259",
+      "group": "WINDOWS_DAEMON",
+      "cron_vn": "57 18 * * *",
+      "is_daemon": true,
+      "tag": "PILOT_SCORE_DAY"
+    }
+  ],
+  "sec_clean": true
+}

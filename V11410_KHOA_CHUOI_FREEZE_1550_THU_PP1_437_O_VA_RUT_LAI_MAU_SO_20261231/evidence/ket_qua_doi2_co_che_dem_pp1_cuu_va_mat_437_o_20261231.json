@@ -1,0 +1,7491 @@
+{
+  "schema": "v11410_doi2_pp1_counting_mechanism_audit_v1",
+  "generated_at_vn": "2026-12-31T23:54:47+07:00",
+  "script_name": "doi2_kiem_co_che_dem_pp1_cuu_va_mat_437_o.py",
+  "paid_api_cost_usd": 0.0,
+  "web_modified": false,
+  "vietnix_mode": "READ_ONLY_SNAPSHOT",
+  "meta": {
+    "total_cells": 437,
+    "window_counts": {
+      "W_126": 126,
+      "W_302": 302,
+      "W_9": 9
+    },
+    "total_recovered_comps_outside_top10": 1211,
+    "cells_with_recovered_comps": 354,
+    "v0_vs_live_a_mismatch_count": 0,
+    "v0_event_replay_diff_cells": 0,
+    "variant_descriptions": {
+      "PP1_V0_LIVE_MARKER_GE3_F85": "Chuẩn Final A hiện tại: đếm voter có marker chữ >= 3, ×0,85 (MN/MB), MT=1,0",
+      "PP1_V1_RAW_OE_GE3_F85": "Đếm mọi voter output_eligible cùng bầu 1 số >= 3, ×0,85 (MN/MB), MT=1,0",
+      "PP1_V2_RAW_OE_GE4_F85": "Đếm mọi voter output_eligible cùng bầu 1 số >= 4, ×0,85 (MN/MB), MT=1,0",
+      "PP1_V3_RAW_OE_GE5_F85": "Đếm mọi voter output_eligible cùng bầu 1 số >= 5, ×0,85 (MN/MB), MT=1,0",
+      "PP1_V4_NO_AI_ECHO_GE3_F85": "Đếm voter >= 3 chỉ khi 0 AI live bầu số đó (tụ đàn thuần ML+dẫn xuất), ×0,85 (MN/MB), MT=1,0",
+      "PP1_V5_NO_AI_ECHO_PROG_F75": "Tụ đàn thuần ML+dẫn xuất (0 AI live), k >= 3 nhân 0,75^(k-2) (MN/MB), MT=1,0"
+    },
+    "input_sha16_lf": {
+      "ro_30_31_json": "c0d393b913828131",
+      "script_self": "3cdc92dbee495802"
+    }
+  },
+  "marker_source_audit": {
+    "output_eligible_verified_equal_all_regions": true,
+    "live_token_roster_version": "token_call_roster/2026.12.01-1",
+    "live_token_roster_size": 3,
+    "live_token_roster_models": [
+      "claude-opus-4-6",
+      "gemini-2.5-flash",
+      "gpt-oss-120b"
+    ],
+    "diversity_v105_blocked_reason": "scheduler.py:5198 (if success_count >= 4) và dòng 5216 (if len(_div_preds) >= 4) không bao giờ đạt vì roster từ 02/12/2026 chỉ có 3 AI; đồng thời FU-517/QD-093 (03/12/2026, dòng 5341-5344) đã gỡ câu UPDATE predictions ghi strength/verdict_reason.",
+    "diversity_v105_swap_status": "REMOVED_2026-12-03 (QD-091 câu 14c, scheduler.py:5302-5304,5326)",
+    "conv_downgrade_active_note": "prediction_guard.py:288 gắn [CONV-DOWNGRADE] khi trước đó đã có >= 4 dòng dự đoán khác (mọi model cùng ngày+miền, kể cả shadow/combo-no-token chưa lọc) chọn cùng số; vì prediction_guard.py:210 return sớm nếu get_model_rolling_wr trả None, model thiếu lịch sử cũng bị bỏ qua.",
+    "pp1_live_dedup_bug_note": "main.py:10289 đếm số lượt xuất hiện trong (_nums_pp1 or [])[:2] KHÔNG khử trùng model_name hay số lặp trong cặp; phát hiện các ca herd_voter_count > len(set(herd_voters)) trong lịch sử.",
+    "pp1_duplicate_voter_bug_cases_sample": [
+      {
+        "date": "2026-04-28",
+        "region": "MN",
+        "bundle_id": 231,
+        "number": "64",
+        "herd_voter_count": 3,
+        "unique_voters": [
+          "gemini-2.5-flash",
+          "gpt-5-mini"
+        ]
+      },
+      {
+        "date": "2026-06-16",
+        "region": "MT",
+        "bundle_id": 405,
+        "number": "92",
+        "herd_voter_count": 3,
+        "unique_voters": [
+          "deepseek-reasoner",
+          "gpt-5.4"
+        ]
+      },
+      {
+        "date": "2026-07-07",
+        "region": "MB",
+        "bundle_id": 478,
+        "number": "42",
+        "herd_voter_count": 3,
+        "unique_voters": [
+          "claude-opus-4-6",
+          "gpt-5.4"
+        ]
+      },
+      {
+        "date": "2026-07-09",
+        "region": "MT",
+        "bundle_id": 488,
+        "number": "16",
+        "herd_voter_count": 4,
+        "unique_voters": [
+          "gemini-2.5-flash",
+          "gpt-5-mini",
+          "gpt-5.4"
+        ]
+      },
+      {
+        "date": "2026-07-12",
+        "region": "MT",
+        "bundle_id": 506,
+        "number": "03",
+        "herd_voter_count": 4,
+        "unique_voters": [
+          "gemini-2.5-flash",
+          "gemini-2.5-pro",
+          "gpt-5-mini"
+        ]
+      },
+      {
+        "date": "2026-07-22",
+        "region": "MB",
+        "bundle_id": 568,
+        "number": "82",
+        "herd_voter_count": 3,
+        "unique_voters": [
+          "gemini-2.5-pro",
+          "gpt-5.4"
+        ]
+      },
+      {
+        "date": "2026-07-28",
+        "region": "MN",
+        "bundle_id": 600,
+        "number": "96",
+        "herd_voter_count": 3,
+        "unique_voters": [
+          "gemini-2.5-flash",
+          "gemini-2.5-pro"
+        ]
+      },
+      {
+        "date": "2026-07-30",
+        "region": "MN",
+        "bundle_id": 612,
+        "number": "98",
+        "herd_voter_count": 3,
+        "unique_voters": [
+          "gemini-2.5-flash",
+          "gpt-5-mini"
+        ]
+      },
+      {
+        "date": "2026-09-06",
+        "region": "MB",
+        "bundle_id": 841,
+        "number": "45",
+        "herd_voter_count": 3,
+        "unique_voters": [
+          "deepseek-reasoner",
+          "gpt-5.4"
+        ]
+      },
+      {
+        "date": "2026-09-06",
+        "region": "MT",
+        "bundle_id": 839,
+        "number": "20",
+        "herd_voter_count": 3,
+        "unique_voters": [
+          "claude-opus-4-6",
+          "glm-5.1"
+        ]
+      }
+    ],
+    "pp1_duplicate_voter_bug_total": 10,
+    "combo_super_verdicts_all_dates": {
+      "SKIP": 806,
+      "CHOT_HA": 3
+    },
+    "last_date_by_marker": {
+      "CONV-DOWNGRADE": "2026-12-31",
+      "DIVERSITY-V10.5": "2026-10-29",
+      "DIVERSITY-V10.5-SWAP": "2026-09-07"
+    },
+    "last_pp1_event_in_db": {
+      "date": "2026-09-19",
+      "region": "MN",
+      "bundle_id": 914,
+      "events": [
+        {
+          "number": "54",
+          "herd_voter_count": 3,
+          "herd_voters": [
+            "claude-sonnet-4-6",
+            "gemini-2.5-flash",
+            "gpt-oss-120b"
+          ],
+          "threshold": 3,
+          "dampener_factor": 0.85,
+          "score_before": 0.3073,
+          "score_after": 0.2612,
+          "note": "PP-1 convergence dampener applied because verdict_reason markers ([CONV-DOWNGRADE] / [DIVERSITY-V10.5]) flagged herding/convergence on this exact number from >= 3 voters"
+        }
+      ]
+    },
+    "canonical_10_models_audit": [
+      {
+        "ai_model": "xgboost",
+        "group": "ML_PURE",
+        "output_eligible": true,
+        "calls_prediction_guard": false,
+        "in_diversity_v105_aa_models": false,
+        "can_emit_conv_downgrade": false,
+        "can_emit_diversity_v105": false,
+        "can_emit_diversity_swap": false,
+        "code_refs": "web/backend/main.py:7889; web/backend/scheduler.py:2158 (gọi thẳng save_prediction, không qua apply_prediction_guard)",
+        "hist_all_dates_counts": {},
+        "hist_by_window": {
+          "PRE_W302": 0,
+          "W_302": 0,
+          "W_126": 0,
+          "W_9": 0
+        }
+      },
+      {
+        "ai_model": "random-forest",
+        "group": "ML_PURE",
+        "output_eligible": true,
+        "calls_prediction_guard": false,
+        "in_diversity_v105_aa_models": false,
+        "can_emit_conv_downgrade": false,
+        "can_emit_diversity_v105": false,
+        "can_emit_diversity_swap": false,
+        "code_refs": "web/backend/main.py:7943; web/backend/scheduler.py:2158 (không qua apply_prediction_guard)",
+        "hist_all_dates_counts": {},
+        "hist_by_window": {
+          "PRE_W302": 0,
+          "W_302": 0,
+          "W_126": 0,
+          "W_9": 0
+        }
+      },
+      {
+        "ai_model": "meta-learning",
+        "group": "ML_PURE",
+        "output_eligible": true,
+        "calls_prediction_guard": false,
+        "in_diversity_v105_aa_models": false,
+        "can_emit_conv_downgrade": false,
+        "can_emit_diversity_v105": false,
+        "can_emit_diversity_swap": false,
+        "code_refs": "web/backend/main.py:7754; web/backend/scheduler.py:2158 (không qua apply_prediction_guard)",
+        "hist_all_dates_counts": {},
+        "hist_by_window": {
+          "PRE_W302": 0,
+          "W_302": 0,
+          "W_126": 0,
+          "W_9": 0
+        }
+      },
+      {
+        "ai_model": "lstm",
+        "group": "ML_PURE",
+        "output_eligible": true,
+        "calls_prediction_guard": false,
+        "in_diversity_v105_aa_models": false,
+        "can_emit_conv_downgrade": false,
+        "can_emit_diversity_v105": false,
+        "can_emit_diversity_swap": false,
+        "code_refs": "web/backend/main.py:7826; web/backend/scheduler.py:2158 (không qua apply_prediction_guard)",
+        "hist_all_dates_counts": {},
+        "hist_by_window": {
+          "PRE_W302": 0,
+          "W_302": 0,
+          "W_126": 0,
+          "W_9": 0
+        }
+      },
+      {
+        "ai_model": "smart-ml",
+        "group": "DERIVED",
+        "output_eligible": true,
+        "calls_prediction_guard": true,
+        "in_diversity_v105_aa_models": false,
+        "can_emit_conv_downgrade": true,
+        "can_emit_diversity_v105": false,
+        "can_emit_diversity_swap": false,
+        "code_refs": "web/backend/scheduler.py:3663; web/backend/main.py:8502 -> web/backend/prediction_guard.py:288",
+        "hist_all_dates_counts": {
+          "CONV-DOWNGRADE": 108
+        },
+        "hist_by_window": {
+          "PRE_W302": 61,
+          "W_302": 19,
+          "W_126": 25,
+          "W_9": 3
+        }
+      },
+      {
+        "ai_model": "smart-ensemble",
+        "group": "DERIVED",
+        "output_eligible": true,
+        "calls_prediction_guard": true,
+        "in_diversity_v105_aa_models": false,
+        "can_emit_conv_downgrade": true,
+        "can_emit_diversity_v105": false,
+        "can_emit_diversity_swap": false,
+        "code_refs": "web/backend/scheduler.py:3344; web/backend/main.py:8291 -> web/backend/prediction_guard.py:288",
+        "hist_all_dates_counts": {
+          "CONV-DOWNGRADE": 70
+        },
+        "hist_by_window": {
+          "PRE_W302": 54,
+          "W_302": 8,
+          "W_126": 6,
+          "W_9": 2
+        }
+      },
+      {
+        "ai_model": "combo-super",
+        "group": "DERIVED",
+        "output_eligible": true,
+        "calls_prediction_guard": true,
+        "in_diversity_v105_aa_models": false,
+        "can_emit_conv_downgrade": true,
+        "can_emit_diversity_v105": false,
+        "can_emit_diversity_swap": false,
+        "code_refs": "web/backend/combo_super.py:2427 -> web/backend/prediction_guard.py:288 (thực tế lịch sử: 0 lần gắn [CONV-DOWNGRADE] do 806/809 dòng verdict=SKIP trước khi qua Fix 3b hoặc ít trùng số top-2 với >=4 dòng trước đó)",
+        "hist_all_dates_counts": {},
+        "hist_by_window": {
+          "PRE_W302": 0,
+          "W_302": 0,
+          "W_126": 0,
+          "W_9": 0
+        }
+      },
+      {
+        "ai_model": "claude-opus-4-6",
+        "group": "AI_LIVE",
+        "output_eligible": true,
+        "calls_prediction_guard": true,
+        "in_diversity_v105_aa_models": true,
+        "can_emit_conv_downgrade": true,
+        "can_emit_diversity_v105": false,
+        "can_emit_diversity_swap": false,
+        "code_refs": "CONV: scheduler.py:4909,6258; main.py:9033 -> prediction_guard.py:288. DIV-V10.5: scheduler.py:5333 (đã NGƯNG ghi DB từ 03/12/2026 FU-517/QD-093 dòng 5341-5344 VÀ bị chặn cổng len(_AA_MODELS)==3 < 4 ở dòng 5198,5216). SWAP: đã gỡ 03/12/2026 (QD-091 câu 14c, dòng 5302-5304,5326).",
+        "hist_all_dates_counts": {
+          "DIVERSITY-V10.5-SWAP": 11,
+          "DIVERSITY-V10.5": 56,
+          "CONV-DOWNGRADE": 1
+        },
+        "hist_by_window": {
+          "PRE_W302": 40,
+          "W_302": 27,
+          "W_126": 0,
+          "W_9": 0
+        }
+      },
+      {
+        "ai_model": "gemini-2.5-flash",
+        "group": "AI_LIVE",
+        "output_eligible": true,
+        "calls_prediction_guard": true,
+        "in_diversity_v105_aa_models": true,
+        "can_emit_conv_downgrade": true,
+        "can_emit_diversity_v105": false,
+        "can_emit_diversity_swap": false,
+        "code_refs": "CONV: scheduler.py:4909,6258; main.py:9033 -> prediction_guard.py:288. DIV-V10.5 & SWAP: như claude-opus-4-6 (không còn ghi DB).",
+        "hist_all_dates_counts": {
+          "CONV-DOWNGRADE": 12,
+          "DIVERSITY-V10.5": 110,
+          "DIVERSITY-V10.5-SWAP": 25
+        },
+        "hist_by_window": {
+          "PRE_W302": 126,
+          "W_302": 20,
+          "W_126": 1,
+          "W_9": 0
+        }
+      },
+      {
+        "ai_model": "gpt-oss-120b",
+        "group": "AI_LIVE",
+        "output_eligible": true,
+        "calls_prediction_guard": true,
+        "in_diversity_v105_aa_models": true,
+        "can_emit_conv_downgrade": true,
+        "can_emit_diversity_v105": false,
+        "can_emit_diversity_swap": false,
+        "code_refs": "CONV: scheduler.py:4909,6258; main.py:9033 -> prediction_guard.py:288. DIV-V10.5 & SWAP: như claude-opus-4-6 (không còn ghi DB).",
+        "hist_all_dates_counts": {
+          "CONV-DOWNGRADE": 14,
+          "DIVERSITY-V10.5": 28,
+          "DIVERSITY-V10.5-SWAP": 5
+        },
+        "hist_by_window": {
+          "PRE_W302": 0,
+          "W_302": 42,
+          "W_126": 0,
+          "W_9": 0
+        }
+      }
+    ],
+    "extra_historical_models_with_markers": {
+      "arcee-trinity": {
+        "CONV-DOWNGRADE": 1
+      },
+      "claude-opus-4-20250514": {
+        "CONV-DOWNGRADE": 10,
+        "DIVERSITY-V10.5": 35,
+        "DIVERSITY-V10.5-SWAP": 10
+      },
+      "claude-sonnet-4-6": {
+        "CONV-DOWNGRADE": 9,
+        "DIVERSITY-V10.5": 80,
+        "DIVERSITY-V10.5-SWAP": 15
+      },
+      "deepseek-reasoner": {
+        "CONV-DOWNGRADE": 21,
+        "DIVERSITY-V10.5": 114,
+        "DIVERSITY-V10.5-SWAP": 8
+      },
+      "gemini-2.5-pro": {
+        "CONV-DOWNGRADE": 43,
+        "DIVERSITY-V10.5": 130,
+        "DIVERSITY-V10.5-SWAP": 14
+      },
+      "glm-5.1": {
+        "CONV-DOWNGRADE": 9,
+        "DIVERSITY-V10.5-SWAP": 3,
+        "DIVERSITY-V10.5": 26
+      },
+      "gpt-5-mini": {
+        "CONV-DOWNGRADE": 10,
+        "DIVERSITY-V10.5-SWAP": 15,
+        "DIVERSITY-V10.5": 56
+      },
+      "gpt-5.4": {
+        "CONV-DOWNGRADE": 66,
+        "DIVERSITY-V10.5": 140,
+        "DIVERSITY-V10.5-SWAP": 18
+      },
+      "minimax-m2.7": {
+        "CONV-DOWNGRADE": 1
+      }
+    },
+    "pp1_live_events_nonempty_437_eval_scope": {
+      "W_302": {
+        "MN": {
+          "events_nonempty": 11,
+          "total_cells": 90
+        },
+        "MT": {
+          "events_nonempty": 12,
+          "total_cells": 106
+        },
+        "MB": {
+          "events_nonempty": 14,
+          "total_cells": 106
+        }
+      },
+      "W_126": {
+        "MN": {
+          "events_nonempty": 0,
+          "total_cells": 38
+        },
+        "MT": {
+          "events_nonempty": 0,
+          "total_cells": 44
+        },
+        "MB": {
+          "events_nonempty": 0,
+          "total_cells": 44
+        }
+      },
+      "W_9": {
+        "MN": {
+          "events_nonempty": 0,
+          "total_cells": 3
+        },
+        "MT": {
+          "events_nonempty": 0,
+          "total_cells": 3
+        },
+        "MB": {
+          "events_nonempty": 0,
+          "total_cells": 3
+        }
+      }
+    },
+    "pp1_live_events_nonempty_all_days_incl_mn_sat": {
+      "PRE_W302": {
+        "MN": {
+          "events_nonempty": 47,
+          "total_cells": 117
+        },
+        "MT": {
+          "events_nonempty": 32,
+          "total_cells": 117
+        },
+        "MB": {
+          "events_nonempty": 38,
+          "total_cells": 117
+        }
+      },
+      "W_302": {
+        "MN": {
+          "events_nonempty": 13,
+          "total_cells": 106
+        },
+        "MT": {
+          "events_nonempty": 12,
+          "total_cells": 106
+        },
+        "MB": {
+          "events_nonempty": 14,
+          "total_cells": 106
+        }
+      },
+      "W_126": {
+        "MN": {
+          "events_nonempty": 0,
+          "total_cells": 44
+        },
+        "MT": {
+          "events_nonempty": 0,
+          "total_cells": 44
+        },
+        "MB": {
+          "events_nonempty": 0,
+          "total_cells": 44
+        }
+      },
+      "W_9": {
+        "MN": {
+          "events_nonempty": 0,
+          "total_cells": 3
+        },
+        "MT": {
+          "events_nonempty": 0,
+          "total_cells": 3
+        },
+        "MB": {
+          "events_nonempty": 0,
+          "total_cells": 3
+        }
+      }
+    }
+  },
+  "case_20261231_mn": {
+    "date": "2026-12-31",
+    "region": "MN",
+    "bundle_id": 1532,
+    "stations_scored": [
+      "An Giang",
+      "Bình Thuận",
+      "Tây Ninh"
+    ],
+    "live_lo2": [
+      "13",
+      "23"
+    ],
+    "pp1_live_events": [],
+    "actual_numbers_check": {
+      "13": {
+        "score_base": 0.3494,
+        "voters": [
+          "random-forest",
+          "xgboost",
+          "meta-learning",
+          "smart-ml",
+          "smart-ensemble"
+        ],
+        "n_voters": 5,
+        "n_ai_voters": 0,
+        "hit": false,
+        "prizes": []
+      },
+      "23": {
+        "score_base": 0.1831,
+        "voters": [
+          "lstm",
+          "smart-ensemble"
+        ],
+        "n_voters": 2,
+        "n_ai_voters": 0,
+        "hit": false,
+        "prizes": []
+      },
+      "96": {
+        "score_base": 0.1755,
+        "voters": [
+          "xgboost",
+          "meta-learning"
+        ],
+        "n_voters": 2,
+        "n_ai_voters": 0,
+        "hit": false,
+        "prizes": []
+      },
+      "25": {
+        "score_base": 0.0761,
+        "voters": [
+          "random-forest",
+          "smart-ml"
+        ],
+        "n_voters": 2,
+        "n_ai_voters": 0,
+        "hit": true,
+        "prizes": [
+          "Tây Ninh:Giải sáu(1825)"
+        ]
+      },
+      "85": {
+        "score_base": 0.0736,
+        "voters": [
+          "lstm"
+        ],
+        "n_voters": 1,
+        "n_ai_voters": 0,
+        "hit": false,
+        "prizes": []
+      },
+      "91": {
+        "score_base": 0.0431,
+        "voters": [
+          "claude-opus-4-6"
+        ],
+        "n_voters": 1,
+        "n_ai_voters": 1,
+        "hit": true,
+        "prizes": [
+          "An Giang:Giải tư(50091)"
+        ]
+      },
+      "78": {
+        "score_base": 0.0403,
+        "voters": [
+          "combo-super",
+          "gpt-oss-120b"
+        ],
+        "n_voters": 2,
+        "n_ai_voters": 1,
+        "hit": false,
+        "prizes": []
+      },
+      "38": {
+        "score_base": 0.0326,
+        "voters": [
+          "gemini-2.5-flash"
+        ],
+        "n_voters": 1,
+        "n_ai_voters": 1,
+        "hit": true,
+        "prizes": [
+          "Bình Thuận:Giải Đặc Biệt(136438)"
+        ]
+      }
+    },
+    "marker_predictions_on_day": [
+      {
+        "id": 40046,
+        "ai_model": "smart-ml",
+        "main_numbers": "[\"13\", \"25\"]",
+        "verdict_reason": "Smart ML (XGB+RF) overlap=2 | [CONV-DOWNGRADE] 13 herding×5 str-1.5"
+      }
+    ],
+    "marker_count_on_13": 1,
+    "counterfactual_simulations_on_13": {
+      "V0_live_marker_ge3_f85": {
+        "multiplier_on_13": 1.0,
+        "score_13_after": 0.3494,
+        "rank_of_13": 1,
+        "lo2": [
+          "13",
+          "23"
+        ],
+        "bt_hit": 0,
+        "st_ge1": 0,
+        "raw_hits": 0,
+        "top5": [
+          {
+            "number": "13",
+            "score": 0.3494,
+            "hit": false
+          },
+          {
+            "number": "23",
+            "score": 0.1831,
+            "hit": false
+          },
+          {
+            "number": "96",
+            "score": 0.1755,
+            "hit": false
+          },
+          {
+            "number": "25",
+            "score": 0.0761,
+            "hit": true
+          },
+          {
+            "number": "85",
+            "score": 0.0736,
+            "hit": false
+          }
+        ]
+      },
+      "V1_V2_V3_V4_raw_or_noai_f85": {
+        "multiplier_on_13": 0.85,
+        "score_13_after": 0.297,
+        "rank_of_13": 1,
+        "lo2": [
+          "13",
+          "23"
+        ],
+        "bt_hit": 0,
+        "st_ge1": 0,
+        "raw_hits": 0,
+        "top5": [
+          {
+            "number": "13",
+            "score": 0.297,
+            "hit": false
+          },
+          {
+            "number": "23",
+            "score": 0.1831,
+            "hit": false
+          },
+          {
+            "number": "96",
+            "score": 0.1755,
+            "hit": false
+          },
+          {
+            "number": "25",
+            "score": 0.0761,
+            "hit": true
+          },
+          {
+            "number": "85",
+            "score": 0.0736,
+            "hit": false
+          }
+        ]
+      },
+      "V5_noai_prog_075_pow_3": {
+        "multiplier_on_13": 0.421875,
+        "score_13_after": 0.1474,
+        "rank_of_13": 3,
+        "lo2": [
+          "23",
+          "96"
+        ],
+        "bt_hit": 0,
+        "st_ge1": 0,
+        "raw_hits": 0,
+        "top5": [
+          {
+            "number": "23",
+            "score": 0.1831,
+            "hit": false
+          },
+          {
+            "number": "96",
+            "score": 0.1755,
+            "hit": false
+          },
+          {
+            "number": "13",
+            "score": 0.1474,
+            "hit": false
+          },
+          {
+            "number": "25",
+            "score": 0.0761,
+            "hit": true
+          },
+          {
+            "number": "85",
+            "score": 0.0736,
+            "hit": false
+          }
+        ]
+      },
+      "extreme_penalty_x0_zero_out_13": {
+        "multiplier_on_13": 0.0,
+        "score_13_after": 0.0,
+        "rank_of_13": 10,
+        "lo2": [
+          "23",
+          "96"
+        ],
+        "bt_hit": 0,
+        "st_ge1": 0,
+        "raw_hits": 0,
+        "top5": [
+          {
+            "number": "23",
+            "score": 0.1831,
+            "hit": false
+          },
+          {
+            "number": "96",
+            "score": 0.1755,
+            "hit": false
+          },
+          {
+            "number": "25",
+            "score": 0.0761,
+            "hit": true
+          },
+          {
+            "number": "85",
+            "score": 0.0736,
+            "hit": false
+          },
+          {
+            "number": "91",
+            "score": 0.0431,
+            "hit": true
+          }
+        ]
+      }
+    },
+    "max_factor_to_push_13_below_23": 0.524041,
+    "ratio_23_over_91": 4.25,
+    "ratio_23_over_38": 5.62,
+    "conclusion": "Số '13' (0,3494; 5 voter ML/dẫn xuất, 0 AI) chỉ có duy nhất 1/5 voter mang [CONV-DOWNGRADE] (smart-ml) nên PP-1 live không chạy. Kể cả bật đếm thô ×0,85, '13' chỉ giảm còn 0,2970 (vẫn #1, cặp ['13','23'] trượt 0/2). Kể cả phạt cực đoan ×0,75^3 = 0,4219 (0,1474, hạng #4) hay ×0,00 (loại hẳn '13'), cặp Top-2 vẫn là ['23','96'] và cả hai đều trượt (0/2). Hai số AI trúng là '91' (0,0431, #6) và '38' (0,0326, #8), kém '23' lần lượt 4,25× và 5,62×. Do đó sửa PP-1 riêng lẻ không thể cứu ca 2026-12-31 MN."
+  },
+  "matrix": {
+    "W_126": {
+      "PP1_V0_LIVE_MARKER_GE3_F85": {
+        "variant": "PP1_V0_LIVE_MARKER_GE3_F85",
+        "window": "W_126",
+        "mt_only": false,
+        "n_cells": 126,
+        "activations": 0,
+        "activations_by_region": {},
+        "pair_changed": 0,
+        "pair_changed_by_region": {},
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 39,
+          "v_hits": 39,
+          "n": 126,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 30,
+          "v_hits": 30,
+          "n": 56,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 66,
+          "v_hits": 66,
+          "n": 126,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 78,
+          "v_hits": 78,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=126/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V1_RAW_OE_GE3_F85": {
+        "variant": "PP1_V1_RAW_OE_GE3_F85",
+        "window": "W_126",
+        "mt_only": false,
+        "n_cells": 126,
+        "activations": 77,
+        "activations_by_region": {
+          "MB": 39,
+          "MN": 38
+        },
+        "pair_changed": 7,
+        "pair_changed_by_region": {
+          "MB": 6,
+          "MN": 1
+        },
+        "bt_changed": 1,
+        "bt": {
+          "a_hits": 39,
+          "v_hits": 38,
+          "n": 126,
+          "dBT": -1,
+          "rescued_bt": 0,
+          "lost_bt": 1,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 30,
+          "v_hits": 30,
+          "n": 56,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 66,
+          "v_hits": 65,
+          "n": 126,
+          "dST_all": -1,
+          "rescued_st_all": 1,
+          "lost_st_all": 2,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 78,
+          "v_hits": 77,
+          "dRAW": -1
+        },
+        "hon_final_a_gate": {
+          "decision": "DENY",
+          "verdict_code": "DENY_BT_REGRESSION_NO_ST_COMPENSATION",
+          "reason": "Hồi quy BT (dBT=-1, W-L=0-1); từ chối bù trừ ngầm bằng ST chính thức (dST_official=+0).",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.317311
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [
+          {
+            "date": "2026-11-30",
+            "region": "MB",
+            "bundle_id": 1350,
+            "pair_before": [
+              "93",
+              "12"
+            ],
+            "pair_after": [
+              "12",
+              "16"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "93",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V2_RAW_OE_GE4_F85": {
+        "variant": "PP1_V2_RAW_OE_GE4_F85",
+        "window": "W_126",
+        "mt_only": false,
+        "n_cells": 126,
+        "activations": 62,
+        "activations_by_region": {
+          "MB": 26,
+          "MN": 36
+        },
+        "pair_changed": 7,
+        "pair_changed_by_region": {
+          "MB": 7
+        },
+        "bt_changed": 4,
+        "bt": {
+          "a_hits": 39,
+          "v_hits": 39,
+          "n": 126,
+          "dBT": 0,
+          "rescued_bt": 1,
+          "lost_bt": 1,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 30,
+          "v_hits": 30,
+          "n": 56,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 66,
+          "v_hits": 64,
+          "n": 126,
+          "dST_all": -2,
+          "rescued_st_all": 0,
+          "lost_st_all": 2,
+          "exact_mcnemar_p": 0.5
+        },
+        "raw": {
+          "a_hits": 78,
+          "v_hits": 76,
+          "dRAW": -2
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=126/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-12-11",
+            "region": "MB",
+            "bundle_id": 1416,
+            "pair_before": [
+              "66",
+              "19"
+            ],
+            "pair_after": [
+              "19",
+              "66"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "66",
+                "count": 4,
+                "factor": 0.85
+              },
+              {
+                "number": "61",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [
+          {
+            "date": "2026-11-30",
+            "region": "MB",
+            "bundle_id": 1350,
+            "pair_before": [
+              "93",
+              "12"
+            ],
+            "pair_after": [
+              "12",
+              "16"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "93",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V3_RAW_OE_GE5_F85": {
+        "variant": "PP1_V3_RAW_OE_GE5_F85",
+        "window": "W_126",
+        "mt_only": false,
+        "n_cells": 126,
+        "activations": 33,
+        "activations_by_region": {
+          "MB": 17,
+          "MN": 16
+        },
+        "pair_changed": 3,
+        "pair_changed_by_region": {
+          "MB": 3
+        },
+        "bt_changed": 2,
+        "bt": {
+          "a_hits": 39,
+          "v_hits": 39,
+          "n": 126,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 30,
+          "v_hits": 30,
+          "n": 56,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 66,
+          "v_hits": 65,
+          "n": 126,
+          "dST_all": -1,
+          "rescued_st_all": 0,
+          "lost_st_all": 1,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 78,
+          "v_hits": 77,
+          "dRAW": -1
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=126/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V4_NO_AI_ECHO_GE3_F85": {
+        "variant": "PP1_V4_NO_AI_ECHO_GE3_F85",
+        "window": "W_126",
+        "mt_only": false,
+        "n_cells": 126,
+        "activations": 73,
+        "activations_by_region": {
+          "MB": 35,
+          "MN": 38
+        },
+        "pair_changed": 11,
+        "pair_changed_by_region": {
+          "MB": 10,
+          "MN": 1
+        },
+        "bt_changed": 4,
+        "bt": {
+          "a_hits": 39,
+          "v_hits": 40,
+          "n": 126,
+          "dBT": 1,
+          "rescued_bt": 1,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 30,
+          "v_hits": 31,
+          "n": 56,
+          "dST_off": 1,
+          "rescued_st_off": 1,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 66,
+          "v_hits": 67,
+          "n": 126,
+          "dST_all": 1,
+          "rescued_st_all": 2,
+          "lost_st_all": 1,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 78,
+          "v_hits": 79,
+          "dRAW": 1
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa đủ bằng chứng live có ý nghĩa cho BT: n=126/90, p_exact=1.000000, p_cluster=0.317311 (alpha=0.05, VIF_emp=1.0). RM-04/RM-21: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.317311
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-12-11",
+            "region": "MB",
+            "bundle_id": 1416,
+            "pair_before": [
+              "66",
+              "19"
+            ],
+            "pair_after": [
+              "61",
+              "66"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "66",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "19",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [
+          {
+            "date": "2026-12-12",
+            "region": "MB",
+            "bundle_id": 1422,
+            "pair_before": [
+              "71",
+              "73"
+            ],
+            "pair_after": [
+              "71",
+              "08"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "73",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_st_off_cases": []
+      },
+      "PP1_V5_NO_AI_ECHO_PROG_F75": {
+        "variant": "PP1_V5_NO_AI_ECHO_PROG_F75",
+        "window": "W_126",
+        "mt_only": false,
+        "n_cells": 126,
+        "activations": 73,
+        "activations_by_region": {
+          "MB": 35,
+          "MN": 38
+        },
+        "pair_changed": 29,
+        "pair_changed_by_region": {
+          "MB": 24,
+          "MN": 5
+        },
+        "bt_changed": 16,
+        "bt": {
+          "a_hits": 39,
+          "v_hits": 41,
+          "n": 126,
+          "dBT": 2,
+          "rescued_bt": 3,
+          "lost_bt": 1,
+          "exact_mcnemar_p": 0.625
+        },
+        "st_official": {
+          "a_hits": 30,
+          "v_hits": 30,
+          "n": 56,
+          "dST_off": 0,
+          "rescued_st_off": 2,
+          "lost_st_off": 2,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 66,
+          "v_hits": 66,
+          "n": 126,
+          "dST_all": 0,
+          "rescued_st_all": 4,
+          "lost_st_all": 4,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 78,
+          "v_hits": 77,
+          "dRAW": -1
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa đủ bằng chứng live có ý nghĩa cho BT: n=126/90, p_exact=0.625000, p_cluster=0.317311 (alpha=0.05, VIF_emp=1.0). RM-04/RM-21: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.317311
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-12-11",
+            "region": "MB",
+            "bundle_id": 1416,
+            "pair_before": [
+              "66",
+              "19"
+            ],
+            "pair_after": [
+              "61",
+              "19"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "66",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "19",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-12-13",
+            "region": "MB",
+            "bundle_id": 1428,
+            "pair_before": [
+              "98",
+              "32"
+            ],
+            "pair_after": [
+              "49",
+              "98"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "98",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "32",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              }
+            ]
+          },
+          {
+            "date": "2026-12-26",
+            "region": "MB",
+            "bundle_id": 1506,
+            "pair_before": [
+              "54",
+              "51"
+            ],
+            "pair_after": [
+              "51",
+              "52"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "54",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "57",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [
+          {
+            "date": "2026-12-18",
+            "region": "MB",
+            "bundle_id": 1458,
+            "pair_before": [
+              "22",
+              "47"
+            ],
+            "pair_after": [
+              "47",
+              "14"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "22",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "14",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "65",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [
+          {
+            "date": "2026-12-12",
+            "region": "MB",
+            "bundle_id": 1422,
+            "pair_before": [
+              "71",
+              "73"
+            ],
+            "pair_after": [
+              "71",
+              "08"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "73",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-12-23",
+            "region": "MB",
+            "bundle_id": 1488,
+            "pair_before": [
+              "67",
+              "56"
+            ],
+            "pair_after": [
+              "56",
+              "38"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "67",
+                "count": 6,
+                "n_ai": 0,
+                "factor": 0.316406
+              },
+              {
+                "number": "11",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          }
+        ],
+        "lost_st_off_cases": [
+          {
+            "date": "2026-12-02",
+            "region": "MB",
+            "bundle_id": 1362,
+            "pair_before": [
+              "39",
+              "74"
+            ],
+            "pair_after": [
+              "39",
+              "24"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "74",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              }
+            ]
+          },
+          {
+            "date": "2026-12-18",
+            "region": "MB",
+            "bundle_id": 1458,
+            "pair_before": [
+              "22",
+              "47"
+            ],
+            "pair_after": [
+              "47",
+              "14"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "22",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "14",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "65",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "W_302": {
+      "PP1_V0_LIVE_MARKER_GE3_F85": {
+        "variant": "PP1_V0_LIVE_MARKER_GE3_F85",
+        "window": "W_302",
+        "mt_only": false,
+        "n_cells": 302,
+        "activations": 25,
+        "activations_by_region": {
+          "MB": 14,
+          "MN": 11
+        },
+        "pair_changed": 0,
+        "pair_changed_by_region": {},
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 103,
+          "v_hits": 103,
+          "n": 302,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 35,
+          "v_hits": 35,
+          "n": 65,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 171,
+          "v_hits": 171,
+          "n": 302,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 204,
+          "v_hits": 204,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=302/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V1_RAW_OE_GE3_F85": {
+        "variant": "PP1_V1_RAW_OE_GE3_F85",
+        "window": "W_302",
+        "mt_only": false,
+        "n_cells": 302,
+        "activations": 189,
+        "activations_by_region": {
+          "MB": 101,
+          "MN": 88
+        },
+        "pair_changed": 30,
+        "pair_changed_by_region": {
+          "MB": 21,
+          "MN": 9
+        },
+        "bt_changed": 12,
+        "bt": {
+          "a_hits": 103,
+          "v_hits": 111,
+          "n": 302,
+          "dBT": 8,
+          "rescued_bt": 9,
+          "lost_bt": 1,
+          "exact_mcnemar_p": 0.021484
+        },
+        "st_official": {
+          "a_hits": 35,
+          "v_hits": 34,
+          "n": 65,
+          "dST_off": -1,
+          "rescued_st_off": 1,
+          "lost_st_off": 2,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 171,
+          "v_hits": 174,
+          "n": 302,
+          "dST_all": 3,
+          "rescued_st_all": 8,
+          "lost_st_all": 5,
+          "exact_mcnemar_p": 0.581055
+        },
+        "raw": {
+          "a_hits": 204,
+          "v_hits": 204,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "ALLOW",
+          "verdict_code": "ALLOW_SUPERIOR_CANDIDATE",
+          "reason": "Đạt toàn bộ tiêu chí đăng ký trước cho BT: dBT=+8, dST_official=-1, n=302>=90, p_exact=0.021484<0.05, p_cluster=0.011412<0.05 (VIF_emp=1.0, 0 mượn 2.92), 0 đổi SHA.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.011412
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-08-18",
+            "region": "MB",
+            "bundle_id": 728,
+            "pair_before": [
+              "91",
+              "77"
+            ],
+            "pair_after": [
+              "77",
+              "91"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "91",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "25",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-08-29",
+            "region": "MB",
+            "bundle_id": 793,
+            "pair_before": [
+              "91",
+              "64"
+            ],
+            "pair_after": [
+              "37",
+              "91"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "91",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "64",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "68",
+                "count": 5,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-08-30",
+            "region": "MB",
+            "bundle_id": 799,
+            "pair_before": [
+              "62",
+              "91"
+            ],
+            "pair_after": [
+              "34",
+              "62"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "62",
+                "count": 4,
+                "factor": 0.85
+              },
+              {
+                "number": "91",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "34",
+                "count": 5,
+                "factor": 0.85
+              },
+              {
+                "number": "81",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "66",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "95",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-08-31",
+            "region": "MB",
+            "bundle_id": 805,
+            "pair_before": [
+              "42",
+              "46"
+            ],
+            "pair_after": [
+              "46",
+              "42"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "42",
+                "count": 5,
+                "factor": 0.85
+              },
+              {
+                "number": "46",
+                "count": 5,
+                "factor": 0.85
+              },
+              {
+                "number": "71",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "14",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "15",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-09-11",
+            "region": "MB",
+            "bundle_id": 870,
+            "pair_before": [
+              "95",
+              "53"
+            ],
+            "pair_after": [
+              "53",
+              "20"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "95",
+                "count": 4,
+                "factor": 0.85
+              },
+              {
+                "number": "23",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-09-25",
+            "region": "MB",
+            "bundle_id": 954,
+            "pair_before": [
+              "23",
+              "50"
+            ],
+            "pair_after": [
+              "50",
+              "23"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "23",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "73",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-01",
+            "region": "MB",
+            "bundle_id": 990,
+            "pair_before": [
+              "23",
+              "90"
+            ],
+            "pair_after": [
+              "90",
+              "16"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "23",
+                "count": 4,
+                "factor": 0.85
+              },
+              {
+                "number": "81",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-15",
+            "region": "MB",
+            "bundle_id": 1074,
+            "pair_before": [
+              "26",
+              "95"
+            ],
+            "pair_after": [
+              "62",
+              "26"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "26",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "95",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "04",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-16",
+            "region": "MB",
+            "bundle_id": 1080,
+            "pair_before": [
+              "20",
+              "96"
+            ],
+            "pair_after": [
+              "96",
+              "20"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "20",
+                "count": 4,
+                "factor": 0.85
+              },
+              {
+                "number": "30",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [
+          {
+            "date": "2026-10-28",
+            "region": "MB",
+            "bundle_id": 1152,
+            "pair_before": [
+              "31",
+              "57"
+            ],
+            "pair_after": [
+              "57",
+              "11"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "31",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "25",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [
+          {
+            "date": "2026-09-17",
+            "region": "MB",
+            "bundle_id": 906,
+            "pair_before": [
+              "65",
+              "78"
+            ],
+            "pair_after": [
+              "65",
+              "60"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "65",
+                "count": 4,
+                "factor": 0.85
+              },
+              {
+                "number": "78",
+                "count": 5,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_st_off_cases": [
+          {
+            "date": "2026-10-03",
+            "region": "MB",
+            "bundle_id": 1002,
+            "pair_before": [
+              "64",
+              "73"
+            ],
+            "pair_after": [
+              "64",
+              "91"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "73",
+                "count": 4,
+                "factor": 0.85
+              },
+              {
+                "number": "17",
+                "count": 5,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-28",
+            "region": "MB",
+            "bundle_id": 1152,
+            "pair_before": [
+              "31",
+              "57"
+            ],
+            "pair_after": [
+              "57",
+              "11"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "31",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "25",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          }
+        ]
+      },
+      "PP1_V2_RAW_OE_GE4_F85": {
+        "variant": "PP1_V2_RAW_OE_GE4_F85",
+        "window": "W_302",
+        "mt_only": false,
+        "n_cells": 302,
+        "activations": 151,
+        "activations_by_region": {
+          "MB": 79,
+          "MN": 72
+        },
+        "pair_changed": 26,
+        "pair_changed_by_region": {
+          "MB": 21,
+          "MN": 5
+        },
+        "bt_changed": 16,
+        "bt": {
+          "a_hits": 103,
+          "v_hits": 106,
+          "n": 302,
+          "dBT": 3,
+          "rescued_bt": 6,
+          "lost_bt": 3,
+          "exact_mcnemar_p": 0.507812
+        },
+        "st_official": {
+          "a_hits": 35,
+          "v_hits": 35,
+          "n": 65,
+          "dST_off": 0,
+          "rescued_st_off": 1,
+          "lost_st_off": 1,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 171,
+          "v_hits": 169,
+          "n": 302,
+          "dST_all": -2,
+          "rescued_st_all": 3,
+          "lost_st_all": 5,
+          "exact_mcnemar_p": 0.726562
+        },
+        "raw": {
+          "a_hits": 204,
+          "v_hits": 203,
+          "dRAW": -1
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa đủ bằng chứng live có ý nghĩa cho BT: n=302/90, p_exact=0.507812, p_cluster=0.317311 (alpha=0.05, VIF_emp=1.0). RM-04/RM-21: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.317311
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-08-31",
+            "region": "MB",
+            "bundle_id": 805,
+            "pair_before": [
+              "42",
+              "46"
+            ],
+            "pair_after": [
+              "46",
+              "42"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "42",
+                "count": 5,
+                "factor": 0.85
+              },
+              {
+                "number": "46",
+                "count": 5,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-09-11",
+            "region": "MB",
+            "bundle_id": 870,
+            "pair_before": [
+              "95",
+              "53"
+            ],
+            "pair_after": [
+              "53",
+              "20"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "95",
+                "count": 4,
+                "factor": 0.85
+              },
+              {
+                "number": "23",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-09-26",
+            "region": "MB",
+            "bundle_id": 960,
+            "pair_before": [
+              "78",
+              "68"
+            ],
+            "pair_after": [
+              "68",
+              "64"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "78",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-01",
+            "region": "MB",
+            "bundle_id": 990,
+            "pair_before": [
+              "23",
+              "90"
+            ],
+            "pair_after": [
+              "90",
+              "16"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "23",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-16",
+            "region": "MB",
+            "bundle_id": 1080,
+            "pair_before": [
+              "20",
+              "96"
+            ],
+            "pair_after": [
+              "96",
+              "20"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "20",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "region": "MB",
+            "bundle_id": 1200,
+            "pair_before": [
+              "29",
+              "00"
+            ],
+            "pair_after": [
+              "00",
+              "29"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "29",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [
+          {
+            "date": "2026-10-11",
+            "region": "MB",
+            "bundle_id": 1050,
+            "pair_before": [
+              "81",
+              "58"
+            ],
+            "pair_after": [
+              "58",
+              "81"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "81",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-22",
+            "region": "MB",
+            "bundle_id": 1116,
+            "pair_before": [
+              "74",
+              "63"
+            ],
+            "pair_after": [
+              "63",
+              "74"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "74",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-27",
+            "region": "MB",
+            "bundle_id": 1146,
+            "pair_before": [
+              "73",
+              "15"
+            ],
+            "pair_after": [
+              "15",
+              "73"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "73",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [
+          {
+            "date": "2026-09-17",
+            "region": "MB",
+            "bundle_id": 906,
+            "pair_before": [
+              "65",
+              "78"
+            ],
+            "pair_after": [
+              "65",
+              "60"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "65",
+                "count": 4,
+                "factor": 0.85
+              },
+              {
+                "number": "78",
+                "count": 5,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_st_off_cases": [
+          {
+            "date": "2026-10-03",
+            "region": "MB",
+            "bundle_id": 1002,
+            "pair_before": [
+              "64",
+              "73"
+            ],
+            "pair_after": [
+              "64",
+              "91"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "73",
+                "count": 4,
+                "factor": 0.85
+              },
+              {
+                "number": "17",
+                "count": 5,
+                "factor": 0.85
+              }
+            ]
+          }
+        ]
+      },
+      "PP1_V3_RAW_OE_GE5_F85": {
+        "variant": "PP1_V3_RAW_OE_GE5_F85",
+        "window": "W_302",
+        "mt_only": false,
+        "n_cells": 302,
+        "activations": 85,
+        "activations_by_region": {
+          "MB": 38,
+          "MN": 47
+        },
+        "pair_changed": 9,
+        "pair_changed_by_region": {
+          "MB": 7,
+          "MN": 2
+        },
+        "bt_changed": 4,
+        "bt": {
+          "a_hits": 103,
+          "v_hits": 103,
+          "n": 302,
+          "dBT": 0,
+          "rescued_bt": 1,
+          "lost_bt": 1,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 35,
+          "v_hits": 36,
+          "n": 65,
+          "dST_off": 1,
+          "rescued_st_off": 1,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 171,
+          "v_hits": 172,
+          "n": 302,
+          "dST_all": 1,
+          "rescued_st_all": 1,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 204,
+          "v_hits": 205,
+          "dRAW": 1
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+1, allow_st_when_bt0=False, n=302/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-08-31",
+            "region": "MB",
+            "bundle_id": 805,
+            "pair_before": [
+              "42",
+              "46"
+            ],
+            "pair_after": [
+              "46",
+              "42"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "42",
+                "count": 5,
+                "factor": 0.85
+              },
+              {
+                "number": "46",
+                "count": 5,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [
+          {
+            "date": "2026-08-14",
+            "region": "MB",
+            "bundle_id": 704,
+            "pair_before": [
+              "36",
+              "73"
+            ],
+            "pair_after": [
+              "73",
+              "36"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "36",
+                "count": 5,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [
+          {
+            "date": "2026-09-17",
+            "region": "MB",
+            "bundle_id": 906,
+            "pair_before": [
+              "65",
+              "78"
+            ],
+            "pair_after": [
+              "65",
+              "60"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "78",
+                "count": 5,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_st_off_cases": []
+      },
+      "PP1_V4_NO_AI_ECHO_GE3_F85": {
+        "variant": "PP1_V4_NO_AI_ECHO_GE3_F85",
+        "window": "W_302",
+        "mt_only": false,
+        "n_cells": 302,
+        "activations": 166,
+        "activations_by_region": {
+          "MB": 90,
+          "MN": 76
+        },
+        "pair_changed": 35,
+        "pair_changed_by_region": {
+          "MB": 26,
+          "MN": 9
+        },
+        "bt_changed": 18,
+        "bt": {
+          "a_hits": 103,
+          "v_hits": 108,
+          "n": 302,
+          "dBT": 5,
+          "rescued_bt": 7,
+          "lost_bt": 2,
+          "exact_mcnemar_p": 0.179688
+        },
+        "st_official": {
+          "a_hits": 35,
+          "v_hits": 34,
+          "n": 65,
+          "dST_off": -1,
+          "rescued_st_off": 1,
+          "lost_st_off": 2,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 171,
+          "v_hits": 172,
+          "n": 302,
+          "dST_all": 1,
+          "rescued_st_all": 5,
+          "lost_st_all": 4,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 204,
+          "v_hits": 204,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa đủ bằng chứng live có ý nghĩa cho BT: n=302/90, p_exact=0.179688, p_cluster=0.095581 (alpha=0.05, VIF_emp=1.0). RM-04/RM-21: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.095581
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-08-18",
+            "region": "MB",
+            "bundle_id": 728,
+            "pair_before": [
+              "91",
+              "77"
+            ],
+            "pair_after": [
+              "77",
+              "91"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "91",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-08-27",
+            "region": "MN",
+            "bundle_id": 778,
+            "pair_before": [
+              "61",
+              "02"
+            ],
+            "pair_after": [
+              "02",
+              "61"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "61",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "94",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "20",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-08-30",
+            "region": "MB",
+            "bundle_id": 799,
+            "pair_before": [
+              "62",
+              "91"
+            ],
+            "pair_after": [
+              "34",
+              "62"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "91",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "66",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "95",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-08-31",
+            "region": "MB",
+            "bundle_id": 805,
+            "pair_before": [
+              "42",
+              "46"
+            ],
+            "pair_after": [
+              "46",
+              "42"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "42",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "71",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "15",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-09-25",
+            "region": "MB",
+            "bundle_id": 954,
+            "pair_before": [
+              "23",
+              "50"
+            ],
+            "pair_after": [
+              "50",
+              "23"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "23",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "73",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-01",
+            "region": "MB",
+            "bundle_id": 990,
+            "pair_before": [
+              "23",
+              "90"
+            ],
+            "pair_after": [
+              "90",
+              "16"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "23",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "81",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-16",
+            "region": "MB",
+            "bundle_id": 1080,
+            "pair_before": [
+              "20",
+              "96"
+            ],
+            "pair_after": [
+              "96",
+              "20"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "20",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "30",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [
+          {
+            "date": "2026-10-22",
+            "region": "MB",
+            "bundle_id": 1116,
+            "pair_before": [
+              "74",
+              "63"
+            ],
+            "pair_after": [
+              "63",
+              "74"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "74",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "60",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-28",
+            "region": "MB",
+            "bundle_id": 1152,
+            "pair_before": [
+              "31",
+              "57"
+            ],
+            "pair_after": [
+              "57",
+              "11"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "31",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "25",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [
+          {
+            "date": "2026-09-17",
+            "region": "MB",
+            "bundle_id": 906,
+            "pair_before": [
+              "65",
+              "78"
+            ],
+            "pair_after": [
+              "65",
+              "60"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "78",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_st_off_cases": [
+          {
+            "date": "2026-10-03",
+            "region": "MB",
+            "bundle_id": 1002,
+            "pair_before": [
+              "64",
+              "73"
+            ],
+            "pair_after": [
+              "64",
+              "91"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "73",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "17",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-28",
+            "region": "MB",
+            "bundle_id": 1152,
+            "pair_before": [
+              "31",
+              "57"
+            ],
+            "pair_after": [
+              "57",
+              "11"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "31",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "25",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          }
+        ]
+      },
+      "PP1_V5_NO_AI_ECHO_PROG_F75": {
+        "variant": "PP1_V5_NO_AI_ECHO_PROG_F75",
+        "window": "W_302",
+        "mt_only": false,
+        "n_cells": 302,
+        "activations": 166,
+        "activations_by_region": {
+          "MB": 90,
+          "MN": 76
+        },
+        "pair_changed": 91,
+        "pair_changed_by_region": {
+          "MB": 64,
+          "MN": 27
+        },
+        "bt_changed": 54,
+        "bt": {
+          "a_hits": 103,
+          "v_hits": 105,
+          "n": 302,
+          "dBT": 2,
+          "rescued_bt": 11,
+          "lost_bt": 9,
+          "exact_mcnemar_p": 0.823803
+        },
+        "st_official": {
+          "a_hits": 35,
+          "v_hits": 32,
+          "n": 65,
+          "dST_off": -3,
+          "rescued_st_off": 3,
+          "lost_st_off": 6,
+          "exact_mcnemar_p": 0.507812
+        },
+        "st_all": {
+          "a_hits": 171,
+          "v_hits": 173,
+          "n": 302,
+          "dST_all": 2,
+          "rescued_st_all": 14,
+          "lost_st_all": 12,
+          "exact_mcnemar_p": 0.845019
+        },
+        "raw": {
+          "a_hits": 204,
+          "v_hits": 207,
+          "dRAW": 3
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa đủ bằng chứng live có ý nghĩa cho BT: n=302/90, p_exact=0.823803, p_cluster=0.654721 (alpha=0.05, VIF_emp=1.0). RM-04/RM-21: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.654721
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-08-18",
+            "region": "MB",
+            "bundle_id": 728,
+            "pair_before": [
+              "91",
+              "77"
+            ],
+            "pair_after": [
+              "77",
+              "25"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "91",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-08-20",
+            "region": "MN",
+            "bundle_id": 736,
+            "pair_before": [
+              "72",
+              "27"
+            ],
+            "pair_after": [
+              "27",
+              "59"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "72",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              }
+            ]
+          },
+          {
+            "date": "2026-08-21",
+            "region": "MB",
+            "bundle_id": 746,
+            "pair_before": [
+              "22",
+              "01"
+            ],
+            "pair_after": [
+              "34",
+              "22"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "22",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "01",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-08-24",
+            "region": "MB",
+            "bundle_id": 764,
+            "pair_before": [
+              "59",
+              "19"
+            ],
+            "pair_after": [
+              "19",
+              "59"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "59",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              }
+            ]
+          },
+          {
+            "date": "2026-08-27",
+            "region": "MN",
+            "bundle_id": 778,
+            "pair_before": [
+              "61",
+              "02"
+            ],
+            "pair_after": [
+              "02",
+              "11"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "61",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "94",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "20",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-08-30",
+            "region": "MB",
+            "bundle_id": 799,
+            "pair_before": [
+              "62",
+              "91"
+            ],
+            "pair_after": [
+              "34",
+              "62"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "91",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "66",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "95",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-08-31",
+            "region": "MB",
+            "bundle_id": 805,
+            "pair_before": [
+              "42",
+              "46"
+            ],
+            "pair_after": [
+              "46",
+              "14"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "42",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "71",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "15",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-09-14",
+            "region": "MN",
+            "bundle_id": 884,
+            "pair_before": [
+              "24",
+              "14"
+            ],
+            "pair_after": [
+              "14",
+              "24"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "24",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "86",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-09-25",
+            "region": "MB",
+            "bundle_id": 954,
+            "pair_before": [
+              "23",
+              "50"
+            ],
+            "pair_after": [
+              "50",
+              "40"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "23",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "73",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-10-01",
+            "region": "MB",
+            "bundle_id": 990,
+            "pair_before": [
+              "23",
+              "90"
+            ],
+            "pair_after": [
+              "90",
+              "16"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "23",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "81",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-10-16",
+            "region": "MB",
+            "bundle_id": 1080,
+            "pair_before": [
+              "20",
+              "96"
+            ],
+            "pair_after": [
+              "96",
+              "20"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "20",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "30",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [
+          {
+            "date": "2026-09-05",
+            "region": "MB",
+            "bundle_id": 835,
+            "pair_before": [
+              "37",
+              "64"
+            ],
+            "pair_after": [
+              "64",
+              "06"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "37",
+                "count": 6,
+                "n_ai": 0,
+                "factor": 0.316406
+              }
+            ]
+          },
+          {
+            "date": "2026-09-13",
+            "region": "MN",
+            "bundle_id": 878,
+            "pair_before": [
+              "89",
+              "59"
+            ],
+            "pair_after": [
+              "93",
+              "59"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "89",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              }
+            ]
+          },
+          {
+            "date": "2026-10-05",
+            "region": "MB",
+            "bundle_id": 1014,
+            "pair_before": [
+              "15",
+              "69"
+            ],
+            "pair_after": [
+              "69",
+              "97"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "15",
+                "count": 6,
+                "n_ai": 0,
+                "factor": 0.316406
+              }
+            ]
+          },
+          {
+            "date": "2026-10-11",
+            "region": "MB",
+            "bundle_id": 1050,
+            "pair_before": [
+              "81",
+              "58"
+            ],
+            "pair_after": [
+              "58",
+              "81"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "81",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "58",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "26",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-10-17",
+            "region": "MB",
+            "bundle_id": 1086,
+            "pair_before": [
+              "50",
+              "05"
+            ],
+            "pair_after": [
+              "05",
+              "51"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "50",
+                "count": 6,
+                "n_ai": 0,
+                "factor": 0.316406
+              }
+            ]
+          },
+          {
+            "date": "2026-10-21",
+            "region": "MB",
+            "bundle_id": 1110,
+            "pair_before": [
+              "96",
+              "03"
+            ],
+            "pair_after": [
+              "03",
+              "52"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "96",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              }
+            ]
+          },
+          {
+            "date": "2026-10-22",
+            "region": "MB",
+            "bundle_id": 1116,
+            "pair_before": [
+              "74",
+              "63"
+            ],
+            "pair_after": [
+              "63",
+              "60"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "74",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "60",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-10-27",
+            "region": "MB",
+            "bundle_id": 1146,
+            "pair_before": [
+              "73",
+              "15"
+            ],
+            "pair_after": [
+              "22",
+              "15"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "73",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "15",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-10-28",
+            "region": "MB",
+            "bundle_id": 1152,
+            "pair_before": [
+              "31",
+              "57"
+            ],
+            "pair_after": [
+              "57",
+              "11"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "31",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "25",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [
+          {
+            "date": "2026-09-01",
+            "region": "MB",
+            "bundle_id": 811,
+            "pair_before": [
+              "34",
+              "72"
+            ],
+            "pair_after": [
+              "34",
+              "63"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "72",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "09",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "15",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-09-17",
+            "region": "MB",
+            "bundle_id": 906,
+            "pair_before": [
+              "65",
+              "78"
+            ],
+            "pair_after": [
+              "65",
+              "60"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "78",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              }
+            ]
+          },
+          {
+            "date": "2026-10-29",
+            "region": "MB",
+            "bundle_id": 1158,
+            "pair_before": [
+              "79",
+              "02"
+            ],
+            "pair_after": [
+              "79",
+              "00"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "02",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          }
+        ],
+        "lost_st_off_cases": [
+          {
+            "date": "2026-10-03",
+            "region": "MB",
+            "bundle_id": 1002,
+            "pair_before": [
+              "64",
+              "73"
+            ],
+            "pair_after": [
+              "64",
+              "91"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "73",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "17",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              }
+            ]
+          },
+          {
+            "date": "2026-10-05",
+            "region": "MB",
+            "bundle_id": 1014,
+            "pair_before": [
+              "15",
+              "69"
+            ],
+            "pair_after": [
+              "69",
+              "97"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "15",
+                "count": 6,
+                "n_ai": 0,
+                "factor": 0.316406
+              }
+            ]
+          },
+          {
+            "date": "2026-10-17",
+            "region": "MB",
+            "bundle_id": 1086,
+            "pair_before": [
+              "50",
+              "05"
+            ],
+            "pair_after": [
+              "05",
+              "51"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "50",
+                "count": 6,
+                "n_ai": 0,
+                "factor": 0.316406
+              }
+            ]
+          },
+          {
+            "date": "2026-10-21",
+            "region": "MB",
+            "bundle_id": 1110,
+            "pair_before": [
+              "96",
+              "03"
+            ],
+            "pair_after": [
+              "03",
+              "52"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "96",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              }
+            ]
+          },
+          {
+            "date": "2026-10-27",
+            "region": "MB",
+            "bundle_id": 1146,
+            "pair_before": [
+              "73",
+              "15"
+            ],
+            "pair_after": [
+              "22",
+              "15"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "73",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "15",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-10-28",
+            "region": "MB",
+            "bundle_id": 1152,
+            "pair_before": [
+              "31",
+              "57"
+            ],
+            "pair_after": [
+              "57",
+              "11"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "31",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "25",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "W_9": {
+      "PP1_V0_LIVE_MARKER_GE3_F85": {
+        "variant": "PP1_V0_LIVE_MARKER_GE3_F85",
+        "window": "W_9",
+        "mt_only": false,
+        "n_cells": 9,
+        "activations": 0,
+        "activations_by_region": {},
+        "pair_changed": 0,
+        "pair_changed_by_region": {},
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 5,
+          "v_hits": 5,
+          "n": 9,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 5,
+          "v_hits": 5,
+          "n": 6,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 6,
+          "v_hits": 6,
+          "n": 9,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 7,
+          "v_hits": 7,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=9/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V1_RAW_OE_GE3_F85": {
+        "variant": "PP1_V1_RAW_OE_GE3_F85",
+        "window": "W_9",
+        "mt_only": false,
+        "n_cells": 9,
+        "activations": 6,
+        "activations_by_region": {
+          "MB": 3,
+          "MN": 3
+        },
+        "pair_changed": 1,
+        "pair_changed_by_region": {
+          "MN": 1
+        },
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 5,
+          "v_hits": 5,
+          "n": 9,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 5,
+          "v_hits": 5,
+          "n": 6,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 6,
+          "v_hits": 6,
+          "n": 9,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 7,
+          "v_hits": 7,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=9/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V2_RAW_OE_GE4_F85": {
+        "variant": "PP1_V2_RAW_OE_GE4_F85",
+        "window": "W_9",
+        "mt_only": false,
+        "n_cells": 9,
+        "activations": 6,
+        "activations_by_region": {
+          "MB": 3,
+          "MN": 3
+        },
+        "pair_changed": 1,
+        "pair_changed_by_region": {
+          "MB": 1
+        },
+        "bt_changed": 1,
+        "bt": {
+          "a_hits": 5,
+          "v_hits": 5,
+          "n": 9,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 5,
+          "v_hits": 5,
+          "n": 6,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 6,
+          "v_hits": 6,
+          "n": 9,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 7,
+          "v_hits": 7,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=9/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V3_RAW_OE_GE5_F85": {
+        "variant": "PP1_V3_RAW_OE_GE5_F85",
+        "window": "W_9",
+        "mt_only": false,
+        "n_cells": 9,
+        "activations": 3,
+        "activations_by_region": {
+          "MB": 2,
+          "MN": 1
+        },
+        "pair_changed": 0,
+        "pair_changed_by_region": {},
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 5,
+          "v_hits": 5,
+          "n": 9,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 5,
+          "v_hits": 5,
+          "n": 6,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 6,
+          "v_hits": 6,
+          "n": 9,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 7,
+          "v_hits": 7,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=9/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V4_NO_AI_ECHO_GE3_F85": {
+        "variant": "PP1_V4_NO_AI_ECHO_GE3_F85",
+        "window": "W_9",
+        "mt_only": false,
+        "n_cells": 9,
+        "activations": 6,
+        "activations_by_region": {
+          "MB": 3,
+          "MN": 3
+        },
+        "pair_changed": 1,
+        "pair_changed_by_region": {
+          "MN": 1
+        },
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 5,
+          "v_hits": 5,
+          "n": 9,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 5,
+          "v_hits": 5,
+          "n": 6,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 6,
+          "v_hits": 6,
+          "n": 9,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 7,
+          "v_hits": 7,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=9/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V5_NO_AI_ECHO_PROG_F75": {
+        "variant": "PP1_V5_NO_AI_ECHO_PROG_F75",
+        "window": "W_9",
+        "mt_only": false,
+        "n_cells": 9,
+        "activations": 6,
+        "activations_by_region": {
+          "MB": 3,
+          "MN": 3
+        },
+        "pair_changed": 4,
+        "pair_changed_by_region": {
+          "MB": 2,
+          "MN": 2
+        },
+        "bt_changed": 3,
+        "bt": {
+          "a_hits": 5,
+          "v_hits": 4,
+          "n": 9,
+          "dBT": -1,
+          "rescued_bt": 0,
+          "lost_bt": 1,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 5,
+          "v_hits": 5,
+          "n": 6,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 6,
+          "v_hits": 6,
+          "n": 9,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 7,
+          "v_hits": 7,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "DENY",
+          "verdict_code": "DENY_BT_REGRESSION_NO_ST_COMPENSATION",
+          "reason": "Hồi quy BT (dBT=-1, W-L=0-1); từ chối bù trừ ngầm bằng ST chính thức (dST_official=+0).",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.317311
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [
+          {
+            "date": "2026-12-30",
+            "region": "MB",
+            "bundle_id": 1530,
+            "pair_before": [
+              "44",
+              "91"
+            ],
+            "pair_after": [
+              "91",
+              "10"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "44",
+                "count": 6,
+                "n_ai": 0,
+                "factor": 0.316406
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      }
+    }
+  },
+  "mt_auxiliary_check": {
+    "W_302": {
+      "PP1_V0_LIVE_MARKER_GE3_F85_MT_ON": {
+        "variant": "PP1_V0_LIVE_MARKER_GE3_F85_MT_ON",
+        "window": "W_302_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 106,
+        "activations": 12,
+        "activations_by_region": {
+          "MT": 12
+        },
+        "pair_changed": 4,
+        "pair_changed_by_region": {
+          "MT": 4
+        },
+        "bt_changed": 2,
+        "bt": {
+          "a_hits": 34,
+          "v_hits": 35,
+          "n": 106,
+          "dBT": 1,
+          "rescued_bt": 1,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 10,
+          "v_hits": 10,
+          "n": 12,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 63,
+          "v_hits": 63,
+          "n": 106,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 76,
+          "v_hits": 76,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa đủ bằng chứng live có ý nghĩa cho BT: n=106/90, p_exact=1.000000, p_cluster=0.317311 (alpha=0.05, VIF_emp=1.0). RM-04/RM-21: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.317311
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-08-26",
+            "region": "MT",
+            "bundle_id": 774,
+            "pair_before": [
+              "62",
+              "48"
+            ],
+            "pair_after": [
+              "48",
+              "32"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "62",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V1_RAW_OE_GE3_F85_MT_ON": {
+        "variant": "PP1_V1_RAW_OE_GE3_F85_MT_ON",
+        "window": "W_302_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 106,
+        "activations": 102,
+        "activations_by_region": {
+          "MT": 102
+        },
+        "pair_changed": 29,
+        "pair_changed_by_region": {
+          "MT": 29
+        },
+        "bt_changed": 8,
+        "bt": {
+          "a_hits": 34,
+          "v_hits": 32,
+          "n": 106,
+          "dBT": -2,
+          "rescued_bt": 1,
+          "lost_bt": 3,
+          "exact_mcnemar_p": 0.625
+        },
+        "st_official": {
+          "a_hits": 10,
+          "v_hits": 9,
+          "n": 12,
+          "dST_off": -1,
+          "rescued_st_off": 0,
+          "lost_st_off": 1,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 63,
+          "v_hits": 62,
+          "n": 106,
+          "dST_all": -1,
+          "rescued_st_all": 4,
+          "lost_st_all": 5,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 76,
+          "v_hits": 75,
+          "dRAW": -1
+        },
+        "hon_final_a_gate": {
+          "decision": "DENY",
+          "verdict_code": "DENY_BT_REGRESSION_NO_ST_COMPENSATION",
+          "reason": "Hồi quy BT (dBT=-2, W-L=1-3); từ chối bù trừ ngầm bằng ST chính thức (dST_official=-1).",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.317311
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-10-27",
+            "region": "MT",
+            "bundle_id": 1144,
+            "pair_before": [
+              "94",
+              "00"
+            ],
+            "pair_after": [
+              "00",
+              "94"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "94",
+                "count": 4,
+                "factor": 0.85
+              },
+              {
+                "number": "52",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "34",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [
+          {
+            "date": "2026-10-08",
+            "region": "MT",
+            "bundle_id": 1030,
+            "pair_before": [
+              "58",
+              "05"
+            ],
+            "pair_after": [
+              "05",
+              "58"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "58",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "96",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-11-01",
+            "region": "MT",
+            "bundle_id": 1174,
+            "pair_before": [
+              "46",
+              "56"
+            ],
+            "pair_after": [
+              "56",
+              "46"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "46",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-11-08",
+            "region": "MT",
+            "bundle_id": 1216,
+            "pair_before": [
+              "12",
+              "91"
+            ],
+            "pair_after": [
+              "91",
+              "96"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "12",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "64",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": [
+          {
+            "date": "2026-08-26",
+            "region": "MT",
+            "bundle_id": 774,
+            "pair_before": [
+              "62",
+              "48"
+            ],
+            "pair_after": [
+              "32",
+              "62"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "62",
+                "count": 6,
+                "factor": 0.85
+              },
+              {
+                "number": "48",
+                "count": 3,
+                "factor": 0.85
+              },
+              {
+                "number": "20",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          }
+        ]
+      },
+      "PP1_V2_RAW_OE_GE4_F85_MT_ON": {
+        "variant": "PP1_V2_RAW_OE_GE4_F85_MT_ON",
+        "window": "W_302_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 106,
+        "activations": 84,
+        "activations_by_region": {
+          "MT": 84
+        },
+        "pair_changed": 11,
+        "pair_changed_by_region": {
+          "MT": 11
+        },
+        "bt_changed": 6,
+        "bt": {
+          "a_hits": 34,
+          "v_hits": 34,
+          "n": 106,
+          "dBT": 0,
+          "rescued_bt": 3,
+          "lost_bt": 3,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 10,
+          "v_hits": 10,
+          "n": 12,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 63,
+          "v_hits": 63,
+          "n": 106,
+          "dST_all": 0,
+          "rescued_st_all": 1,
+          "lost_st_all": 1,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 76,
+          "v_hits": 76,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=106/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-08-16",
+            "region": "MT",
+            "bundle_id": 714,
+            "pair_before": [
+              "53",
+              "01"
+            ],
+            "pair_after": [
+              "01",
+              "53"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "53",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-08-26",
+            "region": "MT",
+            "bundle_id": 774,
+            "pair_before": [
+              "62",
+              "48"
+            ],
+            "pair_after": [
+              "48",
+              "32"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "62",
+                "count": 6,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-27",
+            "region": "MT",
+            "bundle_id": 1144,
+            "pair_before": [
+              "94",
+              "00"
+            ],
+            "pair_after": [
+              "00",
+              "94"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "94",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [
+          {
+            "date": "2026-08-19",
+            "region": "MT",
+            "bundle_id": 732,
+            "pair_before": [
+              "12",
+              "73"
+            ],
+            "pair_after": [
+              "73",
+              "12"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "12",
+                "count": 4,
+                "factor": 0.85
+              },
+              {
+                "number": "32",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-09-13",
+            "region": "MT",
+            "bundle_id": 880,
+            "pair_before": [
+              "54",
+              "98"
+            ],
+            "pair_after": [
+              "98",
+              "54"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "54",
+                "count": 5,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-19",
+            "region": "MT",
+            "bundle_id": 1096,
+            "pair_before": [
+              "15",
+              "65"
+            ],
+            "pair_after": [
+              "65",
+              "15"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "15",
+                "count": 5,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V3_RAW_OE_GE5_F85_MT_ON": {
+        "variant": "PP1_V3_RAW_OE_GE5_F85_MT_ON",
+        "window": "W_302_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 106,
+        "activations": 45,
+        "activations_by_region": {
+          "MT": 45
+        },
+        "pair_changed": 7,
+        "pair_changed_by_region": {
+          "MT": 7
+        },
+        "bt_changed": 5,
+        "bt": {
+          "a_hits": 34,
+          "v_hits": 33,
+          "n": 106,
+          "dBT": -1,
+          "rescued_bt": 1,
+          "lost_bt": 2,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 10,
+          "v_hits": 10,
+          "n": 12,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 63,
+          "v_hits": 64,
+          "n": 106,
+          "dST_all": 1,
+          "rescued_st_all": 1,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 76,
+          "v_hits": 77,
+          "dRAW": 1
+        },
+        "hon_final_a_gate": {
+          "decision": "DENY",
+          "verdict_code": "DENY_BT_REGRESSION_NO_ST_COMPENSATION",
+          "reason": "Hồi quy BT (dBT=-1, W-L=1-2); từ chối bù trừ ngầm bằng ST chính thức (dST_official=+0).",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.563703
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-08-26",
+            "region": "MT",
+            "bundle_id": 774,
+            "pair_before": [
+              "62",
+              "48"
+            ],
+            "pair_after": [
+              "48",
+              "32"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "62",
+                "count": 6,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [
+          {
+            "date": "2026-09-13",
+            "region": "MT",
+            "bundle_id": 880,
+            "pair_before": [
+              "54",
+              "98"
+            ],
+            "pair_after": [
+              "98",
+              "54"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "54",
+                "count": 5,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-19",
+            "region": "MT",
+            "bundle_id": 1096,
+            "pair_before": [
+              "15",
+              "65"
+            ],
+            "pair_after": [
+              "65",
+              "15"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "15",
+                "count": 5,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V4_NO_AI_ECHO_GE3_F85_MT_ON": {
+        "variant": "PP1_V4_NO_AI_ECHO_GE3_F85_MT_ON",
+        "window": "W_302_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 106,
+        "activations": 94,
+        "activations_by_region": {
+          "MT": 94
+        },
+        "pair_changed": 26,
+        "pair_changed_by_region": {
+          "MT": 26
+        },
+        "bt_changed": 8,
+        "bt": {
+          "a_hits": 34,
+          "v_hits": 33,
+          "n": 106,
+          "dBT": -1,
+          "rescued_bt": 2,
+          "lost_bt": 3,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 10,
+          "v_hits": 9,
+          "n": 12,
+          "dST_off": -1,
+          "rescued_st_off": 0,
+          "lost_st_off": 1,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 63,
+          "v_hits": 65,
+          "n": 106,
+          "dST_all": 2,
+          "rescued_st_all": 6,
+          "lost_st_all": 4,
+          "exact_mcnemar_p": 0.753906
+        },
+        "raw": {
+          "a_hits": 76,
+          "v_hits": 79,
+          "dRAW": 3
+        },
+        "hon_final_a_gate": {
+          "decision": "DENY",
+          "verdict_code": "DENY_BT_REGRESSION_NO_ST_COMPENSATION",
+          "reason": "Hồi quy BT (dBT=-1, W-L=2-3); từ chối bù trừ ngầm bằng ST chính thức (dST_official=-1).",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.654721
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-08-31",
+            "region": "MT",
+            "bundle_id": 803,
+            "pair_before": [
+              "52",
+              "05"
+            ],
+            "pair_after": [
+              "39",
+              "52"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "52",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "05",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "97",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-10-27",
+            "region": "MT",
+            "bundle_id": 1144,
+            "pair_before": [
+              "94",
+              "00"
+            ],
+            "pair_after": [
+              "00",
+              "94"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "94",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "34",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [
+          {
+            "date": "2026-10-19",
+            "region": "MT",
+            "bundle_id": 1096,
+            "pair_before": [
+              "15",
+              "65"
+            ],
+            "pair_after": [
+              "65",
+              "15"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "15",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-11-01",
+            "region": "MT",
+            "bundle_id": 1174,
+            "pair_before": [
+              "46",
+              "56"
+            ],
+            "pair_after": [
+              "56",
+              "46"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "46",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          },
+          {
+            "date": "2026-11-08",
+            "region": "MT",
+            "bundle_id": 1216,
+            "pair_before": [
+              "12",
+              "91"
+            ],
+            "pair_after": [
+              "91",
+              "96"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "12",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "64",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": [
+          {
+            "date": "2026-08-26",
+            "region": "MT",
+            "bundle_id": 774,
+            "pair_before": [
+              "62",
+              "48"
+            ],
+            "pair_after": [
+              "62",
+              "32"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "48",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              },
+              {
+                "number": "20",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.85
+              }
+            ]
+          }
+        ]
+      },
+      "PP1_V5_NO_AI_ECHO_PROG_F75_MT_ON": {
+        "variant": "PP1_V5_NO_AI_ECHO_PROG_F75_MT_ON",
+        "window": "W_302_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 106,
+        "activations": 94,
+        "activations_by_region": {
+          "MT": 94
+        },
+        "pair_changed": 66,
+        "pair_changed_by_region": {
+          "MT": 66
+        },
+        "bt_changed": 41,
+        "bt": {
+          "a_hits": 34,
+          "v_hits": 37,
+          "n": 106,
+          "dBT": 3,
+          "rescued_bt": 14,
+          "lost_bt": 11,
+          "exact_mcnemar_p": 0.690038
+        },
+        "st_official": {
+          "a_hits": 10,
+          "v_hits": 9,
+          "n": 12,
+          "dST_off": -1,
+          "rescued_st_off": 1,
+          "lost_st_off": 2,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 63,
+          "v_hits": 63,
+          "n": 106,
+          "dST_all": 0,
+          "rescued_st_all": 11,
+          "lost_st_all": 11,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 76,
+          "v_hits": 78,
+          "dRAW": 2
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa đủ bằng chứng live có ý nghĩa cho BT: n=106/90, p_exact=0.690038, p_cluster=0.548506 (alpha=0.05, VIF_emp=1.0). RM-04/RM-21: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.548506
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-08-03",
+            "region": "MT",
+            "bundle_id": 639,
+            "pair_before": [
+              "64",
+              "29"
+            ],
+            "pair_after": [
+              "61",
+              "00"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "64",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "29",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              }
+            ]
+          },
+          {
+            "date": "2026-08-16",
+            "region": "MT",
+            "bundle_id": 714,
+            "pair_before": [
+              "53",
+              "01"
+            ],
+            "pair_after": [
+              "01",
+              "53"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "53",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "01",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-08-29",
+            "region": "MT",
+            "bundle_id": 791,
+            "pair_before": [
+              "02",
+              "20"
+            ],
+            "pair_after": [
+              "20",
+              "57"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "02",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "26",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-08-31",
+            "region": "MT",
+            "bundle_id": 803,
+            "pair_before": [
+              "52",
+              "05"
+            ],
+            "pair_after": [
+              "39",
+              "52"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "52",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "05",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "97",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-09-07",
+            "region": "MT",
+            "bundle_id": 845,
+            "pair_before": [
+              "55",
+              "92"
+            ],
+            "pair_after": [
+              "92",
+              "68"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "55",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "92",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-09-09",
+            "region": "MT",
+            "bundle_id": 856,
+            "pair_before": [
+              "49",
+              "39"
+            ],
+            "pair_after": [
+              "39",
+              "05"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "49",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              }
+            ]
+          },
+          {
+            "date": "2026-09-16",
+            "region": "MT",
+            "bundle_id": 898,
+            "pair_before": [
+              "01",
+              "45"
+            ],
+            "pair_after": [
+              "93",
+              "45"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "01",
+                "count": 7,
+                "n_ai": 0,
+                "factor": 0.237305
+              },
+              {
+                "number": "45",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-09-18",
+            "region": "MT",
+            "bundle_id": 910,
+            "pair_before": [
+              "07",
+              "01"
+            ],
+            "pair_after": [
+              "54",
+              "07"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "07",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "01",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-09-29",
+            "region": "MT",
+            "bundle_id": 976,
+            "pair_before": [
+              "95",
+              "93"
+            ],
+            "pair_after": [
+              "32",
+              "95"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "95",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "93",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-10-03",
+            "region": "MT",
+            "bundle_id": 1000,
+            "pair_before": [
+              "26",
+              "82"
+            ],
+            "pair_after": [
+              "82",
+              "26"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "26",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              }
+            ]
+          },
+          {
+            "date": "2026-10-04",
+            "region": "MT",
+            "bundle_id": 1006,
+            "pair_before": [
+              "58",
+              "81"
+            ],
+            "pair_after": [
+              "81",
+              "55"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "58",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              }
+            ]
+          },
+          {
+            "date": "2026-10-27",
+            "region": "MT",
+            "bundle_id": 1144,
+            "pair_before": [
+              "94",
+              "00"
+            ],
+            "pair_after": [
+              "00",
+              "82"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "94",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "34",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-11-03",
+            "region": "MT",
+            "bundle_id": 1186,
+            "pair_before": [
+              "39",
+              "79"
+            ],
+            "pair_after": [
+              "79",
+              "39"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "39",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "29",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-11-04",
+            "region": "MT",
+            "bundle_id": 1192,
+            "pair_before": [
+              "10",
+              "80"
+            ],
+            "pair_after": [
+              "80",
+              "10"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "10",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "80",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [
+          {
+            "date": "2026-08-04",
+            "region": "MT",
+            "bundle_id": 645,
+            "pair_before": [
+              "60",
+              "32"
+            ],
+            "pair_after": [
+              "29",
+              "60"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "60",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "32",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              }
+            ]
+          },
+          {
+            "date": "2026-08-19",
+            "region": "MT",
+            "bundle_id": 732,
+            "pair_before": [
+              "12",
+              "73"
+            ],
+            "pair_after": [
+              "73",
+              "32"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "12",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "73",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "98",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-08-23",
+            "region": "MT",
+            "bundle_id": 756,
+            "pair_before": [
+              "15",
+              "28"
+            ],
+            "pair_after": [
+              "28",
+              "66"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "15",
+                "count": 6,
+                "n_ai": 0,
+                "factor": 0.316406
+              },
+              {
+                "number": "28",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "66",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-08-27",
+            "region": "MT",
+            "bundle_id": 780,
+            "pair_before": [
+              "68",
+              "81"
+            ],
+            "pair_after": [
+              "81",
+              "68"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "68",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              }
+            ]
+          },
+          {
+            "date": "2026-09-13",
+            "region": "MT",
+            "bundle_id": 880,
+            "pair_before": [
+              "54",
+              "98"
+            ],
+            "pair_after": [
+              "98",
+              "54"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "54",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "98",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-10-01",
+            "region": "MT",
+            "bundle_id": 988,
+            "pair_before": [
+              "82",
+              "72"
+            ],
+            "pair_after": [
+              "72",
+              "82"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "82",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              }
+            ]
+          },
+          {
+            "date": "2026-10-19",
+            "region": "MT",
+            "bundle_id": 1096,
+            "pair_before": [
+              "15",
+              "65"
+            ],
+            "pair_after": [
+              "65",
+              "67"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "15",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              }
+            ]
+          },
+          {
+            "date": "2026-11-01",
+            "region": "MT",
+            "bundle_id": 1174,
+            "pair_before": [
+              "46",
+              "56"
+            ],
+            "pair_after": [
+              "56",
+              "46"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "46",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-11-06",
+            "region": "MT",
+            "bundle_id": 1204,
+            "pair_before": [
+              "89",
+              "19"
+            ],
+            "pair_after": [
+              "19",
+              "80"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "89",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              }
+            ]
+          },
+          {
+            "date": "2026-11-08",
+            "region": "MT",
+            "bundle_id": 1216,
+            "pair_before": [
+              "12",
+              "91"
+            ],
+            "pair_after": [
+              "91",
+              "96"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "12",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "64",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-11-10",
+            "region": "MT",
+            "bundle_id": 1228,
+            "pair_before": [
+              "19",
+              "54"
+            ],
+            "pair_after": [
+              "54",
+              "64"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "19",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "54",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [
+          {
+            "date": "2026-08-24",
+            "region": "MT",
+            "bundle_id": 762,
+            "pair_before": [
+              "82",
+              "75"
+            ],
+            "pair_after": [
+              "82",
+              "40"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "75",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "53",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          }
+        ],
+        "lost_st_off_cases": [
+          {
+            "date": "2026-08-26",
+            "region": "MT",
+            "bundle_id": 774,
+            "pair_before": [
+              "62",
+              "48"
+            ],
+            "pair_after": [
+              "62",
+              "32"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "48",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "20",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-11-10",
+            "region": "MT",
+            "bundle_id": 1228,
+            "pair_before": [
+              "19",
+              "54"
+            ],
+            "pair_after": [
+              "54",
+              "64"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "19",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "54",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "W_126": {
+      "PP1_V0_LIVE_MARKER_GE3_F85_MT_ON": {
+        "variant": "PP1_V0_LIVE_MARKER_GE3_F85_MT_ON",
+        "window": "W_126_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 44,
+        "activations": 0,
+        "activations_by_region": {},
+        "pair_changed": 0,
+        "pair_changed_by_region": {},
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 16,
+          "v_hits": 16,
+          "n": 44,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 17,
+          "v_hits": 17,
+          "n": 28,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 24,
+          "v_hits": 24,
+          "n": 44,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 29,
+          "v_hits": 29,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=44/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V1_RAW_OE_GE3_F85_MT_ON": {
+        "variant": "PP1_V1_RAW_OE_GE3_F85_MT_ON",
+        "window": "W_126_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 44,
+        "activations": 44,
+        "activations_by_region": {
+          "MT": 44
+        },
+        "pair_changed": 2,
+        "pair_changed_by_region": {
+          "MT": 2
+        },
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 16,
+          "v_hits": 16,
+          "n": 44,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 17,
+          "v_hits": 18,
+          "n": 28,
+          "dST_off": 1,
+          "rescued_st_off": 1,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 24,
+          "v_hits": 25,
+          "n": 44,
+          "dST_all": 1,
+          "rescued_st_all": 1,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 29,
+          "v_hits": 30,
+          "dRAW": 1
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+1, allow_st_when_bt0=False, n=44/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [
+          {
+            "date": "2026-12-14",
+            "region": "MT",
+            "bundle_id": 1432,
+            "pair_before": [
+              "26",
+              "79"
+            ],
+            "pair_after": [
+              "26",
+              "51"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "26",
+                "count": 4,
+                "factor": 0.85
+              },
+              {
+                "number": "79",
+                "count": 3,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "lost_st_off_cases": []
+      },
+      "PP1_V2_RAW_OE_GE4_F85_MT_ON": {
+        "variant": "PP1_V2_RAW_OE_GE4_F85_MT_ON",
+        "window": "W_126_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 44,
+        "activations": 36,
+        "activations_by_region": {
+          "MT": 36
+        },
+        "pair_changed": 2,
+        "pair_changed_by_region": {
+          "MT": 2
+        },
+        "bt_changed": 2,
+        "bt": {
+          "a_hits": 16,
+          "v_hits": 15,
+          "n": 44,
+          "dBT": -1,
+          "rescued_bt": 0,
+          "lost_bt": 1,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 17,
+          "v_hits": 17,
+          "n": 28,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 24,
+          "v_hits": 24,
+          "n": 44,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 29,
+          "v_hits": 29,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "DENY",
+          "verdict_code": "DENY_BT_REGRESSION_NO_ST_COMPENSATION",
+          "reason": "Hồi quy BT (dBT=-1, W-L=0-1); từ chối bù trừ ngầm bằng ST chính thức (dST_official=+0).",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.317311
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [
+          {
+            "date": "2026-11-15",
+            "region": "MT",
+            "bundle_id": 1258,
+            "pair_before": [
+              "61",
+              "71"
+            ],
+            "pair_after": [
+              "71",
+              "61"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "61",
+                "count": 4,
+                "factor": 0.85
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V3_RAW_OE_GE5_F85_MT_ON": {
+        "variant": "PP1_V3_RAW_OE_GE5_F85_MT_ON",
+        "window": "W_126_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 44,
+        "activations": 21,
+        "activations_by_region": {
+          "MT": 21
+        },
+        "pair_changed": 0,
+        "pair_changed_by_region": {},
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 16,
+          "v_hits": 16,
+          "n": 44,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 17,
+          "v_hits": 17,
+          "n": 28,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 24,
+          "v_hits": 24,
+          "n": 44,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 29,
+          "v_hits": 29,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=44/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V4_NO_AI_ECHO_GE3_F85_MT_ON": {
+        "variant": "PP1_V4_NO_AI_ECHO_GE3_F85_MT_ON",
+        "window": "W_126_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 44,
+        "activations": 44,
+        "activations_by_region": {
+          "MT": 44
+        },
+        "pair_changed": 3,
+        "pair_changed_by_region": {
+          "MT": 3
+        },
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 16,
+          "v_hits": 16,
+          "n": 44,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 17,
+          "v_hits": 17,
+          "n": 28,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 24,
+          "v_hits": 24,
+          "n": 44,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 29,
+          "v_hits": 30,
+          "dRAW": 1
+        },
+        "hon_final_a_gate": {
+          "decision": "DENY",
+          "verdict_code": "DENY_RAW_HITS_ONLY",
+          "reason": "Chỉ tăng RAW (dRAW=+1) nhưng dBT=+0 <= 0 và dST_official=+0 <= 0.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V5_NO_AI_ECHO_PROG_F75_MT_ON": {
+        "variant": "PP1_V5_NO_AI_ECHO_PROG_F75_MT_ON",
+        "window": "W_126_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 44,
+        "activations": 44,
+        "activations_by_region": {
+          "MT": 44
+        },
+        "pair_changed": 28,
+        "pair_changed_by_region": {
+          "MT": 28
+        },
+        "bt_changed": 23,
+        "bt": {
+          "a_hits": 16,
+          "v_hits": 12,
+          "n": 44,
+          "dBT": -4,
+          "rescued_bt": 4,
+          "lost_bt": 8,
+          "exact_mcnemar_p": 0.387695
+        },
+        "st_official": {
+          "a_hits": 17,
+          "v_hits": 16,
+          "n": 28,
+          "dST_off": -1,
+          "rescued_st_off": 1,
+          "lost_st_off": 2,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 24,
+          "v_hits": 24,
+          "n": 44,
+          "dST_all": 0,
+          "rescued_st_all": 2,
+          "lost_st_all": 2,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 29,
+          "v_hits": 25,
+          "dRAW": -4
+        },
+        "hon_final_a_gate": {
+          "decision": "DENY",
+          "verdict_code": "DENY_BT_REGRESSION_NO_ST_COMPENSATION",
+          "reason": "Hồi quy BT (dBT=-4, W-L=4-8); từ chối bù trừ ngầm bằng ST chính thức (dST_official=-1).",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.248213
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-11-23",
+            "region": "MT",
+            "bundle_id": 1306,
+            "pair_before": [
+              "39",
+              "54"
+            ],
+            "pair_after": [
+              "54",
+              "39"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "39",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              }
+            ]
+          },
+          {
+            "date": "2026-12-06",
+            "region": "MT",
+            "bundle_id": 1384,
+            "pair_before": [
+              "64",
+              "65"
+            ],
+            "pair_after": [
+              "09",
+              "64"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "64",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "65",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-12-13",
+            "region": "MT",
+            "bundle_id": 1426,
+            "pair_before": [
+              "25",
+              "20"
+            ],
+            "pair_after": [
+              "86",
+              "25"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "25",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "20",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              }
+            ]
+          },
+          {
+            "date": "2026-12-17",
+            "region": "MT",
+            "bundle_id": 1450,
+            "pair_before": [
+              "09",
+              "51"
+            ],
+            "pair_after": [
+              "44",
+              "51"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "09",
+                "count": 6,
+                "n_ai": 0,
+                "factor": 0.316406
+              },
+              {
+                "number": "51",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [
+          {
+            "date": "2026-11-15",
+            "region": "MT",
+            "bundle_id": 1258,
+            "pair_before": [
+              "61",
+              "71"
+            ],
+            "pair_after": [
+              "71",
+              "93"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "61",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "71",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-11-25",
+            "region": "MT",
+            "bundle_id": 1318,
+            "pair_before": [
+              "27",
+              "93"
+            ],
+            "pair_after": [
+              "93",
+              "27"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "27",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "93",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-11-26",
+            "region": "MT",
+            "bundle_id": 1324,
+            "pair_before": [
+              "80",
+              "16"
+            ],
+            "pair_after": [
+              "16",
+              "80"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "80",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "22",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "region": "MT",
+            "bundle_id": 1348,
+            "pair_before": [
+              "02",
+              "98"
+            ],
+            "pair_after": [
+              "98",
+              "02"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": false,
+            "events": [
+              {
+                "number": "02",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              }
+            ]
+          },
+          {
+            "date": "2026-12-02",
+            "region": "MT",
+            "bundle_id": 1360,
+            "pair_before": [
+              "70",
+              "15"
+            ],
+            "pair_after": [
+              "39",
+              "15"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "70",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "15",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-12-05",
+            "region": "MT",
+            "bundle_id": 1378,
+            "pair_before": [
+              "75",
+              "15"
+            ],
+            "pair_after": [
+              "15",
+              "75"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "75",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "15",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              },
+              {
+                "number": "23",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-12-07",
+            "region": "MT",
+            "bundle_id": 1390,
+            "pair_before": [
+              "76",
+              "04"
+            ],
+            "pair_after": [
+              "04",
+              "90"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "76",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "46",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-12-23",
+            "region": "MT",
+            "bundle_id": 1486,
+            "pair_before": [
+              "97",
+              "69"
+            ],
+            "pair_after": [
+              "56",
+              "97"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "97",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "69",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          }
+        ],
+        "rescued_st_off_cases": [
+          {
+            "date": "2026-12-17",
+            "region": "MT",
+            "bundle_id": 1450,
+            "pair_before": [
+              "09",
+              "51"
+            ],
+            "pair_after": [
+              "44",
+              "51"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 0,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "09",
+                "count": 6,
+                "n_ai": 0,
+                "factor": 0.316406
+              },
+              {
+                "number": "51",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              }
+            ]
+          }
+        ],
+        "lost_st_off_cases": [
+          {
+            "date": "2026-11-15",
+            "region": "MT",
+            "bundle_id": 1258,
+            "pair_before": [
+              "61",
+              "71"
+            ],
+            "pair_after": [
+              "71",
+              "93"
+            ],
+            "bt_before": 1,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "61",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              },
+              {
+                "number": "71",
+                "count": 3,
+                "n_ai": 0,
+                "factor": 0.75
+              }
+            ]
+          },
+          {
+            "date": "2026-12-15",
+            "region": "MT",
+            "bundle_id": 1438,
+            "pair_before": [
+              "36",
+              "80"
+            ],
+            "pair_after": [
+              "36",
+              "58"
+            ],
+            "bt_before": 0,
+            "bt_after": 0,
+            "st_before": 1,
+            "st_after": 0,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "36",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              },
+              {
+                "number": "80",
+                "count": 5,
+                "n_ai": 0,
+                "factor": 0.421875
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "W_9": {
+      "PP1_V0_LIVE_MARKER_GE3_F85_MT_ON": {
+        "variant": "PP1_V0_LIVE_MARKER_GE3_F85_MT_ON",
+        "window": "W_9_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 3,
+        "activations": 0,
+        "activations_by_region": {},
+        "pair_changed": 0,
+        "pair_changed_by_region": {},
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 2,
+          "v_hits": 2,
+          "n": 3,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "n": 3,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "n": 3,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=3/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V1_RAW_OE_GE3_F85_MT_ON": {
+        "variant": "PP1_V1_RAW_OE_GE3_F85_MT_ON",
+        "window": "W_9_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 3,
+        "activations": 3,
+        "activations_by_region": {
+          "MT": 3
+        },
+        "pair_changed": 0,
+        "pair_changed_by_region": {},
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 2,
+          "v_hits": 2,
+          "n": 3,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "n": 3,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "n": 3,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=3/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V2_RAW_OE_GE4_F85_MT_ON": {
+        "variant": "PP1_V2_RAW_OE_GE4_F85_MT_ON",
+        "window": "W_9_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 3,
+        "activations": 3,
+        "activations_by_region": {
+          "MT": 3
+        },
+        "pair_changed": 0,
+        "pair_changed_by_region": {},
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 2,
+          "v_hits": 2,
+          "n": 3,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "n": 3,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "n": 3,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=3/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V3_RAW_OE_GE5_F85_MT_ON": {
+        "variant": "PP1_V3_RAW_OE_GE5_F85_MT_ON",
+        "window": "W_9_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 3,
+        "activations": 1,
+        "activations_by_region": {
+          "MT": 1
+        },
+        "pair_changed": 0,
+        "pair_changed_by_region": {},
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 2,
+          "v_hits": 2,
+          "n": 3,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "n": 3,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "n": 3,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=3/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V4_NO_AI_ECHO_GE3_F85_MT_ON": {
+        "variant": "PP1_V4_NO_AI_ECHO_GE3_F85_MT_ON",
+        "window": "W_9_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 3,
+        "activations": 3,
+        "activations_by_region": {
+          "MT": 3
+        },
+        "pair_changed": 0,
+        "pair_changed_by_region": {},
+        "bt_changed": 0,
+        "bt": {
+          "a_hits": 2,
+          "v_hits": 2,
+          "n": 3,
+          "dBT": 0,
+          "rescued_bt": 0,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "n": 3,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "n": 3,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa có cải thiện vượt trội trên thước chính (dBT=+0, dST_official=+0, allow_st_when_bt0=False, n=3/90). RM-04: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 1.0
+        },
+        "rescued_bt_cases": [],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      },
+      "PP1_V5_NO_AI_ECHO_PROG_F75_MT_ON": {
+        "variant": "PP1_V5_NO_AI_ECHO_PROG_F75_MT_ON",
+        "window": "W_9_MT_ONLY",
+        "mt_only": true,
+        "n_cells": 3,
+        "activations": 3,
+        "activations_by_region": {
+          "MT": 3
+        },
+        "pair_changed": 2,
+        "pair_changed_by_region": {
+          "MT": 2
+        },
+        "bt_changed": 1,
+        "bt": {
+          "a_hits": 2,
+          "v_hits": 3,
+          "n": 3,
+          "dBT": 1,
+          "rescued_bt": 1,
+          "lost_bt": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_official": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "n": 3,
+          "dST_off": 0,
+          "rescued_st_off": 0,
+          "lost_st_off": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "st_all": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "n": 3,
+          "dST_all": 0,
+          "rescued_st_all": 0,
+          "lost_st_all": 0,
+          "exact_mcnemar_p": 1.0
+        },
+        "raw": {
+          "a_hits": 3,
+          "v_hits": 3,
+          "dRAW": 0
+        },
+        "hon_final_a_gate": {
+          "decision": "HOLD",
+          "verdict_code": "HOLD_INSUFFICIENT_LIVE_EVIDENCE",
+          "reason": "Chưa đủ bằng chứng live có ý nghĩa cho BT: n=3/90, p_exact=1.000000, p_cluster=0.317311 (alpha=0.05, VIF_emp=1.0). RM-04/RM-21: chưa được phép kết luận.",
+          "vif_bt_emp": 1.0,
+          "p_bt_cluster": 0.317311
+        },
+        "rescued_bt_cases": [
+          {
+            "date": "2026-12-29",
+            "region": "MT",
+            "bundle_id": 1522,
+            "pair_before": [
+              "24",
+              "18"
+            ],
+            "pair_after": [
+              "18",
+              "24"
+            ],
+            "bt_before": 0,
+            "bt_after": 1,
+            "st_before": 1,
+            "st_after": 1,
+            "st_official_eligible": true,
+            "events": [
+              {
+                "number": "24",
+                "count": 4,
+                "n_ai": 0,
+                "factor": 0.5625
+              }
+            ]
+          }
+        ],
+        "lost_bt_cases": [],
+        "rescued_st_off_cases": [],
+        "lost_st_off_cases": []
+      }
+    }
+  },
+  "security_scan_json": {
+    "ipv4_hits": 0,
+    "root_hits": 0,
+    "email_hits": 0,
+    "sk_hits": 0,
+    "forbidden_san_sang_hits": 0,
+    "sec_clean": true
+  }
+}
