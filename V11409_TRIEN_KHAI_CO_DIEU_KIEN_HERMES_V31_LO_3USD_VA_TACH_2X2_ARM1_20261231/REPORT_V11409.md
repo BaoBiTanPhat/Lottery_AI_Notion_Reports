@@ -248,3 +248,5 @@
 - **`S-HIST`** — `TÁCH_2_GÓI` (`v2.2` sao lưu `2` bản; `B-WAVE1` sau `12/01/2027`).
 - **`S-EVAL1`** — `ĐANG_THU_THẬP` (`B-WAVE1 9/45`, `Pilot v2.1b 8/82`, `Hermes v3.1` `0` ô live chờ `2027-01-01 MN`).
 - **`S1-REF`** — `BLOCKED` (không nới quyền thư mục gốc trên `vietnix`).
+
+TanPhatAI cần làm: kiểm độc lập `6` hiện vật JSON trong `evidence/` (trọng tâm: `Hermes v3.1` trên `srv2277540` `12/12` ML parity `0,0`/`6,0e-8`, Preflight E2E `10/10 HTTP 200` `\$0,082472`, `gen_out=0`, `0` lịch lặp + `2` lịch `ONE-SHOT` `2027-01-01 MN`; lô `\$3,00` `B0/B2/B4` `BLOCKED_PREFLIGHT` `\$0,0000` `401/404`; `3/3` bản rút lại `PRJ-RETRACTION-001` và khối `pp1_13_voter_marker_audit_sanitized` `1/5`; cổng `"Hơn Final A"` `RM-15 6/6`), kiểm `26/26` mã (`0` đóng) gồm `FU-551`, `FU-550`, `FU-547`, và đối soát biên nhận ô live đầu tiên sau `2027-01-01 16:48 VN`.
