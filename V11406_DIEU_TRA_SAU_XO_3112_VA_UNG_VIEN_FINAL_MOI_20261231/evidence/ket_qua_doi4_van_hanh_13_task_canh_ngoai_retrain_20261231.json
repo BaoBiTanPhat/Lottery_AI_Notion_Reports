@@ -1,0 +1,600 @@
+{
+  "schema": "doi4_van_hanh_13_task_canh_ngoai_retrain/1.0",
+  "team": "DOI_4_VAN_HANH_VA_DIEM_MU",
+  "version_tag": "V11406",
+  "generated_at_vn": "2026-12-31T21:03:40+07:00",
+  "target_date": "2026-12-31",
+  "safety_boundaries": {
+    "paid_api_usd": 0.0,
+    "web_modified": 0,
+    "vietnix_writes_or_restarts": 0,
+    "srv2277540_persistent_cron_or_service": 0,
+    "live_schedules_modified_or_deleted": 0,
+    "b_wave1_or_pilot_rescored": 0,
+    "git_push": 0
+  },
+  "section_1_mb_exit_1_forensics": {
+    "overall_shell_exit_code": 1,
+    "step_index_in_transcript": 6800,
+    "time_window_vn": "2026-12-31T18:52:16+07:00 -> 2026-12-31T18:52:17+07:00",
+    "root_cause_summary": "Lệnh gộp 3 bước PowerShell trả exit 1 CHỈ do SyntaxError ở đoạn Python <stdin> DAILY SUMMARY (Bước 3). Cả auto-score (Bước 1) lẫn OP-GAP-01 (Bước 2) đều hoàn tất sạch với exit_code=0.",
+    "steps_breakdown": [
+      {
+        "step": 1,
+        "name": "auto-score (chay_ung_vien_b_song_song.py --cmd auto-score)",
+        "exit_code": 0,
+        "status": "SCORED_OK",
+        "started_at_vn": "2026-12-31T18:52:16+07:00",
+        "ended_at_vn": "2026-12-31T18:52:17+07:00",
+        "duration_sec": 1.44,
+        "runner_version": "1.2.4",
+        "lock_acquired": true,
+        "note": "stdout chứa đủ top_wave_comparison + actions.MB.phase2_score=SCORED_OK"
+      },
+      {
+        "step": 2,
+        "name": "OP-GAP-01 (kiem_chuoi_van_hanh_va_khop_phieu_20261230.py --date 2026-12-31 --skip-ssh)",
+        "exit_code": 0,
+        "status": "OK",
+        "valid_gated_ab": 9,
+        "b1_cum_wtl_line": "{'bt_n': 9, 'bt_w': 1, 'bt_l': 2, 'bt_t': 6, 'st_n': 6, 'st_w': 1, 'st_l': 0, 'st_t': 5}",
+        "note": "Chạy trọn vẹn, ghi JSON v1.1 (sec.clean=True), xác nhận MN/MT/MB đều VALID_GATED_AB"
+      },
+      {
+        "step": 3,
+        "name": "Python <stdin> DAILY SUMMARY",
+        "exit_code": 1,
+        "status": "SYNTAX_ERROR",
+        "error_type": "SyntaxError",
+        "error_detail": "f-string expression part cannot include a backslash",
+        "error_line": 12,
+        "note": "f-string expression chứa backslash (Python < 3.12 không cho phép); không chạm bất kỳ tệp seal/score nào"
+      }
+    ],
+    "followup_daily_summary_rerun": {
+      "found": true,
+      "step_index": 6802,
+      "exit_code": 0,
+      "created_at_vn": "2026-12-31T18:52:23+07:00",
+      "completed_at_vn": "2026-12-31T18:52:24+07:00",
+      "purpose": "Chạy lại riêng đoạn DAILY SUMMARY sau khi sửa escape backslash trong f-string (0 chấm lại MB)"
+    },
+    "mb_receipt_integrity": {
+      "score_v1_file": "live_b/2026-12-31/MB/B-WAVE1__2026-12-31__MB__score_v1.json",
+      "score_v1_sha16_lf": "547d5e7d83d83b52",
+      "expected_score_v1_sha16_lf": "547d5e7d83d83b52",
+      "score_v1_sha16_lf_match": true,
+      "seal_sha16_lf": "23fdebc609311d95",
+      "scored_at_vn": "2026-12-31T18:52:17+07:00",
+      "b0_equals_a_live": true,
+      "rescored_count": 0,
+      "mb_auto_score_run_count_on_20261231": 1
+    },
+    "re_score_performed": false,
+    "header_saw_exit_1": true
+  },
+  "section_2_13_tasks_eod_audit": {
+    "evaluated_at_vn": "2026-12-31T21:03:41.653215+07:00",
+    "monitor_exit_code": 0,
+    "active_alerts": [],
+    "counts": {
+      "total_tracked": 13,
+      "due_so_far": 8,
+      "valid_receipt_ok": 5,
+      "pilot_log_missing_exit_code": 3,
+      "expired_old_20261230_zero_triggers": 5
+    },
+    "rm15_selftest": {
+      "script": "kiem_thu_rm15_giam_sat_3_tinh_huong.py",
+      "passed_cases": 4,
+      "total_cases": 4,
+      "all_passed": true
+    },
+    "highlights": {
+      "task_4692_score_day_runs_20261231": 1,
+      "task_4692_duplicates": 0,
+      "task_4825_fired_despite_cleared": true,
+      "task_4825_window_vn": "2026-12-31T19:20:52+07:00 -> 2026-12-31T19:21:03+07:00",
+      "task_4825_step_exit_code": 0,
+      "old_5_tasks_20261230_triggers_on_20261231": 0
+    },
+    "table_13": [
+      {
+        "task_id": "task-4690",
+        "role": "PILOT_EXTRACT_SEAL_MN",
+        "category": "THỬ_NGHIỆM",
+        "cron_expr": "18 15 * * *",
+        "manage_task_state": "RUNNING",
+        "status_eod": "THIẾU_EXIT_CODE_TRONG_LOG",
+        "triggers_on_20261231": 1,
+        "flags": [
+          "LOG_MISSING_EXIT_CODE",
+          "LOG_MISSING_RUNNER_VERSION"
+        ],
+        "slots": [
+          {
+            "time_vn": "15:18",
+            "region": "MN",
+            "status": "THIẾU_EXIT_CODE_TRONG_LOG",
+            "wakeup_count": 1,
+            "run_count": 1,
+            "started_at_vn": "2026-12-31T15:18:38+07:00",
+            "ended_at_vn": "2026-12-31T15:20:12+07:00",
+            "log_exit_code": "LOG_MISSING_EXIT_CODE",
+            "step_exit_code": 0,
+            "receipt_rel_path": "docs/phien_20261223/sandbox_pilot_c_prompt/runs/wave_20261229/receipts_v2_1b_official/2026-12-31/MN/v21b__2026-12-31__MN__claude-opus-4-6__receipt.json",
+            "receipt_sha16_lf": "e0d0c27af3117ddf",
+            "receipt_sha256_valid": true,
+            "sealed_before_cutoff": null,
+            "flags": [
+              "LOG_MISSING_EXIT_CODE",
+              "LOG_MISSING_RUNNER_VERSION"
+            ]
+          }
+        ],
+        "note": "15:18(MN): Receipt hợp lệ (SHA-256 OK) và có ended_at_vn, NHƯNG run_log thiếu trường exit_code (LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION) — không tự giả định exit_code=0"
+      },
+      {
+        "task_id": "task-4496",
+        "role": "B_WAVE1_SEAL_MN",
+        "category": "BẮT_BUỘC",
+        "cron_expr": "44 15 * * *",
+        "manage_task_state": "RUNNING",
+        "status_eod": "XONG_HỢP_LỆ",
+        "triggers_on_20261231": 1,
+        "flags": [],
+        "slots": [
+          {
+            "time_vn": "15:44",
+            "region": "MN",
+            "status": "XONG_HỢP_LỆ",
+            "wakeup_count": 1,
+            "run_count": 1,
+            "started_at_vn": "2026-12-31T15:44:04+07:00",
+            "ended_at_vn": "2026-12-31T15:44:06+07:00",
+            "log_exit_code": 0,
+            "step_exit_code": 0,
+            "receipt_rel_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/live_b/2026-12-31/MN/B-WAVE1__2026-12-31__MN__seal.json",
+            "receipt_sha16_lf": "549311df9fdc08f6",
+            "receipt_sha256_valid": true,
+            "sealed_before_cutoff": true,
+            "flags": []
+          }
+        ],
+        "note": "15:44(MN): Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ trước cutoff"
+      },
+      {
+        "task_id": "task-4691",
+        "role": "PILOT_EXTRACT_SEAL_MT_MB",
+        "category": "THỬ_NGHIỆM",
+        "cron_expr": "38 16,17 * * *",
+        "manage_task_state": "RUNNING",
+        "status_eod": "THIẾU_EXIT_CODE_TRONG_LOG",
+        "triggers_on_20261231": 2,
+        "flags": [
+          "LOG_MISSING_EXIT_CODE",
+          "LOG_MISSING_RUNNER_VERSION"
+        ],
+        "slots": [
+          {
+            "time_vn": "16:38",
+            "region": "MT",
+            "status": "THIẾU_EXIT_CODE_TRONG_LOG",
+            "wakeup_count": 1,
+            "run_count": 1,
+            "started_at_vn": "2026-12-31T16:39:21+07:00",
+            "ended_at_vn": "2026-12-31T16:40:57+07:00",
+            "log_exit_code": "LOG_MISSING_EXIT_CODE",
+            "step_exit_code": 0,
+            "receipt_rel_path": "docs/phien_20261223/sandbox_pilot_c_prompt/runs/wave_20261229/receipts_v2_1b_official/2026-12-31/MT/v21b__2026-12-31__MT__claude-opus-4-6__receipt.json",
+            "receipt_sha16_lf": "e2120d418ecc35c8",
+            "receipt_sha256_valid": true,
+            "sealed_before_cutoff": null,
+            "flags": [
+              "LOG_MISSING_EXIT_CODE",
+              "LOG_MISSING_RUNNER_VERSION"
+            ]
+          },
+          {
+            "time_vn": "17:38",
+            "region": "MB",
+            "status": "THIẾU_EXIT_CODE_TRONG_LOG",
+            "wakeup_count": 1,
+            "run_count": 1,
+            "started_at_vn": "2026-12-31T17:38:33+07:00",
+            "ended_at_vn": "2026-12-31T17:40:11+07:00",
+            "log_exit_code": "LOG_MISSING_EXIT_CODE",
+            "step_exit_code": 0,
+            "receipt_rel_path": "docs/phien_20261223/sandbox_pilot_c_prompt/runs/wave_20261229/receipts_v2_1b_official/2026-12-31/MB/v21b__2026-12-31__MB__claude-opus-4-6__receipt.json",
+            "receipt_sha16_lf": "4cfece7f9e1882fb",
+            "receipt_sha256_valid": true,
+            "sealed_before_cutoff": null,
+            "flags": [
+              "LOG_MISSING_EXIT_CODE",
+              "LOG_MISSING_RUNNER_VERSION"
+            ]
+          }
+        ],
+        "note": "16:38(MT): Receipt hợp lệ (SHA-256 OK) và có ended_at_vn, NHƯNG run_log thiếu trường exit_code (LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION) — không tự giả định exit_code=0 | 17:38(MB): Receipt hợp lệ (SHA-256 OK) và có ended_at_vn, NHƯNG run_log thiếu trường exit_code (LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION) — không tự giả định exit_code=0"
+      },
+      {
+        "task_id": "task-4498",
+        "role": "B_WAVE1_SCORE_MN_MT",
+        "category": "BẮT_BUỘC",
+        "cron_expr": "46 16,17 * * *",
+        "manage_task_state": "RUNNING",
+        "status_eod": "XONG_HỢP_LỆ",
+        "triggers_on_20261231": 2,
+        "flags": [],
+        "slots": [
+          {
+            "time_vn": "16:46",
+            "region": "MN",
+            "status": "XONG_HỢP_LỆ",
+            "wakeup_count": 1,
+            "run_count": 1,
+            "started_at_vn": "2026-12-31T16:46:50+07:00",
+            "ended_at_vn": "2026-12-31T16:46:51+07:00",
+            "log_exit_code": 0,
+            "step_exit_code": 0,
+            "receipt_rel_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/live_b/2026-12-31/MN/B-WAVE1__2026-12-31__MN__score_v1.json",
+            "receipt_sha16_lf": "5300c51dbcfa6718",
+            "receipt_sha256_valid": true,
+            "sealed_before_cutoff": null,
+            "flags": []
+          },
+          {
+            "time_vn": "17:46",
+            "region": "MT",
+            "status": "XONG_HỢP_LỆ",
+            "wakeup_count": 1,
+            "run_count": 1,
+            "started_at_vn": "2026-12-31T17:46:46+07:00",
+            "ended_at_vn": "2026-12-31T17:46:47+07:00",
+            "log_exit_code": 0,
+            "step_exit_code": 0,
+            "receipt_rel_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/live_b/2026-12-31/MT/B-WAVE1__2026-12-31__MT__score_v1.json",
+            "receipt_sha16_lf": "b67ee60ac126ce1f",
+            "receipt_sha256_valid": true,
+            "sealed_before_cutoff": null,
+            "flags": []
+          }
+        ],
+        "note": "16:46(MN): Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ | 17:46(MT): Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ"
+      },
+      {
+        "task_id": "task-4497",
+        "role": "B_WAVE1_SEAL_MT_MB",
+        "category": "BẮT_BUỘC",
+        "cron_expr": "57 16,17 * * *",
+        "manage_task_state": "RUNNING",
+        "status_eod": "XONG_HỢP_LỆ",
+        "triggers_on_20261231": 2,
+        "flags": [],
+        "slots": [
+          {
+            "time_vn": "16:57",
+            "region": "MT",
+            "status": "XONG_HỢP_LỆ",
+            "wakeup_count": 1,
+            "run_count": 1,
+            "started_at_vn": "2026-12-31T16:57:04+07:00",
+            "ended_at_vn": "2026-12-31T16:57:05+07:00",
+            "log_exit_code": 0,
+            "step_exit_code": 0,
+            "receipt_rel_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/live_b/2026-12-31/MT/B-WAVE1__2026-12-31__MT__seal.json",
+            "receipt_sha16_lf": "8d3185dfd405d20a",
+            "receipt_sha256_valid": true,
+            "sealed_before_cutoff": true,
+            "flags": []
+          },
+          {
+            "time_vn": "17:57",
+            "region": "MB",
+            "status": "XONG_HỢP_LỆ",
+            "wakeup_count": 1,
+            "run_count": 1,
+            "started_at_vn": "2026-12-31T17:57:06+07:00",
+            "ended_at_vn": "2026-12-31T17:57:07+07:00",
+            "log_exit_code": 0,
+            "step_exit_code": 0,
+            "receipt_rel_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/live_b/2026-12-31/MB/B-WAVE1__2026-12-31__MB__seal.json",
+            "receipt_sha16_lf": "23fdebc609311d95",
+            "receipt_sha256_valid": true,
+            "sealed_before_cutoff": true,
+            "flags": []
+          }
+        ],
+        "note": "16:57(MT): Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ trước cutoff | 17:57(MB): Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ trước cutoff"
+      },
+      {
+        "task_id": "task-4499",
+        "role": "B_WAVE1_SCORE_MB",
+        "category": "BẮT_BUỘC",
+        "cron_expr": "52 18 * * *",
+        "manage_task_state": "RUNNING",
+        "status_eod": "XONG_HỢP_LỆ",
+        "triggers_on_20261231": 1,
+        "flags": [],
+        "slots": [
+          {
+            "time_vn": "18:52",
+            "region": "MB",
+            "status": "XONG_HỢP_LỆ",
+            "wakeup_count": 1,
+            "run_count": 1,
+            "started_at_vn": "2026-12-31T18:52:16+07:00",
+            "ended_at_vn": "2026-12-31T18:52:17+07:00",
+            "log_exit_code": 0,
+            "step_exit_code": 1,
+            "receipt_rel_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/live_b/2026-12-31/MB/B-WAVE1__2026-12-31__MB__score_v1.json",
+            "receipt_sha16_lf": "547d5e7d83d83b52",
+            "receipt_sha256_valid": true,
+            "sealed_before_cutoff": null,
+            "flags": []
+          }
+        ],
+        "note": "18:52(MB): Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ"
+      },
+      {
+        "task_id": "task-4692",
+        "role": "PILOT_SCORE_DAY",
+        "category": "THỬ_NGHIỆM",
+        "cron_expr": "57 18 * * *",
+        "manage_task_state": "RUNNING",
+        "status_eod": "THIẾU_EXIT_CODE_TRONG_LOG",
+        "triggers_on_20261231": 1,
+        "flags": [
+          "LOG_MISSING_EXIT_CODE",
+          "LOG_MISSING_RUNNER_VERSION"
+        ],
+        "slots": [
+          {
+            "time_vn": "18:57",
+            "region": "ALL",
+            "status": "THIẾU_EXIT_CODE_TRONG_LOG",
+            "wakeup_count": 1,
+            "run_count": 1,
+            "started_at_vn": "2026-12-31T18:57:33+07:00",
+            "ended_at_vn": "2026-12-31T18:57:37+07:00",
+            "log_exit_code": "LOG_MISSING_EXIT_CODE",
+            "step_exit_code": 0,
+            "receipt_rel_path": "docs/phien_20261223/sandbox_pilot_c_prompt/runs/wave_20261229/scores_v2_1b_official/score_summary_2026-12-31.json",
+            "receipt_sha16_lf": "e261942b933d348c",
+            "receipt_sha256_valid": true,
+            "sealed_before_cutoff": null,
+            "flags": [
+              "LOG_MISSING_EXIT_CODE",
+              "LOG_MISSING_RUNNER_VERSION"
+            ]
+          }
+        ],
+        "note": "18:57(ALL): Receipt hợp lệ (SHA-256 OK) và có ended_at_vn, NHƯNG run_log thiếu trường exit_code (LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION) — không tự giả định exit_code=0"
+      },
+      {
+        "task_id": "task-5768",
+        "role": "MOC_A_PRECHECK_MN_20261230",
+        "category": "LỊCH_CŨ_HOẶC_TRÙNG",
+        "cron_expr": "30 15 30 12 *",
+        "manage_task_state": "RUNNING",
+        "status_eod": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+        "triggers_on_20261231": 0,
+        "flags": [
+          "EXPIRED_ONE_SHOT_STILL_LISTED"
+        ],
+        "slots": [],
+        "note": "Lịch 1 lần ngày 30/12 — 0 lượt kích hoạt ngày 31/12"
+      },
+      {
+        "task_id": "task-5769",
+        "role": "MOC_B_WATCH_MN_POST_CUTOFF_20261230",
+        "category": "GIÁM_SÁT",
+        "cron_expr": "46 15 30 12 *",
+        "manage_task_state": "RUNNING",
+        "status_eod": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+        "triggers_on_20261231": 0,
+        "flags": [
+          "EXPIRED_ONE_SHOT_STILL_LISTED"
+        ],
+        "slots": [],
+        "note": "Lịch 1 lần ngày 30/12 — 0 lượt kích hoạt ngày 31/12"
+      },
+      {
+        "task_id": "task-5899",
+        "role": "MOC_C_OPGAP_MN_PRE_MT_20261230",
+        "category": "GIÁM_SÁT",
+        "cron_expr": "50 16 30 12 *",
+        "manage_task_state": "RUNNING",
+        "status_eod": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+        "triggers_on_20261231": 0,
+        "flags": [
+          "EXPIRED_ONE_SHOT_STILL_LISTED"
+        ],
+        "slots": [],
+        "note": "Lịch 1 lần ngày 30/12 — 0 lượt kích hoạt ngày 31/12"
+      },
+      {
+        "task_id": "task-5900",
+        "role": "MOC_D_OPGAP_MT_PRE_MB_20261230",
+        "category": "GIÁM_SÁT",
+        "cron_expr": "50 17 30 12 *",
+        "manage_task_state": "RUNNING",
+        "status_eod": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+        "triggers_on_20261231": 0,
+        "flags": [
+          "EXPIRED_ONE_SHOT_STILL_LISTED"
+        ],
+        "slots": [],
+        "note": "Lịch 1 lần ngày 30/12 — 0 lượt kích hoạt ngày 31/12"
+      },
+      {
+        "task_id": "task-5901",
+        "role": "MOC_E_DAILY_REPORT_20261230",
+        "category": "GIÁM_SÁT",
+        "cron_expr": "5 19 30 12 *",
+        "manage_task_state": "RUNNING",
+        "status_eod": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+        "triggers_on_20261231": 0,
+        "flags": [
+          "EXPIRED_ONE_SHOT_STILL_LISTED"
+        ],
+        "slots": [],
+        "note": "Lịch 1 lần ngày 30/12 — 0 lượt kích hoạt ngày 31/12"
+      },
+      {
+        "task_id": "task-4825",
+        "role": "DEADLINE_RETRAIN_20270103_GATE",
+        "category": "BẮT_BUỘC",
+        "cron_expr": "20 19 31 12 *",
+        "manage_task_state": "CLEARED",
+        "status_eod": "XONG_HỢP_LỆ",
+        "triggers_on_20261231": 1,
+        "flags": [],
+        "slots": [
+          {
+            "time_vn": "19:20",
+            "region": "ALL",
+            "status": "XONG_HỢP_LỆ",
+            "wakeup_count": 1,
+            "run_count": 1,
+            "started_at_vn": "2026-12-31T19:20:52+07:00",
+            "ended_at_vn": "2026-12-31T19:21:03+07:00",
+            "log_exit_code": "TRANSCRIPT_ONLY_RC_0",
+            "step_exit_code": 0,
+            "receipt_rel_path": "docs/phien_20261223/ke_hoach_lam_lai_abc_20261228/ket_qua_kiem_cong_a2_b_retrain_20261229.json",
+            "receipt_sha16_lf": "c53fbd0a02fa4ba1",
+            "receipt_sha256_valid": true,
+            "sealed_before_cutoff": null,
+            "flags": []
+          }
+        ],
+        "note": "Tự nổ thành công lúc 19:20:52 VN dù sáng 10:19:58 VN báo manage_task_state=CLEARED"
+      }
+    ]
+  },
+  "section_3_linux_external_lab_srv2277540": {
+    "host": "srv2277540",
+    "python_version": "Python 3.12.3",
+    "lab_dir": "/tmp/lab_canh_ngoai_win_20261231",
+    "lab_dir_mode_octal": "0o700",
+    "pre_snapshot": {
+      "crontab_active_lines": 0,
+      "shadow_dirs": {
+        "/opt/shadow-v2": {
+          "exists": true,
+          "count": 2614,
+          "manifest_sha256": "8fbdfe678d11130b9fc8aba189c0674dfe99049125afc9da5acdc0682e7cee76",
+          "manifest_sha16": "8fbdfe678d11130b"
+        },
+        "/var/lib/shadow-v2": {
+          "exists": true,
+          "count": 84,
+          "manifest_sha256": "b45f5fc80b151c265bbdc8f982723652a799884f622c404d78e5d1ba42b562b5",
+          "manifest_sha16": "b45f5fc80b151c26"
+        }
+      }
+    },
+    "monitor_sha16_lf_remote": "b21d914d6673944e",
+    "case_a": {
+      "rc": 0,
+      "stderr": "",
+      "output_json": {
+        "status": "HEARTBEAT_OK",
+        "ok": true,
+        "heartbeat_file": "/tmp/lab_canh_ngoai_win_20261231/hb_ca_a.json",
+        "host": "windows_dev",
+        "generated_at_vn": "2026-12-31T18:05:20+07:00",
+        "evaluated_at_vn": "2026-12-31T18:05:50+07:00",
+        "age_sec": 30.0,
+        "ttl_sec": 300,
+        "missing_external_receipts": [],
+        "active_alerts": [],
+        "reasons": [],
+        "exit_code": 0
+      },
+      "passed": true
+    },
+    "case_b": {
+      "rc": 3,
+      "stderr": "",
+      "output_json": {
+        "status": "ALERT_MAT_DAU_HIEU_MAY_WINDOWS",
+        "ok": false,
+        "heartbeat_file": "/tmp/lab_canh_ngoai_win_20261231/hb_ca_b.json",
+        "host": "windows_dev",
+        "generated_at_vn": "2026-12-31T15:20:00+07:00",
+        "evaluated_at_vn": "2026-12-31T15:46:10+07:00",
+        "age_sec": 1570.0,
+        "ttl_sec": 300,
+        "missing_external_receipts": [
+          "2026-12-31:MN:SEAL"
+        ],
+        "active_alerts": [
+          "ALERT_MAT_DAU_HIEU_MAY_WINDOWS"
+        ],
+        "reasons": [
+          "Heartbeat quá hạn: age=1570.0s > ttl=300s",
+          "Đã qua cutoff +60s nhưng thiếu biên nhận đẩy ra: 2026-12-31:MN:SEAL"
+        ],
+        "exit_code": 3
+      },
+      "passed": true
+    },
+    "cleanup_verified": true,
+    "post_snapshot": {
+      "crontab_active_lines": 0,
+      "shadow_dirs": {
+        "/opt/shadow-v2": {
+          "exists": true,
+          "count": 2614,
+          "manifest_sha256": "8fbdfe678d11130b9fc8aba189c0674dfe99049125afc9da5acdc0682e7cee76",
+          "manifest_sha16": "8fbdfe678d11130b"
+        },
+        "/var/lib/shadow-v2": {
+          "exists": true,
+          "count": 84,
+          "manifest_sha256": "b45f5fc80b151c265bbdc8f982723652a799884f622c404d78e5d1ba42b562b5",
+          "manifest_sha16": "b45f5fc80b151c26"
+        }
+      }
+    },
+    "shadow_v2_untouched": true,
+    "crontab_untouched_zero": true,
+    "no_persistent_cron_or_service_installed": true,
+    "monitor_sha16_lf_local": "b21d914d6673944e",
+    "monitor_sha16_match": true,
+    "deployed_status": "NOT_DEPLOYED"
+  },
+  "section_4_retrain_0301_plan_b_check": {
+    "source_receipt": "docs/phien_20261223/ke_hoach_lam_lai_abc_20261228/ket_qua_kiem_cong_a2_b_retrain_20261229.json",
+    "source_receipt_sha16_lf": "c53fbd0a02fa4ba1",
+    "checked_at_vn": "2026-12-31T21:01:19+07:00",
+    "target_retrain": "Auto Retrain 2027-01-03 02:00:00 VN (vietnix)",
+    "decision_deadline_vn": "2026-12-31T20:00:00+07:00",
+    "live_job_currently_paused_on_vps": false,
+    "serving_files_count": 28,
+    "serving_28_manifest_sha16": "2da443c2887ca9aa",
+    "latest_checkpoint_name": "20261227_020000__pre_retrain",
+    "latest_checkpoint_sha16": "87b9de72d1e4a38b",
+    "checkpoint_matches_live_28": false,
+    "pause_patch_apply_check_ok": true,
+    "watcher_0220_confirmed": true,
+    "manual_restore_approver_pre_0500_confirmed": false,
+    "auto_restore_allowed": false,
+    "gate_decision": "HOLD_SWITCH_TO_B_PAUSE_ONLY_0301",
+    "missing_conditions": [
+      "CHECKPOINT_DOES_NOT_MATCH_LIVE_28_SERVING",
+      "MISSING_PRE_0500_MANUAL_RESTORE_APPROVER"
+    ],
+    "plan_b_status": "NOT_DEPLOYED",
+    "vietnix_writes_performed": 0
+  },
+  "security_scan": {
+    "ipv4_hits": 0,
+    "root_hits": 0,
+    "email_hits": 0,
+    "secret_hits": 0,
+    "forbidden_phrase_hits": 0,
+    "clean": true
+  }
+}

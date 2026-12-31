@@ -1,0 +1,51 @@
+{
+  "version": "V11406",
+  "audit_date_vn": "2026-12-31",
+  "critic_role": "research_subagent_team5_blind_2_pass",
+  "verdict": "PASS_WITH_NOTES",
+  "pass_1_completed": true,
+  "pass_2_completed": true,
+  "hard_data_contradictions": [],
+  "minor_label_notes": [
+    {
+      "id": "CONTRADICTION-01",
+      "topic": "SLOT2_CAP40 changed cells on 428 slice",
+      "detail": "data_integrity.slot2_cap40_changed_cells_428 = 135 (so với A_FIX) vs changed_pair_vs_a = 136 (so với A, do A_FIX lệch A đúng 1 ô tại 2026-09-30 MB).",
+      "resolution": "Ghi rõ cả hai mốc so sánh: 135 vs A_FIX / 136 vs A."
+    },
+    {
+      "id": "NOTE-01",
+      "topic": "F-BT (f0f2529c…) 3 rủi ro đầy đủ",
+      "detail": "Ngoài MT đổi 25/25 ngày và xung đột 2 chiều ML-T1 (L252–282), phải nêu rõ việc lọc Bến Tre sau LIMIT 70 làm co total_draws không đối xứng / thiếu ORDER BY date DESC, region ASC, station ASC, và train–serve skew chuyển tiếp trên MT theo thứ tự retrain 03/01 hoặc Phương án B.",
+      "resolution": "Đã ghi đủ cả 3 rủi ro trong REPORT_V11406.md."
+    },
+    {
+      "id": "NOTE-02",
+      "topic": "Hai cửa sổ 25/25 khác nhau của MT",
+      "detail": "Đội 1/V11404 đo 25/25 ngày Thứ Ba (2026-07-14..2026-12-29); PHIEU_CAI_RIENG_DONG_BO_F_BT_ML_MN_20261231.md đo 25/25 ngày không phải Thứ Ba (2026-12-01..2026-12-30). Cả hai đều đúng do LIMIT 70 (~17 ngày) luôn chứa 2–3 Thứ Ba.",
+      "resolution": "Ghi rõ cả hai phạm vi cửa sổ trong V11406."
+    },
+    {
+      "id": "NOTE-03",
+      "topic": "denominator_note trên score_summary_2026-12-31.json live",
+      "detail": "Vẫn giữ chuỗi tĩnh cũ '5/84 ... 5/82' cho tới khi Owner duyệt áp patch_pilot_v2_1b_dynamic_denominator_note.diff.",
+      "resolution": "Ghi nhận rõ NOT_DEPLOYED."
+    }
+  ],
+  "counterexamples_verified": {
+    "FULL_CAP40": ["2026-12-30 MT (76->38, mất BT)", "2026-12-30 MB (44->91, mất BT)"],
+    "SLOT2_CAP40": ["2026-12-29 MT (khóa #1=24 trượt, bỏ lỡ ca duy nhất FULL_CAP40 thắng BT)"],
+    "P_C1": ["2026-12-31 MB (Opus 39->51 mất BT, tự giáng 39 xuống #2)", "2026-12-29 MT (18->58 mất BT)"],
+    "PHUC_CONSENSUS_2FAM": ["Đảo chiều cửa sổ: +3 ST_off/+3 ST_all/+4 RAW trên 126 ô nhưng -7 ST_all (230 vs 237) và -7 RAW (275 vs 282) trên 428 ô"],
+    "F_BT_ML_SYNC": ["Lan sang MT (25/25 T3 & 25/25 ngày thường do LIMIT 70)", "Xung đột 2 chiều ML-T1 (L252–282)", "Lọc sau LIMIT 70 co total_draws không đối xứng"]
+  },
+  "security_check": {
+    "files_scanned": 8,
+    "ipv4_hits": 0,
+    "root_path_hits": 0,
+    "email_hits": 0,
+    "secret_hits": 0,
+    "forbidden_ready_phrase_hits": 0,
+    "rm12_overclaims": 0
+  }
+}

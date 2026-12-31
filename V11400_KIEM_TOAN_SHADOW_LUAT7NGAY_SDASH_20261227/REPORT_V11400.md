@@ -1655,3 +1655,10 @@ TanPhatAI cần làm: kiểm độc lập `4/4` ca lệch (`bang_66_dong` & `ket
 
 - **Báo cáo đầy đủ `V11405`:** xem [REPORT_V11405.md](../V11405_KET_QUA_NGAY3_3112_FINAL_VS_SHADOW_9_45_20261231/REPORT_V11405.md) (`evidence/` `2` JSON sạch, `0` `.py`).
 - **Tóm tắt:** `31/12` `A_LIVE` `BT 2/3`, `ST≥1 2/2` (`MN 0/2`, `MT 45–07 BT WIN 1/2`, `MB 80–82 BT WIN 1/2`); **`B1` `MB 80–44` trúng cả cặp `2/2` (`ST≥1` cùng `1`)**. Lũy kế `9/45`: `A` `BT 5/9, ST≥1 5/6`; `B1` `BT 4/9, ST≥1 5/6 (+1 raw)`; `B3` `BT 5/9, ST≥1 4/6`. `Pilot v2.1b` `31/12` `GOC BT 3/3` vs `C1 BT 2/3, ST≥1 3/3` (lũy kế `8/82`). `F-539a D+3`, `F-KEY 3/3`, `F-LOCK-MN` ĐẠT; `task-4825` đã chạy `19:20:52 VN` (`paused=false`, chờ Owner duyệt `B`).
+
+---
+
+## 42. Phụ lục cập nhật `31/12 21:10 VN` — Trỏ sang `V11406` (Điều tra tổng lực sau xổ `31/12`, Bậc thang `5` nhánh & Thử cảnh báo ngoài Windows)
+
+- **Báo cáo đầy đủ `V11406`:** xem [REPORT_V11406.md](../V11406_DIEU_TRA_SAU_XO_3112_VA_UNG_VIEN_FINAL_MOI_20261231/REPORT_V11406.md) (`evidence/` `6` JSON sạch, `0` `.py`, phản biện 2 lượt `PASS_WITH_NOTES`).
+- **Tóm tắt:** `MN 31/12` (`28` `Top-30` / `7` không sinh / `4` tầng sau rơi), `SCORE_ALL_100` âm OOS (`−6,67pp`), `2×2×2 MB` (`100% CAP40`), `8/8` Opus (`4/4` đổi `#1` từ shortlist, diff `denominator_note` `RM-15`), bậc thang `5` nhánh (`PHUC_2FAM` đảo chiều `−7 ST_all` trên `428`, khóa `FINAL-SC-V1-LOCKED-20270101`), tách `MB exit 1` (`0` chấm lại), khép `13/13` task, thử thật ngoài Win trên `/tmp` Linux `srv2277540` (`Ca A=0 / Ca B=3`), siết phiếu `B v1.2` (`paused=false`, chờ `P1/P2`).

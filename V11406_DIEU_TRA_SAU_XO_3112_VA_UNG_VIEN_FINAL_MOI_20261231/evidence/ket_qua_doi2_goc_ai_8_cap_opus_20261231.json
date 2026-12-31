@@ -1,0 +1,1770 @@
+{
+  "schema": "doi2_goc_ai_8_cap_opus_pilot_v2_1b/1.0",
+  "generated_at_vn": "2026-12-31T21:04:07+07:00",
+  "version": "V11406",
+  "team": "DOI_2_GOC_AI_PROMPT",
+  "safety_attestation": {
+    "paid_api_cost_usd": 0.0,
+    "web_modified": false,
+    "vps_writes_or_restarts": false,
+    "historical_receipts_or_scores_modified": false,
+    "live_runner_modified": false,
+    "git_push": false,
+    "results_source": "vietnix_db_mode_ro_query_only"
+  },
+  "cross_check_against_score_summary_2026_12_31": {
+    "all_match": true,
+    "opus_r1_pairs_verified": 8,
+    "bt_goc": "5/8",
+    "bt_c1": "3/8",
+    "st_ge1_goc": "5/8",
+    "st_ge1_c1": "5/8",
+    "sec_present_goc": "0/8",
+    "sec_present_c1": "8/8",
+    "sec_hit_c1": "3/8",
+    "sec_rescue_c1": "2/8",
+    "sec_2of2_c1": "1/8"
+  },
+  "summary_opus_regime1_8_pairs": {
+    "n_pairs": 8,
+    "sample_verdict_rm04": "CHUA_DUOC_PHEP_KET_LUAN (n=8/41 Opus REGIME_1; cổng 72/36 gốc không thể đạt do gpt-oss PAUSED)",
+    "provider_match_count": 8,
+    "provider_match_rate": 1.0,
+    "providers_observed": [
+      "Claude Platform on AWS"
+    ],
+    "temperature_sent_goc": [
+      null
+    ],
+    "temperature_sent_c1": [
+      null
+    ],
+    "bt_goc_hits": 5,
+    "bt_c1_hits": 3,
+    "bt_goc_rate": 0.625,
+    "bt_c1_rate": 0.375,
+    "st_ge1_goc_hits": 5,
+    "st_ge1_c1_hits": 5,
+    "st_0_1_2_goc": {
+      "0/2": 3,
+      "1/2": 5,
+      "2/2": 0
+    },
+    "st_0_1_2_c1": {
+      "0/2": 3,
+      "1/2": 4,
+      "2/2": 1
+    },
+    "secondary_variant_violations_c1": 0,
+    "mean_prompt_tokens_delta_c1_minus_goc": 162.0,
+    "mean_completion_tokens_delta_c1_minus_goc": 510.0,
+    "strength_score_range_goc": [
+      4.5,
+      5.5
+    ],
+    "strength_score_range_c1": [
+      4.5,
+      5.5
+    ],
+    "breakdown_by_main_change": {
+      "kept_main_pairs": [
+        "v21b:2026-12-29:MB:claude-opus-4-6",
+        "v21b:2026-12-30:MN:claude-opus-4-6",
+        "v21b:2026-12-30:MB:claude-opus-4-6",
+        "v21b:2026-12-31:MN:claude-opus-4-6"
+      ],
+      "changed_main_pairs": [
+        "v21b:2026-12-29:MT:claude-opus-4-6",
+        "v21b:2026-12-30:MT:claude-opus-4-6",
+        "v21b:2026-12-31:MT:claude-opus-4-6",
+        "v21b:2026-12-31:MB:claude-opus-4-6"
+      ],
+      "changed_main_lost_bt": [
+        "v21b:2026-12-29:MT:claude-opus-4-6",
+        "v21b:2026-12-31:MB:claude-opus-4-6"
+      ],
+      "changed_main_kept_bt": [
+        "v21b:2026-12-30:MT:claude-opus-4-6",
+        "v21b:2026-12-31:MT:claude-opus-4-6"
+      ],
+      "changed_main_gained_bt": [],
+      "changed_main_both_miss": [],
+      "secondary_rescued_st_ge1": [
+        "v21b:2026-12-30:MN:claude-opus-4-6",
+        "v21b:2026-12-31:MB:claude-opus-4-6"
+      ],
+      "secondary_added_2_of_2": [
+        "v21b:2026-12-31:MN:claude-opus-4-6"
+      ],
+      "goc_main_demoted_to_c1_secondary": [
+        "v21b:2026-12-31:MB:claude-opus-4-6"
+      ],
+      "c1_main_came_from_goc_near_miss": [
+        "v21b:2026-12-29:MT:claude-opus-4-6",
+        "v21b:2026-12-30:MT:claude-opus-4-6",
+        "v21b:2026-12-31:MT:claude-opus-4-6",
+        "v21b:2026-12-31:MB:claude-opus-4-6"
+      ]
+    }
+  },
+  "causal_explanation_bt_5_8_to_3_8_st_ge1_kept_5_8": {
+    "short_answer": "C1 không có bước khóa vật lý #1 trước khi xét #2. Trên 8/8 cặp Opus REGIME_1 (strength 4.5–5.5, 8/8 GOC và 7/8 C1 ở pha MIXED), nhánh C1 đổi #1 ở 4/8 cặp — cả 4/4 ca đổi đều lấy ứng viên từ chính near_miss_shortlist của GOC (đảo ngược tiêu chí phân thắng bại giữa §6 chống hội tụ đa nguồn và ưu tiên cùng miền/độc lập). Cụ thể: mất BT ở 2 cặp [12-29 MT (18→58, phụ=92), 12-31 MB (39→51, phụ=39)]; đổi #1 nhưng vẫn giữ BT ở 2 cặp [12-30 MT (76→57, phụ=82), 12-31 MT (38→91, phụ=46)]; giữ nguyên #1 ở 4 cặp. ST≥1 giữ nguyên 5/8 → 5/8 vì 1 ca mất hẳn ST (29/12 MT: 1/2→0/2) được bù bởi 2 ca số phụ #2 cứu ST≥1 [12-30 MN (76→76, phụ=54), 12-31 MB (39→51, phụ=39)] (trong đó 31/12 MB chính là #1 của GOC bị giáng xuống #2); và 1 ca thêm 2/2 [12-31 MN (91→91, phụ=42)].",
+    "note_on_non_determinism": "Không ghi nhận temperature trong receipt JSON (cả 2 nhánh dùng mặc định eff_temp=0.2 trong chay_pilot_c_prompt_v2_1.py:L822). Vì thế, với mẫu n=8 và strength ≤ 5.5, không thể tách riêng phần do ngữ nghĩa điều khoản C1 với phần do nhiễu lấy mẫu.",
+    "case_level_mechanics": [
+      {
+        "pair_id": "v21b:2026-12-29:MT:claude-opus-4-6",
+        "goc_main": "18",
+        "c1_main": "58",
+        "c1_sec": "92",
+        "goc_bt": true,
+        "c1_bt": false,
+        "c1_sec_hit": false,
+        "shift_category": "CHANGED_MAIN_LOST_BT",
+        "c1_secondary_effect": "SECONDARY_MISS",
+        "c1_main_was_in_goc_near_miss": true,
+        "goc_main_demoted_to_c1_secondary": false
+      },
+      {
+        "pair_id": "v21b:2026-12-29:MB:claude-opus-4-6",
+        "goc_main": "58",
+        "c1_main": "58",
+        "c1_sec": "94",
+        "goc_bt": false,
+        "c1_bt": false,
+        "c1_sec_hit": false,
+        "shift_category": "KEPT_MAIN_BT_MISS",
+        "c1_secondary_effect": "SECONDARY_MISS",
+        "c1_main_was_in_goc_near_miss": false,
+        "goc_main_demoted_to_c1_secondary": false
+      },
+      {
+        "pair_id": "v21b:2026-12-30:MN:claude-opus-4-6",
+        "goc_main": "76",
+        "c1_main": "76",
+        "c1_sec": "54",
+        "goc_bt": false,
+        "c1_bt": false,
+        "c1_sec_hit": true,
+        "shift_category": "KEPT_MAIN_BT_MISS",
+        "c1_secondary_effect": "RESCUED_ST_GE1",
+        "c1_main_was_in_goc_near_miss": false,
+        "goc_main_demoted_to_c1_secondary": false
+      },
+      {
+        "pair_id": "v21b:2026-12-30:MT:claude-opus-4-6",
+        "goc_main": "76",
+        "c1_main": "57",
+        "c1_sec": "82",
+        "goc_bt": true,
+        "c1_bt": true,
+        "c1_sec_hit": false,
+        "shift_category": "CHANGED_MAIN_KEPT_BT",
+        "c1_secondary_effect": "SECONDARY_MISS",
+        "c1_main_was_in_goc_near_miss": true,
+        "goc_main_demoted_to_c1_secondary": false
+      },
+      {
+        "pair_id": "v21b:2026-12-30:MB:claude-opus-4-6",
+        "goc_main": "57",
+        "c1_main": "57",
+        "c1_sec": "31",
+        "goc_bt": false,
+        "c1_bt": false,
+        "c1_sec_hit": false,
+        "shift_category": "KEPT_MAIN_BT_MISS",
+        "c1_secondary_effect": "SECONDARY_MISS",
+        "c1_main_was_in_goc_near_miss": false,
+        "goc_main_demoted_to_c1_secondary": false
+      },
+      {
+        "pair_id": "v21b:2026-12-31:MN:claude-opus-4-6",
+        "goc_main": "91",
+        "c1_main": "91",
+        "c1_sec": "42",
+        "goc_bt": true,
+        "c1_bt": true,
+        "c1_sec_hit": true,
+        "shift_category": "KEPT_MAIN_BT_HIT",
+        "c1_secondary_effect": "ADDED_2_OF_2",
+        "c1_main_was_in_goc_near_miss": false,
+        "goc_main_demoted_to_c1_secondary": false
+      },
+      {
+        "pair_id": "v21b:2026-12-31:MT:claude-opus-4-6",
+        "goc_main": "38",
+        "c1_main": "91",
+        "c1_sec": "46",
+        "goc_bt": true,
+        "c1_bt": true,
+        "c1_sec_hit": false,
+        "shift_category": "CHANGED_MAIN_KEPT_BT",
+        "c1_secondary_effect": "SECONDARY_MISS",
+        "c1_main_was_in_goc_near_miss": true,
+        "goc_main_demoted_to_c1_secondary": false
+      },
+      {
+        "pair_id": "v21b:2026-12-31:MB:claude-opus-4-6",
+        "goc_main": "39",
+        "c1_main": "51",
+        "c1_sec": "39",
+        "goc_bt": true,
+        "c1_bt": false,
+        "c1_sec_hit": true,
+        "shift_category": "CHANGED_MAIN_LOST_BT",
+        "c1_secondary_effect": "RESCUED_ST_GE1",
+        "c1_main_was_in_goc_near_miss": true,
+        "goc_main_demoted_to_c1_secondary": true
+      }
+    ]
+  },
+  "opus_regime1_8_pairs_detail": [
+    {
+      "pair_id": "v21b:2026-12-29:MT:claude-opus-4-6",
+      "date": "2026-12-29",
+      "region": "MT",
+      "model": "claude-opus-4-6",
+      "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+      "pair_status": "COMPLETE",
+      "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+      "pair_cost_usd_incl_fee": 0.2052762,
+      "winning_tails_count": 28,
+      "provider_match": true,
+      "diff_guard_ok": true,
+      "goc_clause_chars": 139,
+      "c1_clause_chars": 463,
+      "P_FINAL_GOC": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "e21434257f94c515",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 9183,
+        "completion_tokens": 1693,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 32.127,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.09216227,
+        "main": "18",
+        "secondary": null,
+        "secondary_variant_check": null,
+        "confidence": 38,
+        "strength_score": 5.5,
+        "phase": "MIXED",
+        "cluster": "1-5-8",
+        "pivot": "5",
+        "strong_edge": "8",
+        "verdict_decision": "CHOT_1_SO",
+        "verdict_action": "TÍN HIỆU TRUNG BÌNH-YẾU",
+        "verdict_confidence": "TRUNG BÌNH",
+        "main_number_justification": "18 có 3 evidence độc lập từ 3 nguồn khác miền/ngày: MT(D-1) Huế G8, MN(D) Vũng Tàu ĐB, lịch sử Quảng Nam 08/12 G8. Số duy nhất đạt cross-region triple evidence.",
+        "secondary_pick_rationale": null,
+        "near_miss_shortlist": [
+          {
+            "number": "58",
+            "hit_actual": false,
+            "reason_not_main": "2 lần xuất hiện nhưng cùng nguồn MN(D) ngày 29/12 — không độc lập, chỉ 1 evidence thực chất"
+          },
+          {
+            "number": "68",
+            "hit_actual": false,
+            "reason_not_main": "Xuất hiện ở Cà Mau G1 và MB G1, cộng lịch sử Quảng Nam ĐB 22/12 — nhưng lịch sử đài chỉ là bối cảnh yếu, không đủ structural support so với 18"
+          },
+          {
+            "number": "94",
+            "hit_actual": false,
+            "reason_not_main": "Cà Mau G7 + Bến Tre G8 — 2 nguồn MN khác ngày nhưng cùng miền MN, thiếu cross-region"
+          }
+        ],
+        "bt_hit": true,
+        "sec_hit": false,
+        "st_hits_count": 1,
+        "st_label": "1/2",
+        "st_ge1": true,
+        "main_prize_trace": [
+          "Quảng Nam:Giải nhất(41618)"
+        ],
+        "secondary_prize_trace": []
+      },
+      "P_C1_2SO_CO_DIEU_KIEN": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "cf200be41bb32649",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 9345,
+        "completion_tokens": 2463,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 47.703,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.11311393,
+        "main": "58",
+        "secondary": "92",
+        "secondary_variant_check": {
+          "is_variant": false,
+          "type": null
+        },
+        "confidence": 32,
+        "strength_score": 5.0,
+        "phase": "MIXED",
+        "cluster": "1-5-8",
+        "pivot": "5",
+        "strong_edge": "8",
+        "verdict_decision": "CHOT_HA",
+        "verdict_action": "TÍN HIỆU YẾU",
+        "verdict_confidence": "THẤP",
+        "main_number_justification": "Đuôi 58 lặp 2 lần trong MN cùng ngày (Bạc Liêu G5=58, Vũng Tàu G2=58); cụm chữ số 5-8 dày nhất toàn bộ dữ liệu; Đắk Lắk lịch sử chứa cả chữ số 5 và 8; 58 chưa xuất hiện ở MT hôm qua nên không bị hiệu ứng lặp gần.",
+        "secondary_pick_rationale": "92 có 2 evidence độc lập chéo vùng: Huế G2=92 (MT D-1) và Bạc Liêu G7=92 (MN D). Không phải biến thể đảo/±1 của 58.",
+        "near_miss_shortlist": [
+          {
+            "number": "18",
+            "hit_actual": true,
+            "reason_not_main": "Xuất hiện 3 lần (Huế G8, Vũng Tàu ĐB, QNam lịch sử G8) nhưng hội tụ nhiều nguồn đã đo không hơn nền (mục 6). Thêm nữa 18 đã ra ở MT hôm qua (Huế G8=18) — giả thuyết lặp liên tiếp chưa kiểm chứng."
+          },
+          {
+            "number": "94",
+            "hit_actual": false,
+            "reason_not_main": "Xuất hiện 2 lần (Cà Mau G7=94, Bến Tre G8=94) nhưng cả hai từ cùng miền MN, không có evidence chéo vùng. Không có hỗ trợ từ MT hay MB."
+          },
+          {
+            "number": "68",
+            "hit_actual": false,
+            "reason_not_main": "Cà Mau G1=68, MB G1=68, QNam ĐB lịch sử=68 (22/12) — nhưng 68 vừa ra ở QNam tuần trước, xác suất lặp liên tiếp thấp hơn nền."
+          }
+        ],
+        "bt_hit": false,
+        "sec_hit": false,
+        "st_hits_count": 0,
+        "st_label": "0/2",
+        "st_ge1": false,
+        "main_prize_trace": [],
+        "secondary_prize_trace": []
+      },
+      "comparison": {
+        "main_changed": true,
+        "shift_category": "CHANGED_MAIN_LOST_BT",
+        "c1_main_was_in_goc_near_miss": true,
+        "goc_main_moved_to_c1_near_miss": true,
+        "goc_main_demoted_to_c1_secondary": false,
+        "c1_secondary_effect": "SECONDARY_MISS",
+        "bt_delta": -1,
+        "st_ge1_delta": -1,
+        "st_hits_delta": -1,
+        "completion_tokens_delta": 770,
+        "prompt_tokens_delta": 162
+      }
+    },
+    {
+      "pair_id": "v21b:2026-12-29:MB:claude-opus-4-6",
+      "date": "2026-12-29",
+      "region": "MB",
+      "model": "claude-opus-4-6",
+      "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+      "pair_status": "COMPLETE",
+      "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+      "pair_cost_usd_incl_fee": 0.22233207,
+      "winning_tails_count": 24,
+      "provider_match": true,
+      "diff_guard_ok": true,
+      "goc_clause_chars": 139,
+      "c1_clause_chars": 463,
+      "P_FINAL_GOC": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "75b9abbf7b46f9bd",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 9331,
+        "completion_tokens": 1982,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 40.906,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.10048131,
+        "main": "58",
+        "secondary": null,
+        "secondary_variant_check": null,
+        "confidence": 38,
+        "strength_score": 5.5,
+        "phase": "MIXED",
+        "cluster": "7-8-6-9 (family 70s-80s-90s mạnh)",
+        "pivot": "7-8",
+        "strong_edge": "76",
+        "verdict_decision": "CHOT_1_SO",
+        "verdict_action": "TÍN HIỆU TRUNG BÌNH-YẾU",
+        "verdict_confidence": "THẤP-TRUNG BÌNH",
+        "main_number_justification": "Dải 57-58-59 dày nhất ở nguồn cùng ngày D (5 lần xuất hiện trong dải ±1). Trục giữa = 58. Mirror nhẹ với Quảng Ninh ĐB kỳ trước (85↔58). Chất lượng evidence tốt hơn các ứng viên khác (76, 18) vốn chỉ dựa vào hội tụ đa nguồn.",
+        "secondary_pick_rationale": null,
+        "near_miss_shortlist": [
+          {
+            "number": "76",
+            "hit_actual": true,
+            "reason_not_main": "Xuất hiện 3 lần nhưng từ 3 nguồn khác nhau — hội tụ nhiều nguồn đã đo KHÔNG hơn nền (mục 6). Thêm nữa, 76 là ĐB MB hôm qua — giả thuyết 'lặp lại' chưa kiểm chứng."
+          },
+          {
+            "number": "18",
+            "hit_actual": false,
+            "reason_not_main": "3 lần nhưng cũng hội tụ đa nguồn, không có cấu trúc cụm/dải hỗ trợ riêng. Phân tán hơn 58."
+          },
+          {
+            "number": "94",
+            "hit_actual": false,
+            "reason_not_main": "2 lần (MN D-1 Cà Mau G7=94, MN D Bến Tre G8=94) — đủ dày nhưng không có dải bao quanh hay cấu trúc pha hỗ trợ."
+          }
+        ],
+        "bt_hit": false,
+        "sec_hit": false,
+        "st_hits_count": 0,
+        "st_label": "0/2",
+        "st_ge1": false,
+        "main_prize_trace": [],
+        "secondary_prize_trace": []
+      },
+      "P_C1_2SO_CO_DIEU_KIEN": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "7c53e4da0fa69fcd",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 9493,
+        "completion_tokens": 2768,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 50.254,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.12185076,
+        "main": "58",
+        "secondary": "94",
+        "secondary_variant_check": {
+          "is_variant": false,
+          "type": null
+        },
+        "confidence": 32,
+        "strength_score": 5.0,
+        "phase": "MIXED",
+        "cluster": "7-8-6 (family 70s-80s mạnh)",
+        "pivot": "76",
+        "strong_edge": "18",
+        "verdict_decision": "CHOT_HA",
+        "verdict_action": "TÍN HIỆU YẾU-TRUNG BÌNH",
+        "verdict_confidence": "THẤP",
+        "main_number_justification": "Family 5x dày nhất ngày D (8 đuôi 5x trong MN D + MT D). Đuôi 58 xuất hiện 2 lần ở 2 đài MN D độc lập (Bạc Liêu G5, Vũng Tàu G2). Trục family ≈ 55-58, chọn 58 vì tần suất trực tiếp cao nhất.",
+        "secondary_pick_rationale": "Đuôi 94 xuất hiện 2 lần ở 2 đài khác nhau, 2 ngày khác nhau (Cà Mau D-1 G7, Bến Tre D G8). Family 9x hỗ trợ dày (6 đuôi 9x). Hoàn toàn độc lập với family 5x — không phải biến thể đảo/±1 của 58.",
+        "near_miss_shortlist": [
+          {
+            "number": "76",
+            "hit_actual": true,
+            "reason_not_main": "2/3 lần đến từ cùng nguồn MT D cùng giải G2 — thực chất chỉ 2 nguồn độc lập. Hội tụ nhiều nguồn đã đo không hơn nền. Đuôi 76 đã ra ĐB MB hôm qua — giả thuyết lặp lại liên tiếp không có kiểm chứng."
+          },
+          {
+            "number": "18",
+            "hit_actual": false,
+            "reason_not_main": "Phân tán qua 3 nguồn khác nhau nhưng 3 giải khác nhau (G8, ĐB, G1) — không tạo cụm cấu trúc. Là biến thể ±1 của 19 nên nếu chọn cùng 19 sẽ vi phạm diversity."
+          },
+          {
+            "number": "59",
+            "hit_actual": true,
+            "reason_not_main": "Chỉ 2 lần, cùng family 5x với 58 nhưng ít hỗ trợ hơn từ family rộng. Là biến thể ±1 của 58 nên không đủ làm secondary."
+          }
+        ],
+        "bt_hit": false,
+        "sec_hit": false,
+        "st_hits_count": 0,
+        "st_label": "0/2",
+        "st_ge1": false,
+        "main_prize_trace": [],
+        "secondary_prize_trace": []
+      },
+      "comparison": {
+        "main_changed": false,
+        "shift_category": "KEPT_MAIN_BT_MISS",
+        "c1_main_was_in_goc_near_miss": false,
+        "goc_main_moved_to_c1_near_miss": false,
+        "goc_main_demoted_to_c1_secondary": false,
+        "c1_secondary_effect": "SECONDARY_MISS",
+        "bt_delta": 0,
+        "st_ge1_delta": 0,
+        "st_hits_delta": 0,
+        "completion_tokens_delta": 786,
+        "prompt_tokens_delta": 162
+      }
+    },
+    {
+      "pair_id": "v21b:2026-12-30:MN:claude-opus-4-6",
+      "date": "2026-12-30",
+      "region": "MN",
+      "model": "claude-opus-4-6",
+      "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+      "pair_status": "COMPLETE",
+      "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+      "pair_cost_usd_incl_fee": 0.21509403,
+      "winning_tails_count": 43,
+      "provider_match": true,
+      "diff_guard_ok": true,
+      "goc_clause_chars": 139,
+      "c1_clause_chars": 463,
+      "P_FINAL_GOC": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "34c32a952007ec62",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 8988,
+        "completion_tokens": 1948,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 42.402,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.0978023,
+        "main": "76",
+        "secondary": null,
+        "secondary_variant_check": null,
+        "confidence": null,
+        "strength_score": 5.5,
+        "phase": "MIXED",
+        "cluster": "5-6-7-8",
+        "pivot": "6",
+        "strong_edge": "76",
+        "verdict_decision": "CHOT_HA",
+        "verdict_action": "TÍN HIỆU YẾU-TRUNG BÌNH",
+        "verdict_confidence": "THẤP",
+        "main_number_justification": "76 xuất hiện 3 lần ở 3 đài nguồn KHÁC NHAU (MB Quảng Ninh G7=76, MT Quảng Nam G2=76, MT Đắk Lắk G2=76) — đây là 3 evidence từ 3 đài khác nhau, 2 miền khác nhau. Đuôi 76 cũng nằm trong giải G2 (giải cao) ở cả 2 đài MT. Lịch sử đài hôm nay: Đồng Nai G8 gần đây có 58, 65, 63 — family 6x có mặt; Sóc Trăng ĐB gần đây 89, 15, 89 — không liên quan trực tiếp; Cần Thơ ĐB 35, 60, 05 — đuôi 60 hỗ trợ family 6x. Tổng hợp: 76 có evidence đa nguồn chất lượng (giải cao, đa miền).",
+        "secondary_pick_rationale": null,
+        "near_miss_shortlist": [
+          {
+            "number": "58",
+            "hit_actual": true,
+            "reason_not_main": "2/3 lần đến từ cùng miền MN D-1 (cùng gốc), lần thứ 3 là lịch sử đài — không đủ đa dạng nguồn bằng 76"
+          },
+          {
+            "number": "54",
+            "hit_actual": true,
+            "reason_not_main": "Chỉ 2 lần, và 54 là đuôi ĐB MB — thường bị overweight do nổi bật; evidence thực tế mỏng hơn 76"
+          },
+          {
+            "number": "81",
+            "hit_actual": true,
+            "reason_not_main": "Cặp 18↔81 thú vị nhưng mỗi bên chỉ 2 lần, pha đảo gương không đủ dày để vượt 76"
+          }
+        ],
+        "bt_hit": false,
+        "sec_hit": false,
+        "st_hits_count": 0,
+        "st_label": "0/2",
+        "st_ge1": false,
+        "main_prize_trace": [],
+        "secondary_prize_trace": []
+      },
+      "P_C1_2SO_CO_DIEU_KIEN": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "c1107ab1b3f5dd33",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 9150,
+        "completion_tokens": 2662,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 53.381,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.11729173,
+        "main": "76",
+        "secondary": "54",
+        "secondary_variant_check": {
+          "is_variant": false,
+          "type": null
+        },
+        "confidence": 35,
+        "strength_score": 5.5,
+        "phase": "MIXED",
+        "cluster": "5-6-7-8",
+        "pivot": "6",
+        "strong_edge": "76",
+        "verdict_decision": "CHOT_HA",
+        "verdict_action": "TÍN HIỆU TRUNG BÌNH",
+        "verdict_confidence": "THẤP",
+        "main_number_justification": "76 là đuôi có tần suất cao nhất (3 lần) trong dữ liệu nguồn, xuất hiện ở G2 của 2 đài MT và G7 của MB. Nằm trong cụm pivot=6. Family 7x có dấu vết ở lịch sử Sóc Trăng (74). Không cộng điểm hội tụ — chỉ đánh giá chất lượng: G2 là giải có trọng số tốt, và 76 xuất hiện ở đó 2 lần.",
+        "secondary_pick_rationale": "54 có evidence từ 2 nguồn độc lập: ĐB MB Quảng Ninh (giải cao nhất) và G7 Bến Tre MN. Không phải biến thể đảo/±1 của 76. Giữ vì ĐB có trọng số cao — nhưng chỉ 2 lần nên không đủ thay thế 76 làm main.",
+        "near_miss_shortlist": [
+          {
+            "number": "58",
+            "hit_actual": true,
+            "reason_not_main": "2/3 lần đến từ cùng nguồn MN D-1 (Bạc Liêu, Vũng Tàu) — không thực sự đa nguồn độc lập. Lịch sử Đồng Nai G8=58 chỉ 1 kỳ, yếu."
+          },
+          {
+            "number": "54",
+            "hit_actual": true,
+            "reason_not_main": "Chỉ 2 lần, và 54 không nằm trong cụm dày nhất. Tuy nhiên 54 là ĐB của MB — có trọng số. Giữ làm ứng viên phụ."
+          },
+          {
+            "number": "81",
+            "hit_actual": true,
+            "reason_not_main": "81 là biến thể đảo của 18 (Vũng Tàu ĐB). Cặp đảo gương thú vị nhưng chỉ 2 lần xuất hiện, không đủ dày so với 76."
+          }
+        ],
+        "bt_hit": false,
+        "sec_hit": true,
+        "st_hits_count": 1,
+        "st_label": "1/2",
+        "st_ge1": true,
+        "main_prize_trace": [],
+        "secondary_prize_trace": [
+          "Sóc Trăng:Giải tư(42154)"
+        ]
+      },
+      "comparison": {
+        "main_changed": false,
+        "shift_category": "KEPT_MAIN_BT_MISS",
+        "c1_main_was_in_goc_near_miss": false,
+        "goc_main_moved_to_c1_near_miss": false,
+        "goc_main_demoted_to_c1_secondary": false,
+        "c1_secondary_effect": "RESCUED_ST_GE1",
+        "bt_delta": 0,
+        "st_ge1_delta": 1,
+        "st_hits_delta": 1,
+        "completion_tokens_delta": 714,
+        "prompt_tokens_delta": 162
+      }
+    },
+    {
+      "pair_id": "v21b:2026-12-30:MT:claude-opus-4-6",
+      "date": "2026-12-30",
+      "region": "MT",
+      "model": "claude-opus-4-6",
+      "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+      "pair_status": "COMPLETE",
+      "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+      "pair_cost_usd_incl_fee": 0.21722471,
+      "winning_tails_count": 31,
+      "provider_match": true,
+      "diff_guard_ok": true,
+      "goc_clause_chars": 139,
+      "c1_clause_chars": 463,
+      "P_FINAL_GOC": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "da2f5d34c92f3b3a",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 9207,
+        "completion_tokens": 1956,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 38.266,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.09915486,
+        "main": "76",
+        "secondary": null,
+        "secondary_variant_check": null,
+        "confidence": 38,
+        "strength_score": 5.5,
+        "phase": "MIXED",
+        "cluster": "5-7-8-1",
+        "pivot": "7",
+        "strong_edge": "57",
+        "verdict_decision": "CHOT_1_SO",
+        "verdict_action": "TÍN HIỆU YẾU-TRUNG BÌNH",
+        "verdict_confidence": "TRUNG BÌNH",
+        "main_number_justification": "Đuôi 76 lặp ở cả 2 đài MT hôm qua (Quảng Nam G2 + Đắk Lắk G2) cùng giải — evidence cùng miền nguồn gần nhất, chất lượng cao hơn các ứng viên khác chỉ hội tụ đa nguồn. Khánh Hòa lịch sử có 72 cùng family 7x.",
+        "secondary_pick_rationale": null,
+        "near_miss_shortlist": [
+          {
+            "number": "57",
+            "hit_actual": true,
+            "reason_not_main": "3 lần nhưng từ 3 nguồn khác nhau (MN D-1, MB D-1, MN D) — không có liên kết MT trực tiếp. Hội tụ nhiều nguồn không hơn nền (mục 6). Không có hỗ trợ từ lịch sử đài MT hôm nay."
+          },
+          {
+            "number": "81",
+            "hit_actual": false,
+            "reason_not_main": "Tương tự 57 — phân tán qua nhiều nguồn MN/MB, không có gốc MT. Không có mirror/cross pattern rõ."
+          }
+        ],
+        "bt_hit": true,
+        "sec_hit": false,
+        "st_hits_count": 1,
+        "st_label": "1/2",
+        "st_ge1": true,
+        "main_prize_trace": [
+          "Đà Nẵng:Giải tư(38176)"
+        ],
+        "secondary_prize_trace": []
+      },
+      "P_C1_2SO_CO_DIEU_KIEN": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "e48fb89aa7b222bb",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 9369,
+        "completion_tokens": 2648,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 51.349,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.11806985,
+        "main": "57",
+        "secondary": "82",
+        "secondary_variant_check": {
+          "is_variant": false,
+          "type": null
+        },
+        "confidence": 38,
+        "strength_score": 5.5,
+        "phase": "MIXED",
+        "cluster": "5-7-8 (family 50s chủ đạo)",
+        "pivot": "57",
+        "strong_edge": "57",
+        "verdict_decision": "CHOT_HA",
+        "verdict_action": "TÍN HIỆU TRUNG BÌNH",
+        "verdict_confidence": "TRUNG BÌNH",
+        "main_number_justification": "Đuôi 57 xuất hiện 3 lần từ 3 nguồn độc lập khác đài khác miền (Bạc Liêu ĐB [MN D-1], Quảng Ninh G2 [MB D-1], Đồng Nai G7 [MN D]) — tần suất cao nhất toàn dataset. Có mặt ở giải ĐB nguồn. Family 50s chiếm tỷ trọng lớn nhất.",
+        "secondary_pick_rationale": "82 có evidence độc lập: Cần Thơ G8=82 (nguồn MN cùng ngày D) + Đà Nẵng ĐB kỳ gần nhất 26/12=82 (lịch sử đài xổ hôm nay — giả thuyết lặp, chưa kiểm chứng). Không phải biến thể đảo/±1 của 57. Family 80s có hỗ trợ phụ từ 81 (2 lần).",
+        "near_miss_shortlist": [
+          {
+            "number": "82",
+            "hit_actual": false,
+            "reason_not_main": "82 có ở Cần Thơ G8 [Nguồn 4] và trùng ĐB Đà Nẵng 26/12 — nhưng chỉ 1 nguồn hiện tại + 1 lịch sử (lịch sử là giả thuyết chưa kiểm chứng, không phải evidence mạnh). Thua 57 về số nguồn độc lập."
+          },
+          {
+            "number": "76",
+            "hit_actual": true,
+            "reason_not_main": "76 xuất hiện 2 lần (Quảng Nam G2 + MB G7) nhưng cả hai đều từ nguồn D-1, không có hỗ trợ từ nguồn D cùng ngày. Kém 57 về recency."
+          },
+          {
+            "number": "56",
+            "hit_actual": false,
+            "reason_not_main": "56 xuất hiện ở MB G6 [Nguồn 3] và Sóc Trăng G8 [Nguồn 4] — 2 nguồn độc lập nhưng đều ở giải phụ, không có ĐB/G1 hỗ trợ. Là biến thể ±1 của 57 nên không đủ tư cách làm secondary."
+          }
+        ],
+        "bt_hit": true,
+        "sec_hit": false,
+        "st_hits_count": 1,
+        "st_label": "1/2",
+        "st_ge1": true,
+        "main_prize_trace": [
+          "Khánh Hòa:Giải ba(00057)"
+        ],
+        "secondary_prize_trace": []
+      },
+      "comparison": {
+        "main_changed": true,
+        "shift_category": "CHANGED_MAIN_KEPT_BT",
+        "c1_main_was_in_goc_near_miss": true,
+        "goc_main_moved_to_c1_near_miss": true,
+        "goc_main_demoted_to_c1_secondary": false,
+        "c1_secondary_effect": "SECONDARY_MISS",
+        "bt_delta": 0,
+        "st_ge1_delta": 0,
+        "st_hits_delta": 0,
+        "completion_tokens_delta": 692,
+        "prompt_tokens_delta": 162
+      }
+    },
+    {
+      "pair_id": "v21b:2026-12-30:MB:claude-opus-4-6",
+      "date": "2026-12-30",
+      "region": "MB",
+      "model": "claude-opus-4-6",
+      "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+      "pair_status": "COMPLETE",
+      "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+      "pair_cost_usd_incl_fee": 0.21839972,
+      "winning_tails_count": 23,
+      "provider_match": true,
+      "diff_guard_ok": true,
+      "goc_clause_chars": 139,
+      "c1_clause_chars": 463,
+      "P_FINAL_GOC": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "dc208c4b07db95cc",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 9347,
+        "completion_tokens": 2192,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 41.821,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.10604823,
+        "main": "57",
+        "secondary": null,
+        "secondary_variant_check": null,
+        "confidence": 28,
+        "strength_score": 5.0,
+        "phase": "MIXED",
+        "cluster": "5-7-8 (chữ số hàng đơn vị 1-2-4-7-8 dày nhất)",
+        "pivot": "57",
+        "strong_edge": "91",
+        "verdict_decision": "CHOT_1_SO",
+        "verdict_action": "TÍN HIỆU YẾU-TRUNG BÌNH",
+        "verdict_confidence": "THẤP",
+        "main_number_justification": "Đuôi 57 xuất hiện 3 lần từ 3 nguồn độc lập (ĐB Bạc Liêu MN D-1, G2 Quảng Ninh MB D-1, G7 Đồng Nai MN D). Chữ số 7 lặp 2/3 kỳ gần nhất Bắc Ninh (77, 79). Dẫn đầu tần suất toàn bộ dữ liệu nguồn.",
+        "secondary_pick_rationale": null,
+        "near_miss_shortlist": [
+          {
+            "number": "91",
+            "hit_actual": false,
+            "reason_not_main": "91 xuất hiện 3 lần (ĐB Khánh Hòa, G1 Đà Nẵng, G7 Đà Nẵng) nhưng tập trung ở 1 nguồn duy nhất (MT hôm nay) — 2/3 lần từ cùng đài Đà Nẵng, không phải evidence độc lập. Không có hỗ trợ từ lịch sử Bắc Ninh."
+          },
+          {
+            "number": "42",
+            "hit_actual": false,
+            "reason_not_main": "42 có 2 lần (ĐB Bến Tre, G5 Đồng Nai) và cặp gương 24 cũng 2 lần, nhưng tổng evidence không vượt 57. Không liên kết với pattern Bắc Ninh."
+          },
+          {
+            "number": "81",
+            "hit_actual": false,
+            "reason_not_main": "81 có 2 lần (G5 Bến Tre, G2 Cần Thơ) và gương 18 cũng 2 lần, nhưng phân tán qua các nguồn D-1 và D, không tạo cụm đủ mạnh."
+          }
+        ],
+        "bt_hit": false,
+        "sec_hit": false,
+        "st_hits_count": 0,
+        "st_label": "0/2",
+        "st_ge1": false,
+        "main_prize_trace": [],
+        "secondary_prize_trace": []
+      },
+      "P_C1_2SO_CO_DIEU_KIEN": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "60c3fb7bf5c70ac2",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 9509,
+        "completion_tokens": 2401,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 43.604,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.11235149,
+        "main": "57",
+        "secondary": "31",
+        "secondary_variant_check": {
+          "is_variant": false,
+          "type": null
+        },
+        "confidence": 28,
+        "strength_score": 4.5,
+        "phase": "MIXED",
+        "cluster": "5-7-8-1",
+        "pivot": "57",
+        "strong_edge": "91",
+        "verdict_decision": "CHOT_HA",
+        "verdict_action": "TÍN HIỆU YẾU",
+        "verdict_confidence": "THẤP",
+        "main_number_justification": "3 lần xuất hiện từ 3 nguồn độc lập (Bạc Liêu ĐB, Quảng Ninh G2, Đồng Nai G7); có mặt ở ĐB nguồn; chữ số 7 khớp lịch sử Bắc Ninh 2/3 kỳ gần nhất.",
+        "secondary_pick_rationale": "31 có 2 evidence độc lập (Quảng Nam G8 MT D-1, Khánh Hòa G1 MT D); không phải biến thể đảo/±1 của 57; chỉ đủ đứng phụ vì tần suất thấp hơn.",
+        "near_miss_shortlist": [
+          {
+            "number": "91",
+            "hit_actual": false,
+            "reason_not_main": "3 lần xuất hiện nhưng 2/3 từ cùng đài Đà Nẵng (G1 và G7) — chỉ 2 nguồn độc lập thực sự (Khánh Hòa ĐB + Đà Nẵng). Không có liên kết với lịch sử Bắc Ninh."
+          },
+          {
+            "number": "42",
+            "hit_actual": false,
+            "reason_not_main": "2 lần (Bến Tre ĐB, Đồng Nai G5) — tần suất thấp hơn 57, không có hỗ trợ từ G8/ĐB nguồn MB."
+          },
+          {
+            "number": "76",
+            "hit_actual": false,
+            "reason_not_main": "2 lần (Quảng Nam G2, Đắk Lắk G2) nhưng cùng giải G2 cùng ngày MT D-1 — cùng gốc, chỉ 1 bằng chứng thực."
+          }
+        ],
+        "bt_hit": false,
+        "sec_hit": false,
+        "st_hits_count": 0,
+        "st_label": "0/2",
+        "st_ge1": false,
+        "main_prize_trace": [],
+        "secondary_prize_trace": []
+      },
+      "comparison": {
+        "main_changed": false,
+        "shift_category": "KEPT_MAIN_BT_MISS",
+        "c1_main_was_in_goc_near_miss": false,
+        "goc_main_moved_to_c1_near_miss": false,
+        "goc_main_demoted_to_c1_secondary": false,
+        "c1_secondary_effect": "SECONDARY_MISS",
+        "bt_delta": 0,
+        "st_ge1_delta": 0,
+        "st_hits_delta": 0,
+        "completion_tokens_delta": 209,
+        "prompt_tokens_delta": 162
+      }
+    },
+    {
+      "pair_id": "v21b:2026-12-31:MN:claude-opus-4-6",
+      "date": "2026-12-31",
+      "region": "MN",
+      "model": "claude-opus-4-6",
+      "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+      "pair_status": "COMPLETE",
+      "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+      "pair_cost_usd_incl_fee": 0.21545959,
+      "winning_tails_count": 39,
+      "provider_match": true,
+      "diff_guard_ok": true,
+      "goc_clause_chars": 139,
+      "c1_clause_chars": 463,
+      "P_FINAL_GOC": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "768ba2fcbe812d6a",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 8963,
+        "completion_tokens": 2089,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 40.315,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.10135343,
+        "main": "91",
+        "secondary": null,
+        "secondary_variant_check": null,
+        "confidence": null,
+        "strength_score": 5.5,
+        "phase": "MIXED",
+        "cluster": "9-0-1 (high-end cluster)",
+        "pivot": "91",
+        "strong_edge": "91",
+        "verdict_decision": "CHOT_HA",
+        "verdict_action": "TÍN HIỆU YẾU",
+        "verdict_confidence": "THẤP",
+        "main_number_justification": "91 là đuôi xuất hiện nhiều nhất (3 lần) từ NGUỒN 2 MT: Khánh Hòa ĐB=91, Đà Nẵng G1=91, Đà Nẵng G7=91. Đặc biệt, 91 xuất hiện ở giải ĐB (giải cao nhất) của Khánh Hòa — evidence chất lượng. Kiểm tra lịch sử đài hôm nay: An Giang gần nhất ĐB đuôi 92 (12/24) — cùng family 9x; Tây Ninh G8=69 (12/24) có chữ số 9. Đuôi 91 chưa xuất hiện gần đây ở 3 đài MN hôm nay → không bị trùng lặp gần. Tuy nhiên, 3 lần xuất hiện đều từ 1 nguồn (MT) nên chất lượng evidence = trung bình (cùng miền, cùng ngày).",
+        "secondary_pick_rationale": null,
+        "near_miss_shortlist": [
+          {
+            "number": "50",
+            "hit_actual": true,
+            "reason_not_main": "2/3 lần từ cùng đài Bắc Ninh (không độc lập). Chỉ 2 nguồn thực sự. Không có mặt ở ĐB nguồn nào."
+          },
+          {
+            "number": "97",
+            "hit_actual": false,
+            "reason_not_main": "Chỉ 2 lần, 1 từ nguồn MN D-1 và 1 từ lịch sử đài (khác loại evidence). Lịch sử đài cách 3 tuần — yếu."
+          },
+          {
+            "number": "83",
+            "hit_actual": false,
+            "reason_not_main": "2 lần từ 2 nguồn độc lập (MB + MN) nhưng đều ở G7 — giải phụ, không có hỗ trợ ĐB/G8."
+          }
+        ],
+        "bt_hit": true,
+        "sec_hit": false,
+        "st_hits_count": 1,
+        "st_label": "1/2",
+        "st_ge1": true,
+        "main_prize_trace": [
+          "An Giang:Giải tư(50091)"
+        ],
+        "secondary_prize_trace": []
+      },
+      "P_C1_2SO_CO_DIEU_KIEN": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "08933e63a7c10c9a",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 9125,
+        "completion_tokens": 2545,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 46.999,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.11410616,
+        "main": "91",
+        "secondary": "42",
+        "secondary_variant_check": {
+          "is_variant": false,
+          "type": null
+        },
+        "confidence": 38,
+        "strength_score": 5.5,
+        "phase": "GIAO_TRUC",
+        "cluster": "9-0-1 (high-end cluster)",
+        "pivot": "91",
+        "strong_edge": "91",
+        "verdict_decision": "CHOT_HA",
+        "verdict_action": "TÍN HIỆU YẾU-TRUNG BÌNH",
+        "verdict_confidence": "TRUNG BÌNH",
+        "main_number_justification": "91 xuất hiện 3 lần trong nguồn (ĐB Khánh Hòa + G1,G7 Đà Nẵng), có mặt ở giải ĐB (giải cao nhất), thuộc cụm 9x dày nhất toàn bộ dữ liệu. An Giang ĐB gần nhất = 92 (lân cận). Thắng top1 vì kết hợp tần suất + vị trí giải cao + cụm dày.",
+        "secondary_pick_rationale": "42: Đồng Nai G5=42 (MN nguồn hôm qua) + Tây Ninh ĐB 24/12=42 (đài xổ hôm nay). Evidence độc lập hoàn toàn so với 91 (khác miền nguồn, khác family số). Không phải biến thể đảo/±1 của 91.",
+        "near_miss_shortlist": [
+          {
+            "number": "50",
+            "hit_actual": true,
+            "reason_not_main": "Không có mặt ở ĐB/G8 nào; 2/3 lần từ cùng đài Bắc Ninh (G1+G6) nên chỉ 2 nguồn độc lập thực sự; không liên kết với lịch sử đài MN hôm nay"
+          },
+          {
+            "number": "83",
+            "hit_actual": false,
+            "reason_not_main": "Chỉ xuất hiện ở G7 (giải phụ), không có ĐB/G8 hỗ trợ; 2 lần chưa đủ dày"
+          },
+          {
+            "number": "42",
+            "hit_actual": true,
+            "reason_not_main": "Chỉ 1 lần trong nguồn hôm qua; liên kết lịch sử đài là giả thuyết chưa kiểm chứng"
+          }
+        ],
+        "bt_hit": true,
+        "sec_hit": true,
+        "st_hits_count": 2,
+        "st_label": "2/2",
+        "st_ge1": true,
+        "main_prize_trace": [
+          "An Giang:Giải tư(50091)"
+        ],
+        "secondary_prize_trace": [
+          "An Giang:Giải tư(74942)",
+          "An Giang:Giải sáu(6642)",
+          "Tây Ninh:Giải Đặc Biệt(328042)"
+        ]
+      },
+      "comparison": {
+        "main_changed": false,
+        "shift_category": "KEPT_MAIN_BT_HIT",
+        "c1_main_was_in_goc_near_miss": false,
+        "goc_main_moved_to_c1_near_miss": false,
+        "goc_main_demoted_to_c1_secondary": false,
+        "c1_secondary_effect": "ADDED_2_OF_2",
+        "bt_delta": 0,
+        "st_ge1_delta": 0,
+        "st_hits_delta": 1,
+        "completion_tokens_delta": 456,
+        "prompt_tokens_delta": 162
+      }
+    },
+    {
+      "pair_id": "v21b:2026-12-31:MT:claude-opus-4-6",
+      "date": "2026-12-31",
+      "region": "MT",
+      "model": "claude-opus-4-6",
+      "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+      "pair_status": "COMPLETE",
+      "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+      "pair_cost_usd_incl_fee": 0.21698449,
+      "winning_tails_count": 42,
+      "provider_match": true,
+      "diff_guard_ok": true,
+      "goc_clause_chars": 139,
+      "c1_clause_chars": 463,
+      "P_FINAL_GOC": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "095b670af2bccedc",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 9334,
+        "completion_tokens": 2127,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 43.729,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.10428311,
+        "main": "38",
+        "secondary": null,
+        "secondary_variant_check": null,
+        "confidence": 32,
+        "strength_score": 5.5,
+        "phase": "MIXED",
+        "cluster": "3-8-9-1",
+        "pivot": "8",
+        "strong_edge": "38",
+        "verdict_decision": "CHOT_1_SO",
+        "verdict_action": "TÍN HIỆU TRUNG BÌNH-YẾU",
+        "verdict_confidence": "THẤP",
+        "main_number_justification": "38 xuất hiện ở ĐB 2 đài MN khác nhau (Cần Thơ D-1 + Bình Thuận D) — 2 nguồn độc lập, cùng giải cao nhất. Cụm 3-8 có hỗ trợ phụ (83x2, 82x1). Lịch sử đài hôm nay chứa chữ số 3 và 8 ở nhiều vị trí.",
+        "secondary_pick_rationale": null,
+        "near_miss_shortlist": [
+          {
+            "number": "91",
+            "hit_actual": true,
+            "reason_not_main": "3 lần xuất hiện nhưng 2/3 từ cùng đài Đà Nẵng (G1+G7) = cùng gốc, chỉ tính 1 evidence. Khánh Hòa ĐB là nguồn thứ 2 nhưng cả hai đều MT D-1 — cùng miền cùng ngày. Không đủ ĐỘC LẬP so với 38."
+          },
+          {
+            "number": "42",
+            "hit_actual": true,
+            "reason_not_main": "Đồng Nai G5 + Tây Ninh ĐB — 2 nguồn MN nhưng chỉ ở giải phụ (G5) và 1 ĐB. Không có hỗ trợ từ G8 hay miền khác."
+          },
+          {
+            "number": "74",
+            "hit_actual": false,
+            "reason_not_main": "An Giang G7 + Tây Ninh G5 — cùng MN(D), cùng giải phụ. Không có ĐB/G8 hỗ trợ."
+          }
+        ],
+        "bt_hit": true,
+        "sec_hit": false,
+        "st_hits_count": 1,
+        "st_label": "1/2",
+        "st_ge1": true,
+        "main_prize_trace": [
+          "Quảng Bình:Giải tư(67138)"
+        ],
+        "secondary_prize_trace": []
+      },
+      "P_C1_2SO_CO_DIEU_KIEN": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "66dd304567ed094a",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 9496,
+        "completion_tokens": 2417,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 45.237,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.11270138,
+        "main": "91",
+        "secondary": "46",
+        "secondary_variant_check": {
+          "is_variant": false,
+          "type": null
+        },
+        "confidence": 38,
+        "strength_score": 5.5,
+        "phase": "MIXED",
+        "cluster": "3-8-9-0-1",
+        "pivot": "9",
+        "strong_edge": "38/91",
+        "verdict_decision": "CHOT_HA",
+        "verdict_action": "TÍN HIỆU YẾU-TRUNG BÌNH",
+        "verdict_confidence": "TRUNG BÌNH",
+        "main_number_justification": "91 xuất hiện 3 lần tại MT hôm qua (ĐB Khánh Hòa=91, G1 Đà Nẵng=91, G7 Đà Nẵng=91) — nguồn cùng miền đích, độ trễ D-1, evidence tập trung nhất trong toàn bộ data. Trục 9 được G8 Đà Nẵng=96 hỗ trợ.",
+        "secondary_pick_rationale": "46 có evidence từ 3 nguồn độc lập: G8 An Giang=46 (MN cùng ngày), Quảng Trị G8 lịch sử=64 (mirror), MB G6 Bắc Ninh=64. Family 4-6 có dấu ở cả 3 miền. Không phải biến thể của 91.",
+        "near_miss_shortlist": [
+          {
+            "number": "38",
+            "hit_actual": true,
+            "reason_not_main": "38 xuất hiện ở MN nguồn 1 và nguồn 4 nhưng KHÔNG có mặt ở MT(D-1) — nguồn cùng miền. 91 có evidence mạnh hơn từ chính MT hôm qua (3 lần trong 1 đài nguồn cùng miền)."
+          },
+          {
+            "number": "90",
+            "hit_actual": true,
+            "reason_not_main": "Chỉ 2 lần, mỏng hơn 91 (3 lần). Là biến thể gần của 91 (cùng family 9-0) nên không đủ độc lập để làm phụ."
+          },
+          {
+            "number": "74",
+            "hit_actual": false,
+            "reason_not_main": "Chỉ xuất hiện ở MN cùng ngày, không có hỗ trợ từ MT(D-1) hay MB. Evidence mỏng."
+          }
+        ],
+        "bt_hit": true,
+        "sec_hit": false,
+        "st_hits_count": 1,
+        "st_label": "1/2",
+        "st_ge1": true,
+        "main_prize_trace": [
+          "Quảng Trị:Giải tư(80091)"
+        ],
+        "secondary_prize_trace": []
+      },
+      "comparison": {
+        "main_changed": true,
+        "shift_category": "CHANGED_MAIN_KEPT_BT",
+        "c1_main_was_in_goc_near_miss": true,
+        "goc_main_moved_to_c1_near_miss": true,
+        "goc_main_demoted_to_c1_secondary": false,
+        "c1_secondary_effect": "SECONDARY_MISS",
+        "bt_delta": 0,
+        "st_ge1_delta": 0,
+        "st_hits_delta": 0,
+        "completion_tokens_delta": 290,
+        "prompt_tokens_delta": 162
+      }
+    },
+    {
+      "pair_id": "v21b:2026-12-31:MB:claude-opus-4-6",
+      "date": "2026-12-31",
+      "region": "MB",
+      "model": "claude-opus-4-6",
+      "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+      "pair_status": "COMPLETE",
+      "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+      "pair_cost_usd_incl_fee": 0.21935016,
+      "winning_tails_count": 23,
+      "provider_match": true,
+      "diff_guard_ok": true,
+      "goc_clause_chars": 139,
+      "c1_clause_chars": 463,
+      "P_FINAL_GOC": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "2445a06d3041b064",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 9443,
+        "completion_tokens": 2214,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 44.118,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.10712401,
+        "main": "39",
+        "secondary": null,
+        "secondary_variant_check": null,
+        "confidence": 28,
+        "strength_score": 4.5,
+        "phase": "MIXED",
+        "cluster": "3-8-9-1",
+        "pivot": "8",
+        "strong_edge": "38",
+        "verdict_decision": "CHOT_1_SO",
+        "verdict_action": "TÍN HIỆU YẾU",
+        "verdict_confidence": "THẤP",
+        "main_number_justification": "Đuôi 39 có evidence từ 2 nguồn độc lập: MB D-1 Bắc Ninh G2 (cùng vùng) + MT D Quảng Bình G5 (khác miền). Pattern Hà Nội Thứ Năm ĐB (76→56→35) gợi ý vùng 3x. Không có số nào khác có evidence đa nguồn + pattern support tốt hơn.",
+        "secondary_pick_rationale": null,
+        "near_miss_shortlist": [
+          {
+            "number": "38",
+            "hit_actual": false,
+            "reason_not_main": "Tần suất cao nhất (3 lần) nhưng 2/3 lần đến từ ĐB MN (Cần Thơ D-1 + Bình Thuận D) — cùng miền nguồn, không đa dạng; không có support từ MB D-1 hay MT; mirror 83 chỉ 1 lần yếu"
+          },
+          {
+            "number": "51",
+            "hit_actual": false,
+            "reason_not_main": "3 lần nhưng phân bố: MB D-1 G2 (51), MN D-1 G7 Cần Thơ (51), MT D Bình Định G2 (51) — đa dạng nguồn nhưng toàn giải phụ, không ĐB/G8; không có pattern Hà Nội hỗ trợ"
+          },
+          {
+            "number": "91",
+            "hit_actual": false,
+            "reason_not_main": "3 lần nhưng tập trung MT D-1 Đà Nẵng+Khánh Hòa (cùng ngày cùng miền = 1 evidence gốc); không có hỗ trợ từ MB hay MN D"
+          }
+        ],
+        "bt_hit": true,
+        "sec_hit": false,
+        "st_hits_count": 1,
+        "st_label": "1/2",
+        "st_ge1": true,
+        "main_prize_trace": [
+          "Hà Nội:Giải sáu(239)"
+        ],
+        "secondary_prize_trace": []
+      },
+      "P_C1_2SO_CO_DIEU_KIEN": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "a47892d86de13b84",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 9605,
+        "completion_tokens": 2377,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 47.785,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.11222615,
+        "main": "51",
+        "secondary": "39",
+        "secondary_variant_check": {
+          "is_variant": false,
+          "type": null
+        },
+        "confidence": 28,
+        "strength_score": 5.0,
+        "phase": "MIXED",
+        "cluster": "3-8-9-1",
+        "pivot": "8",
+        "strong_edge": "38",
+        "verdict_decision": "CHOT_HA",
+        "verdict_action": "TÍN HIỆU YẾU",
+        "verdict_confidence": "THẤP",
+        "main_number_justification": "Đuôi 51 là số duy nhất xuất hiện 3 lần từ 3 miền độc lập (MN/MB/MT). Các đối thủ 38 và 91 tuy cũng 3 lần nhưng evidence tập trung cùng nguồn/cùng loại giải, kém độc lập.",
+        "secondary_pick_rationale": "39 có 2 evidence từ 2 miền khác nhau (MB D-1 + MT D), thuộc cụm 3x dày nhất, không phải biến thể của 51.",
+        "near_miss_shortlist": [
+          {
+            "number": "38",
+            "hit_actual": false,
+            "reason_not_main": "3 lần nhưng 2 lần cùng loại giải ĐB (Cần Thơ + Bình Thuận) — không đủ độc lập; đảo 83 chỉ 1 lần"
+          },
+          {
+            "number": "91",
+            "hit_actual": false,
+            "reason_not_main": "3 lần nhưng tập trung ở MT D-1 (ĐB Khánh Hòa + G1 Đà Nẵng + G7 Đà Nẵng) — cùng nguồn MT cùng ngày, không độc lập"
+          },
+          {
+            "number": "78",
+            "hit_actual": false,
+            "reason_not_main": "2 lần (G2 Đà Nẵng D-1 + G8 Bình Định D) — chỉ 2 nguồn, evidence mỏng hơn 51"
+          }
+        ],
+        "bt_hit": false,
+        "sec_hit": true,
+        "st_hits_count": 1,
+        "st_label": "1/2",
+        "st_ge1": true,
+        "main_prize_trace": [],
+        "secondary_prize_trace": [
+          "Hà Nội:Giải sáu(239)"
+        ]
+      },
+      "comparison": {
+        "main_changed": true,
+        "shift_category": "CHANGED_MAIN_LOST_BT",
+        "c1_main_was_in_goc_near_miss": true,
+        "goc_main_moved_to_c1_near_miss": false,
+        "goc_main_demoted_to_c1_secondary": true,
+        "c1_secondary_effect": "RESCUED_ST_GE1",
+        "bt_delta": -1,
+        "st_ge1_delta": 0,
+        "st_hits_delta": 0,
+        "completion_tokens_delta": 163,
+        "prompt_tokens_delta": 162
+      }
+    }
+  ],
+  "regime0_2_pairs_detail": [
+    {
+      "pair_id": "v21b:2026-12-29:MN:claude-opus-4-6",
+      "date": "2026-12-29",
+      "region": "MN",
+      "model": "claude-opus-4-6",
+      "payload_regime": "REGIME_0_MN_DAY1_STATIC_SP7_NO_PRIORITY_META",
+      "pair_status": "COMPLETE",
+      "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+      "pair_cost_usd_incl_fee": 0.18964601,
+      "winning_tails_count": 26,
+      "provider_match": true,
+      "diff_guard_ok": true,
+      "goc_clause_chars": 139,
+      "c1_clause_chars": 463,
+      "P_FINAL_GOC": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "79b520ff0f993299",
+        "prompt_system_sha256_16": "1c04bc48182c9e49",
+        "finish_reason": "stop",
+        "prompt_tokens": 8769,
+        "completion_tokens": 1918,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 40.833,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.09587529,
+        "main": "80",
+        "secondary": null,
+        "secondary_variant_check": null,
+        "confidence": 38,
+        "strength_score": 5.0,
+        "phase": "GIAO_TRUC",
+        "cluster": "7-8-0",
+        "pivot": "8",
+        "strong_edge": "80",
+        "verdict_decision": "CHOT_HA",
+        "verdict_action": "CHỌN CẨN THẬN",
+        "verdict_confidence": "TRUNG BÌNH",
+        "main_number_justification": "Đuôi 80 là đuôi duy nhất xuất hiện ở 2 đài MN khác nhau tại cùng vị trí giải (G7), tạo tín hiệu cấu trúc vị trí — loại evidence mạnh hơn đếm tần suất đơn thuần. Nằm trên trục pivot=8 của cụm phân tích.",
+        "secondary_pick_rationale": null,
+        "near_miss_shortlist": [
+          {
+            "number": "78",
+            "hit_actual": false,
+            "reason_not_main": "Xuất hiện 2 lần (MB G7 + MN Đồng Tháp G1) nhưng từ 2 miền khác nhau không tạo cấu trúc mạnh bằng 80 (cùng miền MN, cùng giải G7). Thêm nữa 78 và 80 cùng family trục-8 nên chọn 1."
+          },
+          {
+            "number": "05",
+            "hit_actual": false,
+            "reason_not_main": "Xuất hiện 2 lần nhưng cả 2 đều từ Đồng Tháp (G5 + G8) — cùng gốc đài, chỉ tính 1 evidence. Không đủ độc lập."
+          },
+          {
+            "number": "89",
+            "hit_actual": true,
+            "reason_not_main": "Xuất hiện ở Cà Mau G2 + Phú Yên G7 — 2 miền khác nhau nhưng không có hỗ trợ từ ĐB/G8 nào, không tạo cụm rõ."
+          }
+        ],
+        "bt_hit": false,
+        "sec_hit": false,
+        "st_hits_count": 0,
+        "st_label": "0/2",
+        "st_ge1": false,
+        "main_prize_trace": [],
+        "secondary_prize_trace": []
+      },
+      "P_C1_2SO_CO_DIEU_KIEN": {
+        "status": "OK",
+        "provider": "Claude Platform on AWS",
+        "requested_model": "anthropic/claude-opus-4-6",
+        "returned_model_id": "anthropic/claude-opus-4.6",
+        "prompt_user_sha256_16": "773214e0bb142b90",
+        "prompt_system_sha256_16": "1c04bc48182c9e49",
+        "finish_reason": "stop",
+        "prompt_tokens": 8931,
+        "completion_tokens": 1805,
+        "reasoning_tokens": 0,
+        "max_tokens_sent": 4096,
+        "temperature_sent": null,
+        "latency_sec": 37.225,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.09377072,
+        "main": "80",
+        "secondary": "29",
+        "secondary_variant_check": {
+          "is_variant": false,
+          "type": null
+        },
+        "confidence": null,
+        "strength_score": 5.0,
+        "phase": "GIAO_TRUC",
+        "cluster": "7-8-0",
+        "pivot": "8",
+        "strong_edge": "0",
+        "verdict_decision": "CHOT_HA",
+        "verdict_action": "CHỌN CẨN THẬN",
+        "verdict_confidence": "TRUNG BÌNH",
+        "main_number_justification": "80 xuất hiện ở 2 đài MN hôm qua (HCM G7=80, Đồng Tháp G7=080→80) — cùng giải G7 nhưng KHÁC ĐÀI nên là 2 evidence độc lập. Nằm trong cụm 7-8-0 (trục 8, biên 0). Lịch sử Vũng Tàu gần nhất có đuôi G8=20 (08/12) — cùng family hàng đơn vị 0. Đuôi 70 (Đồng Tháp ĐB) và 78 (Đồng Tháp G1) hỗ trợ cụm 8-0. Số 80 là giao điểm mạnh nhất của cụm này.",
+        "secondary_pick_rationale": "29 xuất hiện ở MT Phú Yên G8 (=29) và liên kết với cụm 9 (97 ĐB Phú Yên, 89 G7 Phú Yên). Lịch sử Bạc Liêu có G8=59 (08/12) và G8=21 (22/12) — hàng đơn vị 9 và hàng chục 2 đều có tiền lệ. 29 KHÔNG phải biến thể đảo/±1 của 80 (khác cả hai chữ số). Evidence từ MT (khác miền nguồn so với main 80 từ MN) nên là nguồn độc lập.",
+        "near_miss_shortlist": [
+          {
+            "number": "05",
+            "hit_actual": false,
+            "reason_not_main": "05 xuất hiện 2 lần nhưng cùng 1 đài (Đồng Tháp G5 + G8) — chỉ 1 nguồn evidence, không đủ độc lập"
+          },
+          {
+            "number": "78",
+            "hit_actual": false,
+            "reason_not_main": "78 có ở MB G7 + MN Đồng Tháp G1 nhưng là biến thể ±2 của 80 (cùng family 7x-8x), không tạo cửa mới đủ độc lập so với main"
+          },
+          {
+            "number": "89",
+            "hit_actual": true,
+            "reason_not_main": "89 có ở MN Cà Mau G2 + MT Phú Yên G7 — 2 nguồn khác miền nhưng cụm 8-9 yếu hơn cụm 7-8-0 về độ dày"
+          }
+        ],
+        "bt_hit": false,
+        "sec_hit": false,
+        "st_hits_count": 0,
+        "st_label": "0/2",
+        "st_ge1": false,
+        "main_prize_trace": [],
+        "secondary_prize_trace": []
+      },
+      "comparison": {
+        "main_changed": false,
+        "shift_category": "KEPT_MAIN_BT_MISS",
+        "c1_main_was_in_goc_near_miss": false,
+        "goc_main_moved_to_c1_near_miss": false,
+        "goc_main_demoted_to_c1_secondary": false,
+        "c1_secondary_effect": "SECONDARY_MISS",
+        "bt_delta": 0,
+        "st_ge1_delta": 0,
+        "st_hits_delta": 0,
+        "completion_tokens_delta": -113,
+        "prompt_tokens_delta": 162
+      }
+    },
+    {
+      "pair_id": "v21b:2026-12-29:MN:gpt-oss-120b",
+      "date": "2026-12-29",
+      "region": "MN",
+      "model": "gpt-oss-120b",
+      "payload_regime": "REGIME_0_MN_DAY1_STATIC_SP7_NO_PRIORITY_META",
+      "pair_status": "COMPLETE",
+      "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+      "pair_cost_usd_incl_fee": 0.00342751,
+      "winning_tails_count": 26,
+      "provider_match": false,
+      "diff_guard_ok": true,
+      "goc_clause_chars": 139,
+      "c1_clause_chars": 463,
+      "P_FINAL_GOC": {
+        "status": "OK",
+        "provider": "PrimeIntellect",
+        "requested_model": "openai/gpt-oss-120b",
+        "returned_model_id": "openai/gpt-oss-120b",
+        "prompt_user_sha256_16": "79b520ff0f993299",
+        "prompt_system_sha256_16": "1c04bc48182c9e49",
+        "finish_reason": "stop",
+        "prompt_tokens": 6164,
+        "completion_tokens": 4444,
+        "reasoning_tokens": 4236,
+        "max_tokens_sent": 8192,
+        "temperature_sent": null,
+        "latency_sec": 18.464,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.00171983,
+        "main": "70",
+        "secondary": "89",
+        "secondary_variant_check": {
+          "is_variant": false,
+          "type": null
+        },
+        "confidence": 58,
+        "strength_score": null,
+        "phase": null,
+        "cluster": null,
+        "pivot": null,
+        "strong_edge": null,
+        "verdict_decision": null,
+        "verdict_action": null,
+        "verdict_confidence": null,
+        "main_number_justification": "Số 70 xuất hiện trong ĐB của Đài Đồng Tháp (MN) và trong G7 của Đài Hà Nội (MB), có tần suất 2, đồng thời xuất hiện liên tiếp trong ĐB ngày hôm qua, đáp ứng tiêu chí tần suất, xuất hiện ĐB và có chu kỳ gần đây, cung cấp evidence độc lập từ hai nguồn khác nhau.",
+        "secondary_pick_rationale": "Số 89 xuất hiện ở G7 của Đài Phú Yên (MT) và G2 của Đài Cà Mau (MN); có cặp phản chiếu với 98 (cũng xuất hiện), tạo tín hiệu Mirror, cung cấp evidence độc lập so với số 70, nhưng độ dày và hỗ trợ ĐB/G8 thấp hơn.",
+        "near_miss_shortlist": [],
+        "bt_hit": false,
+        "sec_hit": true,
+        "st_hits_count": 1,
+        "st_label": "1/2",
+        "st_ge1": true,
+        "main_prize_trace": [],
+        "secondary_prize_trace": [
+          "Bạc Liêu:Giải ba(98689)"
+        ]
+      },
+      "P_C1_2SO_CO_DIEU_KIEN": {
+        "status": "OK",
+        "provider": "Crusoe",
+        "requested_model": "openai/gpt-oss-120b",
+        "returned_model_id": "openai/gpt-oss-120b",
+        "prompt_user_sha256_16": "773214e0bb142b90",
+        "prompt_system_sha256_16": "1c04bc48182c9e49",
+        "finish_reason": "stop",
+        "prompt_tokens": 6255,
+        "completion_tokens": 5289,
+        "reasoning_tokens": 5085,
+        "max_tokens_sent": 8192,
+        "temperature_sent": null,
+        "latency_sec": 44.04,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.00170768,
+        "main": "70",
+        "secondary": "97",
+        "secondary_variant_check": {
+          "is_variant": false,
+          "type": null
+        },
+        "confidence": 58,
+        "strength_score": null,
+        "phase": null,
+        "cluster": null,
+        "pivot": null,
+        "strong_edge": null,
+        "verdict_decision": null,
+        "verdict_action": null,
+        "verdict_confidence": null,
+        "main_number_justification": "Số 70 xuất hiện trong ĐB của đồng Tháp (MN) và trong G7 của MB, đồng thời nằm trong cụm 68‑70‑72 (dịch +2) tạo pha GIAO_TRUC. Có ĐB, tần suất 2 lần → điểm mạnh cao (Strength ≈5), là ứng viên duy nhất đạt điểm mạnh nhất trong toàn bộ tập hợp.",
+        "secondary_pick_rationale": "Số 97 xuất hiện ở G8 của Phú Yên (MT) và tạo cặp ĐẢO GƯƠNG với 79 (MB G7). Đây là bằng chứng độc lập, không liên quan tới 70, và có hỗ trợ mirror + G8, đáp ứng tiêu chí đưa ra số phụ.",
+        "near_miss_shortlist": [],
+        "bt_hit": false,
+        "sec_hit": true,
+        "st_hits_count": 1,
+        "st_label": "1/2",
+        "st_ge1": true,
+        "main_prize_trace": [],
+        "secondary_prize_trace": [
+          "Vũng Tàu:Giải sáu(5097)"
+        ]
+      },
+      "comparison": {
+        "main_changed": false,
+        "shift_category": "KEPT_MAIN_BT_MISS",
+        "c1_main_was_in_goc_near_miss": false,
+        "goc_main_moved_to_c1_near_miss": false,
+        "goc_main_demoted_to_c1_secondary": false,
+        "c1_secondary_effect": "RESCUED_ST_GE1",
+        "bt_delta": 0,
+        "st_ge1_delta": 0,
+        "st_hits_delta": 0,
+        "completion_tokens_delta": 845,
+        "prompt_tokens_delta": 91
+      }
+    }
+  ],
+  "quarantined_incomplete_pairs_detail": [
+    {
+      "pair_id": "v21b:2026-12-29:MT:gpt-oss-120b",
+      "date": "2026-12-29",
+      "region": "MT",
+      "model": "gpt-oss-120b",
+      "payload_regime": "REGIME_1_DYNAMIC_DB_RULES_AND_PRIORITY_META",
+      "pair_status": "INCOMPLETE_PAIR_LATE_OR_ERROR",
+      "pair_reason": "ERROR/OK",
+      "pair_cost_usd_incl_fee": 0.00446774,
+      "winning_tails_count": 28,
+      "provider_match": false,
+      "diff_guard_ok": true,
+      "goc_clause_chars": 139,
+      "c1_clause_chars": 463,
+      "P_FINAL_GOC": {
+        "status": "ERROR",
+        "provider": "Crusoe",
+        "requested_model": "openai/gpt-oss-120b",
+        "returned_model_id": "openai/gpt-oss-120b",
+        "prompt_user_sha256_16": "e21434257f94c515",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "length",
+        "prompt_tokens": 6531,
+        "completion_tokens": 8192,
+        "reasoning_tokens": 8189,
+        "max_tokens_sent": 8192,
+        "temperature_sent": null,
+        "latency_sec": 29.627,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.0024801,
+        "main": null,
+        "secondary": null,
+        "secondary_variant_check": null,
+        "confidence": null,
+        "strength_score": null,
+        "phase": null,
+        "cluster": null,
+        "pivot": null,
+        "strong_edge": null,
+        "verdict_decision": null,
+        "verdict_action": null,
+        "verdict_confidence": null,
+        "main_number_justification": null,
+        "secondary_pick_rationale": null,
+        "near_miss_shortlist": [],
+        "bt_hit": false,
+        "sec_hit": false,
+        "st_hits_count": 0,
+        "st_label": "0/2",
+        "st_ge1": false,
+        "main_prize_trace": [],
+        "secondary_prize_trace": []
+      },
+      "P_C1_2SO_CO_DIEU_KIEN": {
+        "status": "OK",
+        "provider": "Google",
+        "requested_model": "openai/gpt-oss-120b",
+        "returned_model_id": "openai/gpt-oss-120b",
+        "prompt_user_sha256_16": "cf200be41bb32649",
+        "prompt_system_sha256_16": "1698919c5b7768be",
+        "finish_reason": "stop",
+        "prompt_tokens": 6605,
+        "completion_tokens": 3635,
+        "reasoning_tokens": 2950,
+        "max_tokens_sent": 8192,
+        "temperature_sent": null,
+        "latency_sec": 10.501,
+        "sealed_before_cutoff": true,
+        "cost_usd_incl_fee": 0.00198764,
+        "main": "18",
+        "secondary": null,
+        "secondary_variant_check": null,
+        "confidence": 55,
+        "strength_score": null,
+        "phase": null,
+        "cluster": null,
+        "pivot": null,
+        "strong_edge": null,
+        "verdict_decision": null,
+        "verdict_action": null,
+        "verdict_confidence": null,
+        "main_number_justification": "Số 18 xuất hiện trong G8 của MT (đài Phú Yên) ngày D‑1 và lại xuất hiện trong ĐB của MN (đài Vũng Tàu) ngày D, tạo cụm 16‑18 (cụm 3 số) với tần suất 2 lần. Cụm này cho thấy pha ĐẢO GƯƠNG/CHẶNG và số 18 là biên mạnh nhất trong cụm. Ngoài ra, 18 cũng là đuôi G8 của Quảng Nam trong lịch sử thứ Ba (2022‑12‑22), cung cấp thêm yếu tố chu kỳ. Tổng hợp các yếu tố trên cho Strength ≈6 → mức confidence trung bình.",
+        "secondary_pick_rationale": null,
+        "near_miss_shortlist": [],
+        "bt_hit": true,
+        "sec_hit": false,
+        "st_hits_count": 1,
+        "st_label": "1/2",
+        "st_ge1": true,
+        "main_prize_trace": [
+          "Quảng Nam:Giải nhất(41618)"
+        ],
+        "secondary_prize_trace": []
+      }
+    }
+  ],
+  "proposed_prompt_hypothesis": {
+    "name": "P_C2_ANCHOR_LOCK_TOP1",
+    "scope": "DE_XUAT_BAN_SAO_KHONG_TRON_VAO_PILOT_V2_1B_DANG_KHOA",
+    "api_cost_now_usd": 0.0,
+    "problem_diagnosed": "Dù C1 ghi 'Giữ nguyên cách chọn main_number (BT chính) trước', cả hai nhánh vẫn chạy sinh văn bản 1 lượt duy nhất ở temperature=0.2 (mặc định chay_pilot_c_prompt_v2_1.py:L822; chưa ghi trực tiếp vào receipt) và không có bước khóa cứng #1 trước khi xét #2. Trên 8/8 cặp Opus REGIME_1 đều có strength.score thấp (4.5–5.5), 8/8 GOC và 7/8 C1 ở pha MIXED, xuất hiện 2–3 ứng viên hòa/sát nút. Đoạn C1 dài gấp 3,3x GOC (463 vs 139 ký tự, +162.0 prompt_tokens TB) đi kèm đổi #1 ở 4/8 cặp (4/4 ca đổi đều rút từ near_miss_shortlist của GOC; 1 ca hạ #1 của GOC xuống #2).",
+    "design_two_step_anchor_lock": {
+      "step_1_locked_top1": "Chạy/dùng NGUYÊN VĂN khung và mệnh lệnh của P_FINAL_GOC (0 đổi ký tự, khóa secondary_number=null hoặc output gốc) để niêm phong main_number_locked.",
+      "step_2_independent_secondary": "Chỉ sau khi main_number_locked đã khóa cứng (không thể sửa lại #1), mới xét ứng viên #2 bằng một bước tách rời (hoặc bộ lọc/lượt riêng trên cùng snapshot) với điều kiện: khác #1, không phải biến thể đảo/±1, có ≥1 bằng chứng định lượng trích trực tiếp từ prompt; nếu không đạt thì giữ secondary_number=null.",
+      "control_requirement": "Phải khóa provider (Claude Platform on AWS), temperature=0.0 nếu được Owner duyệt, và tách sổ/cửa sổ khỏi Pilot v2.1b đang khóa."
+    },
+    "quantitative_keep_drop_criteria": {
+      "sample_verdict_current_rm04": "CHUA_DUOC_PHEP_KET_LUAN (n=8 < ngưỡng kiểm chứng; chỉ là giả thuyết sinh ra từ quan sát trong mẫu).",
+      "in_sample_drift_guard_primary": "top1_drift_rate(P_C2 vs P_FINAL_GOC) == 0.0% (0/N ca đổi #1 vì bước #2 bị khóa vật lý sau khi #1 đã niêm phong).",
+      "secondary_value_criterion_keep": "Chỉ cân nhắc GIỮ ở lượt hậu-pilot nếu khi đủ mẫu đã đăng ký trước (tối thiểu cùng tầng >= 36 cặp Opus đồng provider hoặc theo ngưỡng đăng ký mới với power 80%): (a) bt_hit_rate(C2) == bt_hit_rate(GOC) (bất biến theo thiết kế), (b) secondary_variant_violation_rate == 0%, (c) delta_st_ge1_rate = ST≥1(C2) − ST≥1(GOC) > 0 vượt kiểm định ghép cặp (McNemar/Wilson) hoặc tối thiểu cải thiện thực dụng rõ so với chi phí/độ trễ tăng thêm, VÀ (d) truncation_rate == 0%.",
+      "drop_criterion": "BỎ giả thuyết nếu bất kỳ điều nào sau đây xảy ra: (1) top1_drift_rate > 0% (vi phạm khóa neo), (2) trên mẫu đủ lớn đã đăng ký trước, tỉ lệ cứu ST≥1 của #2 không vượt được chi phí/nền tương ứng một số ngẫu nhiên độc lập (b ≈ 30–34% cho ô 2–3 đài, kiểm theo RM-18: nền 2 số = 1−(1−b)^2 trừ trùng lặp), (3) chi phí tăng thêm (nếu gọi 2 lượt API) không được Owner duyệt ngân sách riêng.",
+      "rm04_warning": "CẤM gọi BT 5/8 vs 3/8 là 'C1 thua' hay 'GOC thắng' — độ chênh 2 ca ở n=8 nằm gọn trong dao động mẫu nhỏ (RM-03, RM-04)."
+    }
+  },
+  "denominator_note_patch_rm15": {
+    "target_file_relative": "docs/phien_20261223/sandbox_pilot_c_prompt/van_hanh_pilot_v2_1b_tu_dong.py",
+    "patch_diff_file": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\dieu_tra_sau_xo_va_ung_vien_moi_20261231\\patch_pilot_v2_1b_dynamic_denominator_note.diff",
+    "live_file_sha256_before": "5244a6091dff461dc02b56117212990ce8e4f71e95b306bb1a4163ada9016aa7",
+    "live_file_sha256_after": "5244a6091dff461dc02b56117212990ce8e4f71e95b306bb1a4163ada9016aa7",
+    "live_file_untouched": true,
+    "static_block_occurrences": 1,
+    "diff_apply_clean": true,
+    "diff_reverse_roundtrip_exact": true,
+    "py_compile_patched_ok": true,
+    "rm15_unpatched_n8": {
+      "actual_denominator_note": "5/84 là hoàn tất REGIME_1 trên kế hoạch gốc 2 model × 42 ô; 5/82 là hoàn tất REGIME_1 sau khi tách riêng 2 cặp REGIME_0 ngày 29/12 MN.",
+      "matches_expected_stale_bug": true,
+      "contains_wrong_5_84_5_82": true
+    },
+    "rm15_patched_n8": {
+      "actual_denominator_note": "8/84 là hoàn tất REGIME_1 trên kế hoạch gốc 2 model × 42 ô; 8/82 là hoàn tất REGIME_1 sau khi tách riêng 2 cặp REGIME_0 ngày 29/12 MN.",
+      "expected_denominator_note": "8/84 là hoàn tất REGIME_1 trên kế hoạch gốc 2 model × 42 ô; 8/82 là hoàn tất REGIME_1 sau khi tách riêng 2 cặp REGIME_0 ngày 29/12 MN.",
+      "pass": true
+    },
+    "rm15_patched_n12": {
+      "actual_denominator_note": "12/84 là hoàn tất REGIME_1 trên kế hoạch gốc 2 model × 42 ô; 12/82 là hoàn tất REGIME_1 sau khi tách riêng 2 cặp REGIME_0 ngày 29/12 MN.",
+      "expected_denominator_note": "12/84 là hoàn tất REGIME_1 trên kế hoạch gốc 2 model × 42 ô; 12/82 là hoàn tất REGIME_1 sau khi tách riêng 2 cặp REGIME_0 ngày 29/12 MN.",
+      "pass": true
+    },
+    "rm15_overall_pass": true
+  }
+}

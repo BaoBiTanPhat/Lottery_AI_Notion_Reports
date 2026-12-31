@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-31 20:52:58 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-31 21:11:06 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -29,7 +29,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11405` — KET QUA NGAY3 3112 FINAL VS SHADOW 9 45 (2026-12-31)
+**Báo cáo mới nhất:** `V11406` — DIEU TRA SAU XO 3112 VA UNG VIEN FINAL MOI (2026-12-31)
 
 ---
 
