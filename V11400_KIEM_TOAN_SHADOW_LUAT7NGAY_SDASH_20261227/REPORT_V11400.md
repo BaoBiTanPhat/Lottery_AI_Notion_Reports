@@ -1648,3 +1648,10 @@ TanPhatAI cần làm: kiểm độc lập `4/4` ca lệch (`bang_66_dong` & `ket
 
 - **Báo cáo đầy đủ `V11404`:** xem [REPORT_V11404.md](../V11404_KIEM_KE_13_TAC_VU_VA_GIAM_SAT_NGOAI_LE_20261231/REPORT_V11404.md) (`evidence/` `6` JSON sạch, `0` `.py`, phản biện mù độc lập `2` lượt `PASS_WITH_NOTES`, `hard_data_contradictions=[]`).
 - **Tóm tắt `4` điểm chính:** (1) sáng `31/12` `vietnix` sạch (`0` `Traceback`/`401`/`403`, `quarantine=0`, `alerts=0`, cờ hoãn retrain `false`, `2/3` AI `MN` `pick_count==1`); (2) đối soát đầu-cuối `13/13` tác vụ (`7/7` daemon `RUNNING`, `5` mốc `30/12` `RUNNING` thiếu `MaxIterations`, duy nhất **`task-4825` `19:20 VN` đang `CLEARED`**); (3) bộ giám sát ngoại lệ bản sao đạt `4/4 RM-15` (`CA_1=2`, `CA_2=3`, `CA_3=4`, `CA_4=0`) + `0` lần ngủ/tắt Windows `25–31/12`; (4) `F-BT→MT` (`meta max_prob_Δ=0,263`, xung đột `ML-T1` `2` chiều) & diff phụ `S-DASH v1.3` (`21/21 ALL_TESTS_PASS`, `NOT_DEPLOYED`).
+
+---
+
+## 41. Phụ lục cập nhật `31/12 20:50 VN` — Trỏ sang `V11405` (Kết quả `WIN/LOSE` Ngày 3 `31/12`, `9/45` ô `VALID_GATED_AB`)
+
+- **Báo cáo đầy đủ `V11405`:** xem [REPORT_V11405.md](../V11405_KET_QUA_NGAY3_3112_FINAL_VS_SHADOW_9_45_20261231/REPORT_V11405.md) (`evidence/` `2` JSON sạch, `0` `.py`).
+- **Tóm tắt:** `31/12` `A_LIVE` `BT 2/3`, `ST≥1 2/2` (`MN 0/2`, `MT 45–07 BT WIN 1/2`, `MB 80–82 BT WIN 1/2`); **`B1` `MB 80–44` trúng cả cặp `2/2` (`ST≥1` cùng `1`)**. Lũy kế `9/45`: `A` `BT 5/9, ST≥1 5/6`; `B1` `BT 4/9, ST≥1 5/6 (+1 raw)`; `B3` `BT 5/9, ST≥1 4/6`. `Pilot v2.1b` `31/12` `GOC BT 3/3` vs `C1 BT 2/3, ST≥1 3/3` (lũy kế `8/82`). `F-539a D+3`, `F-KEY 3/3`, `F-LOCK-MN` ĐẠT; `task-4825` đã chạy `19:20:52 VN` (`paused=false`, chờ Owner duyệt `B`).

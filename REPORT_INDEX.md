@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-31 10:40:35 (giờ VN) · **667 thư mục báo cáo**
+**Sinh lúc:** 2026-12-31 20:52:58 (giờ VN) · **668 thư mục báo cáo**
 
-**Mới nhất: `V11404`** — KIEM KE 13 TAC VU VA GIAM SAT NGOAI LE · 2026-12-31
+**Mới nhất: `V11405`** — KET QUA NGAY3 3112 FINAL VS SHADOW 9 45 · 2026-12-31
 
-- [REPORT_V11404.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11404_KIEM_KE_13_TAC_VU_VA_GIAM_SAT_NGOAI_LE_20261231/REPORT_V11404.md)
-- [CONVERSATION_CONTEXT_V11404_20261231.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11404_KIEM_KE_13_TAC_VU_VA_GIAM_SAT_NGOAI_LE_20261231/CONVERSATION_CONTEXT_V11404_20261231.md)
+- [REPORT_V11405.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11405_KET_QUA_NGAY3_3112_FINAL_VS_SHADOW_9_45_20261231/REPORT_V11405.md)
+- [CONVERSATION_CONTEXT_V11405_20261231.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11405_KET_QUA_NGAY3_3112_FINAL_VS_SHADOW_9_45_20261231/CONVERSATION_CONTEXT_V11405_20261231.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11405` | 2026-12-31 | KET QUA NGAY3 3112 FINAL VS SHADOW 9 45 | [REPORT_V11405.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11405_KET_QUA_NGAY3_3112_FINAL_VS_SHADOW_9_45_20261231/REPORT_V11405.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11405_KET_QUA_NGAY3_3112_FINAL_VS_SHADOW_9_45_20261231/CONVERSATION_CONTEXT_V11405_20261231.md) | ✓ |
 | `V11404` | 2026-12-31 | KIEM KE 13 TAC VU VA GIAM SAT NGOAI LE | [REPORT_V11404.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11404_KIEM_KE_13_TAC_VU_VA_GIAM_SAT_NGOAI_LE_20261231/REPORT_V11404.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11404_KIEM_KE_13_TAC_VU_VA_GIAM_SAT_NGOAI_LE_20261231/CONVERSATION_CONTEXT_V11404_20261231.md) | ✓ |
 | `V11403` | 2026-12-31 | DOI SONG SONG SUA GOC FBT CHUAN HOA DOI CHUNG | [REPORT_V11403.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11403_DOI_SONG_SONG_SUA_GOC_FBT_CHUAN_HOA_DOI_CHUNG_20261231/REPORT_V11403.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11403_DOI_SONG_SONG_SUA_GOC_FBT_CHUAN_HOA_DOI_CHUNG_20261231/CONVERSATION_CONTEXT_V11403_20261231.md) | ✓ |
 | `V11402` | 2026-12-31 | CHI THI TONG LUC 6 TUYEN GOC NGON | [REPORT_V11402.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11402_CHI_THI_TONG_LUC_6_TUYEN_GOC_NGON_20261231/REPORT_V11402.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11402_CHI_THI_TONG_LUC_6_TUYEN_GOC_NGON_20261231/CONVERSATION_CONTEXT_V11402.md) | ✓ |
