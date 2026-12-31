@@ -1,0 +1,29 @@
+{
+  "schema": "phan_bien_doc_lap_v11411/1.0",
+  "version": "V11411",
+  "decision_id": "QD-111",
+  "recorded_at_vn": "2027-01-01T00:34:30+07:00",
+  "pass_1": {
+    "verdict": "PASS_WITH_NOTES",
+    "hard_data_contradictions": [
+      "REPORT_V11411.md (§6.2) ghi trước Pass 2 khi tệp evidence/ket_qua_phan_bien_doc_lap_v11411_20270101.json chưa tồn tại (đã ghi thật tệp này và đồng bộ trước Pass 2)."
+    ],
+    "criteria": {
+      "C1_3_bien_nhan_mn_20270101": "PASS",
+      "C2_kiem_ngoai_vps_https": "PASS",
+      "C3_phieu_cai_6_muc": "PASS_WITH_NOTES",
+      "C4_audit_ma_nguon_chi_doc_anti_leak": "PASS",
+      "C5_26_ma_a55_3_a60_v11400_s47": "PASS_WITH_NOTES",
+      "C6_ve_sinh_bao_mat": "PASS"
+    },
+    "minor_notes": [
+      "Đồng bộ tên khóa JSON *_hex trong phieu_cai_bang_chi_doc_hermes_v31_20270101.md (đã sửa).",
+      "127.0.0.1 chỉ là địa chỉ loopback kèm cổng 9121 (không phải IPv4 máy chủ)."
+    ]
+  },
+  "pass_2": {
+    "verdict": "PASS",
+    "hard_data_contradictions": []
+  },
+  "sec_clean": true
+}

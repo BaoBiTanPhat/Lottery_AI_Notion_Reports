@@ -1,0 +1,28 @@
+{
+  "schema": "hermes_v31_3_receipts_ro_export/1.0",
+  "date": "2027-01-01",
+  "region": "MN",
+  "host": "srv2277540.hstgr.cloud",
+  "gen_out_total_files": 0,
+  "all_3_steps_present": false,
+  "missing_steps": [
+    "receipt_1_hermes_seal_1536",
+    "receipt_2_final_a_freeze_1550",
+    "receipt_3_paired_score_1648"
+  ],
+  "backfill_performed": false,
+  "receipt_1_hermes_seal": {
+    "exists": false,
+    "path": "/var/lib/final-shadow-v3/gen_out/2027-01-01__MN__hermes_v31_receipt.json"
+  },
+  "receipt_2_final_a_freeze": {
+    "exists": false,
+    "path": "/var/lib/final-shadow-v3/scorer_only/benchmarks/2027-01-01__MN__final_v31.json"
+  },
+  "receipt_3_paired_score": {
+    "exists": false,
+    "path": "/var/lib/final-shadow-v3/score_out/2027-01-01__MN__score_v31.json"
+  },
+  "exported_at_vn": "2027-01-01T00:30:14+07:00",
+  "relay_runner_version": "relay_hermes_v31/1.2"
+}

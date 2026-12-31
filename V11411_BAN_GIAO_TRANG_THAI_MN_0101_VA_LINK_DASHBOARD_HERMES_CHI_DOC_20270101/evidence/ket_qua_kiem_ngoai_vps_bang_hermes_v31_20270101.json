@@ -1,0 +1,82 @@
+{
+  "schema": "hermes_v31_readonly_dashboard_external_verify/1.0",
+  "version": "V11411",
+  "decision_id": "QD-111",
+  "verified_at_vn": "2027-01-01T00:31:03+07:00",
+  "urls_verified": [
+    "https://srv2277540.hstgr.cloud/",
+    "https://srv2277540.hstgr.cloud/shadow"
+  ],
+  "tls_verify_enabled": true,
+  "app_sha256_local": "5b836985427fc3e0ea3a7b51705efc61208bb3a408d8634986898e94c87dae7e",
+  "vps_deploy_and_isolation": {
+    "remote_sha256": "5b836985427fc3e0ea3a7b51705efc61208bb3a408d8634986898e94c87dae7e",
+    "backup_exists": true,
+    "caddy_validate_rc": 0,
+    "dash_service_state": "active",
+    "caddy_service_state": "active",
+    "scorer_read_openrouter_env": "BLOCKED",
+    "gen_out_count": 0,
+    "crontab_active": {
+      "root": 0,
+      "shadowv2-gen": 0,
+      "shadowv2-scorer": 0
+    },
+    "repeating_timers_active_count": 0,
+    "opt_shadow_v2_files_count": 2614,
+    "shadow_v2_receipts_intact": 9,
+    "shadow_v2_total_json_intact": 82,
+    "shadow_v2_receipts_path_verified": "/var/lib/shadow-v2/gen_out/receipts (9/9 intact; script dau tien dem nham /var/lib/shadow-v2/gen_out/*.json -> 0, da doi chieu lai RO)"
+  },
+  "external_https_checks": {
+    "check_1_unauth_api_401": {
+      "http_status": 401,
+      "pass": true
+    },
+    "check_2_wrong_password_401": {
+      "http_status": 401,
+      "pass": true
+    },
+    "check_3_owner_login_200": {
+      "http_status": 200,
+      "cookie_httponly": true,
+      "cookie_secure": true,
+      "cookie_samesite_strict": true,
+      "pass": true
+    },
+    "check_4_auth_html_200": {
+      "root_http_status": 200,
+      "shadow_http_status": 200,
+      "root_missing_labels": [],
+      "shadow_missing_labels": [],
+      "pass": true
+    },
+    "check_5_auth_api_honest_empty": {
+      "dashboard_http_status": 200,
+      "receipts_http_status": 200,
+      "banner_status": "Mở được trang, chưa có kỳ live đã chấm",
+      "post_draw_ready": false,
+      "scored_live_cells": 0,
+      "states": {
+        "hermes_sealed": "Chưa chạy",
+        "final_a_saved": "Chưa chạy",
+        "scored": "Chưa chạy"
+      },
+      "receipt_1_state": "Chưa chạy",
+      "receipt_2_state": "Chưa chạy",
+      "receipt_3_state": "Chưa chạy",
+      "no_false_zero_or_loss": true,
+      "sec_leaks": 0,
+      "pass": true
+    },
+    "check_6_port_9121_blocked_externally": {
+      "connect_ex_rc": 10035,
+      "pass": true
+    }
+  },
+  "all_pass": true,
+  "paid_api_cost_usd": 0.0,
+  "vietnix_modified": false,
+  "credentials_printed_or_saved": false,
+  "sec_clean": true
+}
