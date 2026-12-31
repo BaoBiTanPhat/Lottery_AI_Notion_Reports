@@ -1,21 +1,33 @@
 {
  "_sinh_boi": "web/backend/_v11083_sinh_dieu_huong.py — CẤM sửa tay",
- "_sinh_luc_vn": "2026-12-31 21:11:06",
- "tong_thu_muc": 669,
- "latest_version": "V11406",
+ "_sinh_luc_vn": "2026-12-31 21:45:03",
+ "tong_thu_muc": 670,
+ "latest_version": "V11407",
  "latest": {
-  "version": "V11406",
+  "version": "V11407",
   "ngay": "2026-12-31",
-  "chu_de": "DIEU TRA SAU XO 3112 VA UNG VIEN FINAL MOI",
-  "thu_muc": "V11406_DIEU_TRA_SAU_XO_3112_VA_UNG_VIEN_FINAL_MOI_20261231",
+  "chu_de": "DIEU PHOI 6 TUYEN FINAL B VA GOI HERMES",
+  "thu_muc": "V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231",
   "bao_cao": [
-   "V11406_DIEU_TRA_SAU_XO_3112_VA_UNG_VIEN_FINAL_MOI_20261231/REPORT_V11406.md"
+   "V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231/REPORT_V11407.md"
   ],
   "ngu_canh": [
-   "V11406_DIEU_TRA_SAU_XO_3112_VA_UNG_VIEN_FINAL_MOI_20261231/CONVERSATION_CONTEXT_V11406_20261231.md"
+   "V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231/CONVERSATION_CONTEXT_V11407_20261231.md"
   ]
  },
  "gan_day": [
+  {
+   "version": "V11407",
+   "ngay": "2026-12-31",
+   "chu_de": "DIEU PHOI 6 TUYEN FINAL B VA GOI HERMES",
+   "thu_muc": "V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231",
+   "bao_cao": [
+    "V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231/REPORT_V11407.md"
+   ],
+   "ngu_canh": [
+    "V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231/CONVERSATION_CONTEXT_V11407_20261231.md"
+   ]
+  },
   {
    "version": "V11406",
    "ngay": "2026-12-31",
@@ -182,18 +194,6 @@
    ],
    "ngu_canh": [
     "V11381_QD106_TOTAL_ML_CHUYEN_BO_20261217/CONVERSATION_CONTEXT_V11381_20261217.md"
-   ]
-  },
-  {
-   "version": "V11380",
-   "ngay": "2026-12-16",
-   "chu_de": "FU539 NHIEU TIEN TRINH",
-   "thu_muc": "V11380_FU539_NHIEU_TIEN_TRINH_20261216",
-   "bao_cao": [
-    "V11380_FU539_NHIEU_TIEN_TRINH_20261216/REPORT_V11380.md"
-   ],
-   "ngu_canh": [
-    "V11380_FU539_NHIEU_TIEN_TRINH_20261216/CONVERSATION_CONTEXT_V11380_20261216.md"
    ]
   }
  ]

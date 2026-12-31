@@ -1,0 +1,674 @@
+{
+  "schema": "tuyen4_ke_thua_22_muc_va_goi_hermes_ngoai_vps/1.0",
+  "version_ref": "V11407",
+  "team": "Doi 4 (Tuyen 4 Ke Thua 22 Muc & Goi Hermes Ngoai VPS)",
+  "started_at_vn": "2026-12-31T21:33:15+07:00",
+  "finished_at_vn": "2026-12-31T21:33:33+07:00",
+  "closed_early_on": "2026-12-31",
+  "safety_boundaries": {
+    "paid_api_cost_usd": 0.0,
+    "web_edits": 0,
+    "vietnix_writes_deploys_restarts": 0,
+    "srv2277540_writes_crons_services": 0,
+    "srv2277540_access_mode": "READ_ONLY_PARITY_CHECK",
+    "locked_b_wave1_touched": 0,
+    "live_b_touched": 0,
+    "pilot_runs_touched": 0,
+    "git_commit_or_push": 0,
+    "governance_ledgers_modified": 0,
+    "script_name_policy_clean": true
+  },
+  "disk_e_check": {
+    "free_gb": 1224.42,
+    "total_gb": 2000.38,
+    "transfer_mode": "FULL_INDEPENDENT_COPY2"
+  },
+  "package_hermes_ngoai_vps": {
+    "package_dir": "E:\\Lottery_AI_Test_Backups\\goi_hermes_ngoai_vps_20261231",
+    "manifest_path": "E:\\Lottery_AI_Test_Backups\\goi_hermes_ngoai_vps_20261231\\MANIFEST_SHA256_GOI_HERMES_NGOAI_VPS.json",
+    "manifest_sha256_16": "1c9490dafd6557b2",
+    "file_count_excl_manifest": 70,
+    "total_bytes_excl_manifest": 298204927,
+    "primary_backup_tar_size_bytes": 281959524,
+    "primary_backup_tar_sha256": "91a4a7436509b344117e1a2270d6023f20705bd283364eb8626dcbda68a0a4c7",
+    "primary_backup_tar_sha256_16": "91a4a7436509b344",
+    "docs_archive_tar_size_bytes": 15163122,
+    "docs_archive_tar_sha256_16": "edc3f95ba953d252",
+    "runner_v2_2_files": [
+      {
+        "file": "shadow_v2_common.py",
+        "mode": "EXACT_COPY",
+        "size_bytes": 11447,
+        "sha256_16": "ac8d297e2deded0e"
+      },
+      {
+        "file": "shadow_v2_scorer.py",
+        "mode": "EXACT_COPY",
+        "size_bytes": 32433,
+        "sha256_16": "6864acd82e771939"
+      },
+      {
+        "file": "shadow_v2_exporter.py",
+        "mode": "EXACT_COPY",
+        "size_bytes": 23019,
+        "sha256_16": "ae6658b1b40b4d7a"
+      },
+      {
+        "file": "shadow_v2_generator.py",
+        "mode": "EXACT_COPY",
+        "size_bytes": 60808,
+        "sha256_16": "eb1092c512e961e5"
+      },
+      {
+        "file": "shadow_v2_engine.py",
+        "mode": "EXACT_COPY",
+        "size_bytes": 28005,
+        "sha256_16": "0340728f8cfd871d"
+      },
+      {
+        "file": "van_hanh_shadow_v2_relay.py",
+        "mode": "EXACT_COPY",
+        "size_bytes": 36237,
+        "sha256_16": "957904ef81208be2"
+      },
+      {
+        "file": "ma_tran_mien_thu_dai_v1.json",
+        "mode": "EXACT_COPY",
+        "size_bytes": 5487,
+        "sha256_16": "e66b049199ea33fd"
+      },
+      {
+        "file": "danh_sach_model_shadow_v2_khoa_ngay1.json",
+        "mode": "EXACT_COPY",
+        "size_bytes": 4924,
+        "sha256_16": "a887021c19f1e71d"
+      },
+      {
+        "file": "bang_ket_qua_shadow.html",
+        "mode": "EXACT_COPY",
+        "size_bytes": 111106,
+        "sha256_16": "d31426a3a99bd933"
+      },
+      {
+        "file": "DAC_TA_SHADOW_V2_DOC_LAP.md",
+        "mode": "SANITIZED_MD_COPY",
+        "original_sha256_16": "558e15d97df88968",
+        "size_bytes": 6422,
+        "sha256_16": "4722182c3ed79f57",
+        "redaction_stats": {
+          "secret_kv_lines_redacted": 0,
+          "secret_tokens_redacted": 0,
+          "ipv4_redacted": 0,
+          "email_redacted": 0,
+          "root_path_redacted": 1,
+          "ready_phrase_neutralized": 0
+        }
+      }
+    ],
+    "scorer_v2_2_match_checkpoint": {
+      "shadow_v2_scorer.py": true,
+      "shadow_v2_common.py": true
+    },
+    "receipts_45_matched_checkpoint": "45/45",
+    "receipts_ckpt_mismatches": [],
+    "extra_receipt_files": [
+      "SV2_WAVE1_STOPPED_EARLY_20261229.json",
+      "bang_ket_qua_shadow.json",
+      "relay_last_heartbeat.json",
+      "bang_ket_qua_shadow.html"
+    ],
+    "config_sanitized": {
+      "SOUL.md": {
+        "present": true,
+        "mode": "SANITIZED_TEXT_COPY",
+        "original_size_bytes": 2705,
+        "original_sha256_16": "71219b436a475119",
+        "sanitized_size_bytes": 2737,
+        "sanitized_sha256_16": "079eb7574ce019ae",
+        "redaction_stats": {
+          "secret_kv_lines_redacted": 0,
+          "secret_tokens_redacted": 0,
+          "ipv4_redacted": 0,
+          "email_redacted": 0,
+          "root_path_redacted": 0,
+          "ready_phrase_neutralized": 0
+        }
+      },
+      "Caddyfile": {
+        "present": true,
+        "mode": "SANITIZED_TEXT_COPY",
+        "original_size_bytes": 231,
+        "original_sha256_16": "b5678a8d771f2e2b",
+        "sanitized_size_bytes": 248,
+        "sanitized_sha256_16": "c6bb2c2c1d23ba84",
+        "redaction_stats": {
+          "secret_kv_lines_redacted": 0,
+          "secret_tokens_redacted": 0,
+          "ipv4_redacted": 2,
+          "email_redacted": 0,
+          "root_path_redacted": 0,
+          "ready_phrase_neutralized": 0
+        }
+      },
+      "hermes-gateway.service": {
+        "present": true,
+        "mode": "SANITIZED_TEXT_COPY",
+        "original_size_bytes": 1212,
+        "original_sha256_16": "3bcc79821fe546e1",
+        "sanitized_size_bytes": 1303,
+        "sanitized_sha256_16": "ed0af644cf1beac6",
+        "redaction_stats": {
+          "secret_kv_lines_redacted": 0,
+          "secret_tokens_redacted": 0,
+          "ipv4_redacted": 0,
+          "email_redacted": 2,
+          "root_path_redacted": 10,
+          "ready_phrase_neutralized": 0
+        }
+      },
+      "crontab_sanitized.txt": {
+        "present": true,
+        "mode": "SANITIZED_TEXT_COPY",
+        "original_size_bytes": 37090,
+        "original_sha256_16": "0bd0fe78b799073d",
+        "sanitized_size_bytes": 39225,
+        "sanitized_sha256_16": "0a0133c0af0e754d",
+        "redaction_stats": {
+          "secret_kv_lines_redacted": 0,
+          "secret_tokens_redacted": 0,
+          "ipv4_redacted": 0,
+          "email_redacted": 0,
+          "root_path_redacted": 391,
+          "ready_phrase_neutralized": 0
+        }
+      },
+      "config.yaml": {
+        "present": true,
+        "mode": "METADATA_ONLY_RAW_EXCLUDED",
+        "metadata_file": "config_yaml_metadata_sanitized.json",
+        "original_size_bytes": 137816,
+        "original_sha256_16": "b2edca2bd03a92e6",
+        "top_level_keys_count": 37,
+        "secret_kv_lines_detected": 20
+      }
+    },
+    "ssh_ro_parity_check": {
+      "attempted": true,
+      "reachable": true,
+      "mode": "READ_ONLY_ZERO_WRITE",
+      "remote_crontab_active_lines": 0,
+      "opt_code_total": 7,
+      "opt_code_matched": 7,
+      "opt_code_mismatches": [],
+      "var_lib_total_entries": 84,
+      "var_lib_unique_basenames": 66,
+      "common_receipts_matched": "47/47",
+      "common_receipt_mismatches": [],
+      "remote_only_intermediate_count": 19,
+      "remote_only_intermediate_groups": {
+        "raw_input_snapshots": 9,
+        "shadow_ml_outputs": 9,
+        "seal_ledger": 1,
+        "other": []
+      },
+      "new_post_20261228_receipts": [],
+      "has_unbacked_new_wave_days": false
+    }
+  },
+  "isolated_restore_and_replay_drill": {
+    "restore_check": {
+      "tar_members_seen": 3155,
+      "extracted_files": 2563,
+      "extracted_dirs": 588,
+      "skipped_special_members": 4,
+      "failed_members_count": 0,
+      "all_3_dbs_integrity_check_ok": true,
+      "db_checks": {
+        "state.db": {
+          "found": true,
+          "size_bytes": 229466112,
+          "sha256_16": "72d68879b1591d54",
+          "integrity_check_ok": true,
+          "integrity_check_result": [
+            "ok"
+          ],
+          "table_count": 39,
+          "total_rows": 89170
+        },
+        "kanban.db": {
+          "found": true,
+          "size_bytes": 122880,
+          "sha256_16": "9a49ecdbb0a658f1",
+          "integrity_check_ok": true,
+          "integrity_check_result": [
+            "ok"
+          ],
+          "table_count": 7,
+          "total_rows": 0
+        },
+        "projects.db": {
+          "found": true,
+          "size_bytes": 73728,
+          "sha256_16": "5d998974e7bcf36a",
+          "integrity_check_ok": true,
+          "integrity_check_result": [
+            "ok"
+          ],
+          "table_count": 7,
+          "total_rows": 2
+        }
+      },
+      "elapsed_sec": 13.234,
+      "sandbox_dir_cleaned": true
+    },
+    "replay_sv2_wave1_9_cells": {
+      "execution_mode": "SUBPROCESS_OFFLINE_FROM_GOI_HERMES_NGOAI_VPS",
+      "network_calls": 0,
+      "vps_calls": 0,
+      "paid_api_cost_usd": 0.0,
+      "cells_total": 9,
+      "cells_rc0": 9,
+      "branches_total": 63,
+      "branches_matched": 63,
+      "all_9_cells_63_branches_exact_match": true,
+      "dashboard_export_rc": 0,
+      "dashboard_export_size_bytes": 159554,
+      "total_replay_elapsed_sec": 2.331,
+      "cells": [
+        {
+          "cell": "2026-12-26_MN",
+          "rc": 0,
+          "elapsed_sec": 0.21,
+          "cell_status_match": true,
+          "cell_status": "SCORED_OK",
+          "shadow_eligible_for_15d_match": true,
+          "final_block_match": true,
+          "branches_matched": "7/7",
+          "branch_diffs": [],
+          "orig_score_sha16": "075df40ecfef039a",
+          "replayed_score_sha16": "f4d19d229eb92fba"
+        },
+        {
+          "cell": "2026-12-26_MT",
+          "rc": 0,
+          "elapsed_sec": 0.231,
+          "cell_status_match": true,
+          "cell_status": "SCORED_OK",
+          "shadow_eligible_for_15d_match": true,
+          "final_block_match": true,
+          "branches_matched": "7/7",
+          "branch_diffs": [],
+          "orig_score_sha16": "53a4c9aa973765c6",
+          "replayed_score_sha16": "a116386cd2c4421a"
+        },
+        {
+          "cell": "2026-12-26_MB",
+          "rc": 0,
+          "elapsed_sec": 0.212,
+          "cell_status_match": true,
+          "cell_status": "SCORED_OK",
+          "shadow_eligible_for_15d_match": true,
+          "final_block_match": true,
+          "branches_matched": "7/7",
+          "branch_diffs": [],
+          "orig_score_sha16": "32d5dc505abb4d63",
+          "replayed_score_sha16": "0a2a925af40b6d91"
+        },
+        {
+          "cell": "2026-12-27_MN",
+          "rc": 0,
+          "elapsed_sec": 0.255,
+          "cell_status_match": true,
+          "cell_status": "SCORED_OK",
+          "shadow_eligible_for_15d_match": true,
+          "final_block_match": true,
+          "branches_matched": "7/7",
+          "branch_diffs": [],
+          "orig_score_sha16": "d93dfb77b0f2a044",
+          "replayed_score_sha16": "392480c20c28f2b0"
+        },
+        {
+          "cell": "2026-12-27_MT",
+          "rc": 0,
+          "elapsed_sec": 0.239,
+          "cell_status_match": true,
+          "cell_status": "SCORED_OK",
+          "shadow_eligible_for_15d_match": true,
+          "final_block_match": true,
+          "branches_matched": "7/7",
+          "branch_diffs": [],
+          "orig_score_sha16": "48a652469200b329",
+          "replayed_score_sha16": "290cf5f8a815b979"
+        },
+        {
+          "cell": "2026-12-27_MB",
+          "rc": 0,
+          "elapsed_sec": 0.245,
+          "cell_status_match": true,
+          "cell_status": "SCORED_OK",
+          "shadow_eligible_for_15d_match": true,
+          "final_block_match": true,
+          "branches_matched": "7/7",
+          "branch_diffs": [],
+          "orig_score_sha16": "49dfdea80091396f",
+          "replayed_score_sha16": "c52b07b5fe24f666"
+        },
+        {
+          "cell": "2026-12-28_MN",
+          "rc": 0,
+          "elapsed_sec": 0.214,
+          "cell_status_match": true,
+          "cell_status": "SCORED_OK",
+          "shadow_eligible_for_15d_match": true,
+          "final_block_match": true,
+          "branches_matched": "7/7",
+          "branch_diffs": [],
+          "orig_score_sha16": "5a3f66ee3fe43cc8",
+          "replayed_score_sha16": "3dc7989935924582"
+        },
+        {
+          "cell": "2026-12-28_MT",
+          "rc": 0,
+          "elapsed_sec": 0.231,
+          "cell_status_match": true,
+          "cell_status": "SCORED_OK",
+          "shadow_eligible_for_15d_match": true,
+          "final_block_match": true,
+          "branches_matched": "7/7",
+          "branch_diffs": [],
+          "orig_score_sha16": "a379482c128a5757",
+          "replayed_score_sha16": "2e599787dc05d226"
+        },
+        {
+          "cell": "2026-12-28_MB",
+          "rc": 0,
+          "elapsed_sec": 0.204,
+          "cell_status_match": true,
+          "cell_status": "SCORED_OK",
+          "shadow_eligible_for_15d_match": true,
+          "final_block_match": true,
+          "branches_matched": "7/7",
+          "branch_diffs": [],
+          "orig_score_sha16": "d851bd16b7cb8794",
+          "replayed_score_sha16": "b37e084c86744615"
+        }
+      ]
+    }
+  },
+  "bang_ke_thua_22_muc": {
+    "tong_muc": 22,
+    "counts_by_nguon_goc": {
+      "FINAL_GOC": 14,
+      "NGUON_PHUC": 3,
+      "HERMES": 5
+    },
+    "rows": [
+      {
+        "ma_muc": "PHUC-01__F_BT",
+        "ten": "Luật đài MN Thứ Ba loại Bến Tre (giữ nguyên DB thô)",
+        "nguon_goc": "NGUON_PHUC",
+        "trang_thai_goc_v11403": "GIỮ_ĐANG_CHẠY",
+        "giu_sua_bo": "GIỮ chấm & ngữ cảnh live MN T3 (QD-108); SỬA/CHỜ trước khi đồng bộ vào ML MN (f0f2529c24588cae) vì 3 rủi ro lan MT",
+        "dang_ap_dung_o_dau": "Live A (vietnix, tầng chấm & ngữ cảnh); bản vá đồng bộ ML MN chỉ ở dạng diff ngoài web/",
+        "so_lieu_chung_minh_302_126_9": "302 ô MT+MB: đồng nhất B0==A_LIVE 299/299 sạch. 126 ô: đã nền sẵn trong A (không cộng lặp). 9 ô live: 29/12 MN loại đúng #1='81' chỉ trúng Bến Tre. Rủi ro V11406 đồng bộ ML MN: nhãn dương sai Bến Tre-only 28.51% (CSV) / 27.02% (LSTM); 3 rủi ro lan MT — (1) đổi 25/25 ngày T3 (2026-07-14..2026-12-29, XGB +1/RF -1) & 25/25 ngày thường (2026-12-01..2026-12-30) do LIMIT 70; (2) xung đột 2 chiều với ML-T1 (L252–282); (3) lọc sau LIMIT 70 làm co total_draws không đối xứng & thiếu ORDER BY.",
+        "duong_dan_hien_vat": "docs/phien_20261223/ban_va_final_san_sang/patch_lo2_ben_tre_7_tang.diff; patch_f_bt_bo_sung_dong_bo_ml_mn_20261231.diff (sha16=f0f2529c24588cae); ket_qua_doi1_goc_ml_mo_xe_mn_3112_20261231.json",
+        "dieu_kien_nang_len_live": "Chấm & ngữ cảnh đã live (theo dõi D+1/D+3/D+7 QD-108). Riêng đồng bộ ML MN: bắt buộc giải quyết xung đột 2 chiều ML-T1, lọc trước LIMIT 70 kèm ORDER BY cố định, xác nhận train–serve MT trước khi Owner duyệt QD riêng."
+      },
+      {
+        "ma_muc": "PHUC-02__P_C1_F_PROMPT_A_B",
+        "ten": "Kỷ luật 2 số chính-phụ khác nhau & chuẩn hóa parser (P_C1 / F-PROMPT-A / F-PROMPT-B)",
+        "nguon_goc": "NGUON_PHUC",
+        "trang_thai_goc_v11403": "ĐANG_THỬ_BẢN_SAO",
+        "giu_sua_bo": "GIỮ đo riêng tại Pilot v2.1b; CHƯA đưa vào FINAL A live (SỬA ghi chú mẫu số tĩnh denominator_note)",
+        "dang_ap_dung_o_dau": "Chỉ đo riêng (sandbox_pilot_c_prompt, ngoài Live A & Final B Sandbox)",
+        "so_lieu_chung_minh_302_126_9": "302/126 ô: không tác động (0 có trong web/). 9 ô live FINAL A: 0 ô đổi (triệu chứng nền 8/18 lượt AI trong 6 ô đầu trả 1 số). Phản ví dụ V11406: 31/12 MB (Opus 39→51 mất BT, tự giáng 39 xuống #2) và 29/12 MT (18→58 mất BT). Ngoài ra score_summary_2026-12-31.json live còn chuỗi denominator_note tĩnh cũ (chưa áp diff).",
+        "duong_dan_hien_vat": "docs/phien_20261223/ban_va_final_san_sang/patch_f_prompt_a_hop_dong_chinh_phu.diff; patch_f_prompt_b_chuan_hoa_parser.diff; dieu_tra_sau_xo_va_ung_vien_moi_20261231/patch_pilot_v2_1b_dynamic_denominator_note.diff",
+        "dieu_kien_nang_len_live": "Chỉ xét khi Pilot v2.1b có đủ mẫu tiến cứu sạch (n lớn, không suy giảm BT/ST) và Owner duyệt QD riêng."
+      },
+      {
+        "ma_muc": "PHUC-03__TOP8_P120_P2_P3_AUTO_BET",
+        "ten": "Công thức Top-8 cùng thứ 120 kỳ (P120), chống lặp 2 thua (P2), chặn biến thể (P3) & đường hầm tự cược",
+        "nguon_goc": "NGUON_PHUC",
+        "trang_thai_goc_v11403": "BỎ_KHÔNG_ÁP_DỤNG",
+        "giu_sua_bo": "BỎ P120/P2/P3/auto-bet; RIÊNG PHUC_CONSENSUS_2FAM giữ ở chế độ ĐO RIÊNG (chưa chứng minh ngoài mẫu)",
+        "dang_ap_dung_o_dau": "Đã bác bỏ (P120/P2/P3/auto-bet) · Chỉ đo riêng (PHUC_CONSENSUS_2FAM từ V11406)",
+        "so_lieu_chung_minh_302_126_9": "Hồi cứu cũ: Phúc top-8 108/300 BT < FINAL 110/300; P1 đổi 40 mất 12; P3 mất 4/23 ST; auto-bet dừng 20/12. V11406 — PHUC_CONSENSUS_2FAM ĐẢO CHIỀU CỬA SỔ: 126 ô BT 39/126 (0), ST_off 33/56 (+3), ST_all 69/126 (+3), RAW 82/252 (+4), đổi 48 ô; 428 ô ĐẢO CHIỀU: BT 142/428 (0), ST_off 67/121 (+2), ST_all 230/428 (−7 vs 237), RAW 275/856 (−7 vs 282), đổi 166 ô; 9 ô live: BT 5/9 (0), ST_all 6/9 (0), RAW 8/18 (+1 vs 7/18).",
+        "duong_dan_hien_vat": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/dieu_tra_sau_xo_va_ung_vien_moi_20261231/ket_qua_doi3_ngon_total_va_bac_thang_ung_vien_20261231.json; spec_ung_vien_final_moi_khoa_20270101.json",
+        "dieu_kien_nang_len_live": "P120/P2/P3/auto-bet: không nâng. PHUC_CONSENSUS_2FAM: bắt buộc giải thích rõ vì sao -7 trên 428 ô và vượt kiểm tiến cứu ngoài mẫu (đăng ký trước ngưỡng 01/01) mới xét."
+      },
+      {
+        "ma_muc": "HERMES-01__539C_V3",
+        "ten": "Đối chiếu đa nguồn xổ số (539c v3) trong scraper",
+        "nguon_goc": "HERMES",
+        "trang_thai_goc_v11403": "GIỮ_ĐANG_CHẠY",
+        "giu_sua_bo": "GIỮ nguyên đối chiếu đa nguồn xổ số 539c v3 trong scraper",
+        "dang_ap_dung_o_dau": "Live A (web/backend/scraper.py, tầng thu thập kết quả)",
+        "so_lieu_chung_minh_302_126_9": "302/126/9 ô: 0 đổi số BT/ST trực tiếp; bảo vệ toàn vẹn nguồn kết quả xổ số đầu vào cho toàn bộ các đợt chấm.",
+        "duong_dan_hien_vat": "web/backend/scraper.py (539c v3 tại L291/306/335/428/621/739/848/918)",
+        "dieu_kien_nang_len_live": "Đang live; duy trì giám sát lệch nguồn & log đối chiếu định kỳ."
+      },
+      {
+        "ma_muc": "HERMES-02__F_539A",
+        "ten": "Cổng chặn & cách ly ghi kết quả xổ số sai mới (F-539a)",
+        "nguon_goc": "HERMES",
+        "trang_thai_goc_v11403": "GIỮ_ĐANG_CHẠY",
+        "giu_sua_bo": "GIỮ cổng chặn & cách ly ghi kết quả sai mới (QD-109); lưu ý đồng bộ diff về máy dev",
+        "dang_ap_dung_o_dau": "Live A (vietnix, web/backend/database.py; chưa đồng bộ file cục bộ máy dev)",
+        "so_lieu_chung_minh_302_126_9": "302/126 ô: không tác động hồi cứu. 9 ô live (29–31/12): 0 dòng cách ly sai, toàn bộ dòng đài hợp lệ cấu trúc.",
+        "duong_dan_hien_vat": "docs/phien_20261223/ban_va_final_san_sang/patch_fu539a_chan_ghi_sai_moi.diff",
+        "dieu_kien_nang_len_live": "Đang live trên vietnix; hoàn tất chuỗi D0/D+1/D+3/D+7 và đồng bộ mã về kho dev khi Owner duyệt."
+      },
+      {
+        "ma_muc": "HERMES-03__WRITE_ONCE_CUTOFF_OP_GAP_01",
+        "ten": "Niêm phong write-once O_CREAT|O_EXCL, cổng cutoff trước xổ & đối soát SHA/lo2 báo cáo (OP-GAP-01)",
+        "nguon_goc": "HERMES",
+        "trang_thai_goc_v11403": "ĐANG_THỬ_BẢN_SAO",
+        "giu_sua_bo": "GIỮ nguyên vỏ vận hành write-once O_EXCL, cutoff trước xổ & OP-GAP-01 (không tính là tăng WIN)",
+        "dang_ap_dung_o_dau": "Final B Sandbox & Gói Hermes ngoài VPS (SV2 v2.2); chưa tích hợp vào DB write của Live A",
+        "so_lieu_chung_minh_302_126_9": "302/126 ô: 0 đổi số BT/ST. 9 ô live & 9/9 ô SV2-WAVE1: 100% biên nhận khớp SHA-256, 0 ghi đè hậu xổ; chạy lại offline từ gói ngoài VPS đạt 9/9 ô rc=0, 63/63 nhánh khớp 100%.",
+        "duong_dan_hien_vat": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/chay_ung_vien_b_song_song.py; E:\\Lottery_AI_Test_Backups\\goi_hermes_ngoai_vps_20261231\\runner_v2_2\\",
+        "dieu_kien_nang_len_live": "Giữ làm chuẩn niêm phong cho mọi phép đo song song; nếu tích hợp vào Live A cần QD riêng + kiểm tương thích updated_at."
+      },
+      {
+        "ma_muc": "HERMES-04__TOTAL_DE_F14_E3_RULEH_JEV",
+        "ten": "Công thức Hermes TOTAL D/E, 14d (F14), Bayes 60d (E3), Rule H (V11387) & AI chốt TOTAL (JEV)",
+        "nguon_goc": "HERMES",
+        "trang_thai_goc_v11403": "BỎ_KHÔNG_ÁP_DỤNG",
+        "giu_sua_bo": "BỎ toàn bộ công thức TOTAL D/E, F14, E3 Bayes 60d, Rule H, JEV và HERMES_ASOF14D",
+        "dang_ap_dung_o_dau": "Đã bác bỏ (không áp dụng vào Live A hay Final B Sandbox)",
+        "so_lieu_chung_minh_302_126_9": "Hồi cứu cũ: D/E 100/300 & 105/300 < FINAL 110/300; JEV 23.83% < 25.70%; H3 W2 -4 BT; H4 DEV -6/-7. V11406 — HERMES_ASOF14D: 126 ô BT 36/126 (−3 vs 39), ST_off 29/56 (−1 vs 30), ST_all 64/126 (−2 vs 66), RAW 74/252 (−4 vs 78), đổi 37 ô; 428 ô BT 139/428 (−3 vs 142), ST_all 241/428 (+4), RAW 284/856 (+2); 9 ô live: hòa BT 5/9, ST_all 6/9, RAW 7/18.",
+        "duong_dan_hien_vat": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/dieu_tra_sau_xo_va_ung_vien_moi_20261231/ket_qua_doi3_ngon_total_va_bac_thang_ung_vien_20261231.json",
+        "dieu_kien_nang_len_live": "Không nâng lên live (suy giảm BT trên cả 126 lẫn 428 ô và trượt cả 4 chỉ số trên 126 ô)."
+      },
+      {
+        "ma_muc": "HERMES-05__DIEN_TAP_KHOI_PHUC_TAM",
+        "ten": "Diễn tập khôi phục Hermes tạm ngoài VPS",
+        "nguon_goc": "HERMES",
+        "trang_thai_goc_v11403": "BỎ_KHÔNG_ÁP_DỤNG",
+        "giu_sua_bo": "SỬA & CHỐT SỚM 31/12 thành Gói Hermes + SV2 v2.2 ngoài VPS tự chứa (không chờ 12/01)",
+        "dang_ap_dung_o_dau": "Gói chuẩn ngoài VPS (goi_hermes_ngoai_vps_20261231) — lưu trữ & khôi phục độc lập",
+        "so_lieu_chung_minh_302_126_9": "302/126 ô: không tác động BT/ST Live A. 9/9 ô SV2-WAVE1 (26–28/12): giải nén kiểm 3/3 DB SQLite integrity_check=ok (state.db 89170 dòng, kanban.db 0 dòng, projects.db 2 dòng); chạy thật subprocess shadow_v2_scorer.py từ gói ngoài VPS đạt 9/9 ô rc=0, 63/63 nhánh khớp 100%, export-dashboard rc=0.",
+        "duong_dan_hien_vat": "E:\\Lottery_AI_Test_Backups\\goi_hermes_ngoai_vps_20261231\\MANIFEST_SHA256_GOI_HERMES_NGOAI_VPS.json; docs/phien_20261223/kiem_toan_chu_ky_live/HUONG_DAN_PHUC_HOI_VA_CHAY_LAI_GOI_HERMES_NGOAI_VPS_20261231.md",
+        "dieu_kien_nang_len_live": "Chỉ dùng cho khôi phục/lưu trữ/đối soát offline; KHÔNG bật lại cron Hermes cũ hay nạp lại SV2-WAVE1 (đã dừng 29/12) nếu không có QD riêng của Owner."
+      },
+      {
+        "ma_muc": "FINAL-01__PB22_CONTEXT_ONLY",
+        "ten": "Prompt thuần ngữ cảnh PB-22.0 (LLM_CONTEXT_ONLY_V2_LANE=all, QD-094)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai_goc_v11403": "GIỮ_ĐANG_CHẠY",
+        "giu_sua_bo": "GIỮ nguyên prompt thuần ngữ cảnh PB-22.0 (QD-094)",
+        "dang_ap_dung_o_dau": "Live A (web/backend/gpt_analyzer.py, LLM_CONTEXT_ONLY_V2_LANE='all')",
+        "so_lieu_chung_minh_302_126_9": "302 ô MT+MB: đồng nhất tầng tổng hợp 299/299 sạch. 126 ô: nền A BT 39/126 (30.95%), ST_all 66/126 (52.38%). 9 ô live (29–31/12): BT 5/9 (55.56%), ST_off 5/6, ST_all 6/9, RAW 7/18.",
+        "duong_dan_hien_vat": "web/backend/gpt_analyzer.py (PB-22, L1062); web/backend/main.py (L9726)",
+        "dieu_kien_nang_len_live": "Đang live (QD-094); chỉ đổi qua thử nghiệm có QD riêng & kiểm ngoài mẫu."
+      },
+      {
+        "ma_muc": "FINAL-02__ROSTER_3AI_4ML_DERIV",
+        "ten": "Đội hình 3 AI + 4 ML (meta-learning, xgboost, random-forest, lstm) + smart-ml + smart-ensemble + combo-super",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai_goc_v11403": "GIỮ_ĐANG_CHẠY",
+        "giu_sua_bo": "GIỮ nguyên đội hình 10 phiếu output-eligible (3 AI + 4 ML + 3 dẫn xuất)",
+        "dang_ap_dung_o_dau": "Live A (web/backend/main.py & model_registry.py)",
+        "so_lieu_chung_minh_302_126_9": "302 ô MT+MB: nền ổn định sau V10917. 126 ô: nền A 39/126 BT, 66/126 ST_all. 9 ô live: BT 5/9, ST_all 6/9 (mọi nhánh B1/B2 đều đọc từ 10 phiếu này).",
+        "duong_dan_hien_vat": "web/backend/model_registry.py; web/backend/main.py",
+        "dieu_kien_nang_len_live": "Đang live; mọi thay đổi roster phải kiểm mù độc lập & QD riêng."
+      },
+      {
+        "ma_muc": "FINAL-03__MINED_RULES_OFF_AND_WR_GATE",
+        "ten": "MINED_RULES_MODE='off' & cổng loại model yếu BT/WR (MN 15/30, MT 14/28, MB 0/0 tắt từ V11220)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai_goc_v11403": "GIỮ_ĐANG_CHẠY",
+        "giu_sua_bo": "GIỮ MINED_RULES_MODE='off' & cổng BT/WR hiện hành (MB 0/0 từ V11220)",
+        "dang_ap_dung_o_dau": "Live A (web/backend/main.py:9951-9955)",
+        "so_lieu_chung_minh_302_126_9": "302/126 ô: nền A. 9 ô live (6 ô 29–30/12 soi chi tiết): wr_gate_filtered=[], 0 loại model.",
+        "duong_dan_hien_vat": "web/backend/main.py (MINED_RULES_MODE, REGION_GATE_OVERRIDE)",
+        "dieu_kien_nang_len_live": "Đang live; giữ nguyên ngưỡng tới khi có bằng chứng ngoài mẫu mới."
+      },
+      {
+        "ma_muc": "FINAL-04__PP1_CONVERGENCE_DAMPENER",
+        "ten": "PP-1 giảm điểm hội tụ (×0.85 MN/MB, 1.0 MT từ V10749; ngưỡng >=3 voters)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai_goc_v11403": "GIỮ_ĐANG_CHẠY",
+        "giu_sua_bo": "GIỮ PP-1 (×0.85 MN/MB, MT=1.0 từ V10749); chỉ ghi chú sai số log FP 1-ULP",
+        "dang_ap_dung_o_dau": "Live A (web/backend/main.py:10251-10302)",
+        "so_lieu_chung_minh_302_126_9": "302/126 ô: thuộc nền A. 6/6 ô live 29–30/12: enabled=True, events=[], 0 đổi số (2 cờ hiển thị cũ ở MB là FP float64 1-ULP).",
+        "duong_dan_hien_vat": "web/backend/main.py (_PP1_DAMPENER_FACTOR)",
+        "dieu_kien_nang_len_live": "Đang live; không cần sửa hành vi điểm khi events=[]."
+      },
+      {
+        "ma_muc": "FINAL-05__V10640_MN_OVERRIDE",
+        "ten": "V10640 ghi đè BT sau xếp hạng (CHỈ MN bật; MT/MB tắt)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai_goc_v11403": "GIỮ_ĐANG_CHẠY",
+        "giu_sua_bo": "GIỮ nguyên trạng (chỉ MN bật specialist, MT/MB tắt từ V10917)",
+        "dang_ap_dung_o_dau": "Live A (MN only, web/backend/_v10640_official_perslice_override.py)",
+        "so_lieu_chung_minh_302_126_9": "302 ô MT+MB: tắt hoàn toàn (299/299 sạch B0==A_LIVE). 428 ô: kích hoạt 14 ô MN (trong lịch sử 40/788 ô sạch MN 02/06..14/11). 9 ô live: 29–30/12 MN v10640_applied=False.",
+        "duong_dan_hien_vat": "web/backend/_v10640_official_perslice_override.py; ket_qua_doi_d_total_100_goi_58_61_ke_thua_20261231.json",
+        "dieu_kien_nang_len_live": "Đang live trên MN; không đổi khi chưa cô lập riêng biến V10640 và có QD của Owner."
+      },
+      {
+        "ma_muc": "FINAL-06__MT_LANE_FUSION_095_115",
+        "ten": "Hệ số làn MT (mt_ai_chain_downweight=0.95 & mt_rerun_post_mn_boost=1.15)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai_goc_v11403": "GIỮ_ĐANG_CHẠY",
+        "giu_sua_bo": "GIỮ hệ số làn MT (0.95 ai_chain, 1.15 rerun_post_mn)",
+        "dang_ap_dung_o_dau": "Live A (MT only, web/backend/main.py:10193-10196)",
+        "so_lieu_chung_minh_302_126_9": "302 ô MT+MB: đồng nhất 299/299 sạch. 9 ô live: áp trên 4 phiếu ai_chain ở 29–30/12 MT; phản chứng nâng 0.95→1.0 không đổi top-2/BT.",
+        "duong_dan_hien_vat": "web/backend/main.py (mt_ai_chain_downweight, mt_rerun_post_mn_boost)",
+        "dieu_kien_nang_len_live": "Đang live trên MT; chỉ xét bỏ khi có chứng cứ dài hạn vượt mẫu tối thiểu."
+      },
+      {
+        "ma_muc": "FINAL-07__F_LOCK_MN_SAT_V10781_E5",
+        "ten": "Chính sách nghỉ khóa tiền Thứ Bảy MN (V10781 E5 chủ đích)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai_goc_v11403": "GIỮ_ĐANG_CHẠY",
+        "giu_sua_bo": "GIỮ nghỉ khóa tiền Thứ Bảy MN (chủ đích V10781 E5)",
+        "dang_ap_dung_o_dau": "Live A (_v10759_money_board.py, chính sách khóa tiền MN T7)",
+        "so_lieu_chung_minh_302_126_9": "302/126/9 ô: không đổi thuật toán chọn số; MN chỉ khóa BT1 (lock_covers_st=False); các ngày 29–31/12 không rơi vào T7.",
+        "duong_dan_hien_vat": "web/backend/_v10759_money_board.py (MN_BT1_SKIP_WEEKDAY)",
+        "dieu_kien_nang_len_live": "Đang live; giữ chính sách quản trị rủi ro vốn theo QD cũ."
+      },
+      {
+        "ma_muc": "FINAL-08__F_PROMPT_C_A_FIX_B2_FIX",
+        "ten": "Khử cộng đúp cặp trùng ['XX','XX'] & loại phiếu hỏng trước TOTAL (F-PROMPT-C / A_FIX / B2_FIX)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai_goc_v11403": "ĐANG_THỬ_BẢN_SAO",
+        "giu_sua_bo": "GIỮ ở bản sao đo song song (A_FIX/B2_FIX); SỬA vệ sinh lỗi cộng đúp khi Owner duyệt QD riêng",
+        "dang_ap_dung_o_dau": "Final B Sandbox (A_FIX, B2_FIX); chưa cài vào web/backend/main.py",
+        "so_lieu_chung_minh_302_126_9": "302 ô MT+MB: kích hoạt 3/302 ô cộng đúp (16/804 toàn lịch sử). 126 ô: 0/126 kích hoạt (A_FIX == A: BT 39/126, ST_all 66/126). 428 ô: đổi 1 ô (2026-09-30 MB), 0 đổi điểm. 9 ô live: 0/9 kích hoạt (A_FIX == A: BT 5/9, ST_all 6/9).",
+        "duong_dan_hien_vat": "docs/phien_20261223/ban_va_final_san_sang/patch_f_prompt_c_khong_cong_dup_total.diff (sha16=ae80790558da1fb8)",
+        "dieu_kien_nang_len_live": "Đủ điều kiện xem xét cài như bản vá vệ sinh dữ liệu (0 hồi quy trên 126 & 9 ô), cần QD riêng của Owner + phiếu cài 6 mục."
+      },
+      {
+        "ma_muc": "FINAL-09__B1_D6_CAP40",
+        "ten": "Trần họ mềm ML_TREE_META <= 40% trong TOTAL (B1_D6_CAP40)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai_goc_v11403": "ĐANG_THỬ_BẢN_SAO",
+        "giu_sua_bo": "GIỮ đo song song bản sao (KHÔNG nâng lên live từ dữ liệu hiện tại)",
+        "dang_ap_dung_o_dau": "Final B Sandbox (B1_D6_CAP40 / FULL_CAP40) & Chỉ đo riêng (SLOT2_CAP40 hậu nghiệm)",
+        "so_lieu_chung_minh_302_126_9": "428 ô (CỬA_SỔ_CHỌN): FULL_CAP40 BT 148/428 (+6), ST_all 242/428 (+5), RAW 292/856 (+10); SLOT2_CAP40 BT 142/428 (0), ST_all 242/428 (+5), RAW 292/856 (+10), đổi 135 vs A_FIX / 136 vs A. 126 ô: FULL_CAP40 BT 38/126 (−1), ST_all 65/126 (−1), RAW 77/252 (−1); SLOT2_CAP40 BT 39/126 (0), ST_off 31/56 (+1), ST_all 65/126 (−1), RAW 77/252 (−1). 9 ô live (V11406): FULL_CAP40 BT 4/9 (−1 vs 5/9 — mất 2 BT ngày 30/12 MT 76→38 & MB 44→91, +1 ngày 29/12 MT), RAW 8/18 (+1); SLOT2_CAP40 BT 5/9 (0), RAW 8/18 (+1) nhưng 29/12 MT khóa #1='24' trượt.",
+        "duong_dan_hien_vat": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/chay_ung_vien_b_song_song.py; ket_qua_doi3_ngon_total_va_bac_thang_ung_vien_20261231.json",
+        "dieu_kien_nang_len_live": "Không nâng lên live; tiếp tục đo tiến cứu đủ sức mạnh thống kê (RM-21: ~240 ngày gộp 3 miền cho +5pp ở power 80%), có đăng ký ngưỡng trước & QD Owner."
+      },
+      {
+        "ma_muc": "FINAL-10__B2_EQ_ELIG",
+        "ten": "Trọng số đều output-eligible (top1=1.0, top2=0.75 trên 10 phiếu hợp lệ)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai_goc_v11403": "ĐANG_THỬ_BẢN_SAO",
+        "giu_sua_bo": "GIỮ đo song song bản sao (chưa ưu thế rõ)",
+        "dang_ap_dung_o_dau": "Final B Sandbox (B2_EQ_ELIG)",
+        "so_lieu_chung_minh_302_126_9": "DEV 276: đánh đổi +3 BT / −5 ST>=1. 6 ô live 29–30/12: đổi 2/6 ô vị trí #2 (29/12 MB, 30/12 MT), 0 lệch điểm BT (3/6) hay ST>=1 (4/6).",
+        "duong_dan_hien_vat": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/chay_ung_vien_b_song_song.py",
+        "dieu_kien_nang_len_live": "Phải chứng minh hết đánh đổi −ST>=1 trên mẫu tiến cứu ngoài cửa sổ chọn và có QD riêng."
+      },
+      {
+        "ma_muc": "FINAL-11__B3_CNT_S1_COMBO_NO_TOKEN",
+        "ten": "Mốc đối chiếu 0-AI combo-no-token (4 model ML; sinh phiếu trong DB nhưng bị lọc khỏi FINAL A)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai_goc_v11403": "ĐANG_THỬ_BẢN_SAO",
+        "giu_sua_bo": "GIỮ làm mốc đối chiếu 0-AI (eval-only, lọc khỏi FINAL A)",
+        "dang_ap_dung_o_dau": "Final B Sandbox (B3_CNT_S1) & eval-only DB (lọc khỏi Live A)",
+        "so_lieu_chung_minh_302_126_9": "6 ô live 29–30/12: khác A_LIVE 5/6 ô; BT 3/6 bằng A, ST>=1 3/6 & 2/4 khóa (−1 ST tại 29/12 MT). Không đưa vào chốt FINAL A.",
+        "duong_dan_hien_vat": "web/backend/model_registry.py (L855); web/backend/main.py (lọc L125..2301); chay_ung_vien_b_song_song.py",
+        "dieu_kien_nang_len_live": "Không nâng làm bộ chốt chính; chỉ giữ làm mốc đối chiếu chi phí 0-AI."
+      },
+      {
+        "ma_muc": "FINAL-12__PP5_FAMILY_BONUS",
+        "ten": "PP-5 thưởng đa dạng họ (>=2 họ ×1.15)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai_goc_v11403": "BỎ_KHÔNG_ÁP_DỤNG",
+        "giu_sua_bo": "BỎ (đã tắt cứng ENABLE_FAMILY_BONUS=False)",
+        "dang_ap_dung_o_dau": "Đã bác bỏ (tắt cứng trong web/backend/main.py:10323)",
+        "so_lieu_chung_minh_302_126_9": "302/126/9 ô: enabled=False, events=[], 0 đổi số.",
+        "duong_dan_hien_vat": "web/backend/main.py (ENABLE_FAMILY_BONUS=False, L10323)",
+        "dieu_kien_nang_len_live": "Không nâng; chỉ mở lại nếu có giả thuyết ngoài mẫu & QD riêng."
+      },
+      {
+        "ma_muc": "FINAL-13__LEGACY_G8_DH1_RIDGE_DROP_SMART",
+        "ten": "Các thử nghiệm cũ đã loại: DH-1.0 / hit_level='G8' MB, bỏ smart-ensemble (D2), ML Ridge 8-feat, FU-493 bản thử",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai_goc_v11403": "BỎ_KHÔNG_ÁP_DỤNG",
+        "giu_sua_bo": "BỎ các thử nghiệm cũ (DH-1.0/G8 MB, D2 bỏ smart-ensemble, Ridge 8-feat); FU-493 pause caller giữ dạng diff",
+        "dang_ap_dung_o_dau": "Đã bác bỏ (không có nhánh hoạt động)",
+        "so_lieu_chung_minh_302_126_9": "Hồi cứu cũ: D2 bỏ smart-ensemble W2 −2/−4; Ridge 8-feat DEV −15 BT; FU-493 chưa cài. 302/126/9 ô: 0 tác động.",
+        "duong_dan_hien_vat": "docs/phien_20261223/ban_va_final_san_sang/patch_fu493_pause_caller.diff; ket_qua_ma_tran_thi_nghiem_444_o_20261229.json",
+        "dieu_kien_nang_len_live": "Không lặp lại các biến thể đã thua; riêng FU-493 cần QD riêng nếu phát sinh nhu cầu tạm dừng caller."
+      },
+      {
+        "ma_muc": "FINAL-14__ML_T1_T4_PATCHES",
+        "ten": "Bộ 4 bản vá ML T1..T4 (full-day window, MB parity, as-of filter, LSTM 3-split/cross boost)",
+        "nguon_goc": "FINAL_GOC",
+        "trang_thai_goc_v11403": "ĐANG_THỬ_BẢN_SAO",
+        "giu_sua_bo": "GIỮ dạng bản vá chờ kiểm/duyệt riêng (lưu ý xung đột 2 chiều ML-T1 với F-BT)",
+        "dang_ap_dung_o_dau": "Chỉ đo riêng (4 tệp diff ngoài web/backend/)",
+        "so_lieu_chung_minh_302_126_9": "302/126/9 ô: 0 tác động (chưa cài). V11406 phát hiện ML-T1 (L252–282) xung đột trực tiếp 2 chiều với patch F-BT ML MN (f0f2529c24588cae).",
+        "duong_dan_hien_vat": "docs/phien_20261223/ban_va_final_san_sang/patch_ml_t{1,2,3,4}_*.diff",
+        "dieu_kien_nang_len_live": "Tách giải quyết xung đột ML-T1 × F-BT, qua 5 cổng retrain, kiểm thử không hồi quy & Owner duyệt QD riêng cho từng bản vá."
+      }
+    ]
+  },
+  "outputs": {
+    "guide_md": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\kiem_toan_chu_ky_live\\HUONG_DAN_PHUC_HOI_VA_CHAY_LAI_GOI_HERMES_NGOAI_VPS_20261231.md",
+    "guide_md_sha256_16": "a3bd272361025307",
+    "package_guide_md": "E:\\Lottery_AI_Test_Backups\\goi_hermes_ngoai_vps_20261231\\HUONG_DAN_PHUC_HOI.md",
+    "package_manifest_json": "E:\\Lottery_AI_Test_Backups\\goi_hermes_ngoai_vps_20261231\\MANIFEST_SHA256_GOI_HERMES_NGOAI_VPS.json"
+  },
+  "security_scan": {
+    "guide_md": {
+      "ipv4_hits": 0,
+      "root_hits": 0,
+      "email_hits": 0,
+      "secret_hits": 0,
+      "forbidden_ready_hits": 0
+    },
+    "package_manifest_json": {
+      "ipv4_hits": 0,
+      "root_hits": 0,
+      "email_hits": 0,
+      "secret_hits": 0,
+      "forbidden_ready_hits": 0
+    },
+    "self_json_clean_verified": true
+  },
+  "verdict": "GOI_HERMES_NGOAI_VPS_VA_DIEN_TAP_CHAY_LAI_9_O_DAT_CHUAN_22_MUC_DU"
+}

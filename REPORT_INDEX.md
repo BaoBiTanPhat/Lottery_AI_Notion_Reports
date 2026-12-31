@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2026-12-31 21:11:06 (giờ VN) · **669 thư mục báo cáo**
+**Sinh lúc:** 2026-12-31 21:45:03 (giờ VN) · **670 thư mục báo cáo**
 
-**Mới nhất: `V11406`** — DIEU TRA SAU XO 3112 VA UNG VIEN FINAL MOI · 2026-12-31
+**Mới nhất: `V11407`** — DIEU PHOI 6 TUYEN FINAL B VA GOI HERMES · 2026-12-31
 
-- [REPORT_V11406.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11406_DIEU_TRA_SAU_XO_3112_VA_UNG_VIEN_FINAL_MOI_20261231/REPORT_V11406.md)
-- [CONVERSATION_CONTEXT_V11406_20261231.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11406_DIEU_TRA_SAU_XO_3112_VA_UNG_VIEN_FINAL_MOI_20261231/CONVERSATION_CONTEXT_V11406_20261231.md)
+- [REPORT_V11407.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231/REPORT_V11407.md)
+- [CONVERSATION_CONTEXT_V11407_20261231.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231/CONVERSATION_CONTEXT_V11407_20261231.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11407` | 2026-12-31 | DIEU PHOI 6 TUYEN FINAL B VA GOI HERMES | [REPORT_V11407.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231/REPORT_V11407.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231/CONVERSATION_CONTEXT_V11407_20261231.md) | ✓ |
 | `V11406` | 2026-12-31 | DIEU TRA SAU XO 3112 VA UNG VIEN FINAL MOI | [REPORT_V11406.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11406_DIEU_TRA_SAU_XO_3112_VA_UNG_VIEN_FINAL_MOI_20261231/REPORT_V11406.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11406_DIEU_TRA_SAU_XO_3112_VA_UNG_VIEN_FINAL_MOI_20261231/CONVERSATION_CONTEXT_V11406_20261231.md) | ✓ |
 | `V11405` | 2026-12-31 | KET QUA NGAY3 3112 FINAL VS SHADOW 9 45 | [REPORT_V11405.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11405_KET_QUA_NGAY3_3112_FINAL_VS_SHADOW_9_45_20261231/REPORT_V11405.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11405_KET_QUA_NGAY3_3112_FINAL_VS_SHADOW_9_45_20261231/CONVERSATION_CONTEXT_V11405_20261231.md) | ✓ |
 | `V11404` | 2026-12-31 | KIEM KE 13 TAC VU VA GIAM SAT NGOAI LE | [REPORT_V11404.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11404_KIEM_KE_13_TAC_VU_VA_GIAM_SAT_NGOAI_LE_20261231/REPORT_V11404.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11404_KIEM_KE_13_TAC_VU_VA_GIAM_SAT_NGOAI_LE_20261231/CONVERSATION_CONTEXT_V11404_20261231.md) | ✓ |

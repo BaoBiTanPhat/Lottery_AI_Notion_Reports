@@ -1,0 +1,34 @@
+{
+  "schema": "phan_bien_doc_lap_2_luot/1.0",
+  "version_ref": "V11407",
+  "team": "Tuyen 6 Blind Critic V11407",
+  "pass_1": {
+    "verdict": "PASS_WITH_NOTES",
+    "hard_data_contradictions": [],
+    "notes_count": 6,
+    "notes": [
+      "REPORT_V11407.md:140,151: sua 6->7 script .py (18->19 tep sau T6) va 0/6->0/7",
+      "REPORT_V11407.md:143,209 & REPORT_V11400.md: ghi ket_qua_tuyen6 JSON de evidence/ du 6 tep",
+      "REPORT_V11407.md:19,52: bo sung ST>=1 khi bo ca 3 AI (W_9: 6->5 [-1]; W_126: 66->68 [+2])",
+      "REPORT_V11407.md:18,51: ghi khoang total_draws MT chinh xac 67-68/70 (25/25 ngay < 70)",
+      "REPORT_V11407.md:142,45,53: chu thich RAW vs LF cho manifest va canonical JSON cho spec_sha256",
+      "REPORT_V11407.md:191,194: nhat quan ngay ISO 2026-12-29 (RM-06) va ghi chu FU-546"
+    ],
+    "checked_6_criteria": {
+      "1_no_data_mixing": "PASS",
+      "2_denominators_and_lock_policy": "PASS",
+      "3_raw_vs_period_win_and_posthoc": "PASS",
+      "4_real_execution_proofs": "PASS",
+      "5_security_hygiene_and_rm12": "PASS",
+      "6_no_drop_26_codes_and_22_inheritance": "PASS"
+    }
+  },
+  "fixes_applied": true,
+  "pass_2": {
+    "status": "CONFIRMED",
+    "verdict": "PASS",
+    "hard_data_contradictions": [],
+    "fixes_verified": "6/6",
+    "security_hits_total": 0
+  }
+}

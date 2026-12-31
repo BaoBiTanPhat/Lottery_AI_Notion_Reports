@@ -1662,3 +1662,10 @@ TanPhatAI cần làm: kiểm độc lập `4/4` ca lệch (`bang_66_dong` & `ket
 
 - **Báo cáo đầy đủ `V11406`:** xem [REPORT_V11406.md](../V11406_DIEU_TRA_SAU_XO_3112_VA_UNG_VIEN_FINAL_MOI_20261231/REPORT_V11406.md) (`evidence/` `6` JSON sạch, `0` `.py`, phản biện 2 lượt `PASS_WITH_NOTES`).
 - **Tóm tắt:** `MN 31/12` (`28` `Top-30` / `7` không sinh / `4` tầng sau rơi), `SCORE_ALL_100` âm OOS (`−6,67pp`), `2×2×2 MB` (`100% CAP40`), `8/8` Opus (`4/4` đổi `#1` từ shortlist, diff `denominator_note` `RM-15`), bậc thang `5` nhánh (`PHUC_2FAM` đảo chiều `−7 ST_all` trên `428`, khóa `FINAL-SC-V1-LOCKED-20270101`), tách `MB exit 1` (`0` chấm lại), khép `13/13` task, thử thật ngoài Win trên `/tmp` Linux `srv2277540` (`Ca A=0 / Ca B=3`), siết phiếu `B v1.2` (`paused=false`, chờ `P1/P2`).
+
+---
+
+## 43. Phụ lục cập nhật `31/12 21:40 VN` — Trỏ sang `V11407` (Điều phối 6 tuyến: `F-BT`/`ML-T1`, `PB-22.0`, `SC-V1`, Gói Hermes chạy lại ngoài VPS & `Final B` Sandbox)
+
+- **Báo cáo đầy đủ `V11407`:** xem [REPORT_V11407.md](../V11407_DIEU_PHOI_6_TUYEN_FINAL_B_VA_GOI_HERMES_20261231/REPORT_V11407.md) (`evidence/` `6` JSON sạch, `0` `.py`/`.diff`, phản biện mù độc lập `2` lượt).
+- **Tóm tắt:** Chốt sớm gói Hermes ngoài VPS (`3/3` DB `ok`, chạy lại `9/9` ô `63/63` nhánh `rc=0`) và `Final B` sandbox (`18/18 PASS`, `437/437` khớp) + sidecar `FINAL-SC-V1` (`selftest 12/12`, `rehearsal 9/9`, `live_sc_v1=0`); tách `F-BT v2-A`/`v2-B` khỏi `ML-T1`; xác định `pick_count==1` gốc do `PB-22.0` (`Opus 15,4%→77,8%`) và `ML_TREE_META` đè `37/126` & `4/9` ô; kiểm trực tiếp `13/13` task `21:25 VN` (`7/7` daemon + `task-4825` `RUNNING`); lộ trình hậu `15/01/2027` (`0` phụ thuộc `srv2277540`). Phương án B hoãn `Retrain 03/01` vẫn `paused=false`, chờ `P1`/`P2`.
