@@ -1,0 +1,1324 @@
+{
+  "schema": "bo_giam_sat_ngoai_le_13_tac_vu/1.0",
+  "mode": "LIVE_READONLY",
+  "read_only": true,
+  "evaluated_at_vn": "2026-12-31T10:37:31.090363+07:00",
+  "dates_evaluated": [
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "active_alerts": [
+    "ALERT_KICH_HOAT_TRUNG"
+  ],
+  "reports_by_date": {
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "evaluated_at_vn": "2026-12-31T10:37:31.090363+07:00",
+      "total_tracked_tasks": 13,
+      "due_so_far_count": 12,
+      "valid_receipt_count": 9,
+      "error_or_unverified_count": 3,
+      "not_yet_due_count": 1,
+      "not_applicable_today_count": 0,
+      "active_alerts": [
+        "ALERT_KICH_HOAT_TRUNG"
+      ],
+      "immediate_exceptions": [
+        {
+          "task_id": "task-4690",
+          "status": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "reason": "15:18(MN): Receipt hợp lệ (SHA-256 OK) và có ended_at_vn, NHƯNG run_log thiếu trường exit_code (LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION) — không tự giả định exit_code=0",
+          "owner_handler": "Phiên điều phối chính (Pilot C-PROMPT)",
+          "escalation_eta": "T+7 phút (trước 15:25 VN)"
+        },
+        {
+          "task_id": "task-4691",
+          "status": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "reason": "16:38(MT): Receipt hợp lệ (SHA-256 OK) và có ended_at_vn, NHƯNG run_log thiếu trường exit_code (LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION) — không tự giả định exit_code=0 | 17:38(MB): Receipt hợp lệ (SHA-256 OK) và có ended_at_vn, NHƯNG run_log thiếu trường exit_code (LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION) — không tự giả định exit_code=0",
+          "owner_handler": "Phiên điều phối chính (Pilot C-PROMPT)",
+          "escalation_eta": "T+7 phút (16:45 / 17:45 VN)"
+        },
+        {
+          "task_id": "task-4692",
+          "status": "LỖI",
+          "reason": "18:57(ALL): Kích hoạt/chạy trùng slot (2026-12-30|ALL|PILOT_SCORE_DAY): run_count=2; write_once_intact=True; thiếu trường log: LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION",
+          "owner_handler": "Phiên điều phối chính (Pilot C-PROMPT)",
+          "escalation_eta": "T+5 phút (19:02 VN)"
+        },
+        {
+          "task_id": "task-4825",
+          "status": "CHƯA_XÁC_MINH",
+          "reason": "manage_task_state=CLEARED, chưa xác minh tự nổ cho 2026-12-31 ['19:20']",
+          "owner_handler": "Phiên điều phối chính (F-ML) & Owner",
+          "escalation_eta": "Trước 31/12 19:30 VN (chốt trước hạn 20:00 VN)"
+        }
+      ],
+      "rows_13": [
+        {
+          "task_id": "task-4690",
+          "role": "PILOT_EXTRACT_SEAL_MN",
+          "category": "THỬ_NGHIỆM",
+          "host": "windows_dev",
+          "cron_expr": "18 15 * * *",
+          "expected_times_vn": [
+            "15:18"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:19:57+07:00",
+            "step_index": 6590
+          },
+          "status_chu_ky_gan_nhat": null,
+          "activation_unverified": false,
+          "status": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "alerts": [],
+          "flags": [
+            "LOG_MISSING_EXIT_CODE",
+            "LOG_MISSING_RUNNER_VERSION"
+          ],
+          "slots": [
+            {
+              "time_vn": "15:18",
+              "region": "MN",
+              "slot_key": "2026-12-30|MN|PILOT_EXTRACT_SEAL",
+              "status": "THIẾU_EXIT_CODE_TRONG_LOG",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 1,
+              "write_once_intact": true,
+              "receipt": {
+                "exists": true,
+                "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\sandbox_pilot_c_prompt\\runs\\wave_20261229\\receipts_v2_1b_official\\2026-12-30\\MN\\v21b__2026-12-30__MN__claude-opus-4-6__receipt.json",
+                "sha256_valid": true,
+                "raw_file_sha256": "9c183d77e66c4aa50796e4c1ccfd187495b5e90e018d0c7b0f1aaff38acaaf66",
+                "stored_seal_sha256": "9d91b69dcca4d9d05cd8e708100fdffde7e72e2fd75b2a2f3ae6b79525d25006",
+                "recomputed_seal_sha256": "9d91b69dcca4d9d05cd8e708100fdffde7e72e2fd75b2a2f3ae6b79525d25006",
+                "sealed_at_vn": "2026-12-30T15:20:29.509545+07:00",
+                "sealed_before_cutoff": null,
+                "pair_status": "COMPLETE",
+                "error": null,
+                "receipt_count": 1,
+                "paths": [
+                  "E:\\Lottery_AI_Test\\docs\\phien_20261223\\sandbox_pilot_c_prompt\\runs\\wave_20261229\\receipts_v2_1b_official\\2026-12-30\\MN\\v21b__2026-12-30__MN__claude-opus-4-6__receipt.json"
+                ]
+              },
+              "alerts": [],
+              "flags": [
+                "LOG_MISSING_EXIT_CODE",
+                "LOG_MISSING_RUNNER_VERSION"
+              ],
+              "reason": "Receipt hợp lệ (SHA-256 OK) và có ended_at_vn, NHƯNG run_log thiếu trường exit_code (LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION) — không tự giả định exit_code=0"
+            }
+          ],
+          "reason": "15:18(MN): Receipt hợp lệ (SHA-256 OK) và có ended_at_vn, NHƯNG run_log thiếu trường exit_code (LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION) — không tự giả định exit_code=0",
+          "owner_handler": "Phiên điều phối chính (Pilot C-PROMPT)",
+          "escalation_eta": "T+7 phút (trước 15:25 VN)"
+        },
+        {
+          "task_id": "task-4496",
+          "role": "B_WAVE1_SEAL_MN",
+          "category": "BẮT_BUỘC",
+          "host": "windows_dev",
+          "cron_expr": "44 15 * * *",
+          "expected_times_vn": [
+            "15:44"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:19:57+07:00",
+            "step_index": 6589
+          },
+          "status_chu_ky_gan_nhat": null,
+          "activation_unverified": false,
+          "status": "XONG_HỢP_LỆ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "15:44",
+              "region": "MN",
+              "slot_key": "2026-12-30|MN|B_WAVE1_SEAL",
+              "status": "XONG_HỢP_LỆ",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 1,
+              "write_once_intact": true,
+              "receipt": {
+                "exists": true,
+                "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\live_b\\2026-12-30\\MN\\B-WAVE1__2026-12-30__MN__seal.json",
+                "sha256_valid": true,
+                "raw_file_sha256": "c19120ce1792b8302cf0f9f0669211e633e8ceb272409d861d178d9aa9e68256",
+                "stored_seal_sha256": "240eecebcd407ea8531eb63abb7fb584c1e56473d8a1ea3a0b4757016a5ef815",
+                "recomputed_seal_sha256": "240eecebcd407ea8531eb63abb7fb584c1e56473d8a1ea3a0b4757016a5ef815",
+                "sealed_at_vn": "2026-12-30T15:44:11+07:00",
+                "sealed_before_cutoff": true,
+                "pair_status": null,
+                "error": null
+              },
+              "alerts": [],
+              "flags": [],
+              "reason": "Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ trước cutoff"
+            }
+          ],
+          "reason": "15:44(MN): Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ trước cutoff",
+          "owner_handler": "Phiên điều phối chính (B-WAVE1)",
+          "escalation_eta": "Ngay tại 15:45:00 VN (cấm bù sau cutoff)"
+        },
+        {
+          "task_id": "task-4691",
+          "role": "PILOT_EXTRACT_SEAL_MT_MB",
+          "category": "THỬ_NGHIỆM",
+          "host": "windows_dev",
+          "cron_expr": "38 16,17 * * *",
+          "expected_times_vn": [
+            "16:38",
+            "17:38"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:20:21+07:00",
+            "step_index": 6598
+          },
+          "status_chu_ky_gan_nhat": null,
+          "activation_unverified": false,
+          "status": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "alerts": [],
+          "flags": [
+            "LOG_MISSING_EXIT_CODE",
+            "LOG_MISSING_RUNNER_VERSION"
+          ],
+          "slots": [
+            {
+              "time_vn": "16:38",
+              "region": "MT",
+              "slot_key": "2026-12-30|MT|PILOT_EXTRACT_SEAL",
+              "status": "THIẾU_EXIT_CODE_TRONG_LOG",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 1,
+              "write_once_intact": true,
+              "receipt": {
+                "exists": true,
+                "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\sandbox_pilot_c_prompt\\runs\\wave_20261229\\receipts_v2_1b_official\\2026-12-30\\MT\\v21b__2026-12-30__MT__claude-opus-4-6__receipt.json",
+                "sha256_valid": true,
+                "raw_file_sha256": "1fa20308338ca5045fa11e034f54b605715e86dbaac59678f5e626f81fdb4485",
+                "stored_seal_sha256": "fa80f848e3b8e2890145d6d1cbea1da9e0860b597ef0af0710abeecb882137fc",
+                "recomputed_seal_sha256": "fa80f848e3b8e2890145d6d1cbea1da9e0860b597ef0af0710abeecb882137fc",
+                "sealed_at_vn": "2026-12-30T16:40:12.620073+07:00",
+                "sealed_before_cutoff": null,
+                "pair_status": "COMPLETE",
+                "error": null,
+                "receipt_count": 1,
+                "paths": [
+                  "E:\\Lottery_AI_Test\\docs\\phien_20261223\\sandbox_pilot_c_prompt\\runs\\wave_20261229\\receipts_v2_1b_official\\2026-12-30\\MT\\v21b__2026-12-30__MT__claude-opus-4-6__receipt.json"
+                ]
+              },
+              "alerts": [],
+              "flags": [
+                "LOG_MISSING_EXIT_CODE",
+                "LOG_MISSING_RUNNER_VERSION"
+              ],
+              "reason": "Receipt hợp lệ (SHA-256 OK) và có ended_at_vn, NHƯNG run_log thiếu trường exit_code (LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION) — không tự giả định exit_code=0"
+            },
+            {
+              "time_vn": "17:38",
+              "region": "MB",
+              "slot_key": "2026-12-30|MB|PILOT_EXTRACT_SEAL",
+              "status": "THIẾU_EXIT_CODE_TRONG_LOG",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 1,
+              "write_once_intact": true,
+              "receipt": {
+                "exists": true,
+                "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\sandbox_pilot_c_prompt\\runs\\wave_20261229\\receipts_v2_1b_official\\2026-12-30\\MB\\v21b__2026-12-30__MB__claude-opus-4-6__receipt.json",
+                "sha256_valid": true,
+                "raw_file_sha256": "679626dd44a39a0e307032b9ddf4a6cf49a52b001963f5a3dcc5beffef087ae0",
+                "stored_seal_sha256": "8f26c4a8069039b7365c7927f7e373961ce05bf6cd595b70a25ddcb38f28dc56",
+                "recomputed_seal_sha256": "8f26c4a8069039b7365c7927f7e373961ce05bf6cd595b70a25ddcb38f28dc56",
+                "sealed_at_vn": "2026-12-30T17:40:10.856601+07:00",
+                "sealed_before_cutoff": null,
+                "pair_status": "COMPLETE",
+                "error": null,
+                "receipt_count": 1,
+                "paths": [
+                  "E:\\Lottery_AI_Test\\docs\\phien_20261223\\sandbox_pilot_c_prompt\\runs\\wave_20261229\\receipts_v2_1b_official\\2026-12-30\\MB\\v21b__2026-12-30__MB__claude-opus-4-6__receipt.json"
+                ]
+              },
+              "alerts": [],
+              "flags": [
+                "LOG_MISSING_EXIT_CODE",
+                "LOG_MISSING_RUNNER_VERSION"
+              ],
+              "reason": "Receipt hợp lệ (SHA-256 OK) và có ended_at_vn, NHƯNG run_log thiếu trường exit_code (LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION) — không tự giả định exit_code=0"
+            }
+          ],
+          "reason": "16:38(MT): Receipt hợp lệ (SHA-256 OK) và có ended_at_vn, NHƯNG run_log thiếu trường exit_code (LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION) — không tự giả định exit_code=0 | 17:38(MB): Receipt hợp lệ (SHA-256 OK) và có ended_at_vn, NHƯNG run_log thiếu trường exit_code (LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION) — không tự giả định exit_code=0",
+          "owner_handler": "Phiên điều phối chính (Pilot C-PROMPT)",
+          "escalation_eta": "T+7 phút (16:45 / 17:45 VN)"
+        },
+        {
+          "task_id": "task-4498",
+          "role": "B_WAVE1_SCORE_MN_MT",
+          "category": "BẮT_BUỘC",
+          "host": "windows_dev",
+          "cron_expr": "46 16,17 * * *",
+          "expected_times_vn": [
+            "16:46",
+            "17:46"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:20:21+07:00",
+            "step_index": 6596
+          },
+          "status_chu_ky_gan_nhat": null,
+          "activation_unverified": false,
+          "status": "XONG_HỢP_LỆ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "16:46",
+              "region": "MN",
+              "slot_key": "2026-12-30|MN|B_WAVE1_SCORE",
+              "status": "XONG_HỢP_LỆ",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 1,
+              "write_once_intact": true,
+              "receipt": {
+                "exists": true,
+                "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\live_b\\2026-12-30\\MN\\B-WAVE1__2026-12-30__MN__score_v1.json",
+                "sha256_valid": true,
+                "raw_file_sha256": "c83ec01c23a8dd4d3a709ccfbd7d1933c1e661ff3c0a6ca0f542c15842fa5478",
+                "stored_seal_sha256": "240eecebcd407ea8531eb63abb7fb584c1e56473d8a1ea3a0b4757016a5ef815",
+                "recomputed_seal_sha256": "240eecebcd407ea8531eb63abb7fb584c1e56473d8a1ea3a0b4757016a5ef815",
+                "sealed_at_vn": "2026-12-30T16:46:48+07:00",
+                "sealed_before_cutoff": null,
+                "pair_status": null,
+                "error": null
+              },
+              "alerts": [],
+              "flags": [],
+              "reason": "Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ"
+            },
+            {
+              "time_vn": "17:46",
+              "region": "MT",
+              "slot_key": "2026-12-30|MT|B_WAVE1_SCORE",
+              "status": "XONG_HỢP_LỆ",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 1,
+              "write_once_intact": true,
+              "receipt": {
+                "exists": true,
+                "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\live_b\\2026-12-30\\MT\\B-WAVE1__2026-12-30__MT__score_v1.json",
+                "sha256_valid": true,
+                "raw_file_sha256": "a3de05b8c9ad542d26faf09fe01c766a4d0492d6f2ff3cb0afaf238c2267d58e",
+                "stored_seal_sha256": "678e56f65229139382c0302ed9e3a2d0700ab1fb2c26d0aad6eb8edc6dec0f8c",
+                "recomputed_seal_sha256": "678e56f65229139382c0302ed9e3a2d0700ab1fb2c26d0aad6eb8edc6dec0f8c",
+                "sealed_at_vn": "2026-12-30T17:46:47+07:00",
+                "sealed_before_cutoff": null,
+                "pair_status": null,
+                "error": null
+              },
+              "alerts": [],
+              "flags": [],
+              "reason": "Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ"
+            }
+          ],
+          "reason": "16:46(MN): Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ | 17:46(MT): Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ",
+          "owner_handler": "Phiên điều phối chính (B-WAVE1)",
+          "escalation_eta": "T+4 phút (16:50 / 17:50 VN)"
+        },
+        {
+          "task_id": "task-4497",
+          "role": "B_WAVE1_SEAL_MT_MB",
+          "category": "BẮT_BUỘC",
+          "host": "windows_dev",
+          "cron_expr": "57 16,17 * * *",
+          "expected_times_vn": [
+            "16:57",
+            "17:57"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:20:20+07:00",
+            "step_index": 6595
+          },
+          "status_chu_ky_gan_nhat": null,
+          "activation_unverified": false,
+          "status": "XONG_HỢP_LỆ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "16:57",
+              "region": "MT",
+              "slot_key": "2026-12-30|MT|B_WAVE1_SEAL",
+              "status": "XONG_HỢP_LỆ",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 1,
+              "write_once_intact": true,
+              "receipt": {
+                "exists": true,
+                "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\live_b\\2026-12-30\\MT\\B-WAVE1__2026-12-30__MT__seal.json",
+                "sha256_valid": true,
+                "raw_file_sha256": "508bea5af01ea3b8deca815166fff03d84ec970edeed2ec9d403a615a9fb8035",
+                "stored_seal_sha256": "678e56f65229139382c0302ed9e3a2d0700ab1fb2c26d0aad6eb8edc6dec0f8c",
+                "recomputed_seal_sha256": "678e56f65229139382c0302ed9e3a2d0700ab1fb2c26d0aad6eb8edc6dec0f8c",
+                "sealed_at_vn": "2026-12-30T16:57:06+07:00",
+                "sealed_before_cutoff": true,
+                "pair_status": null,
+                "error": null
+              },
+              "alerts": [],
+              "flags": [],
+              "reason": "Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ trước cutoff"
+            },
+            {
+              "time_vn": "17:57",
+              "region": "MB",
+              "slot_key": "2026-12-30|MB|B_WAVE1_SEAL",
+              "status": "XONG_HỢP_LỆ",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 1,
+              "write_once_intact": true,
+              "receipt": {
+                "exists": true,
+                "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\live_b\\2026-12-30\\MB\\B-WAVE1__2026-12-30__MB__seal.json",
+                "sha256_valid": true,
+                "raw_file_sha256": "7058ddacf543f2bd139eb300c8415aca78a05ec66e8fb20d3ea18aae289b7265",
+                "stored_seal_sha256": "2261456fd992a87e292c8e5602d19d659cd427cf27e53fc6eb6a94da0f335a7b",
+                "recomputed_seal_sha256": "2261456fd992a87e292c8e5602d19d659cd427cf27e53fc6eb6a94da0f335a7b",
+                "sealed_at_vn": "2026-12-30T17:57:06+07:00",
+                "sealed_before_cutoff": true,
+                "pair_status": null,
+                "error": null
+              },
+              "alerts": [],
+              "flags": [],
+              "reason": "Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ trước cutoff"
+            }
+          ],
+          "reason": "16:57(MT): Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ trước cutoff | 17:57(MB): Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ trước cutoff",
+          "owner_handler": "Phiên điều phối chính (B-WAVE1)",
+          "escalation_eta": "Ngay tại 16:58:00 / 17:58:00 VN (cấm bù sau cutoff)"
+        },
+        {
+          "task_id": "task-4499",
+          "role": "B_WAVE1_SCORE_MB",
+          "category": "BẮT_BUỘC",
+          "host": "windows_dev",
+          "cron_expr": "52 18 * * *",
+          "expected_times_vn": [
+            "18:52"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:20:21+07:00",
+            "step_index": 6597
+          },
+          "status_chu_ky_gan_nhat": null,
+          "activation_unverified": false,
+          "status": "XONG_HỢP_LỆ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "18:52",
+              "region": "MB",
+              "slot_key": "2026-12-30|MB|B_WAVE1_SCORE",
+              "status": "XONG_HỢP_LỆ",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 1,
+              "write_once_intact": true,
+              "receipt": {
+                "exists": true,
+                "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\live_b\\2026-12-30\\MB\\B-WAVE1__2026-12-30__MB__score_v1.json",
+                "sha256_valid": true,
+                "raw_file_sha256": "cd9d8cbc4560b805f6dd34e8ee265397b2f9ffbb12df70b8a4cff0e4207db02c",
+                "stored_seal_sha256": "2261456fd992a87e292c8e5602d19d659cd427cf27e53fc6eb6a94da0f335a7b",
+                "recomputed_seal_sha256": "2261456fd992a87e292c8e5602d19d659cd427cf27e53fc6eb6a94da0f335a7b",
+                "sealed_at_vn": "2026-12-30T18:52:21+07:00",
+                "sealed_before_cutoff": null,
+                "pair_status": null,
+                "error": null
+              },
+              "alerts": [],
+              "flags": [],
+              "reason": "Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ"
+            }
+          ],
+          "reason": "18:52(MB): Đủ run_log kết thúc exit_code=0 + receipt SHA-256 hợp lệ",
+          "owner_handler": "Phiên điều phối chính (B-WAVE1)",
+          "escalation_eta": "T+4 phút (18:56 VN)"
+        },
+        {
+          "task_id": "task-4692",
+          "role": "PILOT_SCORE_DAY",
+          "category": "THỬ_NGHIỆM",
+          "host": "windows_dev",
+          "cron_expr": "57 18 * * *",
+          "expected_times_vn": [
+            "18:57"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:20:22+07:00",
+            "step_index": 6599
+          },
+          "status_chu_ky_gan_nhat": null,
+          "activation_unverified": false,
+          "status": "LỖI",
+          "alerts": [
+            "ALERT_KICH_HOAT_TRUNG"
+          ],
+          "flags": [
+            "LOG_MISSING_EXIT_CODE",
+            "LOG_MISSING_RUNNER_VERSION",
+            "WRITE_ONCE_INTACT"
+          ],
+          "slots": [
+            {
+              "time_vn": "18:57",
+              "region": "ALL",
+              "slot_key": "2026-12-30|ALL|PILOT_SCORE_DAY",
+              "status": "LỖI",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 2,
+              "write_once_intact": true,
+              "receipt": {
+                "exists": true,
+                "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\sandbox_pilot_c_prompt\\runs\\wave_20261229\\scores_v2_1b_official\\score_summary_2026-12-30.json",
+                "sha256_valid": true,
+                "raw_file_sha256": "c146e52b050c5cf4fce4457c93d5391c97fcb37332ae5c2e8485d352efdf85a5",
+                "stored_seal_sha256": null,
+                "recomputed_seal_sha256": null,
+                "sealed_at_vn": "2026-12-30T23:10:48+07:00",
+                "sealed_before_cutoff": null,
+                "pair_status": null,
+                "error": null
+              },
+              "alerts": [
+                "ALERT_KICH_HOAT_TRUNG"
+              ],
+              "flags": [
+                "LOG_MISSING_EXIT_CODE",
+                "LOG_MISSING_RUNNER_VERSION",
+                "WRITE_ONCE_INTACT"
+              ],
+              "reason": "Kích hoạt/chạy trùng slot (2026-12-30|ALL|PILOT_SCORE_DAY): run_count=2; write_once_intact=True; thiếu trường log: LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION"
+            }
+          ],
+          "reason": "18:57(ALL): Kích hoạt/chạy trùng slot (2026-12-30|ALL|PILOT_SCORE_DAY): run_count=2; write_once_intact=True; thiếu trường log: LOG_MISSING_EXIT_CODE, LOG_MISSING_RUNNER_VERSION",
+          "owner_handler": "Phiên điều phối chính (Pilot C-PROMPT)",
+          "escalation_eta": "T+5 phút (19:02 VN)"
+        },
+        {
+          "task_id": "task-5768",
+          "role": "MOC_A_PRECHECK_MN_20261230",
+          "category": "LỊCH_CŨ_HOẶC_TRÙNG",
+          "host": "windows_dev",
+          "cron_expr": "30 15 30 12 *",
+          "expected_times_vn": [
+            "15:30"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_list",
+            "observed_at_vn": "2026-12-31T10:19:25+07:00",
+            "step_index": 6585
+          },
+          "status_chu_ky_gan_nhat": null,
+          "activation_unverified": false,
+          "status": "XONG_HỢP_LỆ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "15:30",
+              "region": "MN",
+              "slot_key": "2026-12-30|MN|CHECKPOINT_A_PRECHECK",
+              "status": "XONG_HỢP_LỆ",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 0,
+              "write_once_intact": null,
+              "receipt": {
+                "exists": false,
+                "path": null,
+                "sha256_valid": false,
+                "raw_file_sha256": null,
+                "stored_seal_sha256": null,
+                "recomputed_seal_sha256": null,
+                "sealed_at_vn": null,
+                "sealed_before_cutoff": null,
+                "error": "TRANSCRIPT_ONLY_NO_RECEIPT_FILE"
+              },
+              "alerts": [],
+              "flags": [],
+              "reason": "Có 1 wakeup trong transcript.jsonl (tác vụ giám sát chỉ đọc)"
+            }
+          ],
+          "reason": "15:30(MN): Có 1 wakeup trong transcript.jsonl (tác vụ giám sát chỉ đọc)",
+          "owner_handler": "Phiên điều phối chính (giám sát)",
+          "escalation_eta": "Dọn lịch cũ khi Owner duyệt"
+        },
+        {
+          "task_id": "task-5769",
+          "role": "MOC_B_WATCH_MN_POST_CUTOFF_20261230",
+          "category": "GIÁM_SÁT",
+          "host": "windows_dev",
+          "cron_expr": "46 15 30 12 *",
+          "expected_times_vn": [
+            "15:46"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_list",
+            "observed_at_vn": "2026-12-31T10:19:25+07:00",
+            "step_index": 6585
+          },
+          "status_chu_ky_gan_nhat": null,
+          "activation_unverified": false,
+          "status": "XONG_HỢP_LỆ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "15:46",
+              "region": "MN",
+              "slot_key": "2026-12-30|MN|CHECKPOINT_B_WATCH_MN",
+              "status": "XONG_HỢP_LỆ",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 0,
+              "write_once_intact": null,
+              "receipt": {
+                "exists": false,
+                "path": null,
+                "sha256_valid": false,
+                "raw_file_sha256": null,
+                "stored_seal_sha256": null,
+                "recomputed_seal_sha256": null,
+                "sealed_at_vn": null,
+                "sealed_before_cutoff": null,
+                "error": "TRANSCRIPT_ONLY_NO_RECEIPT_FILE"
+              },
+              "alerts": [],
+              "flags": [],
+              "reason": "Có 1 wakeup trong transcript.jsonl (tác vụ giám sát chỉ đọc)"
+            }
+          ],
+          "reason": "15:46(MN): Có 1 wakeup trong transcript.jsonl (tác vụ giám sát chỉ đọc)",
+          "owner_handler": "Phiên điều phối chính (giám sát)",
+          "escalation_eta": "T+5 phút ngày hoạt động; dọn sau 30/12"
+        },
+        {
+          "task_id": "task-5899",
+          "role": "MOC_C_OPGAP_MN_PRE_MT_20261230",
+          "category": "GIÁM_SÁT",
+          "host": "windows_dev",
+          "cron_expr": "50 16 30 12 *",
+          "expected_times_vn": [
+            "16:50"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_list",
+            "observed_at_vn": "2026-12-31T10:19:25+07:00",
+            "step_index": 6585
+          },
+          "status_chu_ky_gan_nhat": null,
+          "activation_unverified": false,
+          "status": "XONG_HỢP_LỆ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "16:50",
+              "region": "MN",
+              "slot_key": "2026-12-30|MN|CHECKPOINT_C_OPGAP_MN",
+              "status": "XONG_HỢP_LỆ",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 0,
+              "write_once_intact": null,
+              "receipt": {
+                "exists": false,
+                "path": null,
+                "sha256_valid": false,
+                "raw_file_sha256": null,
+                "stored_seal_sha256": null,
+                "recomputed_seal_sha256": null,
+                "sealed_at_vn": null,
+                "sealed_before_cutoff": null,
+                "error": "TRANSCRIPT_ONLY_NO_RECEIPT_FILE"
+              },
+              "alerts": [],
+              "flags": [],
+              "reason": "Có 1 wakeup trong transcript.jsonl (tác vụ giám sát chỉ đọc)"
+            }
+          ],
+          "reason": "16:50(MN): Có 1 wakeup trong transcript.jsonl (tác vụ giám sát chỉ đọc)",
+          "owner_handler": "Phiên điều phối chính (giám sát)",
+          "escalation_eta": "T+5 phút ngày hoạt động; dọn sau 30/12"
+        },
+        {
+          "task_id": "task-5900",
+          "role": "MOC_D_OPGAP_MT_PRE_MB_20261230",
+          "category": "GIÁM_SÁT",
+          "host": "windows_dev",
+          "cron_expr": "50 17 30 12 *",
+          "expected_times_vn": [
+            "17:50"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_list",
+            "observed_at_vn": "2026-12-31T10:19:25+07:00",
+            "step_index": 6585
+          },
+          "status_chu_ky_gan_nhat": null,
+          "activation_unverified": false,
+          "status": "XONG_HỢP_LỆ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "17:50",
+              "region": "MT",
+              "slot_key": "2026-12-30|MT|CHECKPOINT_D_OPGAP_MT",
+              "status": "XONG_HỢP_LỆ",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 0,
+              "write_once_intact": null,
+              "receipt": {
+                "exists": false,
+                "path": null,
+                "sha256_valid": false,
+                "raw_file_sha256": null,
+                "stored_seal_sha256": null,
+                "recomputed_seal_sha256": null,
+                "sealed_at_vn": null,
+                "sealed_before_cutoff": null,
+                "error": "TRANSCRIPT_ONLY_NO_RECEIPT_FILE"
+              },
+              "alerts": [],
+              "flags": [],
+              "reason": "Có 1 wakeup trong transcript.jsonl (tác vụ giám sát chỉ đọc)"
+            }
+          ],
+          "reason": "17:50(MT): Có 1 wakeup trong transcript.jsonl (tác vụ giám sát chỉ đọc)",
+          "owner_handler": "Phiên điều phối chính (giám sát)",
+          "escalation_eta": "T+5 phút ngày hoạt động; dọn sau 30/12"
+        },
+        {
+          "task_id": "task-5901",
+          "role": "MOC_E_DAILY_REPORT_20261230",
+          "category": "GIÁM_SÁT",
+          "host": "windows_dev",
+          "cron_expr": "5 19 30 12 *",
+          "expected_times_vn": [
+            "19:05"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_list",
+            "observed_at_vn": "2026-12-31T10:19:25+07:00",
+            "step_index": 6585
+          },
+          "status_chu_ky_gan_nhat": null,
+          "activation_unverified": false,
+          "status": "XONG_HỢP_LỆ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "19:05",
+              "region": "ALL",
+              "slot_key": "2026-12-30|ALL|CHECKPOINT_E_REPORT",
+              "status": "XONG_HỢP_LỆ",
+              "activation_unverified": false,
+              "wakeup_count": 1,
+              "run_count": 0,
+              "write_once_intact": null,
+              "receipt": {
+                "exists": false,
+                "path": null,
+                "sha256_valid": false,
+                "raw_file_sha256": null,
+                "stored_seal_sha256": null,
+                "recomputed_seal_sha256": null,
+                "sealed_at_vn": null,
+                "sealed_before_cutoff": null,
+                "error": "TRANSCRIPT_ONLY_NO_RECEIPT_FILE"
+              },
+              "alerts": [],
+              "flags": [],
+              "reason": "Có 1 wakeup trong transcript.jsonl (tác vụ giám sát chỉ đọc)"
+            }
+          ],
+          "reason": "19:05(ALL): Có 1 wakeup trong transcript.jsonl (tác vụ giám sát chỉ đọc)",
+          "owner_handler": "Phiên điều phối chính (báo cáo)",
+          "escalation_eta": "T+10 phút ngày hoạt động; dọn sau 30/12"
+        },
+        {
+          "task_id": "task-4825",
+          "role": "DEADLINE_RETRAIN_20270103_GATE",
+          "category": "BẮT_BUỘC",
+          "host": "windows_dev",
+          "cron_expr": "20 19 31 12 *",
+          "expected_times_vn": [
+            "19:20"
+          ],
+          "manage_task_state": "CLEARED",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:19:58+07:00",
+            "step_index": 6591
+          },
+          "status_chu_ky_gan_nhat": null,
+          "activation_unverified": true,
+          "status": "CHƯA_ĐẾN_GIỜ",
+          "alerts": [],
+          "flags": [],
+          "slots": [],
+          "reason": "Lịch 1 lần ngày 2026-12-31 (chưa đến ngày); manage_task_state=CLEARED → CHƯA_XÁC_MINH khả năng tự nổ",
+          "owner_handler": "Phiên điều phối chính (F-ML) & Owner",
+          "escalation_eta": "Trước 31/12 19:30 VN (chốt trước hạn 20:00 VN)"
+        }
+      ]
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "evaluated_at_vn": "2026-12-31T10:37:31.090363+07:00",
+      "total_tracked_tasks": 13,
+      "due_so_far_count": 0,
+      "valid_receipt_count": 0,
+      "error_or_unverified_count": 0,
+      "not_yet_due_count": 8,
+      "not_applicable_today_count": 5,
+      "active_alerts": [],
+      "immediate_exceptions": [
+        {
+          "task_id": "task-4825",
+          "status": "CHƯA_XÁC_MINH",
+          "reason": "manage_task_state=CLEARED, chưa xác minh tự nổ cho các mốc ['19:20']",
+          "owner_handler": "Phiên điều phối chính (F-ML) & Owner",
+          "escalation_eta": "Trước 31/12 19:30 VN (chốt trước hạn 20:00 VN)"
+        }
+      ],
+      "rows_13": [
+        {
+          "task_id": "task-4690",
+          "role": "PILOT_EXTRACT_SEAL_MN",
+          "category": "THỬ_NGHIỆM",
+          "host": "windows_dev",
+          "cron_expr": "18 15 * * *",
+          "expected_times_vn": [
+            "15:18"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:19:57+07:00",
+            "step_index": 6590
+          },
+          "status_chu_ky_gan_nhat": "2026-12-30:THIẾU_EXIT_CODE_TRONG_LOG",
+          "activation_unverified": false,
+          "status": "CHƯA_ĐẾN_GIỜ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "15:18",
+              "region": "MN",
+              "slot_key": "2026-12-31|MN|PILOT_EXTRACT_SEAL",
+              "status": "CHƯA_ĐẾN_GIỜ",
+              "activation_unverified": false,
+              "wakeup_count": 0,
+              "run_count": 0,
+              "receipt": null,
+              "alerts": [],
+              "flags": [],
+              "reason": "Chưa đến giờ chạy"
+            }
+          ],
+          "reason": "15:18(MN): Chưa đến giờ chạy",
+          "owner_handler": "Phiên điều phối chính (Pilot C-PROMPT)",
+          "escalation_eta": "T+7 phút (trước 15:25 VN)"
+        },
+        {
+          "task_id": "task-4496",
+          "role": "B_WAVE1_SEAL_MN",
+          "category": "BẮT_BUỘC",
+          "host": "windows_dev",
+          "cron_expr": "44 15 * * *",
+          "expected_times_vn": [
+            "15:44"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:19:57+07:00",
+            "step_index": 6589
+          },
+          "status_chu_ky_gan_nhat": "2026-12-30:XONG_HỢP_LỆ",
+          "activation_unverified": false,
+          "status": "CHƯA_ĐẾN_GIỜ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "15:44",
+              "region": "MN",
+              "slot_key": "2026-12-31|MN|B_WAVE1_SEAL",
+              "status": "CHƯA_ĐẾN_GIỜ",
+              "activation_unverified": false,
+              "wakeup_count": 0,
+              "run_count": 0,
+              "receipt": null,
+              "alerts": [],
+              "flags": [],
+              "reason": "Chưa đến giờ chạy"
+            }
+          ],
+          "reason": "15:44(MN): Chưa đến giờ chạy",
+          "owner_handler": "Phiên điều phối chính (B-WAVE1)",
+          "escalation_eta": "Ngay tại 15:45:00 VN (cấm bù sau cutoff)"
+        },
+        {
+          "task_id": "task-4691",
+          "role": "PILOT_EXTRACT_SEAL_MT_MB",
+          "category": "THỬ_NGHIỆM",
+          "host": "windows_dev",
+          "cron_expr": "38 16,17 * * *",
+          "expected_times_vn": [
+            "16:38",
+            "17:38"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:20:21+07:00",
+            "step_index": 6598
+          },
+          "status_chu_ky_gan_nhat": "2026-12-30:THIẾU_EXIT_CODE_TRONG_LOG",
+          "activation_unverified": false,
+          "status": "CHƯA_ĐẾN_GIỜ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "16:38",
+              "region": "MT",
+              "slot_key": "2026-12-31|MT|PILOT_EXTRACT_SEAL",
+              "status": "CHƯA_ĐẾN_GIỜ",
+              "activation_unverified": false,
+              "wakeup_count": 0,
+              "run_count": 0,
+              "receipt": null,
+              "alerts": [],
+              "flags": [],
+              "reason": "Chưa đến giờ chạy"
+            },
+            {
+              "time_vn": "17:38",
+              "region": "MB",
+              "slot_key": "2026-12-31|MB|PILOT_EXTRACT_SEAL",
+              "status": "CHƯA_ĐẾN_GIỜ",
+              "activation_unverified": false,
+              "wakeup_count": 0,
+              "run_count": 0,
+              "receipt": null,
+              "alerts": [],
+              "flags": [],
+              "reason": "Chưa đến giờ chạy"
+            }
+          ],
+          "reason": "16:38(MT): Chưa đến giờ chạy | 17:38(MB): Chưa đến giờ chạy",
+          "owner_handler": "Phiên điều phối chính (Pilot C-PROMPT)",
+          "escalation_eta": "T+7 phút (16:45 / 17:45 VN)"
+        },
+        {
+          "task_id": "task-4498",
+          "role": "B_WAVE1_SCORE_MN_MT",
+          "category": "BẮT_BUỘC",
+          "host": "windows_dev",
+          "cron_expr": "46 16,17 * * *",
+          "expected_times_vn": [
+            "16:46",
+            "17:46"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:20:21+07:00",
+            "step_index": 6596
+          },
+          "status_chu_ky_gan_nhat": "2026-12-30:XONG_HỢP_LỆ",
+          "activation_unverified": false,
+          "status": "CHƯA_ĐẾN_GIỜ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "16:46",
+              "region": "MN",
+              "slot_key": "2026-12-31|MN|B_WAVE1_SCORE",
+              "status": "CHƯA_ĐẾN_GIỜ",
+              "activation_unverified": false,
+              "wakeup_count": 0,
+              "run_count": 0,
+              "receipt": null,
+              "alerts": [],
+              "flags": [],
+              "reason": "Chưa đến giờ chạy"
+            },
+            {
+              "time_vn": "17:46",
+              "region": "MT",
+              "slot_key": "2026-12-31|MT|B_WAVE1_SCORE",
+              "status": "CHƯA_ĐẾN_GIỜ",
+              "activation_unverified": false,
+              "wakeup_count": 0,
+              "run_count": 0,
+              "receipt": null,
+              "alerts": [],
+              "flags": [],
+              "reason": "Chưa đến giờ chạy"
+            }
+          ],
+          "reason": "16:46(MN): Chưa đến giờ chạy | 17:46(MT): Chưa đến giờ chạy",
+          "owner_handler": "Phiên điều phối chính (B-WAVE1)",
+          "escalation_eta": "T+4 phút (16:50 / 17:50 VN)"
+        },
+        {
+          "task_id": "task-4497",
+          "role": "B_WAVE1_SEAL_MT_MB",
+          "category": "BẮT_BUỘC",
+          "host": "windows_dev",
+          "cron_expr": "57 16,17 * * *",
+          "expected_times_vn": [
+            "16:57",
+            "17:57"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:20:20+07:00",
+            "step_index": 6595
+          },
+          "status_chu_ky_gan_nhat": "2026-12-30:XONG_HỢP_LỆ",
+          "activation_unverified": false,
+          "status": "CHƯA_ĐẾN_GIỜ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "16:57",
+              "region": "MT",
+              "slot_key": "2026-12-31|MT|B_WAVE1_SEAL",
+              "status": "CHƯA_ĐẾN_GIỜ",
+              "activation_unverified": false,
+              "wakeup_count": 0,
+              "run_count": 0,
+              "receipt": null,
+              "alerts": [],
+              "flags": [],
+              "reason": "Chưa đến giờ chạy"
+            },
+            {
+              "time_vn": "17:57",
+              "region": "MB",
+              "slot_key": "2026-12-31|MB|B_WAVE1_SEAL",
+              "status": "CHƯA_ĐẾN_GIỜ",
+              "activation_unverified": false,
+              "wakeup_count": 0,
+              "run_count": 0,
+              "receipt": null,
+              "alerts": [],
+              "flags": [],
+              "reason": "Chưa đến giờ chạy"
+            }
+          ],
+          "reason": "16:57(MT): Chưa đến giờ chạy | 17:57(MB): Chưa đến giờ chạy",
+          "owner_handler": "Phiên điều phối chính (B-WAVE1)",
+          "escalation_eta": "Ngay tại 16:58:00 / 17:58:00 VN (cấm bù sau cutoff)"
+        },
+        {
+          "task_id": "task-4499",
+          "role": "B_WAVE1_SCORE_MB",
+          "category": "BẮT_BUỘC",
+          "host": "windows_dev",
+          "cron_expr": "52 18 * * *",
+          "expected_times_vn": [
+            "18:52"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:20:21+07:00",
+            "step_index": 6597
+          },
+          "status_chu_ky_gan_nhat": "2026-12-30:XONG_HỢP_LỆ",
+          "activation_unverified": false,
+          "status": "CHƯA_ĐẾN_GIỜ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "18:52",
+              "region": "MB",
+              "slot_key": "2026-12-31|MB|B_WAVE1_SCORE",
+              "status": "CHƯA_ĐẾN_GIỜ",
+              "activation_unverified": false,
+              "wakeup_count": 0,
+              "run_count": 0,
+              "receipt": null,
+              "alerts": [],
+              "flags": [],
+              "reason": "Chưa đến giờ chạy"
+            }
+          ],
+          "reason": "18:52(MB): Chưa đến giờ chạy",
+          "owner_handler": "Phiên điều phối chính (B-WAVE1)",
+          "escalation_eta": "T+4 phút (18:56 VN)"
+        },
+        {
+          "task_id": "task-4692",
+          "role": "PILOT_SCORE_DAY",
+          "category": "THỬ_NGHIỆM",
+          "host": "windows_dev",
+          "cron_expr": "57 18 * * *",
+          "expected_times_vn": [
+            "18:57"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:20:22+07:00",
+            "step_index": 6599
+          },
+          "status_chu_ky_gan_nhat": "2026-12-30:LỖI",
+          "activation_unverified": false,
+          "status": "CHƯA_ĐẾN_GIỜ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "18:57",
+              "region": "ALL",
+              "slot_key": "2026-12-31|ALL|PILOT_SCORE_DAY",
+              "status": "CHƯA_ĐẾN_GIỜ",
+              "activation_unverified": false,
+              "wakeup_count": 0,
+              "run_count": 0,
+              "receipt": null,
+              "alerts": [],
+              "flags": [],
+              "reason": "Chưa đến giờ chạy"
+            }
+          ],
+          "reason": "18:57(ALL): Chưa đến giờ chạy",
+          "owner_handler": "Phiên điều phối chính (Pilot C-PROMPT)",
+          "escalation_eta": "T+5 phút (19:02 VN)"
+        },
+        {
+          "task_id": "task-5768",
+          "role": "MOC_A_PRECHECK_MN_20261230",
+          "category": "LỊCH_CŨ_HOẶC_TRÙNG",
+          "host": "windows_dev",
+          "cron_expr": "30 15 30 12 *",
+          "expected_times_vn": [
+            "15:30"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_list",
+            "observed_at_vn": "2026-12-31T10:19:25+07:00",
+            "step_index": 6585
+          },
+          "status_chu_ky_gan_nhat": "2026-12-30:XONG_HỢP_LỆ",
+          "activation_unverified": false,
+          "status": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+          "alerts": [],
+          "flags": [
+            "EXPIRED_ONE_SHOT_STILL_LISTED"
+          ],
+          "slots": [],
+          "reason": "Lịch 1 lần (2026-12-30), không thuộc lịch ngày 2026-12-31 — vẫn còn trong manage_task, đề xuất dọn",
+          "owner_handler": "Phiên điều phối chính (giám sát)",
+          "escalation_eta": "Dọn lịch cũ khi Owner duyệt"
+        },
+        {
+          "task_id": "task-5769",
+          "role": "MOC_B_WATCH_MN_POST_CUTOFF_20261230",
+          "category": "GIÁM_SÁT",
+          "host": "windows_dev",
+          "cron_expr": "46 15 30 12 *",
+          "expected_times_vn": [
+            "15:46"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_list",
+            "observed_at_vn": "2026-12-31T10:19:25+07:00",
+            "step_index": 6585
+          },
+          "status_chu_ky_gan_nhat": "2026-12-30:XONG_HỢP_LỆ",
+          "activation_unverified": false,
+          "status": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+          "alerts": [],
+          "flags": [
+            "EXPIRED_ONE_SHOT_STILL_LISTED"
+          ],
+          "slots": [],
+          "reason": "Lịch 1 lần (2026-12-30), không thuộc lịch ngày 2026-12-31 — vẫn còn trong manage_task, đề xuất dọn",
+          "owner_handler": "Phiên điều phối chính (giám sát)",
+          "escalation_eta": "T+5 phút ngày hoạt động; dọn sau 30/12"
+        },
+        {
+          "task_id": "task-5899",
+          "role": "MOC_C_OPGAP_MN_PRE_MT_20261230",
+          "category": "GIÁM_SÁT",
+          "host": "windows_dev",
+          "cron_expr": "50 16 30 12 *",
+          "expected_times_vn": [
+            "16:50"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_list",
+            "observed_at_vn": "2026-12-31T10:19:25+07:00",
+            "step_index": 6585
+          },
+          "status_chu_ky_gan_nhat": "2026-12-30:XONG_HỢP_LỆ",
+          "activation_unverified": false,
+          "status": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+          "alerts": [],
+          "flags": [
+            "EXPIRED_ONE_SHOT_STILL_LISTED"
+          ],
+          "slots": [],
+          "reason": "Lịch 1 lần (2026-12-30), không thuộc lịch ngày 2026-12-31 — vẫn còn trong manage_task, đề xuất dọn",
+          "owner_handler": "Phiên điều phối chính (giám sát)",
+          "escalation_eta": "T+5 phút ngày hoạt động; dọn sau 30/12"
+        },
+        {
+          "task_id": "task-5900",
+          "role": "MOC_D_OPGAP_MT_PRE_MB_20261230",
+          "category": "GIÁM_SÁT",
+          "host": "windows_dev",
+          "cron_expr": "50 17 30 12 *",
+          "expected_times_vn": [
+            "17:50"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_list",
+            "observed_at_vn": "2026-12-31T10:19:25+07:00",
+            "step_index": 6585
+          },
+          "status_chu_ky_gan_nhat": "2026-12-30:XONG_HỢP_LỆ",
+          "activation_unverified": false,
+          "status": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+          "alerts": [],
+          "flags": [
+            "EXPIRED_ONE_SHOT_STILL_LISTED"
+          ],
+          "slots": [],
+          "reason": "Lịch 1 lần (2026-12-30), không thuộc lịch ngày 2026-12-31 — vẫn còn trong manage_task, đề xuất dọn",
+          "owner_handler": "Phiên điều phối chính (giám sát)",
+          "escalation_eta": "T+5 phút ngày hoạt động; dọn sau 30/12"
+        },
+        {
+          "task_id": "task-5901",
+          "role": "MOC_E_DAILY_REPORT_20261230",
+          "category": "GIÁM_SÁT",
+          "host": "windows_dev",
+          "cron_expr": "5 19 30 12 *",
+          "expected_times_vn": [
+            "19:05"
+          ],
+          "manage_task_state": "RUNNING",
+          "manage_task_meta": {
+            "source": "manage_task_list",
+            "observed_at_vn": "2026-12-31T10:19:25+07:00",
+            "step_index": 6585
+          },
+          "status_chu_ky_gan_nhat": "2026-12-30:XONG_HỢP_LỆ",
+          "activation_unverified": false,
+          "status": "LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY",
+          "alerts": [],
+          "flags": [
+            "EXPIRED_ONE_SHOT_STILL_LISTED"
+          ],
+          "slots": [],
+          "reason": "Lịch 1 lần (2026-12-30), không thuộc lịch ngày 2026-12-31 — vẫn còn trong manage_task, đề xuất dọn",
+          "owner_handler": "Phiên điều phối chính (báo cáo)",
+          "escalation_eta": "T+10 phút ngày hoạt động; dọn sau 30/12"
+        },
+        {
+          "task_id": "task-4825",
+          "role": "DEADLINE_RETRAIN_20270103_GATE",
+          "category": "BẮT_BUỘC",
+          "host": "windows_dev",
+          "cron_expr": "20 19 31 12 *",
+          "expected_times_vn": [
+            "19:20"
+          ],
+          "manage_task_state": "CLEARED",
+          "manage_task_meta": {
+            "source": "manage_task_status",
+            "observed_at_vn": "2026-12-31T10:19:58+07:00",
+            "step_index": 6591
+          },
+          "status_chu_ky_gan_nhat": null,
+          "activation_unverified": true,
+          "status": "CHƯA_ĐẾN_GIỜ",
+          "alerts": [],
+          "flags": [],
+          "slots": [
+            {
+              "time_vn": "19:20",
+              "region": "ALL",
+              "slot_key": "2026-12-31|ALL|FML_RETRAIN_GATE",
+              "status": "CHƯA_ĐẾN_GIỜ",
+              "activation_unverified": true,
+              "wakeup_count": 0,
+              "run_count": 0,
+              "receipt": null,
+              "alerts": [],
+              "flags": [
+                "ACTIVATION_UNVERIFIED"
+              ],
+              "reason": "Chưa đến giờ chạy; manage_task_state=CLEARED → CHƯA_XÁC_MINH khả năng tự nổ"
+            }
+          ],
+          "reason": "19:20(ALL): Chưa đến giờ chạy; manage_task_state=CLEARED → CHƯA_XÁC_MINH khả năng tự nổ",
+          "owner_handler": "Phiên điều phối chính (F-ML) & Owner",
+          "escalation_eta": "Trước 31/12 19:30 VN (chốt trước hạn 20:00 VN)"
+        }
+      ]
+    }
+  },
+  "external_heartbeat_check": null,
+  "exit_code": 4
+}

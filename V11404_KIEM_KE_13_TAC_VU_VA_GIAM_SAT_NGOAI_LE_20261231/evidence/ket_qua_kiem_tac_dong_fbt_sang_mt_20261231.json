@@ -1,0 +1,1419 @@
+{
+  "schema": "kiem_tac_dong_fbt_sang_mt_ban_sao/1.0",
+  "version_ref": "V11404",
+  "generated_at_vn": "2026-12-31T10:36:28+07:00",
+  "elapsed_seconds": 43.75,
+  "rm01_local_manifest": {
+    "exists": true,
+    "sync_completed_at": "2026-12-23T19:05:03.618574+07:00",
+    "age_hours_vs_now": 183.51,
+    "rm01_local_manifest_stale_gt_6h": true,
+    "rm01_mitigation": "Manifest local cu >6 gio (RM-01), KHONG dung DB local. Ket noi truc tiep SQLite URI ?mode=ro + PRAGMA query_only=ON tren vietnix (0 ghi)."
+  },
+  "remote_ro_experiment": {
+    "source_mode": "vietnix_sqlite_uri_mode_ro_pragma_query_only_on_in_ram_zero_writes",
+    "tuesday_dates_25": [
+      "2026-07-14",
+      "2026-07-21",
+      "2026-07-28",
+      "2026-08-04",
+      "2026-08-11",
+      "2026-08-18",
+      "2026-08-25",
+      "2026-09-01",
+      "2026-09-08",
+      "2026-09-15",
+      "2026-09-22",
+      "2026-09-29",
+      "2026-10-06",
+      "2026-10-13",
+      "2026-10-20",
+      "2026-10-27",
+      "2026-11-03",
+      "2026-11-10",
+      "2026-11-17",
+      "2026-11-24",
+      "2026-12-01",
+      "2026-12-08",
+      "2026-12-15",
+      "2026-12-22",
+      "2026-12-29"
+    ],
+    "date_range": [
+      "2026-07-14",
+      "2026-12-29"
+    ],
+    "includes_2026_12_31": false,
+    "live_file_hashes": {
+      "web/backend/meta_data_collector.py": {
+        "exists": true,
+        "bytes": 25221,
+        "sha256": "38342e00e49a479f2184d2f4c69bea52ef447d5495fa528f4077eec256ba0744",
+        "sha16": "38342e00e49a479f"
+      },
+      "web/backend/station_identity.py": {
+        "exists": true,
+        "bytes": 21363,
+        "sha256": "245822c600701287f4bc3a4e6270d948013520e1d9e032cc2c63275b6d78c11e",
+        "sha16": "245822c600701287"
+      },
+      "web/backend/meta_learner.py": {
+        "exists": true,
+        "bytes": 17322,
+        "sha256": "af48f7b446d7b2a4a2eb23059308113d59699a632feba80189ec0a6d595155d4",
+        "sha16": "af48f7b446d7b2a4"
+      },
+      "web/backend/meta_predict.py": {
+        "exists": true,
+        "bytes": 9057,
+        "sha256": "bef7f4df0cf812f0d349140bcc4a73100deef43bcb22507ba967ded88ceeebbe",
+        "sha16": "bef7f4df0cf812f0"
+      },
+      "web/backend/ml_models.py": {
+        "exists": true,
+        "bytes": 16493,
+        "sha256": "cf5d46a6c63acf404eaab78f49c530baa3b4c1cded16d34fdf07347c7d721dc5",
+        "sha16": "cf5d46a6c63acf40"
+      },
+      "web/backend/ml_predict.py": {
+        "exists": true,
+        "bytes": 7113,
+        "sha256": "d982806c3ffb21e34dbca045bbe81525a7d07b79f1b4e012af2c9b520b9d8570",
+        "sha16": "d982806c3ffb21e3"
+      },
+      "web/backend/lstm_predict.py": {
+        "exists": true,
+        "bytes": 12387,
+        "sha256": "5851eabf98cd4639fe7853431ae8d85ccfde3d4bf45eec9523766f6afbae91da",
+        "sha16": "5851eabf98cd4639"
+      },
+      "web/backend/lstm_data_builder.py": {
+        "exists": true,
+        "bytes": 16321,
+        "sha256": "d27bf54e28a666c5ca84940d715d008557d7db7a3c62d7f0b9297cc59c27d654",
+        "sha16": "d27bf54e28a666c5"
+      },
+      "data/models/meta_learner_MT.pkl": {
+        "exists": true,
+        "bytes": 1040000,
+        "sha256": "d44105d942da25637ba2104eb46fd293f541d4150461a18e55892c277031d8c1",
+        "sha16": "d44105d942da2563"
+      },
+      "data/models/xgboost_MT.joblib": {
+        "exists": true,
+        "bytes": 834009,
+        "sha256": "d7f273745c03a7a3445a6d1d5912ba10150d2fff11f986cba2a2f2dcbc05d7ed",
+        "sha16": "d7f273745c03a7a3"
+      },
+      "data/models/xgboost_MT_scaler.joblib": {
+        "exists": true,
+        "bytes": 1287,
+        "sha256": "7575663b628d167b37c6c9e9e6123a14498c369bf6c820baaacd09ab63960ee6",
+        "sha16": "7575663b628d167b"
+      },
+      "data/models/random-forest_MT.joblib": {
+        "exists": true,
+        "bytes": 15279417,
+        "sha256": "270bed73e7b07f848a1ee0466638c8f28019114dd19a4cc7a7e1c4487b0f07fa",
+        "sha16": "270bed73e7b07f84"
+      },
+      "data/models/random-forest_MT_scaler.joblib": {
+        "exists": true,
+        "bytes": 1287,
+        "sha256": "7575663b628d167b37c6c9e9e6123a14498c369bf6c820baaacd09ab63960ee6",
+        "sha16": "7575663b628d167b"
+      },
+      "data/models/lstm_MT.pt": {
+        "exists": true,
+        "bytes": 920719,
+        "sha256": "df2e629f98ed743f654dcec32307030b778733ae647ab3810497e7cbc675331e",
+        "sha16": "df2e629f98ed743f"
+      }
+    },
+    "model_load_status": {
+      "meta-learning": {
+        "loaded": true,
+        "model_type": "lgbm",
+        "auc_metric": 0.5374,
+        "xrm_importance": 15.7
+      },
+      "xgboost": {
+        "loaded": true,
+        "model_type": "xgboost",
+        "auc_metric": 0.5439,
+        "xrm_importance": 3.7
+      },
+      "random-forest": {
+        "loaded": true,
+        "model_type": "random-forest",
+        "auc_metric": 0.5588,
+        "xrm_importance": 11.0
+      },
+      "lstm": {
+        "loaded": false,
+        "status": "NOT_AFFECTED_BY_FBT_XRM",
+        "reason": "lstm_predict.py va lstm_data_builder.py khong goi _get_cross_region_momentum hay dung cot cross_region_momentum.",
+        "code_check": {
+          "lstm_predict.py": {
+            "mentions_get_cross_region_momentum": false,
+            "mentions_cross_region_momentum": false,
+            "mentions_meta_data_collector": false
+          },
+          "lstm_data_builder.py": {
+            "mentions_get_cross_region_momentum": false,
+            "mentions_cross_region_momentum": false,
+            "mentions_meta_data_collector": true
+          }
+        }
+      }
+    },
+    "mode_include_same_day_false": {
+      "include_same_day_cross": false,
+      "n_tuesday_dates": 25,
+      "raw_cross_region_momentum_100_tails": {
+        "days_changed": 25,
+        "total_tail_entries_changed": 1702,
+        "avg_tails_changed_per_day": 68.08,
+        "max_abs_diff": 0.106,
+        "max_abs_diff_date": "2026-10-20",
+        "mean_abs_diff_all_100_tails": 0.022617,
+        "mean_abs_diff_changed_tails": 0.033221,
+        "bt_rows_filtered_min": 2,
+        "bt_rows_filtered_max": 2,
+        "days_with_bt_rows_in_window": 25
+      },
+      "serve_top30_feature_extraction": {
+        "days_with_feature_diff": 25,
+        "changed_feature_counts": {
+          "cross_region_momentum": 503
+        },
+        "xrm_max_abs_diff_in_top30": 0.1,
+        "xrm_mean_abs_diff_changed_in_top30": 0.032316,
+        "note": "meta_predict.TOP_N_LUC_HOC=30 co dinh tap 30 ung vien; F-BT chi tac dong cot cross_region_momentum va xep hang trong tap 30."
+      },
+      "models": {
+        "meta-learning": {
+          "n_days": 25,
+          "days_prob_changed": 25,
+          "max_abs_prob_delta": 0.247312,
+          "days_top1_bt_changed": 4,
+          "days_top2_set_changed": 10,
+          "days_top2_order_changed": 11,
+          "days_top5_set_changed": 16,
+          "days_top5_order_changed": 21,
+          "days_top10_set_changed": 22,
+          "days_top10_order_changed": 25,
+          "days_top30_set_changed": 0,
+          "days_top30_order_changed": 25,
+          "win_lose_bt_off": {
+            "win": 16,
+            "lose": 9
+          },
+          "win_lose_bt_on": {
+            "win": 16,
+            "lose": 9
+          },
+          "bt_saved_on_vs_off": 0,
+          "bt_lost_on_vs_off": 0,
+          "win_lose_st_ge1_off": {
+            "win": 22,
+            "lose": 3
+          },
+          "win_lose_st_ge1_on": {
+            "win": 21,
+            "lose": 4
+          },
+          "st_ge1_saved_on_vs_off": 0,
+          "st_ge1_lost_on_vs_off": 1,
+          "win_lose_st_2of2_off": {
+            "win": 13,
+            "lose": 12
+          },
+          "win_lose_st_2of2_on": {
+            "win": 12,
+            "lose": 13
+          },
+          "top1_change_dates": [
+            "2026-08-25",
+            "2026-10-20",
+            "2026-12-01",
+            "2026-12-15"
+          ],
+          "top2_set_change_dates": [
+            "2026-07-21",
+            "2026-07-28",
+            "2026-08-04",
+            "2026-08-25",
+            "2026-09-22",
+            "2026-10-06",
+            "2026-12-01",
+            "2026-12-15",
+            "2026-12-22",
+            "2026-12-29"
+          ],
+          "top10_set_change_dates": [
+            "2026-07-14",
+            "2026-07-21",
+            "2026-07-28",
+            "2026-08-04",
+            "2026-08-11",
+            "2026-08-18",
+            "2026-08-25",
+            "2026-09-01",
+            "2026-09-08",
+            "2026-09-15",
+            "2026-09-22",
+            "2026-10-13",
+            "2026-10-20",
+            "2026-10-27",
+            "2026-11-03",
+            "2026-11-10",
+            "2026-11-17",
+            "2026-12-01",
+            "2026-12-08",
+            "2026-12-15",
+            "2026-12-22",
+            "2026-12-29"
+          ],
+          "sample_day_deltas": [
+            {
+              "date": "2026-07-21",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.183482
+            },
+            {
+              "date": "2026-07-28",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.17991
+            },
+            {
+              "date": "2026-08-04",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.232743
+            },
+            {
+              "date": "2026-08-25",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.163579
+            },
+            {
+              "date": "2026-09-22",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.179263
+            },
+            {
+              "date": "2026-10-06",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.102641
+            },
+            {
+              "date": "2026-10-20",
+              "top1_changed": true,
+              "top2_set_changed": false,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.122948
+            },
+            {
+              "date": "2026-12-01",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 1,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.215742
+            },
+            {
+              "date": "2026-12-15",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.115945
+            },
+            {
+              "date": "2026-12-22",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.126713
+            },
+            {
+              "date": "2026-12-29",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.05758
+            }
+          ],
+          "mean_abs_prob_delta_all_30": 0.024924,
+          "mean_abs_prob_delta_nonzero": 0.038149,
+          "n_candidate_probs_changed": 490,
+          "n_candidate_probs_total": 750,
+          "bt_win_delta_on_minus_off": 0,
+          "st_ge1_win_delta_on_minus_off": -1,
+          "st_2of2_win_delta_on_minus_off": -1,
+          "retrospective_label": "CỬA_SỔ_CHỌN_CHỈ_THAM_CHIẾU"
+        },
+        "xgboost": {
+          "n_days": 25,
+          "days_prob_changed": 25,
+          "max_abs_prob_delta": 0.171666,
+          "days_top1_bt_changed": 8,
+          "days_top2_set_changed": 11,
+          "days_top2_order_changed": 13,
+          "days_top5_set_changed": 19,
+          "days_top5_order_changed": 24,
+          "days_top10_set_changed": 20,
+          "days_top10_order_changed": 24,
+          "days_top30_set_changed": 0,
+          "days_top30_order_changed": 25,
+          "win_lose_bt_off": {
+            "win": 16,
+            "lose": 9
+          },
+          "win_lose_bt_on": {
+            "win": 17,
+            "lose": 8
+          },
+          "bt_saved_on_vs_off": 2,
+          "bt_lost_on_vs_off": 1,
+          "win_lose_st_ge1_off": {
+            "win": 20,
+            "lose": 5
+          },
+          "win_lose_st_ge1_on": {
+            "win": 20,
+            "lose": 5
+          },
+          "st_ge1_saved_on_vs_off": 0,
+          "st_ge1_lost_on_vs_off": 0,
+          "win_lose_st_2of2_off": {
+            "win": 12,
+            "lose": 13
+          },
+          "win_lose_st_2of2_on": {
+            "win": 13,
+            "lose": 12
+          },
+          "top1_change_dates": [
+            "2026-07-14",
+            "2026-07-21",
+            "2026-08-25",
+            "2026-09-08",
+            "2026-09-22",
+            "2026-10-06",
+            "2026-11-03",
+            "2026-12-01"
+          ],
+          "top2_set_change_dates": [
+            "2026-07-14",
+            "2026-07-21",
+            "2026-07-28",
+            "2026-08-25",
+            "2026-09-08",
+            "2026-09-22",
+            "2026-11-03",
+            "2026-11-24",
+            "2026-12-08",
+            "2026-12-15",
+            "2026-12-22"
+          ],
+          "top10_set_change_dates": [
+            "2026-07-14",
+            "2026-07-28",
+            "2026-08-04",
+            "2026-08-18",
+            "2026-08-25",
+            "2026-09-01",
+            "2026-09-08",
+            "2026-09-15",
+            "2026-09-22",
+            "2026-10-13",
+            "2026-10-20",
+            "2026-10-27",
+            "2026-11-03",
+            "2026-11-10",
+            "2026-11-17",
+            "2026-12-01",
+            "2026-12-08",
+            "2026-12-15",
+            "2026-12-22",
+            "2026-12-29"
+          ],
+          "sample_day_deltas": [
+            {
+              "date": "2026-07-14",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.06936
+            },
+            {
+              "date": "2026-07-21",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.113369
+            },
+            {
+              "date": "2026-07-28",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.149174
+            },
+            {
+              "date": "2026-08-25",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": false,
+              "st_off_hits": 1,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.135044
+            },
+            {
+              "date": "2026-09-08",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": true,
+              "st_off_hits": 1,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.138687
+            },
+            {
+              "date": "2026-09-22",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.168373
+            },
+            {
+              "date": "2026-10-06",
+              "top1_changed": true,
+              "top2_set_changed": false,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.171666
+            },
+            {
+              "date": "2026-11-03",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.112693
+            },
+            {
+              "date": "2026-11-24",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 1,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.03838
+            },
+            {
+              "date": "2026-12-01",
+              "top1_changed": true,
+              "top2_set_changed": false,
+              "bt_off_win": false,
+              "bt_on_win": true,
+              "st_off_hits": 1,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.139928
+            },
+            {
+              "date": "2026-12-08",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 1,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.127384
+            },
+            {
+              "date": "2026-12-15",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.074261
+            },
+            {
+              "date": "2026-12-22",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.142975
+            }
+          ],
+          "mean_abs_prob_delta_all_30": 0.022305,
+          "mean_abs_prob_delta_nonzero": 0.033324,
+          "n_candidate_probs_changed": 502,
+          "n_candidate_probs_total": 750,
+          "bt_win_delta_on_minus_off": 1,
+          "st_ge1_win_delta_on_minus_off": 0,
+          "st_2of2_win_delta_on_minus_off": 1,
+          "retrospective_label": "CỬA_SỔ_CHỌN_CHỈ_THAM_CHIẾU"
+        },
+        "random-forest": {
+          "n_days": 25,
+          "days_prob_changed": 25,
+          "max_abs_prob_delta": 0.047107,
+          "days_top1_bt_changed": 2,
+          "days_top2_set_changed": 3,
+          "days_top2_order_changed": 5,
+          "days_top5_set_changed": 3,
+          "days_top5_order_changed": 10,
+          "days_top10_set_changed": 12,
+          "days_top10_order_changed": 21,
+          "days_top30_set_changed": 0,
+          "days_top30_order_changed": 25,
+          "win_lose_bt_off": {
+            "win": 18,
+            "lose": 7
+          },
+          "win_lose_bt_on": {
+            "win": 17,
+            "lose": 8
+          },
+          "bt_saved_on_vs_off": 0,
+          "bt_lost_on_vs_off": 1,
+          "win_lose_st_ge1_off": {
+            "win": 21,
+            "lose": 4
+          },
+          "win_lose_st_ge1_on": {
+            "win": 20,
+            "lose": 5
+          },
+          "st_ge1_saved_on_vs_off": 0,
+          "st_ge1_lost_on_vs_off": 1,
+          "win_lose_st_2of2_off": {
+            "win": 14,
+            "lose": 11
+          },
+          "win_lose_st_2of2_on": {
+            "win": 13,
+            "lose": 12
+          },
+          "top1_change_dates": [
+            "2026-11-17",
+            "2026-12-01"
+          ],
+          "top2_set_change_dates": [
+            "2026-07-21",
+            "2026-07-28",
+            "2026-11-03"
+          ],
+          "top10_set_change_dates": [
+            "2026-07-28",
+            "2026-08-04",
+            "2026-08-25",
+            "2026-09-15",
+            "2026-09-22",
+            "2026-10-13",
+            "2026-10-27",
+            "2026-11-03",
+            "2026-12-08",
+            "2026-12-15",
+            "2026-12-22",
+            "2026-12-29"
+          ],
+          "sample_day_deltas": [
+            {
+              "date": "2026-07-21",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.03261
+            },
+            {
+              "date": "2026-07-28",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.022055
+            },
+            {
+              "date": "2026-11-03",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 1,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.015598
+            },
+            {
+              "date": "2026-11-17",
+              "top1_changed": true,
+              "top2_set_changed": false,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.027576
+            },
+            {
+              "date": "2026-12-01",
+              "top1_changed": true,
+              "top2_set_changed": false,
+              "bt_off_win": true,
+              "bt_on_win": false,
+              "st_off_hits": 1,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.016417
+            }
+          ],
+          "mean_abs_prob_delta_all_30": 0.002932,
+          "mean_abs_prob_delta_nonzero": 0.00439,
+          "n_candidate_probs_changed": 501,
+          "n_candidate_probs_total": 750,
+          "bt_win_delta_on_minus_off": -1,
+          "st_ge1_win_delta_on_minus_off": -1,
+          "st_2of2_win_delta_on_minus_off": -1,
+          "retrospective_label": "CỬA_SỔ_CHỌN_CHỈ_THAM_CHIẾU"
+        }
+      }
+    },
+    "mode_include_same_day_true": {
+      "include_same_day_cross": true,
+      "n_tuesday_dates": 25,
+      "raw_cross_region_momentum_100_tails": {
+        "days_changed": 25,
+        "total_tail_entries_changed": 1756,
+        "avg_tails_changed_per_day": 70.24,
+        "max_abs_diff": 0.167,
+        "max_abs_diff_date": "2026-08-04",
+        "mean_abs_diff_all_100_tails": 0.028471,
+        "mean_abs_diff_changed_tails": 0.040534,
+        "bt_rows_filtered_min": 3,
+        "bt_rows_filtered_max": 3,
+        "days_with_bt_rows_in_window": 25
+      },
+      "serve_top30_feature_extraction": {
+        "days_with_feature_diff": 25,
+        "changed_feature_counts": {
+          "cross_region_momentum": 517
+        },
+        "xrm_max_abs_diff_in_top30": 0.167,
+        "xrm_mean_abs_diff_changed_in_top30": 0.040952,
+        "note": "meta_predict.TOP_N_LUC_HOC=30 co dinh tap 30 ung vien; F-BT chi tac dong cot cross_region_momentum va xep hang trong tap 30."
+      },
+      "models": {
+        "meta-learning": {
+          "n_days": 25,
+          "days_prob_changed": 25,
+          "max_abs_prob_delta": 0.262556,
+          "days_top1_bt_changed": 7,
+          "days_top2_set_changed": 15,
+          "days_top2_order_changed": 17,
+          "days_top5_set_changed": 22,
+          "days_top5_order_changed": 25,
+          "days_top10_set_changed": 21,
+          "days_top10_order_changed": 25,
+          "days_top30_set_changed": 0,
+          "days_top30_order_changed": 25,
+          "win_lose_bt_off": {
+            "win": 15,
+            "lose": 10
+          },
+          "win_lose_bt_on": {
+            "win": 16,
+            "lose": 9
+          },
+          "bt_saved_on_vs_off": 1,
+          "bt_lost_on_vs_off": 0,
+          "win_lose_st_ge1_off": {
+            "win": 21,
+            "lose": 4
+          },
+          "win_lose_st_ge1_on": {
+            "win": 20,
+            "lose": 5
+          },
+          "st_ge1_saved_on_vs_off": 0,
+          "st_ge1_lost_on_vs_off": 1,
+          "win_lose_st_2of2_off": {
+            "win": 10,
+            "lose": 15
+          },
+          "win_lose_st_2of2_on": {
+            "win": 10,
+            "lose": 15
+          },
+          "top1_change_dates": [
+            "2026-07-14",
+            "2026-08-25",
+            "2026-09-15",
+            "2026-10-20",
+            "2026-10-27",
+            "2026-11-03",
+            "2026-12-22"
+          ],
+          "top2_set_change_dates": [
+            "2026-07-14",
+            "2026-07-21",
+            "2026-08-25",
+            "2026-09-01",
+            "2026-09-08",
+            "2026-09-22",
+            "2026-10-06",
+            "2026-10-20",
+            "2026-11-03",
+            "2026-11-10",
+            "2026-11-24",
+            "2026-12-01",
+            "2026-12-15",
+            "2026-12-22",
+            "2026-12-29"
+          ],
+          "top10_set_change_dates": [
+            "2026-07-14",
+            "2026-07-21",
+            "2026-07-28",
+            "2026-08-18",
+            "2026-08-25",
+            "2026-09-01",
+            "2026-09-08",
+            "2026-09-15",
+            "2026-09-22",
+            "2026-10-06",
+            "2026-10-13",
+            "2026-10-20",
+            "2026-10-27",
+            "2026-11-03",
+            "2026-11-17",
+            "2026-11-24",
+            "2026-12-01",
+            "2026-12-08",
+            "2026-12-15",
+            "2026-12-22",
+            "2026-12-29"
+          ],
+          "sample_day_deltas": [
+            {
+              "date": "2026-07-14",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": true,
+              "st_off_hits": 1,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.112625
+            },
+            {
+              "date": "2026-07-21",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 1,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.123082
+            },
+            {
+              "date": "2026-08-25",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 1,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.152393
+            },
+            {
+              "date": "2026-09-01",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 1,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.164247
+            },
+            {
+              "date": "2026-09-08",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 1,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.222572
+            },
+            {
+              "date": "2026-09-15",
+              "top1_changed": true,
+              "top2_set_changed": false,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.262556
+            },
+            {
+              "date": "2026-09-22",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.196417
+            },
+            {
+              "date": "2026-10-06",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.190913
+            },
+            {
+              "date": "2026-10-20",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.169328
+            },
+            {
+              "date": "2026-10-27",
+              "top1_changed": true,
+              "top2_set_changed": false,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.140143
+            },
+            {
+              "date": "2026-11-03",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.176276
+            },
+            {
+              "date": "2026-11-10",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.071751
+            },
+            {
+              "date": "2026-11-24",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 1,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.081449
+            },
+            {
+              "date": "2026-12-01",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 1,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.090118
+            },
+            {
+              "date": "2026-12-15",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.128849
+            },
+            {
+              "date": "2026-12-22",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.206674
+            },
+            {
+              "date": "2026-12-29",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.182648
+            }
+          ],
+          "mean_abs_prob_delta_all_30": 0.027559,
+          "mean_abs_prob_delta_nonzero": 0.040449,
+          "n_candidate_probs_changed": 511,
+          "n_candidate_probs_total": 750,
+          "bt_win_delta_on_minus_off": 1,
+          "st_ge1_win_delta_on_minus_off": -1,
+          "st_2of2_win_delta_on_minus_off": 0,
+          "retrospective_label": "CỬA_SỔ_CHỌN_CHỈ_THAM_CHIẾU"
+        },
+        "xgboost": {
+          "n_days": 25,
+          "days_prob_changed": 25,
+          "max_abs_prob_delta": 0.235014,
+          "days_top1_bt_changed": 2,
+          "days_top2_set_changed": 12,
+          "days_top2_order_changed": 12,
+          "days_top5_set_changed": 16,
+          "days_top5_order_changed": 23,
+          "days_top10_set_changed": 19,
+          "days_top10_order_changed": 25,
+          "days_top30_set_changed": 0,
+          "days_top30_order_changed": 25,
+          "win_lose_bt_off": {
+            "win": 17,
+            "lose": 8
+          },
+          "win_lose_bt_on": {
+            "win": 16,
+            "lose": 9
+          },
+          "bt_saved_on_vs_off": 0,
+          "bt_lost_on_vs_off": 1,
+          "win_lose_st_ge1_off": {
+            "win": 21,
+            "lose": 4
+          },
+          "win_lose_st_ge1_on": {
+            "win": 21,
+            "lose": 4
+          },
+          "st_ge1_saved_on_vs_off": 0,
+          "st_ge1_lost_on_vs_off": 0,
+          "win_lose_st_2of2_off": {
+            "win": 11,
+            "lose": 14
+          },
+          "win_lose_st_2of2_on": {
+            "win": 11,
+            "lose": 14
+          },
+          "top1_change_dates": [
+            "2026-12-08",
+            "2026-12-22"
+          ],
+          "top2_set_change_dates": [
+            "2026-07-14",
+            "2026-07-21",
+            "2026-07-28",
+            "2026-08-25",
+            "2026-09-08",
+            "2026-09-22",
+            "2026-10-06",
+            "2026-10-27",
+            "2026-11-03",
+            "2026-11-24",
+            "2026-12-08",
+            "2026-12-22"
+          ],
+          "top10_set_change_dates": [
+            "2026-07-14",
+            "2026-07-21",
+            "2026-07-28",
+            "2026-08-04",
+            "2026-08-18",
+            "2026-09-08",
+            "2026-09-15",
+            "2026-09-22",
+            "2026-10-06",
+            "2026-10-13",
+            "2026-10-20",
+            "2026-10-27",
+            "2026-11-03",
+            "2026-11-10",
+            "2026-11-17",
+            "2026-12-01",
+            "2026-12-08",
+            "2026-12-15",
+            "2026-12-22"
+          ],
+          "sample_day_deltas": [
+            {
+              "date": "2026-07-14",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.110944
+            },
+            {
+              "date": "2026-07-21",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.057318
+            },
+            {
+              "date": "2026-07-28",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 1,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.149174
+            },
+            {
+              "date": "2026-08-25",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 1,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.12382
+            },
+            {
+              "date": "2026-09-08",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 1,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.225818
+            },
+            {
+              "date": "2026-09-22",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.176199
+            },
+            {
+              "date": "2026-10-06",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 1,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.16812
+            },
+            {
+              "date": "2026-10-27",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.168275
+            },
+            {
+              "date": "2026-11-03",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.134903
+            },
+            {
+              "date": "2026-11-24",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 1,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.056164
+            },
+            {
+              "date": "2026-12-08",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": true,
+              "bt_on_win": false,
+              "st_off_hits": 2,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.105403
+            },
+            {
+              "date": "2026-12-22",
+              "top1_changed": true,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.235014
+            }
+          ],
+          "mean_abs_prob_delta_all_30": 0.025014,
+          "mean_abs_prob_delta_nonzero": 0.036429,
+          "n_candidate_probs_changed": 515,
+          "n_candidate_probs_total": 750,
+          "bt_win_delta_on_minus_off": -1,
+          "st_ge1_win_delta_on_minus_off": 0,
+          "st_2of2_win_delta_on_minus_off": 0,
+          "retrospective_label": "CỬA_SỔ_CHỌN_CHỈ_THAM_CHIẾU"
+        },
+        "random-forest": {
+          "n_days": 25,
+          "days_prob_changed": 25,
+          "max_abs_prob_delta": 0.070616,
+          "days_top1_bt_changed": 2,
+          "days_top2_set_changed": 1,
+          "days_top2_order_changed": 3,
+          "days_top5_set_changed": 7,
+          "days_top5_order_changed": 16,
+          "days_top10_set_changed": 14,
+          "days_top10_order_changed": 24,
+          "days_top30_set_changed": 0,
+          "days_top30_order_changed": 25,
+          "win_lose_bt_off": {
+            "win": 18,
+            "lose": 7
+          },
+          "win_lose_bt_on": {
+            "win": 18,
+            "lose": 7
+          },
+          "bt_saved_on_vs_off": 0,
+          "bt_lost_on_vs_off": 0,
+          "win_lose_st_ge1_off": {
+            "win": 20,
+            "lose": 5
+          },
+          "win_lose_st_ge1_on": {
+            "win": 21,
+            "lose": 4
+          },
+          "st_ge1_saved_on_vs_off": 1,
+          "st_ge1_lost_on_vs_off": 0,
+          "win_lose_st_2of2_off": {
+            "win": 13,
+            "lose": 12
+          },
+          "win_lose_st_2of2_on": {
+            "win": 13,
+            "lose": 12
+          },
+          "top1_change_dates": [
+            "2026-10-13",
+            "2026-12-22"
+          ],
+          "top2_set_change_dates": [
+            "2026-11-03"
+          ],
+          "top10_set_change_dates": [
+            "2026-07-28",
+            "2026-08-04",
+            "2026-08-11",
+            "2026-08-25",
+            "2026-09-01",
+            "2026-09-15",
+            "2026-09-22",
+            "2026-10-06",
+            "2026-10-13",
+            "2026-10-27",
+            "2026-11-03",
+            "2026-12-08",
+            "2026-12-15",
+            "2026-12-22"
+          ],
+          "sample_day_deltas": [
+            {
+              "date": "2026-10-13",
+              "top1_changed": true,
+              "top2_set_changed": false,
+              "bt_off_win": true,
+              "bt_on_win": true,
+              "st_off_hits": 2,
+              "st_on_hits": 2,
+              "max_prob_delta": 0.011967
+            },
+            {
+              "date": "2026-11-03",
+              "top1_changed": false,
+              "top2_set_changed": true,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 1,
+              "max_prob_delta": 0.02153
+            },
+            {
+              "date": "2026-12-22",
+              "top1_changed": true,
+              "top2_set_changed": false,
+              "bt_off_win": false,
+              "bt_on_win": false,
+              "st_off_hits": 0,
+              "st_on_hits": 0,
+              "max_prob_delta": 0.032735
+            }
+          ],
+          "mean_abs_prob_delta_all_30": 0.003287,
+          "mean_abs_prob_delta_nonzero": 0.004778,
+          "n_candidate_probs_changed": 516,
+          "n_candidate_probs_total": 750,
+          "bt_win_delta_on_minus_off": 0,
+          "st_ge1_win_delta_on_minus_off": 1,
+          "st_2of2_win_delta_on_minus_off": 0,
+          "retrospective_label": "CỬA_SỔ_CHỌN_CHỈ_THAM_CHIẾU"
+        }
+      }
+    },
+    "note_scheduler_mt_same_day": "scheduler.py L6544-6627 goi re-predict voi include_same_day_cross=True cho cac model ML (meta-learning, xgboost, random-forest)."
+  },
+  "ml_t1_hunk_conflict": {
+    "patch_fbt_sha256_lf": "f0f2529c24588cae31aba725cffa46b84acb66983ca7e03b3190c5570e32925c",
+    "patch_fbt_sha16_lf": "f0f2529c24588cae",
+    "patch_mlt1_sha256_lf": "e3123c0e5222308381667fec342ac2521924fa4b97839345fac5964b88a42e6d",
+    "patch_mlt1_sha16_lf": "e3123c0e52223083",
+    "fbt_hunks": [
+      "@@ -256,9 +256,10 @@",
+      "@@ -267,6 +268,8 @@"
+    ],
+    "mlt1_hunks": [
+      "@@ -252,18 +252,30 @@"
+    ],
+    "overlapping_line_range": "web/backend/meta_data_collector.py:252-282",
+    "order_fbt_then_mlt1": {
+      "order": "F-BT -> ML-T1",
+      "first_apply_rc": 0,
+      "second_apply_check_rc": 1,
+      "conflict_detected": true,
+      "second_err": "error: patch failed: web/backend/meta_data_collector.py:252\nerror: web/backend/meta_data_collector.py: patch does not apply"
+    },
+    "order_mlt1_then_fbt": {
+      "order": "ML-T1 -> F-BT",
+      "first_apply_rc": 0,
+      "second_apply_check_rc": 1,
+      "conflict_detected": true,
+      "second_err": "error: patch failed: web/backend/meta_data_collector.py:256\nerror: web/backend/meta_data_collector.py: patch does not apply"
+    },
+    "conclusion": "XUNG ĐỘT TRỰC TIẾP: Cả hai bản vá đều sửa SELECT/vòng lặp lấy mẫu trong _get_cross_region_momentum (L252-282). Không được cài gộp; cài bản nào sau phải rebase."
+  },
+  "retrospective_disclaimer": "Mọi số WIN/LOSE trên cửa sổ 25 ngày Thứ Ba <= 2026-12-29 chỉ mang nhãn CỬA_SỔ_CHỌN_CHỈ_THAM_CHIẾU (n=25, RM-03/RM-04/RM-18); KHÔNG dùng để kết luận đổi production.",
+  "constraints_honored": {
+    "paid_api_cost_usd": 0.0,
+    "edits_to_web": 0,
+    "vietnix_writes": 0,
+    "srv2277540_touched": 0,
+    "git_push": 0,
+    "touched_b_wave1_or_live_b": 0,
+    "touched_2026_12_31": 0
+  },
+  "sec_audit": {
+    "root_hits": 0,
+    "ipv4_hits": 0,
+    "email_hits": 0,
+    "sk_hits": 0,
+    "bearer_hits": 0,
+    "aiza_hits": 0,
+    "github_pat_hits": 0,
+    "san_sang_hits": 0,
+    "sec_clean": true
+  }
+}

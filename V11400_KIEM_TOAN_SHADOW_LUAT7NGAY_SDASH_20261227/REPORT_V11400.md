@@ -1641,3 +1641,10 @@ TanPhatAI cần làm: kiểm độc lập `4/4` ca lệch (`bang_66_dong` & `ket
 
 - **Báo cáo đầy đủ `V11403` (mở đầu bằng bảng thật `FINAL A vs Shadow` `6/45` ô, đủ `9` phần `A55.3`, `4` dấu `§62`, `26/26` mã `Mục 7.A` `0` đóng + `FU-551` tường minh):** xem [REPORT_V11403.md](../V11403_DOI_SONG_SONG_SUA_GOC_FBT_CHUAN_HOA_DOI_CHUNG_20261231/REPORT_V11403.md) (`evidence/` `6` JSON sạch, `0` `.py`, phản biện độc lập 2 lượt `PASS_WITH_NOTES`, `contradictions=[]`).
 - **Tóm tắt 4 điểm chính:** (1) `patch_f_bt_bo_sung_dong_bo_ml_mn_20261231.diff` (`f0f2529c…`, RAM `211/740 → 0/537`, `791/2.928 → 0/2.137`, parity `7/7` `0.0`, `NOT_DEPLOYED`); (2) cổng Retrain `03/01` RO `01:07:41 VN` `HOLD_SWITCH_TO_B_PAUSE_ONLY_0301` (`paused=false`, chưa có TTL tự hết hạn → gỡ đêm `09/01`); (3) vá `1` dòng POSIX sidecar (`326e8113…`) đạt `0o700/0o600` thật trên `srv2277540` (`shadow_v2_untouched=True`, `5/5` hooks `0.0`); (4) `100/100` `B0≠A_LIVE`, `58 vs 61`, `F-PROMPT-C v1.2` `3/3` thứ tự vá, `S-DASH v1.3` `17/17` & `DRY_RUN_PASS`, và chạy `_v11083_sinh_dieu_huong.py` sửa `LATEST_REPORT.json` / `NEXT_ACTION.md`.
+
+---
+
+## 40. Phụ lục cập nhật `31/12 10:40 VN` — Trỏ sang `V11404` (Kiểm sáng `31/12`, đối soát `13/13` tác vụ, giám sát ngoại lệ `RM-15 4/4` & `F-BT→MT` / `S-DASH v1.3`)
+
+- **Báo cáo đầy đủ `V11404`:** xem [REPORT_V11404.md](../V11404_KIEM_KE_13_TAC_VU_VA_GIAM_SAT_NGOAI_LE_20261231/REPORT_V11404.md) (`evidence/` `6` JSON sạch, `0` `.py`, phản biện mù độc lập `2` lượt `PASS_WITH_NOTES`, `hard_data_contradictions=[]`).
+- **Tóm tắt `4` điểm chính:** (1) sáng `31/12` `vietnix` sạch (`0` `Traceback`/`401`/`403`, `quarantine=0`, `alerts=0`, cờ hoãn retrain `false`, `2/3` AI `MN` `pick_count==1`); (2) đối soát đầu-cuối `13/13` tác vụ (`7/7` daemon `RUNNING`, `5` mốc `30/12` `RUNNING` thiếu `MaxIterations`, duy nhất **`task-4825` `19:20 VN` đang `CLEARED`**); (3) bộ giám sát ngoại lệ bản sao đạt `4/4 RM-15` (`CA_1=2`, `CA_2=3`, `CA_3=4`, `CA_4=0`) + `0` lần ngủ/tắt Windows `25–31/12`; (4) `F-BT→MT` (`meta max_prob_Δ=0,263`, xung đột `ML-T1` `2` chiều) & diff phụ `S-DASH v1.3` (`21/21 ALL_TESTS_PASS`, `NOT_DEPLOYED`).

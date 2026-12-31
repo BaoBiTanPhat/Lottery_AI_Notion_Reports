@@ -1,0 +1,99 @@
+{
+  "schema": "ket_qua_rm15_giam_sat_13_tac_vu/1.0",
+  "monitor_script": "bo_giam_sat_ngoai_le_13_tac_vu.py",
+  "total_cases": 4,
+  "passed_cases": 4,
+  "all_passed": true,
+  "isolated_tempdir": true,
+  "paid_api_usd": 0.0,
+  "cases": [
+    {
+      "case": "CA_1_TASK_TREO",
+      "passed": true,
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "active_alerts": [
+        "ALERT_TASK_TREO"
+      ],
+      "task_4496_status": "QUÁ_GIỜ_KHÔNG_CÓ_BIÊN_NHẬN",
+      "task_4496_flags": [
+        "LOG_MISSING_EXIT_CODE",
+        "LOG_MISSING_RUNNER_VERSION",
+        "MISSING_SEAL_NO_BACKFILL"
+      ],
+      "checks": {
+        "exit_code_is_2": true,
+        "alert_task_treo_present": true,
+        "status_is_qua_gio_khong_bien_nhan": true,
+        "missing_seal_no_backfill_flag": true
+      }
+    },
+    {
+      "case": "CA_2_MAT_DAU_HIEU_MAY_WINDOWS",
+      "passed": true,
+      "exit_code": 3,
+      "expected_exit_code": 3,
+      "pre_cutoff_check": {
+        "now_iso": "2026-12-31T15:40:00+07:00",
+        "age_sec": 1200.0,
+        "ttl_sec": 300,
+        "active_alerts": [
+          "ALERT_MAT_DAU_HIEU_MAY_WINDOWS"
+        ]
+      },
+      "post_cutoff_subcheck": {
+        "now_iso": "2026-12-31T15:46:05+07:00",
+        "exit_code": 3,
+        "missing_external_receipts": [
+          "2026-12-31:MN:SEAL"
+        ],
+        "active_alerts": [
+          "ALERT_MAT_DAU_HIEU_MAY_WINDOWS"
+        ]
+      },
+      "checks": {
+        "pre_cutoff_exit_code_is_3": true,
+        "pre_cutoff_alert_present": true,
+        "pre_cutoff_age_gt_300": true,
+        "post_cutoff_exit_code_is_3": true,
+        "post_cutoff_missing_mn_seal": true
+      }
+    },
+    {
+      "case": "CA_3_KICH_HOAT_TRUNG",
+      "passed": true,
+      "exit_code": 4,
+      "expected_exit_code": 4,
+      "active_alerts": [
+        "ALERT_KICH_HOAT_TRUNG"
+      ],
+      "task_4496_status": "LỖI",
+      "write_once_intact": true,
+      "o_excl_blocked_overwrite": true,
+      "orig_sha16": "cd315d514242e0a1",
+      "checks": {
+        "o_excl_blocked_overwrite": true,
+        "exit_code_is_4": true,
+        "alert_kich_hoat_trung_present": true,
+        "write_once_intact_true": true
+      }
+    },
+    {
+      "case": "CA_4_DOI_CHUNG_SACH",
+      "passed": true,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "active_alerts": [],
+      "valid_receipt_count": 2,
+      "not_yet_due_count": 6,
+      "heartbeat_age_sec": 25.0,
+      "checks": {
+        "exit_code_is_0": true,
+        "active_alerts_empty": true,
+        "not_yet_due_gt_0": true,
+        "valid_receipt_count_is_2": true,
+        "heartbeat_ok": true
+      }
+    }
+  ]
+}

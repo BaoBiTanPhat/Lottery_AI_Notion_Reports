@@ -1,0 +1,57 @@
+{
+  "version": "V11404",
+  "audit_date_vn": "2026-12-31",
+  "critic_role": "research_subagent_blind_2_pass",
+  "pass_1_completed": true,
+  "pass_2_completed": true,
+  "verdict": "PASS_WITH_NOTES",
+  "hard_data_contradictions": [],
+  "label_and_hash_harmonization_notes": [
+    {
+      "id": "NOTE-1",
+      "topic": "task-4690, 4691, 4692 last_exit_code",
+      "detail": "Nhánh 1 ghi 0 (suy từ receipt), Nhánh 2 ghi LOG_MISSING_EXIT_CODE (pilot_v2_1b_run_log.jsonl thiếu exit_code và runner_version).",
+      "resolution_in_v11404": "Chốt theo Nhánh 2: THIẾU_EXIT_CODE_TRONG_LOG (LOG_MISSING_EXIT_CODE), giữ riêng thông tin receipt SHA hợp lệ."
+    },
+    {
+      "id": "NOTE-2",
+      "topic": "task-4692 status 2026-12-30",
+      "detail": "Nhánh 1 ghi XONG_HỢP_LỆ, Nhánh 2 bắt ALERT_KICH_HOAT_TRUNG (exit_code=4, run_count=2).",
+      "resolution_in_v11404": "Ghi rõ cả hai: cổng máy báo ALERT_KICH_HOAT_TRUNG vì có 2 lượt score-day ngày 30/12 (18:57:33 lịch task-4692 + 23:10:45 lượt kiểm chứng của subagent 01f24769), write_once_intact=True."
+    },
+    {
+      "id": "NOTE-3",
+      "topic": "score_summary_2026-12-30.json SHA-16 line ending",
+      "detail": "Nhánh 1 tính LF (7ffecf454595604d, 22823 B), Nhánh 2 tính RAW CRLF (c146e52b050c5cf4, 23529 B) trên cùng một tệp.",
+      "resolution_in_v11404": "Ghi rõ hậu tố _lf và _raw."
+    },
+    {
+      "id": "NOTE-4",
+      "topic": "Phân loại category 13/13 tác vụ",
+      "detail": "Nhánh 1 gắn task-4496..4499 THỬ_NGHIỆM và task-5769..5901 LỊCH_CŨ_HOẶC_TRÙNG; Nhánh 2 gắn task-4496..4499 BẮT_BUỘC và task-5769..5901 GIÁM_SÁT.",
+      "resolution_in_v11404": "Thống nhất: B-WAVE1 (4496..4499)=BẮT_BUỘC; Pilot (4690..4692)=THỬ_NGHIỆM; task-4825=BẮT_BUỘC (kiêm GIÁM_SÁT); 5 mốc 30/12 (5768, 5769, 5899, 5900, 5901)=LỊCH_CŨ_HOẶC_TRÙNG."
+    },
+    {
+      "id": "NOTE-5",
+      "topic": "task-5768, 5769, 5899, 5900, 5901 status_hom_nay_31_12",
+      "detail": "Nhánh 1 ghi CHƯA_ĐẾN_GIỜ (lần lặp 2027-12-30), Nhánh 2 ghi LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY.",
+      "resolution_in_v11404": "Dùng LỊCH_CŨ_KHÔNG_CHẠY_HÔM_NAY (EXPIRED_ONE_SHOT_STILL_LISTED)."
+    }
+  ],
+  "pass_2_verified_checks": {
+    "seven_pass1_questions_answered": true,
+    "watchdog_no_hardcoded_pass": true,
+    "rm15_subprocess_isolated_4_of_4": true,
+    "fbt_mt_arithmetic_6_of_6_valid": true,
+    "fbt_mt_rm03_rm04_rm18_respected": true,
+    "s_dash_v1_3_21_of_21_pass": true,
+    "zero_2026_12_31_prediction_numbers": true,
+    "security_clean_ipv4_root_email_keys_ready_phrase": true
+  },
+  "recommendations_carried_forward": [
+    "Kiểm/xử lý task-4825 (CLEARED, IsDaemon=false) trước 19:20 VN ngày 31/12/2026 (hạn cổng Retrain 03/01 lúc 20:00 VN).",
+    "Xin phép Owner dọn 5 lịch một ngày 30/12 (task-5768, 5769, 5899, 5900, 5901) đang treo do thiếu MaxIterations.",
+    "Bổ sung trường exit_code và runner_version vào pilot_v2_1b_run_log.jsonl trong lượt bảo trì sau.",
+    "Cân nhắc bật giám sát ngoài máy Windows theo DE_XUAT_CANH_NGOAI_MAY_WINDOWS_20261231.md (NOT_DEPLOYED)."
+  ]
+}

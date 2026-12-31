@@ -1,0 +1,1492 @@
+{
+  "schema": "kiem_ke_doi_soat_13_tac_vu_va_he_thong_sang/1.0",
+  "version_ref": "V11404",
+  "branch": "NHANH_1_RO",
+  "generated_at_vn": "2026-12-31T10:36:06+07:00",
+  "safety_boundaries": {
+    "paid_api_usd": 0.0,
+    "web_edits": 0,
+    "vietnix_writes_or_restarts": 0,
+    "srv2277540_writes_or_restarts": 0,
+    "live_schedules_modified": 0,
+    "git_push": 0,
+    "locked_b_wave1_or_live_b_modified": 0,
+    "predictions_2026_12_31_numbers_accessed": false
+  },
+  "replan_required": false,
+  "replan_reasons": [],
+  "warnings": [
+    "TASK_4825_CLEARED_NON_DAEMON_CAN_KIEM_TRUOC_1920",
+    "SUPERSEDED_30_12_TASKS_ABSENT_FROM_MANAGE_TASK_LIST:task-5346,task-5347,task-5389,task-5459,task-5526,task-5633,task-5634",
+    "B_WAVE1_3_LOCKED_FILENAMES_NOT_FOUND_AT_EXPECTED_NAMES"
+  ],
+  "part_1_system_morning_2026_12_31": {
+    "vietnix_ok": true,
+    "vietnix_error": null,
+    "vietnix_snapshot": {
+      "checked_at_vn": "2026-12-31T10:36:07+07:00",
+      "db_basename": "lottery_ai.db",
+      "db_size_bytes": 1132777472,
+      "db_candidates_count": 4,
+      "lottery_service": {
+        "MainPID": "1016842",
+        "ExecMainStartTimestamp": "Mon 2026-12-28 22:49:56 +07",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "predictions_2026_12_31_meta": [
+        {
+          "target_region": "MB",
+          "ai_model": "combo-no-token",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:14.410822+07:00",
+          "max_created_at": "2026-12-31T05:00:14.410822+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MB",
+          "ai_model": "lstm",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:13.394176+07:00",
+          "max_created_at": "2026-12-31T05:00:13.394176+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MB",
+          "ai_model": "meta-learning",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:13.164258+07:00",
+          "max_created_at": "2026-12-31T05:00:13.164258+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MB",
+          "ai_model": "random-forest",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:14.155252+07:00",
+          "max_created_at": "2026-12-31T05:00:14.155252+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MB",
+          "ai_model": "smart-ensemble",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:11.885595+07:00",
+          "max_created_at": "2026-12-31T05:00:11.885595+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MB",
+          "ai_model": "smart-ml",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:12.919223+07:00",
+          "max_created_at": "2026-12-31T05:00:12.919223+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MB",
+          "ai_model": "xgboost",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:13.579164+07:00",
+          "max_created_at": "2026-12-31T05:00:13.579164+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MN",
+          "ai_model": "claude-opus-4-6",
+          "pick_count": 1,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:15:37.052277+07:00",
+          "max_created_at": "2026-12-31T05:15:37.052277+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MN",
+          "ai_model": "combo-no-token",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:10.307267+07:00",
+          "max_created_at": "2026-12-31T05:00:10.307267+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MN",
+          "ai_model": "combo-super",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:15:38.863011+07:00",
+          "max_created_at": "2026-12-31T05:15:38.863011+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MN",
+          "ai_model": "gemini-2.5-flash",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:15:37.226403+07:00",
+          "max_created_at": "2026-12-31T05:15:37.226403+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MN",
+          "ai_model": "gpt-oss-120b",
+          "pick_count": 1,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:15:38.517033+07:00",
+          "max_created_at": "2026-12-31T05:15:38.517033+07:00",
+          "max_reasoning_tokens": 5991
+        },
+        {
+          "target_region": "MN",
+          "ai_model": "lstm",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:09.196353+07:00",
+          "max_created_at": "2026-12-31T05:00:09.196353+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MN",
+          "ai_model": "meta-learning",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:08.742888+07:00",
+          "max_created_at": "2026-12-31T05:00:08.742888+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MN",
+          "ai_model": "random-forest",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:10.052752+07:00",
+          "max_created_at": "2026-12-31T05:00:10.052752+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MN",
+          "ai_model": "smart-ensemble",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:07.227128+07:00",
+          "max_created_at": "2026-12-31T05:00:07.227128+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MN",
+          "ai_model": "smart-ml",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:08.440579+07:00",
+          "max_created_at": "2026-12-31T05:00:08.440579+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MN",
+          "ai_model": "xgboost",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:09.452095+07:00",
+          "max_created_at": "2026-12-31T05:00:09.452095+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MT",
+          "ai_model": "combo-no-token",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:05.057300+07:00",
+          "max_created_at": "2026-12-31T05:00:05.057300+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MT",
+          "ai_model": "lstm",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:03.881438+07:00",
+          "max_created_at": "2026-12-31T05:00:03.881438+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MT",
+          "ai_model": "meta-learning",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:03.550646+07:00",
+          "max_created_at": "2026-12-31T05:00:03.550646+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MT",
+          "ai_model": "random-forest",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:04.796227+07:00",
+          "max_created_at": "2026-12-31T05:00:04.796227+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MT",
+          "ai_model": "smart-ensemble",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:02.066163+07:00",
+          "max_created_at": "2026-12-31T05:00:02.066163+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MT",
+          "ai_model": "smart-ml",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:03.261749+07:00",
+          "max_created_at": "2026-12-31T05:00:03.261749+07:00",
+          "max_reasoning_tokens": null
+        },
+        {
+          "target_region": "MT",
+          "ai_model": "xgboost",
+          "pick_count": 2,
+          "late": 0,
+          "run_source": "auto_daily",
+          "row_count": 1,
+          "min_created_at": "2026-12-31T05:00:04.183317+07:00",
+          "max_created_at": "2026-12-31T05:00:04.183317+07:00",
+          "max_reasoning_tokens": null
+        }
+      ],
+      "predictions_metadata_columns_used": [
+        "target_region",
+        "ai_model",
+        "pick_count",
+        "late",
+        "run_source",
+        "COUNT(*)",
+        "MIN(created_at)",
+        "MAX(created_at)",
+        "MAX(reasoning_tokens)"
+      ],
+      "final_bundles_2026_12_31_meta": [
+        {
+          "id": 1532,
+          "date": "2026-12-31",
+          "region": "MN",
+          "created_at": "2026-12-31 05:15:39",
+          "verified_at": null,
+          "model_count": 10,
+          "is_fallback": 0,
+          "status": "ACTIVE"
+        }
+      ],
+      "final_bundles_columns_used": [
+        "id",
+        "date",
+        "region",
+        "created_at",
+        "verified_at",
+        "model_count",
+        "is_fallback",
+        "status"
+      ],
+      "lottery_results_counts": {
+        "2026-12-30": 6,
+        "2026-12-31": 0
+      },
+      "lottery_results_quarantine_count": 0,
+      "lottery_results_quarantine_table_exists": true,
+      "system_alerts_since_31_12_00_00_vn": {
+        "table_exists": true,
+        "count_since_2026_12_30_17_00_utc": 0,
+        "items": []
+      },
+      "journalctl_since_2026_12_31_00_00": {
+        "returncode": 0,
+        "lines": 1098,
+        "traceback_count": 0,
+        "openrouter_401_403_count": 0,
+        "openrouter_200_count": 1,
+        "http_401_403_any_count": 0,
+        "stderr_sanitized": ""
+      },
+      "f545_nginx_31_dec": {
+        "logs_checked": [
+          "access.log",
+          "access.log.1"
+        ],
+        "date_token": "31/Dec/2026",
+        "total_lines_31_dec": 577,
+        "login_next_count": 8,
+        "status_303_count": 8,
+        "post_api_login_count": 0,
+        "read_errors": []
+      },
+      "retrain_gate_0301": {
+        "pause_flag_exists": false,
+        "live_serving_files_count": 28,
+        "live_manifest_sha256": "2da443c2887ca9aaf06155ef818d8615ff4360764582843b6ebe6f27a1f18184",
+        "live_manifest_sha16": "2da443c2887ca9aa",
+        "live_file_sha16_map": {
+          "_v10952_ket_qua_huan_luyen.json": "a4c94557ed71c32d",
+          "lstm_MB.pt": "37a8b7a5d586f1f3",
+          "lstm_MB_metrics.json": "af64666b41ca9597",
+          "lstm_MN.pt": "71acad260a788e82",
+          "lstm_MN_metrics.json": "4347ee04aa6a8bce",
+          "lstm_MT.pt": "df2e629f98ed743f",
+          "lstm_MT_metrics.json": "773cefb1b2cc1c61",
+          "meta_learner_MB.pkl": "322e583c94bbbcd1",
+          "meta_learner_MN.pkl": "d80284874a3220fc",
+          "meta_learner_MT.pkl": "d44105d942da2563",
+          "random-forest_MB.joblib": "b3e80a37202b5cfa",
+          "random-forest_MB_metrics.json": "72cad6fc11a0c743",
+          "random-forest_MB_scaler.joblib": "9cb63193ad974889",
+          "random-forest_MN.joblib": "a1fed5bac7d681a4",
+          "random-forest_MN_metrics.json": "77f32e2d6199de5c",
+          "random-forest_MN_scaler.joblib": "b03306a5f24cc5dc",
+          "random-forest_MT.joblib": "270bed73e7b07f84",
+          "random-forest_MT_metrics.json": "a73f2571cc6dd8c0",
+          "random-forest_MT_scaler.joblib": "7575663b628d167b",
+          "xgboost_MB.joblib": "ecfdaf9c75181a4f",
+          "xgboost_MB_metrics.json": "b90549f935b7f21f",
+          "xgboost_MB_scaler.joblib": "9cb63193ad974889",
+          "xgboost_MN.joblib": "35c780b046f81e7a",
+          "xgboost_MN_metrics.json": "349601cdf5369c11",
+          "xgboost_MN_scaler.joblib": "b03306a5f24cc5dc",
+          "xgboost_MT.joblib": "d7f273745c03a7a3",
+          "xgboost_MT_metrics.json": "362883ef33c8ccdc",
+          "xgboost_MT_scaler.joblib": "7575663b628d167b"
+        },
+        "checkpoint_pre_retrain_27_12": {
+          "exists": true,
+          "name": "20261227_020000__pre_retrain",
+          "matched_file_count": 28,
+          "manifest_sha256": "87b9de72d1e4a38bee82835321ae5482ff5b8341de4ac82f06626c92c1df0665",
+          "manifest_sha16": "87b9de72d1e4a38b",
+          "matches_live_28": false,
+          "diff_file_count_vs_live": 28,
+          "diff_files_sample": [
+            "_v10952_ket_qua_huan_luyen.json",
+            "lstm_MB.pt",
+            "lstm_MB_metrics.json",
+            "lstm_MN.pt",
+            "lstm_MN_metrics.json",
+            "lstm_MT.pt",
+            "lstm_MT_metrics.json",
+            "meta_learner_MB.pkl",
+            "meta_learner_MN.pkl",
+            "meta_learner_MT.pkl"
+          ]
+        }
+      }
+    },
+    "morning_checks_summary": {
+      "mn_distinct_models_count": 11,
+      "mn_models": [
+        "claude-opus-4-6",
+        "combo-no-token",
+        "combo-super",
+        "gemini-2.5-flash",
+        "gpt-oss-120b",
+        "lstm",
+        "meta-learning",
+        "random-forest",
+        "smart-ensemble",
+        "smart-ml",
+        "xgboost"
+      ],
+      "mn_has_10_of_10_expected": true,
+      "mn_extra_models_beyond_10": [
+        "combo-no-token"
+      ],
+      "mn_missing_from_10": [],
+      "mt_distinct_models_count": 7,
+      "mb_distinct_models_count": 7,
+      "gpt_oss_rows_count": 1,
+      "gpt_oss_max_reasoning_tokens": 5991,
+      "f_key_gpt_oss_reasoning_gt_0": true,
+      "f_prompt_ai_pick_counts": {
+        "pick_count_1": 2,
+        "pick_count_2": 1,
+        "other": 0
+      }
+    },
+    "retrain_gate_comparison_vs_v11403": {
+      "ref_exists": true,
+      "ref_generated_at_vn": "2026-12-31T01:07:50+07:00",
+      "ref_live_manifest_sha256": "2da443c2887ca9aaf06155ef818d8615ff4360764582843b6ebe6f27a1f18184",
+      "now_live_manifest_sha256": "2da443c2887ca9aaf06155ef818d8615ff4360764582843b6ebe6f27a1f18184",
+      "live_28_unchanged_since_ref": true,
+      "pause_flag_exists_now": false,
+      "checkpoint_matches_live_28_now": false,
+      "gate_state": "HOLD_SWITCH_TO_B_PAUSE_ONLY_0301"
+    },
+    "local_b_wave1_and_pilot_v2_1b": {
+      "b_wave1_locked_4_of_4_present": false,
+      "b_wave1_locked_note": "Tìm thấy chay_ung_vien_b_song_song.py khớp SHA-256 kỳ vọng; 3 tên tệp còn lại trong yêu cầu (ung_vien_b_tong_hop.py, cau_hinh_b_wave1_khoa.json, NHAT_KY_KHOA_B_WAVE1_20261229.md) không tồn tại theo đúng tên đó dưới docs/phien_20261223/.",
+      "b_wave1_locked_files": {
+        "chay_ung_vien_b_song_song.py": {
+          "exists": true,
+          "size_bytes": 94229,
+          "sha256_raw": "3fc5ff5cc3fd8237f7887739d26c250026ef5e02168f31bb9b266057269cebeb",
+          "sha16_raw": "3fc5ff5cc3fd8237",
+          "sha256_lf": "3fc5ff5cc3fd8237f7887739d26c250026ef5e02168f31bb9b266057269cebeb",
+          "sha16_lf": "3fc5ff5cc3fd8237"
+        },
+        "ung_vien_b_tong_hop.py": {
+          "exists": false
+        },
+        "cau_hinh_b_wave1_khoa.json": {
+          "exists": false
+        },
+        "NHAT_KY_KHOA_B_WAVE1_20261229.md": {
+          "exists": false
+        }
+      },
+      "runner_sha256_expected": "3fc5ff5cc3fd8237f7887739d26c250026ef5e02168f31bb9b266057269cebeb",
+      "runner_sha256_match": true,
+      "live_b_dates_present": [
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "live_b_has_2026_12_31": false,
+      "live_b_sealed_cells_count": 6,
+      "live_b_scored_cells_count": 6,
+      "live_b_cells_ratio": "6/45",
+      "live_b_sealed_cells": [
+        "2026-12-29/MB",
+        "2026-12-29/MN",
+        "2026-12-29/MT",
+        "2026-12-30/MB",
+        "2026-12-30/MN",
+        "2026-12-30/MT"
+      ],
+      "b_wave1_run_log_audit": {
+        "total_entries": 11,
+        "has_auto_seal_mn_2026_12_29_line": false,
+        "missing_auto_seal_mn_2026_12_29_root_cause": "B-WAVE1__2026-12-29__MN__seal.json vẫn được ghi lúc 2026-12-29T15:44:14+07:00, nhưng ở transcript step 4946–4947 lệnh auto-seal ném Traceback (exit_code=1) tại backup_dir(out_root) dòng 747 TRƯỚC khi append dòng vào b_wave1_run_log.jsonl; runner được vá ngay ở step 4954 (15:44:42 VN)."
+      },
+      "pilot_v2_1b_dir_actual": "docs/phien_20261223/sandbox_pilot_c_prompt/runs/wave_20261229/receipts_v2_1b_official",
+      "pilot_v2_1b_dates_present": [
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "pilot_v2_1b_has_2026_12_31": false,
+      "pilot_v2_1b_receipt_files_count": 8,
+      "pilot_v2_1b_score_summaries": [
+        {
+          "file": "docs/phien_20261223/sandbox_pilot_c_prompt/runs/wave_20261229/scores_v2_1b_official/score_summary_2026-12-29.json",
+          "target_date": "2026-12-29",
+          "scored_at_vn": "2026-12-29T19:51:45+07:00",
+          "pair_count": 5,
+          "complete_count": 4
+        },
+        {
+          "file": "docs/phien_20261223/sandbox_pilot_c_prompt/runs/wave_20261229/scores_v2_1b_official/score_summary_2026-12-30.json",
+          "target_date": "2026-12-30",
+          "scored_at_vn": "2026-12-30T23:10:48+07:00",
+          "pair_count": 3,
+          "complete_count": 3
+        }
+      ],
+      "pilot_v2_1b_total_scored_pairs": 8,
+      "pilot_v2_1b_run_log_audit": {
+        "total_entries": 13,
+        "fields_present": [
+          "cmd",
+          "date",
+          "duration_sec",
+          "ended_at_vn",
+          "lock_acquired",
+          "region",
+          "started_at_vn",
+          "status",
+          "upstream_coverage_at_extract"
+        ],
+        "has_exit_code_field": false,
+        "has_runner_version_field": false,
+        "score_day_2026_12_29_count": 4,
+        "score_day_2026_12_29_times_vn": [
+          "2026-12-29T18:57:33+07:00",
+          "2026-12-29T18:57:52+07:00",
+          "2026-12-29T19:28:09+07:00",
+          "2026-12-29T19:51:43+07:00"
+        ],
+        "score_day_2026_12_29_causes": [
+          "18:57:33: lịch task-4692 (transcript step 5021, schema 1.2)",
+          "18:57:52: chạy lại thủ công trong cùng lượt (step 5027)",
+          "19:28:09: chạy kèm suite preflight-dry-run 13/13 (step 5168)",
+          "19:51:43: chạy kèm suite preflight-dry-run 14/14 (step 5237, sinh score_summary schema 1.3)"
+        ],
+        "score_day_2026_12_30_count": 2,
+        "score_day_2026_12_30_times_vn": [
+          "2026-12-30T18:57:33+07:00",
+          "2026-12-30T23:10:45+07:00"
+        ],
+        "score_day_2026_12_30_causes": [
+          "18:57:33: lịch task-4692 (transcript step 6058)",
+          "23:10:45: subagent Tuyến 3 (01f24769) chạy kiểm chứng lại khi sửa Pilot (báo về parent lúc 23:11:14 VN, step 6235)"
+        ]
+      }
+    }
+  },
+  "part_2_antigravity_13_tasks_audit": {
+    "parent_verified_manage_task_snapshot": {
+      "daily_daemons_running_7": [
+        "task-4496",
+        "task-4497",
+        "task-4498",
+        "task-4499",
+        "task-4690",
+        "task-4691",
+        "task-4692"
+      ],
+      "old_30_12_crons_running_5": [
+        "task-5768",
+        "task-5769",
+        "task-5899",
+        "task-5900",
+        "task-5901"
+      ],
+      "task_4825_state": "CLEARED",
+      "historical_confirmed_cleared": [
+        "task-3274",
+        "task-3275",
+        "task-3276",
+        "task-3277",
+        "task-4135",
+        "task-4396",
+        "task-4397",
+        "task-4398",
+        "task-4610"
+      ],
+      "historical_confirmed_done": [
+        "task-2012",
+        "task-2013",
+        "task-2014",
+        "task-2015",
+        "task-4136",
+        "task-5696",
+        "task-5697",
+        "task-5698",
+        "task-5770",
+        "task-5771",
+        "task-5772"
+      ]
+    },
+    "total_rows": 13,
+    "tasks_13": [
+      {
+        "task_id": "task-4690",
+        "b1_row": "1",
+        "purpose": "Pilot C-PROMPT v2.1b · MN (extract-and-seal trước cutoff 15:45)",
+        "category": "THỬ_NGHIỆM",
+        "host": "dev->vietnix(RO)+OpenRouter(Pilot)",
+        "cron_expr": "18 15 * * *",
+        "is_daemon": true,
+        "exact_timing": false,
+        "has_max_iterations": false,
+        "manage_task_live_state": "RUNNING",
+        "max_runtime_sec": 300,
+        "last_wakeup_ts_vn": "2026-12-30T15:18:31+07:00",
+        "last_cmd_start_vn": "2026-12-30T15:18:47+07:00",
+        "last_cmd_end_vn": "2026-12-30T15:20:29+07:00",
+        "last_exit_code": 0,
+        "last_duration_sec": 102.592,
+        "output_receipt_path": "docs/phien_20261223/sandbox_pilot_c_prompt/runs/wave_20261229/receipts_v2_1b_official/2026-12-30/MN/v21b__2026-12-30__MN__claude-opus-4-6__receipt.json",
+        "output_receipt_sha256_16": "9c183d77e66c4aa5",
+        "next_expected_run_vn": "2026-12-31T15:18:00+07:00",
+        "status_chu_ky_gan_nhat_30_12": "XONG_HỢP_LỆ",
+        "status_hom_nay_31_12": "CHƯA_ĐẾN_GIỜ",
+        "activation_risk": null,
+        "notes": null
+      },
+      {
+        "task_id": "task-4496",
+        "b1_row": "2",
+        "purpose": "B-WAVE1 · SEAL_TRUOC_CUTOFF MN (auto-seal trước cutoff 15:45:00)",
+        "category": "THỬ_NGHIỆM",
+        "host": "dev->vietnix(RO)",
+        "cron_expr": "44 15 * * *",
+        "is_daemon": true,
+        "exact_timing": true,
+        "has_max_iterations": false,
+        "manage_task_live_state": "RUNNING",
+        "max_runtime_sec": 120,
+        "last_wakeup_ts_vn": "2026-12-30T15:44:00+07:00",
+        "last_cmd_start_vn": "2026-12-30T15:44:09+07:00",
+        "last_cmd_end_vn": "2026-12-30T15:44:11+07:00",
+        "last_exit_code": 0,
+        "last_duration_sec": 1.362,
+        "output_receipt_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/live_b/2026-12-30/MN/B-WAVE1__2026-12-30__MN__seal.json",
+        "output_receipt_sha256_16": "c19120ce1792b830",
+        "next_expected_run_vn": "2026-12-31T15:44:00+07:00",
+        "status_chu_ky_gan_nhat_30_12": "XONG_HỢP_LỆ",
+        "status_hom_nay_31_12": "CHƯA_ĐẾN_GIỜ",
+        "activation_risk": null,
+        "notes": null
+      },
+      {
+        "task_id": "task-4691",
+        "b1_row": "3",
+        "purpose": "Pilot C-PROMPT v2.1b · MT (16:38) / MB (17:38) trước cutoff 16:58/17:58",
+        "category": "THỬ_NGHIỆM",
+        "host": "dev->vietnix(RO)+OpenRouter(Pilot)",
+        "cron_expr": "38 16,17 * * *",
+        "is_daemon": true,
+        "exact_timing": false,
+        "has_max_iterations": false,
+        "manage_task_live_state": "RUNNING",
+        "max_runtime_sec": 300,
+        "last_wakeup_ts_vn": "2026-12-30T17:38:28+07:00",
+        "last_cmd_start_vn": "2026-12-30T17:38:39+07:00",
+        "last_cmd_end_vn": "2026-12-30T17:40:11+07:00",
+        "last_exit_code": 0,
+        "last_duration_sec": 91.382,
+        "output_receipt_path": "docs/phien_20261223/sandbox_pilot_c_prompt/runs/wave_20261229/receipts_v2_1b_official/2026-12-30/MB/v21b__2026-12-30__MB__claude-opus-4-6__receipt.json",
+        "output_receipt_sha256_16": "679626dd44a39a0e",
+        "next_expected_run_vn": "2026-12-31T16:38:00+07:00",
+        "status_chu_ky_gan_nhat_30_12": "XONG_HỢP_LỆ",
+        "status_hom_nay_31_12": "CHƯA_ĐẾN_GIỜ",
+        "activation_risk": null,
+        "notes": "Gồm cả lượt MT 16:38 (95.674s, EXECUTED_OFFICIAL_V2_1B) và MB 17:38 (91.382s, EXECUTED_OFFICIAL_V2_1B) ngày 30/12."
+      },
+      {
+        "task_id": "task-4498",
+        "b1_row": "4",
+        "purpose": "B-WAVE1 · CHAM_SAU_XO MN (16:46) / MT (17:46) (auto-score)",
+        "category": "THỬ_NGHIỆM",
+        "host": "dev->vietnix(RO)",
+        "cron_expr": "46 16,17 * * *",
+        "is_daemon": true,
+        "exact_timing": false,
+        "has_max_iterations": false,
+        "manage_task_live_state": "RUNNING",
+        "max_runtime_sec": 120,
+        "last_wakeup_ts_vn": "2026-12-30T17:46:41+07:00",
+        "last_cmd_start_vn": "2026-12-30T17:46:46+07:00",
+        "last_cmd_end_vn": "2026-12-30T17:46:47+07:00",
+        "last_exit_code": 0,
+        "last_duration_sec": 1.347,
+        "output_receipt_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/live_b/2026-12-30/MT/B-WAVE1__2026-12-30__MT__score_v1.json",
+        "output_receipt_sha256_16": "a3de05b8c9ad542d",
+        "next_expected_run_vn": "2026-12-31T16:46:00+07:00",
+        "status_chu_ky_gan_nhat_30_12": "XONG_HỢP_LỆ",
+        "status_hom_nay_31_12": "CHƯA_ĐẾN_GIỜ",
+        "activation_risk": null,
+        "notes": "Gồm cả lượt MN 16:46 (SCORED_OK, exit 0) và MT 17:46 (SCORED_OK, exit 0) ngày 30/12."
+      },
+      {
+        "task_id": "task-4497",
+        "b1_row": "5",
+        "purpose": "B-WAVE1 · SEAL_TRUOC_CUTOFF MT (16:57) / MB (17:57) trước cutoff 16:58/17:58",
+        "category": "THỬ_NGHIỆM",
+        "host": "dev->vietnix(RO)",
+        "cron_expr": "57 16,17 * * *",
+        "is_daemon": true,
+        "exact_timing": true,
+        "has_max_iterations": false,
+        "manage_task_live_state": "RUNNING",
+        "max_runtime_sec": 120,
+        "last_wakeup_ts_vn": "2026-12-30T17:57:00+07:00",
+        "last_cmd_start_vn": "2026-12-30T17:57:05+07:00",
+        "last_cmd_end_vn": "2026-12-30T17:57:06+07:00",
+        "last_exit_code": 0,
+        "last_duration_sec": 1.348,
+        "output_receipt_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/live_b/2026-12-30/MB/B-WAVE1__2026-12-30__MB__seal.json",
+        "output_receipt_sha256_16": "7058ddacf543f2bd",
+        "next_expected_run_vn": "2026-12-31T16:57:00+07:00",
+        "status_chu_ky_gan_nhat_30_12": "XONG_HỢP_LỆ",
+        "status_hom_nay_31_12": "CHƯA_ĐẾN_GIỜ",
+        "activation_risk": null,
+        "notes": "Gồm cả lượt MT 16:57 (SEALED, exit 0) và MB 17:57 (SEALED, exit 0) ngày 30/12."
+      },
+      {
+        "task_id": "task-4499",
+        "b1_row": "6",
+        "purpose": "B-WAVE1 · CHAM_SAU_XO MB (18:52, auto-score + daily-report)",
+        "category": "THỬ_NGHIỆM",
+        "host": "dev->vietnix(RO)",
+        "cron_expr": "52 18 * * *",
+        "is_daemon": true,
+        "exact_timing": false,
+        "has_max_iterations": false,
+        "manage_task_live_state": "RUNNING",
+        "max_runtime_sec": 120,
+        "last_wakeup_ts_vn": "2026-12-30T18:52:09+07:00",
+        "last_cmd_start_vn": "2026-12-30T18:52:20+07:00",
+        "last_cmd_end_vn": "2026-12-30T18:52:21+07:00",
+        "last_exit_code": 0,
+        "last_duration_sec": 1.384,
+        "output_receipt_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/live_b/2026-12-30/MB/B-WAVE1__2026-12-30__MB__score_v1.json",
+        "output_receipt_sha256_16": "cd9d8cbc4560b805",
+        "next_expected_run_vn": "2026-12-31T18:52:00+07:00",
+        "status_chu_ky_gan_nhat_30_12": "XONG_HỢP_LỆ",
+        "status_hom_nay_31_12": "CHƯA_ĐẾN_GIỜ",
+        "activation_risk": null,
+        "notes": null
+      },
+      {
+        "task_id": "task-4692",
+        "b1_row": "7",
+        "purpose": "Pilot C-PROMPT v2.1b · CHAM_SAU_XO (18:57, score-day)",
+        "category": "THỬ_NGHIỆM",
+        "host": "dev",
+        "cron_expr": "57 18 * * *",
+        "is_daemon": true,
+        "exact_timing": false,
+        "has_max_iterations": false,
+        "manage_task_live_state": "RUNNING",
+        "max_runtime_sec": 120,
+        "last_wakeup_ts_vn": "2026-12-30T18:57:28+07:00",
+        "last_cmd_start_vn": "2026-12-30T23:10:45+07:00",
+        "last_cmd_end_vn": "2026-12-30T23:10:48+07:00",
+        "last_exit_code": 0,
+        "last_duration_sec": 2.949,
+        "output_receipt_path": "docs/phien_20261223/sandbox_pilot_c_prompt/runs/wave_20261229/scores_v2_1b_official/score_summary_2026-12-30.json",
+        "output_receipt_sha256_16": "7ffecf454595604d",
+        "next_expected_run_vn": "2026-12-31T18:57:00+07:00",
+        "status_chu_ky_gan_nhat_30_12": "XONG_HỢP_LỆ",
+        "status_hom_nay_31_12": "CHƯA_ĐẾN_GIỜ",
+        "activation_risk": null,
+        "notes": "Ngày 30/12 có 2 lượt score-day SCORED (18:57:33 và 23:10:45)."
+      },
+      {
+        "task_id": "task-5768",
+        "b1_row": "10",
+        "purpose": "Mốc A 30/12 15:30 — kiểm cấu hình trước giờ khóa MN (cờ lặp 30/12 hằng năm chưa MaxIterations)",
+        "category": "LỊCH_CŨ_HOẶC_TRÙNG",
+        "host": "dev->vietnix(RO)",
+        "cron_expr": "30 15 30 12 *",
+        "is_daemon": null,
+        "exact_timing": null,
+        "has_max_iterations": false,
+        "manage_task_live_state": "RUNNING",
+        "max_runtime_sec": 180,
+        "last_wakeup_ts_vn": "2026-12-30T15:30:19+07:00",
+        "last_cmd_start_vn": "2026-12-30T15:30:19+07:00",
+        "last_cmd_end_vn": "2026-12-30T15:30:38+07:00",
+        "last_exit_code": 0,
+        "last_duration_sec": 19.0,
+        "output_receipt_path": "transcript.jsonl#step_5965",
+        "output_receipt_sha256_16": null,
+        "next_expected_run_vn": "2027-12-30T15:30:00+07:00",
+        "status_chu_ky_gan_nhat_30_12": "XONG_HỢP_LỆ",
+        "status_hom_nay_31_12": "CHƯA_ĐẾN_GIỜ",
+        "activation_risk": null,
+        "notes": "Đã hoàn tất mốc 30/12 trong transcript; KHÔNG có MaxIterations nhưng cron ghi rõ ngày 30 12 nên kỳ kế tiếp là 2027-12-30 (đề xuất owner dọn lịch cũ)."
+      },
+      {
+        "task_id": "task-5769",
+        "b1_row": "10b",
+        "purpose": "Mốc B 30/12 15:46 — canh MN sau cutoff (cờ lặp 30/12 hằng năm chưa MaxIterations)",
+        "category": "LỊCH_CŨ_HOẶC_TRÙNG",
+        "host": "dev->vietnix(RO)",
+        "cron_expr": "46 15 30 12 *",
+        "is_daemon": null,
+        "exact_timing": null,
+        "has_max_iterations": false,
+        "manage_task_live_state": "RUNNING",
+        "max_runtime_sec": 180,
+        "last_wakeup_ts_vn": "2026-12-30T15:46:20+07:00",
+        "last_cmd_start_vn": "2026-12-30T15:46:20+07:00",
+        "last_cmd_end_vn": "2026-12-30T15:47:05+07:00",
+        "last_exit_code": 0,
+        "last_duration_sec": 45.0,
+        "output_receipt_path": "transcript.jsonl#step_5980",
+        "output_receipt_sha256_16": null,
+        "next_expected_run_vn": "2027-12-30T15:46:00+07:00",
+        "status_chu_ky_gan_nhat_30_12": "XONG_HỢP_LỆ",
+        "status_hom_nay_31_12": "CHƯA_ĐẾN_GIỜ",
+        "activation_risk": null,
+        "notes": "Đã hoàn tất mốc 30/12 trong transcript; KHÔNG có MaxIterations nhưng cron ghi rõ ngày 30 12 nên kỳ kế tiếp là 2027-12-30 (đề xuất owner dọn lịch cũ)."
+      },
+      {
+        "task_id": "task-5899",
+        "b1_row": "10c",
+        "purpose": "Mốc C 30/12 16:50 — kiểm chỉ đọc MN OP-GAP-01 v1.1 (cờ lặp 30/12 hằng năm chưa MaxIterations)",
+        "category": "LỊCH_CŨ_HOẶC_TRÙNG",
+        "host": "dev->vietnix(RO)",
+        "cron_expr": "50 16 30 12 *",
+        "is_daemon": null,
+        "exact_timing": null,
+        "has_max_iterations": false,
+        "manage_task_live_state": "RUNNING",
+        "max_runtime_sec": 180,
+        "last_wakeup_ts_vn": "2026-12-30T16:50:34+07:00",
+        "last_cmd_start_vn": "2026-12-30T16:50:34+07:00",
+        "last_cmd_end_vn": "2026-12-30T16:50:46+07:00",
+        "last_exit_code": 0,
+        "last_duration_sec": 12.0,
+        "output_receipt_path": "transcript.jsonl#step_6008",
+        "output_receipt_sha256_16": null,
+        "next_expected_run_vn": "2027-12-30T16:50:00+07:00",
+        "status_chu_ky_gan_nhat_30_12": "XONG_HỢP_LỆ",
+        "status_hom_nay_31_12": "CHƯA_ĐẾN_GIỜ",
+        "activation_risk": null,
+        "notes": "Đã hoàn tất mốc 30/12 trong transcript; KHÔNG có MaxIterations nhưng cron ghi rõ ngày 30 12 nên kỳ kế tiếp là 2027-12-30 (đề xuất owner dọn lịch cũ)."
+      },
+      {
+        "task_id": "task-5900",
+        "b1_row": "10d",
+        "purpose": "Mốc D 30/12 17:50 — kiểm chỉ đọc MT OP-GAP-01 v1.1 (cờ lặp 30/12 hằng năm chưa MaxIterations)",
+        "category": "LỊCH_CŨ_HOẶC_TRÙNG",
+        "host": "dev->vietnix(RO)",
+        "cron_expr": "50 17 30 12 *",
+        "is_daemon": null,
+        "exact_timing": null,
+        "has_max_iterations": false,
+        "manage_task_live_state": "RUNNING",
+        "max_runtime_sec": 180,
+        "last_wakeup_ts_vn": "2026-12-30T17:50:28+07:00",
+        "last_cmd_start_vn": "2026-12-30T17:50:29+07:00",
+        "last_cmd_end_vn": "2026-12-30T17:50:38+07:00",
+        "last_exit_code": 0,
+        "last_duration_sec": 9.0,
+        "output_receipt_path": "transcript.jsonl#step_6037",
+        "output_receipt_sha256_16": null,
+        "next_expected_run_vn": "2027-12-30T17:50:00+07:00",
+        "status_chu_ky_gan_nhat_30_12": "XONG_HỢP_LỆ",
+        "status_hom_nay_31_12": "CHƯA_ĐẾN_GIỜ",
+        "activation_risk": null,
+        "notes": "Đã hoàn tất mốc 30/12 trong transcript; KHÔNG có MaxIterations nhưng cron ghi rõ ngày 30 12 nên kỳ kế tiếp là 2027-12-30 (đề xuất owner dọn lịch cũ)."
+      },
+      {
+        "task_id": "task-5901",
+        "b1_row": "11",
+        "purpose": "Mốc E 30/12 19:05 — kiểm toán kết quả Ngày 2 & xuất §35 (cờ lặp 30/12 hằng năm chưa MaxIterations)",
+        "category": "LỊCH_CŨ_HOẶC_TRÙNG",
+        "host": "dev->vietnix(RO)",
+        "cron_expr": "5 19 30 12 *",
+        "is_daemon": null,
+        "exact_timing": null,
+        "has_max_iterations": false,
+        "manage_task_live_state": "RUNNING",
+        "max_runtime_sec": 300,
+        "last_wakeup_ts_vn": "2026-12-30T19:05:04+07:00",
+        "last_cmd_start_vn": "2026-12-30T19:05:34+07:00",
+        "last_cmd_end_vn": "2026-12-30T19:07:05+07:00",
+        "last_exit_code": 0,
+        "last_duration_sec": 91.0,
+        "output_receipt_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/goi_doi_chieu_ngay2_20261230.json",
+        "output_receipt_sha256_16": "b9740c41ba17b3d7",
+        "next_expected_run_vn": "2027-12-30T19:05:00+07:00",
+        "status_chu_ky_gan_nhat_30_12": "XONG_HỢP_LỆ",
+        "status_hom_nay_31_12": "CHƯA_ĐẾN_GIỜ",
+        "activation_risk": null,
+        "notes": "Hoàn tất Mốc E (V11400 §35, commit b014be3 — báo cáo ngoài docs/ kho dev); biên nhận cục bộ đối soát: goi_doi_chieu_ngay2_20261230.json. KHÔNG có MaxIterations nhưng cron ghi rõ ngày 30 12 nên kỳ kế tiếp là 2027-12-30 (đề xuất owner dọn lịch cũ)."
+      },
+      {
+        "task_id": "task-4825",
+        "b1_row": "12",
+        "purpose": "Chốt cổng A2/B Retrain 03/01/2027 (31/12 19:20 VN, trước hạn 20:00 VN)",
+        "category": "BẮT_BUỘC",
+        "host": "dev->vietnix(RO)",
+        "cron_expr": "20 19 31 12 *",
+        "is_daemon": false,
+        "exact_timing": null,
+        "has_max_iterations": false,
+        "manage_task_live_state": "CLEARED",
+        "max_runtime_sec": 300,
+        "last_wakeup_ts_vn": null,
+        "last_cmd_start_vn": null,
+        "last_cmd_end_vn": null,
+        "last_exit_code": null,
+        "last_duration_sec": null,
+        "output_receipt_path": null,
+        "output_receipt_sha256_16": null,
+        "next_expected_run_vn": "2026-12-31T19:20:00+07:00",
+        "status_chu_ky_gan_nhat_30_12": "CHƯA_ĐẾN_GIỜ",
+        "status_hom_nay_31_12": "CHƯA_ĐẾN_GIỜ",
+        "activation_risk": "CLEARED_NON_DAEMON_CAN_KIEM_TRUOC_1920",
+        "notes": "CHƯA_XÁC_MINH khả năng tự kích hoạt lúc 2026-12-31 19:20 VN vì manage_task status trả CLEARED (IsDaemon=false, không MaxIterations). Cần kiểm lại trước 19:20 VN."
+      }
+    ],
+    "unknown_cron_tasks_in_transcript_count": 14,
+    "active_unknown_cron_count": 0,
+    "superseded_absent_from_manage_task_list": [
+      "task-5346",
+      "task-5347",
+      "task-5389",
+      "task-5459",
+      "task-5526",
+      "task-5633",
+      "task-5634"
+    ],
+    "suspicious_unknown_cron_count_raw": 7,
+    "unknown_cron_tasks_in_transcript": [
+      {
+        "task_id": "task-2076",
+        "cron_expr": "25 5 26 12 *",
+        "is_daemon": true,
+        "has_max_iterations": true,
+        "killed_in_transcript": false,
+        "kill_times_vn": [],
+        "past_dec_date_or_maxit1": true,
+        "wakeups_count": 2,
+        "last_wakeup_vn": "2026-12-26T05:25:00+07:00",
+        "prompt_head": "\"Kiểm CHỈ ĐỌC trên vietnix (journalctl lottery.service từ 05:00 hôm nay): lượt MN 26/12 của FINAL có gpt-oss-120b (khóa OpenRouter WebApp, K"
+      },
+      {
+        "task_id": "task-2077",
+        "cron_expr": "20 2 27 12 *",
+        "is_daemon": true,
+        "has_max_iterations": true,
+        "killed_in_transcript": false,
+        "kill_times_vn": [],
+        "past_dec_date_or_maxit1": true,
+        "wakeups_count": 2,
+        "last_wakeup_vn": "2026-12-27T02:20:00+07:00",
+        "prompt_head": "\"Kiểm CHỈ ĐỌC kỳ học lại FINAL Chủ Nhật 27/12 02:00 trên vietnix (FU-493): journalctl 01:55–02:20 (Auto Retrain rc, job nào chạy song song),"
+      },
+      {
+        "task_id": "task-2078",
+        "cron_expr": "25 5 27 12 *",
+        "is_daemon": true,
+        "has_max_iterations": true,
+        "killed_in_transcript": false,
+        "kill_times_vn": [],
+        "past_dec_date_or_maxit1": true,
+        "wakeups_count": 2,
+        "last_wakeup_vn": "2026-12-27T05:25:00+07:00",
+        "prompt_head": "\"Kiểm CHỈ ĐỌC lượt dự đoán MN 27/12 05:00 của FINAL sau kỳ học lại (FU-493): các model ML (meta_learner, lstm, xgboost, random_forest) nạp đ"
+      },
+      {
+        "task_id": "task-3064",
+        "cron_expr": "48 22 27 12 *",
+        "is_daemon": null,
+        "has_max_iterations": true,
+        "killed_in_transcript": false,
+        "kill_times_vn": [],
+        "past_dec_date_or_maxit1": true,
+        "wakeups_count": 2,
+        "last_wakeup_vn": "2026-12-27T22:48:00+07:00",
+        "prompt_head": "\"TRIỂN KHAI CÓ ĐIỀU KIỆN `F-539a` (đêm riêng `27/12 22:48–23:27 VN` theo `QD-109` & phiếu `docs/phien_20261223/ban_va_final_san_sang/PHIEU_C"
+      },
+      {
+        "task_id": "task-3278",
+        "cron_expr": "30 14 28 12 *",
+        "is_daemon": false,
+        "has_max_iterations": true,
+        "killed_in_transcript": false,
+        "kill_times_vn": [],
+        "past_dec_date_or_maxit1": true,
+        "wakeups_count": 2,
+        "last_wakeup_vn": "2026-12-28T14:30:00+07:00",
+        "prompt_head": "\"KIỂM LẠI LỊCH SHADOW NGÀY 3 (mốc 14:30 ngày 28/12/2026 theo chỉ thị Owner): kiểm manage_task list xác nhận đủ 4 nhóm timer Shadow (7 mốc: 1"
+      },
+      {
+        "task_id": "task-3531",
+        "cron_expr": "10 19 28 12 *",
+        "is_daemon": null,
+        "has_max_iterations": true,
+        "killed_in_transcript": false,
+        "kill_times_vn": [],
+        "past_dec_date_or_maxit1": true,
+        "wakeups_count": 0,
+        "last_wakeup_vn": null,
+        "prompt_head": "\"NGHIỆM THU D0 THẬT CỦA `F-539a` SAU KỲ XỔ `28/12/2026` (chỉ đọc `vietnix`, `0` sửa code/DB, `0` restart, `0` push/đăng công khai): kiểm chỉ"
+      },
+      {
+        "task_id": "task-3532",
+        "cron_expr": "48 22 28 12 *",
+        "is_daemon": null,
+        "has_max_iterations": true,
+        "killed_in_transcript": false,
+        "kill_times_vn": [],
+        "past_dec_date_or_maxit1": true,
+        "wakeups_count": 2,
+        "last_wakeup_vn": "2026-12-28T22:48:23+07:00",
+        "prompt_head": "\"TRIỂN KHAI CÓ ĐIỀU KIỆN RIÊNG `F-BT` (Lô 2 Bến Tre Thứ Ba MN, đêm `28/12 22:48–23:27 VN` theo `QD-108` & `docs/phien_20261223/ban_va_final_"
+      },
+      {
+        "task_id": "task-5346",
+        "cron_expr": "30 15 30 12 *",
+        "is_daemon": null,
+        "has_max_iterations": false,
+        "killed_in_transcript": false,
+        "kill_times_vn": [],
+        "past_dec_date_or_maxit1": false,
+        "wakeups_count": 0,
+        "last_wakeup_vn": null,
+        "prompt_head": "\"KIỂM TRA TRƯỚC GIỜ KHÓA NGÀY 2 (`2026-12-30 15:30 VN` — trước MN seal 15:44 / cutoff 15:45; CHỈ ĐỌC, 0 gọi AI trả phí, 0 ghi live, 0 chạy b"
+      },
+      {
+        "task_id": "task-5347",
+        "cron_expr": "5 19 30 12 *",
+        "is_daemon": null,
+        "has_max_iterations": false,
+        "killed_in_transcript": false,
+        "kill_times_vn": [],
+        "past_dec_date_or_maxit1": false,
+        "wakeups_count": 0,
+        "last_wakeup_vn": null,
+        "prompt_head": "\"KIỂM TOÁN HẰNG NGÀY NGÀY 2 (`2026-12-30 19:05 VN` — sau B-WAVE1 MB 18:52 & Pilot 18:57; CHỈ ĐỌC `vietnix`, 0 gọi AI mới ngoài lịch có sẵn):"
+      },
+      {
+        "task_id": "task-5389",
+        "cron_expr": "30 15 30 12 *",
+        "is_daemon": null,
+        "has_max_iterations": false,
+        "killed_in_transcript": false,
+        "kill_times_vn": [],
+        "past_dec_date_or_maxit1": false,
+        "wakeups_count": 0,
+        "last_wakeup_vn": null,
+        "prompt_head": "\"KIỂM TRA TRƯỚC GIỜ KHÓA NGÀY 2 (`2026-12-30 15:30 VN` — trước MN seal 15:44 / cutoff 15:45; CHỈ ĐỌC, 0 gọi AI trả phí, 0 ghi live, 0 chạy b"
+      },
+      {
+        "task_id": "task-5459",
+        "cron_expr": "5 19 30 12 *",
+        "is_daemon": null,
+        "has_max_iterations": false,
+        "killed_in_transcript": false,
+        "kill_times_vn": [],
+        "past_dec_date_or_maxit1": false,
+        "wakeups_count": 0,
+        "last_wakeup_vn": null,
+        "prompt_head": "\"KIỂM TOÁN HẰNG NGÀY NGÀY 2 (`2026-12-30 19:05 VN` — sau B-WAVE1 MB 18:52 & Pilot 18:57; CHỈ ĐỌC `vietnix`, 0 gọi AI mới ngoài lịch có sẵn):"
+      },
+      {
+        "task_id": "task-5526",
+        "cron_expr": "5 19 30 12 *",
+        "is_daemon": null,
+        "has_max_iterations": false,
+        "killed_in_transcript": false,
+        "kill_times_vn": [],
+        "past_dec_date_or_maxit1": false,
+        "wakeups_count": 0,
+        "last_wakeup_vn": null,
+        "prompt_head": "\"KIỂM TOÁN HẰNG NGÀY NGÀY 2 (`2026-12-30 19:05 VN` — sau B-WAVE1 MB 18:52 & Pilot 18:57; CHỈ ĐỌC `vietnix`, 0 gọi AI mới ngoài lịch có sẵn):"
+      },
+      {
+        "task_id": "task-5633",
+        "cron_expr": "30 15 30 12 *",
+        "is_daemon": null,
+        "has_max_iterations": false,
+        "killed_in_transcript": false,
+        "kill_times_vn": [],
+        "past_dec_date_or_maxit1": false,
+        "wakeups_count": 0,
+        "last_wakeup_vn": null,
+        "prompt_head": "\"KIỂM TRA TRƯỚC GIỜ KHÓA NGÀY 2 (`2026-12-30 15:30 VN` — trước MN seal 15:44 / cutoff 15:45; CHỈ ĐỌC, 0 gọi AI trả phí, 0 ghi live, 0 chạy b"
+      },
+      {
+        "task_id": "task-5634",
+        "cron_expr": "5 19 30 12 *",
+        "is_daemon": null,
+        "has_max_iterations": false,
+        "killed_in_transcript": false,
+        "kill_times_vn": [],
+        "past_dec_date_or_maxit1": false,
+        "wakeups_count": 0,
+        "last_wakeup_vn": null,
+        "prompt_head": "\"KIỂM TOÁN HẰNG NGÀY NGÀY 2 (`2026-12-30 19:05 VN` — sau B-WAVE1 MB 18:52 & Pilot 18:57; CHỈ ĐỌC `vietnix`, 0 gọi AI mới ngoài lịch có sẵn):"
+      }
+    ]
+  },
+  "part_3_appendix_windows_and_vps_schedules_ro": {
+    "windows_task_scheduler": [
+      {
+        "TaskName": "Lottery-Hermes-Report-Watch",
+        "TaskPath": "\\",
+        "State": "Disabled",
+        "LastRunTime": "2026-12-23T10:01:01.0000000+07:00",
+        "LastTaskResult": 0,
+        "NextRunTime": "2026-12-31T11:01:01.0000000+07:00"
+      },
+      {
+        "TaskName": "LotteryAI-V11387-Shadow15-20261221",
+        "TaskPath": "\\",
+        "State": "Disabled",
+        "LastRunTime": "2026-12-20T11:02:02.0000000+07:00",
+        "LastTaskResult": 0,
+        "NextRunTime": "2026-12-31T14:45:45.0000000+07:00"
+      }
+    ],
+    "vietnix_crontab_summary": {
+      "returncode": 0,
+      "active_count": 25,
+      "entries": [
+        {
+          "schedule": "16 0 * * *",
+          "scripts": [
+            "/www/server/cron/a50afd8f7d0e95dc2fd7bbbcfdcccd82"
+          ]
+        },
+        {
+          "schedule": "30 6 * * *",
+          "scripts": [
+            "_v10646_retrain_guard.py"
+          ]
+        },
+        {
+          "schedule": "5 * * * *",
+          "scripts": [
+            "_v10647_system_health.py"
+          ]
+        },
+        {
+          "schedule": "45 14 * * *",
+          "scripts": [
+            "_v10660_no_lookahead_harness.py"
+          ]
+        },
+        {
+          "schedule": "10 8 * * 1",
+          "scripts": [
+            "_v10800_timetable_selfcheck.py"
+          ]
+        },
+        {
+          "schedule": "43 15 * * *",
+          "scripts": [
+            "_v10834_lock_freeze.py"
+          ]
+        },
+        {
+          "schedule": "56 16 * * *",
+          "scripts": [
+            "_v10834_lock_freeze.py"
+          ]
+        },
+        {
+          "schedule": "56 17 * * *",
+          "scripts": [
+            "_v10834_lock_freeze.py"
+          ]
+        },
+        {
+          "schedule": "45 20 * * *",
+          "scripts": [
+            "_v10861_runtime_contract_audit.py"
+          ]
+        },
+        {
+          "schedule": "2 18 * * *",
+          "scripts": [
+            "_v10891_deadline_guard.py"
+          ]
+        },
+        {
+          "schedule": "5 18 * * *",
+          "scripts": [
+            "_v10900_consistency_guard.py"
+          ]
+        },
+        {
+          "schedule": "10-59 5 * * *",
+          "scripts": [
+            "_v10979_early_block.py"
+          ]
+        },
+        {
+          "schedule": "0-30 6 * * *",
+          "scripts": [
+            "_v10979_early_block.py"
+          ]
+        },
+        {
+          "schedule": "30-59 16 * * *",
+          "scripts": [
+            "_v10979_early_block.py"
+          ]
+        },
+        {
+          "schedule": "25-59 17 * * *",
+          "scripts": [
+            "_v10979_early_block.py"
+          ]
+        },
+        {
+          "schedule": "0 19 * * *",
+          "scripts": [
+            "_v10945_edge_gate.py"
+          ]
+        },
+        {
+          "schedule": "30 20 1 * *",
+          "scripts": [
+            "_v11212_tong_ket.py"
+          ]
+        },
+        {
+          "schedule": "40 20 1 1 *",
+          "scripts": [
+            "_v11212_kiem_nguon_xo.py"
+          ]
+        },
+        {
+          "schedule": "20 3 * * *",
+          "scripts": [
+            "_v11223_sao_luu_dem.py"
+          ]
+        },
+        {
+          "schedule": "30 5 * * *",
+          "scripts": [
+            "_v20261215_canh_bao_luot_ai.py"
+          ]
+        },
+        {
+          "schedule": "53 16,17 * * *",
+          "scripts": [
+            "_v20261215_canh_bao_luot_ai.py"
+          ]
+        },
+        {
+          "schedule": "10 18 * * *",
+          "scripts": [
+            "_v20261215_canh_bao_luot_ai.py"
+          ]
+        },
+        {
+          "schedule": "10 17,18,19 * * *",
+          "scripts": [
+            "_v20261215_canh_bao_cao.py"
+          ]
+        },
+        {
+          "schedule": "45 19 * * *",
+          "scripts": [
+            "_v20261215_canh_bao_cao.py"
+          ]
+        },
+        {
+          "schedule": "45 4 * * *",
+          "scripts": [
+            "_v20261215_canh_bao_cao.py"
+          ]
+        }
+      ]
+    },
+    "vietnix_systemd_timers_summary": {
+      "returncode": 0,
+      "total_output_lines": 20,
+      "related_timers": [
+        "Thu 2026-12-31 15:44:02 +07 5h 7min left       Thu 2026-12-31 08:28:00 +07 2h 8min ago   lottery-scope15.timer          lottery-scope15.service"
+      ],
+      "scope15_lines": [
+        "Thu 2026-12-31 15:44:02 +07 5h 7min left       Thu 2026-12-31 08:28:00 +07 2h 8min ago   lottery-scope15.timer          lottery-scope15.service"
+      ],
+      "scope15_timer_unit_present": true,
+      "scope15_unit_excerpt": [
+        "# /etc/systemd/system/lottery-scope15.timer",
+        "[Unit]",
+        "Description=Scope15 only 21 December 2026 through 4 January 2027 VN",
+        "[Timer]",
+        "OnCalendar=2026-12-21..31 08:10:00 Asia/Ho_Chi_Minh",
+        "OnCalendar=2026-12-21..31 08:19:00 Asia/Ho_Chi_Minh",
+        "OnCalendar=2026-12-21..31 08:28:00 Asia/Ho_Chi_Minh",
+        "OnCalendar=2026-12-21..31 15:44:02,32 Asia/Ho_Chi_Minh",
+        "OnCalendar=2026-12-21..31 16:57:02,32 Asia/Ho_Chi_Minh",
+        "OnCalendar=2026-12-21..31 17:57:02,32 Asia/Ho_Chi_Minh",
+        "OnCalendar=2026-12-21..31 19:35:00 Asia/Ho_Chi_Minh",
+        "OnCalendar=2026-12-21..31 21:15:00 Asia/Ho_Chi_Minh",
+        "OnCalendar=2026-12-21..31 22:35:00 Asia/Ho_Chi_Minh",
+        "OnCalendar=2027-01-01..04 08:10:00 Asia/Ho_Chi_Minh",
+        "OnCalendar=2027-01-01..04 08:19:00 Asia/Ho_Chi_Minh",
+        "OnCalendar=2027-01-01..04 08:28:00 Asia/Ho_Chi_Minh",
+        "OnCalendar=2027-01-01..04 15:44:02,32 Asia/Ho_Chi_Minh",
+        "OnCalendar=2027-01-01..04 16:57:02,32 Asia/Ho_Chi_Minh",
+        "OnCalendar=2027-01-01..04 17:57:02,32 Asia/Ho_Chi_Minh",
+        "OnCalendar=2027-01-01..04 19:35:00 Asia/Ho_Chi_Minh",
+        "OnCalendar=2027-01-01..04 21:15:00 Asia/Ho_Chi_Minh",
+        "OnCalendar=2027-01-01..04 22:35:00 Asia/Ho_Chi_Minh",
+        "AccuracySec=1s",
+        "RandomizedDelaySec=0",
+        "Persistent=false"
+      ]
+    },
+    "srv2277540_ok": true,
+    "srv2277540_error": null,
+    "srv2277540_summary": {
+      "checked_at_vn": "2026-12-31T10:36:08+07:00",
+      "nodename": "srv2277540",
+      "crontab_summary": {
+        "returncode": 1,
+        "stderr_sanitized": "no crontab for root",
+        "active_count": 0,
+        "entries": []
+      },
+      "systemd_timers_summary": {
+        "returncode": 0,
+        "total_output_lines": 15,
+        "related_timers": []
+      },
+      "related_processes_count": 0,
+      "related_processes_sample": []
+    }
+  },
+  "part_4_windows_sleep_reboot_powercfg_7d": {
+    "window": "2026-12-24T00:00:00+07:00..2026-12-31Tnow+07:00",
+    "event_ids_queried": [
+      1,
+      41,
+      42,
+      107,
+      1074,
+      6005,
+      6006,
+      6008
+    ],
+    "total_events_found": 15,
+    "counts_by_id": {
+      "41": 3,
+      "1": 7,
+      "6008": 1,
+      "6005": 2,
+      "1074": 1,
+      "6006": 1
+    },
+    "power_relevant_count": 8,
+    "power_relevant_events": [
+      {
+        "TimeVn": "2026-12-24T14:01:33+07:00",
+        "Id": 41,
+        "Provider": "Microsoft-Windows-Hyper-V-Hypervisor",
+        "Level": "Error",
+        "Message": "Hypervisor launch failed; Either VMX not present or not enabled in BIOS."
+      },
+      {
+        "TimeVn": "2026-12-24T14:01:34+07:00",
+        "Id": 41,
+        "Provider": "Microsoft-Windows-Kernel-Power",
+        "Level": "Critical",
+        "Message": "The system has rebooted without cleanly shutting down first. This error could be caused if the system stopped responding, crashed, or lost power unexpectedly."
+      },
+      {
+        "TimeVn": "2026-12-24T14:01:41+07:00",
+        "Id": 6008,
+        "Provider": "EventLog",
+        "Level": "Error",
+        "Message": "The previous system shutdown at 1:28:17 PM on ‎12/‎24/‎2026 was unexpected."
+      },
+      {
+        "TimeVn": "2026-12-24T14:01:41+07:00",
+        "Id": 6005,
+        "Provider": "EventLog",
+        "Level": "Information",
+        "Message": "The Event log service was started."
+      },
+      {
+        "TimeVn": "2026-12-24T14:24:23+07:00",
+        "Id": 1074,
+        "Provider": "User32",
+        "Level": "Information",
+        "Message": "The process C:\\Windows\\System32\\RuntimeBroker.exe (TANCOMPANY) has initiated the restart of computer TANCOMPANY on behalf of user TANCOMPANY\\Admin for the following reason: Other ("
+      },
+      {
+        "TimeVn": "2026-12-24T14:24:29+07:00",
+        "Id": 6006,
+        "Provider": "EventLog",
+        "Level": "Information",
+        "Message": "The Event log service was stopped."
+      },
+      {
+        "TimeVn": "2026-12-24T14:24:53+07:00",
+        "Id": 41,
+        "Provider": "Microsoft-Windows-Hyper-V-Hypervisor",
+        "Level": "Error",
+        "Message": "Hypervisor launch failed; Either VMX not present or not enabled in BIOS."
+      },
+      {
+        "TimeVn": "2026-12-24T14:25:00+07:00",
+        "Id": 6005,
+        "Provider": "EventLog",
+        "Level": "Information",
+        "Message": "The Event log service was started."
+      }
+    ],
+    "powercfg_active_scheme": "381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+    "standby_idle_timeout": {
+      "setting_line": "Power Setting GUID: 29f6c1db-86da-48c5-9fdb-f2b67b1f44da  (Sleep after)",
+      "ac_seconds": 0,
+      "dc_seconds": 600
+    },
+    "hibernate_idle_timeout": {
+      "setting_line": "Power Setting GUID: 9d7815a6-7ee4-497e-8888-515a05f02364  (Hibernate after)",
+      "ac_seconds": 0,
+      "dc_seconds": 0
+    },
+    "unattended_sleep_timeout": {
+      "found": false
+    },
+    "allow_wake_timers": {
+      "setting_line": "Power Setting GUID: bd3b718a-0680-4d9d-8ab2-e1d2b4ac806d  (Allow wake timers)",
+      "ac_seconds": 1,
+      "dc_seconds": 1
+    }
+  },
+  "sec_audit": {
+    "ipv4_hits": 0,
+    "root_path_hits": 0,
+    "email_hits": 0,
+    "key_hits": 0,
+    "forbidden_ready_phrase_hits": 0,
+    "banned_prediction_key_hits": {
+      "main_numbers": 0,
+      "bach_thu": 0,
+      "lo2": 0,
+      "lo3": 0,
+      "xien2": 0,
+      "xien3": 0,
+      "source_predictions_json": 0
+    },
+    "sec_clean": true
+  }
+}

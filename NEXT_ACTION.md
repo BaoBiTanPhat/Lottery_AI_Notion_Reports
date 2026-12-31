@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2026-12-31 01:14:34 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2026-12-31 10:40:35 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -29,7 +29,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11403` — DOI SONG SONG SUA GOC FBT CHUAN HOA DOI CHUNG (2026-12-31)
+**Báo cáo mới nhất:** `V11404` — KIEM KE 13 TAC VU VA GIAM SAT NGOAI LE (2026-12-31)
 
 ---
 
