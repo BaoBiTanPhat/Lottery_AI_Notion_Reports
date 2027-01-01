@@ -1,0 +1,3428 @@
+{
+  "schema": "tuyen1_hermes_mn_top30_va_so_diem/1.0",
+  "generated_at_vn": "2027-01-01T19:01:07+07:00",
+  "session": "V11414",
+  "target_date": "2027-01-01",
+  "target_region": "MN",
+  "region_day_unit_note": "MN 2027-01-01 gom 3 dai (Binh Duong, Tra Vinh, Vinh Long) nhung 1 ky mien CHI TINH 1 KY.",
+  "boundaries": {
+    "api_cost_usd": 0.0,
+    "writes_to_var_lib_final_shadow_v3": 0,
+    "touches_opt_final_shadow_v3_code": 0,
+    "touches_vietnix": 0,
+    "vartmp_created_leftover": []
+  },
+  "old_attribute_error_root_cause": {
+    "error_seen_in_v1": "AttributeError: module 'bo_chay_hermes_v31_ml_that_va_ngan_sach' has no attribute 'build_temp_sqlite_from_raw_rows'",
+    "file_calling_wrong_name": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_hermes_v3_va_mo_goc_20261231/mo_bang_52_16_13_hermes_mn_0101_qua_cac_tang.py:86",
+    "actual_function_in_h31": "_populate_temp_sqlite_from_raw_rows (line 826) va _extract_feature_matrix_via_backend (line 874)",
+    "attr_check_on_vm": {
+      "has_build_temp_sqlite_from_raw_rows": false,
+      "has__populate_temp_sqlite_from_raw_rows": true
+    }
+  },
+  "receipt_meta": {
+    "path": "[SHADOW_ROOT]/gen_out/2027-01-01__MN__hermes_v31_receipt.json",
+    "file_sha256": "ade799ba26b7872048ebf9408d9182d4f57ca228f31fe8717d38aadcd8b0bf5a",
+    "receipt_sha256": "6fcbec62116fa39e5d23be5be74253ece0f9bec69a1eab33f70f2eba66dfc20e",
+    "runner_version": "3.1.0-hermes-v31-conditional-live",
+    "ai_mode": "live",
+    "cell_label": "LIVE_ELIGIBLE",
+    "date": "2027-01-01",
+    "region": "MN",
+    "exported_at_vn": "2027-01-01T15:36:09+07:00",
+    "started_at_vn": "2027-01-01T15:36:10+07:00",
+    "actual_sealed_at_vn": "2027-01-01T15:36:32+07:00",
+    "cutoff_vn": "2027-01-01T15:45:00+07:00",
+    "sealed_before_cutoff": true,
+    "ml_t1_window": {
+      "total_draws": 193,
+      "dropped_bentre_tue": 17,
+      "f_bt_mode": "CROSS_PRELIMIT_V2"
+    },
+    "ml_feature_meta": {
+      "feature_cols_count": 28,
+      "n_candidates": 30,
+      "lstm_last_date": "2026-12-31",
+      "lstm_n_dates_before": 120,
+      "filter_bentre_tue": true,
+      "sqlite_meta": {
+        "inserted_rows": 772,
+        "dropped_bentre_tue": 17
+      }
+    },
+    "ml_overall_status": "OK_ALL_4_REAL_ARTIFACTS"
+  },
+  "score_v31_summary": {
+    "exists": true,
+    "winning_tails_count": 41,
+    "final_a_vietnix": {
+      "bach_thu": "16",
+      "lo2": [
+        "16",
+        "13"
+      ],
+      "bt_hit": 1,
+      "bt_hit_official": 1,
+      "st_ge1_official": null,
+      "st_official_status": "KHONG_TINH_DO_THIEU_KHOA_2_SO_TRUOC_CUTOFF",
+      "st_ge1_all_bundle": 1,
+      "raw_hits": 2
+    },
+    "FS_V31_PRIMARY": {
+      "lo2": [
+        "52",
+        "13"
+      ],
+      "bt_hit": 0,
+      "bt_hit_official": 0,
+      "st_ge1_official": null,
+      "st_official_status": "KHONG_TINH_DO_THIEU_KHOA_2_SO_TRUOC_CUTOFF",
+      "st_ge1_all_bundle": 1,
+      "raw_hits": 1,
+      "rescued_bt_vs_a": 0,
+      "lost_bt_vs_a": 1,
+      "rescued_st_official_vs_a": null,
+      "lost_st_official_vs_a": null,
+      "rescued_st_all_bundle_vs_a": 0,
+      "lost_st_all_bundle_vs_a": 0,
+      "rescued_vs_a": null,
+      "lost_vs_a": null
+    },
+    "bt_official_eligible": true,
+    "st_official_eligible": false,
+    "st_official_status": "KHONG_TINH_DO_THIEU_KHOA_2_SO_TRUOC_CUTOFF"
+  },
+  "ml_reproduction_check": {
+    "all_4_families_sha_and_top5_match_receipt": true,
+    "per_family": {
+      "lightgbm_meta": {
+        "model_type": "lgbm",
+        "artifact_files": [
+          "meta_learner_MN.pkl"
+        ],
+        "artifact_sha256": "d80284874a3220fc57f0952a7a16620064c99df9cd334212c20a9ecf48926695",
+        "artifact_sha256_matches_receipt": true,
+        "top5_matches_receipt": true,
+        "n_candidates_scored": 30
+      },
+      "xgboost": {
+        "model_type": "xgboost",
+        "artifact_files": [
+          "xgboost_MN.joblib",
+          "xgboost_MN_scaler.joblib"
+        ],
+        "artifact_sha256": "35c780b046f81e7a92a79b1c63cb455e514908fa138c6ece8918b059ef58a01e",
+        "artifact_sha256_matches_receipt": true,
+        "top5_matches_receipt": true,
+        "n_candidates_scored": 30
+      },
+      "random_forest": {
+        "model_type": "random-forest",
+        "artifact_files": [
+          "random-forest_MN.joblib",
+          "random-forest_MN_scaler.joblib"
+        ],
+        "artifact_sha256": "a1fed5bac7d681a458da1ccfcbb541569002347b457c98af4fd1b12d402f3c78",
+        "artifact_sha256_matches_receipt": true,
+        "top5_matches_receipt": true,
+        "n_candidates_scored": 30
+      },
+      "lstm": {
+        "model_type": "lstm_bilstm_attn_t1.5",
+        "artifact_files": [
+          "lstm_MN.pt"
+        ],
+        "artifact_sha256": "71acad260a788e82f8b31510c91e5805497ccbb32b96010f225fd4871a11e17b",
+        "artifact_sha256_matches_receipt": true,
+        "top5_matches_receipt": true,
+        "n_candidates_scored": 100
+      }
+    }
+  },
+  "extract_feature_matrix_real_structure": {
+    "keys_and_shapes": {
+      "region": {
+        "type": "str",
+        "value": "MN"
+      },
+      "target_date": {
+        "type": "str",
+        "value": "2027-01-01"
+      },
+      "feature_cols": {
+        "type": "list",
+        "len": 28,
+        "sample_first_3": [
+          "total_score",
+          "convergence_score",
+          "trend_score"
+        ]
+      },
+      "tails_cand": {
+        "type": "list",
+        "len": 30,
+        "sample_first_3": [
+          "18",
+          "86",
+          "34"
+        ]
+      },
+      "X_tab": {
+        "type": "ndarray",
+        "shape": [
+          30,
+          28
+        ],
+        "dtype": "float32"
+      },
+      "lstm_seq": {
+        "type": "ndarray",
+        "shape": [
+          1,
+          30,
+          100
+        ],
+        "dtype": "float32"
+      },
+      "lstm_meta": {
+        "type": "ndarray",
+        "shape": [
+          1,
+          28
+        ],
+        "dtype": "float32"
+      },
+      "lstm_last_date": {
+        "type": "str",
+        "value": "2026-12-31"
+      },
+      "lstm_n_dates_before": {
+        "type": "int",
+        "value": 120
+      },
+      "sqlite_meta": {
+        "type": "dict",
+        "value": {
+          "inserted_rows": 772,
+          "dropped_bentre_tue": 17
+        }
+      }
+    },
+    "all_28_feature_cols": [
+      "total_score",
+      "convergence_score",
+      "trend_score",
+      "gan_score_w",
+      "recency_score",
+      "freq_count",
+      "freq_z_score",
+      "freq_deviation",
+      "gan_days",
+      "gan_vs_avg",
+      "zone_encoded",
+      "trend_encoded",
+      "trend_momentum",
+      "stat_rank",
+      "in_top10",
+      "in_top20",
+      "dow_rank",
+      "dow_sin",
+      "dow_cos",
+      "cross_region_momentum",
+      "lag_1_hit",
+      "lag_3_hits",
+      "lag_7_hits",
+      "rolling_freq_7d",
+      "rolling_freq_14d",
+      "freq_x_gan",
+      "trend_x_zone",
+      "consecutive_hits"
+    ],
+    "returns_separate_stat_score_key": false,
+    "x_tab_contains_total_score_col": true,
+    "note": "h31._extract_feature_matrix_via_backend tra ve dict gom region, target_date, feature_cols (28 cot), tails_cand (list 30 duoi), X_tab (30x28 float32), lstm_seq (1x30x100), lstm_meta (1x28), lstm_last_date, lstm_n_dates_before, sqlite_meta. KHONG co khoa diem thong ke rieng o cap dict, nhung ma tran X_tab CO chua cot `total_score`, `convergence_score`, `trend_score`... (28 dac trung backend). Diem thong ke dua vao prompt AI den tu ham rieng la h31.build_stat_top30.",
+    "ml_top30_tails_in_returned_order": [
+      "18",
+      "86",
+      "34",
+      "57",
+      "75",
+      "20",
+      "96",
+      "38",
+      "04",
+      "41",
+      "58",
+      "06",
+      "91",
+      "23",
+      "52",
+      "54",
+      "13",
+      "16",
+      "28",
+      "35",
+      "51",
+      "63",
+      "94",
+      "81",
+      "67",
+      "59",
+      "33",
+      "88",
+      "29",
+      "14"
+    ],
+    "ml_top30_with_core_scores": [
+      {
+        "pos": 1,
+        "tail": "18",
+        "total_score": 85.900002,
+        "convergence_score": 100.0,
+        "trend_score": 91.699997
+      },
+      {
+        "pos": 2,
+        "tail": "86",
+        "total_score": 83.800003,
+        "convergence_score": 100.0,
+        "trend_score": 83.300003
+      },
+      {
+        "pos": 3,
+        "tail": "34",
+        "total_score": 74.800003,
+        "convergence_score": 68.300003,
+        "trend_score": 91.699997
+      },
+      {
+        "pos": 4,
+        "tail": "57",
+        "total_score": 74.0,
+        "convergence_score": 60.0,
+        "trend_score": 100.0
+      },
+      {
+        "pos": 5,
+        "tail": "75",
+        "total_score": 73.0,
+        "convergence_score": 100.0,
+        "trend_score": 100.0
+      },
+      {
+        "pos": 6,
+        "tail": "20",
+        "total_score": 72.900002,
+        "convergence_score": 68.699997,
+        "trend_score": 83.300003
+      },
+      {
+        "pos": 7,
+        "tail": "96",
+        "total_score": 72.800003,
+        "convergence_score": 100.0,
+        "trend_score": 75.0
+      },
+      {
+        "pos": 8,
+        "tail": "38",
+        "total_score": 71.400002,
+        "convergence_score": 95.300003,
+        "trend_score": 100.0
+      },
+      {
+        "pos": 9,
+        "tail": "04",
+        "total_score": 70.400002,
+        "convergence_score": 61.700001,
+        "trend_score": 83.300003
+      },
+      {
+        "pos": 10,
+        "tail": "41",
+        "total_score": 67.199997,
+        "convergence_score": 80.0,
+        "trend_score": 45.0
+      },
+      {
+        "pos": 11,
+        "tail": "58",
+        "total_score": 65.199997,
+        "convergence_score": 46.700001,
+        "trend_score": 83.300003
+      },
+      {
+        "pos": 12,
+        "tail": "06",
+        "total_score": 64.900002,
+        "convergence_score": 88.699997,
+        "trend_score": 83.300003
+      },
+      {
+        "pos": 13,
+        "tail": "91",
+        "total_score": 64.199997,
+        "convergence_score": 75.0,
+        "trend_score": 100.0
+      },
+      {
+        "pos": 14,
+        "tail": "23",
+        "total_score": 61.599998,
+        "convergence_score": 48.299999,
+        "trend_score": 66.699997
+      },
+      {
+        "pos": 15,
+        "tail": "52",
+        "total_score": 61.599998,
+        "convergence_score": 48.299999,
+        "trend_score": 66.699997
+      },
+      {
+        "pos": 16,
+        "tail": "54",
+        "total_score": 61.599998,
+        "convergence_score": 48.299999,
+        "trend_score": 66.699997
+      },
+      {
+        "pos": 17,
+        "tail": "13",
+        "total_score": 60.200001,
+        "convergence_score": 80.0,
+        "trend_score": 36.700001
+      },
+      {
+        "pos": 18,
+        "tail": "16",
+        "total_score": 60.099998,
+        "convergence_score": 80.0,
+        "trend_score": 28.299999
+      },
+      {
+        "pos": 19,
+        "tail": "28",
+        "total_score": 59.799999,
+        "convergence_score": 68.300003,
+        "trend_score": 91.699997
+      },
+      {
+        "pos": 20,
+        "tail": "35",
+        "total_score": 59.0,
+        "convergence_score": 60.0,
+        "trend_score": 100.0
+      },
+      {
+        "pos": 21,
+        "tail": "51",
+        "total_score": 57.200001,
+        "convergence_score": 41.700001,
+        "trend_score": 58.299999
+      },
+      {
+        "pos": 22,
+        "tail": "63",
+        "total_score": 55.400002,
+        "convergence_score": 61.700001,
+        "trend_score": 83.300003
+      },
+      {
+        "pos": 23,
+        "tail": "94",
+        "total_score": 55.400002,
+        "convergence_score": 61.700001,
+        "trend_score": 83.300003
+      },
+      {
+        "pos": 24,
+        "tail": "81",
+        "total_score": 53.400002,
+        "convergence_score": 62.0,
+        "trend_score": 75.0
+      },
+      {
+        "pos": 25,
+        "tail": "67",
+        "total_score": 53.299999,
+        "convergence_score": 52.0,
+        "trend_score": 28.299999
+      },
+      {
+        "pos": 26,
+        "tail": "59",
+        "total_score": 52.799999,
+        "convergence_score": 35.0,
+        "trend_score": 50.0
+      },
+      {
+        "pos": 27,
+        "tail": "33",
+        "total_score": 51.900002,
+        "convergence_score": 42.0,
+        "trend_score": 36.700001
+      },
+      {
+        "pos": 28,
+        "tail": "88",
+        "total_score": 51.900002,
+        "convergence_score": 26.700001,
+        "trend_score": 58.299999
+      },
+      {
+        "pos": 29,
+        "tail": "29",
+        "total_score": 51.200001,
+        "convergence_score": 52.0,
+        "trend_score": 20.0
+      },
+      {
+        "pos": 30,
+        "tail": "14",
+        "total_score": 50.299999,
+        "convergence_score": 52.0,
+        "trend_score": 28.299999
+      }
+    ],
+    "stat_prompt_top30_tails_in_score_order": [
+      "82",
+      "35",
+      "79",
+      "89",
+      "56",
+      "94",
+      "87",
+      "58",
+      "22",
+      "28",
+      "59",
+      "19",
+      "44",
+      "17",
+      "63",
+      "62",
+      "68",
+      "81",
+      "30",
+      "02",
+      "97",
+      "03",
+      "01",
+      "42",
+      "11",
+      "52",
+      "45",
+      "21",
+      "88",
+      "48"
+    ],
+    "overlap_ml_top30_vs_stat_top30_count": 9
+  },
+  "results_files_ro": [
+    {
+      "path": "[SHADOW_ROOT]/scorer_only/results/2027-01-01__MN__results_v31_164849.json",
+      "sha256": "ff47f87376f8e41ef78b5b05c0a7d1f6406ab10d520157b2800227e1801c48f6",
+      "exported_at_vn": "2027-01-01T16:48:51+07:00",
+      "stations_count": 3,
+      "prizes_per_station": {
+        "Bình Dương": 18,
+        "Trà Vinh": 18,
+        "Vĩnh Long": 18
+      },
+      "distinct_winning_tails_count": 41
+    },
+    {
+      "path": "[SHADOW_ROOT]/scorer_only/results/2027-01-01__MN__results_v31_165134.json",
+      "sha256": "8b1b5b4d29e5ddd97a544dc2eac2e32907efed48f3242223c7953d489958f9cd",
+      "exported_at_vn": "2027-01-01T16:51:36+07:00",
+      "stations_count": 3,
+      "prizes_per_station": {
+        "Bình Dương": 18,
+        "Trà Vinh": 18,
+        "Vĩnh Long": 18
+      },
+      "distinct_winning_tails_count": 41
+    }
+  ],
+  "results_files_identical_stations": true,
+  "results_raw_keys": [
+    [
+      "correction_reason",
+      "exported_at_vn",
+      "exporter_mode",
+      "results_sha256",
+      "revision",
+      "schema",
+      "stations",
+      "target_date",
+      "target_region",
+      "target_slot",
+      "unknown_stations"
+    ],
+    [
+      "correction_reason",
+      "exported_at_vn",
+      "exporter_mode",
+      "results_sha256",
+      "revision",
+      "schema",
+      "stations",
+      "target_date",
+      "target_region",
+      "target_slot",
+      "unknown_stations"
+    ]
+  ],
+  "winning_by_station_raw": {
+    "Bình Dương": [
+      "50",
+      "16",
+      "43",
+      "29",
+      "15",
+      "38",
+      "81",
+      "80",
+      "66",
+      "07",
+      "71",
+      "97",
+      "19",
+      "48",
+      "15",
+      "62",
+      "60",
+      "06"
+    ],
+    "Trà Vinh": [
+      "74",
+      "63",
+      "02",
+      "51",
+      "29",
+      "10",
+      "84",
+      "20",
+      "70",
+      "25",
+      "01",
+      "50",
+      "54",
+      "83",
+      "63",
+      "00",
+      "96",
+      "81"
+    ],
+    "Vĩnh Long": [
+      "44",
+      "00",
+      "70",
+      "59",
+      "06",
+      "18",
+      "11",
+      "13",
+      "15",
+      "97",
+      "13",
+      "26",
+      "48",
+      "64",
+      "78",
+      "21",
+      "97",
+      "46"
+    ]
+  },
+  "winning_tails_summary": {
+    "distinct_winning_tails_count": 41,
+    "winning_tails_in_ml_backend_top30_count": 13,
+    "winning_tails_in_ml_backend_top30_list": [
+      "06",
+      "13",
+      "16",
+      "18",
+      "20",
+      "29",
+      "38",
+      "51",
+      "54",
+      "59",
+      "63",
+      "81",
+      "96"
+    ],
+    "winning_tails_outside_ml_backend_top30_list": [
+      "00",
+      "01",
+      "02",
+      "07",
+      "10",
+      "11",
+      "15",
+      "19",
+      "21",
+      "25",
+      "26",
+      "43",
+      "44",
+      "46",
+      "48",
+      "50",
+      "60",
+      "62",
+      "64",
+      "66",
+      "70",
+      "71",
+      "74",
+      "78",
+      "80",
+      "83",
+      "84",
+      "97"
+    ],
+    "winning_tails_in_stat_prompt_top30_count": 12,
+    "winning_tails_in_stat_prompt_top30_list": [
+      "01",
+      "02",
+      "11",
+      "19",
+      "21",
+      "44",
+      "48",
+      "59",
+      "62",
+      "63",
+      "81",
+      "97"
+    ],
+    "winning_tails_outside_stat_prompt_top30_list": [
+      "00",
+      "06",
+      "07",
+      "10",
+      "13",
+      "15",
+      "16",
+      "18",
+      "20",
+      "25",
+      "26",
+      "29",
+      "38",
+      "43",
+      "46",
+      "50",
+      "51",
+      "54",
+      "60",
+      "64",
+      "66",
+      "70",
+      "71",
+      "74",
+      "78",
+      "80",
+      "83",
+      "84",
+      "96"
+    ],
+    "stations_present": [
+      "Bình Dương",
+      "Trà Vinh",
+      "Vĩnh Long"
+    ],
+    "total_occurrences_per_station": {
+      "Bình Dương": 18,
+      "Trà Vinh": 18,
+      "Vĩnh Long": 18
+    }
+  },
+  "focus_4_tails_trace": {
+    "52": {
+      "tail": "52",
+      "is_winning_mn_20270101": false,
+      "winning_stations_hit": [],
+      "winning_total_occurrences_across_3_stations": 0,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 15,
+      "ml_backend_total_score_feat": 61.599998,
+      "ml_backend_convergence_score_feat": 48.299999,
+      "ml_backend_trend_score_feat": 66.699997,
+      "in_stat_prompt_top30": true,
+      "stat_prompt_rank_of_100": 26,
+      "stat_prompt_score": 0.476429,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 2,
+          "prob": 0.70384823,
+          "prob_6": 0.703848
+        },
+        "xgboost": {
+          "rank": 2,
+          "prob": 0.71465707,
+          "prob_6": 0.714657
+        },
+        "random_forest": {
+          "rank": 4,
+          "prob": 0.5255645,
+          "prob_6": 0.525564
+        },
+        "lstm": {
+          "rank": 48,
+          "prob": 0.49973968,
+          "prob_6": 0.49974
+        }
+      }
+    },
+    "16": {
+      "tail": "16",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 18,
+      "ml_backend_total_score_feat": 60.099998,
+      "ml_backend_convergence_score_feat": 80.0,
+      "ml_backend_trend_score_feat": 28.299999,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 75,
+      "stat_prompt_score": 0.290238,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 1,
+          "prob": 0.72411952,
+          "prob_6": 0.72412
+        },
+        "xgboost": {
+          "rank": 3,
+          "prob": 0.64777976,
+          "prob_6": 0.64778
+        },
+        "random_forest": {
+          "rank": 2,
+          "prob": 0.53826618,
+          "prob_6": 0.538266
+        },
+        "lstm": {
+          "rank": 63,
+          "prob": 0.49753091,
+          "prob_6": 0.497531
+        }
+      }
+    },
+    "13": {
+      "tail": "13",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Vĩnh Long(2)"
+      ],
+      "winning_total_occurrences_across_3_stations": 2,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 17,
+      "ml_backend_total_score_feat": 60.200001,
+      "ml_backend_convergence_score_feat": 80.0,
+      "ml_backend_trend_score_feat": 36.700001,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 99,
+      "stat_prompt_score": 0.156429,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 9,
+          "prob": 0.57459125,
+          "prob_6": 0.574591
+        },
+        "xgboost": {
+          "rank": 1,
+          "prob": 0.7148006,
+          "prob_6": 0.714801
+        },
+        "random_forest": {
+          "rank": 1,
+          "prob": 0.55437358,
+          "prob_6": 0.554374
+        },
+        "lstm": {
+          "rank": 2,
+          "prob": 0.51637316,
+          "prob_6": 0.516373
+        }
+      }
+    },
+    "35": {
+      "tail": "35",
+      "is_winning_mn_20270101": false,
+      "winning_stations_hit": [],
+      "winning_total_occurrences_across_3_stations": 0,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 20,
+      "ml_backend_total_score_feat": 59.0,
+      "ml_backend_convergence_score_feat": 60.0,
+      "ml_backend_trend_score_feat": 100.0,
+      "in_stat_prompt_top30": true,
+      "stat_prompt_rank_of_100": 2,
+      "stat_prompt_score": 0.614286,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 8,
+          "prob": 0.57702428,
+          "prob_6": 0.577024
+        },
+        "xgboost": {
+          "rank": 4,
+          "prob": 0.62094855,
+          "prob_6": 0.620949
+        },
+        "random_forest": {
+          "rank": 3,
+          "prob": 0.53451336,
+          "prob_6": 0.534513
+        },
+        "lstm": {
+          "rank": 57,
+          "prob": 0.49810445,
+          "prob_6": 0.498104
+        }
+      }
+    }
+  },
+  "all_winning_tails_trace": [
+    {
+      "tail": "00",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Trà Vinh(1)",
+        "Vĩnh Long(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 2,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 96,
+      "stat_prompt_score": 0.169286,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 100,
+          "prob": 0.47730729,
+          "prob_6": 0.477307
+        }
+      }
+    },
+    {
+      "tail": "01",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Trà Vinh(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": true,
+      "stat_prompt_rank_of_100": 23,
+      "stat_prompt_score": 0.479762,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 24,
+          "prob": 0.50608808,
+          "prob_6": 0.506088
+        }
+      }
+    },
+    {
+      "tail": "02",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Trà Vinh(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": true,
+      "stat_prompt_rank_of_100": 20,
+      "stat_prompt_score": 0.491667,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 60,
+          "prob": 0.49802077,
+          "prob_6": 0.498021
+        }
+      }
+    },
+    {
+      "tail": "06",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)",
+        "Vĩnh Long(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 2,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 12,
+      "ml_backend_total_score_feat": 64.900002,
+      "ml_backend_convergence_score_feat": 88.699997,
+      "ml_backend_trend_score_feat": 83.300003,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 62,
+      "stat_prompt_score": 0.355952,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 19,
+          "prob": 0.44349519,
+          "prob_6": 0.443495
+        },
+        "xgboost": {
+          "rank": 19,
+          "prob": 0.47603187,
+          "prob_6": 0.476032
+        },
+        "random_forest": {
+          "rank": 25,
+          "prob": 0.48129552,
+          "prob_6": 0.481296
+        },
+        "lstm": {
+          "rank": 67,
+          "prob": 0.49591926,
+          "prob_6": 0.495919
+        }
+      }
+    },
+    {
+      "tail": "07",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 59,
+      "stat_prompt_score": 0.36381,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 20,
+          "prob": 0.50770688,
+          "prob_6": 0.507707
+        }
+      }
+    },
+    {
+      "tail": "10",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Trà Vinh(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 74,
+      "stat_prompt_score": 0.293333,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 83,
+          "prob": 0.49208793,
+          "prob_6": 0.492088
+        }
+      }
+    },
+    {
+      "tail": "11",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Vĩnh Long(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": true,
+      "stat_prompt_rank_of_100": 25,
+      "stat_prompt_score": 0.477381,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 35,
+          "prob": 0.50247145,
+          "prob_6": 0.502471
+        }
+      }
+    },
+    {
+      "tail": "13",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Vĩnh Long(2)"
+      ],
+      "winning_total_occurrences_across_3_stations": 2,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 17,
+      "ml_backend_total_score_feat": 60.200001,
+      "ml_backend_convergence_score_feat": 80.0,
+      "ml_backend_trend_score_feat": 36.700001,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 99,
+      "stat_prompt_score": 0.156429,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 9,
+          "prob": 0.57459125,
+          "prob_6": 0.574591
+        },
+        "xgboost": {
+          "rank": 1,
+          "prob": 0.7148006,
+          "prob_6": 0.714801
+        },
+        "random_forest": {
+          "rank": 1,
+          "prob": 0.55437358,
+          "prob_6": 0.554374
+        },
+        "lstm": {
+          "rank": 2,
+          "prob": 0.51637316,
+          "prob_6": 0.516373
+        }
+      }
+    },
+    {
+      "tail": "15",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(2)",
+        "Vĩnh Long(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 3,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 73,
+      "stat_prompt_score": 0.299286,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 77,
+          "prob": 0.49282247,
+          "prob_6": 0.492822
+        }
+      }
+    },
+    {
+      "tail": "16",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 18,
+      "ml_backend_total_score_feat": 60.099998,
+      "ml_backend_convergence_score_feat": 80.0,
+      "ml_backend_trend_score_feat": 28.299999,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 75,
+      "stat_prompt_score": 0.290238,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 1,
+          "prob": 0.72411952,
+          "prob_6": 0.72412
+        },
+        "xgboost": {
+          "rank": 3,
+          "prob": 0.64777976,
+          "prob_6": 0.64778
+        },
+        "random_forest": {
+          "rank": 2,
+          "prob": 0.53826618,
+          "prob_6": 0.538266
+        },
+        "lstm": {
+          "rank": 63,
+          "prob": 0.49753091,
+          "prob_6": 0.497531
+        }
+      }
+    },
+    {
+      "tail": "18",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Vĩnh Long(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 1,
+      "ml_backend_total_score_feat": 85.900002,
+      "ml_backend_convergence_score_feat": 100.0,
+      "ml_backend_trend_score_feat": 91.699997,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 81,
+      "stat_prompt_score": 0.269286,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 29,
+          "prob": 0.32464114,
+          "prob_6": 0.324641
+        },
+        "xgboost": {
+          "rank": 27,
+          "prob": 0.37749168,
+          "prob_6": 0.377492
+        },
+        "random_forest": {
+          "rank": 30,
+          "prob": 0.41583068,
+          "prob_6": 0.415831
+        },
+        "lstm": {
+          "rank": 66,
+          "prob": 0.49674386,
+          "prob_6": 0.496744
+        }
+      }
+    },
+    {
+      "tail": "19",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": true,
+      "stat_prompt_rank_of_100": 12,
+      "stat_prompt_score": 0.531667,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 39,
+          "prob": 0.50208396,
+          "prob_6": 0.502084
+        }
+      }
+    },
+    {
+      "tail": "20",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Trà Vinh(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 6,
+      "ml_backend_total_score_feat": 72.900002,
+      "ml_backend_convergence_score_feat": 68.699997,
+      "ml_backend_trend_score_feat": 83.300003,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 87,
+      "stat_prompt_score": 0.251429,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 11,
+          "prob": 0.56332669,
+          "prob_6": 0.563327
+        },
+        "xgboost": {
+          "rank": 9,
+          "prob": 0.59481311,
+          "prob_6": 0.594813
+        },
+        "random_forest": {
+          "rank": 15,
+          "prob": 0.49720263,
+          "prob_6": 0.497203
+        },
+        "lstm": {
+          "rank": 95,
+          "prob": 0.48638436,
+          "prob_6": 0.486384
+        }
+      }
+    },
+    {
+      "tail": "21",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Vĩnh Long(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": true,
+      "stat_prompt_rank_of_100": 28,
+      "stat_prompt_score": 0.472143,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 98,
+          "prob": 0.48041973,
+          "prob_6": 0.48042
+        }
+      }
+    },
+    {
+      "tail": "25",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Trà Vinh(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 38,
+      "stat_prompt_score": 0.434524,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 25,
+          "prob": 0.50608736,
+          "prob_6": 0.506087
+        }
+      }
+    },
+    {
+      "tail": "26",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Vĩnh Long(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 88,
+      "stat_prompt_score": 0.248571,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 33,
+          "prob": 0.50281447,
+          "prob_6": 0.502814
+        }
+      }
+    },
+    {
+      "tail": "29",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)",
+        "Trà Vinh(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 2,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 29,
+      "ml_backend_total_score_feat": 51.200001,
+      "ml_backend_convergence_score_feat": 52.0,
+      "ml_backend_trend_score_feat": 20.0,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 65,
+      "stat_prompt_score": 0.324524,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 15,
+          "prob": 0.50753992,
+          "prob_6": 0.50754
+        },
+        "xgboost": {
+          "rank": 12,
+          "prob": 0.58371544,
+          "prob_6": 0.583715
+        },
+        "random_forest": {
+          "rank": 9,
+          "prob": 0.5132089,
+          "prob_6": 0.513209
+        },
+        "lstm": {
+          "rank": 71,
+          "prob": 0.49478531,
+          "prob_6": 0.494785
+        }
+      }
+    },
+    {
+      "tail": "38",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 8,
+      "ml_backend_total_score_feat": 71.400002,
+      "ml_backend_convergence_score_feat": 95.300003,
+      "ml_backend_trend_score_feat": 100.0,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 35,
+      "stat_prompt_score": 0.440476,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 30,
+          "prob": 0.29803485,
+          "prob_6": 0.298035
+        },
+        "xgboost": {
+          "rank": 25,
+          "prob": 0.39590171,
+          "prob_6": 0.395902
+        },
+        "random_forest": {
+          "rank": 26,
+          "prob": 0.48044788,
+          "prob_6": 0.480448
+        },
+        "lstm": {
+          "rank": 92,
+          "prob": 0.48729998,
+          "prob_6": 0.4873
+        }
+      }
+    },
+    {
+      "tail": "43",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 82,
+      "stat_prompt_score": 0.264524,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 36,
+          "prob": 0.50245637,
+          "prob_6": 0.502456
+        }
+      }
+    },
+    {
+      "tail": "44",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Vĩnh Long(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": true,
+      "stat_prompt_rank_of_100": 13,
+      "stat_prompt_score": 0.521429,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 28,
+          "prob": 0.50470632,
+          "prob_6": 0.504706
+        }
+      }
+    },
+    {
+      "tail": "46",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Vĩnh Long(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 41,
+      "stat_prompt_score": 0.430952,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 53,
+          "prob": 0.49882984,
+          "prob_6": 0.49883
+        }
+      }
+    },
+    {
+      "tail": "48",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)",
+        "Vĩnh Long(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 2,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": true,
+      "stat_prompt_rank_of_100": 30,
+      "stat_prompt_score": 0.448571,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 34,
+          "prob": 0.50264513,
+          "prob_6": 0.502645
+        }
+      }
+    },
+    {
+      "tail": "50",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)",
+        "Trà Vinh(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 2,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 49,
+      "stat_prompt_score": 0.403571,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 21,
+          "prob": 0.50765723,
+          "prob_6": 0.507657
+        }
+      }
+    },
+    {
+      "tail": "51",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Trà Vinh(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 21,
+      "ml_backend_total_score_feat": 57.200001,
+      "ml_backend_convergence_score_feat": 41.700001,
+      "ml_backend_trend_score_feat": 58.299999,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 31,
+      "stat_prompt_score": 0.447143,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 16,
+          "prob": 0.45424886,
+          "prob_6": 0.454249
+        },
+        "xgboost": {
+          "rank": 16,
+          "prob": 0.48736238,
+          "prob_6": 0.487362
+        },
+        "random_forest": {
+          "rank": 14,
+          "prob": 0.50493522,
+          "prob_6": 0.504935
+        },
+        "lstm": {
+          "rank": 37,
+          "prob": 0.50218099,
+          "prob_6": 0.502181
+        }
+      }
+    },
+    {
+      "tail": "54",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Trà Vinh(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 16,
+      "ml_backend_total_score_feat": 61.599998,
+      "ml_backend_convergence_score_feat": 48.299999,
+      "ml_backend_trend_score_feat": 66.699997,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 46,
+      "stat_prompt_score": 0.412619,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 17,
+          "prob": 0.45200758,
+          "prob_6": 0.452008
+        },
+        "xgboost": {
+          "rank": 29,
+          "prob": 0.37020713,
+          "prob_6": 0.370207
+        },
+        "random_forest": {
+          "rank": 17,
+          "prob": 0.49468619,
+          "prob_6": 0.494686
+        },
+        "lstm": {
+          "rank": 93,
+          "prob": 0.48723778,
+          "prob_6": 0.487238
+        }
+      }
+    },
+    {
+      "tail": "59",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Vĩnh Long(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 26,
+      "ml_backend_total_score_feat": 52.799999,
+      "ml_backend_convergence_score_feat": 35.0,
+      "ml_backend_trend_score_feat": 50.0,
+      "in_stat_prompt_top30": true,
+      "stat_prompt_rank_of_100": 11,
+      "stat_prompt_score": 0.53881,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 7,
+          "prob": 0.58455796,
+          "prob_6": 0.584558
+        },
+        "xgboost": {
+          "rank": 7,
+          "prob": 0.60209483,
+          "prob_6": 0.602095
+        },
+        "random_forest": {
+          "rank": 7,
+          "prob": 0.51845165,
+          "prob_6": 0.518452
+        },
+        "lstm": {
+          "rank": 1,
+          "prob": 0.5202834,
+          "prob_6": 0.520283
+        }
+      }
+    },
+    {
+      "tail": "60",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 85,
+      "stat_prompt_score": 0.257619,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 70,
+          "prob": 0.49480456,
+          "prob_6": 0.494805
+        }
+      }
+    },
+    {
+      "tail": "62",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": true,
+      "stat_prompt_rank_of_100": 16,
+      "stat_prompt_score": 0.511429,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 10,
+          "prob": 0.51207125,
+          "prob_6": 0.512071
+        }
+      }
+    },
+    {
+      "tail": "63",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Trà Vinh(2)"
+      ],
+      "winning_total_occurrences_across_3_stations": 2,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 22,
+      "ml_backend_total_score_feat": 55.400002,
+      "ml_backend_convergence_score_feat": 61.700001,
+      "ml_backend_trend_score_feat": 83.300003,
+      "in_stat_prompt_top30": true,
+      "stat_prompt_rank_of_100": 15,
+      "stat_prompt_score": 0.516667,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 4,
+          "prob": 0.62608575,
+          "prob_6": 0.626086
+        },
+        "xgboost": {
+          "rank": 13,
+          "prob": 0.55460817,
+          "prob_6": 0.554608
+        },
+        "random_forest": {
+          "rank": 13,
+          "prob": 0.50664315,
+          "prob_6": 0.506643
+        },
+        "lstm": {
+          "rank": 50,
+          "prob": 0.49913189,
+          "prob_6": 0.499132
+        }
+      }
+    },
+    {
+      "tail": "64",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Vĩnh Long(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 95,
+      "stat_prompt_score": 0.194048,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 91,
+          "prob": 0.48808128,
+          "prob_6": 0.488081
+        }
+      }
+    },
+    {
+      "tail": "66",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 68,
+      "stat_prompt_score": 0.314524,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 4,
+          "prob": 0.51441097,
+          "prob_6": 0.514411
+        }
+      }
+    },
+    {
+      "tail": "70",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Trà Vinh(1)",
+        "Vĩnh Long(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 2,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 47,
+      "stat_prompt_score": 0.408095,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 3,
+          "prob": 0.5161323,
+          "prob_6": 0.516132
+        }
+      }
+    },
+    {
+      "tail": "71",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 58,
+      "stat_prompt_score": 0.365238,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 76,
+          "prob": 0.49331933,
+          "prob_6": 0.493319
+        }
+      }
+    },
+    {
+      "tail": "74",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Trà Vinh(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 71,
+      "stat_prompt_score": 0.305952,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 12,
+          "prob": 0.50980479,
+          "prob_6": 0.509805
+        }
+      }
+    },
+    {
+      "tail": "78",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Vĩnh Long(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 51,
+      "stat_prompt_score": 0.391429,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 14,
+          "prob": 0.50972587,
+          "prob_6": 0.509726
+        }
+      }
+    },
+    {
+      "tail": "80",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 55,
+      "stat_prompt_score": 0.378571,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 55,
+          "prob": 0.49868482,
+          "prob_6": 0.498685
+        }
+      }
+    },
+    {
+      "tail": "81",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)",
+        "Trà Vinh(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 2,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 24,
+      "ml_backend_total_score_feat": 53.400002,
+      "ml_backend_convergence_score_feat": 62.0,
+      "ml_backend_trend_score_feat": 75.0,
+      "in_stat_prompt_top30": true,
+      "stat_prompt_rank_of_100": 18,
+      "stat_prompt_score": 0.504762,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 6,
+          "prob": 0.59435195,
+          "prob_6": 0.594352
+        },
+        "xgboost": {
+          "rank": 15,
+          "prob": 0.5324887,
+          "prob_6": 0.532489
+        },
+        "random_forest": {
+          "rank": 5,
+          "prob": 0.52419105,
+          "prob_6": 0.524191
+        },
+        "lstm": {
+          "rank": 87,
+          "prob": 0.49119082,
+          "prob_6": 0.491191
+        }
+      }
+    },
+    {
+      "tail": "83",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Trà Vinh(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 66,
+      "stat_prompt_score": 0.323333,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 31,
+          "prob": 0.50354713,
+          "prob_6": 0.503547
+        }
+      }
+    },
+    {
+      "tail": "84",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Trà Vinh(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 64,
+      "stat_prompt_score": 0.345238,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 89,
+          "prob": 0.49007249,
+          "prob_6": 0.490072
+        }
+      }
+    },
+    {
+      "tail": "96",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Trà Vinh(1)"
+      ],
+      "winning_total_occurrences_across_3_stations": 1,
+      "in_ml_backend_top30": true,
+      "ml_backend_top30_pos": 7,
+      "ml_backend_total_score_feat": 72.800003,
+      "ml_backend_convergence_score_feat": 100.0,
+      "ml_backend_trend_score_feat": 75.0,
+      "in_stat_prompt_top30": false,
+      "stat_prompt_rank_of_100": 86,
+      "stat_prompt_score": 0.255476,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": 13,
+          "prob": 0.55513936,
+          "prob_6": 0.555139
+        },
+        "xgboost": {
+          "rank": 6,
+          "prob": 0.60853249,
+          "prob_6": 0.608532
+        },
+        "random_forest": {
+          "rank": 12,
+          "prob": 0.50732904,
+          "prob_6": 0.507329
+        },
+        "lstm": {
+          "rank": 32,
+          "prob": 0.50296736,
+          "prob_6": 0.502967
+        }
+      }
+    },
+    {
+      "tail": "97",
+      "is_winning_mn_20270101": true,
+      "winning_stations_hit": [
+        "Bình Dương(1)",
+        "Vĩnh Long(2)"
+      ],
+      "winning_total_occurrences_across_3_stations": 3,
+      "in_ml_backend_top30": false,
+      "ml_backend_top30_pos": null,
+      "ml_backend_total_score_feat": null,
+      "ml_backend_convergence_score_feat": null,
+      "ml_backend_trend_score_feat": null,
+      "in_stat_prompt_top30": true,
+      "stat_prompt_rank_of_100": 21,
+      "stat_prompt_score": 0.48881,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "xgboost": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "random_forest": {
+          "rank": null,
+          "prob": null,
+          "prob_6": null,
+          "in_scored_pool": false
+        },
+        "lstm": {
+          "rank": 99,
+          "prob": 0.47781435,
+          "prob_6": 0.477814
+        }
+      }
+    }
+  ],
+  "prompt_trace": {
+    "receipt_prompt_sha256": "c338650589c265fdd0e16c807a3492aa2d286cf73b084354545fd48de47101bb",
+    "rebuilt_prompt_sha256": "c338650589c265fdd0e16c807a3492aa2d286cf73b084354545fd48de47101bb",
+    "prompt_sha256_matches_rebuilt": true,
+    "prompt_coherence": {
+      "coherent": true,
+      "issues": [],
+      "prompt_chars": 2640
+    },
+    "rebuilt_prompt_len_chars": 2640,
+    "ai_item_keys": {
+      "core_4": [
+        "completion_tokens",
+        "contributes_total",
+        "cost_source",
+        "cost_usd",
+        "evidence",
+        "group",
+        "http_status",
+        "latency_ms",
+        "model_id",
+        "pair",
+        "parse_status",
+        "prompt_tokens",
+        "provider",
+        "raw_sha256",
+        "retries",
+        "returned_model_id",
+        "short_id",
+        "status",
+        "variant"
+      ],
+      "benchmark_5": [
+        "completion_tokens",
+        "contributes_total",
+        "cost_source",
+        "cost_usd",
+        "evidence",
+        "group",
+        "http_status",
+        "latency_ms",
+        "model_id",
+        "pair",
+        "parse_status",
+        "prompt_tokens",
+        "provider",
+        "raw_sha256",
+        "retries",
+        "returned_model_id",
+        "short_id",
+        "status",
+        "variant"
+      ],
+      "opus_pc2_detail": [
+        "completion_tokens",
+        "contributes_total",
+        "cost_source",
+        "cost_usd",
+        "evidence",
+        "group",
+        "http_status",
+        "latency_ms",
+        "model_id",
+        "pair",
+        "parse_status",
+        "prompt_tokens",
+        "provider",
+        "raw_sha256",
+        "retries",
+        "returned_model_id",
+        "short_id",
+        "status",
+        "variant"
+      ]
+    },
+    "ai_evidence_field_values": {
+      "core_4": {
+        "claude-opus-4.6": [
+          "52 xuất hiện trong top-5 của 3/4 mô hình ML (LightGBM 0.7038, XGBoost 0.7147, RF 0.5256) với f7=0.571 f30=0.433 gan=2d mom=+0.138",
+          "35 có momentum cao nhất bảng (+0.457) với f7=0.857 gan=0d, được XGBoost (0.6209) và RF (0.5345) hỗ trợ"
+        ],
+        "gemini-3.5-flash": [
+          "Số 35 đứng thứ 2 trong bảng thống kê với f7=0.857, f14=0.714, động lượng mom=+0.457 và được hỗ trợ bởi XGBoost (0.6209), RandomForest (0.5345).",
+          "Số 52 hội tụ mạnh mẽ từ LightGBM (0.7038), XGBoost (0.7147) và RandomForest (0.5256)."
+        ],
+        "gpt-5-mini": [
+          "52 | f7=0.571 f14=0.500 f30=0.433 gan=2d mom=+0.138",
+          "28 | f7=0.714 f14=0.643 f30=0.500 gan=0d mom=+0.214"
+        ],
+        "kimi-k2.5": [
+          "52 có f7=0.571 và gan=2d trong bảng thống kê",
+          "35 đạt f7=0.857 và mom=+0.457 cao nhất top-30"
+        ]
+      },
+      "benchmark_5": {
+        "gpt-oss-120b": [],
+        "deepseek-v4-pro": [
+          "LightGBM-Meta: 16(0.7241), 52(0.7038)",
+          "XGBoost: 16(0.6478), 52(0.7147)"
+        ],
+        "claude-sonnet-5": [
+          "Đuôi 35 dẫn đầu bảng thống kê với f7=0.857, mom=+0.457, đồng thời lọt top-5 của XGBoost(0.6209) và RandomForest(0.5345)",
+          "Đuôi 52 hội tụ mạnh ở 3 họ ML: LightGBM(0.7038), XGBoost(0.7147), RandomForest(0.5256), đồng thời có trong bảng thống kê (f7=0.571, mom=+0.138)"
+        ],
+        "deepseek-v4.1-flash": [
+          "35: f7=0.857, f14=0.714, gan=0d, mom=+0.457",
+          "52: f7=0.571, f14=0.500, gan=2d, mom=+0.138"
+        ],
+        "gemini-3-flash-preview": [
+          "35 có động lượng f7-f30 cao nhất bảng (+0.457) và hội tụ tại XGBoost, RandomForest",
+          "52 xuất hiện trong top 2 của cả LightGBM-Meta và XGBoost với xác suất thực nghiệm trên 0.7"
+        ]
+      },
+      "opus_pc2": [
+        "16 đứng đầu LightGBM-Meta (0.7241) và top-3 XGBoost/RandomForest",
+        "52 xuất hiện top-2 ở cả LightGBM-Meta, XGBoost, RandomForest với f7=0.571, mom=+0.138"
+      ]
+    },
+    "ai_free_text_reasoning_stored_in_receipt": false
+  },
+  "score_ledger_number_x_ticket": {
+    "tickets_all_17": [
+      {
+        "ticket_id": "ai_p0:claude-opus-4.6",
+        "group": "core_4",
+        "family_group": "AI_TOKEN",
+        "contributes_total": true,
+        "pair": [
+          "52",
+          "35"
+        ],
+        "status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "cost_usd": 0.013646,
+        "tokens_in": null,
+        "tokens_out": null,
+        "votes": [
+          {
+            "tail": "52",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "tail": "35",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "ai_p0:gemini-3.5-flash",
+        "group": "core_4",
+        "family_group": "AI_TOKEN",
+        "contributes_total": true,
+        "pair": [
+          "35",
+          "52"
+        ],
+        "status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "cost_usd": 0.021709,
+        "tokens_in": null,
+        "tokens_out": null,
+        "votes": [
+          {
+            "tail": "35",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "tail": "52",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "ai_p0:gpt-5-mini",
+        "group": "core_4",
+        "family_group": "AI_TOKEN",
+        "contributes_total": true,
+        "pair": [
+          "52",
+          "28"
+        ],
+        "status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "cost_usd": 0.002795,
+        "tokens_in": null,
+        "tokens_out": null,
+        "votes": [
+          {
+            "tail": "52",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "tail": "28",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "ai_p0:kimi-k2.5",
+        "group": "core_4",
+        "family_group": "AI_TOKEN",
+        "contributes_total": true,
+        "pair": [
+          "52",
+          "35"
+        ],
+        "status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "cost_usd": 0.012963,
+        "tokens_in": null,
+        "tokens_out": null,
+        "votes": [
+          {
+            "tail": "52",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "tail": "35",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "ai_bench:gpt-oss-120b",
+        "group": "benchmark_5",
+        "family_group": "AI_BENCHMARK_NON_VOTING",
+        "contributes_total": false,
+        "pair": null,
+        "status": "MALFORMED_NO_JSON",
+        "parse_status": "MALFORMED_NO_JSON",
+        "cost_usd": 0.000406,
+        "tokens_in": null,
+        "tokens_out": null,
+        "votes": []
+      },
+      {
+        "ticket_id": "ai_bench:deepseek-v4-pro",
+        "group": "benchmark_5",
+        "family_group": "AI_BENCHMARK_NON_VOTING",
+        "contributes_total": false,
+        "pair": [
+          "16",
+          "52"
+        ],
+        "status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "cost_usd": 0.002345,
+        "tokens_in": null,
+        "tokens_out": null,
+        "votes": [
+          {
+            "tail": "16",
+            "rank_in_ticket": 1,
+            "pts": "0.00",
+            "non_voting_if_counted": "1.00"
+          },
+          {
+            "tail": "52",
+            "rank_in_ticket": 2,
+            "pts": "0.00",
+            "non_voting_if_counted": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "ai_bench:claude-sonnet-5",
+        "group": "benchmark_5",
+        "family_group": "AI_BENCHMARK_NON_VOTING",
+        "contributes_total": false,
+        "pair": [
+          "35",
+          "52"
+        ],
+        "status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "cost_usd": 0.015963,
+        "tokens_in": null,
+        "tokens_out": null,
+        "votes": [
+          {
+            "tail": "35",
+            "rank_in_ticket": 1,
+            "pts": "0.00",
+            "non_voting_if_counted": "1.00"
+          },
+          {
+            "tail": "52",
+            "rank_in_ticket": 2,
+            "pts": "0.00",
+            "non_voting_if_counted": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "ai_bench:deepseek-v4.1-flash",
+        "group": "benchmark_5",
+        "family_group": "AI_BENCHMARK_NON_VOTING",
+        "contributes_total": false,
+        "pair": [
+          "35",
+          "52"
+        ],
+        "status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "cost_usd": 0.001421,
+        "tokens_in": null,
+        "tokens_out": null,
+        "votes": [
+          {
+            "tail": "35",
+            "rank_in_ticket": 1,
+            "pts": "0.00",
+            "non_voting_if_counted": "1.00"
+          },
+          {
+            "tail": "52",
+            "rank_in_ticket": 2,
+            "pts": "0.00",
+            "non_voting_if_counted": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "ai_bench:gemini-3-flash-preview",
+        "group": "benchmark_5",
+        "family_group": "AI_BENCHMARK_NON_VOTING",
+        "contributes_total": false,
+        "pair": [
+          "35",
+          "52"
+        ],
+        "status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "cost_usd": 0.00134,
+        "tokens_in": null,
+        "tokens_out": null,
+        "votes": [
+          {
+            "tail": "35",
+            "rank_in_ticket": 1,
+            "pts": "0.00",
+            "non_voting_if_counted": "1.00"
+          },
+          {
+            "tail": "52",
+            "rank_in_ticket": 2,
+            "pts": "0.00",
+            "non_voting_if_counted": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "ai_pc2:claude-opus-4.6",
+        "group": "opus_pc2",
+        "family_group": "AI_PC2_BRANCH_NON_VOTING",
+        "contributes_total": false,
+        "pair": [
+          "52",
+          "16"
+        ],
+        "status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "contract_valid": true,
+        "cost_usd": 0.012157,
+        "tokens_in": null,
+        "tokens_out": null,
+        "votes": [
+          {
+            "tail": "52",
+            "rank_in_ticket": 1,
+            "pts": "0.00",
+            "non_voting_if_counted": "1.00"
+          },
+          {
+            "tail": "16",
+            "rank_in_ticket": 2,
+            "pts": "0.00",
+            "non_voting_if_counted": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "ml:lightgbm_meta",
+        "group": "ml_4_families",
+        "family_group": "ML_TREE_META",
+        "contributes_total": true,
+        "pair": [
+          "16",
+          "52"
+        ],
+        "status": "OK_REAL_ARTIFACT",
+        "parse_status": "PAIR_OK",
+        "votes": [
+          {
+            "tail": "16",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "tail": "52",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "ml:xgboost",
+        "group": "ml_4_families",
+        "family_group": "ML_TREE_META",
+        "contributes_total": true,
+        "pair": [
+          "13",
+          "52"
+        ],
+        "status": "OK_REAL_ARTIFACT",
+        "parse_status": "PAIR_OK",
+        "votes": [
+          {
+            "tail": "13",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "tail": "52",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "ml:random_forest",
+        "group": "ml_4_families",
+        "family_group": "ML_TREE_META",
+        "contributes_total": true,
+        "pair": [
+          "13",
+          "16"
+        ],
+        "status": "OK_REAL_ARTIFACT",
+        "parse_status": "PAIR_OK",
+        "votes": [
+          {
+            "tail": "13",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "tail": "16",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "ml:lstm",
+        "group": "ml_4_families",
+        "family_group": "ML_SEQUENCE",
+        "contributes_total": true,
+        "pair": [
+          "59",
+          "13"
+        ],
+        "status": "OK_REAL_ARTIFACT",
+        "parse_status": "PAIR_OK",
+        "votes": [
+          {
+            "tail": "59",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "tail": "13",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "derived:smart-ml",
+        "group": "derived_3_tickets",
+        "family_group": "DERIVED_NON_VOTING",
+        "contributes_total": false,
+        "pair": [
+          "13",
+          "16"
+        ],
+        "status": "OK",
+        "sources_used": [
+          "ml:lightgbm_meta",
+          "ml:xgboost",
+          "ml:random_forest",
+          "ml:lstm"
+        ],
+        "votes": [
+          {
+            "tail": "13",
+            "rank_in_ticket": 1,
+            "pts": "0.00",
+            "non_voting_if_counted": "1.00"
+          },
+          {
+            "tail": "16",
+            "rank_in_ticket": 2,
+            "pts": "0.00",
+            "non_voting_if_counted": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "derived:smart-ensemble",
+        "group": "derived_3_tickets",
+        "family_group": "DERIVED_NON_VOTING",
+        "contributes_total": false,
+        "pair": [
+          "52",
+          "13"
+        ],
+        "status": "OK",
+        "sources_used": [
+          "ai_p0:claude-opus-4.6",
+          "ai_p0:gemini-3.5-flash",
+          "ai_p0:gpt-5-mini",
+          "ai_p0:kimi-k2.5",
+          "ml:lightgbm_meta",
+          "ml:xgboost",
+          "ml:random_forest",
+          "ml:lstm"
+        ],
+        "votes": [
+          {
+            "tail": "52",
+            "rank_in_ticket": 1,
+            "pts": "0.00",
+            "non_voting_if_counted": "1.00"
+          },
+          {
+            "tail": "13",
+            "rank_in_ticket": 2,
+            "pts": "0.00",
+            "non_voting_if_counted": "0.75"
+          }
+        ]
+      },
+      {
+        "ticket_id": "derived:combo-super",
+        "group": "derived_3_tickets",
+        "family_group": "DERIVED_NON_VOTING",
+        "contributes_total": false,
+        "pair": [
+          "52",
+          "13"
+        ],
+        "status": "OK",
+        "sources_used": null,
+        "votes": [
+          {
+            "tail": "52",
+            "rank_in_ticket": 1,
+            "pts": "0.00",
+            "non_voting_if_counted": "1.00"
+          },
+          {
+            "tail": "13",
+            "rank_in_ticket": 2,
+            "pts": "0.00",
+            "non_voting_if_counted": "0.75"
+          }
+        ]
+      }
+    ],
+    "ranked_tails_all": [
+      "52",
+      "13",
+      "35",
+      "16",
+      "59",
+      "28"
+    ],
+    "per_number_ledger": {
+      "52": {
+        "rank_recomputed": 1,
+        "score_recomputed": "5.25",
+        "score_in_receipt_top5": "5.25",
+        "matches_receipt": true,
+        "voting_tickets_count": 6,
+        "voting_breakdown": [
+          {
+            "ticket_id": "ai_p0:claude-opus-4.6",
+            "group": "core_4",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "ticket_id": "ai_p0:gemini-3.5-flash",
+            "group": "core_4",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          },
+          {
+            "ticket_id": "ai_p0:gpt-5-mini",
+            "group": "core_4",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "ticket_id": "ai_p0:kimi-k2.5",
+            "group": "core_4",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "ticket_id": "ml:lightgbm_meta",
+            "group": "ml_4_families",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          },
+          {
+            "ticket_id": "ml:xgboost",
+            "group": "ml_4_families",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          }
+        ],
+        "non_voting_mentions_count": 7,
+        "non_voting_mentions": [
+          {
+            "ticket_id": "ai_bench:deepseek-v4-pro",
+            "group": "benchmark_5",
+            "rank_in_ticket": 2,
+            "pts_counted": "0.00"
+          },
+          {
+            "ticket_id": "ai_bench:claude-sonnet-5",
+            "group": "benchmark_5",
+            "rank_in_ticket": 2,
+            "pts_counted": "0.00"
+          },
+          {
+            "ticket_id": "ai_bench:deepseek-v4.1-flash",
+            "group": "benchmark_5",
+            "rank_in_ticket": 2,
+            "pts_counted": "0.00"
+          },
+          {
+            "ticket_id": "ai_bench:gemini-3-flash-preview",
+            "group": "benchmark_5",
+            "rank_in_ticket": 2,
+            "pts_counted": "0.00"
+          },
+          {
+            "ticket_id": "ai_pc2:claude-opus-4.6",
+            "group": "opus_pc2",
+            "rank_in_ticket": 1,
+            "pts_counted": "0.00"
+          },
+          {
+            "ticket_id": "derived:smart-ensemble",
+            "group": "derived_3_tickets",
+            "rank_in_ticket": 1,
+            "pts_counted": "0.00"
+          },
+          {
+            "ticket_id": "derived:combo-super",
+            "group": "derived_3_tickets",
+            "rank_in_ticket": 1,
+            "pts_counted": "0.00"
+          }
+        ]
+      },
+      "13": {
+        "rank_recomputed": 2,
+        "score_recomputed": "2.75",
+        "score_in_receipt_top5": "2.75",
+        "matches_receipt": true,
+        "voting_tickets_count": 3,
+        "voting_breakdown": [
+          {
+            "ticket_id": "ml:xgboost",
+            "group": "ml_4_families",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "ticket_id": "ml:random_forest",
+            "group": "ml_4_families",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "ticket_id": "ml:lstm",
+            "group": "ml_4_families",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          }
+        ],
+        "non_voting_mentions_count": 3,
+        "non_voting_mentions": [
+          {
+            "ticket_id": "derived:smart-ml",
+            "group": "derived_3_tickets",
+            "rank_in_ticket": 1,
+            "pts_counted": "0.00"
+          },
+          {
+            "ticket_id": "derived:smart-ensemble",
+            "group": "derived_3_tickets",
+            "rank_in_ticket": 2,
+            "pts_counted": "0.00"
+          },
+          {
+            "ticket_id": "derived:combo-super",
+            "group": "derived_3_tickets",
+            "rank_in_ticket": 2,
+            "pts_counted": "0.00"
+          }
+        ]
+      },
+      "35": {
+        "rank_recomputed": 3,
+        "score_recomputed": "2.50",
+        "score_in_receipt_top5": "2.50",
+        "matches_receipt": true,
+        "voting_tickets_count": 3,
+        "voting_breakdown": [
+          {
+            "ticket_id": "ai_p0:claude-opus-4.6",
+            "group": "core_4",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          },
+          {
+            "ticket_id": "ai_p0:gemini-3.5-flash",
+            "group": "core_4",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "ticket_id": "ai_p0:kimi-k2.5",
+            "group": "core_4",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          }
+        ],
+        "non_voting_mentions_count": 3,
+        "non_voting_mentions": [
+          {
+            "ticket_id": "ai_bench:claude-sonnet-5",
+            "group": "benchmark_5",
+            "rank_in_ticket": 1,
+            "pts_counted": "0.00"
+          },
+          {
+            "ticket_id": "ai_bench:deepseek-v4.1-flash",
+            "group": "benchmark_5",
+            "rank_in_ticket": 1,
+            "pts_counted": "0.00"
+          },
+          {
+            "ticket_id": "ai_bench:gemini-3-flash-preview",
+            "group": "benchmark_5",
+            "rank_in_ticket": 1,
+            "pts_counted": "0.00"
+          }
+        ]
+      },
+      "16": {
+        "rank_recomputed": 4,
+        "score_recomputed": "1.75",
+        "score_in_receipt_top5": "1.75",
+        "matches_receipt": true,
+        "voting_tickets_count": 2,
+        "voting_breakdown": [
+          {
+            "ticket_id": "ml:lightgbm_meta",
+            "group": "ml_4_families",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          },
+          {
+            "ticket_id": "ml:random_forest",
+            "group": "ml_4_families",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          }
+        ],
+        "non_voting_mentions_count": 3,
+        "non_voting_mentions": [
+          {
+            "ticket_id": "ai_bench:deepseek-v4-pro",
+            "group": "benchmark_5",
+            "rank_in_ticket": 1,
+            "pts_counted": "0.00"
+          },
+          {
+            "ticket_id": "ai_pc2:claude-opus-4.6",
+            "group": "opus_pc2",
+            "rank_in_ticket": 2,
+            "pts_counted": "0.00"
+          },
+          {
+            "ticket_id": "derived:smart-ml",
+            "group": "derived_3_tickets",
+            "rank_in_ticket": 2,
+            "pts_counted": "0.00"
+          }
+        ]
+      },
+      "59": {
+        "rank_recomputed": 5,
+        "score_recomputed": "1.00",
+        "score_in_receipt_top5": "1.00",
+        "matches_receipt": true,
+        "voting_tickets_count": 1,
+        "voting_breakdown": [
+          {
+            "ticket_id": "ml:lstm",
+            "group": "ml_4_families",
+            "rank_in_ticket": 1,
+            "pts": "1.00"
+          }
+        ],
+        "non_voting_mentions_count": 0,
+        "non_voting_mentions": []
+      },
+      "28": {
+        "rank_recomputed": 6,
+        "score_recomputed": "0.75",
+        "score_in_receipt_top5": null,
+        "matches_receipt": "OUTSIDE_RECEIPT_TOP5",
+        "voting_tickets_count": 1,
+        "voting_breakdown": [
+          {
+            "ticket_id": "ai_p0:gpt-5-mini",
+            "group": "core_4",
+            "rank_in_ticket": 2,
+            "pts": "0.75"
+          }
+        ],
+        "non_voting_mentions_count": 0,
+        "non_voting_mentions": []
+      }
+    },
+    "exact_decimal_checks": {
+      "52_eq_5.25": true,
+      "13_eq_2.75": true,
+      "35_eq_2.50": true,
+      "16_eq_1.75": true,
+      "13_minus_35_eq_0.25": true,
+      "59_eq_1.00": true,
+      "28_eq_0.75": true,
+      "sum_all_voting_points": "14.00",
+      "expected_8_voting_tickets_x_1.75": "14.00"
+    },
+    "non_voting_code_explanations": {
+      "xgboost_rank3_16_0.64778": {
+        "why_no_points": "Trong run_4_ml_families_real_artifacts (dong 1166-1197), chi 2 duoi dau (top5[0], top5[1]) duoc gan vao `pair` (['13','52']) va dua vao `valid_ml_tickets`. Hang #3 tro di (ke ca xgboost #3='16' voi xac suat 0.64778) khong duoc dua vao `pair` nen khong bao gio vao `aggregate_fs_v31_primary_and_candidates`.",
+        "code_ref": "bo_chay_hermes_v31_ml_that_va_ngan_sach.py:1166-1197"
+      },
+      "smart_ml_13_16": {
+        "why_no_points": "Trong run_hermes_v31_seal (dong 2457-2464), `derived` (gom `smart-ml`, `smart-ensemble`, `combo-super`) chi duoc ghi rieng vao truong `derived_3_tickets` cua bien nhan. `base_pool = list(core_ai_tickets) + list(ml_out['valid_ml_tickets'])` KHONG bao gom `derived`, vi chung la phieu dan xuat (tranh dem trung).",
+        "code_ref": "bo_chay_hermes_v31_ml_that_va_ngan_sach.py:1234-1300,2457-2464"
+      },
+      "deepseek_v4_pro_16_52": {
+        "why_no_points": "`deepseek-v4-pro` thuoc nhom `benchmark_5` co `contributes_total: False` (dong 171-175). Trong `run_parallel_9_models_v31` (dong 1785-1844), no duoc xep vao `bench_jobs` -> `ai_out['benchmark_5']`, con `core_ai_tickets` (dong 2445-2456) chi duyet `ai_out['core_4']`.",
+        "code_ref": "bo_chay_hermes_v31_ml_that_va_ngan_sach.py:171-175,1785-1844,2445-2456"
+      },
+      "opus_pc2_52_16": {
+        "why_no_points": "Nhanh `opus_pc2_branch` duoc ghi rieng trong `ai_out['opus_pc2_branch']` voi chu thich ro rang \"KHÔNG góp điểm FS_V31_PRIMARY\" (dong 1847-1853). `core_ai_tickets` (dong 2445-2456) chi lay `ai_out['core_4']`, khong lay `opus_pc2_branch`.",
+        "code_ref": "bo_chay_hermes_v31_ml_that_va_ngan_sach.py:1847-1853,2445-2456"
+      }
+    }
+  }
+}

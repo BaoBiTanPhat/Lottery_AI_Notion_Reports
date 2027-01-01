@@ -1,0 +1,24 @@
+{
+  "schema": "ket_qua_phan_bien_mu_v11414/1.0",
+  "critic_subagent_id": "e3b26e16-5fa7-4550-8e6f-969c682746c8",
+  "reviewed_at_vn": "2027-01-01T19:05:34+07:00",
+  "verdict": "PASS_WITH_NOTES",
+  "hard_data_contradictions": [],
+  "criteria": {
+    "1_no_post_cutoff_leakage": "PASS",
+    "2_bt_vs_st_denominators_and_quarantine": "PASS",
+    "3_no_region_day_double_count": "PASS",
+    "4_ticket_voting_roles_exact": "PASS",
+    "5_top30_real_funcs_and_decimal_ledger": "PASS",
+    "6_leave_one_out_windows_and_cross_consistency": "PASS_WITH_NOTES",
+    "7_security_scan": "PASS"
+  },
+  "notes": [
+    "raw_hits trong tuyen4 la so duoi trung trong cap lo2 (0..2), KHONG phai so giai/nhay (MN 01/01 OFF 13-94 co raw_hits=1 du 13 trung 2 giai Vinh Long).",
+    "tuyen3 chua tach HALF_1/HALF_2 hay W_302/W_126/W_9 tren lat 435 o (chi tach o tuyen4 tren 437 o).",
+    "denominator_note trong score_summary_2027-01-01.json con chuoi cu '5/84 ... 5/82' du so lieu that la 11/84 va 11/82.",
+    "tuyen1 da chung minh ML Top-30 va Stat prompt Top-30 chi giao 9/30 nhung chua mo sau cong thuc trong so cua build_stat_top30 day 13 xuong #99 va 16 xuong #75.",
+    "tuyen1.tickets_all_17 de tokens_in/out=None du goi_3_bien_nhan co token that (khong anh huong diem so Decimal).",
+    "An danh hoa duong dan he thong noi bo truoc khi day len kho cong khai."
+  ]
+}

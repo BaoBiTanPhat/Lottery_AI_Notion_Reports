@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2027-01-01 17:07:07 (giờ VN) · **676 thư mục báo cáo**
+**Sinh lúc:** 2027-01-01 19:06:44 (giờ VN) · **677 thư mục báo cáo**
 
-**Mới nhất: `V11413`** — KIEM THU DAU CUOI RELAY MO TANG 52 16 13 VA KIEM TOAN LICH · 2027-01-01
+**Mới nhất: `V11414`** — THANH TRA TONG LUC 0101 SO DIEM MA TRAN MIEN THU DAI VA CUU MAT · 2027-01-01
 
-- [REPORT_V11413.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11413_KIEM_THU_DAU_CUOI_RELAY_MO_TANG_52_16_13_VA_KIEM_TOAN_LICH_20270101/REPORT_V11413.md)
-- [CONVERSATION_CONTEXT_V11413_20270101.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11413_KIEM_THU_DAU_CUOI_RELAY_MO_TANG_52_16_13_VA_KIEM_TOAN_LICH_20270101/CONVERSATION_CONTEXT_V11413_20270101.md)
+- [REPORT_V11414.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11414_THANH_TRA_TONG_LUC_0101_SO_DIEM_MA_TRAN_MIEN_THU_DAI_VA_CUU_MAT_20270101/REPORT_V11414.md)
+- [CONVERSATION_CONTEXT_V11414_20270101.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11414_THANH_TRA_TONG_LUC_0101_SO_DIEM_MA_TRAN_MIEN_THU_DAI_VA_CUU_MAT_20270101/CONVERSATION_CONTEXT_V11414_20270101.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11414` | 2027-01-01 | THANH TRA TONG LUC 0101 SO DIEM MA TRAN MIEN THU DAI VA CU | [REPORT_V11414.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11414_THANH_TRA_TONG_LUC_0101_SO_DIEM_MA_TRAN_MIEN_THU_DAI_VA_CUU_MAT_20270101/REPORT_V11414.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11414_THANH_TRA_TONG_LUC_0101_SO_DIEM_MA_TRAN_MIEN_THU_DAI_VA_CUU_MAT_20270101/CONVERSATION_CONTEXT_V11414_20270101.md) | ✓ |
 | `V11413` | 2027-01-01 | KIEM THU DAU CUOI RELAY MO TANG 52 16 13 VA KIEM TOAN LICH | [REPORT_V11413.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11413_KIEM_THU_DAU_CUOI_RELAY_MO_TANG_52_16_13_VA_KIEM_TOAN_LICH_20270101/REPORT_V11413.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11413_KIEM_THU_DAU_CUOI_RELAY_MO_TANG_52_16_13_VA_KIEM_TOAN_LICH_20270101/CONVERSATION_CONTEXT_V11413_20270101.md) | ✓ |
 | `V11412` | 2027-01-01 | KET QUA KY LIVE DAU HERMES V31 MN 0101 VA TONG HOP 6 TUYEN | [REPORT_V11412.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11412_KET_QUA_KY_LIVE_DAU_HERMES_V31_MN_0101_VA_TONG_HOP_6_TUYEN_20270101/REPORT_V11412.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11412_KET_QUA_KY_LIVE_DAU_HERMES_V31_MN_0101_VA_TONG_HOP_6_TUYEN_20270101/CONVERSATION_CONTEXT_V11412_20270101.md) | ✓ |
 | `V11411` | 2027-01-01 | BAN GIAO TRANG THAI MN 0101 VA LINK DASHBOARD HERMES CHI D | [REPORT_V11411.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11411_BAN_GIAO_TRANG_THAI_MN_0101_VA_LINK_DASHBOARD_HERMES_CHI_DOC_20270101/REPORT_V11411.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11411_BAN_GIAO_TRANG_THAI_MN_0101_VA_LINK_DASHBOARD_HERMES_CHI_DOC_20270101/CONVERSATION_CONTEXT_V11411_20270101.md) | ✓ |

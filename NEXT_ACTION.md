@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2027-01-01 17:07:07 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2027-01-01 19:06:44 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -29,7 +29,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11413` — KIEM THU DAU CUOI RELAY MO TANG 52 16 13 VA KIEM TOAN LICH (2027-01-01)
+**Báo cáo mới nhất:** `V11414` — THANH TRA TONG LUC 0101 SO DIEM MA TRAN MIEN THU DAI VA CUU MAT (2027-01-01)
 
 ---
 
