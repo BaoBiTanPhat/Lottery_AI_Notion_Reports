@@ -1,0 +1,44 @@
+{
+  "schema": "fu501_g6_natural_cron_ro_receipt/1.0",
+  "checked_at_vn": "2027-01-01T20:45:42+07:00",
+  "host": "vietnix",
+  "mode": "READ_ONLY_0_WRITE_0_MANUAL_RERUN",
+  "active_v11212_procs": [],
+  "cron_monthly_2030_vn": {
+    "script": "_v11212_tong_ket.py",
+    "log_file": "web/backend/logs/v11212_tong_ket_thang.log",
+    "exists": true,
+    "bytes": 58293,
+    "lines": 557,
+    "finished_at_vn": "2027-01-01T20:30:13+07:00",
+    "verdict": "TONG_KET_V11212=XONG",
+    "section_6b_post_0212_split_present": true,
+    "section_8_bundle_audit_fu478": {
+      "range": "2026-07-01..2027-01-01",
+      "KHOP": 539,
+      "LECH": 0,
+      "KHONG_LOG": 16
+    },
+    "section_9_edge_gate_20270101": {
+      "window_days": 90,
+      "MB": {"sys_pct": 31.87, "base_pct": 24.00, "delta_pp": 7.87, "z": 1.76, "status": "ĐÓNG"},
+      "MN": {"sys_pct": 16.43, "base_pct": 16.49, "delta_pp": -0.05, "z": -0.02, "status": "ĐÓNG"},
+      "MT": {"sys_pct": 17.19, "base_pct": 16.63, "delta_pp": 0.56, "z": 0.22, "status": "ĐÓNG"}
+    }
+  },
+  "cron_annual_2040_vn": {
+    "script": "_v11212_kiem_nguon_xo.py",
+    "log_file": "web/backend/logs/v11212_kiem_nguon_nam.log",
+    "exists": true,
+    "bytes": 9785,
+    "lines": 79,
+    "finished_at_vn": "2027-01-01T20:40:06+07:00",
+    "verdict": "NGUON_XO_V11212=KHONG_CO_QUY_LUAT_KHAI_THAC",
+    "lift_tests_summary": {
+      "CHUA_LOAI_TRU_DUOC": 27,
+      "DA_LOAI_TRU": 15
+    },
+    "qd085_g1_goal_remains_closed": true
+  },
+  "status_7_day_rule": "NGHIỆM_THU_BAN_ĐẦU / THEO_DÕI_7_NGÀY (D0=2027-01-01 ĐẠT cả 2 cron 20:30/20:40; KHÔNG đóng non trước D+7=2027-01-08)"
+}
