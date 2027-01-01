@@ -1,0 +1,42 @@
+{
+  "schema": "ket_qua_rm15_per_model_4_trang_thai_v11418/1.0",
+  "generated_at_vn": "2027-01-01T22:04:02+07:00",
+  "runner_version": "hermes_v31/1.2.0_per_model_score",
+  "local_bo_chay_sha16_lf": "0bc3b23e7e120f94",
+  "local_relay_sha16_lf": "c196d4334ee01659",
+  "vm_sync": {
+    "synced_sha16_lf": "0bc3b23e7e120f94",
+    "matches_local": true,
+    "pre_live": {
+      "count": 39,
+      "tree_sha16": "95852975e0911fe5"
+    },
+    "post_live": {
+      "count": 39,
+      "tree_sha16": "95852975e0911fe5"
+    },
+    "live_unchanged": true
+  },
+  "checks": {
+    "total_17_entries": true,
+    "win_bt_st_lightgbm": true,
+    "loss_bt_st_lstm": true,
+    "budget_cut_not_loss_not_error": true,
+    "deadline_not_loss_not_error": true,
+    "malformed_is_model_error_not_loss": true,
+    "retry_blocked_tag_preserved": true,
+    "ml_artifact_error_classified": true,
+    "counts_sum_to_17": true
+  },
+  "counts": {
+    "total_entries": 17,
+    "chay_dat": 9,
+    "bi_cat_ngan_sach": 3,
+    "khong_chay_hoac_tre": 2,
+    "loi_model_hoac_http": 3,
+    "core_4_chay_dat": 2,
+    "benchmark_5_bi_cat_ngan_sach": 3,
+    "retry_blocked_by_budget_count": 1
+  },
+  "all_pass": true
+}

@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2027-01-01 21:30:47 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2027-01-01 22:06:48 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -29,7 +29,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11417` — KHOA TRAN 045 RETRY SONG SONG DOI SOAT QD112 VA BO TRUY 4 CAU (2027-01-01)
+**Báo cáo mới nhất:** `V11418` — BANG CHAM TUNG MODEL BI CAT NGAN SACH VA LICH DOI SOAT 0201 (2027-01-01)
 
 ---
 
