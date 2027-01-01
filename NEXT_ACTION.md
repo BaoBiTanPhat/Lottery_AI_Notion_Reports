@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2027-01-01 00:34:59 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2027-01-01 16:54:35 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -29,7 +29,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11411` — BAN GIAO TRANG THAI MN 0101 VA LINK DASHBOARD HERMES CHI DOC (2027-01-01)
+**Báo cáo mới nhất:** `V11412` — KET QUA KY LIVE DAU HERMES V31 MN 0101 VA TONG HOP 6 TUYEN (2027-01-01)
 
 ---
 

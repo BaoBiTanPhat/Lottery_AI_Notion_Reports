@@ -1,0 +1,77 @@
+{
+  "schema": "doi_chieu_dashboard_hermes_sau_cham_mn/1.1",
+  "url": "https://srv2277540.hstgr.cloud/shadow",
+  "date": "2027-01-01",
+  "region": "MN",
+  "updated_at_vn": "2027-01-01T16:52:44+07:00",
+  "post_draw_ready": true,
+  "banner_status": "Đã có kỳ live Hermes v3.1 đã chấm (đối chứng Final A)",
+  "scored_live_cells": 1,
+  "vps_expiry_note": "Hermes hết hạn 15/01/2027 — anh Tân xử lý gia hạn.",
+  "statuses": {
+    "hermes_sealed": {
+      "label": "Hermes đã khóa",
+      "state": "Hermes đã khóa",
+      "tone": "ok",
+      "detail": "Khóa lúc 2027-01-01T15:36:32+07:00 (trước cutoff 15:45:00 VN)"
+    },
+    "final_a_saved": {
+      "label": "Final A đã lưu",
+      "state": "Final A đã lưu",
+      "tone": "ok",
+      "detail": "Lưu lúc 2027-01-01T15:50:09+07:00 (trước giờ xổ 16:15:00 VN; có bằng chứng khóa)"
+    },
+    "scored": {
+      "label": "Đã chấm",
+      "state": "Đã chấm",
+      "tone": "ok",
+      "detail": "Đã chấm ghép cặp sau 16:45:00 VN"
+    }
+  },
+  "cost_summary_usd": 0.084745,
+  "cumulative_live_cost_usd": 0.084745,
+  "comparison_table": [
+    {
+      "metric": "BT (Bạch thủ · kỳ đang chọn · n=1)",
+      "final_a": "Trúng (1/1 · số 16)",
+      "shadow": "Trượt (0/1 · số 52)",
+      "diff": "-1 (Shadow mất)"
+    },
+    {
+      "metric": "ST≥1 (Song thủ chính thức · kỳ đang chọn · n=0)",
+      "final_a": "Thiếu bằng chứng (thiếu khóa 2 số)",
+      "shadow": "Không đủ điều kiện đối chứng",
+      "diff": "Không đủ điều kiện (không tính thua)"
+    },
+    {
+      "metric": "BT lũy kế Hermes v3.1 (mẫu n=1)",
+      "final_a": "1/1",
+      "shadow": "0/1",
+      "diff": "-1"
+    },
+    {
+      "metric": "ST≥1 chính thức lũy kế Hermes v3.1 (mẫu n=0)",
+      "final_a": "Chưa đủ điều kiện mẫu",
+      "shadow": "Chưa đủ điều kiện mẫu",
+      "diff": "Chưa đủ điều kiện mẫu"
+    }
+  ],
+  "checks_1_to_1": {
+    "date_match": true,
+    "region_match": true,
+    "scored_live_cells_eq_1": true,
+    "all_3_statuses_ok": true,
+    "bt_row_final_a_16_match": true,
+    "bt_row_shadow_52_match": true,
+    "bt_row_diff_match": true,
+    "st_row_ineligible_match": true,
+    "cost_match": true
+  },
+  "receipt_refs": {
+    "seal_file_sha256": "ade799ba26b7872048ebf9408d9182d4f57ca228f31fe8717d38aadcd8b0bf5a",
+    "freeze_benchmark_sha256": "bb58a14ea5639e8725be8fd1ffa5fcc0b890cc1dd7db6754f2af139c7f2aa08d",
+    "score_sha256": "761b00418ccfc1f0d70e48e7bf77a950d3f6f682f7bf3021d2469fb02dc91c7d"
+  },
+  "all_checks_pass": true,
+  "note_st_display": "Bang chi doc co y an so #2 ('13') khoi dong ST chinh thuc do MN thieu khoa 2 so; BT khop 1-1 voi goi 3 bien nhan."
+}

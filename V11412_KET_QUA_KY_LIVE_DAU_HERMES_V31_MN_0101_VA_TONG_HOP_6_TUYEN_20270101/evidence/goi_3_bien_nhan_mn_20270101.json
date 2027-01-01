@@ -1,0 +1,442 @@
+{
+  "schema": "hermes_v31_3_receipts_ro_export/1.0",
+  "date": "2027-01-01",
+  "region": "MN",
+  "host": "srv2277540.hstgr.cloud",
+  "gen_out_total_files": 1,
+  "all_3_steps_present": true,
+  "missing_steps": [],
+  "backfill_performed": false,
+  "receipt_1_hermes_seal": {
+    "exists": true,
+    "path": "/var/lib/final-shadow-v3/gen_out/2027-01-01__MN__hermes_v31_receipt.json",
+    "file_sha256": "ade799ba26b7872048ebf9408d9182d4f57ca228f31fe8717d38aadcd8b0bf5a",
+    "runner_version": "3.1.0-hermes-v31-conditional-live",
+    "cell_label": "LIVE_ELIGIBLE",
+    "actual_sealed_at_vn": "2027-01-01T15:36:32+07:00",
+    "cutoff_vn": "2027-01-01T15:45:00+07:00",
+    "sealed_before_cutoff": true,
+    "final_a_ticket_used_as_input": false,
+    "receipt_sha256": "6fcbec62116fa39e5d23be5be74253ece0f9bec69a1eab33f70f2eba66dfc20e",
+    "ml_overall_status": "OK_ALL_4_REAL_ARTIFACTS",
+    "models_9_and_pc2": {
+      "core_4": [
+        {
+          "short_id": "claude-opus-4.6",
+          "model_id": "anthropic/claude-opus-4.6",
+          "group": "priority_day1",
+          "variant": "P0_CLEAN",
+          "status": "OK_LIVE_AI",
+          "parse_status": "PAIR_OK",
+          "pair": [
+            "52",
+            "35"
+          ],
+          "cost_usd": 0.013646,
+          "tokens_in": 1818,
+          "tokens_out": 159,
+          "latency_sec": null,
+          "retries": 0
+        },
+        {
+          "short_id": "gemini-3.5-flash",
+          "model_id": "google/gemini-3.5-flash",
+          "group": "priority_day1",
+          "variant": "P0_CLEAN",
+          "status": "OK_LIVE_AI",
+          "parse_status": "PAIR_OK",
+          "pair": [
+            "35",
+            "52"
+          ],
+          "cost_usd": 0.021709,
+          "tokens_in": 1929,
+          "tokens_out": 1988,
+          "latency_sec": null,
+          "retries": 0
+        },
+        {
+          "short_id": "gpt-5-mini",
+          "model_id": "openai/gpt-5-mini",
+          "group": "priority_day1",
+          "variant": "P0_CLEAN",
+          "status": "OK_LIVE_AI",
+          "parse_status": "PAIR_OK",
+          "pair": [
+            "52",
+            "28"
+          ],
+          "cost_usd": 0.002795,
+          "tokens_in": 1536,
+          "tokens_out": 1146,
+          "latency_sec": null,
+          "retries": 0
+        },
+        {
+          "short_id": "kimi-k2.5",
+          "model_id": "moonshotai/kimi-k2.5",
+          "group": "priority_day1",
+          "variant": "P0_CLEAN",
+          "status": "OK_LIVE_AI",
+          "parse_status": "PAIR_OK",
+          "pair": [
+            "52",
+            "35"
+          ],
+          "cost_usd": 0.012963,
+          "tokens_in": 1671,
+          "tokens_out": 3803,
+          "latency_sec": null,
+          "retries": 0
+        }
+      ],
+      "benchmark_5": [
+        {
+          "short_id": "gpt-oss-120b",
+          "model_id": "openai/gpt-oss-120b",
+          "group": "benchmark_5",
+          "variant": "P0_CLEAN",
+          "status": "MALFORMED_NO_JSON",
+          "parse_status": "MALFORMED_NO_JSON",
+          "pair": null,
+          "cost_usd": 0.000406,
+          "tokens_in": 1583,
+          "tokens_out": 684,
+          "latency_sec": null,
+          "retries": 0
+        },
+        {
+          "short_id": "deepseek-v4-pro",
+          "model_id": "deepseek/deepseek-v4-pro",
+          "group": "benchmark_5",
+          "variant": "P0_CLEAN",
+          "status": "OK_LIVE_AI",
+          "parse_status": "PAIR_OK",
+          "pair": [
+            "16",
+            "52"
+          ],
+          "cost_usd": 0.002345,
+          "tokens_in": 1599,
+          "tokens_out": 64,
+          "latency_sec": null,
+          "retries": 0
+        },
+        {
+          "short_id": "claude-sonnet-5",
+          "model_id": "anthropic/claude-sonnet-5",
+          "group": "benchmark_5",
+          "variant": "P0_CLEAN",
+          "status": "OK_LIVE_AI",
+          "parse_status": "PAIR_OK",
+          "pair": [
+            "35",
+            "52"
+          ],
+          "cost_usd": 0.015963,
+          "tokens_in": 1952,
+          "tokens_out": 1138,
+          "latency_sec": null,
+          "retries": 0
+        },
+        {
+          "short_id": "deepseek-v4.1-flash",
+          "model_id": "deepseek/deepseek-v4.1-flash",
+          "group": "benchmark_5",
+          "variant": "P0_CLEAN",
+          "status": "OK_LIVE_AI",
+          "parse_status": "PAIR_OK",
+          "pair": [
+            "35",
+            "52"
+          ],
+          "cost_usd": 0.001421,
+          "tokens_in": 1600,
+          "tokens_out": 1993,
+          "latency_sec": null,
+          "retries": 0
+        },
+        {
+          "short_id": "gemini-3-flash-preview",
+          "model_id": "google/gemini-3-flash-preview",
+          "group": "benchmark_5",
+          "variant": "P0_CLEAN",
+          "status": "OK_LIVE_AI",
+          "parse_status": "PAIR_OK",
+          "pair": [
+            "35",
+            "52"
+          ],
+          "cost_usd": 0.00134,
+          "tokens_in": 1929,
+          "tokens_out": 106,
+          "latency_sec": null,
+          "retries": 0
+        }
+      ],
+      "opus_pc2": {
+        "model_id": "anthropic/claude-opus-4.6",
+        "raw_status": "OK_LIVE_AI",
+        "detail": {
+          "short_id": "claude-opus-4.6",
+          "model_id": "anthropic/claude-opus-4.6",
+          "group": "priority_day1",
+          "variant": "P_C2_ANCHOR_LOCK_TOP1",
+          "status": "OK_LIVE_AI",
+          "parse_status": "PAIR_OK",
+          "pair": [
+            "52",
+            "16"
+          ],
+          "cost_usd": 0.012157,
+          "tokens_in": 1793,
+          "tokens_out": 107,
+          "latency_sec": null,
+          "retries": 0
+        },
+        "contract_valid": true
+      }
+    },
+    "FS_V31_PRIMARY": {
+      "lo2": [
+        "52",
+        "13"
+      ],
+      "bach_thu": "52",
+      "ranked_top5": [
+        {
+          "tail": "52",
+          "score": 5.25,
+          "voters": [
+            "ai_p0:claude-opus-4.6",
+            "ai_p0:gemini-3.5-flash",
+            "ai_p0:gpt-5-mini",
+            "ai_p0:kimi-k2.5",
+            "ml:lightgbm_meta",
+            "ml:xgboost"
+          ],
+          "indep_fams": [
+            "AI",
+            "ML"
+          ]
+        },
+        {
+          "tail": "13",
+          "score": 2.75,
+          "voters": [
+            "ml:lstm",
+            "ml:random_forest",
+            "ml:xgboost"
+          ],
+          "indep_fams": [
+            "ML"
+          ]
+        },
+        {
+          "tail": "35",
+          "score": 2.5,
+          "voters": [
+            "ai_p0:claude-opus-4.6",
+            "ai_p0:gemini-3.5-flash",
+            "ai_p0:kimi-k2.5"
+          ],
+          "indep_fams": [
+            "AI"
+          ]
+        },
+        {
+          "tail": "16",
+          "score": 1.75,
+          "voters": [
+            "ml:lightgbm_meta",
+            "ml:random_forest"
+          ],
+          "indep_fams": [
+            "ML"
+          ]
+        },
+        {
+          "tail": "59",
+          "score": 1.0,
+          "voters": [
+            "ml:lstm"
+          ],
+          "indep_fams": [
+            "ML"
+          ]
+        }
+      ]
+    },
+    "budget_snapshot": {
+      "ledger_path": "/var/lib/final-shadow-v3/budget/budget_ledger.json",
+      "wave_id": "HERMES-V31-WAVE",
+      "wave_cap_usd": 15.0,
+      "daily_cap_usd": 1.5,
+      "spent_wave_usd": 0.167217,
+      "spent_day_usd": 0.084745,
+      "spent_by_day_usd": {
+        "2026-12-31": 0.082472,
+        "2027-01-01": 0.084745
+      },
+      "inflight_count": 0,
+      "reserved_inflight_wave_usd": 0.0,
+      "reserved_inflight_day_usd": 0.0,
+      "events_count": 20,
+      "denied_count": 0,
+      "updated_at_vn": "2027-01-01T15:36:32+07:00"
+    }
+  },
+  "receipt_2_final_a_freeze": {
+    "exists": true,
+    "path": "/var/lib/final-shadow-v3/scorer_only/benchmarks/2027-01-01__MN__final_v31.json",
+    "file_sha256": "0348f85accf3245799ada795e3214766a44a0ea0c7af6621fa930781c64472bb",
+    "captured_at_vn": "2027-01-01T15:50:09+07:00",
+    "cutoff_vn": "2027-01-01T15:45:00+07:00",
+    "draw_start_vn": "2027-01-01T16:15:00+07:00",
+    "captured_after_cutoff": true,
+    "captured_before_draw": true,
+    "verified_at": null,
+    "lock_proof": null,
+    "lock_rows_count": 1,
+    "lock_locked_at": "2027-01-01T15:43:01+07:00",
+    "lock_before_cutoff": true,
+    "lock_match_bt": true,
+    "lock_match_st": false,
+    "lock_conflict": false,
+    "bach_thu": "16",
+    "lo2": [
+      "16",
+      "13"
+    ],
+    "evidence_tier_bt": "CHUNG_CU_TAI_CUTOFF",
+    "evidence_tier_st": "THAM_DO_TRUOC_XO",
+    "bt_downgrade_reasons": [],
+    "st_downgrade_reasons": [
+      "LOCK_ONLY_COVERS_BT_NOT_ST"
+    ],
+    "benchmark_sha256": "bb58a14ea5639e8725be8fd1ffa5fcc0b890cc1dd7db6754f2af139c7f2aa08d"
+  },
+  "receipt_3_paired_score": {
+    "exists": true,
+    "path": "/var/lib/final-shadow-v3/score_out/2027-01-01__MN__score_v31.json",
+    "score_sha256": "761b00418ccfc1f0d70e48e7bf77a950d3f6f682f7bf3021d2469fb02dc91c7d",
+    "schema": "hermes_v31_vs_final_a_paired_score/1.1",
+    "scorer_patch": "V11410",
+    "bt_official_eligible": true,
+    "bt_official_ineligible_reasons": [],
+    "st_official_eligible": false,
+    "st_official_status": "KHONG_TINH_DO_THIEU_KHOA_2_SO_TRUOC_CUTOFF",
+    "st_official_ineligible_reasons": [
+      "LOCK_ONLY_COVERS_BT_NOT_ST"
+    ],
+    "final_a_vietnix": {
+      "bach_thu": "16",
+      "lo2": [
+        "16",
+        "13"
+      ],
+      "bt_hit": 1,
+      "bt_hit_official": 1,
+      "st_ge1_official": null,
+      "st_official_status": "KHONG_TINH_DO_THIEU_KHOA_2_SO_TRUOC_CUTOFF",
+      "st_ge1_all_bundle": 1,
+      "raw_hits": 2
+    },
+    "FS_V31_PRIMARY": {
+      "lo2": [
+        "52",
+        "13"
+      ],
+      "bt_hit": 0,
+      "bt_hit_official": 0,
+      "st_ge1_official": null,
+      "st_official_status": "KHONG_TINH_DO_THIEU_KHOA_2_SO_TRUOC_CUTOFF",
+      "st_ge1_all_bundle": 1,
+      "raw_hits": 1,
+      "rescued_bt_vs_a": 0,
+      "lost_bt_vs_a": 1,
+      "rescued_st_official_vs_a": null,
+      "lost_st_official_vs_a": null,
+      "rescued_st_all_bundle_vs_a": 0,
+      "lost_st_all_bundle_vs_a": 0,
+      "rescued_vs_a": null,
+      "lost_vs_a": null
+    },
+    "CAND_CAP50_FULL": {
+      "lo2": [
+        "52",
+        "13"
+      ],
+      "bt_hit": 0,
+      "bt_hit_official": 0,
+      "st_ge1_official": null,
+      "st_official_status": "KHONG_TINH_DO_THIEU_KHOA_2_SO_TRUOC_CUTOFF",
+      "st_ge1_all_bundle": 1,
+      "raw_hits": 1,
+      "rescued_bt_vs_a": 0,
+      "lost_bt_vs_a": 1,
+      "rescued_st_official_vs_a": null,
+      "lost_st_official_vs_a": null,
+      "rescued_st_all_bundle_vs_a": 0,
+      "lost_st_all_bundle_vs_a": 0,
+      "rescued_vs_a": null,
+      "lost_vs_a": null
+    },
+    "CAND_CAP50_SLOT2": {
+      "lo2": [
+        "52",
+        "13"
+      ],
+      "bt_hit": 0,
+      "bt_hit_official": 0,
+      "st_ge1_official": null,
+      "st_official_status": "KHONG_TINH_DO_THIEU_KHOA_2_SO_TRUOC_CUTOFF",
+      "st_ge1_all_bundle": 1,
+      "raw_hits": 1,
+      "rescued_bt_vs_a": 0,
+      "lost_bt_vs_a": 1,
+      "rescued_st_official_vs_a": null,
+      "lost_st_official_vs_a": null,
+      "rescued_st_all_bundle_vs_a": 0,
+      "lost_st_all_bundle_vs_a": 0,
+      "rescued_vs_a": null,
+      "lost_vs_a": null
+    },
+    "CAND_PHUC_2FAM": {
+      "lo2": [
+        "52",
+        "13"
+      ],
+      "bt_hit": 0,
+      "bt_hit_official": 0,
+      "st_ge1_official": null,
+      "st_official_status": "KHONG_TINH_DO_THIEU_KHOA_2_SO_TRUOC_CUTOFF",
+      "st_ge1_all_bundle": 1,
+      "raw_hits": 1,
+      "rescued_bt_vs_a": 0,
+      "lost_bt_vs_a": 1,
+      "rescued_st_official_vs_a": null,
+      "lost_st_official_vs_a": null,
+      "rescued_st_all_bundle_vs_a": 0,
+      "lost_st_all_bundle_vs_a": 0,
+      "rescued_vs_a": null,
+      "lost_vs_a": null
+    },
+    "cell_actual_cost_usd": 0.084745,
+    "cell_cost_breakdown": {
+      "core_4_usd": 0.051113,
+      "core_4_calls_with_cost": 4,
+      "benchmark_5_usd": 0.021475,
+      "benchmark_5_calls_with_cost": 5,
+      "opus_pc2_usd": 0.012157,
+      "opus_pc2_calls_with_cost": 1,
+      "calls_with_cost_count": 10,
+      "total_cost_usd": 0.084745
+    },
+    "winning_tails_count": 41,
+    "excluded_bentre_tue_rows": 0,
+    "final_a_reused_existing_freeze": true
+  },
+  "exported_at_vn": "2027-01-01T16:51:38+07:00",
+  "relay_runner_version": "relay_hermes_v31/1.3.1"
+}

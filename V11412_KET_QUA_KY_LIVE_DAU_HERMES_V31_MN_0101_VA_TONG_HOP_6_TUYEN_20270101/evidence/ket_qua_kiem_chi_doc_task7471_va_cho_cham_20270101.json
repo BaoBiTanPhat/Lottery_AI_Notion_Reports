@@ -1,0 +1,136 @@
+{
+  "schema": "kiem_chi_doc_task7471_va_cho_cham/1.0",
+  "checked_at_vn": "2027-01-01T13:54:58+07:00",
+  "api_cost_usd": 0.0,
+  "vps_touched": false,
+  "schedule_changed": false,
+  "relay_rel_path": "docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_hermes_v3_va_mo_goc_20261231/van_hanh_hermes_v31_mot_o_live.py",
+  "relay_runner_version": "relay_hermes_v31/1.3",
+  "relay_sha16_lf": "30455d49a6f20172",
+  "py_compile_ok": true,
+  "has_completeness_fn": true,
+  "no_post_draw_final_backfill": true,
+  "has_cho_ket_qua_gate": true,
+  "task_checks": {
+    "task-7251": {
+      "cron": "36 15 1 1 *",
+      "subcommand": "seal --date 2027-01-01 --region MN",
+      "points_to_exact_file": true,
+      "python_loads_fresh_from_disk_on_trigger": true,
+      "file_version_at_target": "relay_hermes_v31/1.3",
+      "file_sha16_lf_at_target": "30455d49a6f20172"
+    },
+    "task-7352": {
+      "cron": "50 15 1 1 *",
+      "subcommand": "freeze --date 2027-01-01 --region MN",
+      "points_to_exact_file": true,
+      "python_loads_fresh_from_disk_on_trigger": true,
+      "file_version_at_target": "relay_hermes_v31/1.3",
+      "file_sha16_lf_at_target": "30455d49a6f20172"
+    },
+    "task-7471": {
+      "cron": "48 16 1 1 *",
+      "subcommand": "score --date 2027-01-01 --region MN && export-3-receipts --date 2027-01-01 --region MN",
+      "points_to_exact_file": true,
+      "python_loads_fresh_from_disk_on_trigger": true,
+      "file_version_at_target": "relay_hermes_v31/1.3",
+      "file_sha16_lf_at_target": "30455d49a6f20172"
+    }
+  },
+  "dashboard_file_sha16_lf": "5b836985427fc3e0",
+  "dashboard_pending_score_behavior": {
+    "mechanism": "Dashboard đọc trực tiếp sự vắng mặt của tệp scorer/score_out/2027-01-01__MN__score_v31.json (không nhận tín hiệu mạng từ relay Windows).",
+    "window_16_45_to_16_55_vn": "Chờ chấm",
+    "after_16_55_00_vn_without_score_file": "Thiếu bằng chứng (không hiện 0 hay Thua, không cộng mẫu số lũy kế)",
+    "probes": {
+      "16_48_00_trong_cua_so_10_phut": {
+        "checked_at_vn": "2027-01-01T16:48:00+07:00",
+        "step_1_status": "Hermes đã khóa",
+        "step_2_status": "Final A đã lưu",
+        "step_3_status": "Chờ chấm",
+        "step_3_detail": "Chờ đủ kết quả chính thức sau 16:45:00 VN",
+        "bt_row": {
+          "metric": "BT (Bạch thủ · kỳ đang chọn)",
+          "final_a": "Chờ chấm",
+          "shadow": "Chờ chấm",
+          "diff": "Chờ chấm"
+        },
+        "st_row": {
+          "metric": "ST≥1 (Song thủ chính thức · kỳ đang chọn)",
+          "final_a": "Chờ chấm",
+          "shadow": "Chờ chấm",
+          "diff": "Chờ chấm"
+        },
+        "cumulative_scored_live_cells": 0,
+        "shows_false_zero_or_loss": false
+      },
+      "16_55_00_bien_cua_so_10_phut": {
+        "checked_at_vn": "2027-01-01T16:55:00+07:00",
+        "step_1_status": "Hermes đã khóa",
+        "step_2_status": "Final A đã lưu",
+        "step_3_status": "Chờ chấm",
+        "step_3_detail": "Chờ đủ kết quả chính thức sau 16:45:00 VN",
+        "bt_row": {
+          "metric": "BT (Bạch thủ · kỳ đang chọn)",
+          "final_a": "Chờ chấm",
+          "shadow": "Chờ chấm",
+          "diff": "Chờ chấm"
+        },
+        "st_row": {
+          "metric": "ST≥1 (Song thủ chính thức · kỳ đang chọn)",
+          "final_a": "Chờ chấm",
+          "shadow": "Chờ chấm",
+          "diff": "Chờ chấm"
+        },
+        "cumulative_scored_live_cells": 0,
+        "shows_false_zero_or_loss": false
+      },
+      "16_55_01_sau_cua_so_10_phut": {
+        "checked_at_vn": "2027-01-01T16:55:01+07:00",
+        "step_1_status": "Hermes đã khóa",
+        "step_2_status": "Final A đã lưu",
+        "step_3_status": "Thiếu bằng chứng",
+        "step_3_detail": "Thiếu biên nhận chấm hoặc thiếu bước 1/2 sau giờ chấm",
+        "bt_row": {
+          "metric": "BT (Bạch thủ · kỳ đang chọn)",
+          "final_a": "Thiếu bằng chứng",
+          "shadow": "Thiếu bằng chứng",
+          "diff": "Thiếu bằng chứng"
+        },
+        "st_row": {
+          "metric": "ST≥1 (Song thủ chính thức · kỳ đang chọn)",
+          "final_a": "Thiếu bằng chứng",
+          "shadow": "Thiếu bằng chứng",
+          "diff": "Thiếu bằng chứng"
+        },
+        "cumulative_scored_live_cells": 0,
+        "shows_false_zero_or_loss": false
+      }
+    }
+  },
+  "retry_protocol_if_1648_cho_ket_qua": {
+    "owner_of_retry": "Agent Code (do task-7471 là ONE-SHOT, không tự lặp)",
+    "retry_schedule_vn": [
+      "16:53",
+      "17:03",
+      "17:18",
+      "17:33",
+      "17:48",
+      "18:03",
+      "18:18",
+      "18:33",
+      "18:48"
+    ],
+    "hard_stop_vn": "19:00:00",
+    "allowed_commands_only": [
+      "van_hanh_hermes_v31_mot_o_live.py score --date 2027-01-01 --region MN",
+      "van_hanh_hermes_v31_mot_o_live.py export-3-receipts --date 2027-01-01 --region MN"
+    ],
+    "forbidden_on_retry": [
+      "KHÔNG gọi seal sinh lại số",
+      "KHÔNG gọi freeze chụp lại Final A",
+      "KHÔNG sửa/ghi đè 2 tệp bất biến 0400 đã khóa/lưu đúng hạn"
+    ]
+  },
+  "all_pass": true
+}

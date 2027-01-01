@@ -1,0 +1,347 @@
+{
+  "schema": "bang_so_dung_bi_total_loai_va_ca_mat/1.0",
+  "generated_at_vn": "2027-01-01T14:44:48+07:00",
+  "sources": [
+    "docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\tong_luc_vietnix_hermes_final_b_20261231\\ket_qua_doi4_ngon_total_mo_ca_roi_va_don_bien_20261231.json",
+    "docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\sua_chot_freeze_pp1_va_rut_lai_20261231\\ket_qua_doi2_co_che_dem_pp1_cuu_va_mat_437_o_20261231.json"
+  ],
+  "paid_api_cost_usd": 0.0,
+  "vps_touched": false,
+  "table_1_ai_top1_win_dropped_by_total": [
+    {
+      "window": "W_9 (live B-WAVE1)",
+      "n_cells": 9,
+      "total_ai_top1_win_events": 12,
+      "kept_as_total_bt": 0,
+      "dropped_from_bt": 12,
+      "demoted_to_slot2": 1,
+      "out_of_top2_in_top10": 11,
+      "truncated_outside_top10": 0,
+      "total_bt_missed_real_opportunity": 6,
+      "total_bt_also_hit_other_num": 6,
+      "dominant_ml_tree_meta": 12,
+      "dominant_ai_token": 0,
+      "dominant_ml_seq_combo": 0
+    },
+    {
+      "window": "W_126 (cửa sổ sàng lọc)",
+      "n_cells": 126,
+      "total_ai_top1_win_events": 98,
+      "kept_as_total_bt": 8,
+      "dropped_from_bt": 90,
+      "demoted_to_slot2": 6,
+      "out_of_top2_in_top10": 75,
+      "truncated_outside_top10": 9,
+      "total_bt_missed_real_opportunity": 62,
+      "total_bt_also_hit_other_num": 28,
+      "dominant_ml_tree_meta": 75,
+      "dominant_ai_token": 9,
+      "dominant_ml_seq_combo": 6
+    },
+    {
+      "window": "W_302 (ngoài cửa sổ chọn)",
+      "n_cells": 302,
+      "total_ai_top1_win_events": 261,
+      "kept_as_total_bt": 30,
+      "dropped_from_bt": 231,
+      "demoted_to_slot2": 24,
+      "out_of_top2_in_top10": 152,
+      "truncated_outside_top10": 55,
+      "total_bt_missed_real_opportunity": 147,
+      "total_bt_also_hit_other_num": 84,
+      "dominant_ml_tree_meta": 152,
+      "dominant_ai_token": 70,
+      "dominant_ml_seq_combo": 9
+    }
+  ],
+  "table_2_rescue_vs_loss_by_variant": [
+    {
+      "variant": "A_PLUS_FPC (khử cộng đúp trùng)",
+      "source": "DOI_4_PART1",
+      "windows": {
+        "W_302": {
+          "bt_hit": "103/302",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "35/65",
+          "st_off_rescued": 0,
+          "st_off_lost": 0,
+          "st_off_net": 0
+        },
+        "W_126": {
+          "bt_hit": "39/126",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "30/56",
+          "st_off_rescued": 0,
+          "st_off_lost": 0,
+          "st_off_net": 0
+        },
+        "W_9": {
+          "bt_hit": "5/9",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "5/6",
+          "st_off_rescued": 0,
+          "st_off_lost": 0,
+          "st_off_net": 0
+        }
+      }
+    },
+    {
+      "variant": "PHUC_2FAM (slot #2 ≥ 2 họ)",
+      "source": "DOI_4_PART1",
+      "windows": {
+        "W_302": {
+          "bt_hit": "103/302",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "34/65",
+          "st_off_rescued": 1,
+          "st_off_lost": 2,
+          "st_off_net": -1
+        },
+        "W_126": {
+          "bt_hit": "39/126",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "33/56",
+          "st_off_rescued": 5,
+          "st_off_lost": 2,
+          "st_off_net": 3
+        },
+        "W_9": {
+          "bt_hit": "5/9",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "5/6",
+          "st_off_rescued": 0,
+          "st_off_lost": 0,
+          "st_off_net": 0
+        }
+      }
+    },
+    {
+      "variant": "SLOT2_CAP40 (giữ #1, cap40 #2)",
+      "source": "DOI_4_PART1",
+      "windows": {
+        "W_302": {
+          "bt_hit": "103/302",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "36/65",
+          "st_off_rescued": 1,
+          "st_off_lost": 0,
+          "st_off_net": 1
+        },
+        "W_126": {
+          "bt_hit": "39/126",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "31/56",
+          "st_off_rescued": 4,
+          "st_off_lost": 3,
+          "st_off_net": 1
+        },
+        "W_9": {
+          "bt_hit": "5/9",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "5/6",
+          "st_off_rescued": 0,
+          "st_off_lost": 0,
+          "st_off_net": 0
+        }
+      }
+    },
+    {
+      "variant": "FULL_CAP40 (B1)",
+      "source": "DOI_4_PART1",
+      "windows": {
+        "W_302": {
+          "bt_hit": "110/302",
+          "bt_rescued": 14,
+          "bt_lost": 7,
+          "bt_net": 7,
+          "st_off_hit": "36/65",
+          "st_off_rescued": 1,
+          "st_off_lost": 0,
+          "st_off_net": 1
+        },
+        "W_126": {
+          "bt_hit": "38/126",
+          "bt_rescued": 4,
+          "bt_lost": 5,
+          "bt_net": -1,
+          "st_off_hit": "31/56",
+          "st_off_rescued": 4,
+          "st_off_lost": 3,
+          "st_off_net": 1
+        },
+        "W_9": {
+          "bt_hit": "4/9",
+          "bt_rescued": 1,
+          "bt_lost": 2,
+          "bt_net": -1,
+          "st_off_hit": "5/6",
+          "st_off_rescued": 0,
+          "st_off_lost": 0,
+          "st_off_net": 0
+        }
+      }
+    },
+    {
+      "variant": "CAP50_FULL (OFF mặc định)",
+      "source": "DOI_4_MECH_A",
+      "windows": {
+        "W_302": {
+          "bt_hit": "107/302",
+          "bt_rescued": 6,
+          "bt_lost": 2,
+          "bt_net": 4,
+          "st_off_hit": "35/65",
+          "st_off_rescued": 0,
+          "st_off_lost": 0,
+          "st_off_net": 0
+        },
+        "W_126": {
+          "bt_hit": "40/126",
+          "bt_rescued": 1,
+          "bt_lost": 0,
+          "bt_net": 1,
+          "st_off_hit": "34/56",
+          "st_off_rescued": 4,
+          "st_off_lost": 0,
+          "st_off_net": 4
+        },
+        "W_9": {
+          "bt_hit": "5/9",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "5/6",
+          "st_off_rescued": 0,
+          "st_off_lost": 0,
+          "st_off_net": 0
+        }
+      }
+    },
+    {
+      "variant": "CAP50_SLOT2 (giữ #1, cap50 #2)",
+      "source": "DOI_4_MECH_A",
+      "windows": {
+        "W_302": {
+          "bt_hit": "103/302",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "35/65",
+          "st_off_rescued": 0,
+          "st_off_lost": 0,
+          "st_off_net": 0
+        },
+        "W_126": {
+          "bt_hit": "39/126",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "34/56",
+          "st_off_rescued": 4,
+          "st_off_lost": 0,
+          "st_off_net": 4
+        },
+        "W_9": {
+          "bt_hit": "5/9",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "5/6",
+          "st_off_rescued": 0,
+          "st_off_lost": 0,
+          "st_off_net": 0
+        }
+      }
+    },
+    {
+      "variant": "PP1_V1 (RAW_OE_GE3_F85)",
+      "source": "DOI_2_PP1",
+      "windows": {
+        "W_302": {
+          "bt_hit": "111/302",
+          "bt_rescued": 9,
+          "bt_lost": 1,
+          "bt_net": 8,
+          "st_off_hit": "34/65",
+          "st_off_rescued": 1,
+          "st_off_lost": 2,
+          "st_off_net": -1
+        },
+        "W_126": {
+          "bt_hit": "38/126",
+          "bt_rescued": 0,
+          "bt_lost": 1,
+          "bt_net": -1,
+          "st_off_hit": "30/56",
+          "st_off_rescued": 0,
+          "st_off_lost": 0,
+          "st_off_net": 0
+        },
+        "W_9": {
+          "bt_hit": "5/9",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "5/6",
+          "st_off_rescued": 0,
+          "st_off_lost": 0,
+          "st_off_net": 0
+        }
+      }
+    },
+    {
+      "variant": "PP1_V4 (NO_AI_ECHO_GE3_F85, HOLD)",
+      "source": "DOI_2_PP1",
+      "windows": {
+        "W_302": {
+          "bt_hit": "108/302",
+          "bt_rescued": 7,
+          "bt_lost": 2,
+          "bt_net": 5,
+          "st_off_hit": "34/65",
+          "st_off_rescued": 1,
+          "st_off_lost": 2,
+          "st_off_net": -1
+        },
+        "W_126": {
+          "bt_hit": "40/126",
+          "bt_rescued": 1,
+          "bt_lost": 0,
+          "bt_net": 1,
+          "st_off_hit": "31/56",
+          "st_off_rescued": 1,
+          "st_off_lost": 0,
+          "st_off_net": 1
+        },
+        "W_9": {
+          "bt_hit": "5/9",
+          "bt_rescued": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_off_hit": "5/6",
+          "st_off_rescued": 0,
+          "st_off_lost": 0,
+          "st_off_net": 0
+        }
+      }
+    }
+  ]
+}

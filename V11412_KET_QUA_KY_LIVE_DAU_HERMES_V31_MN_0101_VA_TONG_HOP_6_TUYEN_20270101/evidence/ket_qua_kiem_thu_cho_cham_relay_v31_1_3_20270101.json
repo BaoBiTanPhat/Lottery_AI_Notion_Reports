@@ -1,0 +1,49 @@
+{
+  "schema": "kiem_thu_cong_cho_cham_relay_v31_1_3/1.0",
+  "tested_at_vn": "2027-01-01T16:51:30+07:00",
+  "relay_runner_version": "relay_hermes_v31/1.3.1",
+  "relay_sha16_lf": "d913d215168101e3",
+  "api_cost_usd": 0.0,
+  "vps_touched": false,
+  "passed": 4,
+  "total": 4,
+  "all_pass": true,
+  "cases": [
+    {
+      "case": "Ca1_thieu_1_dai_Vinh_Long",
+      "pass": true,
+      "exit_code": 30,
+      "status": "CHO_KET_QUA",
+      "missing": [
+        "Vĩnh Long"
+      ],
+      "vm_calls": 1
+    },
+    {
+      "case": "Ca2_du_3_dai_nhung_Vinh_Long_prize_ok_false",
+      "pass": true,
+      "exit_code": 30,
+      "status": "CHO_KET_QUA",
+      "invalid": [
+        "Vĩnh Long:WRONG_PRIZE_COUNT_10"
+      ],
+      "vm_calls": 1
+    },
+    {
+      "case": "Ca3_thieu_freeze_Final_A_truoc_xo",
+      "pass": true,
+      "exit_code": 20,
+      "status": "MISSING_PRE_DRAW_FINAL_A_FREEZE",
+      "export_kinds": [],
+      "vm_calls": 1
+    },
+    {
+      "case": "Ca4_du_3_dai_va_co_freeze_truoc_xo",
+      "pass": true,
+      "complete": true,
+      "exit_code": 0,
+      "status": "OK_SCORE",
+      "vm_calls": 2
+    }
+  ]
+}

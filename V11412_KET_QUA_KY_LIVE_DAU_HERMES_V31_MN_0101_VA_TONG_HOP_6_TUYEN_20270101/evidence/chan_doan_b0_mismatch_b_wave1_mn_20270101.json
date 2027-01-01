@@ -1,0 +1,142 @@
+{
+  "schema": "chan_doan_b0_mismatch_b_wave1_mn/1.0",
+  "date": "2027-01-01",
+  "region": "MN",
+  "a_live_bundle_id": 1538,
+  "lock_row": {
+    "id": 501,
+    "date": "2027-01-01",
+    "region": "MN",
+    "songthu": "[\"16\"]",
+    "method_label": "MN_BT1_OFFICIAL_V1",
+    "locked_at": "2027-01-01T15:43:01+07:00"
+  },
+  "bundle_notes": "v10782_t10_chot",
+  "bundle_created_at": "2027-01-01 05:15:31",
+  "bundle_updated_at_post_verify": "2027-01-01 16:40:41",
+  "bundle_verified_at": "2027-01-01 16:40:41",
+  "final_a_ranked_numbers_top3": [
+    {
+      "number": "13",
+      "score": 0.2569
+    },
+    {
+      "number": "94",
+      "score": 0.2281
+    },
+    {
+      "number": "16",
+      "score": 0.2245
+    }
+  ],
+  "b0_stage1_raw_sum_top2": [
+    "13",
+    "94"
+  ],
+  "b0_stage2_post_pp1_top2": [
+    "13",
+    "94"
+  ],
+  "b0_pp1_events_count": 0,
+  "b0_stage3_post_v10640_top2": [
+    "13",
+    "94"
+  ],
+  "b0_v10640_applied": false,
+  "final_a_top1_reason_excerpt": "selected 16 because score=0.2245, voters=4, lane_votes={'auto_daily': 4} · GHI ĐÈ: hạng 1 theo điểm là 13 (score=0.2569); bạch thủ ở hạng 3 — V10640 specialist|specialist_votes=4;rank=3;specialists=['claude-opus-4-6', 'claude-sonnet-4-6', 'combo-no-token', 'combo-super', 'gemini-2.5-flash', 'gpt-oss-120b', 'lstm', 'meta-learning']...",
+  "final_a_live_lo2": [
+    "16",
+    "13"
+  ],
+  "final_a_live_xien2": [
+    "13",
+    "94"
+  ],
+  "final_a_live_xien3": [
+    "13",
+    "94",
+    "16"
+  ],
+  "b0_lo2": [
+    "13",
+    "94"
+  ],
+  "root_cause": "B0_MATCHED_STAGE1_AND_STAGE2_EXACTLY_BUT_MISSED_STAGE3_V10640_SPECIALIST_OVERRIDE_PROMOTING_RANK3_16_OVER_RANK1_13",
+  "quarantine_correct": true,
+  "audit_impact": "CACH_LY_DO_B0_LECH_A=1; HOP_LE_DA_CHAM remains 9/45 (no B-WAVE1 runner modified mid-wave)",
+  "hit_trace": {
+    "13": [
+      "Vĩnh Long:Giải tư(62113)",
+      "Vĩnh Long:Giải tư(06913)"
+    ],
+    "16": [
+      "Bình Dương:Giải nhất(92716)"
+    ],
+    "94": []
+  },
+  "scores": {
+    "A_LIVE": {
+      "lo2": [
+        "16",
+        "13"
+      ],
+      "bt_hit": 1,
+      "st_hits": 2,
+      "st_ge1": 1
+    },
+    "B0_A_TRACE": {
+      "lo2": [
+        "13",
+        "94"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "A_FIX": {
+      "lo2": [
+        "13",
+        "94"
+      ],
+      "bt_hit": 1,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B1_D6_CAP40": {
+      "lo2": [
+        "94",
+        "13"
+      ],
+      "bt_hit": 0,
+      "st_hits": 1,
+      "st_ge1": 1
+    },
+    "B2_EQ_ELIG": {
+      "lo2": [
+        "13",
+        "16"
+      ],
+      "bt_hit": 1,
+      "st_hits": 2,
+      "st_ge1": 1
+    },
+    "B2_FIX": {
+      "lo2": [
+        "13",
+        "16"
+      ],
+      "bt_hit": 1,
+      "st_hits": 2,
+      "st_ge1": 1
+    },
+    "B3_CNT_S1": {
+      "lo2": [
+        "13",
+        "16"
+      ],
+      "bt_hit": 1,
+      "st_hits": 2,
+      "st_ge1": 1
+    }
+  }
+}

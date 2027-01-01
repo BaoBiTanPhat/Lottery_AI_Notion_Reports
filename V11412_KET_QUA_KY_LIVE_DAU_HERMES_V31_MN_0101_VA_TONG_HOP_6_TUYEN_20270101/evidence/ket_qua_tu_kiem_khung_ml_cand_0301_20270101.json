@@ -1,0 +1,66 @@
+{
+  "schema": "ket_qua_tu_kiem_khung_ml_cand_0301/1.0",
+  "tested_at_vn": "2027-01-01T14:44:26+07:00",
+  "api_cost_usd": 0.0,
+  "vps_touched": false,
+  "passed": 4,
+  "total": 4,
+  "all_pass": true,
+  "cases": [
+    {
+      "id": "T1_chan_thieu_1_dai_0101_0201",
+      "pass": true,
+      "status": "BLOCKED_INCOMPLETE_0101_0201_DRAWS",
+      "detail": {
+        "complete_slots": 5,
+        "required_slots": 6,
+        "missing": [
+          "2027-01-02__MT__Đắk Nông"
+        ],
+        "invalid": [],
+        "conflict": []
+      }
+    },
+    {
+      "id": "T2_cho_qua_du_6_6_ky",
+      "pass": true,
+      "status": "OK_ALL_6_DRAWS_COMPLETE",
+      "detail": {
+        "complete_slots": 6,
+        "required_slots": 6,
+        "missing": [],
+        "invalid": [],
+        "conflict": []
+      }
+    },
+    {
+      "id": "T3_do_dao_dong_seed_lap_K3",
+      "pass": true,
+      "seeded": {
+        "n_runs": 3,
+        "n_cells": 1,
+        "pure_seed_pair_flip_cells": 0,
+        "slot1_flip_cells": 0,
+        "slot2_flip_cells": 0,
+        "pairwise_agreement_rate": 1.0,
+        "flipped_cell_ids": []
+      },
+      "unseeded": {
+        "n_runs": 3,
+        "n_cells": 1,
+        "pure_seed_pair_flip_cells": 1,
+        "slot1_flip_cells": 1,
+        "slot2_flip_cells": 1,
+        "pairwise_agreement_rate": 0.0,
+        "flipped_cell_ids": [
+          "2027-01-03__MN"
+        ]
+      }
+    },
+    {
+      "id": "T4_ma_tran_tach_bien_dung_1_truc",
+      "pass": true,
+      "bad_contrasts": []
+    }
+  ]
+}
