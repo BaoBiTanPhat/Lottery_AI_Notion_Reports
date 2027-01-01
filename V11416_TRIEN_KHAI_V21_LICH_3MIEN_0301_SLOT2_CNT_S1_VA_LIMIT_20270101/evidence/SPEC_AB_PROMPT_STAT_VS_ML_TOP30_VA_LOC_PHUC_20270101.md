@@ -65,7 +65,7 @@
   - Cả `STAT_TOP30` (`30,03%`), `ML_BACKEND_TOP30` (`29,94%`), lẫn `CONVERGENCE_TOP30` (`30,14%`) đều quanh nền ngẫu nhiên **`30,00%`** trên `HIST_435` (`W_SELECT` & `W_HOLDOUT`). Do đó **không được suy diễn ưu thế độ phủ thô** — câu hỏi thật là: **khi đồng bộ danh sách ứng viên sang `ML_BACKEND_TOP30`, hành vi chọn và kết quả thực của `core_4` LLM có thay đổi có ý nghĩa hay không?**
 - **Trạng thái hiện tại:** `CHƯA_ĐO_ĐƯỢC_0_API` — cần Owner ký QD ngân sách riêng trước khi mở gọi mạng.
 
-### 2.2. Thiết kế ghép cặp đúng 1 biến (kiểm chứng bằng `khung_ab_prompt_stat_vs_ml_top30.py`)
+### 2.2. Thiết kế ghép cặp đúng 1 biến (kiểm chứng bằng `khung_kiem_kho_prompt_stat_vs_ml_top30.py`)
 
 | Thành phần | Giữ cố định hay thay đổi | Chi tiết |
 |---|---|---|
@@ -149,4 +149,4 @@
 ## 4. Ranh giới an toàn & quét bảo mật
 
 - Toàn bộ đầu ra trong thư mục này **không** chứa IPv4, đường dẫn đặc quyền, email, định danh SSH hay khóa API.
-- Tệp dữ liệu kèm theo: `ket_qua_mui3_pilot_log_va_ab_dryrun_20270101.json`, `patch_pilot_v2_1c_run_log_exit_code.diff`, `kiem_thu_pilot_log_exit_code.py`, `khung_ab_prompt_stat_vs_ml_top30.py`.
+- Tệp dữ liệu kèm theo: `ket_qua_mui3_pilot_log_va_ab_dryrun_20270101.json`, `patch_pilot_v2_1c_run_log_exit_code.diff`, `kiem_thu_pilot_log_exit_code.py`, `khung_kiem_kho_prompt_stat_vs_ml_top30.py`.

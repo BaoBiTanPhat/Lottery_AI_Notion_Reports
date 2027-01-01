@@ -49,7 +49,7 @@ Xem nguyên văn đầy đủ (`7.734` ký tự, mốc `2027-01-01 20:05:47 +07:
 - Ghi sổ tương tác `docs/SO_TUONG_TAC_OWNER.md` (append-only `20:05:47 VN`), ghi `QD-112` trong `docs/OWNER_DECISION_LEDGER.json`, đăng ký `TN_20270102_SLOT2_CNT_S1_MT_MB` trong `docs/DANG_KY_THU_NGHIEM.json`.
 - Triển khai `Phiếu v2.1` trên `vietnix` (`cai_phieu_v2_1_hoan_retrain_0301.py --cai`), đặt `task-8520` (`03/01 02:20`) và `task-8521` (`04/01 06:40`).
 - Nâng cấp `relay_hermes_v31/1.4.0`, dựng sidecar `do_tien_slot2_cnt_s1_mt_mb.py`, đặt `9` lịch `ONE-SHOT` `03/01` (`task-8567,8533,8568,8535,8536,8569,8538,8539,8540`).
-- Chạy Mũi 2 (`mui2_hoi_quy_limit_va_2x2_seed_luong.py`, `pre_live==post_live` trên `srv2277540`, xóa sạch `/var/tmp`), Mũi 3 (`patch_pilot_v2_1c_run_log_exit_code.diff`, `khung_ab_prompt_stat_vs_ml_top30.py`, `SPEC_AB...md`), Mũi 4 phản biện mù (`PASS_WITH_NOTES` → đã sửa `4/4 NÊN_SỬA`).
+- Chạy Mũi 2 (`mui2_hoi_quy_limit_va_2x2_seed_luong.py`, `pre_live==post_live` trên `srv2277540`, xóa sạch `/var/tmp`), Mũi 3 (`patch_pilot_v2_1c_run_log_exit_code.diff`, `khung_kiem_kho_prompt_stat_vs_ml_top30.py`, `SPEC_AB...md`), Mũi 4 phản biện mù (`PASS_WITH_NOTES` → đã sửa `4/4 NÊN_SỬA`).
 
 ## 6. Cổng kiểm
 
