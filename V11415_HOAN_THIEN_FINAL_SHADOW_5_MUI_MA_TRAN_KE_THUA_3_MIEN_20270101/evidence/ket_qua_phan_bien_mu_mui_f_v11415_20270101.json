@@ -1,0 +1,45 @@
+{
+  "schema": "blind_critic_mui_f_v11415/1.0",
+  "reviewer": "Mũi F — Blind Critic độc lập (V11415, read-only)",
+  "reviewed_at_vn": "2027-01-01T19:50:59+07:00",
+  "initial_verdict": "PASS_WITH_NOTES",
+  "initial_hard_data_contradictions": [
+    "BUG 1: _arm_row trong tong_hop_bang_do_thong_nhat_va_4_dieu_kien_v11415.py đọc stats.get(split) thay vì (stats.get(name) or {}).get(split) làm rỗng số §3.",
+    "BUG 2: LIVE_B_WAVE1 đọc sc.get('branches') or sc.get('branch_scores') thay vì sc.get('scores') làm rỗng 66/66 dòng hợp lệ trong CSV.",
+    "THIẾU PARTITION: CSV ban đầu thiếu LIVE_PILOT_V21B và ARCHIVE_SV2_WAVE1 (chỉ có 3/5 partition đã khai báo).",
+    "SAI TÊN KHÓA JSON: Mũi B đặt tên khóa f539c_mb_2020_01_01_id31 trong khi giá trị thật là date=2026-01-01, id=31, MB Hà Nội, prize_count=26, has_db_key=False.",
+    "LỆCH ĐẾM NỘI BỘ: criterion_4 JSON ghi '4 mục chặn' trong khi blockers_summary có 7 mục."
+  ],
+  "post_fix_verification": {
+    "post_fix_verified": true,
+    "verified_at_vn": "2027-01-01T19:55:00+07:00",
+    "fixes_applied": {
+      "bug_1_arm_row": "FIXED — _arm_row đọc (stats.get(name) or {}).get(split); §3 JSON/MD điền đủ 13 nhánh số liệu (vd SLOT2_CNT_S1 ALL_435=272/435, W_HOLDOUT=98/159, LOCK_ST=69/111).",
+      "bug_2_live_b_wave1_scores": "FIXED — đọc sc.get('scores'); CSV LIVE_B_WAVE1 72 dòng gồm 66 hợp lệ (CUNG_TRUNG=35, CUNG_TRUOT=29, CUU_KY=1, MAT_KY=1) + 6 cách ly MN 01/01.",
+      "missing_2_partitions": "FIXED — CSV đạt 6.186 dòng tách cứng đủ 5/5 partition (HIST_435=6090, LIVE_HERMES_V31=1, LIVE_B_WAVE1=72, LIVE_PILOT_V21B=14, ARCHIVE_SV2_WAVE1=9).",
+      "id31_key_name_clarification": "FIXED_BY_DISCLOSURE — đính chính rõ trong bang_do_thong_nhat_v11415.{json,md} và REPORT_V11415.md (không chạy lại SSH 10 phút của Mũi B chỉ để đổi tên khóa JSON).",
+      "blocker_count_mismatch": "FIXED — cập nhật '4 mục chặn' -> '7 mục chặn' khớp len(blockers_summary)=7."
+    },
+    "extra_notes_addressed": [
+      "Đã xuất scoring_granularity_rule (4 đơn vị đếm tách biệt từ tuyen3 V11414) vào bang_do_thong_nhat_v11415.{json,md}.",
+      "Đã ghi rõ ngày 2026-12-24 MB và chênh lệch 2026-08-09 MN trong bang_do_thong_nhat_v11415.md và REPORT_V11415.md.",
+      "Đã ghi rõ phân rã W_HOLDOUT theo miền của SLOT2_CNT_S1 (MN -1, MT +4, MB +9) và nhãn REPORT_PROVEN thăm dò.",
+      "Đã kiểm chéo SV2 BTC/ST: 8/9 BT hợp lệ (CUNG_TRUOT=5, CUU_KY=2, MAT_KY=1, KHONG_DU_DIEU_KIEN=1), 6/9 ST hợp lệ (CUNG_TRUNG=4, CUNG_TRUOT=1, MAT_KY=1, KHONG_DU_DIEU_KIEN=3)."
+    ],
+    "residual_notes_unchanged": [
+      "REPORT_PROVEN chưa hiệu chỉnh đa phép thử (16 nhánh) hay VIF cụm ngày.",
+      "21/21 dòng pilot_v2_1b_run_log.jsonl vẫn thiếu exit_code (ghi nhận để vá sau 11/01).",
+      "2 diff patch chỉ ở trạng thái kiểm khô (git apply --check rc=0), chưa áp lên runner live giữa đợt."
+    ]
+  },
+  "security_scan_independent": {
+    "files_scanned": 19,
+    "ipv4_hits": 0,
+    "root_path_hits": 0,
+    "user_host_hits": 0,
+    "email_hits": 0,
+    "api_key_hits": 0,
+    "clean": true
+  },
+  "final_verdict_after_fixes": "PASS_WITH_DISCLOSED_NOTES"
+}

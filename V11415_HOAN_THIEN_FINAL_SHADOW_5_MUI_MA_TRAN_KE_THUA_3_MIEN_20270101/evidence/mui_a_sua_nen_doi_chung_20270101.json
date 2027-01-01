@@ -1,0 +1,648 @@
+{
+  "schema": "mui_a_sua_nen_doi_chung/1.0",
+  "version_tag": "V11415",
+  "generated_at_vn": "2027-01-01T19:35:07+07:00",
+  "paid_api_calls": 0,
+  "live_db_writes": 0,
+  "web_edits": 0,
+  "source_files_modified": 0,
+  "receipts_modified": 0,
+  "a0_reproducible_clean": true,
+  "a0_reproducible_clean_criteria": {
+    "all_8_regression_tests_passed": true,
+    "set_435_zero_mismatch": true,
+    "set_437_zero_mismatch": true,
+    "set_bwave1_12_zero_mismatch": true,
+    "note_bwave1_mt_mb_0101": "2 ô 2027-01-01 MT/MB không có raw source_predictions_json cục bộ; đối chiếu qua seal.json b0_equals_a_live=True",
+    "patch_b_wave1_dry_run_ok": true,
+    "patch_pilot_dry_run_ok": true
+  },
+  "patch_checks": {
+    "b_wave1": {
+      "diff_file": "patch_b_wave1_nv_v_strict_v1_2_5_after_1201.diff",
+      "sha16": "08f6810f0166125a",
+      "rc": 0,
+      "ok": true,
+      "stderr": ""
+    },
+    "pilot": {
+      "diff_file": "patch_pilot_exporter_dynamic_denominator_after_1101.diff",
+      "sha16": "33e8b43ebb595312",
+      "rc": 0,
+      "ok": true,
+      "stderr": ""
+    }
+  },
+  "regression_tests": {
+    "total_tests": 8,
+    "passed_tests": 8,
+    "all_passed": true,
+    "tests": [
+      {
+        "id": "T1",
+        "name": "MN 2027-01-01 (final_bundles.id=1538) — V10640 specialist kích hoạt",
+        "bundle_id": 1538,
+        "old_bug": {
+          "lo2": [
+            "13",
+            "94"
+          ],
+          "exact_match_a_live": false,
+          "v10640_error": "error:TypeError:'int' object is not iterable",
+          "mismatch_cause": "STAGE3_OLD_BUG_SWALLOWED_TYPEERROR"
+        },
+        "new_fix": {
+          "lo2": [
+            "16",
+            "13"
+          ],
+          "a_live_lo2": [
+            "16",
+            "13"
+          ],
+          "exact_match_a_live": true,
+          "v10640_applied": true,
+          "v10640_override_bt": "16",
+          "v10640_reason": "specialist_votes=4;rank=3;score=0.2245",
+          "v10640_specialists_count": 11,
+          "v10640_error": null
+        },
+        "hit_interpretation": "Cả 13 (Vĩnh Long G4×2) và 16 (Bình Dương G1) đều trúng ở MN 01/01; V10640 KHÔNG cứu BT từ thua thành thắng, mà đổi số BT trúng (13 → 16) và nâng số đuôi trúng trong cặp lo2 từ 1/2 lên 2/2. Ô B-WAVE1 MN 01/01 giữ nguyên trạng thái CÁCH LY.",
+        "hit_trace": {
+          "13": [
+            "Vĩnh Long:Giải tư(62113)",
+            "Vĩnh Long:Giải tư(06913)"
+          ],
+          "16": [
+            "Bình Dương:Giải nhất(92716)"
+          ],
+          "94": []
+        },
+        "b_wave1_mn_0101_quarantine_kept": true,
+        "pass": true
+      },
+      {
+        "id": "T2",
+        "name": "MN 2026-12-29, 2026-12-30, 2026-12-31 — không kích hoạt đổi hạng specialist",
+        "rows": [
+          {
+            "date": "2026-12-29",
+            "bundle_id": 1520,
+            "old_bug_error": "error:TypeError:'int' object is not iterable",
+            "new_fix_lo2": [
+              "81",
+              "10"
+            ],
+            "stage2_lo2": [
+              "81",
+              "10"
+            ],
+            "v10640_override_bt": "81",
+            "v10640_applied": false,
+            "exact_match_a_live": true,
+            "ok": true
+          },
+          {
+            "date": "2026-12-30",
+            "bundle_id": 1526,
+            "old_bug_error": "error:TypeError:'int' object is not iterable",
+            "new_fix_lo2": [
+              "75",
+              "45"
+            ],
+            "stage2_lo2": [
+              "75",
+              "45"
+            ],
+            "v10640_override_bt": "75",
+            "v10640_applied": false,
+            "exact_match_a_live": true,
+            "ok": true
+          },
+          {
+            "date": "2026-12-31",
+            "bundle_id": 1532,
+            "old_bug_error": "error:TypeError:'int' object is not iterable",
+            "new_fix_lo2": [
+              "13",
+              "23"
+            ],
+            "stage2_lo2": [
+              "13",
+              "23"
+            ],
+            "v10640_override_bt": "13",
+            "v10640_applied": false,
+            "exact_match_a_live": true,
+            "ok": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "T3",
+        "name": "MT & MB (V10640 tắt) — 0 đổi so với Stage 2",
+        "checked_cells": 6,
+        "rows": [
+          {
+            "date": "2026-12-29",
+            "region": "MT",
+            "bundle_id": 1522,
+            "lo2": [
+              "24",
+              "18"
+            ],
+            "reason": "disabled",
+            "applied": false,
+            "ok": true
+          },
+          {
+            "date": "2026-12-29",
+            "region": "MB",
+            "bundle_id": 1524,
+            "lo2": [
+              "83",
+              "10"
+            ],
+            "reason": "disabled",
+            "applied": false,
+            "ok": true
+          },
+          {
+            "date": "2026-12-30",
+            "region": "MT",
+            "bundle_id": 1528,
+            "lo2": [
+              "76",
+              "38"
+            ],
+            "reason": "disabled",
+            "applied": false,
+            "ok": true
+          },
+          {
+            "date": "2026-12-30",
+            "region": "MB",
+            "bundle_id": 1530,
+            "lo2": [
+              "44",
+              "91"
+            ],
+            "reason": "disabled",
+            "applied": false,
+            "ok": true
+          },
+          {
+            "date": "2026-12-31",
+            "region": "MT",
+            "bundle_id": 1534,
+            "lo2": [
+              "45",
+              "07"
+            ],
+            "reason": "disabled",
+            "applied": false,
+            "ok": true
+          },
+          {
+            "date": "2026-12-31",
+            "region": "MB",
+            "bundle_id": 1536,
+            "lo2": [
+              "80",
+              "82"
+            ],
+            "reason": "disabled",
+            "applied": false,
+            "ok": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "T4",
+        "name": "Thiếu model_daily_eval / 0 specialist đạt ngưỡng (>=35%, n>=5)",
+        "case_empty_mde": {
+          "reason": "no_specialists",
+          "error": null,
+          "lo2": [
+            "13",
+            "94"
+          ],
+          "stage2_lo2": [
+            "13",
+            "94"
+          ]
+        },
+        "case_below_threshold": {
+          "reason": "no_specialists",
+          "error": null,
+          "lo2": [
+            "13",
+            "94"
+          ],
+          "stage2_lo2": [
+            "13",
+            "94"
+          ]
+        },
+        "pass": true
+      },
+      {
+        "id": "T5",
+        "name": "score_breakdown rỗng / thiếu trường — báo trạng thái thiếu tường minh, không sinh cặp rác",
+        "cases": [
+          {
+            "case": "empty_sb",
+            "status": "MISSING_SCORE_BREAKDOWN",
+            "expected": "MISSING_SCORE_BREAKDOWN",
+            "reproduced_lo2": [],
+            "ok": true
+          },
+          {
+            "case": "missing_components",
+            "status": "INVALID_SCORE_BREAKDOWN_ITEM",
+            "expected": "INVALID_SCORE_BREAKDOWN_ITEM",
+            "reproduced_lo2": [],
+            "ok": true
+          },
+          {
+            "case": "bad_component_score",
+            "status": "INVALID_COMPONENT_SCORE",
+            "expected": "INVALID_COMPONENT_SCORE",
+            "reproduced_lo2": [],
+            "ok": true
+          },
+          {
+            "case": "missing_spj",
+            "status": "MISSING_SOURCE_PREDICTIONS_JSON",
+            "expected": "MISSING_SOURCE_PREDICTIONS_JSON",
+            "reproduced_lo2": [],
+            "ok": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "T6",
+        "name": "Kiểm chặt kiểu nv_v — chặn TypeError tường minh (RM-15 hai chiều)",
+        "bad_cases": [
+          {
+            "case": "dict_str_int",
+            "raised_type_error": true,
+            "has_error_code": true,
+            "msg": "B0_TRACE_TYPE_ERROR: nv_v['13'] must be list[str], got int",
+            "ok": true
+          },
+          {
+            "case": "none",
+            "raised_type_error": true,
+            "has_error_code": true,
+            "msg": "B0_TRACE_TYPE_ERROR: nv_v must be dict[str, list[str]], got NoneType",
+            "ok": true
+          },
+          {
+            "case": "list_int",
+            "raised_type_error": true,
+            "has_error_code": true,
+            "msg": "B0_TRACE_TYPE_ERROR: nv_v must be dict[str, list[str]], got list",
+            "ok": true
+          },
+          {
+            "case": "dict_str_list_int",
+            "raised_type_error": true,
+            "has_error_code": true,
+            "msg": "B0_TRACE_TYPE_ERROR: nv_v['13'][0] must be non-empty str, got 1 (int)",
+            "ok": true
+          },
+          {
+            "case": "non_2d_key",
+            "raised_type_error": true,
+            "has_error_code": true,
+            "msg": "B0_TRACE_TYPE_ERROR: nv_v key must be 2-digit str, got '1' (str)",
+            "ok": true
+          },
+          {
+            "case": "missing_ranked_key",
+            "raised_type_error": true,
+            "has_error_code": true,
+            "msg": "B0_TRACE_TYPE_ERROR: ranked number '94' missing from nv_v",
+            "ok": true
+          }
+        ],
+        "positive_control_passed": true,
+        "old_bug_swallowed_typeerror": true,
+        "pass": true
+      },
+      {
+        "id": "T7",
+        "name": "Ca PP-1 thật kích hoạt đổi điểm Stage 1 -> Stage 2 khớp Final A",
+        "matching_real_cases_count": 10,
+        "sample_cases": [
+          {
+            "date": "2026-08-02",
+            "region": "MB",
+            "bundle_id": 635,
+            "stage1_raw_sum_top2": [
+              "52",
+              "73"
+            ],
+            "stage2_post_pp1_top2": [
+              "52",
+              "13"
+            ],
+            "stage3_post_v10640_top2": [
+              "52",
+              "13"
+            ],
+            "a_live_lo2": [
+              "52",
+              "13"
+            ],
+            "pp1_events_count": 1,
+            "pp1_modified_numbers": [
+              "13",
+              "73"
+            ],
+            "v10640_applied": false
+          },
+          {
+            "date": "2026-08-05",
+            "region": "MN",
+            "bundle_id": 649,
+            "stage1_raw_sum_top2": [
+              "25",
+              "62"
+            ],
+            "stage2_post_pp1_top2": [
+              "25",
+              "10"
+            ],
+            "stage3_post_v10640_top2": [
+              "25",
+              "10"
+            ],
+            "a_live_lo2": [
+              "25",
+              "10"
+            ],
+            "pp1_events_count": 1,
+            "pp1_modified_numbers": [
+              "62",
+              "11"
+            ],
+            "v10640_applied": false
+          },
+          {
+            "date": "2026-08-19",
+            "region": "MN",
+            "bundle_id": 730,
+            "stage1_raw_sum_top2": [
+              "02",
+              "56"
+            ],
+            "stage2_post_pp1_top2": [
+              "02",
+              "82"
+            ],
+            "stage3_post_v10640_top2": [
+              "56",
+              "02"
+            ],
+            "a_live_lo2": [
+              "56",
+              "02"
+            ],
+            "pp1_events_count": 1,
+            "pp1_modified_numbers": [
+              "02",
+              "56"
+            ],
+            "v10640_applied": true
+          },
+          {
+            "date": "2026-08-23",
+            "region": "MN",
+            "bundle_id": 754,
+            "stage1_raw_sum_top2": [
+              "73",
+              "46"
+            ],
+            "stage2_post_pp1_top2": [
+              "46",
+              "73"
+            ],
+            "stage3_post_v10640_top2": [
+              "73",
+              "46"
+            ],
+            "a_live_lo2": [
+              "73",
+              "46"
+            ],
+            "pp1_events_count": 1,
+            "pp1_modified_numbers": [
+              "73"
+            ],
+            "v10640_applied": true
+          },
+          {
+            "date": "2026-08-29",
+            "region": "MB",
+            "bundle_id": 793,
+            "stage1_raw_sum_top2": [
+              "91",
+              "68"
+            ],
+            "stage2_post_pp1_top2": [
+              "91",
+              "64"
+            ],
+            "stage3_post_v10640_top2": [
+              "91",
+              "64"
+            ],
+            "a_live_lo2": [
+              "91",
+              "64"
+            ],
+            "pp1_events_count": 1,
+            "pp1_modified_numbers": [
+              "68"
+            ],
+            "v10640_applied": false
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "T8",
+        "name": "Pilot denominator_note động khớp 11/84 & 11/82 (+ biên 0/84, 5/82)",
+        "old_hardcoded_in_live_receipt": "5/84 là hoàn tất REGIME_1 trên kế hoạch gốc 2 model × 42 ô; 5/82 là hoàn tất REGIME_1 sau khi tách riêng 2 cặp REGIME_0 ngày 29/12 MN.",
+        "new_dynamic_11_84_11_82": "11/84 là hoàn tất REGIME_1 trên kế hoạch gốc 2 model × 42 ô; 11/82 là hoàn tất REGIME_1 sau khi tách riêng 2 cặp REGIME_0 ngày 29/12 MN.",
+        "boundary_0_84_0_82": "0/84 là hoàn tất REGIME_1 trên kế hoạch gốc 2 model × 42 ô; 0/82 là hoàn tất REGIME_1 sau khi tách riêng 2 cặp REGIME_0 ngày 29/12 MN.",
+        "boundary_5_84_5_82": "5/84 là hoàn tất REGIME_1 trên kế hoạch gốc 2 model × 42 ô; 5/82 là hoàn tất REGIME_1 sau khi tách riêng 2 cặp REGIME_0 ngày 29/12 MN.",
+        "matches_actual_pilot_json_counts": true,
+        "pass": true
+      }
+    ]
+  },
+  "scans_separate": {
+    "merge_435_and_437": false,
+    "SET_435": {
+      "label": "SET_435 (2026-08-01..2026-12-23, incl. Sat MN)",
+      "total_cells": 435,
+      "raw_spj_checked_cells": 435,
+      "exact_match_raw_spj": 435,
+      "exact_match_raw_spj_pct": 100.0,
+      "seal_receipt_only_matched": 0,
+      "seal_receipt_only_cells": [],
+      "v10640_applied_count": 19,
+      "pp1_stage1_to_stage2_changed_count": 10,
+      "mismatch_count": 0,
+      "mismatch_causes": {},
+      "mismatches": []
+    },
+    "SET_437_BY_WINDOW": {
+      "W_302": {
+        "label": "SET_437_W_302 (2026-08-01..2026-11-14, excl. Sat MN)",
+        "total_cells": 302,
+        "raw_spj_checked_cells": 302,
+        "exact_match_raw_spj": 302,
+        "exact_match_raw_spj_pct": 100.0,
+        "seal_receipt_only_matched": 0,
+        "seal_receipt_only_cells": [],
+        "v10640_applied_count": 14,
+        "pp1_stage1_to_stage2_changed_count": 9,
+        "mismatch_count": 0,
+        "mismatch_causes": {},
+        "mismatches": []
+      },
+      "W_126": {
+        "label": "SET_437_W_126 (2026-11-15..2026-12-28, excl. Sat MN)",
+        "total_cells": 126,
+        "raw_spj_checked_cells": 126,
+        "exact_match_raw_spj": 126,
+        "exact_match_raw_spj_pct": 100.0,
+        "seal_receipt_only_matched": 0,
+        "seal_receipt_only_cells": [],
+        "v10640_applied_count": 0,
+        "pp1_stage1_to_stage2_changed_count": 0,
+        "mismatch_count": 0,
+        "mismatch_causes": {},
+        "mismatches": []
+      },
+      "W_9": {
+        "label": "SET_437_W_9 (2026-12-29..2026-12-31, excl. Sat MN)",
+        "total_cells": 9,
+        "raw_spj_checked_cells": 9,
+        "exact_match_raw_spj": 9,
+        "exact_match_raw_spj_pct": 100.0,
+        "seal_receipt_only_matched": 0,
+        "seal_receipt_only_cells": [],
+        "v10640_applied_count": 0,
+        "pp1_stage1_to_stage2_changed_count": 0,
+        "mismatch_count": 0,
+        "mismatch_causes": {},
+        "mismatches": []
+      }
+    },
+    "SET_437_TOTAL": {
+      "label": "SET_437_TOTAL (W_302+W_126+W_9, NOT merged with 435)",
+      "total_cells": 437,
+      "raw_spj_checked_cells": 437,
+      "exact_match_raw_spj": 437,
+      "exact_match_raw_spj_pct": 100.0,
+      "seal_receipt_only_matched": 0,
+      "seal_receipt_only_cells": [],
+      "v10640_applied_count": 14,
+      "pp1_stage1_to_stage2_changed_count": 9,
+      "mismatch_count": 0,
+      "mismatch_causes": {},
+      "mismatches": []
+    },
+    "SET_BWAVE1_12": {
+      "label": "SET_BWAVE1_12 (2026-12-29..2027-01-01, NEW_FIX)",
+      "total_cells": 12,
+      "raw_spj_checked_cells": 10,
+      "exact_match_raw_spj": 10,
+      "exact_match_raw_spj_pct": 100.0,
+      "seal_receipt_only_matched": 2,
+      "seal_receipt_only_cells": [
+        {
+          "date": "2027-01-01",
+          "region": "MB",
+          "bundle_id": 1542,
+          "seal_b0_equals_a_live": true
+        },
+        {
+          "date": "2027-01-01",
+          "region": "MT",
+          "bundle_id": 1540,
+          "seal_b0_equals_a_live": true
+        }
+      ],
+      "v10640_applied_count": 1,
+      "pp1_stage1_to_stage2_changed_count": 0,
+      "mismatch_count": 0,
+      "mismatch_causes": {},
+      "mismatches": []
+    },
+    "SET_BWAVE1_12_OLD_BUG_COMPARE": {
+      "label": "SET_BWAVE1_12 (2026-12-29..2027-01-01, OLD_BUG)",
+      "total_cells": 12,
+      "raw_spj_checked_cells": 10,
+      "exact_match_raw_spj": 9,
+      "exact_match_raw_spj_pct": 90.0,
+      "seal_receipt_only_matched": 2,
+      "seal_receipt_only_cells": [
+        {
+          "date": "2027-01-01",
+          "region": "MB",
+          "bundle_id": 1542,
+          "seal_b0_equals_a_live": true
+        },
+        {
+          "date": "2027-01-01",
+          "region": "MT",
+          "bundle_id": 1540,
+          "seal_b0_equals_a_live": true
+        }
+      ],
+      "v10640_applied_count": 0,
+      "pp1_stage1_to_stage2_changed_count": 0,
+      "mismatch_count": 1,
+      "mismatch_causes": {
+        "STAGE3_OLD_BUG_SWALLOWED_TYPEERROR": 1
+      },
+      "mismatches": [
+        {
+          "date": "2027-01-01",
+          "region": "MN",
+          "bundle_id": 1538,
+          "status": "OK",
+          "a_live_lo2": [
+            "16",
+            "13"
+          ],
+          "stage1_top2": [
+            "13",
+            "94"
+          ],
+          "stage2_top2": [
+            "13",
+            "94"
+          ],
+          "stage3_top2": [
+            "13",
+            "94"
+          ],
+          "v10640_override_bt": null,
+          "v10640_reason": "error:TypeError:'int' object is not iterable",
+          "v10640_error": "error:TypeError:'int' object is not iterable",
+          "mismatch_cause": "STAGE3_OLD_BUG_SWALLOWED_TYPEERROR"
+        }
+      ]
+    }
+  }
+}

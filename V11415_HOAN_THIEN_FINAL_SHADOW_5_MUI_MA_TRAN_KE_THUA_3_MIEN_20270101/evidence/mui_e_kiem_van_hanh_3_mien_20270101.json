@@ -1,0 +1,742 @@
+{
+  "schema": "mui_e_kiem_van_hanh_3_mien_hermes_v31/1.0",
+  "version_tag": "V11415",
+  "started_at_vn": "2027-01-01T19:33:58+07:00",
+  "finished_at_vn": "2027-01-01T19:35:14+07:00",
+  "relay_runner_version": "relay_hermes_v31/1.3.1",
+  "relay_sha16_lf": "d913d215168101e3",
+  "api_cost_usd": 0.0,
+  "ai_mode_for_e2e_seal": "offline_stub",
+  "ml_artifacts_mode": "4_OF_4_REAL_ARTIFACTS",
+  "sandbox_root_used": "/var/tmp/e2e_3mien_v11415_20270101_193358",
+  "sandbox_exists_after": false,
+  "live_store_unchanged": true,
+  "live_store_pre_counts": {
+    "gen_out": 1,
+    "score_out": 1,
+    "benchmarks": 1,
+    "results": 2,
+    "budget_ledger_sha256": "0e8b186c782afa9c900b229714b78ea70750b30b9a7c0860d305560cdbc6b0ce",
+    "ml_artifacts_count": 28,
+    "ml_artifacts_sha256": "d1881cb3bd2da431447a12efe5039e06144d045c7555cc2c96fdae6be4c284f9"
+  },
+  "live_store_post_counts": {
+    "gen_out": 1,
+    "score_out": 1,
+    "benchmarks": 1,
+    "results": 2,
+    "budget_ledger_sha256": "0e8b186c782afa9c900b229714b78ea70750b30b9a7c0860d305560cdbc6b0ce",
+    "ml_artifacts_count": 28,
+    "ml_artifacts_sha256": "d1881cb3bd2da431447a12efe5039e06144d045c7555cc2c96fdae6be4c284f9"
+  },
+  "passed": 18,
+  "total": 18,
+  "all_pass": true,
+  "mn_tuesday_bentre_exclusion": {
+    "excluded_bentre_tue_rows": 1,
+    "winning_tails_count": 26,
+    "unknown_stations": [],
+    "bt_eligible": true,
+    "st_eligible": false,
+    "target_slot_play": [
+      "Vũng Tàu",
+      "Bạc Liêu"
+    ],
+    "target_slot_excl": [
+      "Bến Tre"
+    ],
+    "pass": true
+  },
+  "cases": [
+    {
+      "scenario": "MISSING_LOCK_OR_FREEZE",
+      "region": "MN",
+      "pass": true,
+      "missing_freeze_rc": 20,
+      "missing_freeze_status": "MISSING_PRE_DRAW_FINAL_A_FREEZE",
+      "backfill_freeze_created": false,
+      "lock_missing_bt_eligible": false,
+      "lock_missing_st_eligible": false,
+      "lock_missing_bt_reasons": [
+        "LOCK_ROW_MISSING"
+      ],
+      "lock_missing_st_reasons": [
+        "LOCK_ROW_MISSING"
+      ],
+      "evidence_summary": "(a) rc=20 `MISSING_PRE_DRAW_FINAL_A_FREEZE`, backfill=False; (b) LOCK_MISSING → bt_elig=False, st_elig=False, n=0"
+    },
+    {
+      "scenario": "MISSING_STATION",
+      "region": "MN",
+      "pass": true,
+      "dropped_station": "Trà Vinh",
+      "score_rc": 30,
+      "status": "CHO_KET_QUA",
+      "score_file_exists": false,
+      "dash_state_wait": "Chờ chấm",
+      "dash_state_missing": "Thiếu bằng chứng",
+      "mb_missing_db_guard_ok": null,
+      "evidence_summary": "thiếu `Trà Vinh` → rc=30 `CHO_KET_QUA`, score_exists=False, dash=`Chờ chấm`/`Thiếu bằng chứng`"
+    },
+    {
+      "scenario": "HAPPY_PATH",
+      "region": "MN",
+      "pass": true,
+      "seal_ml_status": "OK_ALL_4_REAL_ARTIFACTS",
+      "seal_stub_isolated_from_live_dash": true,
+      "fs_v31_lo2": [
+        "82",
+        "13"
+      ],
+      "final_a_lo2": [
+        "16",
+        "13"
+      ],
+      "bt_official_eligible": true,
+      "st_official_eligible": false,
+      "st_official_status": "KHONG_TINH_DO_THIEU_KHOA_2_SO_TRUOC_CUTOFF",
+      "score_sha256": "2837a5ff1b6634510a519b04489423442b8f74aaa8cdd9ee3d6f53b0cec69722",
+      "export_all_3_present": true,
+      "scored_live_cells_cum": 1,
+      "dash_bt_row": {
+        "metric": "BT (Bạch thủ · kỳ đang chọn · n=1)",
+        "final_a": "Trúng (1/1 · số 16)",
+        "shadow": "Trượt (0/1 · số 82)",
+        "diff": "-1 (Shadow mất)"
+      },
+      "dash_st_row": {
+        "metric": "ST≥1 (Song thủ chính thức · kỳ đang chọn · n=0)",
+        "final_a": "Thiếu bằng chứng (thiếu khóa 2 số)",
+        "shadow": "Không đủ điều kiện đối chứng",
+        "diff": "Không đủ điều kiện (không tính thua)"
+      },
+      "evidence_summary": "4/4 ML thật + stub isolated=True; BT_elig=True, ST_elig=False, 3 receipts OK, dash khớp 1-1 (`-1 (Shadow mất)` / `Không đủ điều kiện (không tính thua)`)"
+    },
+    {
+      "scenario": "IDEMPOTENT_RESCORE",
+      "region": "MN",
+      "pass": true,
+      "exit_code": 0,
+      "reused_existing_score": true,
+      "score_sha256_unchanged": true,
+      "gen_out_sha256_unchanged": true,
+      "evidence_summary": "reused=True, score_sha_same=True, gen_sha_same=True"
+    },
+    {
+      "scenario": "SCORER_FAULT_FAIL_CLOSED",
+      "region": "MN",
+      "pass": true,
+      "remote_score_rc": 1,
+      "relay_exit_code": 1,
+      "relay_status": "SCORE_RC_1",
+      "fault_token": "SyntaxError",
+      "evidence_summary": "injected `SyntaxError` → remote_rc=1, relay_rc=1 `SCORE_RC_1`"
+    },
+    {
+      "scenario": "OVERLAP_LOCK_GUARD",
+      "region": "MN",
+      "pass": true,
+      "exit_code": 2,
+      "relay_status": "OVERLAP_LOCK_HELD",
+      "normalized_label": "OVERLAP_SKIPPED_LOCK_HELD",
+      "log_entries": 1,
+      "double_run_count": 0,
+      "evidence_summary": "lock_held → rc=2 `OVERLAP_SKIPPED_LOCK_HELD`, double_run=0"
+    },
+    {
+      "scenario": "MISSING_LOCK_OR_FREEZE",
+      "region": "MT",
+      "pass": true,
+      "missing_freeze_rc": 20,
+      "missing_freeze_status": "MISSING_PRE_DRAW_FINAL_A_FREEZE",
+      "backfill_freeze_created": false,
+      "lock_missing_bt_eligible": false,
+      "lock_missing_st_eligible": false,
+      "lock_missing_bt_reasons": [
+        "LOCK_ROW_MISSING"
+      ],
+      "lock_missing_st_reasons": [
+        "LOCK_ROW_MISSING"
+      ],
+      "evidence_summary": "(a) rc=20 `MISSING_PRE_DRAW_FINAL_A_FREEZE`, backfill=False; (b) LOCK_MISSING → bt_elig=False, st_elig=False, n=0"
+    },
+    {
+      "scenario": "MISSING_STATION",
+      "region": "MT",
+      "pass": true,
+      "dropped_station": "Ninh Thuận",
+      "score_rc": 30,
+      "status": "CHO_KET_QUA",
+      "score_file_exists": false,
+      "dash_state_wait": "Chờ chấm",
+      "dash_state_missing": "Thiếu bằng chứng",
+      "mb_missing_db_guard_ok": null,
+      "evidence_summary": "thiếu `Ninh Thuận` → rc=30 `CHO_KET_QUA`, score_exists=False, dash=`Chờ chấm`/`Thiếu bằng chứng`"
+    },
+    {
+      "scenario": "HAPPY_PATH",
+      "region": "MT",
+      "pass": true,
+      "seal_ml_status": "OK_ALL_4_REAL_ARTIFACTS",
+      "seal_stub_isolated_from_live_dash": true,
+      "fs_v31_lo2": [
+        "96",
+        "78"
+      ],
+      "final_a_lo2": [
+        "78",
+        "44"
+      ],
+      "bt_official_eligible": true,
+      "st_official_eligible": true,
+      "st_official_status": "DU_DIEU_KIEN_CHINH_THUC",
+      "score_sha256": "41331c667683545ec6179de7a723bea3b67529ab7c5d92d01a4d3ab18c0cd170",
+      "export_all_3_present": true,
+      "scored_live_cells_cum": 2,
+      "dash_bt_row": {
+        "metric": "BT (Bạch thủ · kỳ đang chọn · n=1)",
+        "final_a": "Trượt (0/1 · số 78)",
+        "shadow": "Trượt (0/1 · số 96)",
+        "diff": "0 (Hòa)"
+      },
+      "dash_st_row": {
+        "metric": "ST≥1 (Song thủ chính thức · kỳ đang chọn · n=1)",
+        "final_a": "Trượt (0/1 · cặp 78-44)",
+        "shadow": "Trượt (0/1 · cặp 96-78)",
+        "diff": "0 (Hòa)"
+      },
+      "evidence_summary": "4/4 ML thật + stub isolated=True; BT_elig=True, ST_elig=True, 3 receipts OK, dash khớp 1-1 (`0 (Hòa)` / `0 (Hòa)`)"
+    },
+    {
+      "scenario": "IDEMPOTENT_RESCORE",
+      "region": "MT",
+      "pass": true,
+      "exit_code": 0,
+      "reused_existing_score": true,
+      "score_sha256_unchanged": true,
+      "gen_out_sha256_unchanged": true,
+      "evidence_summary": "reused=True, score_sha_same=True, gen_sha_same=True"
+    },
+    {
+      "scenario": "SCORER_FAULT_FAIL_CLOSED",
+      "region": "MT",
+      "pass": true,
+      "remote_score_rc": 1,
+      "relay_exit_code": 1,
+      "relay_status": "SCORE_RC_1",
+      "fault_token": "ZeroDivisionError",
+      "evidence_summary": "injected `ZeroDivisionError` → remote_rc=1, relay_rc=1 `SCORE_RC_1`"
+    },
+    {
+      "scenario": "OVERLAP_LOCK_GUARD",
+      "region": "MT",
+      "pass": true,
+      "exit_code": 2,
+      "relay_status": "OVERLAP_LOCK_HELD",
+      "normalized_label": "OVERLAP_SKIPPED_LOCK_HELD",
+      "log_entries": 1,
+      "double_run_count": 0,
+      "evidence_summary": "lock_held → rc=2 `OVERLAP_SKIPPED_LOCK_HELD`, double_run=0"
+    },
+    {
+      "scenario": "MISSING_LOCK_OR_FREEZE",
+      "region": "MB",
+      "pass": true,
+      "missing_freeze_rc": 20,
+      "missing_freeze_status": "MISSING_PRE_DRAW_FINAL_A_FREEZE",
+      "backfill_freeze_created": false,
+      "lock_missing_bt_eligible": false,
+      "lock_missing_st_eligible": false,
+      "lock_missing_bt_reasons": [
+        "LOCK_ROW_MISSING"
+      ],
+      "lock_missing_st_reasons": [
+        "LOCK_ROW_MISSING"
+      ],
+      "evidence_summary": "(a) rc=20 `MISSING_PRE_DRAW_FINAL_A_FREEZE`, backfill=False; (b) LOCK_MISSING → bt_elig=False, st_elig=False, n=0"
+    },
+    {
+      "scenario": "MISSING_STATION",
+      "region": "MB",
+      "pass": true,
+      "dropped_station": "Hải Phòng",
+      "score_rc": 30,
+      "status": "CHO_KET_QUA",
+      "score_file_exists": false,
+      "dash_state_wait": "Chờ chấm",
+      "dash_state_missing": "Thiếu bằng chứng",
+      "mb_missing_db_guard_ok": true,
+      "evidence_summary": "thiếu `Hải Phòng` → rc=30 `CHO_KET_QUA`, score_exists=False, dash=`Chờ chấm`/`Thiếu bằng chứng` (+ thiếu ĐB rc=30)"
+    },
+    {
+      "scenario": "HAPPY_PATH",
+      "region": "MB",
+      "pass": true,
+      "seal_ml_status": "OK_ALL_4_REAL_ARTIFACTS",
+      "seal_stub_isolated_from_live_dash": true,
+      "fs_v31_lo2": [
+        "93",
+        "19"
+      ],
+      "final_a_lo2": [
+        "19",
+        "34"
+      ],
+      "bt_official_eligible": true,
+      "st_official_eligible": true,
+      "st_official_status": "DU_DIEU_KIEN_CHINH_THUC",
+      "score_sha256": "108a5cb4307bdf228aee3c2a4e5991c5e3f17012cab2c724064ee8b924303171",
+      "export_all_3_present": true,
+      "scored_live_cells_cum": 3,
+      "dash_bt_row": {
+        "metric": "BT (Bạch thủ · kỳ đang chọn · n=1)",
+        "final_a": "Trượt (0/1 · số 19)",
+        "shadow": "Trượt (0/1 · số 93)",
+        "diff": "0 (Hòa)"
+      },
+      "dash_st_row": {
+        "metric": "ST≥1 (Song thủ chính thức · kỳ đang chọn · n=1)",
+        "final_a": "Trượt (0/1 · cặp 19-34)",
+        "shadow": "Trượt (0/1 · cặp 93-19)",
+        "diff": "0 (Hòa)"
+      },
+      "evidence_summary": "4/4 ML thật + stub isolated=True; BT_elig=True, ST_elig=True, 3 receipts OK, dash khớp 1-1 (`0 (Hòa)` / `0 (Hòa)`)"
+    },
+    {
+      "scenario": "IDEMPOTENT_RESCORE",
+      "region": "MB",
+      "pass": true,
+      "exit_code": 0,
+      "reused_existing_score": true,
+      "score_sha256_unchanged": true,
+      "gen_out_sha256_unchanged": true,
+      "evidence_summary": "reused=True, score_sha_same=True, gen_sha_same=True"
+    },
+    {
+      "scenario": "SCORER_FAULT_FAIL_CLOSED",
+      "region": "MB",
+      "pass": true,
+      "remote_score_rc": 1,
+      "relay_exit_code": 1,
+      "relay_status": "SCORE_RC_1",
+      "fault_token": "SANDBOX_FAULT_INJECTED",
+      "evidence_summary": "injected `SANDBOX_FAULT_INJECTED` → remote_rc=1, relay_rc=1 `SCORE_RC_1`"
+    },
+    {
+      "scenario": "OVERLAP_LOCK_GUARD",
+      "region": "MB",
+      "pass": true,
+      "exit_code": 2,
+      "relay_status": "OVERLAP_LOCK_HELD",
+      "normalized_label": "OVERLAP_SKIPPED_LOCK_HELD",
+      "log_entries": 1,
+      "double_run_count": 0,
+      "evidence_summary": "lock_held → rc=2 `OVERLAP_SKIPPED_LOCK_HELD`, double_run=0"
+    }
+  ],
+  "audit": {
+    "coverage_4_streams": {
+      "Hermes_v31": {
+        "MN": {
+          "status_label": "ĐÃ_CHẤM",
+          "planned": 1,
+          "ran": 1,
+          "valid_bt": 1,
+          "valid_st": 0,
+          "quarantined": 0,
+          "errors": 0,
+          "not_run": 0,
+          "note": "ONE-SHOT 2027-01-01; BT đủ điều kiện (khóa 1 số), ST KHÔNG_ĐỦ_CHỨNG_CỨ (LOCK_ONLY_COVERS_BT_NOT_ST); preflight 2026-12-31 tách riêng"
+        },
+        "MT": {
+          "status_label": "KHÔNG_LÊN_LỊCH",
+          "planned": 0,
+          "ran": 0,
+          "valid_bt": 0,
+          "valid_st": 0,
+          "quarantined": 0,
+          "errors": 0,
+          "not_run": 0,
+          "note": "Chưa mở lịch live; đã kiểm diễn tập E2E sandbox 2027-01-01 (4/4 ML thật, $0 API)"
+        },
+        "MB": {
+          "status_label": "KHÔNG_LÊN_LỊCH",
+          "planned": 0,
+          "ran": 0,
+          "valid_bt": 0,
+          "valid_st": 0,
+          "quarantined": 0,
+          "errors": 0,
+          "not_run": 0,
+          "note": "Chưa mở lịch live; đã kiểm diễn tập E2E sandbox 2027-01-01 (4/4 ML thật, $0 API)"
+        }
+      },
+      "B_WAVE1": {
+        "MN": {
+          "status_label": "CÁCH_LY",
+          "planned": 15,
+          "ran": 4,
+          "valid_bt": 3,
+          "valid_st": 3,
+          "quarantined": 1,
+          "errors": 0,
+          "not_run": 11,
+          "note": "2026-12-29..2027-01-12; ngày 2027-01-01 MN lệch B0 (V10640 specialist)"
+        },
+        "MT": {
+          "status_label": "ĐÃ_CHẤM",
+          "planned": 15,
+          "ran": 4,
+          "valid_bt": 4,
+          "valid_st": 4,
+          "quarantined": 0,
+          "errors": 0,
+          "not_run": 11,
+          "note": "2026-12-29..2027-01-12"
+        },
+        "MB": {
+          "status_label": "ĐÃ_CHẤM",
+          "planned": 15,
+          "ran": 4,
+          "valid_bt": 4,
+          "valid_st": 4,
+          "quarantined": 0,
+          "errors": 0,
+          "not_run": 11,
+          "note": "2026-12-29..2027-01-12"
+        }
+      },
+      "Pilot_v2_1b": {
+        "MN": {
+          "status_label": "ĐÃ_CHẤM",
+          "planned": 28,
+          "ran": 5,
+          "valid_bt": 3,
+          "valid_st": 3,
+          "quarantined": 2,
+          "errors": 0,
+          "not_run": 23,
+          "note": "REGIME_1 Opus=3/13; REGIME_0 cách ly=2"
+        },
+        "MT": {
+          "status_label": "LỖI_CHẠY",
+          "planned": 28,
+          "ran": 5,
+          "valid_bt": 4,
+          "valid_st": 4,
+          "quarantined": 0,
+          "errors": 1,
+          "not_run": 23,
+          "note": "REGIME_1 Opus=4/14; gpt-oss-120b PAUSED (1 cặp lỗi truncate ở MT)"
+        },
+        "MB": {
+          "status_label": "ĐÃ_CHẤM",
+          "planned": 28,
+          "ran": 4,
+          "valid_bt": 4,
+          "valid_st": 4,
+          "quarantined": 0,
+          "errors": 0,
+          "not_run": 24,
+          "note": "REGIME_1 Opus=4/14; REGIME_0 cách ly=0"
+        }
+      },
+      "SV2_WAVE1": {
+        "MN": {
+          "status_label": "KHÔNG_ĐỦ_CHỨNG_CỨ",
+          "planned": 15,
+          "ran": 3,
+          "valid_bt": 2,
+          "valid_st": 0,
+          "quarantined": 0,
+          "errors": 0,
+          "not_run": 12,
+          "note": "2026-12-26..2026-12-28 (đã dừng từ 29/12); thiếu chứng cứ BT=1, ST=3"
+        },
+        "MT": {
+          "status_label": "ĐÃ_CHẤM",
+          "planned": 15,
+          "ran": 3,
+          "valid_bt": 3,
+          "valid_st": 3,
+          "quarantined": 0,
+          "errors": 0,
+          "not_run": 12,
+          "note": "2026-12-26..2026-12-28 (đã dừng từ 29/12); thiếu chứng cứ BT=0, ST=0"
+        },
+        "MB": {
+          "status_label": "ĐÃ_CHẤM",
+          "planned": 15,
+          "ran": 3,
+          "valid_bt": 3,
+          "valid_st": 3,
+          "quarantined": 0,
+          "errors": 0,
+          "not_run": 12,
+          "note": "2026-12-26..2026-12-28 (đã dừng từ 29/12); thiếu chứng cứ BT=0, ST=0"
+        }
+      }
+    },
+    "ledger_and_log_audit": {
+      "hermes_v31": {
+        "ledger_path": "/var/lib/final-shadow-v3/budget/budget_ledger.json",
+        "settle_events_count": 20,
+        "total_events_count": 20,
+        "sum_settle_usd": 0.167217,
+        "spent_wave_usd": 0.167217,
+        "diff_usd": 0.0,
+        "reconciled_exact": true,
+        "by_tag": {
+          "PREFLIGHT_NOT_LIVE_CELL": {
+            "count": 10,
+            "sum_usd": 0.082472,
+            "day_keys": [
+              "2026-12-31"
+            ],
+            "models": [
+              "deepseek-v4-pro",
+              "gemini-3-flash-preview",
+              "gpt-oss-120b",
+              "claude-opus-4.6",
+              "gemini-3.5-flash",
+              "deepseek-v4.1-flash",
+              "gpt-5-mini",
+              "claude-sonnet-5",
+              "kimi-k2.5",
+              "claude-opus-4.6"
+            ]
+          },
+          "live": {
+            "count": 10,
+            "sum_usd": 0.084745,
+            "day_keys": [
+              "2027-01-01"
+            ],
+            "models": [
+              "deepseek-v4-pro",
+              "gemini-3-flash-preview",
+              "gpt-oss-120b",
+              "claude-opus-4.6",
+              "gemini-3.5-flash",
+              "deepseek-v4.1-flash",
+              "gpt-5-mini",
+              "kimi-k2.5",
+              "claude-sonnet-5",
+              "claude-opus-4.6"
+            ]
+          }
+        },
+        "preflight_receipts": [
+          {
+            "name": "preflight_e2e_20261231_MN.json",
+            "date": "2026-12-31",
+            "region": "MN",
+            "cell_label": "PREFLIGHT_NOT_LIVE_CELL",
+            "actual_sealed_at_vn": "2026-12-31T23:24:58+07:00",
+            "ai_cost_sum": 0.082472,
+            "calls_with_cost": 10
+          }
+        ],
+        "preflight_sum_usd": 0.082472,
+        "live_mn_20270101_cost_usd": 0.084745,
+        "preflight_plus_live_eq_spent": true,
+        "inflight_reservations_count": 0,
+        "denied_count": 0,
+        "vps_repeating_timers_matched": [],
+        "relay_run_log_count": 9,
+        "relay_missing_exit_code_count": 0,
+        "relay_nonzero_exit_entries": [
+          {
+            "cmd": "score",
+            "date": "2027-01-01",
+            "region": "MN",
+            "started_at_vn": "2027-01-01T16:48:49+07:00",
+            "exit_code": 1,
+            "summary_status": "SCORE_RC_1"
+          }
+        ]
+      },
+      "pilot_v2_1b": {
+        "budget_state_path": "docs/phien_20261223/sandbox_pilot_c_prompt/runs/wave_20261229/budget/budget_state.json",
+        "settle_pair_events_count": 20,
+        "pre_official_settle_count": 6,
+        "pre_official_sum_usd": 0.63960353,
+        "official_settle_count": 14,
+        "official_sum_usd": 2.57278245,
+        "sum_settle_pair_usd": 3.21238598,
+        "spent_actual_usd": 3.21238598,
+        "diff_usd": 0.0,
+        "reconciled_exact": true,
+        "paused_models": {
+          "gpt-oss-120b": "TRUNCATED_LENGTH_P_FINAL_GOC_AWAIT_DECISION"
+        },
+        "opened_half_pairs": 0,
+        "cost_unknown_halted": false,
+        "run_log_count": 21,
+        "run_log_missing_exit_code_count": 21,
+        "run_log_exit_code_flag": "THIẾU_EXIT_CODE_TRONG_LOG",
+        "run_log_missing_exit_code_entries": [
+          {
+            "cmd": "extract-and-seal",
+            "date": "2026-12-29",
+            "region": "MN",
+            "started_at_vn": "2026-12-29T15:18:40+07:00",
+            "status": "NOTHING_TODO"
+          },
+          {
+            "cmd": "extract-and-seal",
+            "date": "2026-12-29",
+            "region": "MT",
+            "started_at_vn": "2026-12-29T16:38:40+07:00",
+            "status": "WAIT_UPSTREAM_MN_RESULTS"
+          },
+          {
+            "cmd": "extract-and-seal",
+            "date": "2026-12-29",
+            "region": "MT",
+            "started_at_vn": "2026-12-29T16:47:01+07:00",
+            "status": "EXECUTED_OFFICIAL_V2_1B"
+          },
+          {
+            "cmd": "extract-and-seal",
+            "date": "2026-12-29",
+            "region": "MB",
+            "started_at_vn": "2026-12-29T17:38:37+07:00",
+            "status": "EXECUTED_OFFICIAL_V2_1B"
+          },
+          {
+            "cmd": "score-day",
+            "date": "2026-12-29",
+            "region": null,
+            "started_at_vn": "2026-12-29T18:57:33+07:00",
+            "status": "SCORED"
+          },
+          {
+            "cmd": "score-day",
+            "date": "2026-12-29",
+            "region": null,
+            "started_at_vn": "2026-12-29T18:57:52+07:00",
+            "status": "SCORED"
+          },
+          {
+            "cmd": "score-day",
+            "date": "2026-12-29",
+            "region": null,
+            "started_at_vn": "2026-12-29T19:28:09+07:00",
+            "status": "SCORED"
+          },
+          {
+            "cmd": "score-day",
+            "date": "2026-12-29",
+            "region": null,
+            "started_at_vn": "2026-12-29T19:51:43+07:00",
+            "status": "SCORED"
+          },
+          {
+            "cmd": "extract-and-seal",
+            "date": "2026-12-30",
+            "region": "MN",
+            "started_at_vn": "2026-12-30T15:18:47+07:00",
+            "status": "EXECUTED_OFFICIAL_V2_1B"
+          },
+          {
+            "cmd": "extract-and-seal",
+            "date": "2026-12-30",
+            "region": "MT",
+            "started_at_vn": "2026-12-30T16:38:37+07:00",
+            "status": "EXECUTED_OFFICIAL_V2_1B"
+          },
+          {
+            "cmd": "extract-and-seal",
+            "date": "2026-12-30",
+            "region": "MB",
+            "started_at_vn": "2026-12-30T17:38:39+07:00",
+            "status": "EXECUTED_OFFICIAL_V2_1B"
+          },
+          {
+            "cmd": "score-day",
+            "date": "2026-12-30",
+            "region": null,
+            "started_at_vn": "2026-12-30T18:57:33+07:00",
+            "status": "SCORED"
+          },
+          {
+            "cmd": "score-day",
+            "date": "2026-12-30",
+            "region": null,
+            "started_at_vn": "2026-12-30T23:10:45+07:00",
+            "status": "SCORED"
+          },
+          {
+            "cmd": "extract-and-seal",
+            "date": "2026-12-31",
+            "region": "MN",
+            "started_at_vn": "2026-12-31T15:18:38+07:00",
+            "status": "EXECUTED_OFFICIAL_V2_1B"
+          },
+          {
+            "cmd": "extract-and-seal",
+            "date": "2026-12-31",
+            "region": "MT",
+            "started_at_vn": "2026-12-31T16:39:21+07:00",
+            "status": "EXECUTED_OFFICIAL_V2_1B"
+          },
+          {
+            "cmd": "extract-and-seal",
+            "date": "2026-12-31",
+            "region": "MB",
+            "started_at_vn": "2026-12-31T17:38:33+07:00",
+            "status": "EXECUTED_OFFICIAL_V2_1B"
+          },
+          {
+            "cmd": "score-day",
+            "date": "2026-12-31",
+            "region": null,
+            "started_at_vn": "2026-12-31T18:57:33+07:00",
+            "status": "SCORED"
+          },
+          {
+            "cmd": "extract-and-seal",
+            "date": "2027-01-01",
+            "region": "MN",
+            "started_at_vn": "2027-01-01T15:18:11+07:00",
+            "status": "EXECUTED_OFFICIAL_V2_1B"
+          },
+          {
+            "cmd": "extract-and-seal",
+            "date": "2027-01-01",
+            "region": "MT",
+            "started_at_vn": "2027-01-01T16:38:36+07:00",
+            "status": "EXECUTED_OFFICIAL_V2_1B"
+          },
+          {
+            "cmd": "extract-and-seal",
+            "date": "2027-01-01",
+            "region": "MB",
+            "started_at_vn": "2027-01-01T17:38:37+07:00",
+            "status": "EXECUTED_OFFICIAL_V2_1B"
+          },
+          {
+            "cmd": "score-day",
+            "date": "2027-01-01",
+            "region": null,
+            "started_at_vn": "2027-01-01T18:58:05+07:00",
+            "status": "SCORED"
+          }
+        ]
+      },
+      "b_wave1": {
+        "run_log_count": 23,
+        "run_log_missing_exit_code_count": 0,
+        "run_log_nonzero_exit_count": 0,
+        "seal_files_count": 12,
+        "score_files_count": 12,
+        "invalid_files_count": 0,
+        "valid_cells_count": 11,
+        "quarantined_cells_count": 1,
+        "not_run_cells_count": 33,
+        "note_missing_first_seal_log": "2026-12-29 MN auto-seal chạy trước khi logger v1.2.2 bắt đầu ghi dòng đầu (auto-score MN 29/12), nhưng tệp __seal.json và __score_v1.json đều đủ 12/12."
+      }
+    }
+  }
+}

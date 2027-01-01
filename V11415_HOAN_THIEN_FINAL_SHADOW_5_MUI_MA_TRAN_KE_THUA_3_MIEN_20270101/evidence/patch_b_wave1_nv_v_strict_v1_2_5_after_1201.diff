@@ -1,0 +1,74 @@
+diff --git a/docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/chay_ung_vien_b_song_song.py b/docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/chay_ung_vien_b_song_song.py
+--- a/docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/chay_ung_vien_b_song_song.py
++++ b/docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/chay_ung_vien_b_song_song.py
+@@ -46,5 +46,5 @@
+ RUN_ID = "B-WAVE1"
+ SPEC_VERSION = "B-WAVE1-LOCKED-v1.1"
+-RUNNER_VERSION = "1.2.4"
++RUNNER_VERSION = "1.2.5"
+ WAVE_START_DATE = "2026-12-29"
+ WAVE_PLANNED_DAYS = 15
+@@ -161,4 +161,45 @@
+ 
+ 
++def validate_v10640_inputs(
++    ranked_v: Any,
++    nv_v: Any,
++    nb_v: Any,
++) -> Tuple[List[Tuple[str, float]], Dict[str, List[str]], Dict[str, List[Dict[str, Any]]]]:
++    """Kiem chat kieu dau vao V10640; nem TypeError('B0_TRACE_TYPE_ERROR: ...') thay vi nuot loi."""
++    if not isinstance(ranked_v, (list, tuple)):
++        raise TypeError(f"B0_TRACE_TYPE_ERROR: ranked_v must be list/tuple, got {type(ranked_v).__name__}")
++    for idx, item in enumerate(ranked_v):
++        if not isinstance(item, (list, tuple)) or len(item) != 2:
++            raise TypeError(f"B0_TRACE_TYPE_ERROR: ranked_v[{idx}] must be (num, score) pair")
++        num, sc = item
++        if not isinstance(num, str) or not (len(num) == 2 and num.isdigit()):
++            raise TypeError(f"B0_TRACE_TYPE_ERROR: ranked_v[{idx}][0] must be 2-digit str, got {num!r}")
++        if not isinstance(sc, (int, float)) or isinstance(sc, bool):
++            raise TypeError(f"B0_TRACE_TYPE_ERROR: ranked_v[{idx}][1] must be int/float, got {type(sc).__name__}")
++    if not isinstance(nv_v, dict):
++        raise TypeError(f"B0_TRACE_TYPE_ERROR: nv_v must be dict[str, list[str]], got {type(nv_v).__name__}")
++    for k, v in nv_v.items():
++        if not isinstance(k, str) or not (len(k) == 2 and k.isdigit()):
++            raise TypeError(f"B0_TRACE_TYPE_ERROR: nv_v key must be 2-digit str, got {k!r}")
++        if not isinstance(v, list):
++            raise TypeError(f"B0_TRACE_TYPE_ERROR: nv_v[{k!r}] must be list[str], got {type(v).__name__}")
++        for m_idx, mdl in enumerate(v):
++            if not isinstance(mdl, str) or not mdl.strip():
++                raise TypeError(f"B0_TRACE_TYPE_ERROR: nv_v[{k!r}][{m_idx}] must be non-empty str, got {mdl!r}")
++    if not isinstance(nb_v, dict):
++        raise TypeError(f"B0_TRACE_TYPE_ERROR: nb_v must be dict[str, list[dict]], got {type(nb_v).__name__}")
++    for k, comps in nb_v.items():
++        if not isinstance(k, str) or not (len(k) == 2 and k.isdigit()):
++            raise TypeError(f"B0_TRACE_TYPE_ERROR: nb_v key must be 2-digit str, got {k!r}")
++        if not isinstance(comps, list) or not all(isinstance(c, dict) for c in comps):
++            raise TypeError(f"B0_TRACE_TYPE_ERROR: nb_v[{k!r}] must be list[dict]")
++    for num, _ in ranked_v:
++        if num not in nv_v:
++            raise TypeError(f"B0_TRACE_TYPE_ERROR: ranked number {num!r} missing from nv_v")
++        if num not in nb_v:
++            raise TypeError(f"B0_TRACE_TYPE_ERROR: ranked number {num!r} missing from nb_v")
++    return list(ranked_v), nv_v, nb_v
++
++
+ def is_bentre_tue(region: str, date_str: str, station: str) -> bool:
+     if region != "MN":
+@@ -314,8 +355,14 @@
+         spj = json.loads(bundles[0]['source_predictions_json'])
+         sb = spj.get('score_breakdown') or []
+-        ranked_v = sorted(((it['number'], float(it.get('score') or 0.0)) for it in sb), key=lambda x: (-x[1], x[0]))
+-        nb_v = {{it['number']: it.get('components', []) for it in sb}}
+-        nv_v = {{it['number']: len(it.get('components', [])) for it in sb}}
++        ranked_v = sorted(((str(it['number']).zfill(2), float(it.get('score') or 0.0)) for it in sb), key=lambda x: (-x[1], x[0]))
++        nb_v = {{str(it['number']).zfill(2): (it.get('components') or []) for it in sb}}
++        nv_v = {{str(it['number']).zfill(2): [str(c['model']) for c in (it.get('components') or []) if isinstance(c, dict) and c.get('model')] for it in sb}}
++        if not isinstance(nv_v, dict) or not all(isinstance(k, str) and len(k) == 2 and k.isdigit() and isinstance(v, list) and all(isinstance(m, str) and m.strip() for m in v) for k, v in nv_v.items()):
++            raise TypeError('B0_TRACE_TYPE_ERROR: nv_v must be dict[str, list[str]]')
++        if not isinstance(nb_v, dict) or not all(isinstance(k, str) and len(k) == 2 and k.isdigit() and isinstance(v, list) and all(isinstance(c, dict) for c in v) for k, v in nb_v.items()):
++            raise TypeError('B0_TRACE_TYPE_ERROR: nb_v must be dict[str, list[dict]]')
+         ovr_bt, ovr_basis = get_override_bt({date_str!r}, {region!r}, ranked_v, nv_v, nb_v)
++        if isinstance(ovr_basis, str) and ovr_basis.startswith('error:'):
++            raise TypeError(f'B0_TRACE_TYPE_ERROR: {{ovr_basis}}')
+         v10640_trace['checked'] = True
+         v10640_trace['override_bt'] = ovr_bt

@@ -1,0 +1,15 @@
+diff --git a/docs/phien_20261223/sandbox_pilot_c_prompt/van_hanh_pilot_v2_1b_tu_dong.py b/docs/phien_20261223/sandbox_pilot_c_prompt/van_hanh_pilot_v2_1b_tu_dong.py
+--- a/docs/phien_20261223/sandbox_pilot_c_prompt/van_hanh_pilot_v2_1b_tu_dong.py
++++ b/docs/phien_20261223/sandbox_pilot_c_prompt/van_hanh_pilot_v2_1b_tu_dong.py
+@@ -619,6 +619,9 @@
+                 ),
+                 "denominator_note": (
+-                    "5/84 là hoàn tất REGIME_1 trên kế hoạch gốc 2 model × 42 ô; "
+-                    "5/82 là hoàn tất REGIME_1 sau khi tách riêng 2 cặp REGIME_0 ngày 29/12 MN."
++                    f"{sum(complete_regime1_by_model.values())}/{len(OFFICIAL_MODELS) * P.PLANNED_PAIRS_PER_MODEL} "
++                    f"là hoàn tất REGIME_1 trên kế hoạch gốc {len(OFFICIAL_MODELS)} model × {P.PLANNED_PAIRS_PER_MODEL} ô; "
++                    f"{sum(complete_regime1_by_model.values())}/"
++                    f"{len(OFFICIAL_MODELS) * P.PLANNED_PAIRS_PER_MODEL - sum(complete_regime0_by_model.values())} "
++                    f"là hoàn tất REGIME_1 sau khi tách riêng {sum(complete_regime0_by_model.values())} cặp REGIME_0 ngày 29/12 MN."
+                 ),
+             },

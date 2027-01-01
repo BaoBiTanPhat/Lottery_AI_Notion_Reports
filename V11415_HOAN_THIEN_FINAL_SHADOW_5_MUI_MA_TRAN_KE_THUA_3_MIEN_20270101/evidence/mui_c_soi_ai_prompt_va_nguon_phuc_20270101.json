@@ -1,0 +1,3930 @@
+{
+  "schema": "mui_c_soi_ai_prompt_va_nguon_phuc/1.0",
+  "version": "V11415",
+  "generated_at_vn": "2027-01-01T19:35:25+07:00",
+  "boundaries": {
+    "new_api_cost_usd": 0.0,
+    "web_modified": false,
+    "db_or_vietnix_writes": 0,
+    "srv2277540_writes": 0,
+    "old_receipts_modified": false,
+    "git_commit_or_push": false,
+    "governance_ledgers_modified": false
+  },
+  "front_1_hermes_v31": {
+    "front": "Hermes v3.1 (MN 2027-01-01)",
+    "runner_version": "3.1.0-hermes-v31-conditional-live",
+    "receipt_sha256": "6fcbec62116fa39e5d23be5be74253ece0f9bec69a1eab33f70f2eba66dfc20e",
+    "cutoff_vn": "2027-01-01T15:45:00+07:00",
+    "sealed_at_vn": "2027-01-01T15:36:32+07:00",
+    "sealed_before_cutoff": true,
+    "prompt_coherence": {
+      "coherent": true,
+      "issues": [],
+      "prompt_chars": 2640
+    },
+    "summary": {
+      "total_api_calls": 10,
+      "valid_outputs": 9,
+      "malformed_outputs": 1,
+      "total_cost_usd": 0.084745,
+      "core_4_valid": "4/4",
+      "benchmark_5_valid": "4/5",
+      "opus_pc2_valid": "1/1",
+      "standardized_note": "10 lượt gọi API, 9 đầu ra hợp lệ, 1 lỗi định dạng (gpt-oss-120b benchmark MALFORMED_NO_JSON)"
+    },
+    "rows": [
+      {
+        "group": "core_4",
+        "short_id": "claude-opus-4.6",
+        "model_id": "anthropic/claude-opus-4.6",
+        "provider": "Claude Platform on AWS",
+        "prompt_version": "P0_CLEAN",
+        "input_summary": "Stat Top-30 + ML Top-5 (4 họ) · 2640 ký tự · sha16=c338650589c265fd",
+        "output_pair": [
+          "52",
+          "35"
+        ],
+        "output_status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "voting_power": "1.00 (#1) / 0.75 (#2) vào FS_V31_PRIMARY",
+        "contributes_total_effective": true,
+        "http_status": 200,
+        "prompt_tokens": 1818,
+        "completion_tokens": 159,
+        "max_tokens": 2048,
+        "latency_ms": 5402.6,
+        "retries": 0,
+        "error": null,
+        "cost_usd": 0.013646,
+        "cost_source": "USAGE_COST_X_1.055",
+        "free_text_reasoning_saved": false
+      },
+      {
+        "group": "core_4",
+        "short_id": "gemini-3.5-flash",
+        "model_id": "google/gemini-3.5-flash",
+        "provider": "Google",
+        "prompt_version": "P0_CLEAN",
+        "input_summary": "Stat Top-30 + ML Top-5 (4 họ) · 2640 ký tự · sha16=c338650589c265fd",
+        "output_pair": [
+          "35",
+          "52"
+        ],
+        "output_status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "voting_power": "1.00 (#1) / 0.75 (#2) vào FS_V31_PRIMARY",
+        "contributes_total_effective": true,
+        "http_status": 200,
+        "prompt_tokens": 1929,
+        "completion_tokens": 1988,
+        "max_tokens": 4096,
+        "latency_ms": 5905.2,
+        "retries": 0,
+        "error": null,
+        "cost_usd": 0.021709,
+        "cost_source": "USAGE_COST_X_1.055",
+        "free_text_reasoning_saved": false
+      },
+      {
+        "group": "core_4",
+        "short_id": "gpt-5-mini",
+        "model_id": "openai/gpt-5-mini",
+        "provider": "Azure",
+        "prompt_version": "P0_CLEAN",
+        "input_summary": "Stat Top-30 + ML Top-5 (4 họ) · 2640 ký tự · sha16=c338650589c265fd",
+        "output_pair": [
+          "52",
+          "28"
+        ],
+        "output_status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "voting_power": "1.00 (#1) / 0.75 (#2) vào FS_V31_PRIMARY",
+        "contributes_total_effective": true,
+        "http_status": 200,
+        "prompt_tokens": 1536,
+        "completion_tokens": 1146,
+        "max_tokens": 4096,
+        "latency_ms": 9398.0,
+        "retries": 0,
+        "error": null,
+        "cost_usd": 0.002795,
+        "cost_source": "USAGE_COST_X_1.055",
+        "free_text_reasoning_saved": false
+      },
+      {
+        "group": "core_4",
+        "short_id": "kimi-k2.5",
+        "model_id": "moonshotai/kimi-k2.5",
+        "provider": "Azure",
+        "prompt_version": "P0_CLEAN",
+        "input_summary": "Stat Top-30 + ML Top-5 (4 họ) · 2640 ký tự · sha16=c338650589c265fd",
+        "output_pair": [
+          "52",
+          "35"
+        ],
+        "output_status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "voting_power": "1.00 (#1) / 0.75 (#2) vào FS_V31_PRIMARY",
+        "contributes_total_effective": true,
+        "http_status": 200,
+        "prompt_tokens": 1671,
+        "completion_tokens": 3803,
+        "max_tokens": 4096,
+        "latency_ms": 12200.5,
+        "retries": 0,
+        "error": null,
+        "cost_usd": 0.012963,
+        "cost_source": "USAGE_COST_X_1.055",
+        "free_text_reasoning_saved": false
+      },
+      {
+        "group": "benchmark_5",
+        "short_id": "gpt-oss-120b",
+        "model_id": "openai/gpt-oss-120b",
+        "provider": "Google",
+        "prompt_version": "P0_CLEAN",
+        "input_summary": "Stat Top-30 + ML Top-5 (4 họ) · 2640 ký tự · sha16=c338650589c265fd",
+        "output_pair": null,
+        "output_status": "MALFORMED_NO_JSON",
+        "parse_status": "MALFORMED_NO_JSON",
+        "voting_power": "0 (KHÔNG bầu FS_V31_PRIMARY)",
+        "contributes_total_effective": false,
+        "http_status": 200,
+        "prompt_tokens": 1583,
+        "completion_tokens": 684,
+        "max_tokens": 4096,
+        "latency_ms": 2277.9,
+        "retries": 0,
+        "error": "MALFORMED_NO_JSON",
+        "cost_usd": 0.000406,
+        "cost_source": "USAGE_COST_X_1.055",
+        "free_text_reasoning_saved": false
+      },
+      {
+        "group": "benchmark_5",
+        "short_id": "deepseek-v4-pro",
+        "model_id": "deepseek/deepseek-v4-pro",
+        "provider": "Inworld",
+        "prompt_version": "P0_CLEAN",
+        "input_summary": "Stat Top-30 + ML Top-5 (4 họ) · 2640 ký tự · sha16=c338650589c265fd",
+        "output_pair": [
+          "16",
+          "52"
+        ],
+        "output_status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "voting_power": "0 (KHÔNG bầu FS_V31_PRIMARY)",
+        "contributes_total_effective": false,
+        "http_status": 200,
+        "prompt_tokens": 1599,
+        "completion_tokens": 64,
+        "max_tokens": 4096,
+        "latency_ms": 1398.8,
+        "retries": 0,
+        "error": null,
+        "cost_usd": 0.002345,
+        "cost_source": "USAGE_COST_X_1.055",
+        "free_text_reasoning_saved": false
+      },
+      {
+        "group": "benchmark_5",
+        "short_id": "claude-sonnet-5",
+        "model_id": "anthropic/claude-sonnet-5",
+        "provider": "Claude Platform on AWS",
+        "prompt_version": "P0_CLEAN",
+        "input_summary": "Stat Top-30 + ML Top-5 (4 họ) · 2640 ký tự · sha16=c338650589c265fd",
+        "output_pair": [
+          "35",
+          "52"
+        ],
+        "output_status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "voting_power": "0 (KHÔNG bầu FS_V31_PRIMARY)",
+        "contributes_total_effective": false,
+        "http_status": 200,
+        "prompt_tokens": 1952,
+        "completion_tokens": 1138,
+        "max_tokens": 2048,
+        "latency_ms": 13351.9,
+        "retries": 0,
+        "error": null,
+        "cost_usd": 0.015963,
+        "cost_source": "USAGE_COST_X_1.055",
+        "free_text_reasoning_saved": false
+      },
+      {
+        "group": "benchmark_5",
+        "short_id": "deepseek-v4.1-flash",
+        "model_id": "deepseek/deepseek-v4.1-flash",
+        "provider": "InferenceNet",
+        "prompt_version": "P0_CLEAN",
+        "input_summary": "Stat Top-30 + ML Top-5 (4 họ) · 2640 ký tự · sha16=c338650589c265fd",
+        "output_pair": [
+          "35",
+          "52"
+        ],
+        "output_status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "voting_power": "0 (KHÔNG bầu FS_V31_PRIMARY)",
+        "contributes_total_effective": false,
+        "http_status": 200,
+        "prompt_tokens": 1600,
+        "completion_tokens": 1993,
+        "max_tokens": 4096,
+        "latency_ms": 9202.9,
+        "retries": 0,
+        "error": null,
+        "cost_usd": 0.001421,
+        "cost_source": "USAGE_COST_X_1.055",
+        "free_text_reasoning_saved": false
+      },
+      {
+        "group": "benchmark_5",
+        "short_id": "gemini-3-flash-preview",
+        "model_id": "google/gemini-3-flash-preview",
+        "provider": "Google",
+        "prompt_version": "P0_CLEAN",
+        "input_summary": "Stat Top-30 + ML Top-5 (4 họ) · 2640 ký tự · sha16=c338650589c265fd",
+        "output_pair": [
+          "35",
+          "52"
+        ],
+        "output_status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "voting_power": "0 (KHÔNG bầu FS_V31_PRIMARY)",
+        "contributes_total_effective": false,
+        "http_status": 200,
+        "prompt_tokens": 1929,
+        "completion_tokens": 106,
+        "max_tokens": 4096,
+        "latency_ms": 1812.4,
+        "retries": 0,
+        "error": null,
+        "cost_usd": 0.00134,
+        "cost_source": "USAGE_COST_X_1.055",
+        "free_text_reasoning_saved": false
+      },
+      {
+        "group": "opus_pc2_branch",
+        "short_id": "claude-opus-4.6",
+        "model_id": "anthropic/claude-opus-4.6",
+        "provider": "Claude Platform on AWS",
+        "prompt_version": "P_C2_ANCHOR_LOCK_TOP1",
+        "input_summary": "Stat Top-30 + ML Top-5 (4 họ) + khóa cứng so_chinh='52'",
+        "output_pair": [
+          "52",
+          "16"
+        ],
+        "output_status": "OK_LIVE_AI",
+        "parse_status": "PAIR_OK",
+        "voting_power": "0 (nhánh riêng, KHÔNG bầu FS_V31_PRIMARY; lưu ý field detail.contributes_total=True thừa kế từ roster gốc)",
+        "contributes_total_effective": false,
+        "detail_contributes_total_roster_flag": true,
+        "http_status": 200,
+        "prompt_tokens": 1793,
+        "completion_tokens": 107,
+        "max_tokens": 2048,
+        "latency_ms": 4032.6,
+        "retries": 0,
+        "error": null,
+        "cost_usd": 0.012157,
+        "cost_source": "USAGE_COST_X_1.055",
+        "free_text_reasoning_saved": false
+      }
+    ]
+  },
+  "front_2_shadow_v2": {
+    "front": "SHADOW_V2 v2.2 (9 ô 2026-12-26..2026-12-28)",
+    "cells_count": 9,
+    "prompt_formula_note": "shadow_v2_generator.py:205 dùng rank_base = 0.35*f7 + 0.30*f30 + 0.20*cross7 - 0.15*(gan/60) lấy Top-12 (KHÁC công thức Stat Top-30 của Hermes v3.1).",
+    "stopped_early_flag": true,
+    "total_calls": 90,
+    "total_ok": 81,
+    "total_errors_or_late": 9,
+    "rows": [
+      {
+        "group": "core_4",
+        "short_id": "claude-opus-4.6",
+        "model_id": "anthropic/claude-opus-4.6",
+        "providers": {
+          "Claude Platform on AWS": 9
+        },
+        "prompt_version": "SH_P0_CLEAN_BASE",
+        "input_summary": "F14/rank_base (0.35*f7+0.30*f30+0.20*cross7-0.15*gan/60) Top-12 · 1206–1249 ký tự",
+        "output_summary": "9/9 cặp hợp lệ (2 số khác nhau)",
+        "voting_power": "Có quyền bầu vào SHADOW_BASE (nhóm core_4, 1.0/0.75)",
+        "contributes_total_effective": true,
+        "statuses": {
+          "OK_LIVE_AI": 9
+        },
+        "finish_reasons": {
+          "stop": 9
+        },
+        "prompt_tokens_total": 7800,
+        "completion_tokens_total": 2052,
+        "reasoning_tokens_total": 0,
+        "avg_latency_ms": 6941.8,
+        "error_count": 0,
+        "cost_usd_in_receipt": "KHONG_LUU_TRONG_BIEN_NHAN"
+      },
+      {
+        "group": "core_4",
+        "short_id": "gemini-3.5-flash",
+        "model_id": "google/gemini-3.5-flash",
+        "providers": {
+          "Google": 9
+        },
+        "prompt_version": "SH_P0_CLEAN_BASE",
+        "input_summary": "F14/rank_base (0.35*f7+0.30*f30+0.20*cross7-0.15*gan/60) Top-12 · 1206–1249 ký tự",
+        "output_summary": "9/9 cặp hợp lệ (2 số khác nhau)",
+        "voting_power": "Có quyền bầu vào SHADOW_BASE (nhóm core_4, 1.0/0.75)",
+        "contributes_total_effective": true,
+        "statuses": {
+          "OK_LIVE_AI": 9
+        },
+        "finish_reasons": {
+          "stop": 9
+        },
+        "prompt_tokens_total": 7504,
+        "completion_tokens_total": 12100,
+        "reasoning_tokens_total": 10734,
+        "avg_latency_ms": 5419.6,
+        "error_count": 0,
+        "cost_usd_in_receipt": "KHONG_LUU_TRONG_BIEN_NHAN"
+      },
+      {
+        "group": "core_4",
+        "short_id": "gpt-5-mini",
+        "model_id": "openai/gpt-5-mini",
+        "providers": {
+          "Azure": 9
+        },
+        "prompt_version": "SH_P0_CLEAN_BASE",
+        "input_summary": "F14/rank_base (0.35*f7+0.30*f30+0.20*cross7-0.15*gan/60) Top-12 · 1206–1249 ký tự",
+        "output_summary": "9/9 cặp hợp lệ (2 số khác nhau)",
+        "voting_power": "Có quyền bầu vào SHADOW_BASE (nhóm core_4, 1.0/0.75)",
+        "contributes_total_effective": true,
+        "statuses": {
+          "OK_LIVE_AI": 9
+        },
+        "finish_reasons": {
+          "stop": 9
+        },
+        "prompt_tokens_total": 6471,
+        "completion_tokens_total": 7076,
+        "reasoning_tokens_total": 5632,
+        "avg_latency_ms": 7673.5,
+        "error_count": 0,
+        "cost_usd_in_receipt": "KHONG_LUU_TRONG_BIEN_NHAN"
+      },
+      {
+        "group": "core_4",
+        "short_id": "kimi-k2.5",
+        "model_id": "moonshotai/kimi-k2.5",
+        "providers": {
+          "Amazon Bedrock": 4,
+          "Azure": 5
+        },
+        "prompt_version": "SH_P0_CLEAN_BASE",
+        "input_summary": "F14/rank_base (0.35*f7+0.30*f30+0.20*cross7-0.15*gan/60) Top-12 · 1206–1249 ký tự",
+        "output_summary": "9/9 cặp hợp lệ (2 số khác nhau)",
+        "voting_power": "Có quyền bầu vào SHADOW_BASE (nhóm core_4, 1.0/0.75)",
+        "contributes_total_effective": true,
+        "statuses": {
+          "OK_LIVE_AI": 9
+        },
+        "finish_reasons": {
+          "stop": 9
+        },
+        "prompt_tokens_total": 7545,
+        "completion_tokens_total": 15943,
+        "reasoning_tokens_total": 14549,
+        "avg_latency_ms": 9365.7,
+        "error_count": 0,
+        "cost_usd_in_receipt": "KHONG_LUU_TRONG_BIEN_NHAN"
+      },
+      {
+        "group": "benchmark_5",
+        "short_id": "claude-sonnet-5",
+        "model_id": "anthropic/claude-sonnet-5",
+        "providers": {
+          "Claude Platform on AWS": 9
+        },
+        "prompt_version": "SH_P0_CLEAN_BASE",
+        "input_summary": "F14/rank_base (0.35*f7+0.30*f30+0.20*cross7-0.15*gan/60) Top-12 · 1206–1249 ký tự",
+        "output_summary": "9/9 cặp hợp lệ (2 số khác nhau)",
+        "voting_power": "0 (nhóm benchmark_5, đối chứng)",
+        "contributes_total_effective": false,
+        "statuses": {
+          "OK_LIVE_AI": 9
+        },
+        "finish_reasons": {
+          "stop": 9
+        },
+        "prompt_tokens_total": 8548,
+        "completion_tokens_total": 1874,
+        "reasoning_tokens_total": 660,
+        "avg_latency_ms": 4073.1,
+        "error_count": 0,
+        "cost_usd_in_receipt": "KHONG_LUU_TRONG_BIEN_NHAN"
+      },
+      {
+        "group": "benchmark_5",
+        "short_id": "deepseek-v4-pro",
+        "model_id": "deepseek/deepseek-v4-pro",
+        "providers": {
+          "Alibaba": 1
+        },
+        "prompt_version": "SH_P0_CLEAN_BASE",
+        "input_summary": "F14/rank_base (0.35*f7+0.30*f30+0.20*cross7-0.15*gan/60) Top-12 · 1206–1249 ký tự",
+        "output_summary": "1/9 cặp hợp lệ (2 số khác nhau)",
+        "voting_power": "0 (nhóm benchmark_5, đối chứng)",
+        "contributes_total_effective": false,
+        "statuses": {
+          "OK_LIVE_AI": 1,
+          "LATE_AFTER_DEADLINE": 8
+        },
+        "finish_reasons": {
+          "stop": 1,
+          "None": 8
+        },
+        "prompt_tokens_total": 769,
+        "completion_tokens_total": 1186,
+        "reasoning_tokens_total": 1106,
+        "avg_latency_ms": 10472.0,
+        "error_count": 8,
+        "cost_usd_in_receipt": "KHONG_LUU_TRONG_BIEN_NHAN"
+      },
+      {
+        "group": "benchmark_5",
+        "short_id": "deepseek-v4.1-flash",
+        "model_id": "deepseek/deepseek-v4.1-flash",
+        "providers": {
+          "Wafer": 4,
+          "Relace": 2,
+          "CoreWeave": 1,
+          "DeepInfra": 1
+        },
+        "prompt_version": "SH_P0_CLEAN_BASE",
+        "input_summary": "F14/rank_base (0.35*f7+0.30*f30+0.20*cross7-0.15*gan/60) Top-12 · 1206–1249 ký tự",
+        "output_summary": "8/9 cặp hợp lệ (2 số khác nhau)",
+        "voting_power": "0 (nhóm benchmark_5, đối chứng)",
+        "contributes_total_effective": false,
+        "statuses": {
+          "OK_LIVE_AI": 8,
+          "LATE_AFTER_DEADLINE": 1
+        },
+        "finish_reasons": {
+          "stop": 8,
+          "None": 1
+        },
+        "prompt_tokens_total": 6431,
+        "completion_tokens_total": 20180,
+        "reasoning_tokens_total": 19275,
+        "avg_latency_ms": 11772.5,
+        "error_count": 1,
+        "cost_usd_in_receipt": "KHONG_LUU_TRONG_BIEN_NHAN"
+      },
+      {
+        "group": "benchmark_5",
+        "short_id": "gemini-3-flash-preview",
+        "model_id": "google/gemini-3-flash-preview",
+        "providers": {
+          "Google": 9
+        },
+        "prompt_version": "SH_P0_CLEAN_BASE",
+        "input_summary": "F14/rank_base (0.35*f7+0.30*f30+0.20*cross7-0.15*gan/60) Top-12 · 1206–1249 ký tự",
+        "output_summary": "9/9 cặp hợp lệ (2 số khác nhau)",
+        "voting_power": "0 (nhóm benchmark_5, đối chứng)",
+        "contributes_total_effective": false,
+        "statuses": {
+          "OK_LIVE_AI": 9
+        },
+        "finish_reasons": {
+          "stop": 9
+        },
+        "prompt_tokens_total": 7504,
+        "completion_tokens_total": 1178,
+        "reasoning_tokens_total": 0,
+        "avg_latency_ms": 3278.1,
+        "error_count": 0,
+        "cost_usd_in_receipt": "KHONG_LUU_TRONG_BIEN_NHAN"
+      },
+      {
+        "group": "benchmark_5",
+        "short_id": "gpt-oss-120b",
+        "model_id": "openai/gpt-oss-120b",
+        "providers": {
+          "Crusoe": 6,
+          "PrimeIntellect": 1,
+          "AkashML": 1,
+          "CoreWeave": 1
+        },
+        "prompt_version": "SH_P0_CLEAN_BASE",
+        "input_summary": "F14/rank_base (0.35*f7+0.30*f30+0.20*cross7-0.15*gan/60) Top-12 · 1206–1249 ký tự",
+        "output_summary": "9/9 cặp hợp lệ (2 số khác nhau)",
+        "voting_power": "0 (nhóm benchmark_5, đối chứng)",
+        "contributes_total_effective": false,
+        "statuses": {
+          "OK_LIVE_AI": 9
+        },
+        "finish_reasons": {
+          "stop": 9
+        },
+        "prompt_tokens_total": 7047,
+        "completion_tokens_total": 4275,
+        "reasoning_tokens_total": 2961,
+        "avg_latency_ms": 3788.8,
+        "error_count": 0,
+        "cost_usd_in_receipt": "KHONG_LUU_TRONG_BIEN_NHAN"
+      },
+      {
+        "group": "opus_sh_p1",
+        "short_id": "claude-opus-4.6",
+        "model_id": "anthropic/claude-opus-4.6",
+        "providers": {
+          "Claude Platform on AWS": 9
+        },
+        "prompt_version": "SH_P1_PHUC_DISCIPLINE",
+        "input_summary": "F14/rank_base (0.35*f7+0.30*f30+0.20*cross7-0.15*gan/60) Top-12 · 1347–1390 ký tự",
+        "output_summary": "9/9 cặp hợp lệ (2 số khác nhau)",
+        "voting_power": "0 vào SHADOW_BASE (nhánh riêng SH_AI_P1_ANCHOR)",
+        "contributes_total_effective": false,
+        "statuses": {
+          "OK_LIVE_AI": 9
+        },
+        "finish_reasons": {
+          "stop": 9
+        },
+        "prompt_tokens_total": 8637,
+        "completion_tokens_total": 5701,
+        "reasoning_tokens_total": 0,
+        "avg_latency_ms": 13075.2,
+        "error_count": 0,
+        "cost_usd_in_receipt": "KHONG_LUU_TRONG_BIEN_NHAN"
+      }
+    ],
+    "cells_meta": [
+      {
+        "date": "2026-12-26",
+        "region": "MB",
+        "sealed_before_cutoff": true,
+        "eligible": true,
+        "prompts": {
+          "SH_P0_CLEAN_BASE": {
+            "sha256": "646a903dda44db127a23a6ae2c978cff374a8edc25e8e0eac6c963a413fd239f",
+            "chars": 1210
+          },
+          "SH_P1_PHUC_DISCIPLINE": {
+            "sha256": "58cad42c496146d4873485c4f8b4487c732b7048521d309229da146ad8816cc9",
+            "chars": 1351
+          }
+        }
+      },
+      {
+        "date": "2026-12-26",
+        "region": "MN",
+        "sealed_before_cutoff": true,
+        "eligible": true,
+        "prompts": {
+          "SH_P0_CLEAN_BASE": {
+            "sha256": "967f61f82dfe94edabba779a7a52d0dd4f0a68e089f5dfb366ef41d52cd56475",
+            "chars": 1249
+          },
+          "SH_P1_PHUC_DISCIPLINE": {
+            "sha256": "5e4209b29422f746d52ce63465bf3587365fa489a7067b43413258bb1cf8b330",
+            "chars": 1390
+          }
+        }
+      },
+      {
+        "date": "2026-12-26",
+        "region": "MT",
+        "sealed_before_cutoff": true,
+        "eligible": true,
+        "prompts": {
+          "SH_P0_CLEAN_BASE": {
+            "sha256": "fb08af76fdcb01121f7d9310b18cb66321047010d586fc8e26b0184e64fd9fe4",
+            "chars": 1236
+          },
+          "SH_P1_PHUC_DISCIPLINE": {
+            "sha256": "aa395ffe03e9307a0f965bfda83fee680a05b969139b9a30058ee43faf392688",
+            "chars": 1377
+          }
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "region": "MB",
+        "sealed_before_cutoff": true,
+        "eligible": true,
+        "prompts": {
+          "SH_P0_CLEAN_BASE": {
+            "sha256": "20fbd659f5df92193b0b4044cb43d4fb8dc7f41564ee45fcf76a4470a2121abe",
+            "chars": 1217
+          },
+          "SH_P1_PHUC_DISCIPLINE": {
+            "sha256": "29b0a5cc41ab57a8859d0d2d31a874e80e8c1066dc0e15a57cd678ca65a35492",
+            "chars": 1358
+          }
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "region": "MN",
+        "sealed_before_cutoff": true,
+        "eligible": true,
+        "prompts": {
+          "SH_P0_CLEAN_BASE": {
+            "sha256": "8b3f635f95f12d3827267b90a4dd0bfb718988f98c8d64958f974bdca0452cf5",
+            "chars": 1237
+          },
+          "SH_P1_PHUC_DISCIPLINE": {
+            "sha256": "0969627db00cb803664f79fb47c9482b11d08b3563971c663a4f18b0cfcd1dee",
+            "chars": 1378
+          }
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "region": "MT",
+        "sealed_before_cutoff": true,
+        "eligible": true,
+        "prompts": {
+          "SH_P0_CLEAN_BASE": {
+            "sha256": "69a710c921e02a212581a93bc9b745e7155b1c3c01978ec44655c406baca1427",
+            "chars": 1248
+          },
+          "SH_P1_PHUC_DISCIPLINE": {
+            "sha256": "ea58177f75a097296675f48b810aef94514eb22d95470fb052573fcfa270b51f",
+            "chars": 1389
+          }
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "region": "MB",
+        "sealed_before_cutoff": true,
+        "eligible": true,
+        "prompts": {
+          "SH_P0_CLEAN_BASE": {
+            "sha256": "dada07f4e0497810eb085ae0a6aef9db0c16d1f10bc2b8cbf222434830331432",
+            "chars": 1206
+          },
+          "SH_P1_PHUC_DISCIPLINE": {
+            "sha256": "35e5981a45ac28c8ef006472cbc30c8709cd464e9d67a0e873910f69fcaa0ec5",
+            "chars": 1347
+          }
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "region": "MN",
+        "sealed_before_cutoff": true,
+        "eligible": true,
+        "prompts": {
+          "SH_P0_CLEAN_BASE": {
+            "sha256": "7dcec168fbcc0ec7ab080405b97238952169dfbd5b03fc0acbbb151e6ea2534d",
+            "chars": 1222
+          },
+          "SH_P1_PHUC_DISCIPLINE": {
+            "sha256": "be07ef19db7f8c46880a533cdc17a191c35f93d02035698618fb6ad58d1ca3ce",
+            "chars": 1363
+          }
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "region": "MT",
+        "sealed_before_cutoff": true,
+        "eligible": true,
+        "prompts": {
+          "SH_P0_CLEAN_BASE": {
+            "sha256": "62316b303dfba652add1dd41a5d1851276f2972331e46e373eca2d6392f94d35",
+            "chars": 1227
+          },
+          "SH_P1_PHUC_DISCIPLINE": {
+            "sha256": "2dead4c8b8a3ddeff31b7788f248bfda8dba19e2f83b91dbb89e57edc6a46339",
+            "chars": 1368
+          }
+        }
+      }
+    ]
+  },
+  "front_3_pilot_v21b": {
+    "front": "Pilot C-PROMPT v2.1b (REGIME_0 & REGIME_1 tách bạch)",
+    "official_receipts_count": 14,
+    "budget_spent_actual_usd_all_waves": 3.21238598,
+    "budget_hard_cap_usd": 25.0,
+    "paused_models": {
+      "gpt-oss-120b": "TRUNCATED_LENGTH_P_FINAL_GOC_AWAIT_DECISION"
+    },
+    "regime_summary": {
+      "REGIME_0": {
+        "pairs_total": 2,
+        "pairs_complete": 2,
+        "pairs_incomplete": 0,
+        "cost_usd": 0.19307352,
+        "models": {
+          "claude-opus-4-6": 1,
+          "gpt-oss-120b": 1
+        }
+      },
+      "REGIME_1": {
+        "pairs_total": 12,
+        "pairs_complete": 11,
+        "pairs_incomplete": 1,
+        "cost_usd": 2.37970893,
+        "models": {
+          "claude-opus-4-6": 11,
+          "gpt-oss-120b": 1
+        }
+      }
+    },
+    "grouped_by_regime_x_model": [
+      {
+        "regime": "REGIME_0",
+        "model": "claude-opus-4-6",
+        "pairs_total": 1,
+        "pairs_complete": 1,
+        "pairs_incomplete": 0,
+        "providers_goc": {
+          "Claude Platform on AWS": 1
+        },
+        "providers_c1": {
+          "Claude Platform on AWS": 1
+        },
+        "finish_reasons_goc": {
+          "stop": 1
+        },
+        "finish_reasons_c1": {
+          "stop": 1
+        },
+        "prompt_chars_goc_min_max": [
+          14968,
+          14968
+        ],
+        "prompt_chars_c1_min_max": [
+          15292,
+          15292
+        ],
+        "sec_present_goc": 0,
+        "sec_present_c1": 1,
+        "cost_usd": 0.18964601,
+        "voting_power": "0 (sandbox độc lập)"
+      },
+      {
+        "regime": "REGIME_0",
+        "model": "gpt-oss-120b",
+        "pairs_total": 1,
+        "pairs_complete": 1,
+        "pairs_incomplete": 0,
+        "providers_goc": {
+          "PrimeIntellect": 1
+        },
+        "providers_c1": {
+          "Crusoe": 1
+        },
+        "finish_reasons_goc": {
+          "stop": 1
+        },
+        "finish_reasons_c1": {
+          "stop": 1
+        },
+        "prompt_chars_goc_min_max": [
+          14968,
+          14968
+        ],
+        "prompt_chars_c1_min_max": [
+          15292,
+          15292
+        ],
+        "sec_present_goc": 1,
+        "sec_present_c1": 1,
+        "cost_usd": 0.00342751,
+        "voting_power": "0 (sandbox độc lập)"
+      },
+      {
+        "regime": "REGIME_1",
+        "model": "claude-opus-4-6",
+        "pairs_total": 11,
+        "pairs_complete": 11,
+        "pairs_incomplete": 0,
+        "providers_goc": {
+          "Claude Platform on AWS": 11
+        },
+        "providers_c1": {
+          "Claude Platform on AWS": 11
+        },
+        "finish_reasons_goc": {
+          "stop": 11
+        },
+        "finish_reasons_c1": {
+          "stop": 11
+        },
+        "prompt_chars_goc_min_max": [
+          15225,
+          15885
+        ],
+        "prompt_chars_c1_min_max": [
+          15549,
+          16209
+        ],
+        "sec_present_goc": 0,
+        "sec_present_c1": 11,
+        "cost_usd": 2.37524119,
+        "voting_power": "0 (sandbox độc lập)"
+      },
+      {
+        "regime": "REGIME_1",
+        "model": "gpt-oss-120b",
+        "pairs_total": 1,
+        "pairs_complete": 0,
+        "pairs_incomplete": 1,
+        "providers_goc": {
+          "Crusoe": 1
+        },
+        "providers_c1": {
+          "Google": 1
+        },
+        "finish_reasons_goc": {
+          "length": 1
+        },
+        "finish_reasons_c1": {
+          "stop": 1
+        },
+        "prompt_chars_goc_min_max": [
+          15522,
+          15522
+        ],
+        "prompt_chars_c1_min_max": [
+          15846,
+          15846
+        ],
+        "sec_present_goc": 0,
+        "sec_present_c1": 0,
+        "cost_usd": 0.00446774,
+        "voting_power": "0 (sandbox độc lập)"
+      }
+    ],
+    "per_pair_receipts": [
+      {
+        "regime": "REGIME_1",
+        "date": "2026-12-29",
+        "region": "MB",
+        "model": "claude-opus-4-6",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.22233207,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15734,
+            "finish_reason": "stop",
+            "prompt_tokens": 9331,
+            "completion_tokens": 1982,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.10048131,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "58",
+            "secondary": null
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 16058,
+            "finish_reason": "stop",
+            "prompt_tokens": 9493,
+            "completion_tokens": 2768,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.12185076,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "58",
+            "secondary": "94"
+          }
+        }
+      },
+      {
+        "regime": "REGIME_0",
+        "date": "2026-12-29",
+        "region": "MN",
+        "model": "claude-opus-4-6",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.18964601,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 14968,
+            "finish_reason": "stop",
+            "prompt_tokens": 8769,
+            "completion_tokens": 1918,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.09587529,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "80",
+            "secondary": null
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15292,
+            "finish_reason": "stop",
+            "prompt_tokens": 8931,
+            "completion_tokens": 1805,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.09377072,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "80",
+            "secondary": "29"
+          }
+        }
+      },
+      {
+        "regime": "REGIME_0",
+        "date": "2026-12-29",
+        "region": "MN",
+        "model": "gpt-oss-120b",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.00342751,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "OK",
+            "provider": "PrimeIntellect",
+            "prompt_chars": 14968,
+            "finish_reason": "stop",
+            "prompt_tokens": 6164,
+            "completion_tokens": 4444,
+            "reasoning_tokens": 4236,
+            "cost_usd": 0.00171983,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "70",
+            "secondary": "89"
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Crusoe",
+            "prompt_chars": 15292,
+            "finish_reason": "stop",
+            "prompt_tokens": 6255,
+            "completion_tokens": 5289,
+            "reasoning_tokens": 5085,
+            "cost_usd": 0.00170768,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "70",
+            "secondary": "97"
+          }
+        }
+      },
+      {
+        "regime": "REGIME_1",
+        "date": "2026-12-29",
+        "region": "MT",
+        "model": "claude-opus-4-6",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.2052762,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15522,
+            "finish_reason": "stop",
+            "prompt_tokens": 9183,
+            "completion_tokens": 1693,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.09216227,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "18",
+            "secondary": null
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15846,
+            "finish_reason": "stop",
+            "prompt_tokens": 9345,
+            "completion_tokens": 2463,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.11311393,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "58",
+            "secondary": "92"
+          }
+        }
+      },
+      {
+        "regime": "REGIME_1",
+        "date": "2026-12-29",
+        "region": "MT",
+        "model": "gpt-oss-120b",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "INCOMPLETE_PAIR_LATE_OR_ERROR",
+        "pair_reason": "ERROR/OK",
+        "model_auto_paused": true,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.00446774,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "ERROR",
+            "provider": "Crusoe",
+            "prompt_chars": 15522,
+            "finish_reason": "length",
+            "prompt_tokens": 6531,
+            "completion_tokens": 8192,
+            "reasoning_tokens": 8189,
+            "cost_usd": 0.0024801,
+            "parsed_ok": false,
+            "parsed_reason": "INVALID_JSON",
+            "main": null,
+            "secondary": null
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Google",
+            "prompt_chars": 15846,
+            "finish_reason": "stop",
+            "prompt_tokens": 6605,
+            "completion_tokens": 3635,
+            "reasoning_tokens": 2950,
+            "cost_usd": 0.00198764,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "18",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "regime": "REGIME_1",
+        "date": "2026-12-30",
+        "region": "MB",
+        "model": "claude-opus-4-6",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.21839972,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15729,
+            "finish_reason": "stop",
+            "prompt_tokens": 9347,
+            "completion_tokens": 2192,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.10604823,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "57",
+            "secondary": null
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 16053,
+            "finish_reason": "stop",
+            "prompt_tokens": 9509,
+            "completion_tokens": 2401,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.11235149,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "57",
+            "secondary": "31"
+          }
+        }
+      },
+      {
+        "regime": "REGIME_1",
+        "date": "2026-12-30",
+        "region": "MN",
+        "model": "claude-opus-4-6",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.21509403,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15225,
+            "finish_reason": "stop",
+            "prompt_tokens": 8988,
+            "completion_tokens": 1948,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.0978023,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "76",
+            "secondary": null
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15549,
+            "finish_reason": "stop",
+            "prompt_tokens": 9150,
+            "completion_tokens": 2662,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.11729173,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "76",
+            "secondary": "54"
+          }
+        }
+      },
+      {
+        "regime": "REGIME_1",
+        "date": "2026-12-30",
+        "region": "MT",
+        "model": "claude-opus-4-6",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.21722471,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15518,
+            "finish_reason": "stop",
+            "prompt_tokens": 9207,
+            "completion_tokens": 1956,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.09915486,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "76",
+            "secondary": null
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15842,
+            "finish_reason": "stop",
+            "prompt_tokens": 9369,
+            "completion_tokens": 2648,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.11806985,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "57",
+            "secondary": "82"
+          }
+        }
+      },
+      {
+        "regime": "REGIME_1",
+        "date": "2026-12-31",
+        "region": "MB",
+        "model": "claude-opus-4-6",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.21935016,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15870,
+            "finish_reason": "stop",
+            "prompt_tokens": 9443,
+            "completion_tokens": 2214,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.10712401,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "39",
+            "secondary": null
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 16194,
+            "finish_reason": "stop",
+            "prompt_tokens": 9605,
+            "completion_tokens": 2377,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.11222615,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "51",
+            "secondary": "39"
+          }
+        }
+      },
+      {
+        "regime": "REGIME_1",
+        "date": "2026-12-31",
+        "region": "MN",
+        "model": "claude-opus-4-6",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.21545959,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15241,
+            "finish_reason": "stop",
+            "prompt_tokens": 8963,
+            "completion_tokens": 2089,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.10135343,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "91",
+            "secondary": null
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15565,
+            "finish_reason": "stop",
+            "prompt_tokens": 9125,
+            "completion_tokens": 2545,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.11410616,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "91",
+            "secondary": "42"
+          }
+        }
+      },
+      {
+        "regime": "REGIME_1",
+        "date": "2026-12-31",
+        "region": "MT",
+        "model": "claude-opus-4-6",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.21698449,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15748,
+            "finish_reason": "stop",
+            "prompt_tokens": 9334,
+            "completion_tokens": 2127,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.10428311,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "38",
+            "secondary": null
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 16072,
+            "finish_reason": "stop",
+            "prompt_tokens": 9496,
+            "completion_tokens": 2417,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.11270138,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "91",
+            "secondary": "46"
+          }
+        }
+      },
+      {
+        "regime": "REGIME_1",
+        "date": "2027-01-01",
+        "region": "MB",
+        "model": "claude-opus-4-6",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.23245802,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15885,
+            "finish_reason": "stop",
+            "prompt_tokens": 9443,
+            "completion_tokens": 2703,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.11989242,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "74",
+            "secondary": null
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 16209,
+            "finish_reason": "stop",
+            "prompt_tokens": 9605,
+            "completion_tokens": 2390,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.1125656,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "74",
+            "secondary": "94"
+          }
+        }
+      },
+      {
+        "regime": "REGIME_1",
+        "date": "2027-01-01",
+        "region": "MN",
+        "model": "claude-opus-4-6",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.1979755,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15394,
+            "finish_reason": "stop",
+            "prompt_tokens": 9069,
+            "completion_tokens": 1636,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.09007859,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "94",
+            "secondary": null
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15718,
+            "finish_reason": "stop",
+            "prompt_tokens": 9231,
+            "completion_tokens": 2286,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.10789691,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "94",
+            "secondary": "39"
+          }
+        }
+      },
+      {
+        "regime": "REGIME_1",
+        "date": "2027-01-01",
+        "region": "MT",
+        "model": "claude-opus-4-6",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.2146867,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 15706,
+            "finish_reason": "stop",
+            "prompt_tokens": 9304,
+            "completion_tokens": 1996,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.10070587,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "74",
+            "secondary": null
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Claude Platform on AWS",
+            "prompt_chars": 16030,
+            "finish_reason": "stop",
+            "prompt_tokens": 9466,
+            "completion_tokens": 2472,
+            "reasoning_tokens": 0,
+            "cost_usd": 0.11398083,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "74",
+            "secondary": "28"
+          }
+        }
+      }
+    ]
+  },
+  "front_4_final_a": {
+    "front": "Final A live (3 AI QD-087 · 435 ô & 12 ô 29/12–01/01)",
+    "models_qd087": [
+      "claude-opus-4-6",
+      "gemini-2.5-flash",
+      "gpt-oss-120b"
+    ],
+    "prompt_version_current": "PB-22.0 (từ 2026-12-04)",
+    "voting_power_note": "Cộng vào Stage-5 TOTAL của Final A (kèm gate/filter riêng; riêng MT 01/01 `gpt-oss-120b` vắng `score_breakdown` dù pass BT gate).",
+    "cost_usd_in_db": "KHONG_LUU_TRONG_BANG_PREDICTIONS",
+    "era_435_cells_20260801_20261223": {
+      "window": "2026-08-01..2026-12-23",
+      "n_valid_cells": 435,
+      "pre_pb22_20260801_20261203": {
+        "window": "2026-08-01..2026-12-03",
+        "total_turns": 1080,
+        "single_number_turns": 64,
+        "single_number_pct": 5.93,
+        "pair_turns": 1004,
+        "zero_number_turns": 12,
+        "by_model": {
+          "claude-opus-4-6": {
+            "total": 333,
+            "len_0": 1,
+            "len_1": 48,
+            "len_2": 284,
+            "by_region_len1": {
+              "MN": 3,
+              "MT": 5,
+              "MB": 40
+            }
+          },
+          "gemini-2.5-flash": {
+            "total": 374,
+            "len_0": 1,
+            "len_1": 0,
+            "len_2": 373,
+            "by_region_len1": {
+              "MN": 0,
+              "MT": 0,
+              "MB": 0
+            }
+          },
+          "gpt-oss-120b": {
+            "total": 373,
+            "len_0": 10,
+            "len_1": 16,
+            "len_2": 347,
+            "by_region_len1": {
+              "MN": 3,
+              "MT": 6,
+              "MB": 7
+            }
+          }
+        }
+      },
+      "pb22_20261204_20261223_75_of_180": {
+        "window": "2026-12-04..2026-12-23",
+        "total_turns": 180,
+        "single_number_turns": 75,
+        "single_number_pct": 41.67,
+        "pair_turns": 104,
+        "zero_number_turns": 1,
+        "by_model": {
+          "claude-opus-4-6": {
+            "total": 60,
+            "len_0": 0,
+            "len_1": 46,
+            "len_2": 14,
+            "by_region_len1": {
+              "MN": 17,
+              "MT": 15,
+              "MB": 14
+            }
+          },
+          "gemini-2.5-flash": {
+            "total": 60,
+            "len_0": 0,
+            "len_1": 13,
+            "len_2": 47,
+            "by_region_len1": {
+              "MN": 1,
+              "MT": 5,
+              "MB": 7
+            }
+          },
+          "gpt-oss-120b": {
+            "total": 60,
+            "len_0": 1,
+            "len_1": 16,
+            "len_2": 43,
+            "by_region_len1": {
+              "MN": 7,
+              "MT": 5,
+              "MB": 4
+            }
+          }
+        }
+      },
+      "by_model_435": {
+        "claude-opus-4-6": {
+          "rows_in_db": 393,
+          "single_number_rows": 94,
+          "zero_number_rows": 1,
+          "missing_dates_of_435": 42,
+          "by_region": {
+            "MN": {
+              "rows": 131,
+              "single": 20,
+              "zero": 0,
+              "missing": 14
+            },
+            "MT": {
+              "rows": 131,
+              "single": 20,
+              "zero": 1,
+              "missing": 14
+            },
+            "MB": {
+              "rows": 131,
+              "single": 54,
+              "zero": 0,
+              "missing": 14
+            }
+          }
+        },
+        "gemini-2.5-flash": {
+          "rows_in_db": 434,
+          "single_number_rows": 13,
+          "zero_number_rows": 1,
+          "missing_dates_of_435": 1,
+          "by_region": {
+            "MN": {
+              "rows": 145,
+              "single": 1,
+              "zero": 0,
+              "missing": 0
+            },
+            "MT": {
+              "rows": 144,
+              "single": 5,
+              "zero": 1,
+              "missing": 1
+            },
+            "MB": {
+              "rows": 145,
+              "single": 7,
+              "zero": 0,
+              "missing": 0
+            }
+          }
+        },
+        "gpt-oss-120b": {
+          "rows_in_db": 434,
+          "single_number_rows": 32,
+          "zero_number_rows": 11,
+          "missing_dates_of_435": 1,
+          "by_region": {
+            "MN": {
+              "rows": 145,
+              "single": 10,
+              "zero": 3,
+              "missing": 0
+            },
+            "MT": {
+              "rows": 144,
+              "single": 11,
+              "zero": 5,
+              "missing": 1
+            },
+            "MB": {
+              "rows": 145,
+              "single": 11,
+              "zero": 3,
+              "missing": 0
+            }
+          }
+        }
+      }
+    },
+    "pb22_extended_to_20270101": {
+      "window": "2026-12-04..2027-01-01",
+      "total_turns": 261,
+      "single_number_turns": 105,
+      "by_model": {
+        "claude-opus-4-6": {
+          "total": 87,
+          "len_0": 0,
+          "len_1": 65,
+          "len_2": 22,
+          "skip_verdict": 16
+        },
+        "gemini-2.5-flash": {
+          "total": 87,
+          "len_0": 0,
+          "len_1": 15,
+          "len_2": 72,
+          "skip_verdict": 11
+        },
+        "gpt-oss-120b": {
+          "total": 87,
+          "len_0": 1,
+          "len_1": 25,
+          "len_2": 61,
+          "skip_verdict": 47
+        }
+      }
+    },
+    "cells_12_20261229_20270101": {
+      "total_turns": 36,
+      "single_number_turns": 18,
+      "by_model": {
+        "claude-opus-4-6": {
+          "total": 12,
+          "len_0": 0,
+          "len_1": 10,
+          "len_2": 2,
+          "skip_verdict": 3
+        },
+        "gemini-2.5-flash": {
+          "total": 12,
+          "len_0": 0,
+          "len_1": 1,
+          "len_2": 11,
+          "skip_verdict": 5
+        },
+        "gpt-oss-120b": {
+          "total": 12,
+          "len_0": 0,
+          "len_1": 7,
+          "len_2": 5,
+          "skip_verdict": 11
+        }
+      },
+      "mt_20270101_gpt_oss_skip_87": {
+        "id": 40173,
+        "date": "2027-01-01",
+        "region": "MT",
+        "ai_model": "gpt-oss-120b",
+        "main_numbers": [
+          "65",
+          "87"
+        ],
+        "n_numbers": 2,
+        "strength": 3.6,
+        "verdict": "SKIP",
+        "status": "PARTIAL",
+        "hit_numbers": [
+          "87"
+        ],
+        "late": 0,
+        "run_source": "ai_chain",
+        "created_at": "2027-01-01T16:41:36.515893+07:00"
+      },
+      "rows": [
+        {
+          "id": 39937,
+          "date": "2026-12-29",
+          "region": "MB",
+          "ai_model": "claude-opus-4-6",
+          "main_numbers": [
+            "58"
+          ],
+          "n_numbers": 1,
+          "strength": 6.0,
+          "verdict": "CHOT_1_SO",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-29T17:31:58.404689+07:00"
+        },
+        {
+          "id": 39938,
+          "date": "2026-12-29",
+          "region": "MB",
+          "ai_model": "gemini-2.5-flash",
+          "main_numbers": [
+            "76",
+            "52"
+          ],
+          "n_numbers": 2,
+          "strength": 6.0,
+          "verdict": "SKIP",
+          "status": "PARTIAL",
+          "hit_numbers": [
+            "76"
+          ],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-29T17:31:58.578493+07:00"
+        },
+        {
+          "id": 39939,
+          "date": "2026-12-29",
+          "region": "MB",
+          "ai_model": "gpt-oss-120b",
+          "main_numbers": [
+            "18"
+          ],
+          "n_numbers": 1,
+          "strength": 6.0,
+          "verdict": "SKIP",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-29T17:31:58.746919+07:00"
+        },
+        {
+          "id": 39895,
+          "date": "2026-12-29",
+          "region": "MN",
+          "ai_model": "claude-opus-4-6",
+          "main_numbers": [
+            "80"
+          ],
+          "n_numbers": 1,
+          "strength": 4.1,
+          "verdict": "CHOT_1_SO",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "auto_daily",
+          "created_at": "2026-12-29T05:15:34.797810+07:00"
+        },
+        {
+          "id": 39896,
+          "date": "2026-12-29",
+          "region": "MN",
+          "ai_model": "gemini-2.5-flash",
+          "main_numbers": [
+            "59",
+            "05"
+          ],
+          "n_numbers": 2,
+          "strength": 6.6,
+          "verdict": "CHOT_HA",
+          "status": "PARTIAL",
+          "hit_numbers": [
+            "59"
+          ],
+          "late": 0,
+          "run_source": "auto_daily",
+          "created_at": "2026-12-29T05:15:34.957176+07:00"
+        },
+        {
+          "id": 39897,
+          "date": "2026-12-29",
+          "region": "MN",
+          "ai_model": "gpt-oss-120b",
+          "main_numbers": [
+            "89"
+          ],
+          "n_numbers": 1,
+          "strength": 3.6,
+          "verdict": "SKIP",
+          "status": "WIN",
+          "hit_numbers": [
+            "89"
+          ],
+          "late": 0,
+          "run_source": "auto_daily",
+          "created_at": "2026-12-29T05:15:42.099437+07:00"
+        },
+        {
+          "id": 39916,
+          "date": "2026-12-29",
+          "region": "MT",
+          "ai_model": "claude-opus-4-6",
+          "main_numbers": [
+            "18",
+            "68"
+          ],
+          "n_numbers": 2,
+          "strength": 3.4999999999999996,
+          "verdict": "SKIP",
+          "status": "PARTIAL",
+          "hit_numbers": [
+            "18"
+          ],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-29T16:40:57.576855+07:00"
+        },
+        {
+          "id": 39917,
+          "date": "2026-12-29",
+          "region": "MT",
+          "ai_model": "gemini-2.5-flash",
+          "main_numbers": [
+            "18",
+            "29"
+          ],
+          "n_numbers": 2,
+          "strength": 8.3,
+          "verdict": "CHOT_HA",
+          "status": "WIN",
+          "hit_numbers": [
+            "18",
+            "29"
+          ],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-29T16:40:57.781917+07:00"
+        },
+        {
+          "id": 39918,
+          "date": "2026-12-29",
+          "region": "MT",
+          "ai_model": "gpt-oss-120b",
+          "main_numbers": [
+            "18",
+            "68"
+          ],
+          "n_numbers": 2,
+          "strength": 5.0,
+          "verdict": "SKIP",
+          "status": "PARTIAL",
+          "hit_numbers": [
+            "18"
+          ],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-29T16:40:57.952572+07:00"
+        },
+        {
+          "id": 40022,
+          "date": "2026-12-30",
+          "region": "MB",
+          "ai_model": "claude-opus-4-6",
+          "main_numbers": [
+            "57",
+            "81"
+          ],
+          "n_numbers": 2,
+          "strength": 6.0,
+          "verdict": "SKIP",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-30T17:31:50.003496+07:00"
+        },
+        {
+          "id": 40023,
+          "date": "2026-12-30",
+          "region": "MB",
+          "ai_model": "gemini-2.5-flash",
+          "main_numbers": [
+            "91",
+            "19"
+          ],
+          "n_numbers": 2,
+          "strength": 6.0,
+          "verdict": "SKIP",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-30T17:31:50.180205+07:00"
+        },
+        {
+          "id": 40024,
+          "date": "2026-12-30",
+          "region": "MB",
+          "ai_model": "gpt-oss-120b",
+          "main_numbers": [
+            "91",
+            "42"
+          ],
+          "n_numbers": 2,
+          "strength": 6.0,
+          "verdict": "SKIP",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-30T17:31:50.349816+07:00"
+        },
+        {
+          "id": 39980,
+          "date": "2026-12-30",
+          "region": "MN",
+          "ai_model": "claude-opus-4-6",
+          "main_numbers": [
+            "76"
+          ],
+          "n_numbers": 1,
+          "strength": 4.1,
+          "verdict": "SKIP",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "auto_daily",
+          "created_at": "2026-12-30T05:15:44.813487+07:00"
+        },
+        {
+          "id": 39981,
+          "date": "2026-12-30",
+          "region": "MN",
+          "ai_model": "gemini-2.5-flash",
+          "main_numbers": [
+            "58",
+            "18"
+          ],
+          "n_numbers": 2,
+          "strength": 3.4,
+          "verdict": "SKIP",
+          "status": "PARTIAL",
+          "hit_numbers": [
+            "58"
+          ],
+          "late": 0,
+          "run_source": "auto_daily",
+          "created_at": "2026-12-30T05:15:45.016986+07:00"
+        },
+        {
+          "id": 39982,
+          "date": "2026-12-30",
+          "region": "MN",
+          "ai_model": "gpt-oss-120b",
+          "main_numbers": [
+            "54"
+          ],
+          "n_numbers": 1,
+          "strength": 3.9000000000000004,
+          "verdict": "SKIP",
+          "status": "WIN",
+          "hit_numbers": [
+            "54"
+          ],
+          "late": 0,
+          "run_source": "auto_daily",
+          "created_at": "2026-12-30T05:15:45.195499+07:00"
+        },
+        {
+          "id": 40001,
+          "date": "2026-12-30",
+          "region": "MT",
+          "ai_model": "claude-opus-4-6",
+          "main_numbers": [
+            "57"
+          ],
+          "n_numbers": 1,
+          "strength": 4.3999999999999995,
+          "verdict": "CHOT_1_SO",
+          "status": "WIN",
+          "hit_numbers": [
+            "57"
+          ],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-30T16:35:19.457294+07:00"
+        },
+        {
+          "id": 40002,
+          "date": "2026-12-30",
+          "region": "MT",
+          "ai_model": "gemini-2.5-flash",
+          "main_numbers": [
+            "38"
+          ],
+          "n_numbers": 1,
+          "strength": 8.5,
+          "verdict": "CHOT_HA",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-30T16:35:19.630937+07:00"
+        },
+        {
+          "id": 40003,
+          "date": "2026-12-30",
+          "region": "MT",
+          "ai_model": "gpt-oss-120b",
+          "main_numbers": [
+            "82",
+            "81"
+          ],
+          "n_numbers": 2,
+          "strength": 4.3,
+          "verdict": "SKIP",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-30T16:35:19.811413+07:00"
+        },
+        {
+          "id": 40107,
+          "date": "2026-12-31",
+          "region": "MB",
+          "ai_model": "claude-opus-4-6",
+          "main_numbers": [
+            "38"
+          ],
+          "n_numbers": 1,
+          "strength": 6.0,
+          "verdict": "CHOT_1_SO",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-31T17:31:20.140854+07:00"
+        },
+        {
+          "id": 40108,
+          "date": "2026-12-31",
+          "region": "MB",
+          "ai_model": "gemini-2.5-flash",
+          "main_numbers": [
+            "28",
+            "44"
+          ],
+          "n_numbers": 2,
+          "strength": 6.0,
+          "verdict": "SKIP",
+          "status": "PARTIAL",
+          "hit_numbers": [
+            "44"
+          ],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-31T17:31:20.314326+07:00"
+        },
+        {
+          "id": 40109,
+          "date": "2026-12-31",
+          "region": "MB",
+          "ai_model": "gpt-oss-120b",
+          "main_numbers": [
+            "90"
+          ],
+          "n_numbers": 1,
+          "strength": 6.0,
+          "verdict": "SKIP",
+          "status": "WIN",
+          "hit_numbers": [
+            "90"
+          ],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-31T17:31:20.522020+07:00"
+        },
+        {
+          "id": 40065,
+          "date": "2026-12-31",
+          "region": "MN",
+          "ai_model": "claude-opus-4-6",
+          "main_numbers": [
+            "91"
+          ],
+          "n_numbers": 1,
+          "strength": 5.9,
+          "verdict": "CHOT_1_SO",
+          "status": "WIN",
+          "hit_numbers": [
+            "91"
+          ],
+          "late": 0,
+          "run_source": "auto_daily",
+          "created_at": "2026-12-31T05:15:37.052277+07:00"
+        },
+        {
+          "id": 40066,
+          "date": "2026-12-31",
+          "region": "MN",
+          "ai_model": "gemini-2.5-flash",
+          "main_numbers": [
+            "38",
+            "03"
+          ],
+          "n_numbers": 2,
+          "strength": 3.4,
+          "verdict": "CHON_CAN_THAN",
+          "status": "PARTIAL",
+          "hit_numbers": [
+            "38"
+          ],
+          "late": 0,
+          "run_source": "auto_daily",
+          "created_at": "2026-12-31T05:15:37.226403+07:00"
+        },
+        {
+          "id": 40067,
+          "date": "2026-12-31",
+          "region": "MN",
+          "ai_model": "gpt-oss-120b",
+          "main_numbers": [
+            "78"
+          ],
+          "n_numbers": 1,
+          "strength": 2.8,
+          "verdict": "SKIP",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "auto_daily",
+          "created_at": "2026-12-31T05:15:38.517033+07:00"
+        },
+        {
+          "id": 40086,
+          "date": "2026-12-31",
+          "region": "MT",
+          "ai_model": "claude-opus-4-6",
+          "main_numbers": [
+            "91"
+          ],
+          "n_numbers": 1,
+          "strength": 4.199999999999999,
+          "verdict": "CHOT_1_SO",
+          "status": "WIN",
+          "hit_numbers": [
+            "91"
+          ],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-31T16:39:21.369056+07:00"
+        },
+        {
+          "id": 40087,
+          "date": "2026-12-31",
+          "region": "MT",
+          "ai_model": "gemini-2.5-flash",
+          "main_numbers": [
+            "74",
+            "47"
+          ],
+          "n_numbers": 2,
+          "strength": 8.3,
+          "verdict": "CHOT_HA",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-31T16:39:21.588336+07:00"
+        },
+        {
+          "id": 40088,
+          "date": "2026-12-31",
+          "region": "MT",
+          "ai_model": "gpt-oss-120b",
+          "main_numbers": [
+            "42",
+            "46"
+          ],
+          "n_numbers": 2,
+          "strength": 5.0,
+          "verdict": "SKIP",
+          "status": "PARTIAL",
+          "hit_numbers": [
+            "42"
+          ],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2026-12-31T16:39:21.849843+07:00"
+        },
+        {
+          "id": 40192,
+          "date": "2027-01-01",
+          "region": "MB",
+          "ai_model": "claude-opus-4-6",
+          "main_numbers": [
+            "74"
+          ],
+          "n_numbers": 1,
+          "strength": 6.0,
+          "verdict": "CHOT_1_SO",
+          "status": "WIN",
+          "hit_numbers": [
+            "74"
+          ],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2027-01-01T17:31:08.163069+07:00"
+        },
+        {
+          "id": 40193,
+          "date": "2027-01-01",
+          "region": "MB",
+          "ai_model": "gemini-2.5-flash",
+          "main_numbers": [
+            "74",
+            "44"
+          ],
+          "n_numbers": 2,
+          "strength": 6.0,
+          "verdict": "SKIP",
+          "status": "PARTIAL",
+          "hit_numbers": [
+            "74"
+          ],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2027-01-01T17:31:08.376077+07:00"
+        },
+        {
+          "id": 40194,
+          "date": "2027-01-01",
+          "region": "MB",
+          "ai_model": "gpt-oss-120b",
+          "main_numbers": [
+            "79"
+          ],
+          "n_numbers": 1,
+          "strength": 6.0,
+          "verdict": "SKIP",
+          "status": "WIN",
+          "hit_numbers": [
+            "79"
+          ],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2027-01-01T17:31:08.584934+07:00"
+        },
+        {
+          "id": 40150,
+          "date": "2027-01-01",
+          "region": "MN",
+          "ai_model": "claude-opus-4-6",
+          "main_numbers": [
+            "94"
+          ],
+          "n_numbers": 1,
+          "strength": 7.2,
+          "verdict": "CHOT_HA",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "auto_daily",
+          "created_at": "2027-01-01T05:15:30.593951+07:00"
+        },
+        {
+          "id": 40151,
+          "date": "2027-01-01",
+          "region": "MN",
+          "ai_model": "gemini-2.5-flash",
+          "main_numbers": [
+            "44",
+            "28"
+          ],
+          "n_numbers": 2,
+          "strength": 3.9,
+          "verdict": "CHỌN CẨN THẬN",
+          "status": "PARTIAL",
+          "hit_numbers": [
+            "44"
+          ],
+          "late": 0,
+          "run_source": "auto_daily",
+          "created_at": "2027-01-01T05:15:30.757120+07:00"
+        },
+        {
+          "id": 40152,
+          "date": "2027-01-01",
+          "region": "MN",
+          "ai_model": "gpt-oss-120b",
+          "main_numbers": [
+            "94"
+          ],
+          "n_numbers": 1,
+          "strength": 9.1,
+          "verdict": "CHOT_HA",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "auto_daily",
+          "created_at": "2027-01-01T05:15:30.954525+07:00"
+        },
+        {
+          "id": 40171,
+          "date": "2027-01-01",
+          "region": "MT",
+          "ai_model": "claude-opus-4-6",
+          "main_numbers": [
+            "74"
+          ],
+          "n_numbers": 1,
+          "strength": 3.8,
+          "verdict": "CHOT_1_SO",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2027-01-01T16:41:36.140245+07:00"
+        },
+        {
+          "id": 40172,
+          "date": "2027-01-01",
+          "region": "MT",
+          "ai_model": "gemini-2.5-flash",
+          "main_numbers": [
+            "44",
+            "46"
+          ],
+          "n_numbers": 2,
+          "strength": 8.9,
+          "verdict": "CHOT_HA",
+          "status": "LOSE",
+          "hit_numbers": [],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2027-01-01T16:41:36.332399+07:00"
+        },
+        {
+          "id": 40173,
+          "date": "2027-01-01",
+          "region": "MT",
+          "ai_model": "gpt-oss-120b",
+          "main_numbers": [
+            "65",
+            "87"
+          ],
+          "n_numbers": 2,
+          "strength": 3.6,
+          "verdict": "SKIP",
+          "status": "PARTIAL",
+          "hit_numbers": [
+            "87"
+          ],
+          "late": 0,
+          "run_source": "ai_chain",
+          "created_at": "2027-01-01T16:41:36.515893+07:00"
+        }
+      ]
+    }
+  },
+  "gpt_oss_120b_two_separate_phenomena": {
+    "rule": "TÁCH RẠCH RÒI 2 HIỆN TƯỢNG KHÁC NHAU — TUYỆT ĐỐI KHÔNG GỘP",
+    "phenomenon_1_pilot_v21b_paused": {
+      "front": "Pilot C-PROMPT v2.1b (prompt Final A ~14.968–15.846 ký tự)",
+      "status": "PAUSED (TRUNCATED_LENGTH_P_FINAL_GOC_AWAIT_DECISION)",
+      "root_causes": [
+        "Đổi provider giữa 2 nhánh cùng 1 cặp: MN `PrimeIntellect` -> `Crusoe`; MT `Crusoe` -> `Google`.",
+        "Cắt trần token ở MT `P_FINAL_GOC`: `finish_reason='length'`, `completion_tokens=8192` (`reasoning_tokens=8189`), chỉ còn 3 token cho JSON => `INVALID_JSON`."
+      ],
+      "mn_20261229_regime_0": {
+        "regime": "REGIME_0",
+        "date": "2026-12-29",
+        "region": "MN",
+        "model": "gpt-oss-120b",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "COMPLETE",
+        "pair_reason": "BOTH_OK_BEFORE_CUTOFF",
+        "model_auto_paused": false,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.00342751,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "OK",
+            "provider": "PrimeIntellect",
+            "prompt_chars": 14968,
+            "finish_reason": "stop",
+            "prompt_tokens": 6164,
+            "completion_tokens": 4444,
+            "reasoning_tokens": 4236,
+            "cost_usd": 0.00171983,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "70",
+            "secondary": "89"
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Crusoe",
+            "prompt_chars": 15292,
+            "finish_reason": "stop",
+            "prompt_tokens": 6255,
+            "completion_tokens": 5289,
+            "reasoning_tokens": 5085,
+            "cost_usd": 0.00170768,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "70",
+            "secondary": "97"
+          }
+        }
+      },
+      "mt_20261229_regime_1": {
+        "regime": "REGIME_1",
+        "date": "2026-12-29",
+        "region": "MT",
+        "model": "gpt-oss-120b",
+        "prompt_version": "Pilot C-PROMPT v2.1b (P_FINAL_GOC vs P_C1_2SO_CO_DIEU_KIEN)",
+        "pair_status": "INCOMPLETE_PAIR_LATE_OR_ERROR",
+        "pair_reason": "ERROR/OK",
+        "model_auto_paused": true,
+        "voting_power": "0 (sandbox độc lập, không tác động Final A)",
+        "pair_cost_usd_incl_fee": 0.00446774,
+        "branches": {
+          "P_FINAL_GOC": {
+            "status": "ERROR",
+            "provider": "Crusoe",
+            "prompt_chars": 15522,
+            "finish_reason": "length",
+            "prompt_tokens": 6531,
+            "completion_tokens": 8192,
+            "reasoning_tokens": 8189,
+            "cost_usd": 0.0024801,
+            "parsed_ok": false,
+            "parsed_reason": "INVALID_JSON",
+            "main": null,
+            "secondary": null
+          },
+          "P_C1_2SO_CO_DIEU_KIEN": {
+            "status": "OK",
+            "provider": "Google",
+            "prompt_chars": 15846,
+            "finish_reason": "stop",
+            "prompt_tokens": 6605,
+            "completion_tokens": 3635,
+            "reasoning_tokens": 2950,
+            "cost_usd": 0.00198764,
+            "parsed_ok": true,
+            "parsed_reason": null,
+            "main": "18",
+            "secondary": null
+          }
+        }
+      },
+      "conclusion": "Lỗi do reasoning quá dài vượt `max_tokens=8192` trên prompt Final A ~15,5k ký tự + router OpenRouter đổi provider giữa 2 nhánh cùng cặp."
+    },
+    "phenomenon_2_hermes_v31_malformed": {
+      "front": "Hermes v3.1 MN 2027-01-01 (prompt rút gọn 2.640 ký tự)",
+      "group": "benchmark_5",
+      "voting_power": 0,
+      "provider": "Google",
+      "http_status": 200,
+      "prompt_tokens": 1583,
+      "completion_tokens": 684,
+      "max_tokens": 4096,
+      "truncated": false,
+      "latency_ms": 2277.9,
+      "cost_usd": 0.000406,
+      "status": "MALFORMED_NO_JSON",
+      "raw_sha256": "a3ebf6c11483d13d26bb6123b3a073d0930a17e1545bf074fb1aa82435c41af9",
+      "raw_text_available_in_receipt": false,
+      "parser_assessment": "Văn bản content KHÔNG rỗng (nếu rỗng parser `parse_ai_output_f_prompt_b` đã trả `MALFORMED_EMPTY`) và chứa 0 cặp ngoặc nhọn `{...}` đầy đủ. Chỉ tốn 684/4096 completion tokens ($0,000406) nên KHÔNG phải cắt trần token. Vì biên nhận chỉ lưu `raw_sha256` (không lưu nguyên văn raw_text), không suy diễn thêm giữa chữ thường không JSON hay JSON mở ngoặc chưa đóng."
+    },
+    "side_by_side_comparison": {
+      "prompt_chars": {
+        "pilot_mt_goc": 15522,
+        "hermes_mn": 2640
+      },
+      "provider_drift_same_pair": {
+        "pilot": true,
+        "hermes": false
+      },
+      "finish_reason_length_truncate": {
+        "pilot_mt_goc": true,
+        "hermes_mn": false
+      },
+      "completion_tokens_vs_cap": {
+        "pilot_mt_goc": "8192 / 8192",
+        "hermes_mn": "684 / 4096"
+      },
+      "cost_usd": {
+        "pilot_2_pairs": 0.007895,
+        "hermes_mn": 0.000406
+      },
+      "impact_on_total": {
+        "pilot": 0,
+        "hermes": 0
+      }
+    }
+  },
+  "stat_top30_analysis": {
+    "formula_build_stat_top30": "0.35*f7 + 0.20*f14 + 0.25*f30 + 0.20*cross7 - 0.10*(gan/60.0)",
+    "window_meta_mn_20270101": {
+      "n_history_days": 30,
+      "first_target_date": "2026-12-02",
+      "last_target_date": "2026-12-31",
+      "cross_7_dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "cross_slots": 14,
+      "distinct_dates_by_region_lens": {
+        "MB": 30,
+        "MN": 30,
+        "MT": 30
+      },
+      "dropped_bentre_tue": 17
+    },
+    "parity_stat_all100_vs_srv": true,
+    "focus_4_decomposition_mn_20270101": {
+      "16": {
+        "hit_mn_20270101": true,
+        "winning_stations_hit": [
+          "Bình Dương(1)"
+        ],
+        "stat_rank_of_100": 75,
+        "in_stat_top30": false,
+        "stat_score_total": 0.290238,
+        "terms": {
+          "0.35*f7": {
+            "value": 0.1,
+            "raw": "2/7 = 0.285714"
+          },
+          "0.20*f14": {
+            "value": 0.057143,
+            "raw": "4/14 = 0.285714"
+          },
+          "0.25*f30": {
+            "value": 0.066667,
+            "raw": "8/30 = 0.266667"
+          },
+          "0.20*cross7": {
+            "value": 0.071429,
+            "raw": "5/14 = 0.357143"
+          },
+          "-0.10*(gan/60)": {
+            "value": -0.005,
+            "raw": "gan=3d (chia 60.0)"
+          }
+        },
+        "momentum_f7_minus_f30": 0.019048,
+        "ml_top30_pos": 18,
+        "ml_4_families_probs": {
+          "lightgbm_meta": {
+            "rank": 1,
+            "prob": 0.72411952,
+            "prob_6": 0.72412
+          },
+          "xgboost": {
+            "rank": 3,
+            "prob": 0.64777976,
+            "prob_6": 0.64778
+          },
+          "random_forest": {
+            "rank": 2,
+            "prob": 0.53826618,
+            "prob_6": 0.538266
+          },
+          "lstm": {
+            "rank": 63,
+            "prob": 0.49753091,
+            "prob_6": 0.497531
+          }
+        },
+        "ml_28_features": {
+          "total_score": 60.099998,
+          "convergence_score": 80.0,
+          "trend_score": 28.299999,
+          "gan_score_w": 55.0,
+          "recency_score": 70.0,
+          "freq_count": 9.0,
+          "freq_z_score": -1.8,
+          "freq_deviation": -7.2,
+          "gan_days": 3.0,
+          "gan_vs_avg": 1.875,
+          "zone_encoded": 0.0,
+          "trend_encoded": 0.0,
+          "trend_momentum": -0.667,
+          "stat_rank": 18.0,
+          "in_top10": 0.0,
+          "in_top20": 0.0,
+          "dow_rank": 0.0,
+          "dow_sin": -0.4339,
+          "dow_cos": -0.901,
+          "cross_region_momentum": 0.25,
+          "lag_1_hit": 0.0,
+          "lag_3_hits": 0.0,
+          "lag_7_hits": 2.0,
+          "rolling_freq_7d": 0.2857,
+          "rolling_freq_14d": 0.2857,
+          "freq_x_gan": 3.0,
+          "trend_x_zone": 0.0,
+          "consecutive_hits": 0.0
+        }
+      },
+      "13": {
+        "hit_mn_20270101": true,
+        "winning_stations_hit": [
+          "Vĩnh Long(2)"
+        ],
+        "stat_rank_of_100": 99,
+        "in_stat_top30": false,
+        "stat_score_total": 0.156429,
+        "terms": {
+          "0.35*f7": {
+            "value": 0.05,
+            "raw": "1/7 = 0.142857"
+          },
+          "0.20*f14": {
+            "value": 0.028571,
+            "raw": "2/14 = 0.142857"
+          },
+          "0.25*f30": {
+            "value": 0.041667,
+            "raw": "5/30 = 0.166667"
+          },
+          "0.20*cross7": {
+            "value": 0.042857,
+            "raw": "3/14 = 0.214286"
+          },
+          "-0.10*(gan/60)": {
+            "value": -0.006667,
+            "raw": "gan=4d (chia 60.0)"
+          }
+        },
+        "momentum_f7_minus_f30": -0.02381,
+        "ml_top30_pos": 17,
+        "ml_4_families_probs": {
+          "lightgbm_meta": {
+            "rank": 9,
+            "prob": 0.57459125,
+            "prob_6": 0.574591
+          },
+          "xgboost": {
+            "rank": 1,
+            "prob": 0.7148006,
+            "prob_6": 0.714801
+          },
+          "random_forest": {
+            "rank": 1,
+            "prob": 0.55437358,
+            "prob_6": 0.554374
+          },
+          "lstm": {
+            "rank": 2,
+            "prob": 0.51637316,
+            "prob_6": 0.516373
+          }
+        },
+        "ml_28_features": {
+          "total_score": 60.200001,
+          "convergence_score": 80.0,
+          "trend_score": 36.700001,
+          "gan_score_w": 55.0,
+          "recency_score": 60.0,
+          "freq_count": 5.0,
+          "freq_z_score": -2.8,
+          "freq_deviation": -11.2,
+          "gan_days": 4.0,
+          "gan_vs_avg": 2.5,
+          "zone_encoded": 0.0,
+          "trend_encoded": 0.0,
+          "trend_momentum": -0.333,
+          "stat_rank": 17.0,
+          "in_top10": 0.0,
+          "in_top20": 1.0,
+          "dow_rank": 0.0,
+          "dow_sin": -0.4339,
+          "dow_cos": -0.901,
+          "cross_region_momentum": 0.333,
+          "lag_1_hit": 0.0,
+          "lag_3_hits": 0.0,
+          "lag_7_hits": 1.0,
+          "rolling_freq_7d": 0.1429,
+          "rolling_freq_14d": 0.1429,
+          "freq_x_gan": 1.25,
+          "trend_x_zone": 0.0,
+          "consecutive_hits": 0.0
+        }
+      },
+      "52": {
+        "hit_mn_20270101": false,
+        "winning_stations_hit": [],
+        "stat_rank_of_100": 26,
+        "in_stat_top30": true,
+        "stat_score_total": 0.476429,
+        "terms": {
+          "0.35*f7": {
+            "value": 0.2,
+            "raw": "4/7 = 0.571429"
+          },
+          "0.20*f14": {
+            "value": 0.1,
+            "raw": "7/14 = 0.500000"
+          },
+          "0.25*f30": {
+            "value": 0.108333,
+            "raw": "13/30 = 0.433333"
+          },
+          "0.20*cross7": {
+            "value": 0.071429,
+            "raw": "5/14 = 0.357143"
+          },
+          "-0.10*(gan/60)": {
+            "value": -0.003333,
+            "raw": "gan=2d (chia 60.0)"
+          }
+        },
+        "momentum_f7_minus_f30": 0.138095,
+        "ml_top30_pos": 15,
+        "ml_4_families_probs": {
+          "lightgbm_meta": {
+            "rank": 2,
+            "prob": 0.70384823,
+            "prob_6": 0.703848
+          },
+          "xgboost": {
+            "rank": 2,
+            "prob": 0.71465707,
+            "prob_6": 0.714657
+          },
+          "random_forest": {
+            "rank": 4,
+            "prob": 0.5255645,
+            "prob_6": 0.525564
+          },
+          "lstm": {
+            "rank": 48,
+            "prob": 0.49973968,
+            "prob_6": 0.49974
+          }
+        },
+        "ml_28_features": {
+          "total_score": 61.599998,
+          "convergence_score": 48.299999,
+          "trend_score": 66.699997,
+          "gan_score_w": 70.0,
+          "recency_score": 70.0,
+          "freq_count": 17.0,
+          "freq_z_score": 0.2,
+          "freq_deviation": 0.8,
+          "gan_days": 2.0,
+          "gan_vs_avg": 1.25,
+          "zone_encoded": 2.0,
+          "trend_encoded": 1.0,
+          "trend_momentum": -0.333,
+          "stat_rank": 15.0,
+          "in_top10": 0.0,
+          "in_top20": 0.0,
+          "dow_rank": 0.0,
+          "dow_sin": -0.4339,
+          "dow_cos": -0.901,
+          "cross_region_momentum": 0.583,
+          "lag_1_hit": 0.0,
+          "lag_3_hits": 1.0,
+          "lag_7_hits": 4.0,
+          "rolling_freq_7d": 0.5714,
+          "rolling_freq_14d": 0.5,
+          "freq_x_gan": 8.5,
+          "trend_x_zone": 2.0,
+          "consecutive_hits": 0.0
+        }
+      },
+      "35": {
+        "hit_mn_20270101": false,
+        "winning_stations_hit": [],
+        "stat_rank_of_100": 2,
+        "in_stat_top30": true,
+        "stat_score_total": 0.614286,
+        "terms": {
+          "0.35*f7": {
+            "value": 0.3,
+            "raw": "6/7 = 0.857143"
+          },
+          "0.20*f14": {
+            "value": 0.142857,
+            "raw": "10/14 = 0.714286"
+          },
+          "0.25*f30": {
+            "value": 0.1,
+            "raw": "12/30 = 0.400000"
+          },
+          "0.20*cross7": {
+            "value": 0.071429,
+            "raw": "5/14 = 0.357143"
+          },
+          "-0.10*(gan/60)": {
+            "value": -0.0,
+            "raw": "gan=0d (chia 60.0)"
+          }
+        },
+        "momentum_f7_minus_f30": 0.457143,
+        "ml_top30_pos": 20,
+        "ml_4_families_probs": {
+          "lightgbm_meta": {
+            "rank": 8,
+            "prob": 0.57702428,
+            "prob_6": 0.577024
+          },
+          "xgboost": {
+            "rank": 4,
+            "prob": 0.62094855,
+            "prob_6": 0.620949
+          },
+          "random_forest": {
+            "rank": 3,
+            "prob": 0.53451336,
+            "prob_6": 0.534513
+          },
+          "lstm": {
+            "rank": 57,
+            "prob": 0.49810445,
+            "prob_6": 0.498104
+          }
+        },
+        "ml_28_features": {
+          "total_score": 59.0,
+          "convergence_score": 60.0,
+          "trend_score": 100.0,
+          "gan_score_w": 30.0,
+          "recency_score": 35.0,
+          "freq_count": 19.0,
+          "freq_z_score": 0.7,
+          "freq_deviation": 2.8,
+          "gan_days": 0.0,
+          "gan_vs_avg": 0.0,
+          "zone_encoded": 3.0,
+          "trend_encoded": 1.0,
+          "trend_momentum": 1.0,
+          "stat_rank": 20.0,
+          "in_top10": 0.0,
+          "in_top20": 0.0,
+          "dow_rank": 0.0,
+          "dow_sin": -0.4339,
+          "dow_cos": -0.901,
+          "cross_region_momentum": 0.333,
+          "lag_1_hit": 1.0,
+          "lag_3_hits": 2.0,
+          "lag_7_hits": 6.0,
+          "rolling_freq_7d": 0.8571,
+          "rolling_freq_14d": 0.7143,
+          "freq_x_gan": 19.0,
+          "trend_x_zone": 3.0,
+          "consecutive_hits": 1.0
+        }
+      }
+    },
+    "structural_findings": [
+      "Trần `gan` bị kẹp bởi `lookback_days=30` (trên MN 01/01 `max_gan_all100=8` ngày trong cửa sổ 30 ngày, lý thuyết tối đa 30) nhưng mẫu số chia cứng `60.0` => hệ số phạt tối đa thực tế chỉ `-0.05` (khi gan=30) và trên MN 01/01 chỉ `-0.0133` (khi gan=8), không đạt đúng trọng số danh nghĩa `-0.10`.",
+      "Không có `dow_rank` / `dow_sin` / `dow_cos` (chu kỳ thứ trong tuần), không có `freq_z_score` chuẩn hóa theo phương sai nền, không có `convergence_score` / `trend_score` như 28 đặc trưng của `ML Top-30` (`calculate_stat_score`).",
+      "Tầng `build_stat_top30` chỉ đếm nhị phân có/không xuất hiện trong ngày (`tgt_by_date[d]` là `set`), khác với `calculate_stat_score` có đếm tần suất/bội số, độ lệch gan so với TB (`gan_vs_avg`), và tương tác `freq_x_gan`, `trend_x_zone`.",
+      "Trên MN 01/01, độ giao `|ML Top-30 ∩ Stat Top-30|` chỉ là `9/30` (30%); cả `16` (#1 LightGBM, hạng #75/100 Stat) lẫn `13` (#1 XGB/RF, #2 LSTM, hạng #99/100 Stat) đều bị LOẠI hoàn toàn khỏi `Stat Top-30`."
+    ],
+    "cells_21_coverage_20261226_20270101": {
+      "overall": {
+        "n_cells": 21,
+        "avg_overlap_ml_stat": 9.71,
+        "min_overlap_ml_stat": 6,
+        "max_overlap_ml_stat": 13,
+        "total_winning_tails": 701,
+        "stat_top30_hits": 223,
+        "stat_top30_cov_pct": 31.81,
+        "ml_top30_hits": 223,
+        "ml_top30_cov_pct": 31.81,
+        "expected_random_30_hits": 210.3,
+        "expected_random_30_cov_pct": 30.0,
+        "stat_minus_exp_hits": 12.7,
+        "ml_minus_exp_hits": 12.7
+      },
+      "by_region": {
+        "MN": {
+          "n_cells": 7,
+          "avg_overlap_ml_stat": 8.57,
+          "min_overlap_ml_stat": 6,
+          "max_overlap_ml_stat": 11,
+          "total_winning_tails": 287,
+          "stat_top30_hits": 98,
+          "stat_top30_cov_pct": 34.15,
+          "ml_top30_hits": 79,
+          "ml_top30_cov_pct": 27.53,
+          "expected_random_30_hits": 86.1,
+          "expected_random_30_cov_pct": 30.0,
+          "stat_minus_exp_hits": 11.9,
+          "ml_minus_exp_hits": -7.1
+        },
+        "MT": {
+          "n_cells": 7,
+          "avg_overlap_ml_stat": 10.71,
+          "min_overlap_ml_stat": 9,
+          "max_overlap_ml_stat": 13,
+          "total_winning_tails": 245,
+          "stat_top30_hits": 81,
+          "stat_top30_cov_pct": 33.06,
+          "ml_top30_hits": 75,
+          "ml_top30_cov_pct": 30.61,
+          "expected_random_30_hits": 73.5,
+          "expected_random_30_cov_pct": 30.0,
+          "stat_minus_exp_hits": 7.5,
+          "ml_minus_exp_hits": 1.5
+        },
+        "MB": {
+          "n_cells": 7,
+          "avg_overlap_ml_stat": 9.86,
+          "min_overlap_ml_stat": 7,
+          "max_overlap_ml_stat": 13,
+          "total_winning_tails": 169,
+          "stat_top30_hits": 44,
+          "stat_top30_cov_pct": 26.04,
+          "ml_top30_hits": 69,
+          "ml_top30_cov_pct": 40.83,
+          "expected_random_30_hits": 50.7,
+          "expected_random_30_cov_pct": 30.0,
+          "stat_minus_exp_hits": -6.7,
+          "ml_minus_exp_hits": 18.3
+        }
+      },
+      "parity_mn_20270101_verified": true,
+      "rm04_note": "n=21 ô (7 ô/miền) là cỡ mẫu mô tả chênh lệch bao phủ ngắn hạn, CHƯA đủ để kết luận ưu thế tỉ lệ trúng giữa ML Top-30 và Stat Top-30 (RM-04).",
+      "cells": [
+        {
+          "date": "2026-12-26",
+          "region": "MN",
+          "n_winning_tails": 50,
+          "overlap_ml_stat": 11,
+          "union_ml_stat": 49,
+          "stat_hits": 19,
+          "stat_hit_pct_of_win": 38.0,
+          "ml_hits": 12,
+          "ml_hit_pct_of_win": 24.0,
+          "expected_hits_random_30": 15.0,
+          "inter_hits": 8,
+          "union_hits": 23
+        },
+        {
+          "date": "2026-12-26",
+          "region": "MT",
+          "n_winning_tails": 37,
+          "overlap_ml_stat": 10,
+          "union_ml_stat": 50,
+          "stat_hits": 9,
+          "stat_hit_pct_of_win": 24.32,
+          "ml_hits": 13,
+          "ml_hit_pct_of_win": 35.14,
+          "expected_hits_random_30": 11.1,
+          "inter_hits": 3,
+          "union_hits": 19
+        },
+        {
+          "date": "2026-12-26",
+          "region": "MB",
+          "n_winning_tails": 25,
+          "overlap_ml_stat": 10,
+          "union_ml_stat": 50,
+          "stat_hits": 7,
+          "stat_hit_pct_of_win": 28.0,
+          "ml_hits": 13,
+          "ml_hit_pct_of_win": 52.0,
+          "expected_hits_random_30": 7.5,
+          "inter_hits": 3,
+          "union_hits": 17
+        },
+        {
+          "date": "2026-12-27",
+          "region": "MN",
+          "n_winning_tails": 45,
+          "overlap_ml_stat": 11,
+          "union_ml_stat": 49,
+          "stat_hits": 16,
+          "stat_hit_pct_of_win": 35.56,
+          "ml_hits": 13,
+          "ml_hit_pct_of_win": 28.89,
+          "expected_hits_random_30": 13.5,
+          "inter_hits": 6,
+          "union_hits": 23
+        },
+        {
+          "date": "2026-12-27",
+          "region": "MT",
+          "n_winning_tails": 48,
+          "overlap_ml_stat": 11,
+          "union_ml_stat": 49,
+          "stat_hits": 13,
+          "stat_hit_pct_of_win": 27.08,
+          "ml_hits": 13,
+          "ml_hit_pct_of_win": 27.08,
+          "expected_hits_random_30": 14.4,
+          "inter_hits": 5,
+          "union_hits": 21
+        },
+        {
+          "date": "2026-12-27",
+          "region": "MB",
+          "n_winning_tails": 25,
+          "overlap_ml_stat": 13,
+          "union_ml_stat": 47,
+          "stat_hits": 4,
+          "stat_hit_pct_of_win": 16.0,
+          "ml_hits": 9,
+          "ml_hit_pct_of_win": 36.0,
+          "expected_hits_random_30": 7.5,
+          "inter_hits": 1,
+          "union_hits": 12
+        },
+        {
+          "date": "2026-12-28",
+          "region": "MN",
+          "n_winning_tails": 43,
+          "overlap_ml_stat": 7,
+          "union_ml_stat": 53,
+          "stat_hits": 13,
+          "stat_hit_pct_of_win": 30.23,
+          "ml_hits": 12,
+          "ml_hit_pct_of_win": 27.91,
+          "expected_hits_random_30": 12.9,
+          "inter_hits": 3,
+          "union_hits": 22
+        },
+        {
+          "date": "2026-12-28",
+          "region": "MT",
+          "n_winning_tails": 31,
+          "overlap_ml_stat": 11,
+          "union_ml_stat": 49,
+          "stat_hits": 13,
+          "stat_hit_pct_of_win": 41.94,
+          "ml_hits": 10,
+          "ml_hit_pct_of_win": 32.26,
+          "expected_hits_random_30": 9.3,
+          "inter_hits": 5,
+          "union_hits": 18
+        },
+        {
+          "date": "2026-12-28",
+          "region": "MB",
+          "n_winning_tails": 25,
+          "overlap_ml_stat": 12,
+          "union_ml_stat": 48,
+          "stat_hits": 6,
+          "stat_hit_pct_of_win": 24.0,
+          "ml_hits": 11,
+          "ml_hit_pct_of_win": 44.0,
+          "expected_hits_random_30": 7.5,
+          "inter_hits": 2,
+          "union_hits": 15
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MN",
+          "n_winning_tails": 26,
+          "overlap_ml_stat": 7,
+          "union_ml_stat": 53,
+          "stat_hits": 10,
+          "stat_hit_pct_of_win": 38.46,
+          "ml_hits": 10,
+          "ml_hit_pct_of_win": 38.46,
+          "expected_hits_random_30": 7.8,
+          "inter_hits": 3,
+          "union_hits": 17
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MT",
+          "n_winning_tails": 28,
+          "overlap_ml_stat": 10,
+          "union_ml_stat": 50,
+          "stat_hits": 9,
+          "stat_hit_pct_of_win": 32.14,
+          "ml_hits": 6,
+          "ml_hit_pct_of_win": 21.43,
+          "expected_hits_random_30": 8.4,
+          "inter_hits": 2,
+          "union_hits": 13
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MB",
+          "n_winning_tails": 24,
+          "overlap_ml_stat": 9,
+          "union_ml_stat": 51,
+          "stat_hits": 8,
+          "stat_hit_pct_of_win": 33.33,
+          "ml_hits": 10,
+          "ml_hit_pct_of_win": 41.67,
+          "expected_hits_random_30": 7.2,
+          "inter_hits": 5,
+          "union_hits": 13
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MN",
+          "n_winning_tails": 43,
+          "overlap_ml_stat": 9,
+          "union_ml_stat": 51,
+          "stat_hits": 13,
+          "stat_hit_pct_of_win": 30.23,
+          "ml_hits": 10,
+          "ml_hit_pct_of_win": 23.26,
+          "expected_hits_random_30": 12.9,
+          "inter_hits": 3,
+          "union_hits": 20
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MT",
+          "n_winning_tails": 31,
+          "overlap_ml_stat": 13,
+          "union_ml_stat": 47,
+          "stat_hits": 14,
+          "stat_hit_pct_of_win": 45.16,
+          "ml_hits": 13,
+          "ml_hit_pct_of_win": 41.94,
+          "expected_hits_random_30": 9.3,
+          "inter_hits": 6,
+          "union_hits": 21
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MB",
+          "n_winning_tails": 23,
+          "overlap_ml_stat": 10,
+          "union_ml_stat": 50,
+          "stat_hits": 7,
+          "stat_hit_pct_of_win": 30.43,
+          "ml_hits": 10,
+          "ml_hit_pct_of_win": 43.48,
+          "expected_hits_random_30": 6.9,
+          "inter_hits": 2,
+          "union_hits": 15
+        },
+        {
+          "date": "2026-12-31",
+          "region": "MN",
+          "n_winning_tails": 39,
+          "overlap_ml_stat": 6,
+          "union_ml_stat": 54,
+          "stat_hits": 15,
+          "stat_hit_pct_of_win": 38.46,
+          "ml_hits": 9,
+          "ml_hit_pct_of_win": 23.08,
+          "expected_hits_random_30": 11.7,
+          "inter_hits": 4,
+          "union_hits": 20
+        },
+        {
+          "date": "2026-12-31",
+          "region": "MT",
+          "n_winning_tails": 42,
+          "overlap_ml_stat": 9,
+          "union_ml_stat": 51,
+          "stat_hits": 13,
+          "stat_hit_pct_of_win": 30.95,
+          "ml_hits": 10,
+          "ml_hit_pct_of_win": 23.81,
+          "expected_hits_random_30": 12.6,
+          "inter_hits": 4,
+          "union_hits": 19
+        },
+        {
+          "date": "2026-12-31",
+          "region": "MB",
+          "n_winning_tails": 23,
+          "overlap_ml_stat": 7,
+          "union_ml_stat": 53,
+          "stat_hits": 7,
+          "stat_hit_pct_of_win": 30.43,
+          "ml_hits": 10,
+          "ml_hit_pct_of_win": 43.48,
+          "expected_hits_random_30": 6.9,
+          "inter_hits": 1,
+          "union_hits": 16
+        },
+        {
+          "date": "2027-01-01",
+          "region": "MN",
+          "n_winning_tails": 41,
+          "overlap_ml_stat": 9,
+          "union_ml_stat": 51,
+          "stat_hits": 12,
+          "stat_hit_pct_of_win": 29.27,
+          "ml_hits": 13,
+          "ml_hit_pct_of_win": 31.71,
+          "expected_hits_random_30": 12.3,
+          "inter_hits": 3,
+          "union_hits": 22
+        },
+        {
+          "date": "2027-01-01",
+          "region": "MT",
+          "n_winning_tails": 28,
+          "overlap_ml_stat": 11,
+          "union_ml_stat": 49,
+          "stat_hits": 10,
+          "stat_hit_pct_of_win": 35.71,
+          "ml_hits": 10,
+          "ml_hit_pct_of_win": 35.71,
+          "expected_hits_random_30": 8.4,
+          "inter_hits": 4,
+          "union_hits": 16
+        },
+        {
+          "date": "2027-01-01",
+          "region": "MB",
+          "n_winning_tails": 24,
+          "overlap_ml_stat": 8,
+          "union_ml_stat": 52,
+          "stat_hits": 5,
+          "stat_hit_pct_of_win": 20.83,
+          "ml_hits": 6,
+          "ml_hit_pct_of_win": 25.0,
+          "expected_hits_random_30": 7.2,
+          "inter_hits": 1,
+          "union_hits": 10
+        }
+      ]
+    },
+    "constraint_vs_context_proof_3_layers": {
+      "verdict": "NGỮ_CẢNH_KHÔNG_PHẢI_RÀNG_BUỘC_CỨNG (NHƯNG GÂY THIÊN LỆCH THÔNG TIN NGẦM)",
+      "layer_1_parser_code": {
+        "file": "bo_chay_hermes_v31_ml_that_va_ngan_sach.py:1395-1434",
+        "finding": "Hàm `parse_ai_output_f_prompt_b` KHÔNG nhận tham số `stat_top30` và KHÔNG kiểm thành viên trong `Stat Top-30`. Nó chỉ kiểm JSON hợp lệ, 2 chuỗi số 00–99 (`_RE_2D_STRICT`) và khác nhau.",
+        "excerpt": [
+          {
+            "line": 1395,
+            "code": "def parse_ai_output_f_prompt_b(raw_text_or_obj: Any) -> Dict[str, Any]:"
+          },
+          {
+            "line": 1396,
+            "code": "    if isinstance(raw_text_or_obj, str):"
+          },
+          {
+            "line": 1397,
+            "code": "        txt = raw_text_or_obj.strip()"
+          },
+          {
+            "line": 1398,
+            "code": "        if not txt:"
+          },
+          {
+            "line": 1399,
+            "code": "            return {\"status\": \"MALFORMED_EMPTY\", \"pair\": None, \"main_number\": None, \"secondary_number\": None, \"evidence\": []}"
+          },
+          {
+            "line": 1400,
+            "code": "        cleaned = re.sub(r\"```(?:json)?\\s*([\\s\\S]*?)```\", r\"\\1\", txt).strip()"
+          },
+          {
+            "line": 1401,
+            "code": "        m = re.search(r\"\\{[\\s\\S]*\\}\", cleaned)"
+          },
+          {
+            "line": 1402,
+            "code": "        if not m:"
+          },
+          {
+            "line": 1403,
+            "code": "            return {\"status\": \"MALFORMED_NO_JSON\", \"pair\": None, \"main_number\": None, \"secondary_number\": None, \"evidence\": []}"
+          },
+          {
+            "line": 1404,
+            "code": "        try:"
+          },
+          {
+            "line": 1405,
+            "code": "            obj = json.loads(m.group(0))"
+          },
+          {
+            "line": 1406,
+            "code": "        except Exception:"
+          },
+          {
+            "line": 1407,
+            "code": "            return {\"status\": \"MALFORMED_INVALID_JSON\", \"pair\": None, \"main_number\": None, \"secondary_number\": None, \"evidence\": []}"
+          },
+          {
+            "line": 1408,
+            "code": "    elif isinstance(raw_text_or_obj, dict):"
+          },
+          {
+            "line": 1409,
+            "code": "        obj = raw_text_or_obj"
+          },
+          {
+            "line": 1410,
+            "code": "    else:"
+          },
+          {
+            "line": 1411,
+            "code": "        return {\"status\": \"MALFORMED_TYPE\", \"pair\": None, \"main_number\": None, \"secondary_number\": None, \"evidence\": []}"
+          },
+          {
+            "line": 1412,
+            "code": ""
+          },
+          {
+            "line": 1413,
+            "code": "    if not isinstance(obj, dict) or not obj or \"error\" in obj:"
+          },
+          {
+            "line": 1414,
+            "code": "        return {\"status\": \"MALFORMED_OBJECT\", \"pair\": None, \"main_number\": None, \"secondary_number\": None, \"evidence\": []}"
+          },
+          {
+            "line": 1415,
+            "code": ""
+          },
+          {
+            "line": 1416,
+            "code": "    def _is_empty(v: Any) -> bool:"
+          },
+          {
+            "line": 1417,
+            "code": "        return v is None or (isinstance(v, str) and v.strip().upper() in _EMPTY_PLACEHOLDERS)"
+          },
+          {
+            "line": 1418,
+            "code": ""
+          },
+          {
+            "line": 1419,
+            "code": "    p_raw = next((obj[k] for k in (\"so_chinh\", \"main_number\", \"primary_number\", \"bach_thu\", \"top1\") if k in obj and not _is_empty(obj[k])), None)"
+          },
+          {
+            "line": 1420,
+            "code": "    s_raw = next((obj[k] for k in (\"so_phu\", \"secondary_number\", \"secondary\", \"top2\") if k in obj and not _is_empty(obj[k])), None)"
+          },
+          {
+            "line": 1421,
+            "code": "    ev_raw = obj.get(\"evidence\")"
+          },
+          {
+            "line": 1422,
+            "code": "    evidence = ev_raw if isinstance(ev_raw, list) else ([str(ev_raw)] if isinstance(ev_raw, str) and ev_raw.strip() else [])"
+          },
+          {
+            "line": 1423,
+            "code": ""
+          },
+          {
+            "line": 1424,
+            "code": "    p_norm = normalize_strict_2d_f_prompt_b(p_raw)"
+          },
+          {
+            "line": 1425,
+            "code": "    if p_norm is None:"
+          },
+          {
+            "line": 1426,
+            "code": "        return {\"status\": \"MALFORMED_PRIMARY\", \"pair\": None, \"main_number\": None, \"secondary_number\": None, \"evidence\": evidence}"
+          },
+          {
+            "line": 1427,
+            "code": "    if s_raw is None:"
+          },
+          {
+            "line": 1428,
+            "code": "        return {\"status\": \"MISSING_SECONDARY\", \"pair\": None, \"main_number\": p_norm, \"secondary_number\": None, \"evidence\": evidence}"
+          },
+          {
+            "line": 1429,
+            "code": "    s_norm = normalize_strict_2d_f_prompt_b(s_raw)"
+          },
+          {
+            "line": 1430,
+            "code": "    if s_norm is None:"
+          },
+          {
+            "line": 1431,
+            "code": "        return {\"status\": \"MALFORMED_SECONDARY\", \"pair\": None, \"main_number\": p_norm, \"secondary_number\": None, \"evidence\": evidence}"
+          },
+          {
+            "line": 1432,
+            "code": "    if s_norm == p_norm:"
+          },
+          {
+            "line": 1433,
+            "code": "        return {\"status\": \"DUPLICATE_PAIR_FLAGGED_FPC\", \"pair\": [p_norm, s_norm], \"main_number\": p_norm, \"secondary_number\": s_norm, \"evidence\": evidence}"
+          },
+          {
+            "line": 1434,
+            "code": "    return {\"status\": \"PAIR_OK\", \"pair\": [p_norm, s_norm], \"main_number\": p_norm, \"secondary_number\": s_norm, \"evidence\": evidence}"
+          }
+        ]
+      },
+      "layer_2_prompt_text": {
+        "file": "bo_chay_hermes_v31_ml_that_va_ngan_sach.py:1320-1361",
+        "finding": "Câu lệnh `Khóa so_chinh (#1) trước dựa trên sự hội tụ dữ kiện bảng thống kê và 4 họ ML` KHÔNG cấm chọn số ngoài `Stat Top-30`. Tuy nhiên, số CHỈ nằm ở `ML Top-5` mà vắng mặt khỏi `Stat Top-30` (như `16` và `13` ở MN 01/01) KHÔNG được in kèm `f7/f14/f30/gan/mom` ⇒ tạo bất đối xứng thông tin (silent information asymmetry).",
+        "excerpt": [
+          {
+            "line": 1320,
+            "code": "    stat_lines = []"
+          },
+          {
+            "line": 1321,
+            "code": "    for i, r in enumerate(stat_out[\"top30\"], 1):"
+          },
+          {
+            "line": 1322,
+            "code": "        stat_lines.append("
+          },
+          {
+            "line": 1323,
+            "code": "            f\"{i:2d}. {r['tail']} | f7={r['f7']:.3f} f14={r['f14']:.3f} f30={r['f30']:.3f} gan={r['gan_days']}d mom={r['momentum']:+.3f}\""
+          },
+          {
+            "line": 1324,
+            "code": "        )"
+          },
+          {
+            "line": 1325,
+            "code": ""
+          },
+          {
+            "line": 1326,
+            "code": "    ml_lines = []"
+          },
+          {
+            "line": 1327,
+            "code": "    for fam_key, fam_label in ("
+          },
+          {
+            "line": 1328,
+            "code": "        (\"lightgbm_meta\", \"LightGBM-Meta\"),"
+          },
+          {
+            "line": 1329,
+            "code": "        (\"xgboost\", \"XGBoost\"),"
+          },
+          {
+            "line": 1330,
+            "code": "        (\"random_forest\", \"RandomForest\"),"
+          },
+          {
+            "line": 1331,
+            "code": "        (\"lstm\", \"LSTM-Seq30\"),"
+          },
+          {
+            "line": 1332,
+            "code": "    ):"
+          },
+          {
+            "line": 1333,
+            "code": "        fd = (ml_out.get(\"families\") or {}).get(fam_key) or {}"
+          },
+          {
+            "line": 1334,
+            "code": "        if fd.get(\"top5\"):"
+          },
+          {
+            "line": 1335,
+            "code": "            items = \", \".join(f\"{x['tail']}({x['prob']:.4f})\" for x in fd[\"top5\"])"
+          },
+          {
+            "line": 1336,
+            "code": "            ml_lines.append(f\"- {fam_label}: {items}\")"
+          },
+          {
+            "line": 1337,
+            "code": ""
+          },
+          {
+            "line": 1338,
+            "code": "    header = ("
+          },
+          {
+            "line": 1339,
+            "code": "        f\"[HERMES_V31] Kỳ xổ: {target_date} ({wd_name}) | Miền: {reg}\\n\""
+          },
+          {
+            "line": 1340,
+            "code": "        f\"Lịch đài hợp lệ: {st_line} (chỉ dùng đúng danh sách đài này; dữ liệu cắt trước cutoff).\\n\""
+          },
+          {
+            "line": 1341,
+            "code": "        f\"Lịch sử thống kê: {stat_out['n_history_days']} ngày (gần nhất: {stat_out['last_target_date']}).\\n\\n\""
+          },
+          {
+            "line": 1342,
+            "code": "        f\"BẢNG THỐNG KÊ TOP-30 (đuôi | tần suất 7/14/30 ngày | số ngày chưa về | động lượng f7-f30):\\n\""
+          },
+          {
+            "line": 1343,
+            "code": "        + \"\\n\".join(stat_lines)"
+          },
+          {
+            "line": 1344,
+            "code": "        + \"\\n\\nTOP-5 ỨNG VIÊN TỪ 4 HỌ ML THẬT (xác suất thực nghiệm):\\n\""
+          },
+          {
+            "line": 1345,
+            "code": "        + \"\\n\".join(ml_lines)"
+          },
+          {
+            "line": 1346,
+            "code": "        + \"\\n\\nYÊU CẦU ĐẦU RA (CHỈ 1 KHỐI JSON DUY NHẤT, KHÔNG VĂN BẢN NGOÀI JSON):\\n\""
+          },
+          {
+            "line": 1347,
+            "code": "    )"
+          },
+          {
+            "line": 1348,
+            "code": "    if anchor_top1:"
+          },
+          {
+            "line": 1349,
+            "code": "        tail_req = ("
+          },
+          {
+            "line": 1350,
+            "code": "            f\"Nhánh P_C2: KHÓA CỨNG so_chinh = \\\"{anchor_top1}\\\". \""
+          },
+          {
+            "line": 1351,
+            "code": "            f\"Chọn độc lập so_phu khác \\\"{anchor_top1}\\\", cấm số đảo của \\\"{anchor_top1}\\\", \""
+          },
+          {
+            "line": 1352,
+            "code": "            f\"cấm lệch ±1 so với \\\"{anchor_top1}\\\".\\n\""
+          },
+          {
+            "line": 1353,
+            "code": "            f\"Format: {{\\\"so_chinh\\\":\\\"{anchor_top1}\\\",\\\"so_phu\\\":\\\"YY\\\",\\\"evidence\\\":[\\\"nêu 1-2 số liệu từ bảng\\\"]}}\""
+          },
+          {
+            "line": 1354,
+            "code": "        )"
+          },
+          {
+            "line": 1355,
+            "code": "    else:"
+          },
+          {
+            "line": 1356,
+            "code": "        tail_req = ("
+          },
+          {
+            "line": 1357,
+            "code": "            \"Khóa so_chinh (#1) trước dựa trên sự hội tụ dữ kiện bảng thống kê và 4 họ ML, \""
+          },
+          {
+            "line": 1358,
+            "code": "            \"sau đó chọn so_phu (#2) độc lập khác so_chinh (cấm trùng, cấm đảo AB/BA, cấm ±1).\\n\""
+          },
+          {
+            "line": 1359,
+            "code": "            \"Format: {\\\"so_chinh\\\":\\\"XX\\\",\\\"so_phu\\\":\\\"YY\\\",\\\"evidence\\\":[\\\"nêu 1-2 số liệu từ bảng\\\"]}\""
+          },
+          {
+            "line": 1360,
+            "code": "        )"
+          },
+          {
+            "line": 1361,
+            "code": "    return header + tail_req"
+          }
+        ]
+      },
+      "layer_3_empirical_outputs_mn_20270101": {
+        "ml_top5_union_size": 13,
+        "ml_top5_union_sorted": [
+          "13",
+          "16",
+          "23",
+          "27",
+          "28",
+          "33",
+          "35",
+          "52",
+          "59",
+          "63",
+          "66",
+          "70",
+          "81"
+        ],
+        "valid_ai_tickets_count": 9,
+        "pick_1_buckets": {
+          "STAT_AND_ML5": 8,
+          "ML5_ONLY": 1
+        },
+        "pick_2_buckets": {
+          "STAT_AND_ML5": 8,
+          "ML5_ONLY": 1
+        },
+        "pick_all_18_buckets": {
+          "STAT_AND_ML5": 16,
+          "ML5_ONLY": 2
+        },
+        "observation": "2/9 AI hợp lệ (`deepseek-v4-pro`: ['16','52'] và `opus_pc2`: ['52','16']) ĐÃ chọn số `16` (ML5_ONLY, hạng #75/100 Stat — bị loại khỏi `Stat Top-30`), chứng minh thực nghiệm `Stat Top-30` KHÔNG chặn cứng đầu ra. Tuy nhiên trong 18 lựa chọn (#1/#2) của 9 AI hợp lệ: `STAT_AND_ML5=16/18`, `STAT_ONLY=0/18`, `ML5_ONLY=2/18`, `OUTSIDE_BOTH=0/18`. Đáng chú ý số `13` (#1 XGBoost, #1 RandomForest, #2 LSTM, bị loại ở hạng #99/100 Stat) có 0/18 lượt chọn từ AI.",
+        "per_ai_details": [
+          {
+            "ticket": "ai_p0:claude-opus-4.6",
+            "group": "core_4",
+            "pair": [
+              "52",
+              "35"
+            ],
+            "b1": "STAT_AND_ML5",
+            "b2": "STAT_AND_ML5",
+            "status": "OK_LIVE_AI"
+          },
+          {
+            "ticket": "ai_p0:gemini-3.5-flash",
+            "group": "core_4",
+            "pair": [
+              "35",
+              "52"
+            ],
+            "b1": "STAT_AND_ML5",
+            "b2": "STAT_AND_ML5",
+            "status": "OK_LIVE_AI"
+          },
+          {
+            "ticket": "ai_p0:gpt-5-mini",
+            "group": "core_4",
+            "pair": [
+              "52",
+              "28"
+            ],
+            "b1": "STAT_AND_ML5",
+            "b2": "STAT_AND_ML5",
+            "status": "OK_LIVE_AI"
+          },
+          {
+            "ticket": "ai_p0:kimi-k2.5",
+            "group": "core_4",
+            "pair": [
+              "52",
+              "35"
+            ],
+            "b1": "STAT_AND_ML5",
+            "b2": "STAT_AND_ML5",
+            "status": "OK_LIVE_AI"
+          },
+          {
+            "ticket": "ai_bench:gpt-oss-120b",
+            "group": "benchmark_5",
+            "pair": null,
+            "status": "MALFORMED_NO_JSON"
+          },
+          {
+            "ticket": "ai_bench:deepseek-v4-pro",
+            "group": "benchmark_5",
+            "pair": [
+              "16",
+              "52"
+            ],
+            "b1": "ML5_ONLY",
+            "b2": "STAT_AND_ML5",
+            "status": "OK_LIVE_AI"
+          },
+          {
+            "ticket": "ai_bench:claude-sonnet-5",
+            "group": "benchmark_5",
+            "pair": [
+              "35",
+              "52"
+            ],
+            "b1": "STAT_AND_ML5",
+            "b2": "STAT_AND_ML5",
+            "status": "OK_LIVE_AI"
+          },
+          {
+            "ticket": "ai_bench:deepseek-v4.1-flash",
+            "group": "benchmark_5",
+            "pair": [
+              "35",
+              "52"
+            ],
+            "b1": "STAT_AND_ML5",
+            "b2": "STAT_AND_ML5",
+            "status": "OK_LIVE_AI"
+          },
+          {
+            "ticket": "ai_bench:gemini-3-flash-preview",
+            "group": "benchmark_5",
+            "pair": [
+              "35",
+              "52"
+            ],
+            "b1": "STAT_AND_ML5",
+            "b2": "STAT_AND_ML5",
+            "status": "OK_LIVE_AI"
+          },
+          {
+            "ticket": "ai_pc2:claude-opus-4.6",
+            "group": "opus_pc2",
+            "pair": [
+              "52",
+              "16"
+            ],
+            "b1": "STAT_AND_ML5",
+            "b2": "ML5_ONLY",
+            "status": "OK_LIVE_AI"
+          }
+        ],
+        "shadow_v2_distinction": "Trong SHADOW_V2 v2.2 (9 ô), prompt dùng `top12_fact_candidates` (KHÔNG phải `Stat Top-30`). Mục `SH_P1_PHUC_DISCIPLINE` yêu cầu cứng bằng lời 'TỪ ĐÚNG 12 ỨNG VIÊN TRÊN', còn `strict_parse_two_distinct_numbers` chỉ kiểm 2 số khác nhau (không chặn thành viên Top-12 ở parser)."
+      }
+    }
+  },
+  "phuc_comprehensive_inventory": {
+    "scope": "84 hồ sơ (13/09–10/10/2026) · mã 11/10 vs bàn giao 25/10 · đối chứng 5 năm từ doi3",
+    "components_table": [
+      {
+        "component": "Phiên bản mã",
+        "v_11_10": "Bản chạy thật tạo ra 84 hồ sơ (13/09–10/10/2026); 1 chuyên gia duy nhất (`anthropic/claude-fable-5`), không có `tom_tat`, không có chuyên gia xiên riêng.",
+        "v_25_10": "Bản bàn giao (không có hồ sơ live nào để kiểm hành vi thật); thêm `tom_tat` ≤25 từ, `_ap_xien_fable` ghi đè xiên (nhưng không sửa `verdict_reason`), lô 3 số 2 phương án.",
+        "reproducible_without_api": "CHỈ PHẦN MÃ (bản 25/10 không có hồ sơ runtime)."
+      },
+      {
+        "component": "Nguồn dữ liệu",
+        "v_11_10": "120 kỳ cùng thứ gần nhất gộp cả miền (`W120`), đếm nháy mọi đài; 90 kỳ cùng thứ cấp đài-ngày cho `cung_dai_90` và lô 3 số.",
+        "v_25_10": "Giữ cấu trúc `W120` & `90 kỳ cùng thứ`; không tách riêng đài (trừ khi tính xiên cùng đài).",
+        "reproducible_without_api": "CÓ (100% tái lập bằng code Python thuần trên lịch sử KQ)."
+      },
+      {
+        "component": "Bảng 8 số hot theo thứ",
+        "v_11_10": "Top 8 đuôi xếp theo số nháy giảm dần trong 120 kỳ cùng thứ (`W120`), hiển thị `về c lần (x%)` với `x = c/120`.",
+        "v_25_10": "Tương tự `W120`.",
+        "reproducible_without_api": "CÓ (khớp 84/84 theo tên gốc DB Phúc; phát hiện đếm đôi 25 dòng trùng tên đài làm phồng 20/84 bảng)."
+      },
+      {
+        "component": "Đầu ra 2 số khác nhau 00..99",
+        "v_11_10": "`N_PICKS=2`, regex 2 chữ số 00..99, loại trùng, ép confidence 0–10, xếp giảm dần theo confidence (`ranked[0]` làm bạch thủ). KHÔNG kiểm thành viên trong Top-8.",
+        "v_25_10": "Giữ nguyên + đòi `tom_tat` ≤25 từ.",
+        "reproducible_without_api": "KHÔNG (lựa chọn & confidence `4,5–6,5` phụ thuộc LLM của Phúc => `CHƯA_ĐO_ĐƯỢC_435_0_API`)."
+      },
+      {
+        "component": "Loại Bến Tre MN Thứ Ba",
+        "v_11_10": "Ghi nhận kế thừa quy tắc thị trường (F-BT / V11394–V11395) — cần loại khỏi tập đài dự đoán & chấm điểm.",
+        "v_25_10": "Cần bảo toàn ở mọi prompt mới.",
+        "reproducible_without_api": "CÓ (100% quy tắc lịch đài cố định)."
+      },
+      {
+        "component": "Luật chống lặp (`ANTI_REPEAT_LOSSES=2`)",
+        "v_11_10": "Cấm số `ranked[0]` nếu 2 kỳ cùng thứ liền trước đều chốt đúng số đó và cả 2 đều `LOSE` (không `PENDING`). Thực tế 0/84 kích hoạt (42/84 không đủ 2 kỳ; 42/84 AI tự 'thắng giữ 17/21, thua đổi 0/42').",
+        "v_25_10": "Giữ nguyên `ANTI_REPEAT_LOSSES=2` (line 428, 887–902).",
+        "reproducible_without_api": "CÓ (kiểm lại từ lịch sử `predictions_main`, 84/84 meta khớp)."
+      },
+      {
+        "component": "Xiên 2 (`cung_dai_90`)",
+        "v_11_10": "Ghép số chính với số có tỉ lệ cùng về trên CÙNG 1 ĐÀI cao nhất trong 90 kỳ cùng thứ (`min_together=1`). Thực tế 84/84 dùng `cung_dai_90` (0 lần fallback số 2 AI).",
+        "v_25_10": "Thêm `_ap_xien_fable` ghi đè `final['xien']` nhưng vẫn không sửa `verdict_reason`.",
+        "reproducible_without_api": "CÓ (tái lập 84/84 trên DB Phúc, 81/84 trên KQ do lệch dữ liệu)."
+      },
+      {
+        "component": "Lô 3 số",
+        "v_11_10": "AI chọn 1 chữ số hàng trăm trong các phương án (thứ trước 1 ngày / số gánh / đầu 0 / đầu 9) dựa thống kê 90 kỳ cùng thứ.",
+        "v_25_10": "Thêm chọn số 2 trong 9 hàng trăm còn lại + `tom_tat2`.",
+        "reproducible_without_api": "CHỈ PHẦN BẢNG THỐNG KÊ (phần AI chọn hàng trăm phụ thuộc LLM => `CHƯA_ĐO_ĐƯỢC_435_0_API`)."
+      },
+      {
+        "component": "Cách chấm điểm",
+        "v_11_10": "Bạch thủ WIN nếu 2 số cuối có mặt bất kỳ đài nào trong miền; Chuyên gia/song thủ WIN nếu ≥1/2 số về; Xiên 2 WIN nếu CẢ 2 số về CÙNG 1 đài.",
+        "v_25_10": "Giữ nguyên cách chấm.",
+        "reproducible_without_api": "CÓ (nhãn lưu khớp KQ 84/84)."
+      }
+    ],
+    "verified_defects": [
+      {
+        "defect_id": "DEF-PHUC-01",
+        "issue": "25 dòng trùng tên đài (20/09–21/10/2025: HCM/TP. HCM, Huế/Thừa Thiên Huế, Đắc Nông/Đắk Nông, Đắc Lắc/Đắk Lắk)",
+        "impact": "Đếm đôi làm phồng 20/84 bảng Top-8 & baseline; 14/84 hồ sơ đổi tập 8 số khi dựng lại trên KQ.",
+        "source": "BAO_CAO_B1_PHUC.md §6.3"
+      },
+      {
+        "defect_id": "DEF-PHUC-02",
+        "issue": "Nhầm nháy (occurrences) với kỳ (days) — nhãn `về c lần (x%)` với `x = c/120`",
+        "impact": "78/84 hồ sơ (141 chỗ) AI đọc thành `c/120 kỳ/ngày`; TB hiển thị 55,7% trong khi tỉ lệ kỳ thật chỉ 42,4%.",
+        "source": "BAO_CAO_B1_PHUC.md §6.2"
+      },
+      {
+        "defect_id": "DEF-PHUC-03",
+        "issue": "Lệch giải thích Xiên 2 (`DOC_SAID ≠ CODE_DID`)",
+        "impact": "81/84 hồ sơ `verdict_reason` ghi `Xiên 2 = chính + số 2 AI` trong khi mã thật lưu `cung_dai_90` (chỉ trùng 3/84). 48/84 hồ sơ AI chọn số 2 'để đa dạng xiên 2' mà mã không dùng.",
+        "source": "BAO_CAO_B1_PHUC.md §4"
+      },
+      {
+        "defect_id": "DEF-PHUC-04",
+        "issue": "Sụp đổ In-sample vs Out-of-sample (chọn max của 100 số)",
+        "impact": "Trên 84 hồ sơ: trong cửa sổ `W120` đạt `42,4%` vs nền `33,8%` (**`+8,6pp`**); ngoài cửa sổ ngày D thật chỉ `27/84 = 32,1%` vs nền `33,8%` (**`−1,7pp`**). Kiểm toán 5 năm Độc lập (doi3, n=5.197 ô 2022–2026): `w90_ky` đạt `32,36%` vs nền `32,27%` (`+0,09pp`, z=`+0,14`); `w90_nhay` đạt `30,92%` (`−1,35pp`, z=`−2,11`).",
+        "source": "BAO_CAO_B1_PHUC.md §6.1 · doi3 task3"
+      },
+      {
+        "defect_id": "DEF-PHUC-05",
+        "issue": "Lệch dữ liệu 15 miền-ngày giữa DB Phúc và KQ (`6` lệch tập đài + `9` lệch giá trị 2026)",
+        "impact": "Chưa có nguồn thứ ba xác minh; nằm ngoài cửa sổ 14 ngày của F14 (gần nhất 04/07/2026).",
+        "source": "BAO_CAO_B1_PHUC.md §6.4"
+      },
+      {
+        "defect_id": "DEF-PHUC-06",
+        "issue": "Nhiễu ngoài miền trong bộ tài liệu bàn giao (`GIAI_THICH_XS70.md`, `XS70_code_trich.py`)",
+        "impact": "Phát hiện RM-10 (doi3): XS70/ee88 là bot cá cược bóng đá 'Xỉu Muộn 70', tuyệt đối không đưa vào hệ xổ số.",
+        "source": "ket_qua_doi3_prompt_that_va_tung_doan_phuc_20261231.json (PHUC-08)"
+      }
+    ],
+    "oos_cross_check_doi3_5yr": {
+      "in_sample_total_station_days": 39330,
+      "in_sample_bt_hits": 17843,
+      "in_sample_bt_rate_pct": 45.37,
+      "in_sample_base_pct": 32.38,
+      "in_sample_edge_pp": 12.99,
+      "in_sample_note": "Cửa sổ 90 kỳ chồng lấn giữa các ngày liên tiếp — chỉ mô tả hiện tượng chọn max-100 in-sample.",
+      "oos_437_bt_rate_pct": 38.44,
+      "oos_437_base_pct": 32.6,
+      "oos_437_edge_pp": 5.84,
+      "oos_5yr_total_bt_rate_pct": 32.36,
+      "oos_5yr_total_base_pct": 32.27,
+      "oos_5yr_total_edge_pp": 0.09,
+      "oos_5yr_total_z": 0.14
+    },
+    "split_reproducible_vs_llm": {
+      "reproducible_without_api": [
+        "Bảng W120 (8 số) và W90 cấp đài-ngày (sau khi khử 25 dòng trùng đài & tách rõ nháy vs kỳ)",
+        "Luật lịch đài (loại Bến Tre MN Thứ Ba)",
+        "Luật chống lặp `ANTI_REPEAT_LOSSES=2`",
+        "Thuật toán Xiên 2 `cung_dai_90`",
+        "Luật chấm điểm BT / ST≥1 / Xiên 2 cùng đài",
+        "Kiểm định backtest ngoài mẫu 5 năm cho các bảng quy tắc thuần Python"
+      ],
+      "depends_on_phuc_llm_unmeasurable_0_api": {
+        "tag": "CHƯA_ĐO_ĐƯỢC_435_0_API",
+        "items": [
+          "Cách LLM (`claude-fable-5`) chọn 2 số từ bảng Top-8 kết hợp nhật ký U3/U4/U5 ('thắng giữ, thua đổi')",
+          "Chấm confidence c1/c2 thang 0–10 của LLM",
+          "Lựa chọn hàng trăm Lô 3 số của LLM",
+          "Toàn bộ hành vi bản bàn giao 25/10 (`tom_tat`, `_ap_xien_fable`, Lô 3 số 2 phương án) vì không có hồ sơ live"
+        ]
+      }
+    },
+    "groups_verdict_doi3_8_groups": [
+      {
+        "group_id": "PHUC-01",
+        "name": "Loại đài Bến Tre thứ Ba MN",
+        "category": "KỶ_LUẬT_PHIẾU",
+        "verdict": "GIỮ"
+      },
+      {
+        "group_id": "PHUC-02",
+        "name": "Khuôn JSON phẳng 2 số khác nhau, cấm bịa ngoài dữ kiện",
+        "category": "KỶ_LUẬT_PHIẾU",
+        "verdict": "TÁCH"
+      },
+      {
+        "group_id": "PHUC-03",
+        "name": "Confidence thang 0–10 với bắt buộc c1 > c2 (cấm bằng điểm)",
+        "category": "KỶ_LUẬT_PHIẾU",
+        "verdict": "TÁCH"
+      },
+      {
+        "group_id": "PHUC-04",
+        "name": "Cảnh báo 'max 100 số in-sample' & chống lặp kỳ cùng thứ trước",
+        "category": "TRỘN_HỖN_HỢP (Cảnh báo thống kê = KỶ_LUẬT_PHIẾU; Chống lặp/win-stay-lose-shift = SOI_CẦU)",
+        "verdict": "TÁCH"
+      },
+      {
+        "group_id": "PHUC-05",
+        "name": "Yêu cầu 2 tổ hợp tín hiệu độc lập cho 2 số",
+        "category": "KỶ_LUẬT_PHIẾU",
+        "verdict": "GIỮ"
+      },
+      {
+        "group_id": "PHUC-06",
+        "name": "Cô lập không đưa dữ liệu miền nguồn (chỉ tự học miền đích)",
+        "category": "SOI_CẦU",
+        "verdict": "CẦN_THỬ"
+      },
+      {
+        "group_id": "PHUC-07",
+        "name": "Bảng 90 kỳ cùng thứ + lift / Bonferroni Xiên 2 (ghép số #2 theo #1)",
+        "category": "SOI_CẦU",
+        "verdict": "BỎ (ghi nhận kết quả thực nghiệm tại Nhiệm vụ 3)"
+      },
+      {
+        "group_id": "PHUC-08",
+        "name": "Top-8 XS70 / P120 / P2 / P3 + Lô 3 số + tom_tat ≤ 25 từ + cầu cược ee88",
+        "category": "NGOÀI_MIỀN / SOI_CẦU / UX_TRÌNH_BÀY",
+        "verdict": "BỎ (riêng tom_tat ≤25 từ & Lô 3 số: TÁCH khỏi lõi BT/ST)"
+      }
+    ]
+  },
+  "security_scan": {
+    "json_hits": 0,
+    "md_hits": 0,
+    "all_clean": true
+  }
+}
