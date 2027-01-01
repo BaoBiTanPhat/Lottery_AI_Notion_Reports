@@ -1,0 +1,79 @@
+{
+  "schema": "phan_tich_va_thu_sandbox_gpt_oss_120b/1.0",
+  "checked_at_vn": "2027-01-01T17:05:12+07:00",
+  "api_cost_usd": 0.0,
+  "live_config_modified": false,
+  "accurate_call_summary": {
+    "total_api_calls": 10,
+    "valid_outputs": 9,
+    "malformed_outputs": 1,
+    "breakdown": "core_4=4/4 · opus_pc2=1/1 · benchmark_5=4/5",
+    "standardized_label": "10 lượt gọi API, 9 đầu ra hợp lệ, 1 lỗi định dạng (gpt-oss-120b benchmark MALFORMED_NO_JSON)"
+  },
+  "observed_gpt_oss_120b_mn_0101": {
+    "model_id": "openai/gpt-oss-120b",
+    "group": "benchmark_5",
+    "contributes_total": false,
+    "http_status": 200,
+    "provider": "Google",
+    "latency_ms": 2277.9,
+    "prompt_tokens": 1583,
+    "completion_tokens": 684,
+    "cost_usd": 0.000406,
+    "status": "MALFORMED_NO_JSON",
+    "raw_sha256": "a3ebf6c11483d13d26bb6123b3a073d0930a17e1545bf074fb1aa82435c41af9",
+    "raw_text_available_in_receipt": false,
+    "root_cause_assessment": "Văn bản content KHÔNG rỗng (nếu rỗng parser đã trả MALFORMED_EMPTY) và chứa 0 cặp ngoặc nhọn {...} đầy đủ; chi phí rất thấp ($0.000406, 684 completion_tokens trên max_tokens=4096) nên KHÔNG phải cắt trần token (4096). Nguyên văn raw text không lưu trong biên nhận (chỉ lưu raw_sha256) nên chưa kết luận chính xác giữa prose không JSON vs JSON cụt giữa chừng."
+  },
+  "current_spec_read_only": {
+    "max_tokens": 4096,
+    "timeout_sec": 45.0,
+    "contributes_total": false
+  },
+  "sandbox_parser_cases_passed": 5,
+  "sandbox_parser_cases_total": 5,
+  "sandbox_parser_cases": [
+    {
+      "case": "S1_plain_prose_no_json_braces",
+      "expected": "MALFORMED_NO_JSON",
+      "actual": "MALFORMED_NO_JSON",
+      "pass": true,
+      "pair": null
+    },
+    {
+      "case": "S2_markdown_json_valid",
+      "expected": "PAIR_OK",
+      "actual": "PAIR_OK",
+      "pass": true,
+      "pair": [
+        "16",
+        "52"
+      ]
+    },
+    {
+      "case": "S3_prose_plus_truncated_json",
+      "expected": "MALFORMED_NO_JSON",
+      "actual": "MALFORMED_NO_JSON",
+      "pass": true,
+      "pair": null
+    },
+    {
+      "case": "S4_valid_json_after_reasoning",
+      "expected": "PAIR_OK",
+      "actual": "PAIR_OK",
+      "pass": true,
+      "pair": [
+        "16",
+        "52"
+      ]
+    },
+    {
+      "case": "S5_empty_content_after_reasoning_only",
+      "expected": "MALFORMED_EMPTY",
+      "actual": "MALFORMED_EMPTY",
+      "pass": true,
+      "pair": null
+    }
+  ],
+  "recommendation": "Không đổi model lõi, prompt hay TOTAL theo 1 kỳ. Trong sandbox riêng (khi có key sandbox), thử thêm response_format json_object hoặc lưu riêng snippet redacted khi MALFORMED_NO_JSON cho benchmark gpt-oss-120b."
+}

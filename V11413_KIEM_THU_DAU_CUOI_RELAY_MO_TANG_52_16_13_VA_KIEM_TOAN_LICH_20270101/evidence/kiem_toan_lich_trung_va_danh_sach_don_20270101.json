@@ -1,0 +1,197 @@
+{
+  "schema": "kiem_toan_lich_trung_va_danh_sach_don/1.0",
+  "audited_at_vn": "2027-01-01T17:04:33+07:00",
+  "date_audited": "2027-01-01",
+  "killed_any_task": false,
+  "zero_double_run_proof": {
+    "b_wave1_counts_by_cmd_region": {
+      "auto-seal:MN": 1,
+      "auto-score:MN": 1,
+      "auto-seal:MT": 1
+    },
+    "b_wave1_all_eq_1": true,
+    "b_wave1_receipts_on_disk": [
+      "live_b\\2027-01-01\\MN\\B-WAVE1__2027-01-01__MN__score_v1.json",
+      "live_b\\2027-01-01\\MN\\B-WAVE1__2027-01-01__MN__seal.json",
+      "live_b\\2027-01-01\\MT\\B-WAVE1__2027-01-01__MT__seal.json"
+    ],
+    "pilot_counts_by_cmd_region": {
+      "extract-and-seal:MN": 1,
+      "extract-and-seal:MT": 1
+    },
+    "pilot_all_eq_1": true,
+    "pilot_receipts_on_disk": [
+      "runs\\wave_20261229\\receipts_v2_1b_official\\2027-01-01\\MN\\v21b__2027-01-01__MN__claude-opus-4-6__receipt.json",
+      "runs\\wave_20261229\\receipts_v2_1b_official\\2027-01-01\\MT\\v21b__2027-01-01__MT__claude-opus-4-6__receipt.json"
+    ],
+    "pilot_budget_spent_actual_usd": 2.97992796,
+    "hermes_counts_by_cmd_region": {
+      "status:None": 2,
+      "export-3-receipts:MN": 3,
+      "seal:MN": 1,
+      "freeze:MN": 1,
+      "score:MN": 2
+    },
+    "hermes_seal_freeze_all_eq_1": true,
+    "hermes_score_note": "score:MN co 2 dong log: 16:48:49 rc=1 (SyntaxError, 0 goi API) va 16:51:34 rc=0 (OK_SCORE, 0 goi API).",
+    "hermes_budget_events_count": 20,
+    "hermes_budget_day_2027_01_01_usd": 0.084745,
+    "hermes_budget_wave_usd": 0.167217,
+    "hermes_api_double_charge": false,
+    "pilot_api_double_charge": false,
+    "b_wave1_double_seal": false
+  },
+  "group_a_old_tasks_proposed_to_disable_count": 12,
+  "group_a_old_tasks_proposed_to_disable": [
+    {
+      "task_id": "task-4496",
+      "group": "DAEMON_CU_TRUNG_B_WAVE1",
+      "cron_vn": "44 15 * * *",
+      "dup_of": "task-7253",
+      "note": "Không hiện trong manage_task list nhưng đã nổ trùng 15:44:00 ngày 01/01"
+    },
+    {
+      "task_id": "task-4497",
+      "group": "DAEMON_CU_TRUNG_B_WAVE1",
+      "cron_vn": "57 16,17 * * *",
+      "dup_of": "task-7254",
+      "note": "manage_task status=RUNNING; đã nổ trùng 16:57:00 ngày 01/01"
+    },
+    {
+      "task_id": "task-4498",
+      "group": "DAEMON_CU_TRUNG_B_WAVE1",
+      "cron_vn": "46 16,17 * * *",
+      "dup_of": "task-7255",
+      "note": "Đã nổ trùng 16:46:41 ngày 01/01"
+    },
+    {
+      "task_id": "task-4499",
+      "group": "DAEMON_CU_TRUNG_B_WAVE1",
+      "cron_vn": "52 18 * * *",
+      "dup_of": "task-7256",
+      "note": "Cặp cũ tương ứng task-7256"
+    },
+    {
+      "task_id": "task-4690",
+      "group": "DAEMON_CU_TRUNG_PILOT",
+      "cron_vn": "18 15 * * *",
+      "dup_of": "task-7257",
+      "note": "manage_task status=RUNNING; đã nổ trùng 15:18:30 ngày 01/01"
+    },
+    {
+      "task_id": "task-4691",
+      "group": "DAEMON_CU_TRUNG_PILOT",
+      "cron_vn": "38 16,17 * * *",
+      "dup_of": "task-7258",
+      "note": "Đã nổ trùng 16:38:28 ngày 01/01"
+    },
+    {
+      "task_id": "task-4692",
+      "group": "DAEMON_CU_TRUNG_PILOT",
+      "cron_vn": "57 18 * * *",
+      "dup_of": "task-7259",
+      "note": "Cặp cũ tương ứng task-7259"
+    },
+    {
+      "task_id": "task-5768",
+      "group": "LICH_CU_3012_THIEU_MAXITER",
+      "cron_vn": "30 15 30 12 *",
+      "dup_of": null,
+      "note": "Lịch 30/12 thiếu MaxIterations (kỳ kế 2027-12-30)"
+    },
+    {
+      "task_id": "task-5769",
+      "group": "LICH_CU_3012_THIEU_MAXITER",
+      "cron_vn": "46 15 30 12 *",
+      "dup_of": null,
+      "note": "Lịch 30/12 thiếu MaxIterations (kỳ kế 2027-12-30)"
+    },
+    {
+      "task_id": "task-5899",
+      "group": "LICH_CU_3012_THIEU_MAXITER",
+      "cron_vn": "50 16 30 12 *",
+      "dup_of": null,
+      "note": "Lịch 30/12 thiếu MaxIterations (kỳ kế 2027-12-30)"
+    },
+    {
+      "task_id": "task-5900",
+      "group": "LICH_CU_3012_THIEU_MAXITER",
+      "cron_vn": "50 17 30 12 *",
+      "dup_of": null,
+      "note": "Lịch 30/12 thiếu MaxIterations (kỳ kế 2027-12-30)"
+    },
+    {
+      "task_id": "task-5901",
+      "group": "LICH_CU_3012_THIEU_MAXITER",
+      "cron_vn": "5 19 30 12 *",
+      "dup_of": null,
+      "note": "Lịch 30/12 thiếu MaxIterations (kỳ kế 2027-12-30)"
+    }
+  ],
+  "group_b_tasks_to_keep_count": 7,
+  "group_b_tasks_to_keep": [
+    {
+      "task_id": "task-7253",
+      "role": "B-WAVE1 auto-seal MN",
+      "cron_vn": "44 15 * * *",
+      "until": "2027-01-12"
+    },
+    {
+      "task_id": "task-7254",
+      "role": "B-WAVE1 auto-seal MT/MB",
+      "cron_vn": "57 16,17 * * *",
+      "until": "2027-01-12"
+    },
+    {
+      "task_id": "task-7255",
+      "role": "B-WAVE1 auto-score MN/MT",
+      "cron_vn": "46 16,17 * * *",
+      "until": "2027-01-12"
+    },
+    {
+      "task_id": "task-7256",
+      "role": "B-WAVE1 auto-score MB",
+      "cron_vn": "52 18 * * *",
+      "until": "2027-01-12"
+    },
+    {
+      "task_id": "task-7257",
+      "role": "Pilot v2.1b extract-and-seal MN",
+      "cron_vn": "18 15 * * *",
+      "until": "2027-01-11"
+    },
+    {
+      "task_id": "task-7258",
+      "role": "Pilot v2.1b extract-and-seal MT/MB",
+      "cron_vn": "38 16,17 * * *",
+      "until": "2027-01-11"
+    },
+    {
+      "task_id": "task-7259",
+      "role": "Pilot v2.1b score-day",
+      "cron_vn": "57 18 * * *",
+      "until": "2027-01-11"
+    }
+  ],
+  "group_c_completed_hermes_oneshots": [
+    {
+      "task_id": "task-7251",
+      "role": "Hermes v3.1 SEAL MN 01/01",
+      "cron_vn": "36 15 1 1 *",
+      "state": "DONE_MAX_ITER_1"
+    },
+    {
+      "task_id": "task-7352",
+      "role": "Hermes v3.1 FREEZE MN 01/01",
+      "cron_vn": "50 15 1 1 *",
+      "state": "DONE_MAX_ITER_1"
+    },
+    {
+      "task_id": "task-7471",
+      "role": "Hermes v3.1 SCORE MN 01/01",
+      "cron_vn": "48 16 1 1 *",
+      "state": "DONE_MAX_ITER_1"
+    }
+  ],
+  "hermes_vps_repeating_timers": 0
+}

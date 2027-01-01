@@ -1,0 +1,634 @@
+{
+  "schema": "bang_52_16_13_hermes_mn_0101_qua_cac_tang/1.0",
+  "date": "2027-01-01",
+  "region": "MN",
+  "source_receipt_sha256": "6fcbec62116fa39e5d23be5be74253ece0f9bec69a1eab33f70f2eba66dfc20e",
+  "ml_feature_meta": {
+    "feature_cols_count": 28,
+    "n_candidates": 30,
+    "lstm_last_date": "2026-12-31",
+    "lstm_n_dates_before": 120,
+    "filter_bentre_tue": true,
+    "sqlite_meta": {
+      "inserted_rows": 772,
+      "dropped_bentre_tue": 17
+    }
+  },
+  "top30_probe": {
+    "error": "AttributeError: module 'bo_chay_hermes_v31_ml_that_va_ngan_sach' has no attribute 'build_temp_sqlite_from_raw_rows'"
+  },
+  "fs_v31_primary": {
+    "lo2": [
+      "52",
+      "13"
+    ],
+    "bach_thu": "52",
+    "ranked_top5": [
+      {
+        "tail": "52",
+        "score": 5.25,
+        "voters": [
+          "ai_p0:claude-opus-4.6",
+          "ai_p0:gemini-3.5-flash",
+          "ai_p0:gpt-5-mini",
+          "ai_p0:kimi-k2.5",
+          "ml:lightgbm_meta",
+          "ml:xgboost"
+        ],
+        "indep_fams": [
+          "AI",
+          "ML"
+        ]
+      },
+      {
+        "tail": "13",
+        "score": 2.75,
+        "voters": [
+          "ml:lstm",
+          "ml:random_forest",
+          "ml:xgboost"
+        ],
+        "indep_fams": [
+          "ML"
+        ]
+      },
+      {
+        "tail": "35",
+        "score": 2.5,
+        "voters": [
+          "ai_p0:claude-opus-4.6",
+          "ai_p0:gemini-3.5-flash",
+          "ai_p0:kimi-k2.5"
+        ],
+        "indep_fams": [
+          "AI"
+        ]
+      },
+      {
+        "tail": "16",
+        "score": 1.75,
+        "voters": [
+          "ml:lightgbm_meta",
+          "ml:random_forest"
+        ],
+        "indep_fams": [
+          "ML"
+        ]
+      },
+      {
+        "tail": "59",
+        "score": 1.0,
+        "voters": [
+          "ml:lstm"
+        ],
+        "indep_fams": [
+          "ML"
+        ]
+      }
+    ]
+  },
+  "candidates_separate": {
+    "CAND_CAP50_FULL": {
+      "lo2": [
+        "52",
+        "13"
+      ],
+      "cap50_triggered": false
+    },
+    "CAND_CAP50_SLOT2": {
+      "lo2": [
+        "52",
+        "13"
+      ],
+      "cap50_triggered": false
+    },
+    "CAND_PHUC_2FAM": {
+      "lo2": [
+        "52",
+        "13"
+      ],
+      "has_2fam_candidate": false
+    },
+    "SIDE_SLOT2_CAP40": {
+      "lo2": [
+        "52",
+        "13"
+      ],
+      "cap40_triggered": false
+    }
+  },
+  "final_a_lo2": [
+    "16",
+    "13"
+  ],
+  "winning_tails_note": "16 va 13 TRUNG; 52 va 35 TRUOT (xem score_v31.json)",
+  "per_number": {
+    "52": {
+      "in_ml_top30_note": "CO_MAT_TRONG_TOP30_VI_DUOC_ML_CAY_META_CHAM_DIEM",
+      "top30_probe_rank": null,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "family_group": "ML_TREE_META",
+          "pos_in_pair": 2,
+          "pair": [
+            "16",
+            "52"
+          ],
+          "rank_in_top5": 2,
+          "prob_in_top5": 0.703848,
+          "n_candidates_scored": 30
+        },
+        "xgboost": {
+          "family_group": "ML_TREE_META",
+          "pos_in_pair": 2,
+          "pair": [
+            "13",
+            "52"
+          ],
+          "rank_in_top5": 2,
+          "prob_in_top5": 0.714657,
+          "n_candidates_scored": 30
+        },
+        "random_forest": {
+          "family_group": "ML_TREE_META",
+          "pos_in_pair": null,
+          "pair": [
+            "13",
+            "16"
+          ],
+          "rank_in_top5": 4,
+          "prob_in_top5": 0.525564,
+          "n_candidates_scored": 30
+        },
+        "lstm": {
+          "family_group": "ML_SEQUENCE",
+          "pos_in_pair": null,
+          "pair": [
+            "59",
+            "13"
+          ],
+          "rank_in_top5": null,
+          "prob_in_top5": null,
+          "n_candidates_scored": 100
+        }
+      },
+      "derived_3": {
+        "smart-ml": {
+          "pos_in_pair": null,
+          "pair": [
+            "13",
+            "16"
+          ]
+        },
+        "smart-ensemble": {
+          "pos_in_pair": 1,
+          "pair": [
+            "52",
+            "13"
+          ]
+        },
+        "combo-super": {
+          "pos_in_pair": 1,
+          "pair": [
+            "52",
+            "13"
+          ]
+        }
+      },
+      "ai_core_4_votes": [
+        {
+          "short_id": "claude-opus-4.6",
+          "pos": 1,
+          "pair": [
+            "52",
+            "35"
+          ]
+        },
+        {
+          "short_id": "gemini-3.5-flash",
+          "pos": 2,
+          "pair": [
+            "35",
+            "52"
+          ]
+        },
+        {
+          "short_id": "gpt-5-mini",
+          "pos": 1,
+          "pair": [
+            "52",
+            "28"
+          ]
+        },
+        {
+          "short_id": "kimi-k2.5",
+          "pos": 1,
+          "pair": [
+            "52",
+            "35"
+          ]
+        }
+      ],
+      "ai_core_4_vote_count": 4,
+      "ai_benchmark_5_votes_non_voting": [
+        {
+          "short_id": "deepseek-v4-pro",
+          "pos": 2,
+          "pair": [
+            "16",
+            "52"
+          ],
+          "contributes_total": false
+        },
+        {
+          "short_id": "claude-sonnet-5",
+          "pos": 2,
+          "pair": [
+            "35",
+            "52"
+          ],
+          "contributes_total": false
+        },
+        {
+          "short_id": "deepseek-v4.1-flash",
+          "pos": 2,
+          "pair": [
+            "35",
+            "52"
+          ],
+          "contributes_total": false
+        },
+        {
+          "short_id": "gemini-3-flash-preview",
+          "pos": 2,
+          "pair": [
+            "35",
+            "52"
+          ],
+          "contributes_total": false
+        }
+      ],
+      "opus_pc2_pos": 1,
+      "opus_pc2_pair": [
+        "52",
+        "16"
+      ],
+      "total_fs_v31_primary_rank": 1,
+      "total_fs_v31_primary_score": 5.25,
+      "total_fs_v31_primary_voters": [
+        "ai_p0:claude-opus-4.6",
+        "ai_p0:gemini-3.5-flash",
+        "ai_p0:gpt-5-mini",
+        "ai_p0:kimi-k2.5",
+        "ml:lightgbm_meta",
+        "ml:xgboost"
+      ],
+      "total_fs_v31_primary_indep_fams": [
+        "AI",
+        "ML"
+      ]
+    },
+    "16": {
+      "in_ml_top30_note": "CO_MAT_TRONG_TOP30_VI_DUOC_ML_CAY_META_CHAM_DIEM",
+      "top30_probe_rank": null,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "family_group": "ML_TREE_META",
+          "pos_in_pair": 1,
+          "pair": [
+            "16",
+            "52"
+          ],
+          "rank_in_top5": 1,
+          "prob_in_top5": 0.72412,
+          "n_candidates_scored": 30
+        },
+        "xgboost": {
+          "family_group": "ML_TREE_META",
+          "pos_in_pair": null,
+          "pair": [
+            "13",
+            "52"
+          ],
+          "rank_in_top5": 3,
+          "prob_in_top5": 0.64778,
+          "n_candidates_scored": 30
+        },
+        "random_forest": {
+          "family_group": "ML_TREE_META",
+          "pos_in_pair": 2,
+          "pair": [
+            "13",
+            "16"
+          ],
+          "rank_in_top5": 2,
+          "prob_in_top5": 0.538266,
+          "n_candidates_scored": 30
+        },
+        "lstm": {
+          "family_group": "ML_SEQUENCE",
+          "pos_in_pair": null,
+          "pair": [
+            "59",
+            "13"
+          ],
+          "rank_in_top5": null,
+          "prob_in_top5": null,
+          "n_candidates_scored": 100
+        }
+      },
+      "derived_3": {
+        "smart-ml": {
+          "pos_in_pair": 2,
+          "pair": [
+            "13",
+            "16"
+          ]
+        },
+        "smart-ensemble": {
+          "pos_in_pair": null,
+          "pair": [
+            "52",
+            "13"
+          ]
+        },
+        "combo-super": {
+          "pos_in_pair": null,
+          "pair": [
+            "52",
+            "13"
+          ]
+        }
+      },
+      "ai_core_4_votes": [],
+      "ai_core_4_vote_count": 0,
+      "ai_benchmark_5_votes_non_voting": [
+        {
+          "short_id": "deepseek-v4-pro",
+          "pos": 1,
+          "pair": [
+            "16",
+            "52"
+          ],
+          "contributes_total": false
+        }
+      ],
+      "opus_pc2_pos": 2,
+      "opus_pc2_pair": [
+        "52",
+        "16"
+      ],
+      "total_fs_v31_primary_rank": 4,
+      "total_fs_v31_primary_score": 1.75,
+      "total_fs_v31_primary_voters": [
+        "ml:lightgbm_meta",
+        "ml:random_forest"
+      ],
+      "total_fs_v31_primary_indep_fams": [
+        "ML"
+      ]
+    },
+    "13": {
+      "in_ml_top30_note": "CO_MAT_TRONG_TOP30_VI_DUOC_ML_CAY_META_CHAM_DIEM",
+      "top30_probe_rank": null,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "family_group": "ML_TREE_META",
+          "pos_in_pair": null,
+          "pair": [
+            "16",
+            "52"
+          ],
+          "rank_in_top5": null,
+          "prob_in_top5": null,
+          "n_candidates_scored": 30
+        },
+        "xgboost": {
+          "family_group": "ML_TREE_META",
+          "pos_in_pair": 1,
+          "pair": [
+            "13",
+            "52"
+          ],
+          "rank_in_top5": 1,
+          "prob_in_top5": 0.714801,
+          "n_candidates_scored": 30
+        },
+        "random_forest": {
+          "family_group": "ML_TREE_META",
+          "pos_in_pair": 1,
+          "pair": [
+            "13",
+            "16"
+          ],
+          "rank_in_top5": 1,
+          "prob_in_top5": 0.554374,
+          "n_candidates_scored": 30
+        },
+        "lstm": {
+          "family_group": "ML_SEQUENCE",
+          "pos_in_pair": 2,
+          "pair": [
+            "59",
+            "13"
+          ],
+          "rank_in_top5": 2,
+          "prob_in_top5": 0.516373,
+          "n_candidates_scored": 100
+        }
+      },
+      "derived_3": {
+        "smart-ml": {
+          "pos_in_pair": 1,
+          "pair": [
+            "13",
+            "16"
+          ]
+        },
+        "smart-ensemble": {
+          "pos_in_pair": 2,
+          "pair": [
+            "52",
+            "13"
+          ]
+        },
+        "combo-super": {
+          "pos_in_pair": 2,
+          "pair": [
+            "52",
+            "13"
+          ]
+        }
+      },
+      "ai_core_4_votes": [],
+      "ai_core_4_vote_count": 0,
+      "ai_benchmark_5_votes_non_voting": [],
+      "opus_pc2_pos": null,
+      "opus_pc2_pair": [
+        "52",
+        "16"
+      ],
+      "total_fs_v31_primary_rank": 2,
+      "total_fs_v31_primary_score": 2.75,
+      "total_fs_v31_primary_voters": [
+        "ml:lstm",
+        "ml:random_forest",
+        "ml:xgboost"
+      ],
+      "total_fs_v31_primary_indep_fams": [
+        "ML"
+      ]
+    },
+    "35": {
+      "in_ml_top30_note": "CO_MAT_TRONG_TOP30_VI_DUOC_ML_CAY_META_CHAM_DIEM",
+      "top30_probe_rank": null,
+      "ml_4_families": {
+        "lightgbm_meta": {
+          "family_group": "ML_TREE_META",
+          "pos_in_pair": null,
+          "pair": [
+            "16",
+            "52"
+          ],
+          "rank_in_top5": null,
+          "prob_in_top5": null,
+          "n_candidates_scored": 30
+        },
+        "xgboost": {
+          "family_group": "ML_TREE_META",
+          "pos_in_pair": null,
+          "pair": [
+            "13",
+            "52"
+          ],
+          "rank_in_top5": 4,
+          "prob_in_top5": 0.620949,
+          "n_candidates_scored": 30
+        },
+        "random_forest": {
+          "family_group": "ML_TREE_META",
+          "pos_in_pair": null,
+          "pair": [
+            "13",
+            "16"
+          ],
+          "rank_in_top5": 3,
+          "prob_in_top5": 0.534513,
+          "n_candidates_scored": 30
+        },
+        "lstm": {
+          "family_group": "ML_SEQUENCE",
+          "pos_in_pair": null,
+          "pair": [
+            "59",
+            "13"
+          ],
+          "rank_in_top5": null,
+          "prob_in_top5": null,
+          "n_candidates_scored": 100
+        }
+      },
+      "derived_3": {
+        "smart-ml": {
+          "pos_in_pair": null,
+          "pair": [
+            "13",
+            "16"
+          ]
+        },
+        "smart-ensemble": {
+          "pos_in_pair": null,
+          "pair": [
+            "52",
+            "13"
+          ]
+        },
+        "combo-super": {
+          "pos_in_pair": null,
+          "pair": [
+            "52",
+            "13"
+          ]
+        }
+      },
+      "ai_core_4_votes": [
+        {
+          "short_id": "claude-opus-4.6",
+          "pos": 2,
+          "pair": [
+            "52",
+            "35"
+          ]
+        },
+        {
+          "short_id": "gemini-3.5-flash",
+          "pos": 1,
+          "pair": [
+            "35",
+            "52"
+          ]
+        },
+        {
+          "short_id": "kimi-k2.5",
+          "pos": 2,
+          "pair": [
+            "52",
+            "35"
+          ]
+        }
+      ],
+      "ai_core_4_vote_count": 3,
+      "ai_benchmark_5_votes_non_voting": [
+        {
+          "short_id": "claude-sonnet-5",
+          "pos": 1,
+          "pair": [
+            "35",
+            "52"
+          ],
+          "contributes_total": false
+        },
+        {
+          "short_id": "deepseek-v4.1-flash",
+          "pos": 1,
+          "pair": [
+            "35",
+            "52"
+          ],
+          "contributes_total": false
+        },
+        {
+          "short_id": "gemini-3-flash-preview",
+          "pos": 1,
+          "pair": [
+            "35",
+            "52"
+          ],
+          "contributes_total": false
+        }
+      ],
+      "opus_pc2_pos": null,
+      "opus_pc2_pair": [
+        "52",
+        "16"
+      ],
+      "total_fs_v31_primary_rank": 3,
+      "total_fs_v31_primary_score": 2.5,
+      "total_fs_v31_primary_voters": [
+        "ai_p0:claude-opus-4.6",
+        "ai_p0:gemini-3.5-flash",
+        "ai_p0:kimi-k2.5"
+      ],
+      "total_fs_v31_primary_indep_fams": [
+        "AI"
+      ]
+    }
+  },
+  "core_conclusion": {
+    "why_16_not_selected_by_hermes": "16 DA DUOC SINH ngay trong Top-30 va dung #1 cua lightgbm_meta (0.72412), #2 cua random_forest (0.538266), #3 cua xgboost (0.64778), #2 cua smart-ml, #1 cua deepseek-v4-pro (benchmark, khong tinh diem), va #2 cua opus_pc2. Ly do 16 roi xuong #4 o TOTAL (1.75) la do 0/4 AI core_4 bau 16 trong khi 4/4 AI core_4 cung bau 52 (cong them meta+xgb -> 5.25) va 3/4 ML bau 13 (2.75), 3/4 AI core_4 bau 35 (2.50).",
+    "separation_from_b_wave1": "Khong suy tu loi B0 thieu V10640 cua B-WAVE1 rang Hermes cung thieu V10640; khong be V10640 sang Hermes chi vi no cuu dung 1 ky."
+  },
+  "generated_at_vn": "2027-01-01T17:04:34+07:00",
+  "api_cost_usd": 0.0,
+  "writes_to_live_store": false
+}
