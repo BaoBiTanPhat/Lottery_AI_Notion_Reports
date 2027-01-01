@@ -1,0 +1,72 @@
+--- a/meta_data_collector.py
++++ b/meta_data_collector.py
+@@ -228,45 +228,41 @@
+     # BEFORE the target region. So even when include_same_day=True:
+     #   - "earlier" adjacent regions (draw before target) MAY use same-day (date <= target)
+     #   - "later" adjacent regions (draw at/after target) are FORCED to D-1+ (date < target)
+-    # Enforced by CODE, not timing luck. Single query + single LIMIT preserves the
+-    # exact original row-selection semantics; when include_same_day=False every
+-    # region uses date < target so output is byte-identical to the pre-V10667 code.
++    # Enforced by CODE, not timing luck.
++    # V11416 (QD-112 Mũi 2): Tách truy vấn RIÊNG từng miền nguồn (src_reg), lấy đúng
++    # `lookback` ngày lịch hợp lệ gần nhất của TỪNG src_reg (tất cả đài chơi hợp lệ,
++    # lọc is_excluded_play_station, ORDER BY date DESC, station ASC, id ASC).
++    # Xóa bỏ hoàn toàn LIMIT dùng chung giữa các miền để triệt tiêu đẩy dòng chéo miền.
+     _DRAW_ORDER = {'MN': 1, 'MT': 2, 'MB': 3}
+     _tgt_order = _DRAW_ORDER.get(region, 0)
+-    earlier_src = [r for r in adjacent if _DRAW_ORDER.get(r, 99) < _tgt_order]
+-    later_src = [r for r in adjacent if _DRAW_ORDER.get(r, 99) >= _tgt_order]
+ 
+     try:
++        from station_identity import is_excluded_play_station
+         conn = sqlite3.connect(str(DB_PATH))
+         conn.row_factory = sqlite3.Row
+         c = conn.cursor()
+ 
+-        # Build a per-group date condition inside ONE query (keeps single LIMIT).
+-        # earlier regions: date <= target when include_same_day else date < target
+-        # later regions:   ALWAYS date < target (same-day impossible by draw order)
+-        earlier_op = "<=" if include_same_day else "<"
+-        clauses = []
+-        params: list = []
+-        if earlier_src:
+-            ph = ','.join('?' for _ in earlier_src)
+-            clauses.append(f"(region IN ({ph}) AND date {earlier_op} ?)")
+-            params.extend([*earlier_src, target_date])
+-        if later_src:
+-            ph = ','.join('?' for _ in later_src)
+-            clauses.append(f"(region IN ({ph}) AND date < ?)")
+-            params.extend([*later_src, target_date])
+-        where_sql = " OR ".join(clauses) if clauses else "0"
+-        params.append(lookback * len(adjacent) * 5)
+-        c.execute(f"""
+-            SELECT prizes_json FROM lottery_results
+-            WHERE {where_sql}
+-            ORDER BY date DESC
+-            LIMIT ?
+-        """, tuple(params))
++        selected_rows = []
++        for src_reg in adjacent:
++            src_op = "<=" if (include_same_day and _DRAW_ORDER.get(src_reg, 99) < _tgt_order) else "<"
++            c.execute(f"""
++                SELECT id, region, date, station, prizes_json FROM lottery_results
++                WHERE region = ? AND date {src_op} ?
++                ORDER BY date DESC, station ASC, id ASC
++            """, (src_reg, target_date))
++            valid_dates = set()
++            for row in c:
++                row_date = row['date']
++                if len(valid_dates) >= lookback and row_date not in valid_dates:
++                    break
++                if is_excluded_play_station(src_reg, row_date, row['station']):
++                    continue
++                valid_dates.add(row_date)
++                selected_rows.append(row)
+ 
+         tail_counts = {}
+         total_draws = 0
+-        for row in c.fetchall():
++        for row in selected_rows:
+             total_draws += 1
+             prizes = json.loads(row['prizes_json'])
+             seen_tails = set()

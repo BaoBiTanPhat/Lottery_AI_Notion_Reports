@@ -1,0 +1,192 @@
+diff --git a/docs/phien_20261223/sandbox_pilot_c_prompt/van_hanh_pilot_v2_1b_tu_dong.py b/docs/phien_20261223/sandbox_pilot_c_prompt/van_hanh_pilot_v2_1b_tu_dong.py
+index 4092322..e981af4 100644
+--- a/docs/phien_20261223/sandbox_pilot_c_prompt/van_hanh_pilot_v2_1b_tu_dong.py
++++ b/docs/phien_20261223/sandbox_pilot_c_prompt/van_hanh_pilot_v2_1b_tu_dong.py
+@@ -35,6 +35,7 @@ if str(RELAY_DIR) not in sys.path:
+ import van_hanh_shadow_v2_relay as relay  # noqa: E402
+ 
+ VN_TZ = timezone(timedelta(hours=7))
++PILOT_RUNNER_VERSION = "pilot_v2_1c"
+ WAVE_START_DATE = "2026-12-29"
+ WAVE_END_DATE = "2027-01-11"
+ OFFICIAL_MODELS: Tuple[str, ...] = ("claude-opus-4-6", "gpt-oss-120b")
+@@ -56,10 +57,29 @@ REGION_CUTOFF = {
+ }
+ 
+ 
+-def append_run_log(entry: Dict[str, Any], log_path: Path = RUN_LOG_FILE) -> None:
+-    log_path.parent.mkdir(parents=True, exist_ok=True)
+-    line = json.dumps(entry, ensure_ascii=False) + "\n"
+-    with log_path.open("a", encoding="utf-8") as f:
++def _status_to_exit_code(status: Optional[str]) -> int:
++    if status == "OVERLAP_SKIPPED_LOCK_HELD":
++        return 2
++    if status == "MISSED_CUTOFF_NO_BACKFILL":
++        return 10
++    if status in (
++        "ABORT_TARGET_RESULTS_ALREADY_EXIST",
++        "EXCEPTION_OR_SUBPROCESS_ERROR",
++        "UNEXPECTED_EXIT_NO_LOG_ENTRY",
++    ):
++        return 1
++    return 0
++
++
++def append_run_log(entry: Dict[str, Any], log_path: Optional[Path] = None) -> None:
++    target_path = RUN_LOG_FILE if log_path is None else log_path
++    target_path.parent.mkdir(parents=True, exist_ok=True)
++    rec = dict(entry)
++    rec.setdefault("runner_version", PILOT_RUNNER_VERSION)
++    if "exit_code" not in rec or rec["exit_code"] is None:
++        rec["exit_code"] = _status_to_exit_code(rec.get("status"))
++    line = json.dumps(rec, ensure_ascii=False) + "\n"
++    with target_path.open("a", encoding="utf-8") as f:
+         f.write(line)
+         f.flush()
+         os.fsync(f.fileno())
+@@ -667,56 +687,104 @@ def main() -> None:
+     date_str = args.date or now_vn().strftime("%Y-%m-%d")
+ 
+     t_start = now_vn()
++    exit_code = 1
++    log_entry: Optional[Dict[str, Any]] = None
+     with non_blocking_file_lock(LOCK_FILE) as acquired:
+-        if not acquired:
++        try:
++            if not acquired:
++                t_end = now_vn()
++                exit_code = 2
++                skip_res = {
++                    "cmd": args.cmd,
++                    "date": date_str,
++                    "region": args.region,
++                    "status": "OVERLAP_SKIPPED_LOCK_HELD",
++                    "exit_code": exit_code,
++                    "runner_version": PILOT_RUNNER_VERSION,
++                    "lock_acquired": False,
++                    "started_at_vn": t_start.isoformat(timespec="seconds"),
++                    "ended_at_vn": t_end.isoformat(timespec="seconds"),
++                    "duration_sec": round((t_end - t_start).total_seconds(), 3),
++                    "api_calls_made": 0,
++                }
++                log_entry = skip_res
++                print(json.dumps(skip_res, ensure_ascii=False, indent=2))
++            elif args.cmd == "extract-and-seal":
++                if not args.region:
++                    raise SystemExit("BLOCKED: --region required")
++                res = cmd_extract_and_seal(date_str, args.region)
++                t_end = now_vn()
++                status = res.get("status")
++                exit_code = _status_to_exit_code(status)
++                log_entry = {
++                    "cmd": args.cmd,
++                    "date": date_str,
++                    "region": args.region,
++                    "status": status,
++                    "exit_code": exit_code,
++                    "runner_version": PILOT_RUNNER_VERSION,
++                    "lock_acquired": True,
++                    "started_at_vn": t_start.isoformat(timespec="seconds"),
++                    "ended_at_vn": t_end.isoformat(timespec="seconds"),
++                    "duration_sec": round((t_end - t_start).total_seconds(), 3),
++                    "upstream_coverage_at_extract": res.get("upstream_coverage_at_extract"),
++                }
++                print(json.dumps(res, ensure_ascii=False, indent=2))
++            else:
++                res = cmd_score_day(date_str)
++                t_end = now_vn()
++                exit_code = 0
++                log_entry = {
++                    "cmd": args.cmd,
++                    "date": date_str,
++                    "region": None,
++                    "status": "SCORED",
++                    "exit_code": exit_code,
++                    "runner_version": PILOT_RUNNER_VERSION,
++                    "lock_acquired": True,
++                    "started_at_vn": t_start.isoformat(timespec="seconds"),
++                    "ended_at_vn": t_end.isoformat(timespec="seconds"),
++                    "duration_sec": round((t_end - t_start).total_seconds(), 3),
++                }
++                print(json.dumps(res, ensure_ascii=False, indent=2))
++        except BaseException as exc:
++            exit_code = 1
++            if isinstance(exc, SystemExit) and isinstance(exc.code, int) and exc.code != 0:
++                exit_code = exc.code
+             t_end = now_vn()
+-            skip_res = {
++            log_entry = {
+                 "cmd": args.cmd,
+                 "date": date_str,
+                 "region": args.region,
+-                "status": "OVERLAP_SKIPPED_LOCK_HELD",
+-                "lock_acquired": False,
++                "status": "EXCEPTION_OR_SUBPROCESS_ERROR",
++                "error_type": type(exc).__name__,
++                "error_message": str(exc)[:400],
++                "exit_code": exit_code,
++                "runner_version": PILOT_RUNNER_VERSION,
++                "lock_acquired": bool(acquired),
+                 "started_at_vn": t_start.isoformat(timespec="seconds"),
+                 "ended_at_vn": t_end.isoformat(timespec="seconds"),
+                 "duration_sec": round((t_end - t_start).total_seconds(), 3),
+-                "api_calls_made": 0,
+             }
+-            append_run_log(skip_res)
+-            print(json.dumps(skip_res, ensure_ascii=False, indent=2))
+-            return
+-
+-        if args.cmd == "extract-and-seal":
+-            if not args.region:
+-                raise SystemExit("BLOCKED: --region required")
+-            res = cmd_extract_and_seal(date_str, args.region)
+-            t_end = now_vn()
+-            append_run_log({
+-                "cmd": args.cmd,
+-                "date": date_str,
+-                "region": args.region,
+-                "status": res.get("status"),
+-                "lock_acquired": True,
+-                "started_at_vn": t_start.isoformat(timespec="seconds"),
+-                "ended_at_vn": t_end.isoformat(timespec="seconds"),
+-                "duration_sec": round((t_end - t_start).total_seconds(), 3),
+-                "upstream_coverage_at_extract": res.get("upstream_coverage_at_extract"),
+-            })
+-            print(json.dumps(res, ensure_ascii=False, indent=2))
+-            return
+-
+-        res = cmd_score_day(date_str)
+-        t_end = now_vn()
+-        append_run_log({
+-            "cmd": args.cmd,
+-            "date": date_str,
+-            "region": None,
+-            "status": "SCORED",
+-            "lock_acquired": True,
+-            "started_at_vn": t_start.isoformat(timespec="seconds"),
+-            "ended_at_vn": t_end.isoformat(timespec="seconds"),
+-            "duration_sec": round((t_end - t_start).total_seconds(), 3),
+-        })
+-        print(json.dumps(res, ensure_ascii=False, indent=2))
++            raise
++        finally:
++            if log_entry is None:
++                t_end = now_vn()
++                log_entry = {
++                    "cmd": args.cmd,
++                    "date": date_str,
++                    "region": args.region,
++                    "status": "UNEXPECTED_EXIT_NO_LOG_ENTRY",
++                    "exit_code": exit_code,
++                    "runner_version": PILOT_RUNNER_VERSION,
++                    "lock_acquired": bool(acquired),
++                    "started_at_vn": t_start.isoformat(timespec="seconds"),
++                    "ended_at_vn": t_end.isoformat(timespec="seconds"),
++                    "duration_sec": round((t_end - t_start).total_seconds(), 3),
++                }
++            append_run_log(log_entry)
++    if exit_code != 0:
++        raise SystemExit(exit_code)
+ 
+ 
+ if __name__ == "__main__":

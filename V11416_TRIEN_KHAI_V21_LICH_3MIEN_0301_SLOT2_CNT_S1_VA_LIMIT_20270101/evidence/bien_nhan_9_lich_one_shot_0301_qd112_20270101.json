@@ -1,0 +1,142 @@
+{
+  "schema": "qd112_scheduled_one_shot_tasks/1.1",
+  "updated_at_vn": "2027-01-01T20:31:46+07:00",
+  "relay_runner_version": "relay_hermes_v31/1.4.0",
+  "day_cap_usd_20270103": 0.45,
+  "cell_upper_bound_usd_20270103": 0.19,
+  "expected_cost_usd_20270103": 0.255,
+  "replaced_old_seal_ids_for_blind_critic_fix": [
+    "task-8532",
+    "task-8534",
+    "task-8537"
+  ],
+  "schedule_params_source": "Recorded from schedule tool invocation (IsDaemon=false, MaxIterations=1, ExactTiming=true); manage_task list omits these 3 fields so verify post-fire on 2027-01-03 that each task terminates after 1 run.",
+  "repeating_timers_added": 0,
+  "hermes_0301_one_shot_count": 9,
+  "hermes_0301_one_shot_tasks": [
+    {
+      "taskId": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-8567",
+      "toolName": "schedule",
+      "toolSummary": "cron (36 15 3 1 *)",
+      "description": "Cron: 36 15 3 1 *, Prompt: [HERMES_V31_0301_MN_SEAL] (QD-112, ONE-SHOT, trần $0,45, cell-upper-bound $0,19) Chạy `python -I -X utf8 docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_hermes_v3_va_mo_goc_20261231/van_hanh_hermes_v31_mot_o_live.py seal --date 2027-01-03 --region MN --day-cap-usd 0.45 --cell-upper-bound-usd 0.19`. Khóa riêng `relay_v31_MN.lock`. Quá cutoff 15:45:00 VN => ghi thiếu mẫu, tuyệt đối 0 khóa bù.",
+      "startTime": "2027-01-01T13:31:27Z",
+      "logUri": "file:///C:/Users/Admin/.gemini/antigravity/brain/46025548-15c3-4949-bdbd-b2dc2c2037aa/.system_generated/tasks/task-8567.log",
+      "isDaemon": false,
+      "maxIterations": 1,
+      "exactTiming": true
+    },
+    {
+      "taskId": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-8533",
+      "toolName": "schedule",
+      "toolSummary": "cron (50 15 3 1 *)",
+      "description": "Cron: 50 15 3 1 *, Prompt: [HERMES_V31_0301_MN_FREEZE] (QD-112, ONE-SHOT) Chạy `python -I -X utf8 docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_hermes_v3_va_mo_goc_20261231/van_hanh_hermes_v31_mot_o_live.py freeze --date 2027-01-03 --region MN`. Đóng băng đối chứng Final A sau cutoff 15:45 và trước giờ xổ 16:15 VN (write-once 0400).",
+      "startTime": "2027-01-01T13:22:27Z",
+      "logUri": "file:///C:/Users/Admin/.gemini/antigravity/brain/46025548-15c3-4949-bdbd-b2dc2c2037aa/.system_generated/tasks/task-8533.log",
+      "isDaemon": false,
+      "maxIterations": 1,
+      "exactTiming": true
+    },
+    {
+      "taskId": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-8568",
+      "toolName": "schedule",
+      "toolSummary": "cron (48 16 3 1 *)",
+      "description": "Cron: 48 16 3 1 *, Prompt: [HERMES_V31_0301_MT_SEAL] (QD-112, ONE-SHOT, trần $0,45, cell-upper-bound $0,19, ưu tiên seal trước MN score) Chạy `python -I -X utf8 docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_hermes_v3_va_mo_goc_20261231/van_hanh_hermes_v31_mot_o_live.py seal --date 2027-01-03 --region MT --day-cap-usd 0.45 --cell-upper-bound-usd 0.19`. Khóa riêng `relay_v31_MT.lock`. Quá cutoff 16:58:00 VN => ghi thiếu mẫu, tuyệt đối 0 khóa bù.",
+      "startTime": "2027-01-01T13:31:27Z",
+      "logUri": "file:///C:/Users/Admin/.gemini/antigravity/brain/46025548-15c3-4949-bdbd-b2dc2c2037aa/.system_generated/tasks/task-8568.log",
+      "isDaemon": false,
+      "maxIterations": 1,
+      "exactTiming": true
+    },
+    {
+      "taskId": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-8535",
+      "toolName": "schedule",
+      "toolSummary": "cron (52 16 3 1 *)",
+      "description": "Cron: 52 16 3 1 *, Prompt: [HERMES_V31_0301_MN_SCORE] (QD-112, ONE-SHOT) Chạy `python -I -X utf8 docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_hermes_v3_va_mo_goc_20261231/van_hanh_hermes_v31_mot_o_live.py score --date 2027-01-03 --region MN` và `export-3-receipts --date 2027-01-03 --region MN --out docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_qd112_v11416/receipts_0301/mn_3_receipts_20270103.json`. Khóa riêng `relay_v31_MN.lock`. Thiếu freeze trước xổ hoặc chưa đủ đài => ghi đúng cấp chứng cứ, 0 chấm non, 0 tính thua.",
+      "startTime": "2027-01-01T13:22:29Z",
+      "logUri": "file:///C:/Users/Admin/.gemini/antigravity/brain/46025548-15c3-4949-bdbd-b2dc2c2037aa/.system_generated/tasks/task-8535.log",
+      "isDaemon": false,
+      "maxIterations": 1,
+      "exactTiming": true
+    },
+    {
+      "taskId": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-8536",
+      "toolName": "schedule",
+      "toolSummary": "cron (2 17 3 1 *)",
+      "description": "Cron: 2 17 3 1 *, Prompt: [HERMES_V31_0301_MT_FREEZE] (QD-112, ONE-SHOT) Chạy `python -I -X utf8 docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_hermes_v3_va_mo_goc_20261231/van_hanh_hermes_v31_mot_o_live.py freeze --date 2027-01-03 --region MT`. Đóng băng đối chứng Final A sau cutoff 16:58 và trước giờ xổ 17:15 VN (write-once 0400).",
+      "startTime": "2027-01-01T13:22:29Z",
+      "logUri": "file:///C:/Users/Admin/.gemini/antigravity/brain/46025548-15c3-4949-bdbd-b2dc2c2037aa/.system_generated/tasks/task-8536.log",
+      "isDaemon": false,
+      "maxIterations": 1,
+      "exactTiming": true
+    },
+    {
+      "taskId": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-8569",
+      "toolName": "schedule",
+      "toolSummary": "cron (48 17 3 1 *)",
+      "description": "Cron: 48 17 3 1 *, Prompt: [HERMES_V31_0301_MB_SEAL] (QD-112, ONE-SHOT, trần $0,45, cell-upper-bound $0,19, ưu tiên seal trước MT score) Chạy `python -I -X utf8 docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_hermes_v3_va_mo_goc_20261231/van_hanh_hermes_v31_mot_o_live.py seal --date 2027-01-03 --region MB --day-cap-usd 0.45 --cell-upper-bound-usd 0.19`. Khóa riêng `relay_v31_MB.lock`. Quá cutoff 17:58:00 VN => ghi thiếu mẫu, tuyệt đối 0 khóa bù.",
+      "startTime": "2027-01-01T13:31:28Z",
+      "logUri": "file:///C:/Users/Admin/.gemini/antigravity/brain/46025548-15c3-4949-bdbd-b2dc2c2037aa/.system_generated/tasks/task-8569.log",
+      "isDaemon": false,
+      "maxIterations": 1,
+      "exactTiming": true
+    },
+    {
+      "taskId": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-8538",
+      "toolName": "schedule",
+      "toolSummary": "cron (52 17 3 1 *)",
+      "description": "Cron: 52 17 3 1 *, Prompt: [HERMES_V31_0301_MT_SCORE] (QD-112, ONE-SHOT) Chạy `python -I -X utf8 docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_hermes_v3_va_mo_goc_20261231/van_hanh_hermes_v31_mot_o_live.py score --date 2027-01-03 --region MT` và `export-3-receipts --date 2027-01-03 --region MT --out docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_qd112_v11416/receipts_0301/mt_3_receipts_20270103.json`. Khóa riêng `relay_v31_MT.lock`. Thiếu freeze trước xổ hoặc chưa đủ đài => ghi đúng cấp chứng cứ, 0 chấm non, 0 tính thua.",
+      "startTime": "2027-01-01T13:22:31Z",
+      "logUri": "file:///C:/Users/Admin/.gemini/antigravity/brain/46025548-15c3-4949-bdbd-b2dc2c2037aa/.system_generated/tasks/task-8538.log",
+      "isDaemon": false,
+      "maxIterations": 1,
+      "exactTiming": true
+    },
+    {
+      "taskId": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-8539",
+      "toolName": "schedule",
+      "toolSummary": "cron (2 18 3 1 *)",
+      "description": "Cron: 2 18 3 1 *, Prompt: [HERMES_V31_0301_MB_FREEZE] (QD-112, ONE-SHOT) Chạy `python -I -X utf8 docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_hermes_v3_va_mo_goc_20261231/van_hanh_hermes_v31_mot_o_live.py freeze --date 2027-01-03 --region MB`. Đóng băng đối chứng Final A sau cutoff 17:58 và trước giờ xổ 18:15 VN (write-once 0400).",
+      "startTime": "2027-01-01T13:22:31Z",
+      "logUri": "file:///C:/Users/Admin/.gemini/antigravity/brain/46025548-15c3-4949-bdbd-b2dc2c2037aa/.system_generated/tasks/task-8539.log",
+      "isDaemon": false,
+      "maxIterations": 1,
+      "exactTiming": true
+    },
+    {
+      "taskId": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-8540",
+      "toolName": "schedule",
+      "toolSummary": "cron (49 18 3 1 *)",
+      "description": "Cron: 49 18 3 1 *, Prompt: [HERMES_V31_0301_MB_SCORE] (QD-112, ONE-SHOT) Chạy `python -I -X utf8 docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_hermes_v3_va_mo_goc_20261231/van_hanh_hermes_v31_mot_o_live.py score --date 2027-01-03 --region MB`, xuất `export-3-receipts` cho MB (`docs/phien_20261223/thi_nghiem_ung_vien_b_20261229/trien_khai_qd112_v11416/receipts_0301/mb_3_receipts_20270103.json`) và chạy `status --date 2027-01-03` cùng sidecar chỉ đọc `do_tien_slot2_cnt_s1_mt_mb.py`. Ghi biên nhận tổng hợp cả 3 miền MN/MT/MB.",
+      "startTime": "2027-01-01T13:22:32Z",
+      "logUri": "file:///C:/Users/Admin/.gemini/antigravity/brain/46025548-15c3-4949-bdbd-b2dc2c2037aa/.system_generated/tasks/task-8540.log",
+      "isDaemon": false,
+      "maxIterations": 1,
+      "exactTiming": true
+    }
+  ],
+  "phieu_v2_1_postcheck_count": 2,
+  "phieu_v2_1_postcheck_tasks": [
+    {
+      "taskId": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-8520",
+      "toolName": "schedule",
+      "toolSummary": "cron (20 2 3 1 *)",
+      "description": "Cron: 20 2 3 1 *, Prompt: [PHIEU_V2_1_POSTCHECK_0301_0220_VN] Kiểm tra CHỈ ĐỌC trên vietnix (Vai trò 3, QD-112) sau lượt chính Auto Retrain 03/01/2027 02:00 VN: xác nhận log/training_history ghi PAUSED_BY_OWNER_HOLD, 0 dòng FAILED giả, 28 tệp model giữ nguyên SHA16 (675925912cc189ac / 6f117875c374e892), 24 job APScheduler & /api/health == 200 trước MN 05:00 VN. Ghi biên nhận D0 và cập nhật Mục 7.A (F-ML).",
+      "startTime": "2027-01-01T13:20:43Z",
+      "logUri": "file:///C:/Users/Admin/.gemini/antigravity/brain/46025548-15c3-4949-bdbd-b2dc2c2037aa/.system_generated/tasks/task-8520.log",
+      "isDaemon": false,
+      "maxIterations": 1,
+      "exactTiming": true
+    },
+    {
+      "taskId": "46025548-15c3-4949-bdbd-b2dc2c2037aa/task-8521",
+      "toolName": "schedule",
+      "toolSummary": "cron (40 6 4 1 *)",
+      "description": "Cron: 40 6 4 1 *, Prompt: [PHIEU_V2_1_POSTCHECK_0401_0640_VN] Kiểm tra CHỈ ĐỌC trên vietnix (Vai trò 3, QD-112) sau lượt chạy bù #1 lúc 04/01/2027 06:30 VN (tuổi model > 8 ngày): xác nhận retrain_guard.log / training_history ghi PAUSED_BY_OWNER_HOLD, 0 chạy bù ngoài dự kiến, 28 tệp model giữ nguyên SHA16, /api/health == 200. Ghi biên nhận D+1 và cập nhật Mục 7.A (F-ML).",
+      "startTime": "2027-01-01T13:20:43Z",
+      "logUri": "file:///C:/Users/Admin/.gemini/antigravity/brain/46025548-15c3-4949-bdbd-b2dc2c2037aa/.system_generated/tasks/task-8521.log",
+      "isDaemon": false,
+      "maxIterations": 1,
+      "exactTiming": true
+    }
+  ]
+}

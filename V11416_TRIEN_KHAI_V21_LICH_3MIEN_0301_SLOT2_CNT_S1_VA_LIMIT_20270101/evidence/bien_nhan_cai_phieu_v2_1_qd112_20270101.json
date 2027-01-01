@@ -1,0 +1,227 @@
+{
+  "status": "DEPLOYED_VERIFIED",
+  "bk_dir": "<BACKUPS>/fu493_pause_0301_pre_20270101_202009",
+  "patch_sha16": "62171499457858b8",
+  "apply_stderr": "Checking patch web/backend/_v10646_retrain_guard.py...\nChecking patch web/backend/scheduler.py...\nChecking patch web/backend/main.py...\nApplied patch web/backend/_v10646_retrain_guard.py cleanly.\nApplied patch web/backend/scheduler.py cleanly.\nApplied patch web/backend/main.py cleanly.",
+  "compile": [
+    {
+      "file": "web/backend/_v10646_retrain_guard.py",
+      "rc": 0,
+      "err": ""
+    },
+    {
+      "file": "web/backend/scheduler.py",
+      "rc": 0,
+      "err": ""
+    },
+    {
+      "file": "web/backend/main.py",
+      "rc": 0,
+      "err": ""
+    }
+  ],
+  "flag_path": "<APP_ROOT>/data/models/.retrain_pause_owner_hold",
+  "flag_content": "QD-112 | V11416 | created_at_vn=2027-01-01T20:20:09+07:00 | scope=PAUSE_0301_0200_PLUS_0401_0901_0630_PLUS_MANUAL_API | role1=Owner_Anh_Tan | role2=Agent_Code | role3=Agent_Code_RO+TanPhatAI | planned_unhold=2027-01-09 22:48-23:27 VN (only after Role 1 decision)",
+  "pre_pid": "1016842",
+  "post_pid": "1392049",
+  "active_state": "active",
+  "health_http": "200",
+  "unauth_train_http": "401",
+  "guard_force_rc": 0,
+  "guard_force_stdout": "[guard] newest model age = 5.76 days (threshold 8)\n[guard] PAUSED_BY_OWNER_HOLD: flag=<APP_ROOT>/data/models/.retrain_pause_owner_hold note=QD-112 | V11416 | created_at_vn=2027-01-01T20:20:09+07:00 | scope=PAUSE_0301_0200_PLUS_0401_0901_0630_PLUS_MANUAL_API | role1=Owner_Anh_Tan | role2=Agent_Code | role3=Agent_Code_RO+TanPhatAI | planned",
+  "guard_force_stderr": "",
+  "journal_added_jobs_count": 24,
+  "journal_job_summary_lines": [
+    "Jan 01 20:20:27 lotteryai-aulb python3[1392049]: 2027-01-01 20:20:27,080 - INFO - Scheduler started"
+  ],
+  "journal_traceback_count": 0,
+  "journal_traceback_sample": [],
+  "post_checks": {
+    "active_state_ok": true,
+    "pid_changed": true,
+    "health_200": true,
+    "unauth_train_401_403": true,
+    "guard_force_rc0": true,
+    "guard_force_paused_msg": true,
+    "zero_traceback": true,
+    "models_unchanged": true,
+    "locked_tables_unchanged": true,
+    "zero_fake_failed_training_history": true,
+    "cron_unchanged": true,
+    "flag_present": true,
+    "post_sha_diff_from_pre": true,
+    "main_py_has_pause_check": true,
+    "scheduler_py_has_pause_check": true
+  },
+  "pre": {
+    "files": {
+      "web/backend/_v10646_retrain_guard.py": {
+        "sha16_lf": "aaa22a642f70d93b",
+        "lines": 193,
+        "bytes_lf": 8714
+      },
+      "web/backend/scheduler.py": {
+        "sha16_lf": "328b06da5e78b203",
+        "lines": 10097,
+        "bytes_lf": 503926
+      },
+      "web/backend/main.py": {
+        "sha16_lf": "8a9a9040d0f1bce4",
+        "lines": 22663,
+        "bytes_lf": 1050495
+      }
+    },
+    "models": {
+      "count": 28,
+      "bin18_count": 18,
+      "files28_sha16": "675925912cc189ac",
+      "bin18_sha16": "6f117875c374e892",
+      "v11184_hash": null
+    },
+    "hold_flags": {
+      "data/models/.retrain_pause_owner_hold": false,
+      "data/.retrain_pause_owner_hold": false,
+      ".retrain_pause_owner_hold": false,
+      "web/backend/.retrain_pause_owner_hold": false
+    },
+    "tables": {
+      "predictions": {
+        "count": 18741,
+        "max_id": 40195,
+        "sha16": "9f5056762d9376ab"
+      },
+      "final_bundles": {
+        "count": 924,
+        "max_id": 1542,
+        "sha16": "011e164d0998e5e2"
+      },
+      "lottery_results": {
+        "count": 16198,
+        "max_id": 16302,
+        "sha16": "cd7665358bbd7db2"
+      },
+      "model_daily_eval": {
+        "count": 18605,
+        "max_id": 28929,
+        "sha16": "ba9113132d552eec"
+      },
+      "money_board_daily_lock": {
+        "count": 503,
+        "max_id": 503,
+        "sha16": "964781f9402bf3bb"
+      },
+      "training_history": {
+        "count": 483,
+        "max_id": 484,
+        "sha16": "839f7bf1d1a99f7e",
+        "failed_count": 84,
+        "cols": [
+          "id",
+          "date",
+          "region",
+          "model_type",
+          "auc",
+          "old_auc",
+          "test_loss",
+          "samples",
+          "status",
+          "created_at",
+          "backup_path",
+          "ghi_chu",
+          "nguon"
+        ]
+      }
+    },
+    "main_pid": "1016842",
+    "active_state": "active",
+    "crontab_sha16": "292b311a362cff2e",
+    "train_procs_active": []
+  },
+  "post": {
+    "files": {
+      "web/backend/_v10646_retrain_guard.py": {
+        "sha16_lf": "56f446b5072ac907",
+        "lines": 202,
+        "bytes_lf": 9204
+      },
+      "web/backend/scheduler.py": {
+        "sha16_lf": "c092979472953781",
+        "lines": 10106,
+        "bytes_lf": 504439
+      },
+      "web/backend/main.py": {
+        "sha16_lf": "f127fd443e29f968",
+        "lines": 22670,
+        "bytes_lf": 1050856
+      }
+    },
+    "models": {
+      "count": 28,
+      "bin18_count": 18,
+      "files28_sha16": "675925912cc189ac",
+      "bin18_sha16": "6f117875c374e892",
+      "v11184_hash": null
+    },
+    "hold_flags": {
+      "data/models/.retrain_pause_owner_hold": true,
+      "data/.retrain_pause_owner_hold": false,
+      ".retrain_pause_owner_hold": false,
+      "web/backend/.retrain_pause_owner_hold": false
+    },
+    "tables": {
+      "predictions": {
+        "count": 18741,
+        "max_id": 40195,
+        "sha16": "9f5056762d9376ab"
+      },
+      "final_bundles": {
+        "count": 924,
+        "max_id": 1542,
+        "sha16": "011e164d0998e5e2"
+      },
+      "lottery_results": {
+        "count": 16198,
+        "max_id": 16302,
+        "sha16": "cd7665358bbd7db2"
+      },
+      "model_daily_eval": {
+        "count": 18605,
+        "max_id": 28929,
+        "sha16": "ba9113132d552eec"
+      },
+      "money_board_daily_lock": {
+        "count": 503,
+        "max_id": 503,
+        "sha16": "964781f9402bf3bb"
+      },
+      "training_history": {
+        "count": 483,
+        "max_id": 484,
+        "sha16": "839f7bf1d1a99f7e",
+        "failed_count": 84,
+        "cols": [
+          "id",
+          "date",
+          "region",
+          "model_type",
+          "auc",
+          "old_auc",
+          "test_loss",
+          "samples",
+          "status",
+          "created_at",
+          "backup_path",
+          "ghi_chu",
+          "nguon"
+        ]
+      }
+    },
+    "main_pid": "1392049",
+    "active_state": "active",
+    "crontab_sha16": "292b311a362cff2e",
+    "train_procs_active": []
+  },
+  "train_hist_failed_delta": 0,
+  "window_check": "AN_TOAN (2027-01-01 20:20:09 VN): ngoài khung cấm QD-086/QD-097 và ngoài khoảng bận cron/scope15",
+  "executed_at_vn": "2027-01-01T20:20:37+07:00"
+}

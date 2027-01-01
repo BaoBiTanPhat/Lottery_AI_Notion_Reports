@@ -1,0 +1,126 @@
+{
+  "schema": "ket_qua_mui1_qd112_v11416/1.0",
+  "task": "Mũi 1 V11416 (QD-112): relay_hermes_v31/1.4.0 + sidecar SLOT2_CNT_S1 + RM-15 tests",
+  "generated_at_vn": "2027-01-01T20:22:11+07:00",
+  "safety_boundaries": {
+    "web_modified": false,
+    "vietnix_touched": false,
+    "vm_final_shadow_v3_written": false,
+    "bo_chay_hermes_v31_modified": false,
+    "paid_api_calls": 0,
+    "api_cost_usd": 0.0,
+    "schedule_created": false,
+    "git_commit_or_push": false,
+    "live_b_written": false
+  },
+  "deliverables": {
+    "backup_relay_1_3_1": {
+      "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\trien_khai_qd112_v11416\\backup_relay_1_3_1\\van_hanh_hermes_v31_mot_o_live.py.bak_1_3_1",
+      "sha16_lf": "d913d215168101e3"
+    },
+    "relay_v1_4_0": {
+      "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\trien_khai_hermes_v3_va_mo_goc_20261231\\van_hanh_hermes_v31_mot_o_live.py",
+      "version": "relay_hermes_v31/1.4.0",
+      "sha16_lf": "087578913c9fa2a4"
+    },
+    "sidecar_script": {
+      "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\trien_khai_qd112_v11416\\do_tien_slot2_cnt_s1_mt_mb.py",
+      "sha16_lf": "5d1ad56e7cb5dd05"
+    },
+    "sidecar_json": {
+      "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\trien_khai_qd112_v11416\\ket_qua_sidecar_slot2_cnt_s1_20270101.json",
+      "sha16_lf": "a61e0cc85232776f"
+    },
+    "sidecar_md": {
+      "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\trien_khai_qd112_v11416\\ket_qua_sidecar_slot2_cnt_s1_20270101.md",
+      "sha16_lf": "4aeab856ba04c2bd"
+    },
+    "rm15_test_script": {
+      "path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\trien_khai_qd112_v11416\\kiem_thu_relay_v140_va_slot2_cnt_s1.py",
+      "sha16_lf": "b07df9ac7552883c"
+    }
+  },
+  "relay_v1_4_0_changes": {
+    "per_region_locks": {
+      "MN": "relay_v31_MN.lock",
+      "MT": "relay_v31_MT.lock",
+      "MB": "relay_v31_MB.lock",
+      "status": "relay_v31_status.lock"
+    },
+    "seal_priority_wait": {
+      "default_wait_sec": 90.0,
+      "default_poll_sec": 2.0,
+      "cutoff_safety_margin_sec": 45.0,
+      "past_cutoff_status": "MISSING_SAMPLE_PAST_CUTOFF_NO_BACKFILL",
+      "lock_busy_status": "MISSING_SAMPLE_LOCK_BUSY_BEFORE_CUTOFF",
+      "exit_code": 10,
+      "non_seal_overlap_status": "OVERLAP_LOCK_HELD",
+      "non_seal_overlap_exit_code": 2
+    },
+    "day_cap_pre_cell_gate": {
+      "cli_flag": "--day-cap-usd",
+      "default_cell_upper_bound_usd": 0.14,
+      "blocked_status": "DAY_CAP_EXCEEDED_NO_CALL",
+      "exit_code": 12,
+      "vm_core_runner_modified": false,
+      "parallel_9model_worst_case_reserve_4500ch_usd": 0.185621,
+      "note_vs_settled_cost": "Settled thực tế ~0.085 USD/ô; reserve song song 9 model ~0.185621 USD/ô (ở prompt 4500 ký tự, chưa tính retry MAX_TRANSIENT_RETRIES=1), trong khi lõi VM vẫn để DAILY_BUDGET_CAP_USD=1.50 (không sửa lõi VM). Ngưỡng mặc định 0.14 USD/ô CHƯA khóa cứng worst-case: nếu 2 ô đầu tiêu $0.30–$0.31 thì ô thứ 3 vẫn được cho qua và có thể đạt $0.4856–$0.4956 > $0.45 khi gặp fail-closed. Đã khắc phục cho lịch 2027-01-03 bằng cách truyền --cell-upper-bound-usd 0.19 trên cả 3 lịch seal (chặn khi spent > $0.26; ở chi thực ~$0.085/ô vẫn chạy đủ 3 miền)."
+    },
+    "run_log_fields_added": [
+      "lock_file",
+      "lock_wait_sec",
+      "day_cap_usd",
+      "exit_code",
+      "runner_version",
+      "summary_status"
+    ]
+  },
+  "sidecar_real_snapshot_20270101": {
+    "registration_id": "TN_20270102_SLOT2_CNT_S1_MT_MB",
+    "owner_duyet": "QD-112",
+    "forward_start_date": "2027-01-02",
+    "forward_registered_total_cells": 0,
+    "retro_total_cells": 12,
+    "retro_primary_mt_mb_st_official": {
+      "n_cells": 8,
+      "a_st_ge1_hits": 5,
+      "slot2_st_ge1_hits": 5,
+      "saved_vs_a": 1,
+      "lost_vs_a": 1,
+      "net_vs_a": 0,
+      "replaced_slot2_count": 7
+    },
+    "retro_primary_mt_mb_bt_preserved_pct": 100.0,
+    "retro_diagnostic_mn_st_all": {
+      "n_cells": 4,
+      "a_st_ge1_hits": 2,
+      "slot2_st_ge1_hits": 2,
+      "saved_vs_a": 0,
+      "lost_vs_a": 0,
+      "net_vs_a": 0,
+      "replaced_slot2_count": 1
+    },
+    "retro_combined_diag": {
+      "present_in_seal_count": 0,
+      "missing_in_seal_count": 12,
+      "scored_count": 0,
+      "st_ge1_hits": 0,
+      "reason_if_empty": "NOT_IN_LIVE_B_SEAL"
+    }
+  },
+  "verification": {
+    "py_compile": "PASS",
+    "sidecar_run": "PASS",
+    "rm15_suite_passed": 6,
+    "rm15_suite_total": 6,
+    "rm15_all_pass": true,
+    "cases": [
+      "1_MN_lock_held_MT_seal_proceeds_immediately (rc=0, relay_v31_MT.lock, wait=0.0s)",
+      "2_MT_lock_held_2s_MT_seal_waits_and_succeeds (rc=0, relay_v31_MT.lock, wait=2.0s)",
+      "3_MT_score_overlap_returns_rc2 (rc=2, OVERLAP_LOCK_HELD)",
+      "4_seal_past_cutoff_and_busy_near_cutoff_rc10 (past_cutoff rc=10; busy_near_cutoff rc=10)",
+      "5_day_cap_usd_045_allow_017_block_036_045 (0.17->rc=0; 0.36->rc=12; 0.45->rc=12)",
+      "6_sidecar_slot2_cnt_s1_real_and_synthetic (real fwd=0 retro=12 BT=100%; syn fwd=2 +1/-1 net=0 BT=100%)"
+    ]
+  }
+}

@@ -1,0 +1,712 @@
+{
+  "schema": "ket_qua_mui3_pilot_log_va_ab_dryrun/1.0",
+  "version": "V11416",
+  "qd": "QD-112",
+  "generated_at_vn": "2027-01-01T20:22:28+07:00",
+  "boundaries": {
+    "new_api_calls": 0,
+    "new_api_cost_usd": 0.0,
+    "hot_patched_live_pilot_runner": false,
+    "old_run_log_lines_modified": false,
+    "web_modified": false,
+    "vietnix_or_srv2277540_touched": false,
+    "git_commit_or_push": false,
+    "orig_runner_sha256": "5244a6091dff461dc02b56117212990ce8e4f71e95b306bb1a4163ada9016aa7",
+    "orig_run_log_sha256": "30342620fbdb9f91906bba345b0d7fdd7a9423e1896e2b9a5a41a52d4e3143ea"
+  },
+  "work_1_pilot_run_log_exit_code_patch": {
+    "rm15_test_result": {
+      "schema": "kiem_thu_pilot_log_exit_code/1.0",
+      "patch_path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\trien_khai_qd112_v11416\\patch_pilot_v2_1c_run_log_exit_code.diff",
+      "patch_sha256": "e9c21a20796002d5f7e5f498f53bd5e320100aa553c232ab07d0464a0fe50fab",
+      "git_apply_check_temp_copy_rc": 0,
+      "git_apply_check_repo_root_rc": 0,
+      "orig_runner_sha256_unchanged": "5244a6091dff461dc02b56117212990ce8e4f71e95b306bb1a4163ada9016aa7",
+      "orig_run_log_sha256_unchanged": "30342620fbdb9f91906bba345b0d7fdd7a9423e1896e2b9a5a41a52d4e3143ea",
+      "orig_files_untouched": true,
+      "cases": [
+        {
+          "case": "OK",
+          "expected_exit_code": 0,
+          "actual_process_rc": 0,
+          "actual_log_exit_code": 0,
+          "runner_version": "pilot_v2_1c",
+          "status": "EXECUTED_OFFICIAL_V2_1B",
+          "passed": true
+        },
+        {
+          "case": "LOCK_BUSY",
+          "expected_exit_code": 2,
+          "actual_process_rc": 2,
+          "actual_log_exit_code": 2,
+          "runner_version": "pilot_v2_1c",
+          "status": "OVERLAP_SKIPPED_LOCK_HELD",
+          "passed": true
+        },
+        {
+          "case": "LATE_CUTOFF",
+          "expected_exit_code": 10,
+          "actual_process_rc": 10,
+          "actual_log_exit_code": 10,
+          "runner_version": "pilot_v2_1c",
+          "status": "MISSED_CUTOFF_NO_BACKFILL",
+          "passed": true
+        },
+        {
+          "case": "SUBPROCESS_FAIL",
+          "expected_exit_code": 1,
+          "actual_exception_raised": "RUNNER_FAILED rc=1: simulated subprocess crash",
+          "actual_log_exit_code": 1,
+          "runner_version": "pilot_v2_1c",
+          "status": "EXCEPTION_OR_SUBPROCESS_ERROR",
+          "passed": true
+        }
+      ],
+      "passed": 4,
+      "total": 4,
+      "verdict": "4/4 PASS"
+    },
+    "historical_21_rows_reconciliation": {
+      "log_file_unchanged_sha256": "30342620fbdb9f91906bba345b0d7fdd7a9423e1896e2b9a5a41a52d4e3143ea",
+      "total_rows": 21,
+      "rows_missing_exit_code_in_log": 21,
+      "rows_missing_runner_version_in_log": 21,
+      "all_rows_lock_acquired_true": true,
+      "verdict_counts": {
+        "XAC_MINH_SKIP_HOP_LE_KHONG_LOI": 1,
+        "XAC_MINH_POLL_CHO_UPSTREAM_BINH_THUONG": 1,
+        "XAC_MINH_RUNNER_CHAY_XONG_CO_1_CAP_INCOMPLETE_DU_BIEN_NHAN": 1,
+        "XAC_MINH_DA_CHAY_XONG_KHONG_CRASH": 10,
+        "XAC_MINH_CHAM_DIEM_THANH_CONG_LUOT_TRUOC_OVERWRITE": 4,
+        "XAC_MINH_CHAM_DIEM_THANH_CONG_KHOP_FILE_CUOI": 4
+      },
+      "rows": [
+        {
+          "row": 1,
+          "cmd": "extract-and-seal",
+          "date": "2026-12-29",
+          "region": "MN",
+          "status": "NOTHING_TODO",
+          "started_at_vn": "2026-12-29T15:18:40+07:00",
+          "ended_at_vn": "2026-12-29T15:18:40+07:00",
+          "duration_sec": 0.008,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "2 biên nhận đã niêm phong trước đó (claude-opus-4-6=COMPLETE@01:45:32, gpt-oss-120b=COMPLETE@01:46:34); 0 gọi lại API",
+          "reconciled_verdict": "XAC_MINH_SKIP_HOP_LE_KHONG_LOI"
+        },
+        {
+          "row": 2,
+          "cmd": "extract-and-seal",
+          "date": "2026-12-29",
+          "region": "MT",
+          "status": "WAIT_UPSTREAM_MN_RESULTS",
+          "started_at_vn": "2026-12-29T16:38:40+07:00",
+          "ended_at_vn": "2026-12-29T16:38:45+07:00",
+          "duration_sec": 4.703,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "Đợi MN 2026-12-29 đủ đài trước cutoff; đã chạy lại thành công ở dòng #3 lúc 16:47:01",
+          "reconciled_verdict": "XAC_MINH_POLL_CHO_UPSTREAM_BINH_THUONG"
+        },
+        {
+          "row": 3,
+          "cmd": "extract-and-seal",
+          "date": "2026-12-29",
+          "region": "MT",
+          "status": "EXECUTED_OFFICIAL_V2_1B",
+          "started_at_vn": "2026-12-29T16:47:01+07:00",
+          "ended_at_vn": "2026-12-29T16:49:07+07:00",
+          "duration_sec": 125.953,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "2 biên nhận (1 COMPLETE, 1 INCOMPLETE; claude-opus-4-6=COMPLETE@16:48:27, gpt-oss-120b=INCOMPLETE_PAIR_LATE_OR_ERROR@16:49:07); snapshot=True",
+          "reconciled_verdict": "XAC_MINH_RUNNER_CHAY_XONG_CO_1_CAP_INCOMPLETE_DU_BIEN_NHAN"
+        },
+        {
+          "row": 4,
+          "cmd": "extract-and-seal",
+          "date": "2026-12-29",
+          "region": "MB",
+          "status": "EXECUTED_OFFICIAL_V2_1B",
+          "started_at_vn": "2026-12-29T17:38:37+07:00",
+          "ended_at_vn": "2026-12-29T17:40:15+07:00",
+          "duration_sec": 97.061,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "1 biên nhận (1 COMPLETE, 0 INCOMPLETE; claude-opus-4-6=COMPLETE@17:40:14); snapshot=True",
+          "reconciled_verdict": "XAC_MINH_DA_CHAY_XONG_KHONG_CRASH"
+        },
+        {
+          "row": 5,
+          "cmd": "score-day",
+          "date": "2026-12-29",
+          "region": null,
+          "status": "SCORED",
+          "started_at_vn": "2026-12-29T18:57:33+07:00",
+          "ended_at_vn": "2026-12-29T18:57:35+07:00",
+          "duration_sec": 1.699,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "Bản chạy chấm sớm hơn trong ngày; score_summary_2026-12-29.json bị ghi đè bởi lượt chấm cuối lúc 2026-12-29T19:51:45+07:00",
+          "reconciled_verdict": "XAC_MINH_CHAM_DIEM_THANH_CONG_LUOT_TRUOC_OVERWRITE"
+        },
+        {
+          "row": 6,
+          "cmd": "score-day",
+          "date": "2026-12-29",
+          "region": null,
+          "status": "SCORED",
+          "started_at_vn": "2026-12-29T18:57:52+07:00",
+          "ended_at_vn": "2026-12-29T18:57:53+07:00",
+          "duration_sec": 1.174,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "Bản chạy chấm sớm hơn trong ngày; score_summary_2026-12-29.json bị ghi đè bởi lượt chấm cuối lúc 2026-12-29T19:51:45+07:00",
+          "reconciled_verdict": "XAC_MINH_CHAM_DIEM_THANH_CONG_LUOT_TRUOC_OVERWRITE"
+        },
+        {
+          "row": 7,
+          "cmd": "score-day",
+          "date": "2026-12-29",
+          "region": null,
+          "status": "SCORED",
+          "started_at_vn": "2026-12-29T19:28:09+07:00",
+          "ended_at_vn": "2026-12-29T19:28:11+07:00",
+          "duration_sec": 1.763,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "Bản chạy chấm sớm hơn trong ngày; score_summary_2026-12-29.json bị ghi đè bởi lượt chấm cuối lúc 2026-12-29T19:51:45+07:00",
+          "reconciled_verdict": "XAC_MINH_CHAM_DIEM_THANH_CONG_LUOT_TRUOC_OVERWRITE"
+        },
+        {
+          "row": 8,
+          "cmd": "score-day",
+          "date": "2026-12-29",
+          "region": null,
+          "status": "SCORED",
+          "started_at_vn": "2026-12-29T19:51:43+07:00",
+          "ended_at_vn": "2026-12-29T19:51:45+07:00",
+          "duration_sec": 1.575,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "Khớp đúng giờ ghi score_summary_2026-12-29.json (scored_at_vn=2026-12-29T19:51:45+07:00, pairs=5, budget=$1.264753)",
+          "reconciled_verdict": "XAC_MINH_CHAM_DIEM_THANH_CONG_KHOP_FILE_CUOI"
+        },
+        {
+          "row": 9,
+          "cmd": "extract-and-seal",
+          "date": "2026-12-30",
+          "region": "MN",
+          "status": "EXECUTED_OFFICIAL_V2_1B",
+          "started_at_vn": "2026-12-30T15:18:47+07:00",
+          "ended_at_vn": "2026-12-30T15:20:29+07:00",
+          "duration_sec": 102.592,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "1 biên nhận (1 COMPLETE, 0 INCOMPLETE; claude-opus-4-6=COMPLETE@15:20:29); snapshot=True",
+          "reconciled_verdict": "XAC_MINH_DA_CHAY_XONG_KHONG_CRASH"
+        },
+        {
+          "row": 10,
+          "cmd": "extract-and-seal",
+          "date": "2026-12-30",
+          "region": "MT",
+          "status": "EXECUTED_OFFICIAL_V2_1B",
+          "started_at_vn": "2026-12-30T16:38:37+07:00",
+          "ended_at_vn": "2026-12-30T16:40:12+07:00",
+          "duration_sec": 95.674,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "1 biên nhận (1 COMPLETE, 0 INCOMPLETE; claude-opus-4-6=COMPLETE@16:40:12); snapshot=True",
+          "reconciled_verdict": "XAC_MINH_DA_CHAY_XONG_KHONG_CRASH"
+        },
+        {
+          "row": 11,
+          "cmd": "extract-and-seal",
+          "date": "2026-12-30",
+          "region": "MB",
+          "status": "EXECUTED_OFFICIAL_V2_1B",
+          "started_at_vn": "2026-12-30T17:38:39+07:00",
+          "ended_at_vn": "2026-12-30T17:40:11+07:00",
+          "duration_sec": 91.382,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "1 biên nhận (1 COMPLETE, 0 INCOMPLETE; claude-opus-4-6=COMPLETE@17:40:10); snapshot=True",
+          "reconciled_verdict": "XAC_MINH_DA_CHAY_XONG_KHONG_CRASH"
+        },
+        {
+          "row": 12,
+          "cmd": "score-day",
+          "date": "2026-12-30",
+          "region": null,
+          "status": "SCORED",
+          "started_at_vn": "2026-12-30T18:57:33+07:00",
+          "ended_at_vn": "2026-12-30T18:57:36+07:00",
+          "duration_sec": 2.825,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "Bản chạy chấm sớm hơn trong ngày; score_summary_2026-12-30.json bị ghi đè bởi lượt chấm cuối lúc 2026-12-30T23:10:48+07:00",
+          "reconciled_verdict": "XAC_MINH_CHAM_DIEM_THANH_CONG_LUOT_TRUOC_OVERWRITE"
+        },
+        {
+          "row": 13,
+          "cmd": "score-day",
+          "date": "2026-12-30",
+          "region": null,
+          "status": "SCORED",
+          "started_at_vn": "2026-12-30T23:10:45+07:00",
+          "ended_at_vn": "2026-12-30T23:10:48+07:00",
+          "duration_sec": 2.949,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "Khớp đúng giờ ghi score_summary_2026-12-30.json (scored_at_vn=2026-12-30T23:10:48+07:00, pairs=3, budget=$1.915472)",
+          "reconciled_verdict": "XAC_MINH_CHAM_DIEM_THANH_CONG_KHOP_FILE_CUOI"
+        },
+        {
+          "row": 14,
+          "cmd": "extract-and-seal",
+          "date": "2026-12-31",
+          "region": "MN",
+          "status": "EXECUTED_OFFICIAL_V2_1B",
+          "started_at_vn": "2026-12-31T15:18:38+07:00",
+          "ended_at_vn": "2026-12-31T15:20:12+07:00",
+          "duration_sec": 93.425,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "1 biên nhận (1 COMPLETE, 0 INCOMPLETE; claude-opus-4-6=COMPLETE@15:20:12); snapshot=True",
+          "reconciled_verdict": "XAC_MINH_DA_CHAY_XONG_KHONG_CRASH"
+        },
+        {
+          "row": 15,
+          "cmd": "extract-and-seal",
+          "date": "2026-12-31",
+          "region": "MT",
+          "status": "EXECUTED_OFFICIAL_V2_1B",
+          "started_at_vn": "2026-12-31T16:39:21+07:00",
+          "ended_at_vn": "2026-12-31T16:40:57+07:00",
+          "duration_sec": 95.485,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "1 biên nhận (1 COMPLETE, 0 INCOMPLETE; claude-opus-4-6=COMPLETE@16:40:56); snapshot=True",
+          "reconciled_verdict": "XAC_MINH_DA_CHAY_XONG_KHONG_CRASH"
+        },
+        {
+          "row": 16,
+          "cmd": "extract-and-seal",
+          "date": "2026-12-31",
+          "region": "MB",
+          "status": "EXECUTED_OFFICIAL_V2_1B",
+          "started_at_vn": "2026-12-31T17:38:33+07:00",
+          "ended_at_vn": "2026-12-31T17:40:11+07:00",
+          "duration_sec": 97.891,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "1 biên nhận (1 COMPLETE, 0 INCOMPLETE; claude-opus-4-6=COMPLETE@17:40:11); snapshot=True",
+          "reconciled_verdict": "XAC_MINH_DA_CHAY_XONG_KHONG_CRASH"
+        },
+        {
+          "row": 17,
+          "cmd": "score-day",
+          "date": "2026-12-31",
+          "region": null,
+          "status": "SCORED",
+          "started_at_vn": "2026-12-31T18:57:33+07:00",
+          "ended_at_vn": "2026-12-31T18:57:37+07:00",
+          "duration_sec": 4.201,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "Khớp đúng giờ ghi score_summary_2026-12-31.json (scored_at_vn=2026-12-31T18:57:37+07:00, pairs=3, budget=$2.567266)",
+          "reconciled_verdict": "XAC_MINH_CHAM_DIEM_THANH_CONG_KHOP_FILE_CUOI"
+        },
+        {
+          "row": 18,
+          "cmd": "extract-and-seal",
+          "date": "2027-01-01",
+          "region": "MN",
+          "status": "EXECUTED_OFFICIAL_V2_1B",
+          "started_at_vn": "2027-01-01T15:18:11+07:00",
+          "ended_at_vn": "2027-01-01T15:19:35+07:00",
+          "duration_sec": 83.889,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "1 biên nhận (1 COMPLETE, 0 INCOMPLETE; claude-opus-4-6=COMPLETE@15:19:35); snapshot=True",
+          "reconciled_verdict": "XAC_MINH_DA_CHAY_XONG_KHONG_CRASH"
+        },
+        {
+          "row": 19,
+          "cmd": "extract-and-seal",
+          "date": "2027-01-01",
+          "region": "MT",
+          "status": "EXECUTED_OFFICIAL_V2_1B",
+          "started_at_vn": "2027-01-01T16:38:36+07:00",
+          "ended_at_vn": "2027-01-01T16:42:42+07:00",
+          "duration_sec": 245.547,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "1 biên nhận (1 COMPLETE, 0 INCOMPLETE; claude-opus-4-6=COMPLETE@16:42:42); snapshot=True",
+          "reconciled_verdict": "XAC_MINH_DA_CHAY_XONG_KHONG_CRASH"
+        },
+        {
+          "row": 20,
+          "cmd": "extract-and-seal",
+          "date": "2027-01-01",
+          "region": "MB",
+          "status": "EXECUTED_OFFICIAL_V2_1B",
+          "started_at_vn": "2027-01-01T17:38:37+07:00",
+          "ended_at_vn": "2027-01-01T17:40:30+07:00",
+          "duration_sec": 112.872,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "1 biên nhận (1 COMPLETE, 0 INCOMPLETE; claude-opus-4-6=COMPLETE@17:40:30); snapshot=True",
+          "reconciled_verdict": "XAC_MINH_DA_CHAY_XONG_KHONG_CRASH"
+        },
+        {
+          "row": 21,
+          "cmd": "score-day",
+          "date": "2027-01-01",
+          "region": null,
+          "status": "SCORED",
+          "started_at_vn": "2027-01-01T18:58:05+07:00",
+          "ended_at_vn": "2027-01-01T18:58:10+07:00",
+          "duration_sec": 5.221,
+          "lock_acquired": true,
+          "schema_exit_code": "THIẾU_EXIT_CODE_TRONG_LOG",
+          "evidence": "Khớp đúng giờ ghi score_summary_2027-01-01.json (scored_at_vn=2027-01-01T18:58:10+07:00, pairs=3, budget=$3.212386)",
+          "reconciled_verdict": "XAC_MINH_CHAM_DIEM_THANH_CONG_KHOP_FILE_CUOI"
+        }
+      ]
+    }
+  },
+  "work_2_ab_stat_vs_ml_top30_dry_run": {
+    "schema": "khung_ab_prompt_stat_vs_ml_top30/1.0",
+    "mode": "dry-run",
+    "api_calls_made": 0,
+    "api_cost_usd": 0.0,
+    "generated_at_vn": "2027-01-01T20:22:28+07:00",
+    "target_cell": {
+      "date": "2027-01-01",
+      "region": "MN"
+    },
+    "models_locked": [
+      "claude-opus-4.6",
+      "gemini-3.5-flash",
+      "gpt-5-mini",
+      "kimi-k2.5"
+    ],
+    "single_variable_design": {
+      "manipulated_variable": "top30_candidate_list_block (STAT_TOP30 vs ML_BACKEND_TOP30)",
+      "held_constant": [
+        "snapshot as_of < target_date (Ben Tre MN Tue excluded)",
+        "core_4 model IDs & voting weights FS_V31_PRIMARY (1.00 / 0.75)",
+        "prompt header, station schedule, TOP-5 4 ML families block, JSON output schema",
+        "per-row statistical feature formatting (f7/f14/f30/gan/mom calculated for each listed tail)"
+      ],
+      "non_list_body_byte_identical": true,
+      "non_list_body_sha256": "e984ced8ac625701e04470d5fb3a9c564e1f51bfcd7f3f3614159618d837fbf7",
+      "candidate_lists_differ": true,
+      "single_variable_verified": true
+    },
+    "snapshot_ro_meta": {
+      "rows_lt_cutoff": 16192,
+      "min_date": "2020-01-01",
+      "max_date": "2026-12-31",
+      "source_counts": {
+        "local_db_ro": 16139,
+        "snap_ro_20261229": 40,
+        "ro_30_31": 13
+      },
+      "local_stat_top30_matches_sealed_vps": true,
+      "ml_top5_known_slots": "16/20 (9 distinct tails)",
+      "ml_top5_missing_non_winning_ranks_not_fabricated": {
+        "lightgbm_meta": [
+          3,
+          5
+        ],
+        "xgboost": [
+          5
+        ],
+        "random_forest": [],
+        "lstm": [
+          5
+        ]
+      },
+      "note_for_live_mode": "Khi chay live that, bat buoc doc du 20/20 o ML Top-5 tu artifact that truoc cutoff."
+    },
+    "branches": {
+      "A_STAT_TOP30": {
+        "tails_30": [
+          "82",
+          "35",
+          "79",
+          "89",
+          "56",
+          "94",
+          "87",
+          "58",
+          "22",
+          "28",
+          "59",
+          "19",
+          "44",
+          "17",
+          "63",
+          "62",
+          "68",
+          "81",
+          "30",
+          "02",
+          "97",
+          "03",
+          "01",
+          "42",
+          "11",
+          "52",
+          "45",
+          "21",
+          "88",
+          "48"
+        ],
+        "prompt_sha256_sandbox": "357c1400fe7fc3fda52f56dfd3970ccd86bce9c180d4b7463c3313ec82f092ab",
+        "coherence_prj_001": {
+          "coherent": true,
+          "issues": [],
+          "base_v31_coherent": true,
+          "candidate_count": 30,
+          "unique_candidate_count": 30,
+          "duplicate_count": 0,
+          "invalid_2d_count": 0,
+          "dangling_labels_found": [],
+          "prompt_chars": 2594
+        },
+        "winning_hits_on_mn0101": "12/41",
+        "focus_4_present": {
+          "52": true,
+          "16": false,
+          "13": false,
+          "35": true
+        }
+      },
+      "B_ML_BACKEND_TOP30": {
+        "tails_30": [
+          "18",
+          "86",
+          "34",
+          "57",
+          "75",
+          "20",
+          "96",
+          "38",
+          "04",
+          "41",
+          "58",
+          "06",
+          "91",
+          "23",
+          "52",
+          "54",
+          "13",
+          "16",
+          "28",
+          "35",
+          "51",
+          "63",
+          "94",
+          "81",
+          "67",
+          "59",
+          "33",
+          "88",
+          "29",
+          "14"
+        ],
+        "prompt_sha256_sandbox": "255a7e7aa847d68efba72700f7c030133ec1b41faf43d3132c747e864b4ae623",
+        "coherence_prj_001": {
+          "coherent": true,
+          "issues": [],
+          "base_v31_coherent": true,
+          "candidate_count": 30,
+          "unique_candidate_count": 30,
+          "duplicate_count": 0,
+          "invalid_2d_count": 0,
+          "dangling_labels_found": [],
+          "prompt_chars": 2594
+        },
+        "winning_hits_on_mn0101": "13/41",
+        "focus_4_present": {
+          "52": true,
+          "16": true,
+          "13": true,
+          "35": true
+        }
+      }
+    },
+    "overlap_stat_vs_ml_top30": {
+      "count": 9,
+      "of": 30,
+      "tails": [
+        "28",
+        "35",
+        "52",
+        "58",
+        "59",
+        "63",
+        "81",
+        "88",
+        "94"
+      ]
+    },
+    "live_guard_rm15_selftest": {
+      "passed": true,
+      "cases": {
+        "dry_run_allowed": {
+          "allowed": true,
+          "mode": "dry-run",
+          "reason": "DRY_RUN_NO_NETWORK",
+          "api_calls_made": 0
+        },
+        "live_missing_qd_blocked": {
+          "allowed": false,
+          "mode": "live",
+          "reason": "BLOCKED_MISSING_OR_INVALID_OWNER_BUDGET_QD",
+          "required_flag": "--confirm-owner-budget-qd QD-XXX",
+          "api_calls_made": 0
+        },
+        "live_bad_qd_blocked": {
+          "allowed": false,
+          "mode": "live",
+          "reason": "BLOCKED_MISSING_OR_INVALID_OWNER_BUDGET_QD",
+          "required_flag": "--confirm-owner-budget-qd QD-XXX",
+          "api_calls_made": 0
+        },
+        "live_missing_key_blocked": {
+          "allowed": false,
+          "mode": "live",
+          "reason": "BLOCKED_MISSING_SEPARATE_API_KEY_ENV",
+          "required_env": "AB_TOP30_OPENROUTER_API_KEY",
+          "api_calls_made": 0
+        }
+      }
+    },
+    "budget_estimate": {
+      "accounting_isolation": {
+        "ledger_filename": "ab_top30_budget_ledger.json",
+        "isolated_from_hermes_v31_0301_cap_usd": 0.45,
+        "isolated_from_pilot_v21b_cap_usd": 25.0,
+        "api_key_env_name": "AB_TOP30_OPENROUTER_API_KEY",
+        "webapp_final_key_forbidden": true
+      },
+      "source_benchmark": "Hermes v3.1 live receipt MN 2027-01-01 (core_4, P0_CLEAN, OpenRouter fee x1.055)",
+      "core_4_per_model": {
+        "claude-opus-4.6": {
+          "model_id": "anthropic/claude-opus-4.6",
+          "actual_cost_usd_mn_20270101": 0.013646,
+          "actual_prompt_tokens": 1818,
+          "actual_completion_tokens": 159,
+          "max_tokens_cap": 2048,
+          "worst_case_reserve_usd_per_call": 0.066961
+        },
+        "gemini-3.5-flash": {
+          "model_id": "google/gemini-3.5-flash",
+          "actual_cost_usd_mn_20270101": 0.021709,
+          "actual_prompt_tokens": 1929,
+          "actual_completion_tokens": 1988,
+          "max_tokens_cap": 4096,
+          "worst_case_reserve_usd_per_call": 0.043012
+        },
+        "gpt-5-mini": {
+          "model_id": "openai/gpt-5-mini",
+          "actual_cost_usd_mn_20270101": 0.002795,
+          "actual_prompt_tokens": 1536,
+          "actual_completion_tokens": 1146,
+          "max_tokens_cap": 4096,
+          "worst_case_reserve_usd_per_call": 0.00919
+        },
+        "kimi-k2.5": {
+          "model_id": "moonshotai/kimi-k2.5",
+          "actual_cost_usd_mn_20270101": 0.012963,
+          "actual_prompt_tokens": 1671,
+          "actual_completion_tokens": 3803,
+          "max_tokens_cap": 4096,
+          "worst_case_reserve_usd_per_call": 0.014392
+        }
+      },
+      "core_4_one_branch_actual_usd": 0.051113,
+      "core_4_two_branches_paired_cell_actual_usd": 0.102226,
+      "core_4_two_branches_paired_cell_worst_case_usd": 0.267109,
+      "proposed_plans": [
+        {
+          "plan_name": "PILOT_14D_42_CELLS",
+          "days": 14,
+          "regions_per_day": 3,
+          "total_paired_cells": 42,
+          "branches_per_cell": 2,
+          "models_per_branch": 4,
+          "total_api_calls": 336,
+          "estimated_cost_at_mn0101_rate_usd": 4.29,
+          "estimated_cost_plus_25pct_buffer_usd": 5.37,
+          "theoretical_worst_case_all_max_tokens_usd": 11.22,
+          "proposed_separate_hard_cap_usd": 6.5,
+          "statistical_scope_note": "Pilot kiem tra dich chuyen phan bo chon ung vien (vd. ti le chon ML5_ONLY, dong thuan 4 model) va do chinh xac token/chi phi thuc. KHONG du suc manh thong ke de ket luan thang/thua ti le trung +5pp (RM-04, RM-21)."
+        },
+        {
+          "plan_name": "FULL_RM21_240D_720_CELLS",
+          "days": 240,
+          "regions_per_day": 3,
+          "total_paired_cells": 720,
+          "branches_per_cell": 2,
+          "models_per_branch": 4,
+          "total_api_calls": 5760,
+          "estimated_cost_at_mn0101_rate_usd": 73.6,
+          "estimated_cost_plus_25pct_buffer_usd": 92.0,
+          "theoretical_worst_case_all_max_tokens_usd": 192.32,
+          "proposed_separate_hard_cap_usd": 105.0,
+          "statistical_scope_note": "Quy mo day du gop 3 mien theo chuan RM-21 (bach thu +5pp, suc manh 80%, VIF=1.0). Co the dung trung gian o moc 80 ngay / 240 o (~$24.53 uoc luong) neu chi kiem chenh lech lon hoac dung som theo quy tac dang ky truoc."
+        }
+      ],
+      "interim_reference_80d_240_cells": {
+        "plan_name": "INTERIM_80D_240_CELLS",
+        "days": 80,
+        "regions_per_day": 3,
+        "total_paired_cells": 240,
+        "branches_per_cell": 2,
+        "models_per_branch": 4,
+        "total_api_calls": 1920,
+        "estimated_cost_at_mn0101_rate_usd": 24.53,
+        "estimated_cost_plus_25pct_buffer_usd": 30.67,
+        "theoretical_worst_case_all_max_tokens_usd": 64.11,
+        "proposed_separate_hard_cap_usd": 35.0,
+        "statistical_scope_note": "Moc tham chieu trung gian 80 ngay / 240 o gop 3 mien de kiem tra do on dinh truoc khi quyet dinh mo rong toi 240 ngay."
+      }
+    }
+  },
+  "work_2_phuc_filter_table_summary": {
+    "kept_with_evidence": [
+      "Quy tac loai Ben Tre MN Thu Ba (F-BT / V11394-V11395)",
+      "Cach cham diem BT / ST>=1 / Xien 2 cung dai (tai lap 84/84)",
+      "Cau truc chuan khu 25 dong trung ten dai & tach nhay vs ky khi dung du lieu thong ke",
+      "Khung luat chong lap ANTI_REPEAT_LOSSES=2 (0/84 kich hoat tren du lieu Phuc, co the dung lam cong an toan rieng neu can kiem)"
+    ],
+    "excluded_with_evidence": [
+      "Chon max cua 100 so tu W120/W90 lam bo so chinh (DEF-PHUC-04: in-sample 42.4% vs nen 33.8%, out-of-sample 84 ho so 27/84=32.1% (-1.7pp); kiem toan 5 nam n=5197 o: w90_ky 32.36% vs nen 32.27% (+0.09pp, z=+0.14), w90_nhay 30.92% (-1.35pp, z=-2.11))",
+      "Nhan 've c lan (x%)' voi x=c/120 khong phan biet nhay vs ky (DEF-PHUC-02: 78/84 ho so AI doc nham)",
+      "25 dong trung ten dai khong chuan hoa (DEF-PHUC-01: lam phong 20/84 bang Top-8, lech 14/84 tap 8 so)",
+      "Xien 2 ghi sai giai thich trong verdict_reason (DEF-PHUC-03: 81/84 ho so DOC_SAID != CODE_DID)",
+      "Tai lieu XS70 / ee88 (DEF-PHUC-06: nhieu ngoai mien ca cuoc bong da)"
+    ],
+    "needs_separate_check": [
+      "Xien 2 cung_dai_90 (tai lap 84/84 DB Phuc / 81/84 KQ, nhung chua kiem dinh loi the ngoai mau rieng cho Xien 2)",
+      "15 mien-ngay lech giua DB Phuc va KQ (DEF-PHUC-05: 6 lech tap dai + 9 lech gia tri 2026, thieu nguon thu 3)",
+      "Hanh vi LLM chon so / confidence c1,c2 thang 0-10 / hang tram Lo 3 so (CHUA_DO_DUOC_435_0_API)",
+      "Ban ban giao 25/10 (tom_tat <=25 tu, _ap_xien_fable, Lo 3 so 2 phuong an): 0 ho so live runtime"
+    ]
+  },
+  "security_scan": {
+    "ipv4_hits": 0,
+    "root_path_hits": 0,
+    "email_hits": 0,
+    "user_host_hits": 0,
+    "secret_hits": 0,
+    "clean": true
+  }
+}
