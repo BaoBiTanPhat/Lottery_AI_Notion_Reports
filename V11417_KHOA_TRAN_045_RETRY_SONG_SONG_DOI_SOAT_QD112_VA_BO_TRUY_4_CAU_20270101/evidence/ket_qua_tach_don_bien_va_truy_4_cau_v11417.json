@@ -1,0 +1,866 @@
+{
+  "schema": "bo_truy_goc_4_cau_va_tach_don_bien_v11417/1.0",
+  "generated_at_vn": "2027-01-01T21:28:28+07:00",
+  "api_cost_usd": 0.0,
+  "part_a_3_fixes": {
+    "fix_1_b0_nv_v_type": {
+      "name": "B0 sai kiểu dữ liệu nv_v (int thay vì list[str]) khiến V10640 bị bỏ qua ngầm",
+      "before_live_runner_1_2_4": {
+        "mn_0101_b0_pair": [
+          "13",
+          "94"
+        ],
+        "mn_0101_final_a_pair": [
+          "16",
+          "13"
+        ],
+        "v10640_applied": false,
+        "live_b_b0_eq_a": "11/12",
+        "quarantined_cells": [
+          "2027-01-01 MN"
+        ]
+      },
+      "after_sandbox_fix": {
+        "note": "Truyền đúng list[str] vào V10640 -> ['16','13'] khớp 100% Final A MN 01/01 (0 đổi runner giữa đợt B-WAVE1).",
+        "root_cause": "B0_MATCHED_STAGE1_AND_STAGE2_EXACTLY_BUT_MISSED_STAGE3_V10640_SPECIALIST_OVERRIDE_PROMOTING_RANK3_16_OVER_RANK1_13"
+      },
+      "applied_to_live_midwave": false,
+      "status": "SANDBOX_VERIFIED_DEFER_POST_WAVE_1201"
+    },
+    "fix_2_cross_region_limit": {
+      "name": "LIMIT 70 dùng chung giữa MN/MB trong _get_cross_region_momentum (meta_data_collector.py:261)",
+      "patch_file": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\trien_khai_qd112_v11416\\patch_fix_cross_region_limit_per_region_window.diff",
+      "patch_sha16_lf": "58bc14655db3091b",
+      "git_apply_check_rc": 0,
+      "py_compile_ok": true,
+      "before_v0_live_base": {
+        "bentre_t3_drift_mt": "7/7",
+        "bentre_t3_max_diff_mt": 0.153,
+        "cross_limit_add_mn_mt_changed": "7/7",
+        "cross_limit_drop_mn_mt_changed": "7/7"
+      },
+      "after_v2_per_region_date_window": {
+        "bentre_t3_drift_mt": "0/7",
+        "bentre_t3_max_diff_mt": 0.0,
+        "cross_limit_add_mn_mt_changed": "0/7",
+        "cross_limit_drop_mn_mt_changed": "0/7",
+        "modern_v2_vs_v3_diff": "0.0 tren 1888 ngay >= 2021-11-01"
+      },
+      "applied_to_live_midwave": false,
+      "status": "PATCH_READY_SANDBOX_0_DRIFT_WAIT_APPROVAL_POST_0301"
+    },
+    "fix_3_pilot_exit_code_log": {
+      "name": "Log Pilot v2.1b thiếu trường exit_code và runner_version",
+      "patch_path": "E:\\Lottery_AI_Test\\docs\\phien_20261223\\thi_nghiem_ung_vien_b_20261229\\trien_khai_qd112_v11416\\patch_pilot_v2_1c_run_log_exit_code.diff",
+      "patch_sha256": "e9c21a20796002d5f7e5f498f53bd5e320100aa553c232ab07d0464a0fe50fab",
+      "before_live_log": {
+        "total_rows": 21,
+        "rows_missing_exit_code": 21,
+        "rows_missing_runner_version": 21,
+        "verdict_counts": {
+          "XAC_MINH_SKIP_HOP_LE_KHONG_LOI": 1,
+          "XAC_MINH_POLL_CHO_UPSTREAM_BINH_THUONG": 1,
+          "XAC_MINH_RUNNER_CHAY_XONG_CO_1_CAP_INCOMPLETE_DU_BIEN_NHAN": 1,
+          "XAC_MINH_DA_CHAY_XONG_KHONG_CRASH": 10,
+          "XAC_MINH_CHAM_DIEM_THANH_CONG_LUOT_TRUOC_OVERWRITE": 4,
+          "XAC_MINH_CHAM_DIEM_THANH_CONG_KHOP_FILE_CUOI": 4
+        }
+      },
+      "after_patch_v2_1c": {
+        "rm15_verdict": "4/4 PASS",
+        "git_apply_check_rc": 0,
+        "fabricated_zero_count": 0
+      },
+      "applied_to_live_midwave": false,
+      "status": "PATCH_READY_4_OF_4_RM15_DEFER_POST_1101"
+    }
+  },
+  "part_b_single_variable": {
+    "note_rm04": "n live nho (11 o B-WAVE1 hop le + 1 cach ly, 1 o Hermes MN 01/01) => CHUA_DUOC_PHEP_KET_LUAN thang/thua live.",
+    "hist_435_single_variable_table": [
+      {
+        "arm": "A+H1_EQ_VOTE",
+        "origin": "HERMES_DON_BIEN",
+        "description": "Trọng số đều các nguồn đủ chuẩn",
+        "hist_435_all": {
+          "n": 435,
+          "bt_a": 153,
+          "bt_c": 160,
+          "bt_saved": 27,
+          "bt_lost": 20,
+          "bt_net": 7,
+          "st_a": 248,
+          "st_c": 252,
+          "st_saved": 28,
+          "st_lost": 24,
+          "st_net": 4
+        },
+        "hist_official_lock_st_mt_mb": {
+          "n": 111,
+          "bt_a": 41,
+          "bt_c": 43,
+          "bt_saved": 6,
+          "bt_lost": 4,
+          "bt_net": 2,
+          "st_a": 60,
+          "st_c": 62,
+          "st_saved": 5,
+          "st_lost": 3,
+          "st_net": 2
+        },
+        "hist_mn_all": {
+          "n": 145,
+          "bt_a": 62,
+          "bt_c": 65,
+          "bt_saved": 5,
+          "bt_lost": 2,
+          "bt_net": 3,
+          "st_a": 101,
+          "st_c": 102,
+          "st_saved": 5,
+          "st_lost": 4,
+          "st_net": 1
+        }
+      },
+      {
+        "arm": "A+H2_CAP40_PURE",
+        "origin": "HERMES_DON_BIEN",
+        "description": "Trần họ cây 40% thuần trên nền A",
+        "hist_435_all": {
+          "n": 435,
+          "bt_a": 153,
+          "bt_c": 159,
+          "bt_saved": 18,
+          "bt_lost": 12,
+          "bt_net": 6,
+          "st_a": 248,
+          "st_c": 251,
+          "st_saved": 20,
+          "st_lost": 17,
+          "st_net": 3
+        },
+        "hist_official_lock_st_mt_mb": {
+          "n": 111,
+          "bt_a": 41,
+          "bt_c": 40,
+          "bt_saved": 4,
+          "bt_lost": 5,
+          "bt_net": -1,
+          "st_a": 60,
+          "st_c": 61,
+          "st_saved": 4,
+          "st_lost": 3,
+          "st_net": 1
+        },
+        "hist_mn_all": {
+          "n": 145,
+          "bt_a": 62,
+          "bt_c": 66,
+          "bt_saved": 4,
+          "bt_lost": 0,
+          "bt_net": 4,
+          "st_a": 101,
+          "st_c": 102,
+          "st_saved": 7,
+          "st_lost": 6,
+          "st_net": 1
+        }
+      },
+      {
+        "arm": "A+P1_FPC_2SO",
+        "origin": "NGUON_PHUC_DON_BIEN",
+        "description": "Sửa cộng đúp cặp trùng (F-PROMPT-C)",
+        "hist_435_all": {
+          "n": 435,
+          "bt_a": 153,
+          "bt_c": 153,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 248,
+          "st_c": 248,
+          "st_saved": 0,
+          "st_lost": 0,
+          "st_net": 0
+        },
+        "hist_official_lock_st_mt_mb": {
+          "n": 111,
+          "bt_a": 41,
+          "bt_c": 41,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 60,
+          "st_c": 60,
+          "st_saved": 0,
+          "st_lost": 0,
+          "st_net": 0
+        },
+        "hist_mn_all": {
+          "n": 145,
+          "bt_a": 62,
+          "bt_c": 62,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 101,
+          "st_c": 101,
+          "st_saved": 0,
+          "st_lost": 0,
+          "st_net": 0
+        }
+      },
+      {
+        "arm": "A+P2_W120_DOW_TOP2",
+        "origin": "NGUON_PHUC_DON_BIEN",
+        "description": "W120 theo thứ Top-2",
+        "hist_435_all": {
+          "n": 435,
+          "bt_a": 153,
+          "bt_c": 153,
+          "bt_saved": 2,
+          "bt_lost": 2,
+          "bt_net": 0,
+          "st_a": 248,
+          "st_c": 247,
+          "st_saved": 1,
+          "st_lost": 2,
+          "st_net": -1
+        },
+        "hist_official_lock_st_mt_mb": {
+          "n": 111,
+          "bt_a": 41,
+          "bt_c": 41,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 60,
+          "st_c": 60,
+          "st_saved": 1,
+          "st_lost": 1,
+          "st_net": 0
+        },
+        "hist_mn_all": {
+          "n": 145,
+          "bt_a": 62,
+          "bt_c": 63,
+          "bt_saved": 1,
+          "bt_lost": 0,
+          "bt_net": 1,
+          "st_a": 101,
+          "st_c": 101,
+          "st_saved": 0,
+          "st_lost": 0,
+          "st_net": 0
+        }
+      },
+      {
+        "arm": "A+P3_ANTI_REPEAT_2LOSS",
+        "origin": "NGUON_PHUC_DON_BIEN",
+        "description": "Chống lặp sau 2 thua",
+        "hist_435_all": {
+          "n": 435,
+          "bt_a": 153,
+          "bt_c": 152,
+          "bt_saved": 0,
+          "bt_lost": 1,
+          "bt_net": -1,
+          "st_a": 248,
+          "st_c": 248,
+          "st_saved": 0,
+          "st_lost": 0,
+          "st_net": 0
+        },
+        "hist_official_lock_st_mt_mb": {
+          "n": 111,
+          "bt_a": 41,
+          "bt_c": 41,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 60,
+          "st_c": 60,
+          "st_saved": 0,
+          "st_lost": 0,
+          "st_net": 0
+        },
+        "hist_mn_all": {
+          "n": 145,
+          "bt_a": 62,
+          "bt_c": 61,
+          "bt_saved": 0,
+          "bt_lost": 1,
+          "bt_net": -1,
+          "st_a": 101,
+          "st_c": 101,
+          "st_saved": 0,
+          "st_lost": 0,
+          "st_net": 0
+        }
+      },
+      {
+        "arm": "A+P4_CUNG_DAI_90_SLOT2",
+        "origin": "NGUON_PHUC_DON_BIEN",
+        "description": "Cùng đài 90d thay #2",
+        "hist_435_all": {
+          "n": 435,
+          "bt_a": 153,
+          "bt_c": 153,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 248,
+          "st_c": 250,
+          "st_saved": 57,
+          "st_lost": 55,
+          "st_net": 2
+        },
+        "hist_official_lock_st_mt_mb": {
+          "n": 111,
+          "bt_a": 41,
+          "bt_c": 41,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 60,
+          "st_c": 59,
+          "st_saved": 12,
+          "st_lost": 13,
+          "st_net": -1
+        },
+        "hist_mn_all": {
+          "n": 145,
+          "bt_a": 62,
+          "bt_c": 62,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 101,
+          "st_c": 100,
+          "st_saved": 17,
+          "st_lost": 18,
+          "st_net": -1
+        }
+      },
+      {
+        "arm": "A+P4b_CUNG_DAI_90_TB5",
+        "origin": "NGUON_PHUC_DON_BIEN",
+        "description": "Cùng đài 90d TB5",
+        "hist_435_all": {
+          "n": 435,
+          "bt_a": 153,
+          "bt_c": 153,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 248,
+          "st_c": 242,
+          "st_saved": 52,
+          "st_lost": 58,
+          "st_net": -6
+        },
+        "hist_official_lock_st_mt_mb": {
+          "n": 111,
+          "bt_a": 41,
+          "bt_c": 41,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 60,
+          "st_c": 62,
+          "st_saved": 12,
+          "st_lost": 10,
+          "st_net": 2
+        },
+        "hist_mn_all": {
+          "n": 145,
+          "bt_a": 62,
+          "bt_c": 62,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 101,
+          "st_c": 93,
+          "st_saved": 17,
+          "st_lost": 25,
+          "st_net": -8
+        }
+      },
+      {
+        "arm": "A_PRE_V10640",
+        "origin": "DOI_CHUNG_PHU",
+        "description": "Bỏ ghi đè V10640",
+        "hist_435_all": {
+          "n": 435,
+          "bt_a": 153,
+          "bt_c": 150,
+          "bt_saved": 4,
+          "bt_lost": 7,
+          "bt_net": -3,
+          "st_a": 248,
+          "st_c": 249,
+          "st_saved": 2,
+          "st_lost": 1,
+          "st_net": 1
+        },
+        "hist_official_lock_st_mt_mb": {
+          "n": 111,
+          "bt_a": 41,
+          "bt_c": 41,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 60,
+          "st_c": 60,
+          "st_saved": 0,
+          "st_lost": 0,
+          "st_net": 0
+        },
+        "hist_mn_all": {
+          "n": 145,
+          "bt_a": 62,
+          "bt_c": 59,
+          "bt_saved": 4,
+          "bt_lost": 7,
+          "bt_net": -3,
+          "st_a": 101,
+          "st_c": 102,
+          "st_saved": 2,
+          "st_lost": 1,
+          "st_net": 1
+        }
+      },
+      {
+        "arm": "COMBINED",
+        "origin": "BAN_GHEP",
+        "description": "Bản ghép nhiều thành phần (xét sau khi đo từng phần)",
+        "hist_435_all": {
+          "n": 435,
+          "bt_a": 153,
+          "bt_c": 159,
+          "bt_saved": 18,
+          "bt_lost": 12,
+          "bt_net": 6,
+          "st_a": 248,
+          "st_c": 271,
+          "st_saved": 45,
+          "st_lost": 22,
+          "st_net": 23
+        },
+        "hist_official_lock_st_mt_mb": {
+          "n": 111,
+          "bt_a": 41,
+          "bt_c": 40,
+          "bt_saved": 4,
+          "bt_lost": 5,
+          "bt_net": -1,
+          "st_a": 60,
+          "st_c": 66,
+          "st_saved": 12,
+          "st_lost": 6,
+          "st_net": 6
+        },
+        "hist_mn_all": {
+          "n": 145,
+          "bt_a": 62,
+          "bt_c": 66,
+          "bt_saved": 4,
+          "bt_lost": 0,
+          "bt_net": 4,
+          "st_a": 101,
+          "st_c": 105,
+          "st_saved": 11,
+          "st_lost": 7,
+          "st_net": 4
+        }
+      },
+      {
+        "arm": "REF_B3_CNT_S1_PAIR",
+        "origin": "NGUON_PHUC_DON_BIEN",
+        "description": "Cặp B3_CNT_S1 đầy đủ (không khóa #1=A)",
+        "hist_435_all": {
+          "n": 435,
+          "bt_a": 153,
+          "bt_c": 164,
+          "bt_saved": 60,
+          "bt_lost": 49,
+          "bt_net": 11,
+          "st_a": 248,
+          "st_c": 262,
+          "st_saved": 60,
+          "st_lost": 46,
+          "st_net": 14
+        },
+        "hist_official_lock_st_mt_mb": {
+          "n": 111,
+          "bt_a": 41,
+          "bt_c": 45,
+          "bt_saved": 16,
+          "bt_lost": 12,
+          "bt_net": 4,
+          "st_a": 60,
+          "st_c": 65,
+          "st_saved": 19,
+          "st_lost": 14,
+          "st_net": 5
+        },
+        "hist_mn_all": {
+          "n": 145,
+          "bt_a": 62,
+          "bt_c": 64,
+          "bt_saved": 18,
+          "bt_lost": 16,
+          "bt_net": 2,
+          "st_a": 101,
+          "st_c": 105,
+          "st_saved": 16,
+          "st_lost": 12,
+          "st_net": 4
+        }
+      },
+      {
+        "arm": "SLOT2_CAP50",
+        "origin": "HERMES_DON_BIEN",
+        "description": "Khóa #1=A, thay #2 bằng CAP50",
+        "hist_435_all": {
+          "n": 435,
+          "bt_a": 153,
+          "bt_c": 153,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 248,
+          "st_c": 254,
+          "st_saved": 12,
+          "st_lost": 6,
+          "st_net": 6
+        },
+        "hist_official_lock_st_mt_mb": {
+          "n": 111,
+          "bt_a": 41,
+          "bt_c": 41,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 60,
+          "st_c": 62,
+          "st_saved": 2,
+          "st_lost": 0,
+          "st_net": 2
+        },
+        "hist_mn_all": {
+          "n": 145,
+          "bt_a": 62,
+          "bt_c": 62,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 101,
+          "st_c": 100,
+          "st_saved": 3,
+          "st_lost": 4,
+          "st_net": -1
+        }
+      },
+      {
+        "arm": "SLOT2_CNT_S1",
+        "origin": "NGUON_PHUC_DON_BIEN",
+        "description": "Khóa #1=A, thay #2 bằng CNT_S1 (B3)",
+        "hist_435_all": {
+          "n": 435,
+          "bt_a": 153,
+          "bt_c": 153,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 248,
+          "st_c": 272,
+          "st_saved": 46,
+          "st_lost": 22,
+          "st_net": 24
+        },
+        "hist_official_lock_st_mt_mb": {
+          "n": 111,
+          "bt_a": 41,
+          "bt_c": 41,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 60,
+          "st_c": 69,
+          "st_saved": 15,
+          "st_lost": 6,
+          "st_net": 9
+        },
+        "hist_mn_all": {
+          "n": 145,
+          "bt_a": 62,
+          "bt_c": 62,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 101,
+          "st_c": 103,
+          "st_saved": 10,
+          "st_lost": 8,
+          "st_net": 2
+        }
+      },
+      {
+        "arm": "SLOT2_EXP3_MULTI_ML",
+        "origin": "THAM_KHAO_CAP",
+        "description": "Khóa #1=A, thay #2 bằng EXP3 đa ML",
+        "hist_435_all": {
+          "n": 435,
+          "bt_a": 153,
+          "bt_c": 153,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 248,
+          "st_c": 251,
+          "st_saved": 6,
+          "st_lost": 3,
+          "st_net": 3
+        },
+        "hist_official_lock_st_mt_mb": {
+          "n": 111,
+          "bt_a": 41,
+          "bt_c": 41,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 60,
+          "st_c": 59,
+          "st_saved": 0,
+          "st_lost": 1,
+          "st_net": -1
+        },
+        "hist_mn_all": {
+          "n": 145,
+          "bt_a": 62,
+          "bt_c": 62,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 101,
+          "st_c": 102,
+          "st_saved": 2,
+          "st_lost": 1,
+          "st_net": 1
+        }
+      },
+      {
+        "arm": "SLOT2_PHUC_2FAM",
+        "origin": "NGUON_PHUC_DON_BIEN",
+        "description": "Khóa #1=A, thay #2 bằng Phúc 2 họ",
+        "hist_435_all": {
+          "n": 435,
+          "bt_a": 153,
+          "bt_c": 153,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 248,
+          "st_c": 242,
+          "st_saved": 20,
+          "st_lost": 26,
+          "st_net": -6
+        },
+        "hist_official_lock_st_mt_mb": {
+          "n": 111,
+          "bt_a": 41,
+          "bt_c": 41,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 60,
+          "st_c": 63,
+          "st_saved": 6,
+          "st_lost": 3,
+          "st_net": 3
+        },
+        "hist_mn_all": {
+          "n": 145,
+          "bt_a": 62,
+          "bt_c": 62,
+          "bt_saved": 0,
+          "bt_lost": 0,
+          "bt_net": 0,
+          "st_a": 101,
+          "st_c": 95,
+          "st_saved": 5,
+          "st_lost": 11,
+          "st_net": -6
+        }
+      }
+    ],
+    "live_b_wave1_summary": {
+      "valid_cells": 11,
+      "quarantined_cells": [
+        "2027-01-01 MN"
+      ],
+      "by_arm": {
+        "A_FIX": {
+          "n_valid_bt": 11,
+          "bt_a_to_c": "5->5 (+0)",
+          "n_official_st": 8,
+          "st_off_a_to_c": "5->5 (+0/-0/+0)"
+        },
+        "B1_D6_CAP40": {
+          "n_valid_bt": 11,
+          "bt_a_to_c": "5->4 (-1)",
+          "n_official_st": 8,
+          "st_off_a_to_c": "5->5 (+0/-0/+0)"
+        },
+        "B2_EQ_ELIG": {
+          "n_valid_bt": 11,
+          "bt_a_to_c": "5->5 (+0)",
+          "n_official_st": 8,
+          "st_off_a_to_c": "5->5 (+0/-0/+0)"
+        },
+        "B2_FIX": {
+          "n_valid_bt": 11,
+          "bt_a_to_c": "5->5 (+0)",
+          "n_official_st": 8,
+          "st_off_a_to_c": "5->5 (+0/-0/+0)"
+        },
+        "B3_CNT_S1": {
+          "n_valid_bt": 11,
+          "bt_a_to_c": "5->5 (+0)",
+          "n_official_st": 8,
+          "st_off_a_to_c": "5->5 (+1/-1/+0)"
+        }
+      }
+    },
+    "slot2_cnt_s1_sidecar_summary": {
+      "schema": "sidecar_slot2_cnt_s1/1.1",
+      "forward_cells": 0,
+      "retro_mt_mb_official": {
+        "n_cells": 8,
+        "a_st_ge1_hits": 5,
+        "slot2_st_ge1_hits": 5,
+        "saved_vs_a": 1,
+        "lost_vs_a": 1,
+        "net_vs_a": 0,
+        "replaced_slot2_count": 7
+      }
+    }
+  },
+  "part_c_4_questions": {
+    "target_date": "2027-01-01",
+    "q1_what_ran": [
+      "MN: Hermes v3.1 ĐỦ 3/3 biên nhận (cost=$0.084745); B-WAVE1=CÓ",
+      "MT: Hermes v3.1 CHƯA_CHẠY_LIVE (đã đặt lịch 03/01); B-WAVE1=CÓ",
+      "MB: Hermes v3.1 CHƯA_CHẠY_LIVE (đã đặt lịch 03/01); B-WAVE1=CÓ"
+    ],
+    "q2_who_won_lost": [
+      {
+        "region": "MN",
+        "source": "HERMES_V31_LIVE",
+        "final_a_lo2": [
+          "16",
+          "13"
+        ],
+        "hermes_lo2": [
+          "52",
+          "13"
+        ],
+        "bt_outcome": "FINAL_A_THẮNG (A=1 vs H=0)",
+        "st_official_eligible": false,
+        "st_official_status": "KHONG_TINH_DO_THIEU_KHOA_2_SO_TRUOC_CUTOFF",
+        "saved_lost_bt": "+0/-1",
+        "receipt_link": "goi_3_bien_nhan_mn_20270101.json"
+      },
+      {
+        "region": "MT",
+        "source": "B_WAVE1_ONLY_NO_HERMES_LIVE",
+        "final_a_lo2": [
+          "78",
+          "44"
+        ],
+        "hermes_lo2": null,
+        "bt_outcome": "CHƯA_CHẠY_HERMES (không tính thua)",
+        "st_official_eligible": true,
+        "st_official_status": "B-WAVE1 B3_CNT_S1 vs A: ST 0->0 (+0/-0)",
+        "saved_lost_bt": "N/A",
+        "receipt_link": "live_b/2027-01-01/MT/B-WAVE1__2027-01-01__MT__score_v1.json"
+      },
+      {
+        "region": "MB",
+        "source": "B_WAVE1_ONLY_NO_HERMES_LIVE",
+        "final_a_lo2": [
+          "19",
+          "34"
+        ],
+        "hermes_lo2": null,
+        "bt_outcome": "CHƯA_CHẠY_HERMES (không tính thua)",
+        "st_official_eligible": true,
+        "st_official_status": "B-WAVE1 B3_CNT_S1 vs A: ST 0->1 (+1/-0)",
+        "saved_lost_bt": "N/A",
+        "receipt_link": "live_b/2027-01-01/MB/B-WAVE1__2027-01-01__MB__score_v1.json"
+      }
+    ],
+    "q3_why_traces": [
+      {
+        "region": "MN",
+        "kind": "HERMES_VS_FINAL_A_BT_DIFF",
+        "stage_1_region_date": "2027-01-01 MN",
+        "stage_2_data": "winning_tails=41, excluded_bentre_tue=0",
+        "stage_3_ml": "ml_overall_status=OK_ALL_4_REAL_ARTIFACTS",
+        "stage_4_ai": "core_4=[('claude-opus-4.6', ['52', '35'], 'OK_LIVE_AI'), ('gemini-3.5-flash', ['35', '52'], 'OK_LIVE_AI'), ('gpt-5-mini', ['52', '28'], 'OK_LIVE_AI'), ('kimi-k2.5', ['52', '35'], 'OK_LIVE_AI')]",
+        "stage_5_total_stage": {
+          "KHONG_SINH": 19,
+          "KHONG_DUOC_BAU": 19,
+          "DUOC_CHON_TOP2": 1,
+          "THUA_DIEM": 2
+        },
+        "stage_6_final_pairs": "Final A=['16', '13'] vs Hermes H0=['52', '13']",
+        "stage_7_conclusion": "Số trúng '16' bị đẩy xuống điểm 1.75 (ngoài top 2 Hermes H0: 52=5.25, 13=2.75); B-WAVE1 MN bị cách ly do lỗi kiểu nv_v bỏ qua V10640."
+      },
+      {
+        "region": "MT",
+        "kind": "PAIR_DIFF_NO_SCORE_DELTA",
+        "stage_1_region_date": "2027-01-01 MT",
+        "stage_2_data": "winning_tails=28, b0_equals_a_live=True",
+        "stage_5_diff_reasons": {
+          "B0": "KHOP_100_A_LIVE",
+          "A_FIX": "TRUNG_A_LIVE",
+          "B1": "TRUNG_A_LIVE",
+          "B2": "TRUNG_A_LIVE",
+          "B2_FIX": "TRUNG_A_LIVE",
+          "B3": "ST: 44->01 [lstm(top1:0.0593)]"
+        },
+        "stage_6_final_pairs": "Final A=['78', '44'] vs B3_CNT_S1=['78', '01']",
+        "stage_7_hit_trace": {
+          "78": [],
+          "01": [],
+          "44": []
+        }
+      },
+      {
+        "region": "MB",
+        "kind": "B_WAVE1_B3_SAVED_ST",
+        "stage_1_region_date": "2027-01-01 MB",
+        "stage_2_data": "winning_tails=24, b0_equals_a_live=True",
+        "stage_5_diff_reasons": {
+          "B0": "KHOP_100_A_LIVE",
+          "A_FIX": "TRUNG_A_LIVE",
+          "B1": "TRUNG_A_LIVE",
+          "B2": "TRUNG_A_LIVE",
+          "B2_FIX": "TRUNG_A_LIVE",
+          "B3": "ST: 34->79 [gpt-oss-120b(top1:0.0483), lstm(top1:0.0538)]"
+        },
+        "stage_6_final_pairs": "Final A=['19', '34'] vs B3_CNT_S1=['19', '79']",
+        "stage_7_hit_trace": {
+          "19": [],
+          "34": [],
+          "79": [
+            "Hải Phòng:Giải tư(3979)"
+          ]
+        }
+      }
+    ],
+    "q4_fixed_and_better": "Đã chuẩn bị sẵn 3 bản vá trên bản sao (B0 nv_v, V2 LIMIT 0/7 lệch, Pilot exit_code 4/4 RM-15) và khóa cứng trần $0,45 nguyên tử trên [vps-shadow-hermes] (8/8 RM-15 PASS); chưa đổi công thức Final A hay runner giữa đợt nên CHƯA kết luận cải thiện độ chính xác live (RM-04)."
+  }
+}

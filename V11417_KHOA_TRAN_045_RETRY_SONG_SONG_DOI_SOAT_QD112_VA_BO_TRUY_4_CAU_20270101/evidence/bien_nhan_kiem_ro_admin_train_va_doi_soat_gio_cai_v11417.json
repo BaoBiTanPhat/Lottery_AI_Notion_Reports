@@ -1,0 +1,73 @@
+{
+  "checked_at_vn": "2027-01-01T21:24:16+07:00",
+  "host": "[vps-final]",
+  "mode": "READ_ONLY_0_WRITE_0_RESTART",
+  "service_active": "active",
+  "main_pid": "1392049",
+  "main_py_sha16_lf": "f127fd443e29f968",
+  "flag_exists": true,
+  "flag_mode": "0o644",
+  "flag_content": "QD-112 | V11416 | created_at_vn=2027-01-01T20:20:09+07:00 | scope=PAUSE_0301_0200_PLUS_0401_0901_0630_PLUS_MANUAL_API | role1=Owner_Anh_Tan | role2=Agent_Code | role3=Agent_Code_RO+TanPhatAI | planned_unhold=2027-01-09 22:48-23:27 VN (only after Role 1 decision)",
+  "require_admin_mock_called": true,
+  "admin_path_result": {
+    "status": "paused",
+    "reason": "PAUSED_BY_OWNER_HOLD",
+    "message": "⏸️ Huấn luyện ML đang tạm hoãn theo lệnh Owner (PAUSED_BY_OWNER_HOLD)."
+  },
+  "background_tasks_enqueued": 0,
+  "require_admin_before_flag": true,
+  "flag_before_lock_and_background_task": true,
+  "is_training_now": false,
+  "training_status_now": null,
+  "http_health_code": 200,
+  "http_unauth_train_code": 401,
+  "models_count": 28,
+  "models_files28_sha16": "675925912cc189ac",
+  "models_bin_count": 18,
+  "models_bin18_sha16": "6f117875c374e892",
+  "tables_ro_snapshot": {
+    "predictions": {
+      "count": 18741,
+      "max_id": 40195,
+      "sha16": "38b0369fbcb601cf"
+    },
+    "final_bundles": {
+      "count": 924,
+      "max_id": 1542,
+      "sha16": "226ceb31b49a1e8f"
+    },
+    "lottery_results": {
+      "count": 16198,
+      "max_id": 16302,
+      "sha16": "437505e3af4c194e"
+    },
+    "model_daily_eval": {
+      "count": 18605,
+      "max_id": 28929,
+      "sha16": "e1952a31c12fdbdd"
+    },
+    "money_board_daily_lock": {
+      "count": 503,
+      "max_id": 503,
+      "sha16": "4e1d9d85cd993b00"
+    },
+    "training_history": {
+      "count": 483,
+      "max_id": 484,
+      "sha16": "ff7f323f33c71b12"
+    }
+  },
+  "training_history_failed_count": 84,
+  "all_checks_passed": true,
+  "doi_soat_khung_gio_cai": {
+    "khung_de_xuat_ban_dau_vn": "2027-01-01 22:48-23:27 VN (du thao phieu v2.1 ngay 31/12)",
+    "khung_thuc_te_da_cai_vn": "2027-01-01 20:20:09 -> 20:20:37 VN",
+    "co_so_doi_khung": [
+      "Owner duyet QD-112 luc 2027-01-01 20:05:47 VN va yeu cau tien hanh ngay (uu tien bao ve Final A truoc 03/01 02:00 VN).",
+      "_v10997_khung_gio.duoc_deploy() xac nhan True tai 20:20 VN (ngoai 05:00-06:30, 15:00-18:45 QD-086 C7 va ngoai :04-:06 QD-097).",
+      "check_window() xac nhan ngoai moi khoang ban cron/timer (G6 20:30/20:40, _v10861 20:45, scope15 21:15 & 22:35).",
+      "Ca 2 cron tu nhien G6 sau do (20:30:13 va 20:40:06 VN) deu chay dat 100%."
+    ],
+    "cai_lai_v2_1": false
+  }
+}

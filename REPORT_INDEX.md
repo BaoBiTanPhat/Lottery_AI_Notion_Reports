@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2027-01-01 19:54:57 (giờ VN) · **678 thư mục báo cáo**
+**Sinh lúc:** 2027-01-01 21:30:47 (giờ VN) · **680 thư mục báo cáo**
 
-**Mới nhất: `V11415`** — HOAN THIEN FINAL SHADOW 5 MUI MA TRAN KE THUA 3 MIEN · 2027-01-01
+**Mới nhất: `V11417`** — KHOA TRAN 045 RETRY SONG SONG DOI SOAT QD112 VA BO TRUY 4 CAU · 2027-01-01
 
-- [REPORT_V11415.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11415_HOAN_THIEN_FINAL_SHADOW_5_MUI_MA_TRAN_KE_THUA_3_MIEN_20270101/REPORT_V11415.md)
-- [CONVERSATION_CONTEXT_V11415_20270101.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11415_HOAN_THIEN_FINAL_SHADOW_5_MUI_MA_TRAN_KE_THUA_3_MIEN_20270101/CONVERSATION_CONTEXT_V11415_20270101.md)
+- [REPORT_V11417.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11417_KHOA_TRAN_045_RETRY_SONG_SONG_DOI_SOAT_QD112_VA_BO_TRUY_4_CAU_20270101/REPORT_V11417.md)
+- [CONVERSATION_CONTEXT_V11417_20270101.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11417_KHOA_TRAN_045_RETRY_SONG_SONG_DOI_SOAT_QD112_VA_BO_TRUY_4_CAU_20270101/CONVERSATION_CONTEXT_V11417_20270101.md)
 
 ---
 
@@ -15,6 +15,8 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11417` | 2027-01-01 | KHOA TRAN 045 RETRY SONG SONG DOI SOAT QD112 VA BO TRUY 4  | [REPORT_V11417.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11417_KHOA_TRAN_045_RETRY_SONG_SONG_DOI_SOAT_QD112_VA_BO_TRUY_4_CAU_20270101/REPORT_V11417.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11417_KHOA_TRAN_045_RETRY_SONG_SONG_DOI_SOAT_QD112_VA_BO_TRUY_4_CAU_20270101/CONVERSATION_CONTEXT_V11417_20270101.md) | ✓ |
+| `V11416` | 2027-01-01 | TRIEN KHAI V21 LICH 3MIEN 0301 SLOT2 CNT S1 VA LIMIT | [REPORT_V11416.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11416_TRIEN_KHAI_V21_LICH_3MIEN_0301_SLOT2_CNT_S1_VA_LIMIT_20270101/REPORT_V11416.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11416_TRIEN_KHAI_V21_LICH_3MIEN_0301_SLOT2_CNT_S1_VA_LIMIT_20270101/CONVERSATION_CONTEXT_V11416_2027-01-01.md) | ✓ |
 | `V11415` | 2027-01-01 | HOAN THIEN FINAL SHADOW 5 MUI MA TRAN KE THUA 3 MIEN | [REPORT_V11415.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11415_HOAN_THIEN_FINAL_SHADOW_5_MUI_MA_TRAN_KE_THUA_3_MIEN_20270101/REPORT_V11415.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11415_HOAN_THIEN_FINAL_SHADOW_5_MUI_MA_TRAN_KE_THUA_3_MIEN_20270101/CONVERSATION_CONTEXT_V11415_20270101.md) | ✓ |
 | `V11414` | 2027-01-01 | THANH TRA TONG LUC 0101 SO DIEM MA TRAN MIEN THU DAI VA CU | [REPORT_V11414.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11414_THANH_TRA_TONG_LUC_0101_SO_DIEM_MA_TRAN_MIEN_THU_DAI_VA_CUU_MAT_20270101/REPORT_V11414.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11414_THANH_TRA_TONG_LUC_0101_SO_DIEM_MA_TRAN_MIEN_THU_DAI_VA_CUU_MAT_20270101/CONVERSATION_CONTEXT_V11414_20270101.md) | ✓ |
 | `V11413` | 2027-01-01 | KIEM THU DAU CUOI RELAY MO TANG 52 16 13 VA KIEM TOAN LICH | [REPORT_V11413.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11413_KIEM_THU_DAU_CUOI_RELAY_MO_TANG_52_16_13_VA_KIEM_TOAN_LICH_20270101/REPORT_V11413.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11413_KIEM_THU_DAU_CUOI_RELAY_MO_TANG_52_16_13_VA_KIEM_TOAN_LICH_20270101/CONVERSATION_CONTEXT_V11413_20270101.md) | ✓ |

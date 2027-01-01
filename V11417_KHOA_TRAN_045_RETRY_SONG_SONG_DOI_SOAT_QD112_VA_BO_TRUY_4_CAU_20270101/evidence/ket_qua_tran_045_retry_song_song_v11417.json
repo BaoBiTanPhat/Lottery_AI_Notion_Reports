@@ -1,0 +1,233 @@
+{
+  "schema": "ket_qua_tran_045_retry_song_song_v11417/1.0",
+  "generated_at_vn": "2027-01-01T21:27:05+07:00",
+  "api_cost_usd": 0.0,
+  "local_bo_chay_sha16_lf": "de9f62823f0c147a",
+  "local_relay_sha16_lf": "3a751715338c77d1",
+  "local_suite": {
+    "env": "windows_dev",
+    "runner_version": "hermes_v31/1.1.0_daycap",
+    "day_cap_tested_usd": 0.45,
+    "cases": {
+      "case_1_normal_3_regions_30_calls": {
+        "passed": true,
+        "region_ok": 3,
+        "http_calls": 30,
+        "spent_day_usd": 0.255,
+        "effective_daily_cap_usd": 0.45,
+        "peak_committed_usd": 0.332068,
+        "sum_all9_reserve_usd": 0.185621,
+        "sum_core4_reserve_usd": 0.128216
+      },
+      "case_2_retry_storm_timeout_hard_cap": {
+        "passed": true,
+        "http_calls_sent": 13,
+        "http_calls_over_cap": 0,
+        "denied_count": 5,
+        "retry_blocked_models": [
+          "gemini-3.5-flash",
+          "kimi-k2.5",
+          "deepseek-v4-pro",
+          "claude-sonnet-5",
+          "gemini-3-flash-preview"
+        ],
+        "spent_day_usd": 0.428362,
+        "peak_committed_usd": 0.445621
+      },
+      "case_3_multiprocess_concurrent_regions": {
+        "passed": true,
+        "workers": [
+          {
+            "worker": "REG_MN",
+            "granted": 1,
+            "denied": 5,
+            "peak": 0.09
+          },
+          {
+            "worker": "REG_MT",
+            "granted": 2,
+            "denied": 4,
+            "peak": 0.45
+          },
+          {
+            "worker": "REG_MB",
+            "granted": 4,
+            "denied": 2,
+            "peak": 0.45
+          }
+        ],
+        "total_granted": 7,
+        "total_denied": 11,
+        "max_peak_committed_usd": 0.45,
+        "spent_day_final_usd": 0.42,
+        "inflight_final": 0
+      },
+      "case_4_tight_headroom_core4_priority": {
+        "passed": true,
+        "core4_ok": 4,
+        "bench_skipped_count": 3,
+        "bench_skipped_models": [
+          "deepseek-v4-pro",
+          "claude-sonnet-5",
+          "gemini-3-flash-preview"
+        ],
+        "spent_day_usd": 0.366,
+        "core4_reserve_usd": 0.128216
+      },
+      "case_5_pre_cell_block_below_core4": {
+        "passed": true,
+        "exit_code": 31,
+        "status": "BLOCKED_DAILY_BUDGET_CAP_PRE_CORE4",
+        "http_calls_made": 0,
+        "core4_required_reserve_usd": 0.128216,
+        "committed_day_usd": 0.36
+      },
+      "case_6_relay_pre_cell_day_cap_gate": {
+        "passed": true,
+        "ok_case": {
+          "allowed": true,
+          "reason": "OK_WITHIN_DAY_CAP",
+          "exit_code": 0,
+          "day_cap_usd": 0.45,
+          "spent_day_settled_usd": 0.17,
+          "inflight_day_usd": 0.0,
+          "committed_day_usd": 0.17,
+          "expected_cell_upper_bound_usd": 0.19,
+          "projected_day_usd": 0.36
+        },
+        "blocked_case": {
+          "allowed": false,
+          "reason": "DAY_CAP_PROJECTED_EXCEEDED",
+          "exit_code": 12,
+          "day_cap_usd": 0.45,
+          "spent_day_settled_usd": 0.2,
+          "inflight_day_usd": 0.08,
+          "committed_day_usd": 0.28,
+          "expected_cell_upper_bound_usd": 0.19,
+          "projected_day_usd": 0.47
+        }
+      },
+      "case_7_timeout_fail_closed_keeps_reserve": {
+        "passed": true,
+        "charged_usd": 0.123456,
+        "spent_day_usd": 0.123456,
+        "cost_source": "FAIL_CLOSED_NO_COST:TIMEOUT_NO_USAGE"
+      }
+    }
+  },
+  "vm_suite": {
+    "env": "[vps-shadow-hermes]",
+    "runner_version": "hermes_v31/1.1.0_daycap",
+    "day_cap_tested_usd": 0.45,
+    "cases": {
+      "case_1_normal_3_regions_30_calls": {
+        "passed": true,
+        "region_ok": 3,
+        "http_calls": 30,
+        "spent_day_usd": 0.255,
+        "effective_daily_cap_usd": 0.45,
+        "peak_committed_usd": 0.304129,
+        "sum_all9_reserve_usd": 0.185621,
+        "sum_core4_reserve_usd": 0.128216
+      },
+      "case_2_retry_storm_timeout_hard_cap": {
+        "passed": true,
+        "http_calls_sent": 13,
+        "http_calls_over_cap": 0,
+        "denied_count": 5,
+        "retry_blocked_models": [
+          "gemini-3.5-flash",
+          "kimi-k2.5",
+          "deepseek-v4-pro",
+          "claude-sonnet-5",
+          "gemini-3-flash-preview"
+        ],
+        "spent_day_usd": 0.428362,
+        "peak_committed_usd": 0.445621
+      },
+      "case_3_multiprocess_concurrent_regions": {
+        "passed": true,
+        "workers": [
+          {
+            "worker": "REG_MN",
+            "granted": 6,
+            "denied": 0,
+            "peak": 0.45
+          },
+          {
+            "worker": "REG_MT",
+            "granted": 1,
+            "denied": 5,
+            "peak": 0.36
+          },
+          {
+            "worker": "REG_MB",
+            "granted": 0,
+            "denied": 6,
+            "peak": 0.0
+          }
+        ],
+        "total_granted": 7,
+        "total_denied": 11,
+        "max_peak_committed_usd": 0.45,
+        "spent_day_final_usd": 0.42,
+        "inflight_final": 0
+      },
+      "case_4_tight_headroom_core4_priority": {
+        "passed": true,
+        "core4_ok": 4,
+        "bench_skipped_count": 3,
+        "bench_skipped_models": [
+          "deepseek-v4-pro",
+          "claude-sonnet-5",
+          "gemini-3-flash-preview"
+        ],
+        "spent_day_usd": 0.366,
+        "core4_reserve_usd": 0.128216
+      },
+      "case_5_pre_cell_block_below_core4": {
+        "passed": true,
+        "exit_code": 31,
+        "status": "BLOCKED_DAILY_BUDGET_CAP_PRE_CORE4",
+        "http_calls_made": 0,
+        "core4_required_reserve_usd": 0.128216,
+        "committed_day_usd": 0.36
+      },
+      "case_6_relay_pre_cell_day_cap_gate": {
+        "passed": true,
+        "note": "VERIFIED_ON_DEV_RELAY_1_4_1"
+      },
+      "case_7_timeout_fail_closed_keeps_reserve": {
+        "passed": true,
+        "charged_usd": 0.123456,
+        "spent_day_usd": 0.123456,
+        "cost_source": "FAIL_CLOSED_NO_COST:TIMEOUT_NO_USAGE"
+      }
+    }
+  },
+  "case_8_live_state_integrity_[vps-shadow-hermes]": {
+    "passed": true,
+    "pre_live": {
+      "count": 39,
+      "tree_sha16": "95852975e0911fe5",
+      "spent_wave": 0.167217,
+      "inflight": 0,
+      "vm_code_sha16_lf": "de9f62823f0c147a"
+    },
+    "post_live": {
+      "count": 39,
+      "tree_sha16": "95852975e0911fe5",
+      "spent_wave": 0.167217,
+      "inflight": 0,
+      "vm_code_sha16_lf": "de9f62823f0c147a"
+    },
+    "local_bo_sha16_lf": "de9f62823f0c147a",
+    "local_relay_sha16_lf": "3a751715338c77d1"
+  },
+  "summary": {
+    "local_passed": "7/7",
+    "vm_passed": "7/7",
+    "case_8_passed": true,
+    "all_8_passed": true
+  }
+}

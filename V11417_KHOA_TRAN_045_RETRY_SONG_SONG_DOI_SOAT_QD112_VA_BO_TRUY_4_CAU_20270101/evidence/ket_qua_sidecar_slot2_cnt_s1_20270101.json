@@ -1,0 +1,765 @@
+{
+  "schema": "sidecar_slot2_cnt_s1/1.1",
+  "registration_id": "TN_20270102_SLOT2_CNT_S1_MT_MB",
+  "owner_duyet": "QD-112",
+  "forward_start_date": "2027-01-02",
+  "generated_at_vn": "2027-01-01T21:25:35+07:00",
+  "source_mode": "READ_ONLY_LIVE_B",
+  "mixed_into_hermes_v31_h0": false,
+  "live_b_written": false,
+  "web_written": false,
+  "rule": "Giữ cứng #1 = Final A (bt); thay #2 bằng số 2 chữ số hợp lệ đầu tiên != bt của B3_CNT_S1 (combo-no-token); thiếu phiếu hợp lệ thì giữ nguyên #2 của A.",
+  "partitions": {
+    "FORWARD_REGISTERED": {
+      "total_cells": 0,
+      "primary_mt_mb": {
+        "total_sealed_cells": 0,
+        "total_scored_cells": 0,
+        "ineligible_missing_pre_cutoff_cells": 0,
+        "quarantined_cells": 0,
+        "bt_preserved_cells": 0,
+        "bt_preserved_pct": null,
+        "bt_score_exact_match_cells": 0,
+        "bt_score_exact_match_pct": null,
+        "st_official": {
+          "n_cells": 0,
+          "a_st_ge1_hits": 0,
+          "slot2_st_ge1_hits": 0,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "net_vs_a": 0,
+          "replaced_slot2_count": 0
+        },
+        "st_all": {
+          "n_cells": 0,
+          "a_st_ge1_hits": 0,
+          "slot2_st_ge1_hits": 0,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "net_vs_a": 0,
+          "replaced_slot2_count": 0
+        },
+        "combined_diag": {
+          "present_in_seal_count": 0,
+          "missing_in_seal_count": 0,
+          "scored_count": 0,
+          "st_ge1_hits": 0,
+          "reason_if_empty": "NO_CELLS_IN_PARTITION"
+        }
+      },
+      "diagnostic_mn": {
+        "total_sealed_cells": 0,
+        "total_scored_cells": 0,
+        "ineligible_missing_pre_cutoff_cells": 0,
+        "quarantined_cells": 0,
+        "bt_preserved_cells": 0,
+        "bt_preserved_pct": null,
+        "bt_score_exact_match_cells": 0,
+        "bt_score_exact_match_pct": null,
+        "st_official": {
+          "n_cells": 0,
+          "a_st_ge1_hits": 0,
+          "slot2_st_ge1_hits": 0,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "net_vs_a": 0,
+          "replaced_slot2_count": 0
+        },
+        "st_all": {
+          "n_cells": 0,
+          "a_st_ge1_hits": 0,
+          "slot2_st_ge1_hits": 0,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "net_vs_a": 0,
+          "replaced_slot2_count": 0
+        },
+        "combined_diag": {
+          "present_in_seal_count": 0,
+          "missing_in_seal_count": 0,
+          "scored_count": 0,
+          "st_ge1_hits": 0,
+          "reason_if_empty": "NO_CELLS_IN_PARTITION"
+        }
+      },
+      "combined_diag_column": {
+        "present_in_seal_count": 0,
+        "missing_in_seal_count": 0,
+        "scored_count": 0,
+        "st_ge1_hits": 0,
+        "reason_if_empty": "NO_CELLS_IN_PARTITION"
+      },
+      "cells": []
+    },
+    "RETRO_PRE_REGISTRATION": {
+      "total_cells": 12,
+      "primary_mt_mb": {
+        "total_sealed_cells": 8,
+        "total_scored_cells": 8,
+        "ineligible_missing_pre_cutoff_cells": 0,
+        "quarantined_cells": 0,
+        "bt_preserved_cells": 8,
+        "bt_preserved_pct": 100.0,
+        "bt_score_exact_match_cells": 8,
+        "bt_score_exact_match_pct": 100.0,
+        "st_official": {
+          "n_cells": 8,
+          "a_st_ge1_hits": 5,
+          "slot2_st_ge1_hits": 5,
+          "saved_vs_a": 1,
+          "lost_vs_a": 1,
+          "net_vs_a": 0,
+          "replaced_slot2_count": 7
+        },
+        "st_all": {
+          "n_cells": 8,
+          "a_st_ge1_hits": 5,
+          "slot2_st_ge1_hits": 5,
+          "saved_vs_a": 1,
+          "lost_vs_a": 1,
+          "net_vs_a": 0,
+          "replaced_slot2_count": 7
+        },
+        "combined_diag": {
+          "present_in_seal_count": 0,
+          "missing_in_seal_count": 8,
+          "scored_count": 0,
+          "st_ge1_hits": 0,
+          "reason_if_empty": "NOT_IN_LIVE_B_SEAL"
+        }
+      },
+      "diagnostic_mn": {
+        "total_sealed_cells": 4,
+        "total_scored_cells": 4,
+        "ineligible_missing_pre_cutoff_cells": 0,
+        "quarantined_cells": 1,
+        "bt_preserved_cells": 4,
+        "bt_preserved_pct": 100.0,
+        "bt_score_exact_match_cells": 4,
+        "bt_score_exact_match_pct": 100.0,
+        "st_official": {
+          "n_cells": 0,
+          "a_st_ge1_hits": 0,
+          "slot2_st_ge1_hits": 0,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "net_vs_a": 0,
+          "replaced_slot2_count": 0
+        },
+        "st_all": {
+          "n_cells": 4,
+          "a_st_ge1_hits": 2,
+          "slot2_st_ge1_hits": 2,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "net_vs_a": 0,
+          "replaced_slot2_count": 1
+        },
+        "combined_diag": {
+          "present_in_seal_count": 0,
+          "missing_in_seal_count": 4,
+          "scored_count": 0,
+          "st_ge1_hits": 0,
+          "reason_if_empty": "NOT_IN_LIVE_B_SEAL"
+        }
+      },
+      "combined_diag_column": {
+        "present_in_seal_count": 0,
+        "missing_in_seal_count": 12,
+        "scored_count": 0,
+        "st_ge1_hits": 0,
+        "reason_if_empty": "NOT_IN_LIVE_B_SEAL"
+      },
+      "cells": [
+        {
+          "date": "2026-12-29",
+          "region": "MB",
+          "partition": "RETRO_PRE_REGISTRATION",
+          "seal_file": "B-WAVE1__2026-12-29__MB__seal.json",
+          "seal_sha256": "60212241995effab7c02ccd35d08e530d66ac4de85f1cbe1ad6ca6e7618f9f19",
+          "score_file": "B-WAVE1__2026-12-29__MB__score_v1.json",
+          "sealed_at_vn": "2026-12-29T17:57:10+07:00",
+          "cutoff_vn": "2026-12-29T17:58:00+07:00",
+          "sealed_before_cutoff": true,
+          "sealed_before_draw": true,
+          "results_table_empty": true,
+          "pre_cutoff_proven": true,
+          "forward_pre_cutoff_eligible": true,
+          "quarantine_reason": null,
+          "lock_covers_bt": true,
+          "lock_covers_st": true,
+          "comparison_quarantined": false,
+          "b0_equals_a_live": true,
+          "st_official_eligible": true,
+          "a_live_pair": [
+            "83",
+            "10"
+          ],
+          "b3_cnt_s1_pair": [
+            "33",
+            "83"
+          ],
+          "slot2_cnt_s1_pair": [
+            "83",
+            "33"
+          ],
+          "slot2_source": "B3_CNT_S1_FIRST_NE_BT",
+          "replaced_slot2": true,
+          "bt_preserved": true,
+          "score_available": true,
+          "score_note": "SCORE_FILE_PRESENT",
+          "a_bt_hit": 0,
+          "slot2_bt_hit": 0,
+          "a_st_ge1": 0,
+          "slot2_st_ge1": 0,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "combined_diag": {
+            "status": "NOT_IN_LIVE_B_SEAL",
+            "pair": null,
+            "st_ge1": null
+          }
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MN",
+          "partition": "RETRO_PRE_REGISTRATION",
+          "seal_file": "B-WAVE1__2026-12-29__MN__seal.json",
+          "seal_sha256": "5e5d1bf7f733b2731d90d72eed6f17ac93c12ac440e3253b0604834f8fd80d70",
+          "score_file": "B-WAVE1__2026-12-29__MN__score_v1.json",
+          "sealed_at_vn": "2026-12-29T15:44:14+07:00",
+          "cutoff_vn": "2026-12-29T15:45:00+07:00",
+          "sealed_before_cutoff": true,
+          "sealed_before_draw": true,
+          "results_table_empty": true,
+          "pre_cutoff_proven": true,
+          "forward_pre_cutoff_eligible": true,
+          "quarantine_reason": null,
+          "lock_covers_bt": true,
+          "lock_covers_st": false,
+          "comparison_quarantined": false,
+          "b0_equals_a_live": true,
+          "st_official_eligible": false,
+          "a_live_pair": [
+            "81",
+            "10"
+          ],
+          "b3_cnt_s1_pair": [
+            "10",
+            "81"
+          ],
+          "slot2_cnt_s1_pair": [
+            "81",
+            "10"
+          ],
+          "slot2_source": "B3_CNT_S1_FIRST_NE_BT",
+          "replaced_slot2": false,
+          "bt_preserved": true,
+          "score_available": true,
+          "score_note": "SCORE_FILE_PRESENT",
+          "a_bt_hit": 0,
+          "slot2_bt_hit": 0,
+          "a_st_ge1": 0,
+          "slot2_st_ge1": 0,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "combined_diag": {
+            "status": "NOT_IN_LIVE_B_SEAL",
+            "pair": null,
+            "st_ge1": null
+          }
+        },
+        {
+          "date": "2026-12-29",
+          "region": "MT",
+          "partition": "RETRO_PRE_REGISTRATION",
+          "seal_file": "B-WAVE1__2026-12-29__MT__seal.json",
+          "seal_sha256": "4547f289c46f3ac11f580d07814acd1c5a51a0e83e47775772f8806bfd12e786",
+          "score_file": "B-WAVE1__2026-12-29__MT__score_v1.json",
+          "sealed_at_vn": "2026-12-29T16:57:10+07:00",
+          "cutoff_vn": "2026-12-29T16:58:00+07:00",
+          "sealed_before_cutoff": true,
+          "sealed_before_draw": true,
+          "results_table_empty": true,
+          "pre_cutoff_proven": true,
+          "forward_pre_cutoff_eligible": true,
+          "quarantine_reason": null,
+          "lock_covers_bt": true,
+          "lock_covers_st": true,
+          "comparison_quarantined": false,
+          "b0_equals_a_live": true,
+          "st_official_eligible": true,
+          "a_live_pair": [
+            "24",
+            "18"
+          ],
+          "b3_cnt_s1_pair": [
+            "24",
+            "82"
+          ],
+          "slot2_cnt_s1_pair": [
+            "24",
+            "82"
+          ],
+          "slot2_source": "B3_CNT_S1_FIRST_NE_BT",
+          "replaced_slot2": true,
+          "bt_preserved": true,
+          "score_available": true,
+          "score_note": "SCORE_FILE_PRESENT",
+          "a_bt_hit": 0,
+          "slot2_bt_hit": 0,
+          "a_st_ge1": 1,
+          "slot2_st_ge1": 0,
+          "saved_vs_a": 0,
+          "lost_vs_a": 1,
+          "combined_diag": {
+            "status": "NOT_IN_LIVE_B_SEAL",
+            "pair": null,
+            "st_ge1": null
+          }
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MB",
+          "partition": "RETRO_PRE_REGISTRATION",
+          "seal_file": "B-WAVE1__2026-12-30__MB__seal.json",
+          "seal_sha256": "7058ddacf543f2bd139eb300c8415aca78a05ec66e8fb20d3ea18aae289b7265",
+          "score_file": "B-WAVE1__2026-12-30__MB__score_v1.json",
+          "sealed_at_vn": "2026-12-30T17:57:06+07:00",
+          "cutoff_vn": "2026-12-30T17:58:00+07:00",
+          "sealed_before_cutoff": true,
+          "sealed_before_draw": true,
+          "results_table_empty": true,
+          "pre_cutoff_proven": true,
+          "forward_pre_cutoff_eligible": true,
+          "quarantine_reason": null,
+          "lock_covers_bt": true,
+          "lock_covers_st": true,
+          "comparison_quarantined": false,
+          "b0_equals_a_live": true,
+          "st_official_eligible": true,
+          "a_live_pair": [
+            "44",
+            "91"
+          ],
+          "b3_cnt_s1_pair": [
+            "44",
+            "31"
+          ],
+          "slot2_cnt_s1_pair": [
+            "44",
+            "31"
+          ],
+          "slot2_source": "B3_CNT_S1_FIRST_NE_BT",
+          "replaced_slot2": true,
+          "bt_preserved": true,
+          "score_available": true,
+          "score_note": "SCORE_FILE_PRESENT",
+          "a_bt_hit": 1,
+          "slot2_bt_hit": 1,
+          "a_st_ge1": 1,
+          "slot2_st_ge1": 1,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "combined_diag": {
+            "status": "NOT_IN_LIVE_B_SEAL",
+            "pair": null,
+            "st_ge1": null
+          }
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MN",
+          "partition": "RETRO_PRE_REGISTRATION",
+          "seal_file": "B-WAVE1__2026-12-30__MN__seal.json",
+          "seal_sha256": "c19120ce1792b8302cf0f9f0669211e633e8ceb272409d861d178d9aa9e68256",
+          "score_file": "B-WAVE1__2026-12-30__MN__score_v1.json",
+          "sealed_at_vn": "2026-12-30T15:44:11+07:00",
+          "cutoff_vn": "2026-12-30T15:45:00+07:00",
+          "sealed_before_cutoff": true,
+          "sealed_before_draw": true,
+          "results_table_empty": true,
+          "pre_cutoff_proven": true,
+          "forward_pre_cutoff_eligible": true,
+          "quarantine_reason": null,
+          "lock_covers_bt": true,
+          "lock_covers_st": false,
+          "comparison_quarantined": false,
+          "b0_equals_a_live": true,
+          "st_official_eligible": false,
+          "a_live_pair": [
+            "75",
+            "45"
+          ],
+          "b3_cnt_s1_pair": [
+            "75",
+            "45"
+          ],
+          "slot2_cnt_s1_pair": [
+            "75",
+            "45"
+          ],
+          "slot2_source": "B3_CNT_S1_FIRST_NE_BT",
+          "replaced_slot2": false,
+          "bt_preserved": true,
+          "score_available": true,
+          "score_note": "SCORE_FILE_PRESENT",
+          "a_bt_hit": 1,
+          "slot2_bt_hit": 1,
+          "a_st_ge1": 1,
+          "slot2_st_ge1": 1,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "combined_diag": {
+            "status": "NOT_IN_LIVE_B_SEAL",
+            "pair": null,
+            "st_ge1": null
+          }
+        },
+        {
+          "date": "2026-12-30",
+          "region": "MT",
+          "partition": "RETRO_PRE_REGISTRATION",
+          "seal_file": "B-WAVE1__2026-12-30__MT__seal.json",
+          "seal_sha256": "508bea5af01ea3b8deca815166fff03d84ec970edeed2ec9d403a615a9fb8035",
+          "score_file": "B-WAVE1__2026-12-30__MT__score_v1.json",
+          "sealed_at_vn": "2026-12-30T16:57:06+07:00",
+          "cutoff_vn": "2026-12-30T16:58:00+07:00",
+          "sealed_before_cutoff": true,
+          "sealed_before_draw": true,
+          "results_table_empty": true,
+          "pre_cutoff_proven": true,
+          "forward_pre_cutoff_eligible": true,
+          "quarantine_reason": null,
+          "lock_covers_bt": true,
+          "lock_covers_st": true,
+          "comparison_quarantined": false,
+          "b0_equals_a_live": true,
+          "st_official_eligible": true,
+          "a_live_pair": [
+            "76",
+            "38"
+          ],
+          "b3_cnt_s1_pair": [
+            "76",
+            "82"
+          ],
+          "slot2_cnt_s1_pair": [
+            "76",
+            "82"
+          ],
+          "slot2_source": "B3_CNT_S1_FIRST_NE_BT",
+          "replaced_slot2": true,
+          "bt_preserved": true,
+          "score_available": true,
+          "score_note": "SCORE_FILE_PRESENT",
+          "a_bt_hit": 1,
+          "slot2_bt_hit": 1,
+          "a_st_ge1": 1,
+          "slot2_st_ge1": 1,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "combined_diag": {
+            "status": "NOT_IN_LIVE_B_SEAL",
+            "pair": null,
+            "st_ge1": null
+          }
+        },
+        {
+          "date": "2026-12-31",
+          "region": "MB",
+          "partition": "RETRO_PRE_REGISTRATION",
+          "seal_file": "B-WAVE1__2026-12-31__MB__seal.json",
+          "seal_sha256": "23fdebc609311d95e5e12c511bbedf0e3ec6fefd5d7f1ae4a6d6a76584c1f697",
+          "score_file": "B-WAVE1__2026-12-31__MB__score_v1.json",
+          "sealed_at_vn": "2026-12-31T17:57:07+07:00",
+          "cutoff_vn": "2026-12-31T17:58:00+07:00",
+          "sealed_before_cutoff": true,
+          "sealed_before_draw": true,
+          "results_table_empty": true,
+          "pre_cutoff_proven": true,
+          "forward_pre_cutoff_eligible": true,
+          "quarantine_reason": null,
+          "lock_covers_bt": true,
+          "lock_covers_st": true,
+          "comparison_quarantined": false,
+          "b0_equals_a_live": true,
+          "st_official_eligible": true,
+          "a_live_pair": [
+            "80",
+            "82"
+          ],
+          "b3_cnt_s1_pair": [
+            "80",
+            "86"
+          ],
+          "slot2_cnt_s1_pair": [
+            "80",
+            "86"
+          ],
+          "slot2_source": "B3_CNT_S1_FIRST_NE_BT",
+          "replaced_slot2": true,
+          "bt_preserved": true,
+          "score_available": true,
+          "score_note": "SCORE_FILE_PRESENT",
+          "a_bt_hit": 1,
+          "slot2_bt_hit": 1,
+          "a_st_ge1": 1,
+          "slot2_st_ge1": 1,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "combined_diag": {
+            "status": "NOT_IN_LIVE_B_SEAL",
+            "pair": null,
+            "st_ge1": null
+          }
+        },
+        {
+          "date": "2026-12-31",
+          "region": "MN",
+          "partition": "RETRO_PRE_REGISTRATION",
+          "seal_file": "B-WAVE1__2026-12-31__MN__seal.json",
+          "seal_sha256": "549311df9fdc08f6c4c6717ed6b47ee0a13d5ef7fbca8c38f4d8f3c8604e79f8",
+          "score_file": "B-WAVE1__2026-12-31__MN__score_v1.json",
+          "sealed_at_vn": "2026-12-31T15:44:06+07:00",
+          "cutoff_vn": "2026-12-31T15:45:00+07:00",
+          "sealed_before_cutoff": true,
+          "sealed_before_draw": true,
+          "results_table_empty": true,
+          "pre_cutoff_proven": true,
+          "forward_pre_cutoff_eligible": true,
+          "quarantine_reason": null,
+          "lock_covers_bt": true,
+          "lock_covers_st": false,
+          "comparison_quarantined": false,
+          "b0_equals_a_live": true,
+          "st_official_eligible": false,
+          "a_live_pair": [
+            "13",
+            "23"
+          ],
+          "b3_cnt_s1_pair": [
+            "13",
+            "96"
+          ],
+          "slot2_cnt_s1_pair": [
+            "13",
+            "96"
+          ],
+          "slot2_source": "B3_CNT_S1_FIRST_NE_BT",
+          "replaced_slot2": true,
+          "bt_preserved": true,
+          "score_available": true,
+          "score_note": "SCORE_FILE_PRESENT",
+          "a_bt_hit": 0,
+          "slot2_bt_hit": 0,
+          "a_st_ge1": 0,
+          "slot2_st_ge1": 0,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "combined_diag": {
+            "status": "NOT_IN_LIVE_B_SEAL",
+            "pair": null,
+            "st_ge1": null
+          }
+        },
+        {
+          "date": "2026-12-31",
+          "region": "MT",
+          "partition": "RETRO_PRE_REGISTRATION",
+          "seal_file": "B-WAVE1__2026-12-31__MT__seal.json",
+          "seal_sha256": "8d3185dfd405d20aad797fb690016e09f4d33e5691d653b412adf41a332fcfcc",
+          "score_file": "B-WAVE1__2026-12-31__MT__score_v1.json",
+          "sealed_at_vn": "2026-12-31T16:57:05+07:00",
+          "cutoff_vn": "2026-12-31T16:58:00+07:00",
+          "sealed_before_cutoff": true,
+          "sealed_before_draw": true,
+          "results_table_empty": true,
+          "pre_cutoff_proven": true,
+          "forward_pre_cutoff_eligible": true,
+          "quarantine_reason": null,
+          "lock_covers_bt": true,
+          "lock_covers_st": true,
+          "comparison_quarantined": false,
+          "b0_equals_a_live": true,
+          "st_official_eligible": true,
+          "a_live_pair": [
+            "45",
+            "07"
+          ],
+          "b3_cnt_s1_pair": [
+            "45",
+            "07"
+          ],
+          "slot2_cnt_s1_pair": [
+            "45",
+            "07"
+          ],
+          "slot2_source": "B3_CNT_S1_FIRST_NE_BT",
+          "replaced_slot2": false,
+          "bt_preserved": true,
+          "score_available": true,
+          "score_note": "SCORE_FILE_PRESENT",
+          "a_bt_hit": 1,
+          "slot2_bt_hit": 1,
+          "a_st_ge1": 1,
+          "slot2_st_ge1": 1,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "combined_diag": {
+            "status": "NOT_IN_LIVE_B_SEAL",
+            "pair": null,
+            "st_ge1": null
+          }
+        },
+        {
+          "date": "2027-01-01",
+          "region": "MB",
+          "partition": "RETRO_PRE_REGISTRATION",
+          "seal_file": "B-WAVE1__2027-01-01__MB__seal.json",
+          "seal_sha256": "ee52faf0b95340a2216fd2933f56bddd5d7eef855210edddb6edc8e4b88b62f7",
+          "score_file": "B-WAVE1__2027-01-01__MB__score_v1.json",
+          "sealed_at_vn": "2027-01-01T17:57:07+07:00",
+          "cutoff_vn": "2027-01-01T17:58:00+07:00",
+          "sealed_before_cutoff": true,
+          "sealed_before_draw": true,
+          "results_table_empty": true,
+          "pre_cutoff_proven": true,
+          "forward_pre_cutoff_eligible": true,
+          "quarantine_reason": null,
+          "lock_covers_bt": true,
+          "lock_covers_st": true,
+          "comparison_quarantined": false,
+          "b0_equals_a_live": true,
+          "st_official_eligible": true,
+          "a_live_pair": [
+            "19",
+            "34"
+          ],
+          "b3_cnt_s1_pair": [
+            "19",
+            "79"
+          ],
+          "slot2_cnt_s1_pair": [
+            "19",
+            "79"
+          ],
+          "slot2_source": "B3_CNT_S1_FIRST_NE_BT",
+          "replaced_slot2": true,
+          "bt_preserved": true,
+          "score_available": true,
+          "score_note": "SCORE_FILE_PRESENT",
+          "a_bt_hit": 0,
+          "slot2_bt_hit": 0,
+          "a_st_ge1": 0,
+          "slot2_st_ge1": 1,
+          "saved_vs_a": 1,
+          "lost_vs_a": 0,
+          "combined_diag": {
+            "status": "NOT_IN_LIVE_B_SEAL",
+            "pair": null,
+            "st_ge1": null
+          }
+        },
+        {
+          "date": "2027-01-01",
+          "region": "MN",
+          "partition": "RETRO_PRE_REGISTRATION",
+          "seal_file": "B-WAVE1__2027-01-01__MN__seal.json",
+          "seal_sha256": "d2aaedc379974cbbba997f7654ce178f10fbaef4b8aa1fdf9722afd50aaa99e1",
+          "score_file": "B-WAVE1__2027-01-01__MN__score_v1.json",
+          "sealed_at_vn": "2027-01-01T15:44:10+07:00",
+          "cutoff_vn": "2027-01-01T15:45:00+07:00",
+          "sealed_before_cutoff": true,
+          "sealed_before_draw": true,
+          "results_table_empty": true,
+          "pre_cutoff_proven": true,
+          "forward_pre_cutoff_eligible": true,
+          "quarantine_reason": null,
+          "lock_covers_bt": true,
+          "lock_covers_st": false,
+          "comparison_quarantined": true,
+          "b0_equals_a_live": false,
+          "st_official_eligible": false,
+          "a_live_pair": [
+            "16",
+            "13"
+          ],
+          "b3_cnt_s1_pair": [
+            "13",
+            "16"
+          ],
+          "slot2_cnt_s1_pair": [
+            "16",
+            "13"
+          ],
+          "slot2_source": "B3_CNT_S1_FIRST_NE_BT",
+          "replaced_slot2": false,
+          "bt_preserved": true,
+          "score_available": true,
+          "score_note": "SCORE_FILE_PRESENT",
+          "a_bt_hit": 1,
+          "slot2_bt_hit": 1,
+          "a_st_ge1": 1,
+          "slot2_st_ge1": 1,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "combined_diag": {
+            "status": "NOT_IN_LIVE_B_SEAL",
+            "pair": null,
+            "st_ge1": null
+          }
+        },
+        {
+          "date": "2027-01-01",
+          "region": "MT",
+          "partition": "RETRO_PRE_REGISTRATION",
+          "seal_file": "B-WAVE1__2027-01-01__MT__seal.json",
+          "seal_sha256": "bdfbbbebd58d72bb50a88c601ec797fd7f66ccd84a69f610ca346c8ac0d6d495",
+          "score_file": "B-WAVE1__2027-01-01__MT__score_v1.json",
+          "sealed_at_vn": "2027-01-01T16:57:11+07:00",
+          "cutoff_vn": "2027-01-01T16:58:00+07:00",
+          "sealed_before_cutoff": true,
+          "sealed_before_draw": true,
+          "results_table_empty": true,
+          "pre_cutoff_proven": true,
+          "forward_pre_cutoff_eligible": true,
+          "quarantine_reason": null,
+          "lock_covers_bt": true,
+          "lock_covers_st": true,
+          "comparison_quarantined": false,
+          "b0_equals_a_live": true,
+          "st_official_eligible": true,
+          "a_live_pair": [
+            "78",
+            "44"
+          ],
+          "b3_cnt_s1_pair": [
+            "78",
+            "01"
+          ],
+          "slot2_cnt_s1_pair": [
+            "78",
+            "01"
+          ],
+          "slot2_source": "B3_CNT_S1_FIRST_NE_BT",
+          "replaced_slot2": true,
+          "bt_preserved": true,
+          "score_available": true,
+          "score_note": "SCORE_FILE_PRESENT",
+          "a_bt_hit": 0,
+          "slot2_bt_hit": 0,
+          "a_st_ge1": 0,
+          "slot2_st_ge1": 0,
+          "saved_vs_a": 0,
+          "lost_vs_a": 0,
+          "combined_diag": {
+            "status": "NOT_IN_LIVE_B_SEAL",
+            "pair": null,
+            "st_ge1": null
+          }
+        }
+      ]
+    }
+  }
+}
