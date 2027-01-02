@@ -2,7 +2,7 @@
 
 # VIỆC KẾ TIẾP — sinh từ `docs/FOLLOW_UP_TRACKER.md`
 
-**Sinh lúc:** 2027-01-01 22:06:48 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
+**Sinh lúc:** 2027-01-02 12:47:04 (giờ VN) · chỉ mục **còn treo** (bỏ mục đã đóng và luật đứng), cửa sổ **[−14, +21] ngày**
 
 ## ⏭ SẮP TỚI — từ hôm nay trở đi
 
@@ -29,7 +29,7 @@
 
 ---
 
-**Báo cáo mới nhất:** `V11418` — BANG CHAM TUNG MODEL BI CAT NGAN SACH VA LICH DOI SOAT 0201 (2027-01-01)
+**Báo cáo mới nhất:** `V11419` — SUA LOI SCRIPT DOI SOAT 0201 VA KIEM LIVE RO (2027-01-02)
 
 ---
 

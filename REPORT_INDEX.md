@@ -2,12 +2,12 @@
 
 # MỤC LỤC BÁO CÁO — sinh từ thư mục thật
 
-**Sinh lúc:** 2027-01-01 22:06:48 (giờ VN) · **681 thư mục báo cáo**
+**Sinh lúc:** 2027-01-02 12:47:04 (giờ VN) · **682 thư mục báo cáo**
 
-**Mới nhất: `V11418`** — BANG CHAM TUNG MODEL BI CAT NGAN SACH VA LICH DOI SOAT 0201 · 2027-01-01
+**Mới nhất: `V11419`** — SUA LOI SCRIPT DOI SOAT 0201 VA KIEM LIVE RO · 2027-01-02
 
-- [REPORT_V11418.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11418_BANG_CHAM_TUNG_MODEL_BI_CAT_NGAN_SACH_VA_LICH_DOI_SOAT_0201_20270101/REPORT_V11418.md)
-- [CONVERSATION_CONTEXT_V11418_20270101.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11418_BANG_CHAM_TUNG_MODEL_BI_CAT_NGAN_SACH_VA_LICH_DOI_SOAT_0201_20270101/CONVERSATION_CONTEXT_V11418_20270101.md)
+- [REPORT_V11419.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11419_SUA_LOI_SCRIPT_DOI_SOAT_0201_VA_KIEM_LIVE_RO_20270102/REPORT_V11419.md)
+- [CONVERSATION_CONTEXT_V11419_20270102.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11419_SUA_LOI_SCRIPT_DOI_SOAT_0201_VA_KIEM_LIVE_RO_20270102/CONVERSATION_CONTEXT_V11419_20270102.md)
 
 ---
 
@@ -15,6 +15,7 @@
 
 | version | ngày | chủ đề | báo cáo | ngữ cảnh | evidence |
 |---|---|---|---|---|---|
+| `V11419` | 2027-01-02 | SUA LOI SCRIPT DOI SOAT 0201 VA KIEM LIVE RO | [REPORT_V11419.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11419_SUA_LOI_SCRIPT_DOI_SOAT_0201_VA_KIEM_LIVE_RO_20270102/REPORT_V11419.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11419_SUA_LOI_SCRIPT_DOI_SOAT_0201_VA_KIEM_LIVE_RO_20270102/CONVERSATION_CONTEXT_V11419_20270102.md) | ✓ |
 | `V11418` | 2027-01-01 | BANG CHAM TUNG MODEL BI CAT NGAN SACH VA LICH DOI SOAT 020 | [REPORT_V11418.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11418_BANG_CHAM_TUNG_MODEL_BI_CAT_NGAN_SACH_VA_LICH_DOI_SOAT_0201_20270101/REPORT_V11418.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11418_BANG_CHAM_TUNG_MODEL_BI_CAT_NGAN_SACH_VA_LICH_DOI_SOAT_0201_20270101/CONVERSATION_CONTEXT_V11418_20270101.md) | ✓ |
 | `V11417` | 2027-01-01 | KHOA TRAN 045 RETRY SONG SONG DOI SOAT QD112 VA BO TRUY 4  | [REPORT_V11417.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11417_KHOA_TRAN_045_RETRY_SONG_SONG_DOI_SOAT_QD112_VA_BO_TRUY_4_CAU_20270101/REPORT_V11417.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11417_KHOA_TRAN_045_RETRY_SONG_SONG_DOI_SOAT_QD112_VA_BO_TRUY_4_CAU_20270101/CONVERSATION_CONTEXT_V11417_20270101.md) | ✓ |
 | `V11416` | 2027-01-01 | TRIEN KHAI V21 LICH 3MIEN 0301 SLOT2 CNT S1 VA LIMIT | [REPORT_V11416.md](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11416_TRIEN_KHAI_V21_LICH_3MIEN_0301_SLOT2_CNT_S1_VA_LIMIT_20270101/REPORT_V11416.md) | [ngữ cảnh](https://raw.githubusercontent.com/BaoBiTanPhat/Lottery_AI_Notion_Reports/main/V11416_TRIEN_KHAI_V21_LICH_3MIEN_0301_SLOT2_CNT_S1_VA_LIMIT_20270101/CONVERSATION_CONTEXT_V11416_2027-01-01.md) | ✓ |
